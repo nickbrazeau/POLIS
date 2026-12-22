@@ -46,6 +46,8 @@ DataCite,10.17615/vt2s-g134,Screened out,,Nonhuman study or associated supplemen
 DataCite,10.17863/cam.126036,Screened out,,"Article copy of Paterson, PMID 34256007. See P011 for the host assay release."
 DataCite,10.17863/cam.81042,Screened out,,Live attenuated influenza vaccine study in children.
 DataCite,10.21430/m3a995a0t1,Screened out,,Nonhuman study or associated supplement.
+DataCite,10.21430/m3cqyi1x4u,Screened out,,Mouse study according to the deposit title.
+DataCite,10.21430/m3qyg9mi3p,Screened out,,Ferret study according to the deposit description.
 DataCite,10.21430/m3se0evy36,Screened out,,Nonhuman study or associated supplement.
 DataCite,10.22004/ag.econ.33350,Screened out,,Industry presentation. No human host cohort.
 DataCite,10.25345/c51z41x5x,Screened out,,Nonhuman study or associated supplement.
@@ -88,13 +90,23 @@ DataCite,10.3886/e242791,Screened out,,Nonhuman study or associated supplement.
 DataCite,10.3886/e242791v1,Screened out,,Nonhuman study or associated supplement.
 DataCite,10.48350/168405,Screened out,,Nonhuman study or associated supplement.
 DataCite,10.5061/dryad.786b9q0,Screened out,,Patient and experimental cell studies. No qualifying human challenge identified.
+DataCite,10.5061/dryad.c866t1gjf,Screened out,,Maternal infection model. No controlled human volunteer study identified in the metadata.
+DataCite,10.5061/dryad.n4sc4,Screened out,,Ice Bucket Challenge analysis unrelated to influenza.
 DataCite,10.5061/dryad.rr4xgxdgt,Catalogued,10.5061/dryad.rr4xgxdgt,See the curated release and its role.
 DataCite,10.5281/zenodo.17654450,Alias,10.5281/zenodo.17654451,Zenodo parent DOI. Count the specific release once.
 DataCite,10.5281/zenodo.17654451,Catalogued,10.5281/zenodo.17654451,See the curated release and its role.
+DataCite,10.5281/zenodo.17880284,Screened out,,Software and version for a different co-infection design. No eligible host dataset established.
+DataCite,10.5281/zenodo.17880285,Screened out,,Software and version for a different co-infection design. No eligible host dataset established.
 DataCite,10.5281/zenodo.19682964,Alias,10.5281/zenodo.19682965,Zenodo parent DOI. Count the specific release once.
 DataCite,10.5281/zenodo.19682965,Catalogued,10.5281/zenodo.19682965,See the curated release and its role.
 DataCite,10.5281/zenodo.19698805,Alias,10.5281/zenodo.19698806,Zenodo parent DOI. Count the specific release once.
 DataCite,10.5281/zenodo.19698806,Catalogued,10.5281/zenodo.19698806,See the curated release and its role.
+DataCite,10.5281/zenodo.22102475,Unresolved,,"Concept DOI of poster 10.5281/zenodo.22102476. Retain for report follow-up, with no new dataset inferred."
+DataCite,10.5281/zenodo.22102476,Unresolved,,Conference poster. Check the proposed P065 association separately. No host dataset identified.
+DataCite,10.5281/zenodo.3267316,Screened out,,Mouse study according to the deposit description.
+DataCite,10.5281/zenodo.3267317,Screened out,,Mouse study according to the deposit description.
+DataCite,10.5281/zenodo.3464942,Screened out,,Mouse study according to the deposit description.
+DataCite,10.5281/zenodo.3464943,Screened out,,Mouse study according to the deposit description.
 DataCite,10.57760/sciencedb.01ezu,Screened out,,No longitudinal human host measurements established for this release.
 DataCite,10.6082/2s5jy-7hh78,Screened out,,Dissertation on vaccine response. Compare GSE116500. No eligible exposure established.
 DataCite,10.6082/uchicago.1563,Screened out,,Dissertation on vaccine response. Compare GSE116500. No eligible exposure established.
@@ -136,6 +148,10 @@ DataCite,10.6084/m9.figshare.4397888,Screened out,,Epidemic prediction competiti
 DataCite,10.6084/m9.figshare.4397888.v1,Screened out,,Epidemic prediction competition. Challenge refers to forecasting.
 DataCite,10.6084/m9.figshare.5096545,Alias,10.6084/m9.figshare.c.3799267,Muller collection version or constituent supplement. No separate cohort.
 DataCite,10.6084/m9.figshare.5096545.v1,Alias,10.6084/m9.figshare.c.3799267,Muller collection version or constituent supplement. No separate cohort.
+DataCite,10.6084/m9.figshare.6875012,Unresolved,,FLU-PRO paper supplement linked to PMID30055573. Check as a companion report.
+DataCite,10.6084/m9.figshare.6875012.v1,Unresolved,,FLU-PRO paper supplement linked to PMID30055573. Check as a companion report.
+DataCite,10.6084/m9.figshare.7110836,Screened out,,Search-engine forecasting data. The term challenge refers to prediction.
+DataCite,10.6084/m9.figshare.7110836.v1,Screened out,,Search-engine forecasting data. The term challenge refers to prediction.
 DataCite,10.6084/m9.figshare.7772921,Screened out,,Nonhuman study or associated supplement.
 DataCite,10.6084/m9.figshare.7772921.v1,Screened out,,Nonhuman study or associated supplement.
 DataCite,10.6084/m9.figshare.9884675,Screened out,,Nonhuman study or associated supplement.
@@ -168,8 +184,12 @@ DataCite,10.6084/m9.figshare.c.3799267_d8,Alias,10.6084/m9.figshare.c.3799267,Mu
 DataCite,10.6084/m9.figshare.c.3799267_d8.v1,Alias,10.6084/m9.figshare.c.3799267,Muller collection version or constituent supplement. No separate cohort.
 DataCite,10.6084/m9.figshare.c.3799267_d9,Alias,10.6084/m9.figshare.c.3799267,Muller collection version or constituent supplement. No separate cohort.
 DataCite,10.6084/m9.figshare.c.3799267_d9.v1,Alias,10.6084/m9.figshare.c.3799267,Muller collection version or constituent supplement. No separate cohort.
+DataCite,10.6084/m9.figshare.c.4181237,Unresolved,,"FLU-PRO supplement collection linked to PMID30055573. One item, figshare 6875012."
+DataCite,10.6084/m9.figshare.c.4181237.v1,Unresolved,,"FLU-PRO supplement collection linked to PMID30055573. One item, figshare 6875012."
 DataCite,10.6084/m9.figshare.c.6979910,Screened out,,Nonhuman study or associated supplement.
 DataCite,10.6084/m9.figshare.c.6979910.v1,Screened out,,Nonhuman study or associated supplement.
+DataCite,10.6084/m9.figshare.c.7265209,Alias,10.6084/m9.figshare.25954900,Collection contains the already listed item 25954900. Count the item once.
+DataCite,10.6084/m9.figshare.c.7265209.v1,Alias,10.6084/m9.figshare.25954900,Collection contains the already listed item 25954900. Count the item once.
 DataCite,10.7916/d8-ff60-9c21,Screened out,,Nonhuman study or associated supplement.
 DataCite,10.7924/r4g163n0s,Screened out,,Summary statistics from a separate cell-line analysis. Schott reports a PROMETHEUS validation group in the same article. See P007 and GSE205796.
 GEO DataSets,GSE100865,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."

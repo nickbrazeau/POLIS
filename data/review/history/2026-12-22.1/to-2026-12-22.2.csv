@@ -1,0 +1,386 @@
+database,identifier,change,old_query_ids,new_query_ids
+DataCite,10.13016/dbao-qi2i,query membership changed,dc6,dc2|dc6
+DataCite,10.21430/m3cqyi1x4u,added,,dc11
+DataCite,10.21430/m3qyg9mi3p,added,,dc11
+DataCite,10.25418/crick.27647358,query membership changed,dc6,dc2|dc6
+DataCite,10.25418/crick.27647358.v1,query membership changed,dc6,dc2|dc6
+DataCite,10.5061/dryad.c866t1gjf,added,,dc11
+DataCite,10.5061/dryad.n4sc4,added,,dc11
+DataCite,10.5061/dryad.rr4xgxdgt,query membership changed,dc1|dc12|dc4|dc6|dc8,dc1|dc11|dc12|dc2|dc4|dc6|dc8
+DataCite,10.5281/zenodo.17654450,query membership changed,dc1|dc12|dc3|dc4|dc6|dc8,dc1|dc11|dc12|dc2|dc3|dc4|dc6|dc7|dc8
+DataCite,10.5281/zenodo.17654451,query membership changed,dc1|dc12|dc3|dc4|dc6|dc8,dc1|dc11|dc12|dc2|dc3|dc4|dc6|dc7|dc8
+DataCite,10.5281/zenodo.17880284,added,,dc2
+DataCite,10.5281/zenodo.17880285,added,,dc2
+DataCite,10.5281/zenodo.19682964,query membership changed,dc10|dc12|dc4|dc5|dc6|dc8,dc10|dc11|dc12|dc2|dc4|dc5|dc6|dc7|dc8
+DataCite,10.5281/zenodo.19682965,query membership changed,dc10|dc12|dc4|dc5|dc6|dc8,dc10|dc11|dc12|dc2|dc4|dc5|dc6|dc7|dc8
+DataCite,10.5281/zenodo.19698805,query membership changed,dc6,dc2|dc6
+DataCite,10.5281/zenodo.19698806,query membership changed,dc6,dc2|dc6
+DataCite,10.5281/zenodo.22102475,added,,dc2
+DataCite,10.5281/zenodo.22102476,added,,dc2
+DataCite,10.5281/zenodo.3267316,added,,dc11
+DataCite,10.5281/zenodo.3267317,added,,dc11
+DataCite,10.5281/zenodo.3464942,added,,dc11
+DataCite,10.5281/zenodo.3464943,added,,dc11
+DataCite,10.6084/m9.figshare.25954900,query membership changed,dc10|dc11|dc12|dc4|dc8,dc10|dc11|dc12|dc2|dc4|dc8
+DataCite,10.6084/m9.figshare.25954900.v3,query membership changed,dc10|dc11|dc12|dc4|dc8,dc10|dc11|dc12|dc2|dc4|dc8
+DataCite,10.6084/m9.figshare.28204976,query membership changed,dc10|dc12|dc4|dc5|dc6|dc8,dc10|dc11|dc12|dc2|dc4|dc5|dc6|dc8
+DataCite,10.6084/m9.figshare.28204976.v1,query membership changed,dc10|dc12|dc4|dc5|dc6|dc8,dc10|dc11|dc12|dc2|dc4|dc5|dc6|dc8
+DataCite,10.6084/m9.figshare.5096545,query membership changed,dc1|dc6,dc1|dc2|dc6
+DataCite,10.6084/m9.figshare.5096545.v1,query membership changed,dc1|dc6,dc1|dc2|dc6
+DataCite,10.6084/m9.figshare.6875012,added,,dc2
+DataCite,10.6084/m9.figshare.6875012.v1,added,,dc2
+DataCite,10.6084/m9.figshare.7110836,added,,dc11
+DataCite,10.6084/m9.figshare.7110836.v1,added,,dc11
+DataCite,10.6084/m9.figshare.c.3799267,query membership changed,dc1|dc6,dc1|dc2|dc6
+DataCite,10.6084/m9.figshare.c.3799267.v1,query membership changed,dc1|dc6,dc1|dc2|dc6
+DataCite,10.6084/m9.figshare.c.3799267_d1,query membership changed,dc1|dc6,dc1|dc2|dc6
+DataCite,10.6084/m9.figshare.c.3799267_d1.v1,query membership changed,dc1|dc6,dc1|dc2|dc6
+DataCite,10.6084/m9.figshare.c.3799267_d10,query membership changed,dc1|dc6,dc1|dc2|dc6
+DataCite,10.6084/m9.figshare.c.3799267_d10.v1,query membership changed,dc1|dc6,dc1|dc2|dc6
+DataCite,10.6084/m9.figshare.c.3799267_d11,query membership changed,dc1|dc6,dc1|dc2|dc6
+DataCite,10.6084/m9.figshare.c.3799267_d11.v1,query membership changed,dc1|dc6,dc1|dc2|dc6
+DataCite,10.6084/m9.figshare.c.3799267_d2,query membership changed,dc1|dc6,dc1|dc2|dc6
+DataCite,10.6084/m9.figshare.c.3799267_d2.v1,query membership changed,dc1|dc6,dc1|dc2|dc6
+DataCite,10.6084/m9.figshare.c.3799267_d3,query membership changed,dc1|dc6,dc1|dc2|dc6
+DataCite,10.6084/m9.figshare.c.3799267_d3.v1,query membership changed,dc1|dc6,dc1|dc2|dc6
+DataCite,10.6084/m9.figshare.c.3799267_d4,query membership changed,dc1|dc12|dc4|dc6|dc8,dc1|dc12|dc2|dc4|dc6|dc8
+DataCite,10.6084/m9.figshare.c.3799267_d4.v1,query membership changed,dc1|dc12|dc4|dc6|dc8,dc1|dc12|dc2|dc4|dc6|dc8
+DataCite,10.6084/m9.figshare.c.3799267_d5,query membership changed,dc1|dc12|dc4|dc6|dc8,dc1|dc12|dc2|dc4|dc6|dc8
+DataCite,10.6084/m9.figshare.c.3799267_d5.v1,query membership changed,dc1|dc12|dc4|dc6|dc8,dc1|dc12|dc2|dc4|dc6|dc8
+DataCite,10.6084/m9.figshare.c.3799267_d6,query membership changed,dc1|dc6,dc1|dc2|dc6
+DataCite,10.6084/m9.figshare.c.3799267_d6.v1,query membership changed,dc1|dc6,dc1|dc2|dc6
+DataCite,10.6084/m9.figshare.c.3799267_d7,query membership changed,dc1|dc6,dc1|dc2|dc6
+DataCite,10.6084/m9.figshare.c.3799267_d7.v1,query membership changed,dc1|dc6,dc1|dc2|dc6
+DataCite,10.6084/m9.figshare.c.3799267_d8,query membership changed,dc1|dc6,dc1|dc2|dc6
+DataCite,10.6084/m9.figshare.c.3799267_d8.v1,query membership changed,dc1|dc6,dc1|dc2|dc6
+DataCite,10.6084/m9.figshare.c.3799267_d9,query membership changed,dc1|dc6,dc1|dc2|dc6
+DataCite,10.6084/m9.figshare.c.3799267_d9.v1,query membership changed,dc1|dc6,dc1|dc2|dc6
+DataCite,10.6084/m9.figshare.c.4181237,added,,dc2
+DataCite,10.6084/m9.figshare.c.4181237.v1,added,,dc2
+DataCite,10.6084/m9.figshare.c.7265209,added,,dc2
+DataCite,10.6084/m9.figshare.c.7265209.v1,added,,dc2
+PubMed,10217585,query membership changed,pm8,pm5|pm8
+PubMed,1080858,added,,pm5
+PubMed,10996490,query membership changed,pm1|pm7,pm1|pm6|pm7
+PubMed,11037837,added,,pm6
+PubMed,11234217,added,,pm6
+PubMed,1126569,added,,pm5
+PubMed,1126577,added,,pm5
+PubMed,11270942,added,,pm5
+PubMed,11439173,added,,pm6
+PubMed,1170566,added,,pm5
+PubMed,1179878,added,,pm5
+PubMed,1184119,added,,pm5
+PubMed,1204500,added,,pm5
+PubMed,1270590,query membership changed,pm4,pm4|pm5
+PubMed,12758048,added,,pm6
+PubMed,12980136,added,,pm5
+PubMed,1304830,added,,pm5
+PubMed,13194210,added,,pm6
+PubMed,13513330,query membership changed,pm8,pm5|pm8
+PubMed,13545067,added,,pm5
+PubMed,13601787,added,,pm5
+PubMed,13666175,added,,pm5
+PubMed,13709448,added,,pm5
+PubMed,13714760,added,,pm5
+PubMed,13721374,added,,pm5
+PubMed,13757007,added,,pm5
+PubMed,13816027,added,,pm6
+PubMed,13947383,added,,pm5
+PubMed,13966203,added,,pm6
+PubMed,14110339,added,,pm5
+PubMed,14172458,added,,pm5
+PubMed,14236770,added,,pm5
+PubMed,14334358,query membership changed,pm5|pm8,pm5|pm6|pm8
+PubMed,14364347,added,,pm5
+PubMed,14500706,added,,pm6
+PubMed,15289276,added,,pm6
+PubMed,15558881,added,,pm6
+PubMed,16104515,added,,pm5
+PubMed,16317096,added,,pm6
+PubMed,16365416,added,,pm6
+PubMed,16644196,added,,pm5
+PubMed,16684665,added,,pm6
+PubMed,17177842,added,,pm6
+PubMed,17296958,added,,pm6
+PubMed,1753132,query membership changed,pm4,pm4|pm5
+PubMed,17567241,added,,pm6
+PubMed,18436668,added,,pm6
+PubMed,18612429,added,,pm6
+PubMed,18746448,added,,pm5
+PubMed,18824612,query membership changed,pm8,pm6|pm8
+PubMed,18858464,added,,pm5
+PubMed,1887705,added,,pm6
+PubMed,18981164,added,,pm6
+PubMed,19046505,added,,pm6
+PubMed,19241651,added,,pm6
+PubMed,19444493,added,,pm6
+PubMed,1950094,query membership changed,pm8,pm5|pm8
+PubMed,19618624,added,,pm6
+PubMed,19643079,added,,pm6
+PubMed,19651387,added,,pm6
+PubMed,19868739,added,,pm5
+PubMed,19869659,added,,pm6
+PubMed,19883539,added,,pm6
+PubMed,19970066,added,,pm5
+PubMed,19990314,added,,pm5
+PubMed,20168096,added,,pm6
+PubMed,20272338,added,,pm5
+PubMed,20401350,added,,pm6
+PubMed,2051142,query membership changed,pm8,pm5|pm8
+PubMed,21178015,added,,pm6
+PubMed,21359150,added,,pm6
+PubMed,21595354,added,,pm6
+PubMed,21987710,added,,pm6
+PubMed,22003323,added,,pm6
+PubMed,22078059,added,,pm6
+PubMed,22122910,added,,pm6
+PubMed,22145356,added,,pm6
+PubMed,22262794,added,,pm6
+PubMed,22440528,added,,pm6
+PubMed,22564320,added,,pm6
+PubMed,2259893,added,,pm5
+PubMed,23467809,added,,pm6
+PubMed,23830306,added,,pm6
+PubMed,23915608,added,,pm6
+PubMed,23947636,added,,pm6
+PubMed,23974928,added,,pm6
+PubMed,24365800,added,,pm6
+PubMed,24373293,added,,pm6
+PubMed,24386885,added,,pm6
+PubMed,24475246,added,,pm6
+PubMed,24480930,added,,pm6
+PubMed,24747745,added,,pm6
+PubMed,24793957,added,,pm6
+PubMed,24904589,added,,pm6
+PubMed,25246360,added,,pm6
+PubMed,25519212,added,,pm6
+PubMed,25843213,added,,pm6
+PubMed,26018150,added,,pm6
+PubMed,26631631,added,,pm6
+PubMed,27265447,added,,pm6
+PubMed,27493238,added,,pm6
+PubMed,2760163,added,,pm6
+PubMed,27684447,added,,pm6
+PubMed,27739468,added,,pm6
+PubMed,27774491,added,,pm6
+PubMed,28043738,added,,pm6
+PubMed,28088686,added,,pm6
+PubMed,28238698,query membership changed,pm2,pm2|pm6
+PubMed,28369230,added,,pm6
+PubMed,28371628,added,,pm6
+PubMed,28479213,added,,pm6
+PubMed,29043774,added,,pm6
+PubMed,29287239,added,,pm6
+PubMed,29356338,added,,pm6
+PubMed,2943076,added,,pm5
+PubMed,29446442,added,,pm6
+PubMed,29755987,added,,pm6
+PubMed,30169507,added,,pm6
+PubMed,30405641,added,,pm6
+PubMed,30665525,added,,pm6
+PubMed,30740920,added,,pm6
+PubMed,30789314,added,,pm6
+PubMed,309394,added,,pm5
+PubMed,3098605,query membership changed,pm8,pm5|pm8
+PubMed,31100267,added,,pm6
+PubMed,31253680,added,,pm6
+PubMed,31269444,added,,pm6
+PubMed,31291153,added,,pm6
+PubMed,314358,added,,pm5|pm6
+PubMed,3146777,added,,pm5
+PubMed,3156747,added,,pm5
+PubMed,31707873,added,,pm6
+PubMed,31780203,added,,pm6
+PubMed,31871226,added,,pm6
+PubMed,31964642,added,,pm6
+PubMed,32327037,added,,pm6
+PubMed,32522833,added,,pm6
+PubMed,32702069,added,,pm6
+PubMed,32717253,added,,pm6
+PubMed,32818136,added,,pm6
+PubMed,32825702,added,,pm6
+PubMed,32834515,added,,pm6
+PubMed,32842958,added,,pm6
+PubMed,33009907,added,,pm6
+PubMed,33110761,added,,pm6
+PubMed,3318587,added,,pm6
+PubMed,33331643,added,,pm6
+PubMed,33901670,added,,pm6
+PubMed,342318,added,,pm5
+PubMed,342319,query membership changed,pm8,pm5|pm8
+PubMed,34438681,added,,pm6
+PubMed,34452300,added,,pm6
+PubMed,34592264,added,,pm6
+PubMed,34628051,added,,pm6
+PubMed,34684174,added,,pm6
+PubMed,34694344,added,,pm6
+PubMed,34778494,added,,pm6
+PubMed,34902464,added,,pm6
+PubMed,3492528,added,,pm5
+PubMed,35042261,added,,pm6
+PubMed,35128529,added,,pm6
+PubMed,35937650,added,,pm6
+PubMed,35960,query membership changed,pm8,pm5|pm8
+PubMed,36100136,added,,pm6
+PubMed,36400089,added,,pm6
+PubMed,36566960,added,,pm6
+PubMed,36669485,added,,pm6
+PubMed,367483,added,,pm5
+PubMed,36992684,added,,pm6
+PubMed,37264844,added,,pm6
+PubMed,37289052,added,,pm6
+PubMed,37781590,added,,pm6
+PubMed,37846350,added,,pm6
+PubMed,38051928,added,,pm6
+PubMed,38278458,added,,pm6
+PubMed,38433107,added,,pm6
+PubMed,38553696,added,,pm6
+PubMed,38717904,added,,pm6
+PubMed,38848451,added,,pm6
+PubMed,38979243,added,,pm6
+PubMed,391110,added,,pm6
+PubMed,39185245,added,,pm6
+PubMed,39317662,added,,pm6
+PubMed,39484684,added,,pm6
+PubMed,3973383,query membership changed,pm8,pm5|pm8
+PubMed,39746628,added,,pm6
+PubMed,397670,added,,pm5
+PubMed,39803488,added,,pm6
+PubMed,399362,added,,pm6
+PubMed,40007734,added,,pm6
+PubMed,40161868,added,,pm6
+PubMed,40233333,added,,pm6
+PubMed,40262372,added,,pm6
+PubMed,40306425,added,,pm6
+PubMed,40533320,added,,pm6
+PubMed,40543635,added,,pm6
+PubMed,40713886,added,,pm6
+PubMed,40801548,added,,pm6
+PubMed,40812022,added,,pm6
+PubMed,40895807,added,,pm6
+PubMed,40906116,added,,pm6
+PubMed,41071551,added,,pm6
+PubMed,41125353,added,,pm6
+PubMed,41149641,added,,pm6
+PubMed,41176967,added,,pm6
+PubMed,4122998,query membership changed,pm8,pm5|pm8
+PubMed,4124081,query membership changed,pm8,pm5|pm8
+PubMed,41278433,added,,pm6
+PubMed,41321317,added,,pm6
+PubMed,41380253,added,,pm6
+PubMed,41401315,added,,pm6
+PubMed,41456473,added,,pm6
+PubMed,41460789,added,,pm6
+PubMed,41483846,added,,pm6
+PubMed,41604489,added,,pm6
+PubMed,41606239,added,,pm6
+PubMed,41897890,added,,pm6
+PubMed,42024628,added,,pm6
+PubMed,42042019,added,,pm6
+PubMed,42107305,added,,pm6
+PubMed,42188919,added,,pm6
+PubMed,42283143,added,,pm6
+PubMed,42561813,added,,pm6
+PubMed,42705529,added,,pm6
+PubMed,42856282,added,,pm6
+PubMed,42943479,added,,pm6
+PubMed,43106983,added,,pm6
+PubMed,43130251,removed,pm1,
+PubMed,43178887,added,,pm6
+PubMed,43178924,added,,pm6
+PubMed,4325348,added,,pm5
+PubMed,4391717,added,,pm6
+PubMed,4391718,query membership changed,pm8,pm6|pm8
+PubMed,4392075,query membership changed,pm8,pm6|pm8
+PubMed,4453729,added,,pm5
+PubMed,4506997,query membership changed,pm3|pm4|pm8,pm3|pm4|pm5|pm8
+PubMed,4554123,added,,pm5
+PubMed,4597726,query membership changed,pm3,pm3|pm5
+PubMed,461278,query membership changed,pm3|pm8,pm3|pm5|pm8
+PubMed,4664176,query membership changed,pm1,pm1|pm5
+PubMed,4684066,added,,pm5
+PubMed,4732474,added,,pm5
+PubMed,4743544,added,,pm5
+PubMed,4743681,added,,pm5
+PubMed,4786164,added,,pm5
+PubMed,4788835,added,,pm5
+PubMed,4790204,added,,pm5
+PubMed,4802389,query membership changed,pm8,pm5|pm8
+PubMed,4808070,added,,pm5
+PubMed,4842334,added,,pm5
+PubMed,4897137,added,,pm5
+PubMed,4924975,added,,pm5
+PubMed,4951557,added,,pm6
+PubMed,5000515,query membership changed,pm1,pm1|pm5
+PubMed,5002693,added,,pm5
+PubMed,501338,added,,pm5
+PubMed,5027388,added,,pm5
+PubMed,50855,added,,pm5
+PubMed,52768,added,,pm5
+PubMed,5278156,added,,pm5
+PubMed,5309457,added,,pm5
+PubMed,5309458,added,,pm5
+PubMed,5311061,query membership changed,pm4|pm8,pm4|pm6|pm8
+PubMed,5458217,added,,pm5
+PubMed,5467151,added,,pm5
+PubMed,5473778,added,,pm6
+PubMed,5504431,added,,pm5
+PubMed,5643539,added,,pm5
+PubMed,5647869,added,,pm6
+PubMed,5648476,added,,pm5
+PubMed,5681050,query membership changed,pm8,pm5|pm8
+PubMed,5723531,added,,pm5
+PubMed,5763468,added,,pm5
+PubMed,5787131,added,,pm5
+PubMed,5818213,added,,pm5
+PubMed,5823443,added,,pm5|pm6
+PubMed,5823444,added,,pm5
+PubMed,5868,query membership changed,pm1|pm5,pm1|pm5|pm6
+PubMed,59086,added,,pm5
+PubMed,5921312,added,,pm5
+PubMed,59252,added,,pm5
+PubMed,5956708,added,,pm6
+PubMed,5982901,added,,pm5
+PubMed,604095,added,,pm5
+PubMed,604109,added,,pm5
+PubMed,6069928,added,,pm5
+PubMed,6084061,query membership changed,pm3,pm3|pm5
+PubMed,6094684,query membership changed,pm3,pm3|pm5
+PubMed,6103560,added,,pm5
+PubMed,6159061,added,,pm5
+PubMed,6160798,added,,pm6
+PubMed,6180010,added,,pm5
+PubMed,6265987,added,,pm6
+PubMed,6314162,added,,pm5
+PubMed,6334672,added,,pm5
+PubMed,6357060,added,,pm5
+PubMed,6449941,added,,pm5
+PubMed,6531953,added,,pm5
+PubMed,669819,query membership changed,pm3|pm8,pm3|pm5|pm8
+PubMed,6699431,added,,pm5
+PubMed,6863911,added,,pm5
+PubMed,6991090,query membership changed,pm8,pm5|pm8
+PubMed,7014783,query membership changed,pm3|pm8,pm3|pm5|pm8
+PubMed,7019320,added,,pm5
+PubMed,7096364,added,,pm5
+PubMed,723793,added,,pm5
+PubMed,7471704,added,,pm5
+PubMed,7784929,added,,pm6
+PubMed,7807026,added,,pm6
+PubMed,782966,added,,pm5
+PubMed,782971,added,,pm5
+PubMed,785427,query membership changed,pm3|pm8,pm3|pm5|pm8
+PubMed,785429,query membership changed,pm1|pm6,pm1|pm5|pm6
+PubMed,7996155,added,,pm5
+PubMed,8149262,added,,pm6
+PubMed,8873302,added,,pm6
+PubMed,9323342,added,,pm6
+PubMed,9360367,added,,pm6
+PubMed,9445055,added,,pm6
+PubMed,946973,query membership changed,pm3|pm4|pm8,pm3|pm4|pm5|pm8
+PubMed,9495783,query membership changed,pm8,pm6|pm8
+PubMed,9585868,query membership changed,pm6,pm5|pm6
+PubMed,9643058,added,,pm6
+PubMed,9711783,added,,pm6
+PubMed,9806102,added,,pm5

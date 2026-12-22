@@ -1,5 +1,13 @@
 # Release history
 
+## 2026-12-22.2 · Search and evidence quality amendment
+
+The [work plan assessment](docs/plan-review.md) preceded implementation. This is a public evidence map under protocol 1.0. No eligibility criterion changed, no independent decisions were supplied and no permissions were granted.
+
+- Grouped six queries explicitly with the same terms and IDs. Reconciled 42 searches across seven sources, 4,384 query matches and 3,208 distinct database–identifier pairs. [Membership changes](data/review/history/2026-12-22.1/to-2026-12-22.2.csv) comprise 307 additions, one removal and 77 changed memberships. [Strategy changes](data/review/history/2026-12-22.1/strategy-to-2026-12-22.2.csv) and the [second capture](data/review/history/2026-12-22.2/replication.json) document the amendment. All identifier sets, translations and definitions agreed on replay.
+- Preserved [PMID 43130251](https://pubmed.ncbi.nlm.nih.gov/43130251/) from the first search as a prior-search route. It still resolves. Replaying the unchanged pm1 lost this identifier too. An ID-restricted search matched without the animal-only exclusion and failed with it. PMID 4554123 moved from supplementary-only retrieval to a search hit.
+- Compared first-page totals across registry and archive pages. PRIDE uses its response header and DataCite uses cursor pagination. Missing totals, duplicate identifiers, stalled retrieval and changed denominators fail capture.
+
 ## 2026-12-22.1 · First public evidence map
 
 This edition establishes the public baseline for protocol 1.0. The study map was assembled before formal independent screening. The numbering of stable record IDs is intentionally nonconsecutive.

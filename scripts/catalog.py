@@ -432,8 +432,9 @@ def validate(d):
     _, d['review_status'] = reconcile(d)
 
 
-def validate_run(d):
+def validate_run(d, *, historical=False):
     from refresh import signature, ENTREZ
+    from recheck_searches import check_grouping
 
     run = d['search_run']
     require(run['complete'] is True, 'The saved search run was incomplete')
@@ -450,6 +451,8 @@ def validate_run(d):
     require(set(run['queries']) == set(groups), 'Search manifest differs from query ledger')
     for q in d['queries']:
         key = q['query_id']
+        if not historical:
+            check_grouping(q['query'])
         entry = run['queries'][key]
         if q['database'] in ENTREZ:
             require(entry.get('translation'), f'{key} needs the NCBI translated query')

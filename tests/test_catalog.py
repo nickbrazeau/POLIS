@@ -1,5 +1,4 @@
 """Offline regression tests for the discovery snapshot, interpretation and outputs."""
-from collections import Counter
 from contextlib import redirect_stderr, redirect_stdout
 from copy import deepcopy
 import csv
@@ -173,16 +172,16 @@ class Evidence(unittest.TestCase):
         self.assertEqual(
             METRICS['database_hits'],
             {
-                'PubMed': 2317,
+                'PubMed': 2603,
                 'GEO DataSets': 301,
                 'ClinicalTrials.gov': 109,
-                'DataCite': 135,
+                'DataCite': 155,
                 'BioProject': 19,
                 'ArrayExpress': 19,
                 'PRIDE': 2,
             },
         )
-        self.assertEqual(len(DATA['hits']), 2902)
+        self.assertEqual(len(DATA['hits']), 3208)
         self.assertEqual(METRICS['trial_decisions'], {'Catalogued': 59, 'Screened out': 50})
         self.assertEqual(len(DATA['bibliography']), 230)
         self.assertTrue(all(len(k['short_title'].split()) <= 21 for k in DATA['bibliography']))
@@ -200,9 +199,9 @@ class Evidence(unittest.TestCase):
     def test_every_repository_hit_has_one_decision(self):
         self.assertEqual(
             METRICS['repository_decisions'],
-            {'Alias': 44, 'Catalogued': 36, 'Screened out': 395, 'Unresolved': 1},
+            {'Alias': 46, 'Catalogued': 36, 'Screened out': 407, 'Unresolved': 7},
         )
-        self.assertEqual(len(DATA['repository_screen']), 476)
+        self.assertEqual(len(DATA['repository_screen']), 496)
         self.assertEqual(indexed(DATA['queries'], 'query_id')['dc1']['hits'], 68)
         for r in DATA['repository_screen']:
             if r['decision'] in ('Alias', 'Catalogued'):
@@ -264,12 +263,14 @@ class Replay(unittest.TestCase):
             replay,
             'request',
             side_effect=[
-                {'meta': {'total': 2}, 'data': [{'id': 'a'}]},
+                {'meta': {'total': 2}, 'data': [{'id': 'a'}],
+                 'links': {'next': replay.DATACITE + '?page%5Bcursor%5D=two'}},
                 {'meta': {'total': 2}, 'data': [{'id': 'b'}]},
             ],
         ) as mock:
             self.assertEqual(replay.archive('DataCite', 'query'), {'a', 'b'})
-            self.assertEqual(mock.call_args.args[1]['page[number]'], 2)
+            self.assertEqual(mock.call_args_list[0].args[1]['page[cursor]'], '1')
+            self.assertEqual(mock.call_args.args[1]['page[cursor]'], 'two')
         with patch.object(
             replay,
             'request',
@@ -279,7 +280,11 @@ class Replay(unittest.TestCase):
             ],
         ):
             self.assertEqual(replay.ncbi('gds', 'query'), {'GSE42'})
-        with patch.object(replay, 'request', return_value={'studies': [], 'nextPageToken': 'repeat'}):
+        def registry_page(identifier):
+            return {'studies': [{'protocolSection': {'identificationModule': {'nctId': identifier}}}],
+                    'nextPageToken': 'repeat', 'totalCount': 3}
+
+        with patch.object(replay, 'request', side_effect=[registry_page('A'), registry_page('B')]):
             with self.assertRaisesRegex(ValueError, 'Repeated page token'):
                 replay.clinic('{}')
 

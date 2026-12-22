@@ -43,9 +43,17 @@ Use a fresh destination each time. The command never edits the reviewed tables. 
 
 The capture writes `queries.csv`, `hits.csv` and `run.json` after successful searches. The hit diff lists additions, removals and changes in query membership. The strategy diff checks new, edited or retired queries and changes in NCBI translations. Inspect the run for date, endpoint and syntax differences. Verify the `complete` flag and all expected files before review. A run can stop without a manifest if interrupted. The read-only command `python3 scripts/recheck_searches.py pm1 geo1` compares selected identifier sets without capture. Omit IDs for the full comparison.
 
+### December grouping amendment
+
+`python3 scripts/audit_search.py` reconstructs the grouped strategy from the archived first edition, verifies its change ledger and compares the two complete captures. Before the next search promotion, preserve the current `run.json` under `data/review/history/2026-12-22.2/` alongside its replication. Continue to retain complete inputs and differences for later editions.
+
+The [six edits](../data/review/history/2026-12-22.1/strategy-to-2026-12-22.2.csv) only add parentheses. In pm5 the last qualification applies to the human-volunteer phrase. In pm6 the topic filter applies to the author branch. In ct12 each name has its own qualifier. In dc2 each generic title phrase has its own influenza condition. In dc7 and dc11 the title condition applies only to the last generic description phrase. This is the broader of the two plausible readings. Compare any later change by membership, including lost records.
+
+The [development items](../data/review/history/2026-12-22.2/development-items.csv) contain the 103 distinct PMIDs and publication years from the December AI audit's 108-row known-item list. Four IDs recur across the source lists. Verify retrieval from the archived queries and hits, independently of the old list's status labels. The list was available during query design and includes off-scope material. It is unsuitable for formal validation. All three incremental matches were published before 1990.
+
 ### Retrieval limits
 
-The [search code](../scripts/recheck_searches.py) uses public metadata interfaces. ESearch requests up to 5,000 IDs per query. An incomplete count, duplicate page, missing accession, unexpected NCBI warning or ambiguous full PRIDE page stops acceptance. For a larger future search, document and test nonoverlapping date or field partitions and reconcile their union before adoption. Inspect service and indexing changes, and respect request limits. A zero-hit query remains visible. A service error is never a valid zero.
+The [search code](../scripts/recheck_searches.py) uses public metadata interfaces. ESearch requests up to 5,000 IDs per query. A failed count reconciliation, duplicate identifier, missing accession, unexpected NCBI warning or ambiguous Boolean group stops acceptance. ClinicalTrials.gov supplies the total on its first page. PRIDE can send short pages and supplies a `total_records` header for list responses. Compare every reported denominator with the initial one. [DataCite cursor paging](https://support.datacite.org/docs/pagination) uses creation order. Honor the next cursor only on the original endpoint with the original query. For a larger future search, document and test nonoverlapping date or field partitions and reconcile their union before adoption. Inspect service and indexing changes, and respect request limits. A zero-hit query remains visible. A service error is never a valid zero.
 
 ## 3. Check source metadata independently
 

@@ -167,7 +167,8 @@ def verify(page, width, deep=False):
         assert 'dc1' in result[0]['query_ids'].split('|')
     page.locator('#reset').click()
     page.locator('#filter1').select_option('Unresolved')
-    assert rows() == 1 and 'GSE64346' in page.locator('#results').text_content()
+    assert rows() == METRICS['repository_decisions']['Unresolved']
+    assert 'GSE64346' in page.locator('#results').text_content()
     page.locator('#reset').click()
     search('GSE306525')
     assert rows() == 1

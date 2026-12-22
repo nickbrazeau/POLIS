@@ -86,7 +86,10 @@ def candidates(d):
         add(db, key, r['url'], 'Release ledger')
     sources = indexed(d['sources'], 'source_id')
     for r in d['additional']:
-        add(r['database'], r['identifier'], sources[r['source_id']]['url'], r['route'])
+        db, key = r['database'], r['identifier']
+        origin = sources[r['source_id']]['url']
+        url = LINKS[db].format(quote(key, safe='/.-_')) if db in LINKS else origin
+        add(db, key, url, r['route'])
     return dict(sorted(records.items()))
 
 
