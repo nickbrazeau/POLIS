@@ -314,9 +314,30 @@ class Output(unittest.TestCase):
         cls.files = build.products(DATA)
 
     def test_checked_in_products_are_current(self):
-        self.assertEqual(len(self.files), 10)
+        self.assertEqual(len(self.files), 11)
         self.assertFalse(build.write(self.files, check=True))
         self.assertEqual(build.products(catalog()), self.files)
+
+    def test_status_follows_actual_search_and_decisions(self):
+        modified = deepcopy(DATA)
+        modified['search_run']['finished_utc'] = '2026-11-05T04:00:00Z'
+        modified['review_status'].update(included=3, pending=21)
+        from render import review_steps
+
+        headline, steps = review_steps(modified)
+        self.assertIn('2026-11-05 UTC', headline)
+        self.assertIn('3 formal record inclusions · 21 pending', headline)
+        self.assertEqual(len(steps), 6)
+        readme = build.front_page(modified, self.files['README.md'])
+        page = render_html(modified, self.files['catalog/figure-1.svg'])
+        for value in (readme, page):
+            self.assertIn(headline, value)
+            for label, status in steps:
+                self.assertIn(label, value)
+                self.assertIn(status, value)
+        for invalid in ('missing', '<!-- end review status --><!-- review status -->', readme * 2):
+            with self.assertRaises(ValueError):
+                build.front_page(modified, invalid)
 
     def test_review_progress_matches_source_units(self):
         overview = self.files['catalog/README.md']

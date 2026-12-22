@@ -325,7 +325,7 @@ function showMethods(){
     <p>${stats.queries} structured searches were supplemented by citation tracing, direct checks of study and repository pages, the published Duke study descriptions and the pinned HR-VILAGE metadata. Database counts below are unique identifiers within each database. Search hits include false positives.</p>
     ${pairs(Object.fromEntries(Object.entries(stats.database_hits).map(([k,v])=>[k,fmt(v)])))}
     <p>The ${db.trials.length} registry hits and ${decisions.length} repository hits have preliminary decisions. PubMed citations in the catalog are selected references. Older or unindexed studies can be missing.</p>
-    <p>${external(reviewURL('docs/protocol.md'),'Review protocol')} · ${external(reviewURL('catalog/screening.csv'),'Screening queue')} · ${external(reviewURL('docs/update.md'),'Reproduction guide')}</p>
+    <p>${external(reviewURL('docs/protocol.md'),'Review protocol')} · ${external(reviewURL('docs/ai-and-governance.md'),'AI and responsibilities')} · ${external(reviewURL('catalog/screening.csv'),'Screening queue')} · ${external(reviewURL('docs/update.md'),'Reproduction guide')}</p>
     <p>${fmt(db.review_status.records)} records in the screening queue. ${fmt(db.review_status.included)} independently resolved inclusions. Records and cohorts are counted separately.</p>
     <h3>Repository decisions</h3>${pairs(stats.repository_decisions)}
     <p><button class="linkbutton" data-tab="archive">Inspect the decisions</button> · <button class="linkbutton" id="saveQueries">Save the search terms as CSV ↓</button></p>

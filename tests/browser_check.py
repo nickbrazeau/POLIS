@@ -52,6 +52,14 @@ def verify(page, width, deep=False):
 
     page.goto(CATALOG)
     layout()
+    status = page.locator('#review-status')
+    assert DATA['search_run']['finished_utc'][:10] in status.inner_text()
+    assert f"{DATA['review_status']['included']:,} formal record inclusions" in status.inner_text()
+    status.locator('summary').click()
+    assert status.locator('dt:visible').count() == 6
+    assert 'AI use and accountability' in status.inner_text()
+    layout()
+    status.locator('summary').click()
     assert rows() == len(DATA['studies'])
     if width > 900:
         page.locator('[data-sort="6"]').click()

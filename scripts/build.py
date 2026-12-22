@@ -8,6 +8,7 @@ import sys
 from catalog import ROOT, BASE, REVIEW, catalog
 from figure import render_figure
 from render import (
+    front_page,
     detailed_records,
     render_html,
     main_catalog,
@@ -34,6 +35,7 @@ def products(d):
     svg = render_figure(d)
     queue, _ = reconcile(d)
     out = {
+        'README.md': front_page(d, (ROOT / 'README.md').read_text(encoding='utf-8')),
         'catalog/figure-1.svg': svg,
         'catalog/polis.json': json.dumps(d, ensure_ascii=False, indent=2) + '\n',
         'catalog/study-index.csv': study_index(d),

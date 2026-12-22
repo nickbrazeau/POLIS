@@ -165,6 +165,11 @@ dd {overflow-wrap:anywhere}
 details {border-bottom:1px solid var(--line); padding:12px 0}
 summary {color:var(--teal); line-height:1.6; font-weight:620; margin:3px 0}
 summary::marker {color:#587f74}
+#review-status {margin:0 0 12px; border:1px solid #c6ddd5; border-radius:10px; background:#f0f7f3; padding:0 16px; font-size:14px}
+#review-status summary {padding:10px 0; font-variant-numeric:tabular-nums}
+#review-status dl {display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr)); gap:14px 28px; padding:0 0 16px}
+#review-status dt {font-weight:650}
+#review-status dd {color:#405663}
 .number {font-family:var(--mono); font-size:13px; color:var(--rust); margin-right:9px}
 #figure .overflow {overflow-x:auto; border:1px solid var(--line); border-radius:12px; margin-bottom:15px}
 #figure svg {display:block; width:100%; min-width:1100px; height:auto}
@@ -299,6 +304,7 @@ footer span:first-child {font-family:var(--mono)}
   </div>
   <div class="stats" id="stats"></div>
 </section>
+<details id="review-status"><summary>Last search 2026-12-22 UTC · 95 preliminary catalog records · 0 formal record inclusions · 3,265 pending</summary><dl><div><dt>Protocol registration</dt><dd>Prospective registration pending. Initial curation preceded the protocol.</dd></div><div><dt>Search validation</dt><dd>Known items checked. Independent validation and specialist review pending.</dd></div><div><dt>Independent screening</dt><dd>0 decisions recorded for 3,265 queued records.</dd></div><div><dt>Full-text extraction</dt><dd>Selected claims located. Independent checking pending.</dd></div><div><dt>Study and release appraisal</dt><dd>Linkage, bias and permission assessments pending.</dd></div><div><dt>AI use and accountability</dt><dd>ChatGPT/Codex and Claude assisted. Human roles and sign-off pending.</dd></div></dl></details>
 <nav id="tabs" aria-label="Catalog sections"></nav>
 <main id="main" tabindex="-1">
   <section id="explanation"></section>
@@ -1179,7 +1185,7 @@ function showMethods(){
     <p>${stats.queries} structured searches were supplemented by citation tracing, direct checks of study and repository pages, the published Duke study descriptions and the pinned HR-VILAGE metadata. Database counts below are unique identifiers within each database. Search hits include false positives.</p>
     ${pairs(Object.fromEntries(Object.entries(stats.database_hits).map(([k,v])=>[k,fmt(v)])))}
     <p>The ${db.trials.length} registry hits and ${decisions.length} repository hits have preliminary decisions. PubMed citations in the catalog are selected references. Older or unindexed studies can be missing.</p>
-    <p>${external(reviewURL('docs/protocol.md'),'Review protocol')} · ${external(reviewURL('catalog/screening.csv'),'Screening queue')} · ${external(reviewURL('docs/update.md'),'Reproduction guide')}</p>
+    <p>${external(reviewURL('docs/protocol.md'),'Review protocol')} · ${external(reviewURL('docs/ai-and-governance.md'),'AI and responsibilities')} · ${external(reviewURL('catalog/screening.csv'),'Screening queue')} · ${external(reviewURL('docs/update.md'),'Reproduction guide')}</p>
     <p>${fmt(db.review_status.records)} records in the screening queue. ${fmt(db.review_status.included)} independently resolved inclusions. Records and cohorts are counted separately.</p>
     <h3>Repository decisions</h3>${pairs(stats.repository_decisions)}
     <p><button class="linkbutton" data-tab="archive">Inspect the decisions</button> · <button class="linkbutton" id="saveQueries">Save the search terms as CSV ↓</button></p>

@@ -98,6 +98,45 @@ def matrix_text(d):
     return ''.join(rows)
 
 
+def review_steps(d):
+    """Keep the public status and units consistent on the two entry points."""
+    flow = d['review_status']
+    headline = (
+        f"Last search {d['search_run']['finished_utc'][:10]} UTC · "
+        f"{fmt(d['metrics']['catalog_records'])} preliminary catalog records · "
+        f"{fmt(flow['included'])} formal record inclusions · {fmt(flow['pending'])} pending"
+    )
+    return headline, [
+        ('Protocol registration', 'Prospective registration pending. Initial curation preceded the protocol.'),
+        ('Search validation', 'Known items checked. Independent validation and specialist review pending.'),
+        ('Independent screening', f"{fmt(len(d['decisions']))} decisions recorded for {fmt(flow['records'])} queued records."),
+        ('Full-text extraction', 'Selected claims located. Independent checking pending.'),
+        ('Study and release appraisal', 'Linkage, bias and permission assessments pending.'),
+        ('AI use and accountability', 'ChatGPT/Codex and Claude assisted. Human roles and sign-off pending.'),
+    ]
+
+
+def front_page(d, original):
+    first, last = '<!-- review status -->', '<!-- end review status -->'
+    if original.count(first) != 1 or original.count(last) != 1 or original.index(first) >= original.index(last):
+        raise ValueError('Expected one ordered pair of review status markers')
+    headline, rows = review_steps(d)
+    return (
+        original.split(first)[0] + first + '\n**' + headline + '**\n\n'
+        + table(['Review step', 'Current evidence'], rows)
+        + '\n' + last + original.split(last)[1]
+    )
+
+
+def review_panel(d):
+    headline, rows = review_steps(d)
+    return (
+        '<details id="review-status"><summary>' + escape(headline) + '</summary><dl>'
+        + ''.join(f'<div><dt>{escape(key)}</dt><dd>{escape(value)}</dd></div>' for key, value in rows)
+        + '</dl></details>'
+    )
+
+
 def render_html(d, figure):
     html = (TEMPLATE / 'index.html').read_text(encoding='utf-8')
     raw = json.dumps(d, ensure_ascii=False, separators=(',', ':'))
@@ -111,6 +150,7 @@ def render_html(d, figure):
         ('VERSION', d['snapshot']['version']),
         ('FIGURE', figure),
         ('MATRIX', matrix_text(d)),
+        ('PROGRESS', review_panel(d)),
         ('DATA', raw),
     ]:
         if html.count('@@' + key + '@@') != 1:
