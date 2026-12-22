@@ -303,15 +303,26 @@ class TextAndIsolation(unittest.TestCase):
                 verify_manifest.verify(root)
 
     def test_fixture_guard_and_reproducible_seed(self):
-        first = fault_audit.cases(D, 'local-fixture-a')
-        self.assertEqual(first, fault_audit.cases(D, 'local-fixture-a'))
+        # A fault can remove a sampling unit. Test the sampler on an unchanged synthetic frame.
+        frame = {
+            'studies': [
+                dict(polis_id=f'PX{i}', year=2000 + i, subtype=['H3N2'], modalities=['M', 'N'])
+                for i in range(24)
+            ],
+            'counts': [dict(claim_id=f'CX{i}', people=i + 2) for i in range(24)],
+            'sources': [dict(source_id=f'PMID{100 + i}') for i in range(24)],
+            'overlaps': [dict(overlap_id=f'OX{i}') for i in range(24)],
+            'releases': [dict(accession=f'RX{i}', access='Managed', records=i + 1) for i in range(24)],
+        }
+        first = fault_audit.cases(frame, 'local-fixture-a')
+        self.assertEqual(first, fault_audit.cases(frame, 'local-fixture-a'))
         key = lambda case: (case.file, case.category, case.selector)
-        previous = {key(c) for c in sampled_cases(D, DEVELOPMENT_SEED)}
+        previous = {key(c) for c in sampled_cases(frame, DEVELOPMENT_SEED)}
         fixed = {key(c) for c in first if c.group == 'fixed'}
         sampled = {key(c) for c in first if c.group == 'fresh'}
         self.assertEqual(len(sampled), 64)
         self.assertFalse(sampled & (previous | fixed))
-        self.assertNotEqual(first, fault_audit.cases(D, 'local-fixture-b'))
+        self.assertNotEqual(first, fault_audit.cases(frame, 'local-fixture-b'))
         with tempfile.TemporaryDirectory() as tmp:
             for root in (ROOT, Path(tmp)):
                 with self.assertRaisesRegex(ValueError, 'disposable'):
