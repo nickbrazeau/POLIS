@@ -5,7 +5,7 @@
 
 This edition maps **95 records** to public evidence. **46 documented records** describe human influenza A challenge cohorts or study families. Records can overlap. Final eligibility and a unique participant count remain open.
 
-[Full evidence by ID](evidence.md) · [Study CSV](study-index.csv) · [Resource CSV](../data/releases.csv) · [Interactive catalog for download](index.html) · [JSON](polis.json)
+[Full evidence by ID](evidence.md) · [Study CSV](study-index.csv) · [Resource CSV](../data/releases.csv) · [Relationship table](relationships.csv) · [Scope worklist](scope-triage.csv) · [Interactive catalog for download](index.html) · [JSON](polis.json)
 
 ## What can be collated first
 
@@ -19,7 +19,7 @@ Among 53 public resource records, 19 are classified as primary datasets. **15 ha
 
 ## Review progress
 
-The 42 saved searches returned 4,384 query matches and 3,208 distinct database–identifier pairs. The [independent screening queue](screening.csv) also accounts for 81 additional identifiers. Multiple identifiers can represent one study.
+The 42 saved searches returned 4,384 query matches and 3,208 distinct database–identifier pairs. The [independent screening queue](screening.csv) also accounts for 80 additional identifiers. Multiple identifiers can represent one study.
 
 | Source | Distinct identifiers within source |
 | --- | --- |
@@ -31,7 +31,7 @@ The 42 saved searches returned 4,384 query matches and 3,208 distinct database�
 | PRIDE | 2 |
 | PubMed | 2,603 |
 
-Independent review has resolved 0 inclusions and 0 exclusions at the record level. 3,289 records still require a decision. Curated leads and preliminary archive or registry decisions remain separate from formal screening.
+Independent review has resolved 0 inclusions and 0 exclusions at the record level. 3,288 records still require a decision. Curated leads and preliminary archive or registry decisions remain separate from formal screening.
 
 [Screening progress](review-progress.md) · [Exact queries](../data/review/queries.csv) · [Identifier ledger](../data/review/hits.csv) · [Search log](../data/review/run.json) · [Trial triage](../data/review/trials.csv) · [Repository triage](../data/review/repository_screen.csv)
 
@@ -279,7 +279,7 @@ Each resource appears once here. A single study can have several releases. Count
 | [PRJNA1273890](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1273890) | P013 | Dataset | Open | Single-cell RNA | 44 ENA experiments |
 | [PRJNA1276501](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1276501) | P013 | Dataset | Open | Chromatin | 39 ENA experiments |
 | [PRJNA1300956](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1300956) | P013 | Dataset | Open | Chromatin | 24 ENA experiments |
-| [E-MTAB-13038](https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-13038) | P012 | Dataset | Open | Bulk RNA-seq | 119 assays |
+| [E-MTAB-13038](https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-13038) | P012 | Dataset | Open | Bulk RNA-seq | 119 repository samples |
 | [EGAD50000000956](https://ega-archive.org/datasets/EGAD50000000956) | P012 | Dataset | Managed | Bulk RNA-seq | 178 EGA samples |
 | [FR-FCM-Z2NZ](https://flowrepository.org/id/FR-FCM-Z2NZ) | P018 | Dataset | Open | Mass cytometry | 381 profiles in paper |
 | [10.5281/zenodo.17654451](https://doi.org/10.5281/zenodo.17654451) | P025 | Dataset | Open | Mass cytometry | 18 files |
@@ -323,8 +323,8 @@ Each resource appears once here. A single study can have several releases. Count
 | [PRJNA1276569](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1276569) | P013 | Mirror | Open | Bulk RNA-seq | 755 ENA experiments |
 | [PRJNA1281646](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1281646) | P013 | Index | Open | Bulk RNA-seq, Single-cell RNA, Chromatin | 838 ENA experiments |
 | [PRJNA934666](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA934666) | P013 | Index | Managed | Methylation | — |
-| [E-MTAB-13041](https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-13041) | P008, P012 | Hold | Open | Bulk RNA-seq | 146 assays |
-| [E-MTAB-15137](https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-15137) | P012 | Ancillary | Open | Bulk RNA-seq | 229 assays |
+| [E-MTAB-13041](https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-13041) | P008, P012 | Hold | Open | Bulk RNA-seq | 146 repository samples |
+| [E-MTAB-15137](https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-15137) | P012 | Ancillary | Open | Bulk RNA-seq | 229 repository samples |
 | [EGAD50000002407](https://ega-archive.org/datasets/EGAD50000002407) | P012 | Ancillary | Managed | Bulk RNA-seq | 746 EGA samples |
 | [PRJNA473457](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA473457) | P023 | Hold | Check terms | Microbiome | — |
 | [EGAD00001012227](https://ega-archive.org/datasets/EGAD00001012227) | P081 | Ancillary | Managed | Single-cell RNA | — |

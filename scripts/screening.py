@@ -6,6 +6,8 @@ from collections import Counter, defaultdict
 import csv
 from datetime import date
 import io
+import json
+from hashlib import sha256
 from pathlib import Path
 import re
 from urllib.parse import quote
@@ -35,6 +37,7 @@ FIELDS = (
     'locator',
     'decided_on',
 )
+CONTEXT = ('edition', 'retrieved_utc', 'title', 'summary', 'text_status')
 QUEUE = (
     'database',
     'identifier',
@@ -103,18 +106,24 @@ def candidates(d):
     return dict(sorted(records.items()))
 
 
-def read_decisions(path, *, worksheet=False):
+def read_decisions(path, *, worksheet=False, edition=None):
     with path.open(encoding='utf-8-sig', newline='') as f:
         reader = csv.DictReader(f)
-        require(
-            tuple(reader.fieldnames or ()) == FIELDS, f'{path.name} needs the standard decision header'
-        )
+        header = tuple(reader.fieldnames or ())
+        augmented = worksheet and header == FIELDS + CONTEXT
+        require(header == FIELDS or augmented, f'{path.name} needs the standard decision header')
         rows = []
         for number, row in enumerate(reader, 2):
             require(
                 None not in row and None not in row.values(),
                 f'{path.name} row {number} has wrong field count',
             )
+            if augmented:
+                require(
+                    edition and row['edition'] == edition, 'Worksheet edition does not match the ledger'
+                )
+                # Drop copyrighted or reviewer-local context before validation and staging.
+                row = {k: row[k] for k in FIELDS}
             if worksheet and not any(
                 row[k]
                 for k in (
@@ -144,6 +153,14 @@ def outcome(row):
 
 
 def validate_vote(row, records, as_of):
+    require(
+        set(row) == set(FIELDS)
+        and all(
+            isinstance(v, str) and v == v.strip() and not any(ch in v for ch in '\r\n\x00')
+            for v in row.values()
+        ),
+        'Malformed decision',
+    )
     key = record_key(row)
     stage = row['stage']
     require(key in records, f'Unknown identifier {key}. Preserve previous records before updating.')
@@ -201,6 +218,7 @@ def reconcile(d, decisions=None, *, as_of=None):
         validate_vote(row, records, as_of)
         grouped[record_key(row), row['stage']].append(row)
     totals, exclusions, duplicates = Counter(), Counter(), {}
+    full_attempts = 0
     for key, row in records.items():
         screen = grouped[key, 'screen']
         full = grouped[key, 'full']
@@ -209,6 +227,7 @@ def reconcile(d, decisions=None, *, as_of=None):
         if status[0] == 'advance':
             stage = 'full'
             if full:
+                full_attempts += 1
                 require(
                     min(r['decided_on'] for r in full) >= max(r['decided_on'] for r in screen),
                     f'Full review predates screening for {key}',
@@ -242,6 +261,44 @@ def reconcile(d, decisions=None, *, as_of=None):
         by_status=dict(sorted(totals.items())),
         exclusion_reasons=dict(sorted(exclusions.items())),
     )
+    advanced = sum(v for status, v in totals.items() if status.startswith('full_'))
+    screen_excluded = totals['screen_exclude']
+    full_excluded = totals['full_exclude']
+    unavailable = totals['full_unavailable']
+    unclear = totals['full_unclear']
+    # A full-evidence vote (including unavailable) is the first recorded retrieval attempt.
+    flow['stages'] = dict(
+        identified=n,
+        screening_pending=n - advanced - screen_excluded,
+        screening_resolved=advanced + screen_excluded,
+        screening_excluded=screen_excluded,
+        advanced=advanced,
+        awaiting_first_attempt=advanced - full_attempts,
+        full_attempt_recorded=full_attempts,
+        full_review_pending=full_attempts - unavailable - unclear - full_excluded - included,
+        unavailable=unavailable,
+        unclear=unclear,
+        full_excluded=full_excluded,
+        included=included,
+        duplicates_among_exclusions=len(duplicates),
+    )
+    stages = flow['stages']
+    require(
+        min(stages.values()) >= 0
+        and excluded == screen_excluded + full_excluded
+        and flow['pending']
+        == sum(
+            stages[key]
+            for key in (
+                'screening_pending',
+                'awaiting_first_attempt',
+                'full_review_pending',
+                'unavailable',
+                'unclear',
+            )
+        ),
+        'Review flow does not reconcile',
+    )
     return list(records.values()), flow
 
 
@@ -264,6 +321,13 @@ def worksheet(d, reviewer, stage='screen', role='reviewer'):
             )
 
 
+def attach_material(rows, cache):
+    for row in rows:
+        key = record_key(row)
+        require(key in cache, 'Missing local reviewer material')
+        yield {**row, **{k: cache[key][k] for k in CONTEXT}}
+
+
 def as_csv(fields, rows):
     buf = io.StringIO(newline='')
     writer = csv.DictWriter(buf, fieldnames=fields, lineterminator='\n')
@@ -273,31 +337,127 @@ def as_csv(fields, rows):
     return buf.getvalue()
 
 
+def reopen(d, key, stage, reviewer, reason, as_of):
+    """Retire affected votes in a proposed change. Leave the source ledger intact."""
+    votes = d['decisions']
+    reconcile(d, votes, as_of=as_of)
+    require(
+        stage in OPTIONS and any(record_key(r) == key and r['stage'] == stage for r in votes),
+        'No votes for this record and stage',
+    )
+    require(re.fullmatch('[A-Z][A-Z0-9_-]{1,19}', reviewer), 'Invalid responsible reviewer code')
+    require(
+        reason.strip() == reason
+        and reason
+        and reason[0] not in '=+-@'
+        and not any(ch in reason for ch in '\r\n\x00'),
+        'Give the reason for reopening',
+    )
+    # Any vote anchored to the target now needs reconsideration, including
+    # minority votes on records that never reached agreement about duplication.
+    affected = {key: stage}
+    changed = True
+    while changed:
+        changed = False
+        for r in votes:
+            if (
+                r['reason'] != 'duplicate'
+                or (r['duplicate_database'], r['duplicate_identifier']) not in affected
+            ):
+                continue
+            other = record_key(r)
+            prior = affected.get(other)
+            if prior is None or (prior == 'full' and r['stage'] == 'screen'):
+                affected[other] = r['stage']
+                changed = True
+    retired, retained = [], []
+    for vote in votes:
+        first = affected.get(record_key(vote))
+        remove = first == 'screen' or (first == 'full' and vote['stage'] == 'full')
+        (retired if remove else retained).append(vote)
+    _, flow = reconcile(d, retained, as_of=as_of)
+    event = dict(
+        edition=d['snapshot']['version'],
+        database=key[0],
+        identifier=key[1],
+        stage=stage,
+        responsible_code=reviewer,
+        reason=reason,
+        reopened_on=as_of.isoformat(),
+        previous_ledger_sha256=sha256(as_csv(FIELDS, votes).encode()).hexdigest(),
+        affected=[dict(database=k[0], identifier=k[1], stage=s) for k, s in sorted(affected.items())],
+        retired_votes=len(retired),
+        review_status=flow,
+    )
+    return retained, retired, event
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest='command', required=True)
     export = commands.add_parser('export', help='Write an independent worksheet')
     export.add_argument('output', type=Path)
     export.add_argument('--reviewer', required=True)
+    export.add_argument('--material', type=Path, help='Local cache prepared by materials.py')
     export.add_argument('--stage', choices=OPTIONS, default='screen')
     export.add_argument('--role', choices=ROLES, default='reviewer')
     merge = commands.add_parser('merge', help='Validate new worksheets against the current decisions')
     merge.add_argument('output', type=Path)
     merge.add_argument('inputs', nargs='+', type=Path)
+    reopen_cmd = commands.add_parser(
+        'reopen', help='Stage retained votes, retired votes and an audit event'
+    )
+    reopen_cmd.add_argument('output', type=Path, help='New local directory')
+    reopen_cmd.add_argument('database')
+    reopen_cmd.add_argument('identifier')
+    reopen_cmd.add_argument('--stage', choices=OPTIONS, required=True)
+    reopen_cmd.add_argument('--reviewer', required=True)
+    reopen_cmd.add_argument('--reason', required=True)
     args = parser.parse_args()
     try:
         d = catalog()
+        if args.command == 'reopen':
+            from materials import private
+
+            retained, retired, event = reopen(
+                d,
+                (args.database, args.identifier),
+                args.stage,
+                args.reviewer,
+                args.reason,
+                date.today(),
+            )
+            folder = private(args.output)
+            folder.mkdir(parents=True, exist_ok=False)
+            (folder / 'decisions.csv').write_text(as_csv(FIELDS, retained), encoding='utf-8')
+            (folder / 'retired.csv').write_text(as_csv(FIELDS, retired), encoding='utf-8')
+            (folder / 'reopen.json').write_text(
+                json.dumps(event, indent=2, ensure_ascii=False) + '\n', encoding='utf-8'
+            )
+            print(f'Staged {len(retired)} retired votes. Published decisions unchanged.')
+            return
+        fields = FIELDS
         if args.command == 'export':
             rows = list(worksheet(d, args.reviewer, args.stage, args.role))
+            if args.material:
+                from materials import private, read_cache
+
+                args.output = private(args.output)
+                rows = list(attach_material(rows, read_cache(args.material, d)))
+                fields += CONTEXT
         else:
-            votes = [v for path in args.inputs for v in read_decisions(path, worksheet=True)]
+            votes = [
+                v
+                for path in args.inputs
+                for v in read_decisions(path, worksheet=True, edition=d['snapshot']['version'])
+            ]
             require(votes, 'No completed decisions were supplied')
             rows = d['decisions'] + votes
             _, flow = reconcile(d, rows, as_of=date.today())
             print(flow)
         args.output.parent.mkdir(exist_ok=True, parents=True)
         with args.output.open('x', encoding='utf-8', newline='') as f:
-            f.write(as_csv(FIELDS, rows))
+            f.write(as_csv(fields, rows))
         print(f'Wrote {len(rows)} rows to {args.output}. Reviewed tables unchanged.')
     except (ValueError, OSError) as err:
         parser.error(str(err))

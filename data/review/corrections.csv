@@ -41,3 +41,6 @@ P019,scope,NCT02918006,ClinicalTrials.gov description,Qualify,The registration d
 P020,scope,NCT02071329,ClinicalTrials.gov arms and interventions,Qualify,The registration describes the intended exposure. Check the actual arm and report before a determination.,2026-12-22
 P035,scope,NCT02525055,ClinicalTrials.gov identification,Qualify,The registration describes the intended exposure. Check the actual arm and report before a determination.,2026-12-22
 P052,scope,NCT04372719,ClinicalTrials.gov identification and arms,Qualify,The registration describes the intended exposure. Check the actual arm and report before a determination.,2026-12-22
+E-MTAB-13038,unit,GEO-IM,"BioStudies study metadata, Sample count",Revise,"The public total counts samples. Assay, run and participant counts need separate evidence.",2026-12-22
+E-MTAB-13041,unit,AE-13041,"BioStudies study metadata, Sample count",Revise,"The public total counts samples. Assay, run and participant counts need separate evidence.",2026-12-22
+E-MTAB-15137,unit,AE-15137,"BioStudies study metadata, Sample count",Revise,"The public total counts samples. Assay, run and participant counts need separate evidence.",2026-12-22

@@ -6028,6 +6028,24 @@
       "type": "Registry",
       "label": "NCT02950688",
       "url": "https://clinicaltrials.gov/study/NCT02950688"
+    },
+    {
+      "source_id": "AE-13041",
+      "type": "Repository",
+      "label": "BioStudies • E-MTAB-13041 study description",
+      "url": "https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-13041"
+    },
+    {
+      "source_id": "AE-15137",
+      "type": "Repository",
+      "label": "BioStudies • E-MTAB-15137 study description",
+      "url": "https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-15137"
+    },
+    {
+      "source_id": "AE-12993",
+      "type": "Repository",
+      "label": "BioStudies • E-MTAB-12993 study description",
+      "url": "https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-12993"
     }
   ],
   "releases": [
@@ -6528,7 +6546,7 @@
         "Nasal"
       ],
       "records": 119,
-      "unit": "assays",
+      "unit": "repository samples",
       "selection_note": "Processed nasal data from two registrations. The ENA project PRJEB62868 lists 119 distinct runs with file links. Verify assay-to-run correspondence, terms and arm assignment.",
       "source_ids": [
         "PMID42387215",
@@ -6576,12 +6594,13 @@
         "Blood"
       ],
       "records": 146,
-      "unit": "assays",
+      "unit": "repository samples",
       "selection_note": "Public processed series in a 20-volunteer H3N2 report. Verify membership against SIGMA Plus, the combined publication and the managed blood release.",
       "source_ids": [
         "PMID39616162",
         "PMID42387215",
-        "ANALYSIS"
+        "ANALYSIS",
+        "AE-13041"
       ],
       "url": "https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-13041"
     },
@@ -6646,10 +6665,11 @@
         "Blood"
       ],
       "records": 229,
-      "unit": "assays",
+      "unit": "repository samples",
       "selection_note": "Ex vivo ancillary study from the overlapping Imperial protocols. Keep separate from in vivo host trajectories.",
       "source_ids": [
-        "PMID42277039"
+        "PMID42277039",
+        "AE-15137"
       ],
       "url": "https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-15137"
     },
@@ -7250,7 +7270,8 @@
       "unit": "repository samples",
       "selection_note": "Comparator only. The paper identifies processed bulk data. Verify the released tissue subset and files.",
       "source_ids": [
-        "PMID38898278"
+        "PMID38898278",
+        "AE-12993"
       ],
       "url": "https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-12993"
     },
@@ -43767,10 +43788,10 @@
       "route": "Sponsor report"
     },
     {
-      "database": "ENA",
+      "database": "BioProject",
       "identifier": "PRJEB62868",
       "source_id": "ENA-62868",
-      "route": "Linked public project"
+      "route": "ENA project cross-reference"
     },
     {
       "database": "DataCite",
@@ -44485,6 +44506,205 @@
       "locator": "ISRCTN PDF page 3, HRA title and CTIS short title"
     }
   ],
+  "groups": [
+    {
+      "group_id": "G001",
+      "polis_id": "P011",
+      "group_kind": "Arm",
+      "label": "Influenza arm",
+      "claim_ids": [
+        "C020",
+        "C021"
+      ],
+      "source_ids": [
+        "PMID34256007",
+        "PATERSON"
+      ],
+      "locator": "Figure 1 and manuscript pages 7 and 10"
+    },
+    {
+      "group_id": "G002",
+      "polis_id": "P012",
+      "group_kind": "Combined analysis",
+      "label": "Two-registration analysis",
+      "claim_ids": [
+        "C022",
+        "C023",
+        "C024"
+      ],
+      "source_ids": [
+        "PMID42387215"
+      ],
+      "locator": "Main and Methods Transcriptional profiling"
+    },
+    {
+      "group_id": "G003",
+      "polis_id": "P012",
+      "group_kind": "Combined analysis",
+      "label": "Broader ancillary comparison",
+      "claim_ids": [
+        "C025"
+      ],
+      "source_ids": [
+        "PMID42277039"
+      ],
+      "locator": "Results and Figure 1"
+    },
+    {
+      "group_id": "G004",
+      "polis_id": "P015",
+      "group_kind": "Analysis",
+      "label": "Primary report",
+      "claim_ids": [
+        "C081",
+        "C082",
+        "C033"
+      ],
+      "source_ids": [
+        "PMID27094330"
+      ],
+      "locator": "Figure 1 and Table 1"
+    },
+    {
+      "group_id": "G005",
+      "polis_id": "P015",
+      "group_kind": "Analysis",
+      "label": "Diary analysis",
+      "claim_ids": [
+        "C032",
+        "C083"
+      ],
+      "source_ids": [
+        "PMID30055573"
+      ],
+      "locator": "Sample and abstract Results"
+    },
+    {
+      "group_id": "G006",
+      "polis_id": "P038",
+      "group_kind": "Arm",
+      "label": "Sentinel group A",
+      "claim_ids": [
+        "C085"
+      ],
+      "source_ids": [
+        "NCT03220048"
+      ],
+      "locator": "Results participant flow group A"
+    },
+    {
+      "group_id": "G007",
+      "polis_id": "P038",
+      "group_kind": "Arm",
+      "label": "Main comparison group B",
+      "claim_ids": [
+        "C086",
+        "C055"
+      ],
+      "source_ids": [
+        "NCT03220048",
+        "PMID29567461"
+      ],
+      "locator": "Results participant flow group B and report section 3.1"
+    },
+    {
+      "group_id": "G008",
+      "polis_id": "P083",
+      "group_kind": "Study",
+      "label": "Prevention study",
+      "claim_ids": [
+        "C092"
+      ],
+      "source_ids": [
+        "PMID10517426",
+        "HAYDEN-A"
+      ],
+      "locator": "Abstract Interventions"
+    },
+    {
+      "group_id": "G009",
+      "polis_id": "P083",
+      "group_kind": "Study",
+      "label": "Treatment study",
+      "claim_ids": [
+        "C093"
+      ],
+      "source_ids": [
+        "PMID10517426",
+        "HAYDEN-A"
+      ],
+      "locator": "Abstract Interventions"
+    },
+    {
+      "group_id": "G010",
+      "polis_id": "P084",
+      "group_kind": "Study",
+      "label": "Treatment study A",
+      "claim_ids": [
+        "C094"
+      ],
+      "source_ids": [
+        "PMID11075941",
+        "HAYDEN-B"
+      ],
+      "locator": "Abstract study A"
+    },
+    {
+      "group_id": "G011",
+      "polis_id": "P084",
+      "group_kind": "Study",
+      "label": "Treatment study B",
+      "claim_ids": [
+        "C095"
+      ],
+      "source_ids": [
+        "PMID11075941",
+        "HAYDEN-B"
+      ],
+      "locator": "Abstract study B"
+    },
+    {
+      "group_id": "G012",
+      "polis_id": "P084",
+      "group_kind": "Study",
+      "label": "Prevention study C",
+      "claim_ids": [
+        "C096"
+      ],
+      "source_ids": [
+        "PMID11075941",
+        "HAYDEN-B"
+      ],
+      "locator": "Abstract study C"
+    },
+    {
+      "group_id": "G013",
+      "polis_id": "P088",
+      "group_kind": "Arm",
+      "label": "Influenza subgroup",
+      "claim_ids": [
+        "C066"
+      ],
+      "source_ids": [
+        "CMU-PMBC",
+        "CCP-SCOPE"
+      ],
+      "locator": "PMBC description and respiratory exposure row in the comparison table"
+    },
+    {
+      "group_id": "G014",
+      "polis_id": "P088",
+      "group_kind": "Combined analysis",
+      "label": "Analysis across both respiratory groups",
+      "claim_ids": [
+        "C067"
+      ],
+      "source_ids": [
+        "PMID17055218"
+      ],
+      "locator": "Abstract opening description of the study population"
+    }
+  ],
   "access": [
     {
       "accession": "GSE73072",
@@ -44870,7 +45090,7 @@
       "accession": "E-MTAB-13038",
       "listed_access": "Open",
       "listed_records": 119,
-      "listed_unit": "assays",
+      "listed_unit": "repository samples",
       "evidence_url": "https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-13038",
       "locator": "BioStudies record, Sample count and Processed Data section. Verify assay mapping before use.",
       "evidence_type": "Metadata checked",
@@ -44908,7 +45128,7 @@
       "accession": "E-MTAB-13041",
       "listed_access": "Open",
       "listed_records": 146,
-      "listed_unit": "assays",
+      "listed_unit": "repository samples",
       "evidence_url": "https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-13041",
       "locator": "BioStudies record, Sample count and Processed Data section. Verify assay mapping before use.",
       "evidence_type": "Metadata checked",
@@ -44965,7 +45185,7 @@
       "accession": "E-MTAB-15137",
       "listed_access": "Open",
       "listed_records": 229,
-      "listed_unit": "assays",
+      "listed_unit": "repository samples",
       "evidence_url": "https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-15137",
       "locator": "BioStudies record, Sample count and Processed Data section. Verify assay mapping before use.",
       "evidence_type": "Metadata checked",
@@ -45986,6 +46206,39 @@
       "action": "Qualify",
       "finding": "The registration describes the intended exposure. Check the actual arm and report before a determination.",
       "checked_on": "2026-12-22"
+    },
+    {
+      "target": "E-MTAB-13038",
+      "field": "unit",
+      "source_ids": [
+        "GEO-IM"
+      ],
+      "locator": "BioStudies study metadata, Sample count",
+      "action": "Revise",
+      "finding": "The public total counts samples. Assay, run and participant counts need separate evidence.",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "target": "E-MTAB-13041",
+      "field": "unit",
+      "source_ids": [
+        "AE-13041"
+      ],
+      "locator": "BioStudies study metadata, Sample count",
+      "action": "Revise",
+      "finding": "The public total counts samples. Assay, run and participant counts need separate evidence.",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "target": "E-MTAB-15137",
+      "field": "unit",
+      "source_ids": [
+        "AE-15137"
+      ],
+      "locator": "BioStudies study metadata, Sample count",
+      "action": "Revise",
+      "finding": "The public total counts samples. Assay, run and participant counts need separate evidence.",
+      "checked_on": "2026-12-22"
     }
   ],
   "notices": [
@@ -46066,15 +46319,30 @@
     }
   ],
   "review_status": {
-    "records": 3289,
-    "supplemental": 81,
+    "records": 3288,
+    "supplemental": 80,
     "included": 0,
     "excluded": 0,
-    "pending": 3289,
+    "pending": 3288,
     "by_status": {
-      "screen_unreviewed": 3289
+      "screen_unreviewed": 3288
     },
-    "exclusion_reasons": {}
+    "exclusion_reasons": {},
+    "stages": {
+      "identified": 3288,
+      "screening_pending": 3288,
+      "screening_resolved": 0,
+      "screening_excluded": 0,
+      "advanced": 0,
+      "awaiting_first_attempt": 0,
+      "full_attempt_recorded": 0,
+      "full_review_pending": 0,
+      "unavailable": 0,
+      "unclear": 0,
+      "full_excluded": 0,
+      "included": 0,
+      "duplicates_among_exclusions": 0
+    }
   },
   "metrics": {
     "catalog_records": 95,
@@ -46208,7 +46476,7 @@
     "historical_references": 140,
     "historical_linked": 31,
     "related_reports": 18,
-    "evidence_sources": 393,
+    "evidence_sources": 396,
     "pubmed_citations": 230,
     "population_claims": 96,
     "unique_people": null

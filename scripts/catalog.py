@@ -35,12 +35,13 @@ REVIEW = [
     'pilot',
     'additional',
     'registrations',
+    'groups',
     'access',
     'corrections',
     'notices',
 ]
 MANY = set(
-    'study_ids source_ids scope_sources modalities specimens query_ids subtype '
+    'study_ids source_ids scope_sources modalities specimens query_ids subtype claim_ids '
     'review_sources hct_rows characteristic_names supplementary_files'.split()
 )
 INTEGER = set(
@@ -234,6 +235,9 @@ def validate(d):
     from integrity import validate_evidence
 
     validate_evidence(d)
+    from relationships import validate_groups
+
+    validate_groups(d)
     for pid, r in studies.items():
         require(re.fullmatch(r'P\d{3,}', pid), f'Invalid study {pid}')
         require(

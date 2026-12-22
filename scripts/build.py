@@ -15,8 +15,10 @@ from render import (
     collation_index,
     study_index,
     review_progress,
+    selection_flow,
 )
 from screening import QUEUE, as_csv, reconcile
+from relationships import crosswalk, scope_triage
 
 
 def checksums(outputs):
@@ -37,8 +39,11 @@ def products(d):
     out = {
         'README.md': front_page(d, (ROOT / 'README.md').read_text(encoding='utf-8')),
         'catalog/figure-1.svg': svg,
+        'catalog/selection-flow.svg': selection_flow(d),
         'catalog/polis.json': json.dumps(d, ensure_ascii=False, indent=2) + '\n',
         'catalog/study-index.csv': study_index(d),
+        'catalog/relationships.csv': crosswalk(d),
+        'catalog/scope-triage.csv': scope_triage(d),
         'catalog/index.html': render_html(d, svg),
         'catalog/evidence.md': detailed_records(d),
         'catalog/README.md': main_catalog(d),

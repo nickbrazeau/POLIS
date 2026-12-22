@@ -212,6 +212,8 @@ def rights(d, releases, end):
             require(r['access'] == 'Managed', f'{key} controlled access needs source review')
         if r['repository'] == 'GEO':
             require(r['unit'] == 'GEO samples', f'{key} inconsistent GEO unit')
+        if r['repository'] == 'ArrayExpress' and e['locator'] and 'Sample count' in e['locator']:
+            require(r['unit'] == 'repository samples', f'{key} inconsistent BioStudies unit')
     for r in d['collation']:
         a = evidence.get(r['accession'])
         require(a and a['terms_url'] == r['terms_url'], 'Collation and access evidence disagree')

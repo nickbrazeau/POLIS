@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="556" viewBox="0 0 800 556" role="img" aria-labelledby="title desc">
+<title id="title">POLIS screening progress by database record</title>
+<desc id="desc">Each box loses the counts to its right before the next stage. Duplicate decisions are counted within exclusions. Every unresolved record remains pending.</desc>
+<rect width="800" height="556" rx="16" fill="#f8faf8"/>
+<g fill="#183847" font-family="system-ui, sans-serif">
+<text x="26" y="36" font-size="21" font-weight="700">Independent selection · records</text>
+<text x="774" y="35" font-size="14" text-anchor="end">2026-12-22.2</text>
+<rect x="26" y="59" width="363" height="58" rx="9" fill="#e2f0eb" stroke="#93b8ad"/>
+<text x="42" y="94" font-size="16">Identified</text>
+<text x="370" y="95" text-anchor="end" font-size="20" font-weight="700">3,288</text>
+<path d="M207 117V137M202 132l5 5 5-5M390 88h30" fill="none" stroke="#526e72" stroke-width="2"/>
+<rect x="422" y="59" width="351" height="58" rx="8" fill="#f4eee3"/>
+<text x="439" y="94" font-size="15">Pending initial review</text>
+<text x="755" y="94" text-anchor="end" font-size="16" font-weight="600">3,288</text>
+<rect x="26" y="143" width="363" height="58" rx="9" fill="#e2f0eb" stroke="#93b8ad"/>
+<text x="42" y="178" font-size="16">Initial review resolved</text>
+<text x="370" y="179" text-anchor="end" font-size="20" font-weight="700">0</text>
+<path d="M207 201V221M202 216l5 5 5-5M390 172h30" fill="none" stroke="#526e72" stroke-width="2"/>
+<rect x="422" y="143" width="351" height="58" rx="8" fill="#f4eee3"/>
+<text x="439" y="178" font-size="15">Excluded at first review</text>
+<text x="755" y="178" text-anchor="end" font-size="16" font-weight="600">0</text>
+<rect x="26" y="227" width="363" height="58" rx="9" fill="#e2f0eb" stroke="#93b8ad"/>
+<text x="42" y="262" font-size="16">Advanced to full evidence</text>
+<text x="370" y="263" text-anchor="end" font-size="20" font-weight="700">0</text>
+<path d="M207 285V305M202 300l5 5 5-5M390 256h30" fill="none" stroke="#526e72" stroke-width="2"/>
+<rect x="422" y="227" width="351" height="58" rx="8" fill="#f4eee3"/>
+<text x="439" y="262" font-size="15">No recorded attempt</text>
+<text x="755" y="262" text-anchor="end" font-size="16" font-weight="600">0</text>
+<rect x="26" y="311" width="363" height="58" rx="9" fill="#e2f0eb" stroke="#93b8ad"/>
+<text x="42" y="346" font-size="16">Full review attempted</text>
+<text x="370" y="347" text-anchor="end" font-size="20" font-weight="700">0</text>
+<path d="M207 369V445M202 440l5 5 5-5M390 340h30" fill="none" stroke="#526e72" stroke-width="2"/>
+<rect x="422" y="311" width="351" height="122" rx="8" fill="#f4eee3"/>
+<text x="439" y="336" font-size="15">Awaiting resolution</text>
+<text x="755" y="336" text-anchor="end" font-size="16" font-weight="600">0</text>
+<text x="439" y="364" font-size="15">Report unavailable</text>
+<text x="755" y="364" text-anchor="end" font-size="16" font-weight="600">0</text>
+<text x="439" y="392" font-size="15">Eligibility unclear</text>
+<text x="755" y="392" text-anchor="end" font-size="16" font-weight="600">0</text>
+<text x="439" y="420" font-size="15">Excluded at full review</text>
+<text x="755" y="420" text-anchor="end" font-size="16" font-weight="600">0</text>
+<rect x="26" y="451" width="363" height="58" rx="9" fill="#e2f0eb" stroke="#93b8ad"/>
+<text x="42" y="486" font-size="16">Included records</text>
+<text x="370" y="487" text-anchor="end" font-size="20" font-weight="700">0</text>
+<text x="26" y="536" font-size="14">Exclusions include 0 duplicates. Report and cohort linkage remain separate.</text>
+</g></svg>

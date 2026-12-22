@@ -17,7 +17,6 @@ This is a work log. Reporting a final study flow requires record deduplication, 
 | DOI | 0 | 0 | 0 | 8 |
 | DataCite | 12 | 319 | 155 | 1 |
 | EGA | 0 | 0 | 0 | 3 |
-| ENA | 0 | 0 | 0 | 1 |
 | EudraCT | 0 | 0 | 0 | 9 |
 | FlowRepository | 0 | 0 | 0 | 1 |
 | GEO DataSets | 3 | 394 | 301 | 0 |
@@ -33,7 +32,7 @@ This is a work log. Reporting a final study flow requires record deduplication, 
 | UK HRA | 0 | 0 | 0 | 6 |
 | arXiv | 0 | 0 | 0 | 1 |
 | dbGaP | 0 | 0 | 0 | 1 |
-| **Total** | 42 | 4,384 | 3,208 | 81 |
+| **Total** | 42 | 4,384 | 3,208 | 80 |
 
 | Query purpose | Queries |
 | --- | --- |
@@ -44,7 +43,7 @@ This is a work log. Reporting a final study flow requires record deduplication, 
 
 6 identifiers came only from reference checks. Count these separately when evaluating discovery performance.
 
-Collapsing 1,176 repeat query matches leaves 3,208 database–identifier pairs. Supplementary routes add 81 records for a queue of **3,289**. These records can refer to the same publication, study or release. Historical and cited references that already matched a search are counted once.
+Collapsing 1,176 repeat query matches leaves 3,208 database–identifier pairs. Supplementary routes add 80 records for a queue of **3,288**. These records can refer to the same publication, study or release. Historical and cited references that already matched a search are counted once.
 
 ## Which known records needed other routes?
 
@@ -60,11 +59,15 @@ Documented records needing other routes for their linked papers include [P038 ·
 
 ## Independent review
 
-**3,289 pending** · 0 included records · 0 excluded records, including confirmed duplicates.
+![Selection flow by record](selection-flow.svg)
+
+0 records have a resolved initial review. 0 have a recorded attempt to obtain full evidence, with 0 resolved as unavailable. The first full-stage vote documents an attempt. Records without one have no recorded attempt. Duplicate exclusions remain in their decision stage. Companion reports and cohort overlap are handled separately.
+
+**3,288 pending** · 0 included records · 0 excluded records, including confirmed duplicates.
 
 | State | Initial screen | Full evidence |
 | --- | --- | --- |
-| No independent decision | 3,289 | 0 |
+| No independent decision | 3,288 | 0 |
 | One review | 0 | 0 |
 | Adjudication needed | 0 | 0 |
 | Evidence unavailable | — | 0 |

@@ -314,7 +314,7 @@ class Output(unittest.TestCase):
         cls.files = build.products(DATA)
 
     def test_checked_in_products_are_current(self):
-        self.assertEqual(len(self.files), 11)
+        self.assertEqual(len(self.files), 14)
         self.assertFalse(build.write(self.files, check=True))
         self.assertEqual(build.products(catalog()), self.files)
 
@@ -385,7 +385,8 @@ class Output(unittest.TestCase):
                     text = dest.read_text(encoding='utf-8')
                     anchors = set(re.findall('<a id="([^"]+)"', text))
                     anchors.update(
-                        s.lower().replace(' ', '-') for s in re.findall(r'^#+ (.+)$', text, re.M)
+                        re.sub(r'[^\w -]', '', s.lower()).replace(' ', '-')
+                        for s in re.findall(r'^#+ (.+)$', text, re.M)
                     )
                     self.assertIn(u.fragment, anchors, (path, target))
         appendix = self.files['catalog/evidence.md']

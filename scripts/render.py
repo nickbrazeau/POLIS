@@ -382,6 +382,7 @@ def main_catalog(d):
         f'**{documented} documented records** describe human influenza A challenge cohorts or study families. '
         'Records can overlap. Final eligibility and a unique participant count remain open.',
         '[Full evidence by ID](evidence.md) · [Study CSV](study-index.csv) · [Resource CSV](../data/releases.csv) · '
+        '[Relationship table](relationships.csv) · [Scope worklist](scope-triage.csv) · '
         '[Interactive catalog for download](index.html) · [JSON](polis.json)',
         '## What can be collated first',
         f'Among {metrics["release_records"]} public resource records, {metrics["by_role"]["Dataset"]} are classified as primary datasets. '
@@ -604,6 +605,68 @@ def main_catalog(d):
     return '\n\n'.join(clauses) + '\n'
 
 
+def selection_flow(d):
+    """A record-level accounting diagram. Reports and unique studies require separate linkage."""
+    s = d['review_status']['stages']
+    rows = [
+        ('Identified', 'identified', [('Pending initial review', 'screening_pending')]),
+        (
+            'Initial review resolved',
+            'screening_resolved',
+            [('Excluded at first review', 'screening_excluded')],
+        ),
+        ('Advanced to full evidence', 'advanced', [('No recorded attempt', 'awaiting_first_attempt')]),
+        (
+            'Full review attempted',
+            'full_attempt_recorded',
+            [
+                ('Awaiting resolution', 'full_review_pending'),
+                ('Report unavailable', 'unavailable'),
+                ('Eligibility unclear', 'unclear'),
+                ('Excluded at full review', 'full_excluded'),
+            ],
+        ),
+        ('Included records', 'included', []),
+    ]
+    parts = [
+        '<svg xmlns="http://www.w3.org/2000/svg" width="800" height="556" viewBox="0 0 800 556" role="img" aria-labelledby="title desc">',
+        '<title id="title">POLIS screening progress by database record</title>',
+        '<desc id="desc">Each box loses the counts to its right before the next stage. '
+        'Duplicate decisions are counted within exclusions. Every unresolved record remains pending.</desc>',
+        '<rect width="800" height="556" rx="16" fill="#f8faf8"/>',
+        '<g fill="#183847" font-family="system-ui, sans-serif">',
+        '<text x="26" y="36" font-size="21" font-weight="700">Independent selection · records</text>',
+        f'<text x="774" y="35" font-size="14" text-anchor="end">{escape(d["snapshot"]["version"])}</text>',
+    ]
+    ys = [59, 143, 227, 311, 451]
+    for i, (label, field, losses) in enumerate(rows):
+        y = ys[i]
+        parts.extend(
+            [
+                f'<rect x="26" y="{y}" width="363" height="58" rx="9" fill="#e2f0eb" stroke="#93b8ad"/>',
+                f'<text x="42" y="{y + 35}" font-size="16">{label}</text>',
+                f'<text x="370" y="{y + 36}" text-anchor="end" font-size="20" font-weight="700">{fmt(s[field])}</text>',
+            ]
+        )
+        if losses:
+            parts.extend(
+                [
+                    f'<path d="M207 {y + 58}V{ys[i + 1] - 6}M202 {ys[i + 1] - 11}l5 5 5-5M390 {y + 29}h30" fill="none" stroke="#526e72" stroke-width="2"/>',
+                    f'<rect x="422" y="{y}" width="351" height="{max(58, 10 + 28 * len(losses))}" rx="8" fill="#f4eee3"/>',
+                ]
+            )
+            for j, (reason, key) in enumerate(losses):
+                baseline = y + (35 if len(losses) == 1 else 25 + 28 * j)
+                parts.append(f'<text x="439" y="{baseline}" font-size="15">{reason}</text>')
+                parts.append(
+                    f'<text x="755" y="{baseline}" text-anchor="end" font-size="16" font-weight="600">{fmt(s[key])}</text>'
+                )
+    parts.append(
+        f'<text x="26" y="536" font-size="14">Exclusions include {fmt(s["duplicates_among_exclusions"])} duplicates. Report and cohort linkage remain separate.</text>'
+    )
+    return '\n'.join([*parts, '</g></svg>', ''])
+
+
 def review_progress(d, queue):
     """Keep retrieval counts distinct from screening and later cohort linkage."""
     from collections import Counter
@@ -715,6 +778,12 @@ def review_progress(d, queue):
         )
         + '.',
         '## Independent review',
+        '![Selection flow by record](selection-flow.svg)',
+        f'{fmt(flow["stages"]["screening_resolved"])} records have a resolved initial review. '
+        f'{fmt(flow["stages"]["full_attempt_recorded"])} have a recorded attempt to obtain full evidence, '
+        f'with {fmt(flow["stages"]["unavailable"])} resolved as unavailable. The first full-stage vote '
+        'documents an attempt. Records without one have no recorded attempt. Duplicate exclusions remain '
+        'in their decision stage. Companion reports and cohort overlap are handled separately.',
         f'**{fmt(flow["pending"])} pending** · {fmt(flow["included"])} included records · '
         f'{fmt(flow["excluded"])} excluded records, including confirmed duplicates.',
         table(

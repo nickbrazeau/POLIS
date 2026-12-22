@@ -7,19 +7,19 @@ POLIS maps public evidence about human influenza challenge studies. It connects 
 **Public evidence map** · POLIS is preparing a living systematic review. This repository contains aggregate metadata and review tools. There is no pooled participant dataset.
 
 <!-- review status -->
-**Last search 2026-12-22 UTC · 95 preliminary catalog records · 0 formal record inclusions · 3,289 pending**
+**Last search 2026-12-22 UTC · 95 preliminary catalog records · 0 formal record inclusions · 3,288 pending**
 
 | Review step | Current evidence |
 | --- | --- |
 | Protocol registration | Prospective registration pending. Initial curation preceded the protocol. |
 | Search validation | Known items checked. Independent validation and specialist review pending. |
-| Independent screening | 0 decisions recorded for 3,289 queued records. |
+| Independent screening | 0 decisions recorded for 3,288 queued records. |
 | Full-text extraction | 96 of 96 population claims located. Independent checking pending. |
 | Study and release appraisal | Linkage, bias and permission assessments pending. |
 | AI use and accountability | ChatGPT/Codex and Claude assisted. Human roles and sign-off pending. |
 <!-- end review status -->
 
-[AI use and responsibilities](docs/ai-and-governance.md) · [Assessment of the work plan](docs/plan-review.md)
+[AI use and responsibilities](docs/ai-and-governance.md) · [Assessment of the work plan](docs/plan-review.md) · [Protocol v2 draft](docs/protocol-v2-draft.md)
 
 [Browse the catalog](catalog/README.md) · [See the collation plan](docs/open-data-plan.md) · [Check review progress](catalog/review-progress.md) · [Read the protocol](docs/protocol.md)
 
@@ -30,6 +30,7 @@ POLIS maps public evidence about human influenza challenge studies. It connects 
 | Find a study and follow the evidence | [Study index](catalog/study-index.csv) or [evidence by study ID](catalog/evidence.md) |
 | See what is available and what still needs checking | [Release ledger](data/releases.csv), [priority worklist](catalog/collation.csv) and [coverage figure](catalog/figure-1.svg) |
 | Understand the public Woods pilot | [Collation plan](docs/open-data-plan.md), [published protocols](data/review/dee_protocols.csv) and [aggregate checks](data/review/pilot.csv) |
+| Trace links and unresolved eligibility questions | [Relationships](catalog/relationships.csv), [scope worklist](catalog/scope-triage.csv) and [record flow](catalog/selection-flow.svg) |
 | Audit the search and selection process | [Queries](data/review/queries.csv), [run log](data/review/run.json), [screening queue](catalog/screening.csv) and [decision ledger](data/review/decisions.csv) |
 | Use the catalog programmatically | [JSON](catalog/polis.json), [field definitions](docs/data-dictionary.md) and [checksums](catalog/SHA256SUMS) |
 | Review a record or contribute a correction | [Contributor guide](CONTRIBUTING.md) and [change log](CHANGELOG.md) |

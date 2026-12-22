@@ -23,7 +23,7 @@ PubMed,43130251,HISTORY-PM1,Previous search · pm1
 DOI,10.1038/s41597-026-08752-5,HR-DESC,Companion report
 DOI,10.1038/s41541-026-01601-x,DMID20,Registry follow-up
 Sponsor,CC-SUB,CC-SUB,Sponsor report
-ENA,PRJEB62868,ENA-62868,Linked public project
+BioProject,PRJEB62868,ENA-62868,ENA project cross-reference
 DataCite,10.5281/zenodo.19472463,EMU-ACCESS,Repository follow-up
 Synapse,syn5647810,DREAM-PROJECT,Companion resource
 BioProject,PRJNA347853,DUKE-COMP,Companion resource
