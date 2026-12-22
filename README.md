@@ -33,6 +33,7 @@ POLIS maps public evidence about human influenza challenge studies. It connects 
 | Trace links and unresolved eligibility questions | [Relationships](catalog/relationships.csv), [scope worklist](catalog/scope-triage.csv) and [record flow](catalog/selection-flow.svg) |
 | Examine coverage and gaps | [Search validation](docs/search-validation.md), [reporting checklist](docs/search-reporting.md) and [supplementary probes](data/review/history/2026-12-22.2/supplement/run.json) |
 | Audit the search and selection process | [Queries](data/review/queries.csv), [run log](data/review/run.json), [screening queue](catalog/screening.csv) and [decision ledger](data/review/decisions.csv) |
+| Check what changed and what the tests missed | [Verification record](docs/verification.md), [fault tests](docs/fault-testing.md) and [reporting gaps](docs/reporting.md) |
 | Use the catalog programmatically | [JSON](catalog/polis.json), [field definitions](docs/data-dictionary.md) and [checksums](catalog/SHA256SUMS) |
 | Review a record or contribute a correction | [Contributor guide](CONTRIBUTING.md) and [change log](CHANGELOG.md) |
 
@@ -46,13 +47,12 @@ A catalog entry can represent a study family, a follow-up analysis or a lead tha
 
 ## Reproduce this checkout
 
-The offline build and unit tests use Python 3.10 or newer with the standard library. No service credentials, server or data downloads are needed.
+The offline build and unit tests use Python 3.10 or newer with the standard library. The command below also requires Make. The [update guide](docs/update.md) gives the individual Python commands. No service credentials, server or data downloads are needed.
 
 ```sh
 git clone https://github.com/nickbrazeau/POLIS.git
 cd POLIS
-python3 scripts/build.py --check
-python3 -m unittest discover -s tests
+make verify-edition
 ```
 
 Run `python3 scripts/build.py` after editing the source tables. The [update guide](docs/update.md) explains live search reruns, independent verification and publication of a new edition. Historical results stay available through version control. Each edition identifies the reviewed search and the work still outstanding.

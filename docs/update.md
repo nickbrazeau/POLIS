@@ -12,7 +12,7 @@ python3 scripts/build.py --check
 python3 -m unittest discover -s tests
 ```
 
-`make check` runs the last two commands. `make verify` also reconstructs the December amendment, checks both supplementary attempts and rehashes the manifest offline. From a staged tree or a fresh clone, use `python3 scripts/verify_manifest.py --tracked` to check the Git file list as well. `--check` performs validation and byte-for-byte comparison without overwriting files. To rebuild after intentional changes use `python3 scripts/build.py`. The [manifest](../catalog/SHA256SUMS) covers public tables, historical captures, schemas, scripts, tests, documentation, templates, license files and generated products other than itself. A changed digest indicates a changed file. It cannot certify the claims or establish who approved the file. On macOS use `shasum -a 256 -c catalog/SHA256SUMS` or on Linux `sha256sum -c catalog/SHA256SUMS`.
+`make check` runs the last two commands. `make verify` also reconstructs the December amendment, checks both supplementary attempts and rehashes the manifest offline. For the complete December checks use `make verify-edition`. A full clone can also reproduce the [curated table changes](../data/review/history/2026-12-22.2/curation.csv) with `python3 scripts/audit_migration.py --check`. See the [verification record](verification.md) for the results, limitations and release responsibilities. From a staged tree or a fresh clone, use `python3 scripts/verify_manifest.py --tracked` to check the Git file list as well. `--check` performs validation and byte-for-byte comparison without overwriting files. To rebuild after intentional changes use `python3 scripts/build.py`. The [manifest](../catalog/SHA256SUMS) covers public tables, historical captures, schemas, scripts, tests, documentation, templates, license files and generated products other than itself. A changed digest indicates a changed file. It cannot certify the claims or establish who approved the file. On macOS use `shasum -a 256 -c catalog/SHA256SUMS` or on Linux `sha256sum -c catalog/SHA256SUMS`.
 
 The optional browser test requires Playwright for Python and a local Chrome installation. The initial edition used Playwright 1.61.0. The test opens the local file offline at five viewport sizes, exercises the controls, checks exports and opens every study. For a separate environment with bundled Chromium, use the following commands.
 
@@ -73,6 +73,8 @@ python3 scripts/audit_versions.py "$audit/versions.json"
 python3 scripts/audit_updates.py "$audit/updates.json"
 python3 scripts/audit_resources.py "$audit/totals.csv"
 python3 scripts/audit_reports.py "$audit/reports.json"
+python3 scripts/audit_terms.py --capture "$audit/terms"
+python3 scripts/audit_links.py "$audit/links.csv"
 python3 scripts/audit_geo.py > .work/geo-fields.csv && diff -u data/review/geo_fields.csv .work/geo-fields.csv
 python3 scripts/audit_pilot.py > .work/pilot.csv && diff -u data/review/pilot.csv .work/pilot.csv
 ```
@@ -82,6 +84,7 @@ python3 scripts/audit_pilot.py > .work/pilot.csv && diff -u data/review/pilot.cs
 - The GEO audit streams public sample characteristics and saves aggregate field counts. To check one accession run `python3 scripts/audit_geo.py GSE90732`. The pilot checks the whole series denominator, four public study groups, source counts and distinct time grids. It allows up to 10⁻⁸ day of rounding in the published decimal grid. Treat a new label, unit or unmatched count as a review item.
 - The versions audit compares the latest available revision with the pinned HR-VILAGE dataset, duplicate map and historical workbook revisions. A changed head calls for source review. The notice checks compare PubMed publication types and links and both directions of Crossref updates. Look up unresolved DOI responses separately. Record the publisher's determination and the affected claims before changing status.
 - The resource audit checks the [article crosswalk](../data/review/report_aliases.csv) and [archive totals](../data/review/resource_totals.csv). The [report audit](../scripts/audit_reports.py) checks selected aggregate counts and wording at specified locations. A publication revision, changed section label or new repository unit can invalidate the check. Review a failed lookup and the source itself before interpreting changes. These live commands can write a proposed result even when returning a difference. Check exit status and preserve each attempt.
+- The term check saves tags and source locations for manual comparison. A word match is insufficient for inclusion or extraction. The landing-page checker sends HEAD requests only to reviewed hosts, without following redirects. It returns 1 when a destination requires attention, including a refused HEAD request. Look up the public record through an authorized route and retain the original result.
 - Revisit repository landing pages, rights, file versions, corrections, withdrawn reports and controlled-access routes. These checks do not establish licensing, consent, study independence or eligibility. No raw assay files are retrieved by these commands.
 
 ## 4. Review and promote

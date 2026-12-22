@@ -60,6 +60,12 @@ The lists `study_ids`, `source_ids`, `scope_sources`, `review_sources`, `claim_i
 | [GEO](../data/review/geo.csv) and [GEO field audit](../data/review/geo_fields.csv) | Full-series accession, platform, dates, related project, supplementary filenames and sample totals. Person/time labels and pairs are counts within recognized structured characteristics. `extra_pair_rows` counts records beyond one per distinct recognized pair. A blank field means the expected key was not detected. Other locations may carry relevant metadata. |
 | [Other HR-VILAGE groups](../data/review/hr_mixed.csv) | Mixed-exposure rows with influenza-related descriptions and preliminary reasons for keeping them separate. |
 
+## Amendment evidence
+
+The [curation comparison](../data/review/history/2026-12-22.2/curation.csv) tracks keys and changed fields across ten earlier tables. The [verification record](verification.md) explains the ordinal migration for previously unkeyed rows. The [term observations](../data/review/history/2026-12-22.2/terms.csv) contain a source identifier, date, availability flags and pipe-delimited labels for matches in titles or summaries. The [term worklist](../data/review/history/2026-12-22.2/term-review.csv) uses POLIS ID, field and label as its key. Blank locations mean the tested fields yielded no corresponding term. These files are separate from reviewer assessments.
+
+The same directory holds [version comparisons](../data/review/history/2026-12-22.2/versions.json), [Crossref notice relationships](../data/review/history/2026-12-22.2/updates.json) and a [landing-page log](../data/review/history/2026-12-22.2/links.csv). The URL digest covers the exact source string. HTTP status describes the first response for the requested URL without a fragment. See the [fault report](fault-testing.md) for the interpretation of the separate test logs.
+
 ## Local reviewer files
 
 `materials.py` joins on the exact database and identifier, recording edition and public source URL. `title`, `summary`, `text_status` and `retrieved_utc` are local context. Augmented worksheets drop that context before staging a vote. The [practice](../scripts/calibration.py) file has a separate schema, `practice_only` mark and digest of the selected edition, seed and local material. The [field checks](../scripts/assessment.py) use a task key with the edition, record IDs, entity, field, question context and source hint. Read the [reviewer guide](../CONTRIBUTING.md) before preparing or comparing files.

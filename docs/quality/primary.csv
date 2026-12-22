@@ -1,0 +1,168 @@
+code,group,category,target,key,change,result,evidence
+Z0,control,unchanged,,,"""""",accepted,
+Z1,control,valid vote,decisions,1,"{""locator"": ""Abstract, results. Synthetic control.""}",accepted,
+Z2,control,punctuation,studies,P013,"{""evidence_note"": ""append punctuation""}",accepted,
+Z3,control,order,sources,,"""reverse""",accepted,
+S1,fixed,subtype,studies,P001,"{""subtype"": ""H1N1""}",validation,P001 pilot subtype mismatch
+S2,fixed,subtype,studies,P013,"{""subtype"": ""H1N1""}",test,test_documented_views_reconcile
+S3,fixed,subtype,studies,P052,"{""subtype"": ""H1N1""}",validation,P052 subtype contradicts the catalog label
+S4,fixed,subtype,studies,P035,"{""subtype"": ""Influenza B""}",validation,P035 subtype contradicts the catalog label
+P1,fixed,citation,studies,P014,"{""source_ids"": [""PMID39541970"", ""PMID5868""]}",validation,PMID39541970 related article needs reciprocal study links
+P2,fixed,citation,all citations,29567461,"""31978945""",validation,P038 untraceable wording source
+P3,fixed,citation,bibliography,26801061,"{""pmid"": ""31978945""}",validation,Every PubMed reference needs a matching bibliography entry
+P4,fixed,citation,counts,C050,"{""source_ids"": ""PMID5868""}",validation,counts requires supporting evidence in the linked record
+P5,fixed,citation,studies,P029,"{""source_ids"": [""PMID33211860"", ""PMID5868""]}",validation,counts requires supporting evidence in the linked record
+A1,fixed,accession,releases,GSE61754,"{""accession"": ""GSE61755""}",validation,GSE61755 mismatched accession URL
+A2,fixed,accession,releases,10.13016/dbao-qi2i,"{""accession"": ""10.13016/zzzz-0000"", ""url"": ""https://doi.org/10.13016/zzzz-0000""}",validation,Missing release or unmatched access evidence
+A3,fixed,accession,releases,E-MTAB-15137,"{""url"": ""https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-1""}",validation,E-MTAB-15137 mismatched accession URL
+A4,fixed,accession,releases,EGAD50000000956,"{""accession"": ""EGAD00001000001"", ""url"": ""https://ega-archive.org/datasets/EGAD00001000001""}",validation,Missing release or unmatched access evidence
+A5,fixed,accession,releases,FR-FCM-Z2NZ,"{""url"": ""https://flowrepository.org/id/FR-FCM-ZZZZ""}",validation,FR-FCM-Z2NZ mismatched accession URL
+A6,fixed,accession,releases,10.5281/zenodo.17654451,"{""accession"": ""10.5281/zenodo.99999999"", ""url"": ""https://doi.org/10.5281/zenodo.99999999""}",validation,Missing release or unmatched access evidence
+X1,fixed,access,releases,EGAD50000000956,"{""access"": ""Open""}",validation,EGAD50000000956 access differs from dated evidence
+X2,fixed,access,releases,10.5281/zenodo.19682965,"{""access"": ""Open""}",validation,10.5281/zenodo.19682965 access differs from dated evidence
+X3,fixed,access,releases,10.25934/00001969,"{""access"": ""Open""}",validation,10.25934/00001969 access differs from dated evidence
+X4,fixed,access,releases,EGAD50000002407,"{""access"": ""Open""}",validation,EGAD50000002407 access differs from dated evidence
+X5,fixed,access,releases,PRJNA934666,"{""access"": ""Open""}",validation,PRJNA934666 access differs from dated evidence
+X6,fixed,access,releases,10.3886/ICPSR36365.v1,"{""access"": ""Open""}",validation,10.3886/ICPSR36365.v1 access differs from dated evidence
+N1,fixed,population,counts,C026,"{""people"": ""154""}",validation,"C026 report count, population or locator source changed"
+N2,fixed,population,counts,C035,"{""people"": ""67""}",validation,"C035 report count, population or locator source changed"
+N3,fixed,population,counts,C034,"{""people"": ""47""}",validation,"C034 report count, population or locator source changed"
+N4,fixed,population,counts,C061,"{""people"": ""16100""}",validation,"C061 report count, population or locator source changed"
+N5,fixed,population,counts,C013,"{""people"": ""23""}",validation,P005 HR denominator mismatch
+N6,fixed,population,counts,C018,"{""people"": ""200""}",validation,C018 enrollment disagrees with registration
+N7,fixed,population,counts,C039,"{""people"": ""243""}",validation,C039 invalid population subset of C038
+Y1,fixed,year,studies,P002,"{""year"": ""2019""}",validation,P002 published subset discrepancy
+Y2,fixed,year,studies,P013,"{""year"": ""1919""}",validation,P013 start year differs from linked registration
+Y3,fixed,year,studies,P044,"{""year"": ""2052""}",validation,P044 invalid year
+Y4,fixed,year,studies,P088,"{""year"": ""2010""}",survived,
+V1,fixed,overlap,overlaps,O004,"""delete""",test,test_overlapping_denominators
+V2,fixed,overlap,overlaps,O003,"{""study_ids"": ""P008|P012""}",validation,NCT02755948 shared registration requires an explicit overlap
+V3,fixed,overlap,overlaps,O007,"{""study_ids"": ""P021|P024""}",validation,overlaps requires supporting evidence in the linked record
+D1,fixed,duplicate,studies,P029,"""duplicate""",validation,P097 start year differs from linked registration
+D2,fixed,duplicate,studies,P059,"{""source_ids"": ""NCT06613737|NCT05572450""}",validation,Every cited registration needs a relationship and locator
+T1,fixed,registry,trials,NCT00766285,"{""decision"": ""Catalogued""}",validation,NCT00766285 inconsistent screening decision
+T2,fixed,registry,trials,NCT02522754,"{""decision"": ""Screened out"", ""study_ids"": """"}",validation,P030 start year differs from linked registration
+T3,fixed,registry,trials,NCT04204993,"{""enrollment"": ""200""}",validation,C018 enrollment disagrees with registration
+T4,fixed,registry,trials,NCT00766285,"{""basis"": ""Animal study.""}",survived,
+H1,fixed,hit,hits,26801061,"""delete""",validation,pm1 search count mismatch
+H2,fixed,hit,hits,GSE73072,"""delete""",validation,geo1 search count mismatch
+H3,fixed,hit,hits,NCT03883113,"""delete""",validation,ct2 search count mismatch
+Q1,fixed,query,queries,pm2,"{""query"": [""proteom*[tiab] OR "", """"]}",validation,pm2 query or identifier digest mismatch
+Q2,fixed,query,queries,pm2,"{""purpose"": ""reference check""}",validation,pm2 query or identifier digest mismatch
+U1,fixed,source URL,sources,PMID21901105,"{""url"": ""https://pubmed.ncbi.nlm.nih.gov/31978945/""}",validation,Every PubMed reference needs a matching bibliography entry
+U2,fixed,source URL,sources,ANALYSIS,"{""url"": ""https://pmc.ncbi.nlm.nih.gov/articles/PMC7095418/""}",validation,ANALYSIS unmatched full-text identifier
+U3,fixed,source URL,sources,LIU,"{""url"": ""https://pmc.ncbi.nlm.nih.gov/articles/PMC7092802/#Tab1""}",validation,LIU unmatched full-text identifier
+U4,fixed,source URL,sources,GEO-B,"{""url"": ""https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE100000""}",validation,GSE299820 conflicting GEO design link
+L1,fixed,release assignment,releases,E-MTAB-13038,"{""study_ids"": ""P013""}",validation,releases requires supporting evidence in the linked record
+L2,fixed,release assignment,releases,GSE253685,"{""study_ids"": ""P017""}",validation,releases requires supporting evidence in the linked record
+L3,fixed,release assignment,releases,FR-FCM-Z2NZ,"{""study_ids"": ""P019""}",validation,releases requires supporting evidence in the linked record
+L4,fixed,release assignment,releases,GSE61754,"{""study_ids"": ""P006""}",validation,P005 missing HR release crosswalk
+L5,fixed,release assignment,releases,GSE175551,"{""study_ids"": ""P008""}",validation,releases requires supporting evidence in the linked record
+E1,fixed,scope label,studies,P008,"{""scope_check"": ""Wild-type wording""}",validation,Wording flags require precise evidence locators
+E2,fixed,scope label,studies,P023,"{""disposition"": ""Documented""}",test,test_documented_views_reconcile
+E3,fixed,scope label,studies,P074,"{""disposition"": ""Candidate""}",test,test_documented_views_reconcile
+E4,fixed,scope label,studies,P073,"{""disposition"": ""Documented"", ""subtype"": ""H3N2""}",test,test_documented_views_reconcile
+G1,fixed,metadata,studies,P016,"{""modalities"": ""drop Repertoire""}",validation,10.21417/KAW2025STM dataset modality absent from linked study
+G2,fixed,metadata,studies,P018,"{""modalities"": [""Mass cytometry"", ""Mass cytometery""]}",validation,Unknown or missing modalities
+G3,fixed,metadata,bibliography,26801061,"{""short_title"": ""Unrelated paper on a different illness.""}",survived,
+G4,fixed,metadata,dee_protocols,P002,"{""duke_irb"": ""Pro00099999""}",validation,DEE3 published group or protocol mismatch
+G5,fixed,metadata,geo,GSE299820,"{""bioproject"": ""PRJNA000001""}",validation,"GSE299820 GEO project, platform or publication date drift"
+G6,fixed,metadata,hr_vilage,P005,"{""observed_days"": ""drop last day""}",validation,P005 full-series coverage mismatch
+G7,fixed,metadata,historical,PMID13475045,"""delete""",test,test_literature_and_registry_screen
+G8,fixed,metadata,repository_screen,GSE64346,"{""decision"": ""Screened out""}",test,test_every_repository_hit_has_one_decision
+G9,fixed,metadata,snapshot,scope,"""Influenza vaccination""",validation,Unreviewed scope change
+G10,fixed,metadata,collation,GSE73072,"{""terms_url"": ""https://example.org/""}",validation,Collation and access evidence disagree
+G11,fixed,metadata,releases,GSE118223,"{""records"": ""441""}",validation,GSE118223 count or unit differs from dated evidence
+G12,fixed,metadata,releases,E-MTAB-13038,"{""records"": ""911""}",validation,E-MTAB-13038 count or unit differs from dated evidence
+G13,fixed,metadata,repository_screen,E-GEOD-21802,"{""note"": ""Mouse study.""}",survived,
+G14,fixed,metadata,requests,Q001,"{""study_ids"": ""P002|P003""}",validation,requests requires supporting evidence in the linked record
+RSUB1,fresh,subtype,studies,P039,"{""subtype"": ""H1N1""}",test,test_documented_views_reconcile
+RSUB2,fresh,subtype,studies,P041,"{""subtype"": ""H1N1""}",test,test_documented_views_reconcile
+RSUB3,fresh,subtype,studies,P024,"{""subtype"": ""H1N1""}",validation,P024 subtype contradicts the catalog label
+RSUB4,fresh,subtype,studies,P046,"{""subtype"": ""H3N2""}",survived,
+RSUB5,fresh,subtype,studies,P062,"{""subtype"": ""H1N1""}",survived,
+RSUB6,fresh,subtype,studies,P044,"{""subtype"": ""H3N2""}",test,test_documented_views_reconcile
+RSUB7,fresh,subtype,studies,P003,"{""subtype"": ""H3N2""}",validation,P003 pilot subtype mismatch
+RSUB8,fresh,subtype,studies,P064,"{""subtype"": ""H1N1""}",survived,
+RPOP1,fresh,population,counts,C052,"{""people"": ""105""}",survived,
+RPOP2,fresh,population,counts,C063,"{""people"": ""100""}",survived,
+RPOP3,fresh,population,counts,C082,"{""people"": ""72""}",survived,
+RPOP4,fresh,population,counts,C075,"{""people"": ""165""}",test,test_mixed_populations_and_secondary_reports
+RPOP5,fresh,population,counts,C009,"{""people"": ""20""}",survived,
+RPOP6,fresh,population,counts,C078,"{""people"": ""14""}",test,test_overlapping_denominators
+RPOP7,fresh,population,counts,C069,"{""people"": ""56""}",survived,
+RPOP8,fresh,population,counts,C031,"{""people"": ""8""}",test,test_overlapping_denominators
+RYEA1,fresh,year,studies,P062,"{""year"": ""2024""}",validation,P062 start year differs from linked registration
+RYEA2,fresh,year,studies,P089,"{""year"": ""1998""}",validation,P089 publication year differs from bibliography
+RYEA3,fresh,year,studies,P028,"{""year"": ""2014""}",validation,P028 start year differs from linked registration
+RYEA4,fresh,year,studies,P047,"{""year"": ""2007""}",validation,P047 start year differs from linked registration
+RYEA5,fresh,year,studies,P041,"{""year"": ""2021""}",validation,P041 start year differs from linked registration
+RYEA6,fresh,year,studies,P081,"{""year"": ""2023""}",validation,P081 publication year differs from bibliography
+RYEA7,fresh,year,studies,P033,"{""year"": ""2011""}",validation,P033 start year differs from linked registration
+RYEA8,fresh,year,studies,P038,"{""year"": ""2014""}",validation,P038 start year differs from linked registration
+RACC1,fresh,access,releases,10.17639/nott.7051,"{""access"": ""Managed""}",validation,10.17639/nott.7051 access differs from dated evidence
+RACC2,fresh,access,releases,10.25934/00001970,"{""access"": ""Open""}",validation,10.25934/00001970 access differs from dated evidence
+RACC3,fresh,access,releases,10.25934/00001973,"{""access"": ""Open""}",validation,10.25934/00001973 access differs from dated evidence
+RACC4,fresh,access,releases,E-MTAB-12993,"{""access"": ""Managed""}",validation,E-MTAB-12993 access differs from dated evidence
+RACC5,fresh,access,releases,GSE299820,"{""access"": ""Managed""}",validation,GSE299820 access differs from dated evidence
+RACC6,fresh,access,releases,GSE253685,"{""access"": ""Managed""}",validation,GSE253685 access differs from dated evidence
+RACC7,fresh,access,releases,E-MTAB-13041,"{""access"": ""Managed""}",validation,E-MTAB-13041 access differs from dated evidence
+RACC8,fresh,access,releases,EGAD00001012227,"{""access"": ""Open""}",validation,EGAD00001012227 access differs from dated evidence
+ROVE1,fresh,overlap,overlaps,O013,"""delete""",test,test_overlapping_denominators
+ROVE2,fresh,overlap,overlaps,O014,"""delete""",test,test_overlapping_denominators
+ROVE3,fresh,overlap,overlaps,O011,"""delete""",test,test_overlapping_denominators
+ROVE4,fresh,overlap,overlaps,O006,"""delete""",test,test_overlapping_denominators
+ROVE5,fresh,overlap,overlaps,O008,"""delete""",test,test_overlapping_denominators
+ROVE6,fresh,overlap,overlaps,O016,"""delete""",test,test_overlapping_denominators
+ROVE7,fresh,overlap,overlaps,O018,"""delete""",test,test_overlapping_denominators
+ROVE8,fresh,overlap,overlaps,O012,"""delete""",test,test_overlapping_denominators
+RMOD1,fresh,modality,studies,P013,"{""modalities"": ""Bulk RNA-seq|Single-cell RNA|Chromatin|Methylation|Wearables""}",survived,
+RMOD2,fresh,modality,studies,P012,"{""modalities"": ""Bulk RNA-seq|Cellular immunity""}",survived,
+RMOD3,fresh,modality,studies,P046,"{""modalities"": ""Serology""}",survived,
+RMOD4,fresh,modality,studies,P039,"{""modalities"": ""Gene expression""}",survived,
+RMOD5,fresh,modality,studies,P094,"{""modalities"": ""Cytokines""}",survived,
+RMOD6,fresh,modality,studies,P043,"{""modalities"": ""Serology""}",survived,
+RMOD7,fresh,modality,studies,P089,"{""modalities"": ""Cytokines""}",survived,
+RMOD8,fresh,modality,studies,P095,"{""modalities"": ""Serology""}",survived,
+RREL1,fresh,release,releases,GSE17156,"{""records"": ""114""}",validation,GSE17156 count or unit differs from dated evidence
+RREL2,fresh,release,releases,E-MTAB-15137,"{""records"": ""230""}",validation,E-MTAB-15137 count or unit differs from dated evidence
+RREL3,fresh,release,releases,GSE175551,"{""records"": ""136""}",validation,GSE175551 count or unit differs from dated evidence
+RREL4,fresh,release,releases,E-MTAB-13041,"{""records"": ""147""}",validation,E-MTAB-13041 count or unit differs from dated evidence
+RREL5,fresh,release,releases,10.5061/dryad.rr4xgxdgt,"{""records"": ""14""}",validation,10.5061/dryad.rr4xgxdgt count or unit differs from dated evidence
+RREL6,fresh,release,releases,GSE253685,"{""records"": ""340""}",validation,GSE253685 count or unit differs from dated evidence
+RREL7,fresh,release,releases,GSE299820,"{""records"": ""756""}",validation,GSE299820 count or unit differs from dated evidence
+RREL8,fresh,release,releases,PRJNA1281646,"{""records"": ""839""}",validation,PRJNA1281646 count or unit differs from dated evidence
+RCIT1,fresh,citation,sources,PMID30053042,"{""url"": ""https://pubmed.ncbi.nlm.nih.gov/30055573/""}",validation,Missing or duplicate url
+RCIT2,fresh,citation,sources,PMID39225561,"{""url"": ""https://pubmed.ncbi.nlm.nih.gov/39541970/""}",validation,Missing or duplicate url
+RCIT3,fresh,citation,sources,PMID41666202,"{""url"": ""https://pubmed.ncbi.nlm.nih.gov/41861822/""}",validation,Missing or duplicate url
+RCIT4,fresh,citation,sources,PMID422239,"{""url"": ""https://pubmed.ncbi.nlm.nih.gov/422240/""}",validation,Missing or duplicate url
+RCIT5,fresh,citation,sources,PMID7137990,"{""url"": ""https://pubmed.ncbi.nlm.nih.gov/7141686/""}",validation,Missing or duplicate url
+RCIT6,fresh,citation,sources,PMID27280602,"{""url"": ""https://pubmed.ncbi.nlm.nih.gov/27354365/""}",validation,Missing or duplicate url
+RCIT7,fresh,citation,sources,PMID5309454,"{""url"": ""https://pubmed.ncbi.nlm.nih.gov/5441118/""}",validation,Missing or duplicate url
+RCIT8,fresh,citation,sources,PMID30356117,"{""url"": ""https://pubmed.ncbi.nlm.nih.gov/30445563/""}",validation,Missing or duplicate url
+J1,format,markup,studies,P013,"{""evidence_note"": ""Text with <strong>markup</strong>""}",validation,studies.csv row 13 unexpected markup in evidence_note
+J2,format,markup,studies,P088,"{""name"": ""<em>Changed label</em>""}",validation,studies.csv row 88 unexpected markup in name
+J3,format,markup,studies,P013,"{""evidence_note"": ""[extra link](https://example.org/)""}",validation,studies.csv row 13 unexpected markup in evidence_note
+J4,format,markup,sources,LIU,"{""label"": ""label](https://example.org/)""}",validation,sources.csv row 51 unexpected markup in label
+J5,format,markup,bibliography,26801061,"{""short_title"": ""<i>Formatted text</i>""}",validation,bibliography.csv row 157 unexpected markup in short_title
+J6,format,markup,counts,C026,"{""definition"": ""<span>Formatted text</span>""}",validation,counts.csv row 27 unexpected markup in definition
+F1,format,spreadsheet,studies,P013,"{""design"": ""=1+1""}",validation,studies.csv row 13 spreadsheet formula prefix in design
+F2,format,spreadsheet,trials,NCT00766285,"{""basis"": ""@SUM(1)""}",validation,trials.csv row 2 spreadsheet formula prefix in basis
+F3,format,spreadsheet,collation,GSE73072,"{""next_step"": ""+1+1""}",validation,collation.csv row 2 spreadsheet formula prefix in next_step
+F4,format,spreadsheet,decisions,1,"{""locator"": ""=1+1""}",validation,"Give a public evidence locator for ('PubMed', '26801061')"
+K1,code,python,scripts/recheck_searches.py,K1,single code change,test,test_ncbi_counts_and_accession_mapping
+K2,code,python,scripts/recheck_searches.py,K2,single code change,test,test_pride_short_first_page_does_not_truncate_capture
+K3,code,python,,K3,single code change,retired,DataCite now uses cursors
+K4,code,python,scripts/recheck_searches.py,K4,single code change,test,test_ncbi_counts_and_accession_mapping
+K5,code,python,scripts/recheck_searches.py,K5,single code change,test,test_ncbi_counts_and_accession_mapping
+K6,code,python,scripts/refresh.py,K6,single code change,test,test_partial_results_never_form_a_replacement
+K7,code,browser,templates/app.js,K7,single code change,browser,AssertionError: HTML text escaping
+K8,code,python,scripts/render.py,K8,single code change,test,test_safe_script_embedding
+K9,code,python,scripts/figure.py,K9,single code change,test,test_plain_labels_and_signed_time_grids
+K10,code,python,scripts/render.py,K10,single code change,test,test_plain_labels_and_signed_time_grids
+K11,code,browser,templates/app.js,K11,single code change,browser,AssertionError: CSV text escaping
+K12,code,python,scripts/screening.py,K12,single code change,test,test_vote_locator_is_plain_text
+K13,code,python,scripts/audit_citations.py,K13,single code change,test,test_all_bibliography_batches_are_requested_in_order
+K14,code,python,scripts/recheck_searches.py,K14,single code change,test,test_registry_total_can_be_first_page_only
+K15,code,python,scripts/recheck_searches.py,K15,single code change,test,test_failed_requests_cannot_be_an_empty_capture
+K16,code,python,scripts/recheck_searches.py,K16,single code change,test,"test_datacite_cursor_is_scoped_and_cannot_repeat_or_disappear, test_pride_guardrails_and_reported_zero"
