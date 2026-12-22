@@ -9,7 +9,7 @@ This edition maps **95 records** to public evidence. **46 documented records** d
 
 ## What can be collated first
 
-Among 53 public resource records, 19 are classified as primary datasets. **15 have public files or listings**. Each has a [next action and an acceptance check](collation.csv). Access, reuse permissions, cohort eligibility and readiness to combine are separate decisions. No study-level values have been pooled.
+Among 53 public resource records, 19 are classified as primary datasets. **15 have public files or listings on record**. Current metadata remain unconfirmed for 1. Check the [dated access evidence](../data/review/access.csv) and [next actions](collation.csv). Access, reuse permissions, cohort eligibility and readiness to combine are separate decisions. No study-level values have been pooled.
 
 | Order | Listing | Stage | Next action |
 | --- | --- | --- | --- |

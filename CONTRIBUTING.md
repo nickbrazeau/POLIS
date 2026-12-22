@@ -38,6 +38,8 @@ python3 scripts/screening.py export .work/initial-A.csv --reviewer R01 --materia
 python3 scripts/screening.py export .work/initial-B.csv --reviewer R02 --material .work/neutral.csv
 ```
 
+Both link-only and augmented exports identify the edition. Use a separate file per reviewer, stage and role. An unversioned decision ledger cannot substitute for a returned worksheet. Store review drafts and proposed imports under `.work/` or in an approved location outside the checkout.
+
 Reviewers work independently until both sets of decisions are locked. Provide each reviewer only their worksheet and the protocol. The worksheets omit existing judgments and study classifications. Public sources and the catalog itself remain accessible, so the tool alone cannot guarantee blinding.
 
 - Preserve `database`, `identifier`, `stage`, `role` and `reviewer`. Codes must be 2–20 uppercase letters, digits, underscores or hyphens and start with a letter.

@@ -48,6 +48,18 @@ def edges(d):
     def edge(a, src, verb, b, target, evidence, locator):
         return dict(zip(EDGE, (a, src, verb, b, target, evidence, locator)))
 
+    for r in d['report_aliases']:
+        for field in ('pmcid', 'pmid', 'doi'):
+            if r[field]:
+                yield edge(
+                    'Report',
+                    r['source_id'],
+                    'Identified by',
+                    field.upper(),
+                    r[field],
+                    [r['source_id']],
+                    r['locator'],
+                )
     for row in d['studies']:
         pid = row['polis_id']
         for ref in row['source_ids']:
@@ -172,7 +184,9 @@ def scope_rows(d):
             scope_prompt=r['scope_check'],
             scope_sources=r['scope_sources'],
             source_types=kinds,
-            direct_locator=' / '.join(x['locator'] for x in references) or 'Review required',
+            direct_locator=d['report_checks']['wording'].get(pid, {}).get('locator')
+            or ' / '.join(x['locator'] for x in references)
+            or 'Review required',
             question=QUESTIONS[r['scope_check']],
             repeated_host_evidence='Unassessed',
             release_candidates=[x['accession'] for x in releases if x['role'] == 'Dataset'],

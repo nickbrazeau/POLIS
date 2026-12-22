@@ -1,4 +1,36 @@
 from_type,from_id,relationship,to_type,to_id,source_ids,locator
+Report,ANALYSIS,Identified by,PMCID,PMC11608262,ANALYSIS,"NCBI PMC ID Converter, article identifiers"
+Report,ANALYSIS,Identified by,PMID,39616162,ANALYSIS,"NCBI PMC ID Converter, article identifiers"
+Report,ANALYSIS,Identified by,DOI,10.1038/s41467-024-54764-3,ANALYSIS,"NCBI PMC ID Converter, article identifiers"
+Report,GIURGEA,Identified by,PMCID,PMC8844587,GIURGEA,"NCBI PMC ID Converter, article identifiers"
+Report,GIURGEA,Identified by,PMID,34423369,GIURGEA,"NCBI PMC ID Converter, article identifiers"
+Report,GIURGEA,Identified by,DOI,10.1093/infdis/jiab422,GIURGEA,"NCBI PMC ID Converter, article identifiers"
+Report,HCT,Identified by,PMCID,PMC9938741,HCT,"NCBI PMC ID Converter, article identifiers"
+Report,HCT,Identified by,PMID,36219704,HCT,"NCBI PMC ID Converter, article identifiers"
+Report,HCT,Identified by,DOI,10.1093/cid/ciac820,HCT,"NCBI PMC ID Converter, article identifiers"
+Report,LIU,Identified by,PMCID,PMC4722633,LIU,"NCBI PMC ID Converter, article identifiers"
+Report,LIU,Identified by,PMID,26801061,LIU,"NCBI PMC ID Converter, article identifiers"
+Report,LIU,Identified by,DOI,10.1186/s12859-016-0889-9,LIU,"NCBI PMC ID Converter, article identifiers"
+Report,PMC6810285,Identified by,PMCID,PMC6810285,PMC6810285,"NCBI PMC ID Converter, article identifiers"
+Report,PMC6810285,Identified by,DOI,10.1093/ofid/ofz360.2425,PMC6810285,"NCBI PMC ID Converter, article identifiers"
+Report,R-PAPER,Identified by,PMCID,PMC13375583,R-PAPER,"NCBI PMC ID Converter, article identifiers"
+Report,R-PAPER,Identified by,PMID,42387215,R-PAPER,"NCBI PMC ID Converter, article identifiers"
+Report,R-PAPER,Identified by,DOI,10.1038/s41591-026-04483-7,R-PAPER,"NCBI PMC ID Converter, article identifiers"
+Report,T-PAPER,Identified by,PMCID,PMC12375958,T-PAPER,"NCBI PMC ID Converter, article identifiers"
+Report,T-PAPER,Identified by,PMID,40768601,T-PAPER,"NCBI PMC ID Converter, article identifiers"
+Report,T-PAPER,Identified by,DOI,10.1126/scitranslmed.adt1452,T-PAPER,"NCBI PMC ID Converter, article identifiers"
+Report,VARGAS,Identified by,PMCID,PMC12637780,VARGAS,"NCBI PMC ID Converter, article identifiers"
+Report,VARGAS,Identified by,PMID,41282858,VARGAS,"NCBI PMC ID Converter, article identifiers"
+Report,VARGAS,Identified by,DOI,10.1101/2025.11.03.25339190,VARGAS,"NCBI PMC ID Converter, article identifiers"
+Report,SCHOTT,Identified by,PMCID,PMC9718543,SCHOTT,"NCBI PMC ID Converter, article identifiers"
+Report,SCHOTT,Identified by,PMID,36465279,SCHOTT,"NCBI PMC ID Converter, article identifiers"
+Report,SCHOTT,Identified by,DOI,10.1016/j.xgen.2022.100207,SCHOTT,"NCBI PMC ID Converter, article identifiers"
+Report,ECHO-13,Identified by,PMCID,PMC11404615,ECHO-13,"NCBI PMC ID Converter, article identifiers"
+Report,ECHO-13,Identified by,PMID,39225561,ECHO-13,"NCBI PMC ID Converter, article identifiers"
+Report,ECHO-13,Identified by,DOI,10.1080/17501911.2024.2375187,ECHO-13,"NCBI PMC ID Converter, article identifiers"
+Report,CHAK,Identified by,PMCID,PMC11735284,CHAK,"NCBI PMC ID Converter, article identifiers"
+Report,CHAK,Identified by,PMID,39541970,CHAK,"NCBI PMC ID Converter, article identifiers"
+Report,CHAK,Identified by,DOI,10.1016/j.immuni.2024.10.002,CHAK,"NCBI PMC ID Converter, article identifiers"
 Record,P001,Cites,Source,DUKE,DUKE,studies.source_ids
 Record,P001,Cites,Report,PMID21901105,PMID21901105,studies.source_ids
 Record,P001,Cites,Report,PMID23326326,PMID23326326,studies.source_ids
@@ -83,6 +115,10 @@ Record,P012,Cites,Report,PMID42387215,PMID42387215,studies.source_ids
 Record,P012,Cites,Report,PMID39616162,PMID39616162,studies.source_ids
 Record,P012,Cites,Report,ANALYSIS,ANALYSIS,studies.source_ids
 Record,P012,Cites,Report,R-PAPER,R-PAPER,studies.source_ids
+Record,P012,Cites,Report,PMID42277039,PMID42277039,studies.source_ids
+Record,P012,Cites,Source,EGA-ANC,EGA-ANC,studies.source_ids
+Record,P012,Cites,Source,ZEN-IM,ZEN-IM,studies.source_ids
+Record,P012,Cites,Source,ZEN-CODE,ZEN-CODE,studies.source_ids
 Record,P013,Cites,Report,PMID38729196,PMID38729196,studies.source_ids
 Record,P013,Cites,Report,PMID40966076,PMID40966076,studies.source_ids
 Record,P013,Cites,Report,PMID34768722,PMID34768722,studies.source_ids
@@ -96,6 +132,8 @@ Record,P013,Cites,Source,ECHO-DB,ECHO-DB,studies.source_ids
 Record,P013,Cites,Source,ECHO-GEO,ECHO-GEO,studies.source_ids
 Record,P013,Cites,Source,ECHO-BP,ECHO-BP,studies.source_ids
 Record,P013,Cites,Report,ECHO-13,ECHO-13,studies.source_ids
+Record,P013,Cites,Source,GEO-B,GEO-B,studies.source_ids
+Record,P013,Cites,Source,ENA-BAR,ENA-BAR,studies.source_ids
 Record,P014,Cites,Report,PMID25416753,PMID25416753,studies.source_ids
 Record,P014,Cites,Report,PMID31088926,PMID31088926,studies.source_ids
 Record,P014,Cites,Report,PMID30953061,PMID30953061,studies.source_ids
@@ -433,7 +471,7 @@ Record,P015,Population,Claim,C031,PMID30953061,"Abstract Methods, sequential enr
 Record,P015,Population,Claim,C032,PMID30055573,"Methods, Sample, and abstract Results"
 Record,P015,Population,Claim,C033,PMID27094330|NCT01971255,Figure 1 flow diagram and Table 1 title
 Claim,C033,Subset of,Claim,C082,PMID27094330|NCT01971255,Figure 1 flow diagram and Table 1 title
-Record,P016,Population,Claim,C034,PMID38193710|PMID40768601,"Study design, combined cohorts"
+Record,P016,Population,Claim,C034,PMID38193710|PMID40768601,"Results, Study Population, s2-1 paragraph 1 and Study design, s4-1 paragraph 2"
 Record,P017,Population,Claim,C035,PMID36702771,"Abstract Results, challenged participants"
 Record,P018,Population,Claim,C036,PMID33044226|PMID41939909,"Methods, Mass cytometry and clinical cohorts, Study A"
 Record,P018,Population,Claim,C037,PMID33044226,"Abstract, 35-person cohort"
@@ -549,7 +587,7 @@ Record,P012,Hold,Release,E-MTAB-13041,PMID39616162|PMID42387215|ANALYSIS|AE-1304
 Record,P012,Derived,Release,10.5281/zenodo.19682965,PMID42387215|ZEN-IM,releases.selection_note
 Record,P012,Code,Release,10.5281/zenodo.19698806,PMID42387215|ZEN-CODE,releases.selection_note
 Record,P012,Ancillary,Release,E-MTAB-15137,PMID42277039|AE-15137,releases.selection_note
-Record,P012,Ancillary,Release,EGAD50000002407,PMID42277039,releases.selection_note
+Record,P012,Ancillary,Release,EGAD50000002407,PMID42277039|EGA-ANC,releases.selection_note
 Record,P018,Dataset,Release,FR-FCM-Z2NZ,PMID33044226,releases.selection_note
 Record,P018,Derived,Release,Flu-Day-Prediction,PMID41939909|GITHUB-CY,releases.selection_note
 Record,P019,Derived,Release,Flu-Day-Prediction,PMID41939909|GITHUB-CY,releases.selection_note

@@ -109,6 +109,12 @@ def review_steps(d):
         f'{fmt(d["metrics"]["catalog_records"])} preliminary catalog records · '
         f'{fmt(flow["included"])} formal record inclusions · {fmt(flow["pending"])} pending'
     )
+    pending_metadata = d['metrics']['open_without_current_metadata']
+    caution = (
+        ' Current metadata unconfirmed for ' + ', '.join(pending_metadata) + '.'
+        if pending_metadata
+        else ''
+    )
     return headline, [
         (
             'Protocol registration',
@@ -126,7 +132,7 @@ def review_steps(d):
             'Full-text extraction',
             f'{sum(c["trace_status"] == "Located" for c in d["counts"])} of {len(d["counts"])} population claims located. Independent checking pending.',
         ),
-        ('Study and release appraisal', 'Linkage, bias and permission assessments pending.'),
+        ('Study and release appraisal', 'Linkage, bias and permission assessments pending.' + caution),
         (
             'AI use and accountability',
             'ChatGPT/Codex and Claude assisted. Human roles and sign-off pending.',
@@ -386,7 +392,9 @@ def main_catalog(d):
         '[Interactive catalog for download](index.html) · [JSON](polis.json)',
         '## What can be collated first',
         f'Among {metrics["release_records"]} public resource records, {metrics["by_role"]["Dataset"]} are classified as primary datasets. '
-        f'**{len(metrics["open_datasets"])} have public files or listings**. Each has a [next action and an acceptance check](collation.csv). '
+        f'**{len(metrics["open_datasets"])} have public files or listings on record**. '
+        f'Current metadata remain unconfirmed for {len(metrics["open_without_current_metadata"])}. '
+        'Check the [dated access evidence](../data/review/access.csv) and [next actions](collation.csv). '
         'Access, reuse permissions, cohort eligibility and readiness to combine are separate decisions. No study-level values have been pooled.',
         table(
             ['Order', 'Listing', 'Stage', 'Next action'],

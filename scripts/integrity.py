@@ -233,6 +233,54 @@ def rights(d, releases, end):
         )
 
 
+def reference_links(d, studies, sources, papers, end):
+    """Check declared links only. Multiple publications may still describe the same study."""
+    pmc = {sid for sid, r in sources.items() if urlsplit(r['url']).hostname == 'pmc.ncbi.nlm.nih.gov'}
+    aliases = indexed(d['report_aliases'], 'source_id')
+    require(set(aliases) == pmc, 'PMC sources and the identifier crosswalk differ')
+    for sid, row in aliases.items():
+        require(
+            row['pmcid']
+            and urlsplit(sources[sid]['url']).path.strip('/') == 'articles/' + row['pmcid']
+            and row['locator']
+            and (row['pmid'] or row['doi']),
+            f'{sid} unmatched full-text identifier',
+        )
+        dated(row['checked_on'], end, 'checked_on')
+        if row['pmid'] in papers:
+            paper = papers[row['pmid']]
+            require(
+                row['pmcid'] == paper['pmcid']
+                and (not row['doi'] or row['doi'].casefold() == (paper['doi'] or '').casefold()),
+                f'{sid} conflicting article aliases',
+            )
+    for r in d['releases']:
+        key = r['accession']
+        target = urlsplit(r['url'])
+        if r['repository'] != 'Cell Atlas':
+            require(
+                key.casefold() in (target.path + '?' + target.query).casefold(),
+                f'{key} mismatched accession URL',
+            )
+        if key.startswith('10.'):
+            require(
+                target.hostname == 'doi.org' and target.path.strip('/').casefold() == key.casefold(),
+                f'{key} wrong DOI destination',
+            )
+        for sid in r['source_ids']:
+            source = sources[sid]['url']
+            if r['repository'] == 'GEO' and '/geo/query/acc.cgi?acc=' in source:
+                require(source == r['url'], f'{key} conflicting GEO design link')
+    for table in ('releases', 'counts', 'overlaps', 'requests'):
+        for row in d[table]:
+            shared = [
+                set(row['source_ids']) & set(studies[pid]['source_ids']) for pid in row['study_ids']
+            ]
+            # Joint reports or follow-up requests may cite a subset of provisional parents.
+            condition = all(shared) if table in ('releases', 'overlaps') else any(shared)
+            require(condition, f'{table} requires supporting evidence in the linked record')
+
+
 def validate_evidence(d):
     studies = indexed(d['studies'], 'polis_id')
     sources = indexed(d['sources'], 'source_id')
@@ -241,6 +289,7 @@ def validate_evidence(d):
     releases = indexed(d['releases'], 'accession')
     end = date.fromisoformat(d['snapshot']['reviewed_utc'])
     trial_dates(trials, end)
+    reference_links(d, studies, sources, papers, end)
     for source in sources.values():
         controlled(source, 'type')
         require(source['label'], 'Missing source label')

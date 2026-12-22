@@ -501,7 +501,7 @@ Papargyris combines participants from NCT02755948 and NCT04204993. The former al
 Mehta cites the Temple H3N2 study for a targeted plasma metabolite analysis. Rosenheim describes a 20-person study. Neither paper establishes an additional independent longitudinal cohort. [Temple DS (2023)](https://pubmed.ncbi.nlm.nih.gov/35759279/) · [Mehta R (2025)](https://pubmed.ncbi.nlm.nih.gov/40542254/) · [Rosenheim J (2024)](https://pubmed.ncbi.nlm.nih.gov/39616162/) · [Papargyris L (2026)](https://pubmed.ncbi.nlm.nih.gov/42387215/)
 
 **Sources**<br>
-[NCT02755948](https://clinicaltrials.gov/study/NCT02755948) · [NCT04204993](https://clinicaltrials.gov/study/NCT04204993) · [Papargyris L (2026)](https://pubmed.ncbi.nlm.nih.gov/42387215/) · [Rosenheim J (2024)](https://pubmed.ncbi.nlm.nih.gov/39616162/) · [Rosenheim et al. • H3N2 analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC11608262/) · [Papargyris et al. • access statement](https://pmc.ncbi.nlm.nih.gov/articles/PMC13375583/)
+[NCT02755948](https://clinicaltrials.gov/study/NCT02755948) · [NCT04204993](https://clinicaltrials.gov/study/NCT04204993) · [Papargyris L (2026)](https://pubmed.ncbi.nlm.nih.gov/42387215/) · [Rosenheim J (2024)](https://pubmed.ncbi.nlm.nih.gov/39616162/) · [Rosenheim et al. • H3N2 analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC11608262/) · [Papargyris et al. • access statement](https://pmc.ncbi.nlm.nih.gov/articles/PMC13375583/) · [Broderick CM (2026)](https://pubmed.ncbi.nlm.nih.gov/42277039/) · [EGA • ancillary study and dataset listing](https://ega-archive.org/studies/EGAS50000001677) · [Imperial MEFISTO archive](https://doi.org/10.5281/zenodo.19682965) · [Zenodo • Imperial code metadata](https://zenodo.org/records/19698806)
 
 <a id="P013"></a>
 
@@ -570,7 +570,7 @@ Wang names FLU010 and describes 18 placebo donors. The dbGaP collection covers m
 Wang cites the Gündüz preprint as the companion analysis. The mixed GSE306525 design lists five influenza donors. Check for overlap with PRJNA1276501 before combining. [Gündüz IB (2025)](https://pubmed.ncbi.nlm.nih.gov/40964403/)
 
 **Sources**<br>
-[NCT03883113](https://clinicaltrials.gov/study/NCT03883113) · [Evans TG (2024)](https://pubmed.ncbi.nlm.nih.gov/38729196/) · [Thistlethwaite W (2025)](https://pubmed.ncbi.nlm.nih.gov/40966076/) · [Goldstein N (2021)](https://pubmed.ncbi.nlm.nih.gov/34768722/) · [Dryad • FLU010 metadata](https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.rr4xgxdgt) · [Wang W (2026)](https://pubmed.ncbi.nlm.nih.gov/41593234/) · [Gündüz IB (2025)](https://pubmed.ncbi.nlm.nih.gov/40964403/) · [Schuetter J (2024)](https://pubmed.ncbi.nlm.nih.gov/39225561/) · [Wang et al. • exposure cohorts and data statement](https://www.nature.com/articles/s41588-025-02479-6) · [Wang • references 13, 52 and 53](https://api.crossref.org/works/10.1038/s41588-025-02479-6) · [dbGaP • phs003204.v1.p1](https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs003204.v1.p1) · [GEO • GSE306525](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE306525) · [NCBI • PRJNA1311046 study description](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1311046) · [Schuetter et al. • FLU010 analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC11404615/) · [EudraCT 2018-004015-49 • FLU010](https://www.clinicaltrialsregister.eu/ctr-search/trial/2018-004015-49/BE)
+[NCT03883113](https://clinicaltrials.gov/study/NCT03883113) · [Evans TG (2024)](https://pubmed.ncbi.nlm.nih.gov/38729196/) · [Thistlethwaite W (2025)](https://pubmed.ncbi.nlm.nih.gov/40966076/) · [Goldstein N (2021)](https://pubmed.ncbi.nlm.nih.gov/34768722/) · [Dryad • FLU010 metadata](https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.rr4xgxdgt) · [Wang W (2026)](https://pubmed.ncbi.nlm.nih.gov/41593234/) · [Gündüz IB (2025)](https://pubmed.ncbi.nlm.nih.gov/40964403/) · [Schuetter J (2024)](https://pubmed.ncbi.nlm.nih.gov/39225561/) · [Wang et al. • exposure cohorts and data statement](https://www.nature.com/articles/s41588-025-02479-6) · [Wang • references 13, 52 and 53](https://api.crossref.org/works/10.1038/s41588-025-02479-6) · [dbGaP • phs003204.v1.p1](https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs003204.v1.p1) · [GEO • GSE306525](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE306525) · [NCBI • PRJNA1311046 study description](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1311046) · [Schuetter et al. • FLU010 analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC11404615/) · [EudraCT 2018-004015-49 • FLU010](https://www.clinicaltrialsregister.eu/ctr-search/trial/2018-004015-49/BE) · [GEO • GSE299820 design](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE299820) · [ENA • Barinthus umbrella](https://www.ebi.ac.uk/ena/browser/view/PRJNA1281646)
 
 <a id="P014"></a>
 
@@ -689,7 +689,7 @@ The study dates and protocol 19-I-0058 favor NCT03845231. Both papers cite NCT01
 
 | Claim | Population | People | Applies to | Definition | Sources | Trace |
 | --- | --- | --- | --- | --- | --- | --- |
-| C034 | Challenged · Observed | 74 | P016 | Mucosal study population in the publications. Protocol-to-registry link under review. | [Bean R (2024)](https://pubmed.ncbi.nlm.nih.gov/38193710/) · [Walters KA (2025)](https://pubmed.ncbi.nlm.nih.gov/40768601/) | [Bean R (2024)](https://pubmed.ncbi.nlm.nih.gov/38193710/) · Study design, combined cohorts |
+| C034 | Challenged · Observed | 74 | P016 | Mucosal study population in the publications. Protocol-to-registry link under review. | [Bean R (2024)](https://pubmed.ncbi.nlm.nih.gov/38193710/) · [Walters KA (2025)](https://pubmed.ncbi.nlm.nih.gov/40768601/) | [Bean R (2024)](https://pubmed.ncbi.nlm.nih.gov/38193710/) · Results, Study Population, s2-1 paragraph 1 and Study design, s4-1 paragraph 2 |
 
 | Registration | Link | Evidence field |
 | --- | --- | --- |
@@ -773,7 +773,7 @@ Rahil reports 35 volunteers and 381 profiles. Study A in the later two-study ana
 
 | Record | Role and access | Recorded measurement | Selection rule | Analysis / redistribution |
 | --- | --- | --- | --- | --- |
-| [FR-FCM-Z2NZ](https://flowrepository.org/id/FR-FCM-Z2NZ) | Dataset · Open | Mass cytometry | FlowRepository lists a public FCS download. The count is from the paper. Verify the raw file to profile mapping before import. | Undetermined / Undetermined |
+| [FR-FCM-Z2NZ](https://flowrepository.org/id/FR-FCM-Z2NZ) | Dataset · Open | Mass cytometry | Earlier public listing reported. The repository could not be rechecked on 22 December 2026. The count is from the paper. Verify current access and file-to-profile mapping. | Undetermined / Undetermined |
 | [Flu-Day-Prediction](https://github.com/davemcilwain/Flu-Day-Prediction) | Derived · Open | Mass cytometry | WCCT and VXA feature tables are secondary outputs for two existing cohorts. | Undetermined / Undetermined |
 
 **Secondary analysis · P018, P019**<br>

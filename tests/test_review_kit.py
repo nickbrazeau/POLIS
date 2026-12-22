@@ -88,6 +88,21 @@ class Materials(LocalTest):
         with self.assertRaisesRegex(ValueError, 'Malformed'):
             s.validate_vote(rows[0], FRAME, DAY)
 
+    def test_formal_sheets_require_the_edition_and_one_reviewer(self):
+        a, b = list(FRAME)[:2]
+        simple = self.sheet('legacy.csv', s.FIELDS, [response(a)])
+        with self.assertRaisesRegex(ValueError, 'edition'):
+            s.read_decisions(simple, worksheet=True, edition=EDITION)
+        fields = s.FIELDS + ('edition',)
+        v1, v2 = dict(response(a), edition=EDITION), dict(response(b, 'YY'), edition=EDITION)
+        plain = self.sheet('plain.csv', fields, [v1])
+        self.assertEqual(s.read_decisions(plain, worksheet=True, edition=EDITION), [response(a)])
+        with self.assertRaisesRegex(ValueError, 'edition'):
+            s.read_decisions(plain, worksheet=True, edition='older')
+        mixed = self.sheet('mixed.csv', fields, [v1, v2])
+        with self.assertRaisesRegex(ValueError, 'separate worksheet'):
+            s.read_decisions(mixed, worksheet=True, edition=EDITION)
+
     def test_missing_fields_unsafe_content_and_duplicate_records(self):
         row = next(iter(CACHE.values()))
         for change, reason in [

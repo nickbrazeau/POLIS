@@ -50,6 +50,14 @@ Each row is a repository record. A complete candidate has both a local code and 
 4. GSE299820 has no usable person–day pair in the tested fields. A title token and treatment alone do not supply a visit key. Check the [Dryad companion](https://doi.org/10.5061/dryad.rr4xgxdgt) under its own terms.
 5. In GSE306525, 20 titles carry influenza donor codes. Fifteen include an explicit day and five use a descriptive label. A numeric suffix alone does not establish a day. The remaining 72 records are outside the title-based candidate set. This filter does not decide eligibility. Check overlap with the other chromatin release.
 
+## What the release-level checks cover
+
+The [archive snapshot](../data/review/resource_totals.csv) and [checking script](../scripts/audit_resources.py) compare 12 GEO series, four BioStudies records and five ENA projects. They use the repository's own unit. The GEO check also covers the linked project, platform and publication date. Two captures agreed for all 21 totals and for the 11 [linked PMC identifiers](../data/review/report_aliases.csv). These checks apply to selected fields. An umbrella project can contain other experiments, and an archive sample count can exceed the number of participants.
+
+Across all 53 resources the [access ledger](../data/review/access.csv) records 51 metadata checks, one report check and one earlier listing carried forward. The COVID19-CellAtlas reference comes from a paper. A portal alone does not identify the deposit. The FlowRepository listing FR-FCM-Z2NZ could not be confirmed on two attempts. The [paper](https://pubmed.ncbi.nlm.nih.gov/33044226/) describes 381 profiles. A file inventory and a profile count are different quantities. Keep the worklist item on hold. No analysis or redistribution decision has been made for any resource.
+
+The [report checks](../data/review/report_checks.json) preserve five located population counts and their source-specific definitions, the four DEE groups from [Liu Table 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC4722633/#Tab1), and the six publication and five registry locations that support the wording flags. The [script](../scripts/audit_reports.py) checks that the two parts of C061 reconcile and that the report refers to the same randomized and challenged population. A wording match identifies a passage for the reviewer. It cannot confirm the eligibility of an arm.
+
 ## Repeat the check
 
 Run `python3 scripts/audit_metadata.py --check` in an environment with public internet access. Without `--check`, the script writes aggregate JSON to standard output. Inspect a proposed change in the ignored working directory before updating the saved evidence. `make check` uses only the frozen aggregate results and synthetic fixtures. Keep retrieval dates, version pins, unmatched and ambiguous totals together. A changed source layout, no longer available record or a new discrepancy requires review.

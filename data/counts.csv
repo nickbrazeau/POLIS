@@ -32,7 +32,7 @@ P014|P015,Profiled,83,Combined PBL transcriptomics analysis.,PMID31088926,C030,O
 P014|P015,Repeated,7,Returning volunteers who contributed distinct episodes to both NIH protocols.,PMID30953061,C031,Observed,,PMID30953061,"Abstract Methods, sequential enrollment",Located,2026-12-22,
 P015,Analyzed,65,Diary report population. The symptomatic subset is smaller.,PMID30055573,C032,Observed,,PMID30055573,"Methods, Sample, and abstract Results",Located,2026-12-22,
 P015,Analyzed,65,Primary analysis after six post-challenge exclusions. Keep separate from diary analyses.,PMID27094330|NCT01971255,C033,Observed,C082,PMID27094330,Figure 1 flow diagram and Table 1 title,Located,2026-12-22,
-P016,Challenged,74,Mucosal study population in the publications. Protocol-to-registry link under review.,PMID38193710|PMID40768601,C034,Observed,,PMID38193710,"Study design, combined cohorts",Located,2026-12-22,
+P016,Challenged,74,Mucosal study population in the publications. Protocol-to-registry link under review.,PMID38193710|PMID40768601,C034,Observed,,PMID38193710,"Results, Study Population, s2-1 paragraph 1 and Study design, s4-1 paragraph 2",Located,2026-12-22,
 P017,Challenged,76,Multicenter total. Duke’s site-specific number remains unknown.,PMID36702771,C035,Observed,,PMID36702771,"Abstract Results, challenged participants",Located,2026-12-22,
 P018,Profiled,35,Study A in the derived analysis.,PMID33044226|PMID41939909,C036,Observed,,PMID41939909,"Methods, Mass cytometry and clinical cohorts, Study A",Located,2026-12-22,
 P018,Challenged,35,"H1N1 clinical cohort, also used in the cytometry analysis.",PMID33044226,C037,Observed,,PMID33044226,"Abstract, 35-person cohort",Located,2026-12-22,

@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Optional Playwright test of the local catalog. No server, internet or test data required."""
+
 import argparse
 import csv
 import json
@@ -11,6 +12,19 @@ ROOT = Path(__file__).resolve().parents[1]
 CATALOG = (ROOT / 'catalog/index.html').as_uri()
 DATA = json.loads((ROOT / 'catalog/polis.json').read_text(encoding='utf-8'))
 METRICS = DATA['metrics']
+
+
+def verify_sentinels(page):
+    """Plain text stays escaped in HTML. Arithmetic-like labels stay text in CSV."""
+    page.goto(CATALOG)
+    assert page.evaluate("() => e('A & B')") == 'A &amp; B', 'HTML text escaping'
+    cases = ['=1+1', '+2', '-3', '@label', 'A, "quoted" label', 'A & B']
+    with page.expect_download() as download:
+        page.evaluate("labels => writeCSV(labels.map(value => ({value})), 'labels')", cases)
+    assert download.value.failure() is None
+    with download.value.path().open(encoding='utf-8-sig', newline='') as handle:
+        rows = [row['value'] for row in csv.DictReader(handle)]
+    assert rows == ["'" + v for v in cases[:4]] + cases[4:], 'CSV text escaping'
 
 
 def verify(page, width, deep=False):
@@ -54,7 +68,7 @@ def verify(page, width, deep=False):
     layout()
     status = page.locator('#review-status')
     assert DATA['search_run']['finished_utc'][:10] in status.inner_text()
-    assert f"{DATA['review_status']['included']:,} formal record inclusions" in status.inner_text()
+    assert f'{DATA["review_status"]["included"]:,} formal record inclusions' in status.inner_text()
     status.locator('summary').click()
     assert status.locator('dt:visible').count() == 6
     assert 'AI use and accountability' in status.inner_text()
@@ -119,6 +133,10 @@ def verify(page, width, deep=False):
         assert [r['accession'] for r in exported] == METRICS['open_datasets']
     tab('releases')
     assert rows() == len(DATA['releases'])
+    for accession in METRICS['open_without_current_metadata']:
+        search(accession)
+        evidence = next(row for row in DATA['access'] if row['accession'] == accession)
+        assert evidence['evidence_type'] in page.locator('#results').inner_text()
     search('GSE73072')
     page.locator('#results [data-open="P001"]').first.click()
     assert 'Pro00006750' in page.locator('#detailBody').text_content()
@@ -225,6 +243,9 @@ def main():
     parser.add_argument(
         '--channel', default='chrome', help='Chrome by default. Use chromium for bundled browser.'
     )
+    parser.add_argument(
+        '--sentinels-only', action='store_true', help='Check text handling and export only'
+    )
     args = parser.parse_args()
     with sync_playwright() as p:
         browser = p.chromium.launch(channel=args.channel, headless=True)
@@ -241,10 +262,15 @@ def main():
                 'request',
                 lambda req: issues.append(req.url) if req.url.startswith(('http:', 'https:')) else None,
             )
-            verify(page, w, deep=w == 1390)
+            if w == 1390:
+                verify_sentinels(page)
+            if not args.sentinels_only:
+                verify(page, w, deep=w == 1390)
             assert not issues, issues
             print(f'Passed offline browser checks at {w} × {h}.', flush=True)
             context.close()
+            if args.sentinels_only:
+                break
         browser.close()
 
 

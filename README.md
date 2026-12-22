@@ -15,7 +15,7 @@ POLIS maps public evidence about human influenza challenge studies. It connects 
 | Search validation | Known items checked. Independent validation and specialist review pending. |
 | Independent screening | 0 decisions recorded for 3,289 queued records. |
 | Full-text extraction | 96 of 96 population claims located. Independent checking pending. |
-| Study and release appraisal | Linkage, bias and permission assessments pending. |
+| Study and release appraisal | Linkage, bias and permission assessments pending. Current metadata unconfirmed for FR-FCM-Z2NZ. |
 | AI use and accountability | ChatGPT/Codex and Claude assisted. Human roles and sign-off pending. |
 <!-- end review status -->
 
@@ -42,7 +42,7 @@ For interactive search, [download the project](https://github.com/nickbrazeau/PO
 
 A catalog entry can represent a study family, a follow-up analysis or a lead that falls outside the first synthesis. **Documented** means public evidence supports the existence of a human influenza A study. It still needs an eligibility decision. The [current totals](catalog/README.md) count records, resources and search results separately.
 
-**Open** describes a public file or listing. Access conditions, permission to redistribute, participant linkage and eligibility are separate checks. The [public Woods pilot](data/review/pilot.csv) illustrates this distinction. The four influenza groups in [GSE73072](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE73072) agree in aggregate with the [HR-VILAGE study metadata](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/blob/c68349578b97af04d1102eac5ad9f30f85362c53/study_meta.csv). Other respiratory groups share that accession. Counts alone cannot establish individual identity.
+**Open** includes current and previously reported public listings. Check the date and evidence level in the [access ledger](data/review/access.csv). Access conditions, permission to redistribute, participant linkage and eligibility are separate checks. The [public Woods pilot](data/review/pilot.csv) illustrates this distinction. The four influenza groups in [GSE73072](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE73072) agree in aggregate with the [HR-VILAGE study metadata](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/blob/c68349578b97af04d1102eac5ad9f30f85362c53/study_meta.csv). Other respiratory groups share that accession. Counts alone cannot establish individual identity.
 
 ## Reproduce this checkout
 

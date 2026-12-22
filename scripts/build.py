@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Build the synchronized POLIS catalog offline, or verify it with --check."""
+
 import argparse
 from hashlib import sha256
 import json
@@ -25,9 +26,32 @@ def checksums(outputs):
     """Hash public inputs and generated products with stable, repository-relative names."""
     names = ['data/' + name + '.csv' for name in BASE]
     names += ['data/review/' + name + '.csv' for name in REVIEW + ['decisions']]
-    names += ['data/review/run.json', 'data/review/snapshot.json', 'data/review/metadata_audit.json']
+    names += [
+        'data/review/run.json',
+        'data/review/snapshot.json',
+        'data/review/metadata_audit.json',
+        'data/review/report_checks.json',
+    ]
     names += ['templates/' + name for name in ('app.js', 'style.css', 'index.html')]
     names += ['LICENSE.md', 'LICENSES/MIT.txt', 'LICENSES/CC-BY-4.0.txt']
+    names += [
+        '.gitattributes',
+        '.gitignore',
+        'CHANGELOG.md',
+        'CITATION.cff',
+        'CONTRIBUTING.md',
+        'Makefile',
+        'data/schema.json',
+    ]
+    for pattern in (
+        'docs/*.md',
+        'docs/quality/*.csv',
+        'scripts/*.py',
+        'tests/*.py',
+        'data/review/history/**/*.csv',
+        'data/review/history/**/*.json',
+    ):
+        names.extend(p.relative_to(ROOT).as_posix() for p in ROOT.glob(pattern) if p.is_file())
     files = {name: (ROOT / name).read_bytes() for name in names}
     files.update({name: contents.encode('utf-8') for name, contents in outputs.items()})
     return ''.join(f'{sha256(files[name]).hexdigest()}  {name}\n' for name in sorted(files))
@@ -83,13 +107,13 @@ def main():
         return 1
     stats = data['metrics']
     print(
-        f"Validated {stats['catalog_records']} records, {stats['release_records']} resources, "
-        f"{stats['population_claims']} population claims and {stats['evidence_sources']} sources."
+        f'Validated {stats["catalog_records"]} records, {stats["release_records"]} resources, '
+        f'{stats["population_claims"]} population claims and {stats["evidence_sources"]} sources.'
     )
     print(
-        f"All {len(outputs)} products match."
+        f'All {len(outputs)} products match.'
         if args.check
-        else f"Updated {len(pending)} of {len(outputs)} products."
+        else f'Updated {len(pending)} of {len(outputs)} products.'
     )
     return 0
 

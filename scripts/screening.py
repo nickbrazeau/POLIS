@@ -110,8 +110,10 @@ def read_decisions(path, *, worksheet=False, edition=None):
     with path.open(encoding='utf-8-sig', newline='') as f:
         reader = csv.DictReader(f)
         header = tuple(reader.fieldnames or ())
-        augmented = worksheet and header == FIELDS + CONTEXT
+        augmented = worksheet and header in (FIELDS + ('edition',), FIELDS + CONTEXT)
         require(header == FIELDS or augmented, f'{path.name} needs the standard decision header')
+        if worksheet and edition:
+            require(augmented, 'A returned worksheet must identify its edition')
         rows = []
         for number, row in enumerate(reader, 2):
             require(
@@ -141,6 +143,11 @@ def read_decisions(path, *, worksheet=False, edition=None):
                 f'{path.name} row {number} contains extra space or newline',
             )
             rows.append(row)
+    if worksheet and edition:
+        require(
+            len({(r['reviewer'], r['role'], r['stage']) for r in rows}) <= 1,
+            'Use a separate worksheet for each reviewer, role and stage',
+        )
     return rows
 
 
@@ -436,15 +443,20 @@ def main():
             )
             print(f'Staged {len(retired)} retired votes. Published decisions unchanged.')
             return
+        from materials import private
+
+        args.output = private(args.output)
         fields = FIELDS
         if args.command == 'export':
             rows = list(worksheet(d, args.reviewer, args.stage, args.role))
             if args.material:
-                from materials import private, read_cache
+                from materials import read_cache
 
-                args.output = private(args.output)
                 rows = list(attach_material(rows, read_cache(args.material, d)))
                 fields += CONTEXT
+            else:
+                fields += ('edition',)
+                rows = [dict(row, edition=d['snapshot']['version']) for row in rows]
         else:
             votes = [
                 v

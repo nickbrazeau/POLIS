@@ -2,7 +2,7 @@
 
 [Catalog](../catalog/README.md) · [Methods](protocol.md) · [Rebuild and update](update.md)
 
-The editable sources live under `data/`. Files in `catalog/` are derived. CSV files use UTF-8, a header row and comma delimiters. Read accession numbers, PMIDs, query IDs, protocol identifiers and dates as text to preserve their spelling and precision. A blank field means unknown or inapplicable. A reported zero is meaningful. The year and its basis travel together.
+The editable sources live under `data/`. The [schema](../data/schema.json) declares ordered columns, protocol version and scope. The decision ledger has a dedicated [reviewer schema](../scripts/screening.py). Amend the definitions and document a migration when changing fields. Files in `catalog/` are derived. CSV files use UTF-8, a header row and comma delimiters. Read accession numbers, PMIDs, query IDs, protocol identifiers and dates as text to preserve their spelling and precision. A blank field means unknown or inapplicable. A reported zero is meaningful. The year and its basis travel together.
 
 ## Keys and relationships
 
@@ -47,6 +47,9 @@ The lists `study_ids`, `source_ids`, `scope_sources`, `review_sources`, `claim_i
 | [Study and analysis groups](../data/review/groups.csv) | `group_id` describes a study, arm or analysis within one catalog record. Claim IDs connect explicitly defined populations and a shared evidence source. This is a partial set of examples. Unlisted arms remain to be assessed. |
 | [Registration links](../data/review/registrations.csv) | One evidence record and source pair. Only Linked entries populate the study index. Related, Separate and Conflict preserve contextual references without assigning a study. |
 | [Correction ledger](../data/review/corrections.csv) | Target and field, referenced evidence, locator, action, reason and date. Queue and Hold retain unresolved leads. |
+| [Full-text aliases](../data/review/report_aliases.csv) | Each linked PMC source has a PMCID and its known PMID or DOI. Several source links may describe the same report. |
+| [Archive totals](../data/review/resource_totals.csv) | Dated source, locator, accession, count and unit for structured checks. GEO entries retain project, platform and publication date. A sample, experiment, file and participant are distinct units. |
+| [Report checks](../data/review/report_checks.json) | Selected aggregate count claims, two-part reconciliation, the four published DEE groups and source locations for wording flags. These checks do not decide eligibility. |
 | [PubMed notices](../data/review/notices.csv) | Cited PMID, notice type and linked PMID. Self denotes a publication type. Reciprocal links are preserved and numerical targets enter the queue once. Inspect the notice before altering an interpretation. |
 | [Access evidence](../data/review/access.csv) | One row per resource. Listed access, count and unit are frozen separately. Evidence type distinguishes checks of metadata or reports from prior classifications. An affirmative analysis or redistribution decision requires the exact use, supporting source, named reviewer code and decision date. |
 | [Metadata audit](../data/review/metadata_audit.json) | Public aggregate comparisons at the pinned revision. [Methods and limitations](metadata-audit.md) identify denominators, label definitions, missing data and repeated observations. |

@@ -1,0 +1,25 @@
+{
+  "edition": "2026-12-22.2",
+  "finished_utc": "2026-12-22T19:45:12Z",
+  "sources": {
+    "HCT-DATA": {
+      "endpoint": "https://api.github.com/repos/1DaySooner/HCTSystematicReview/commits/HEAD",
+      "latest": "7df469c05b0e73b4232847268c4080260866013c",
+      "pinned": "7df469c05b0e73b4232847268c4080260866013c",
+      "status": "unchanged"
+    },
+    "HR": {
+      "endpoint": "https://huggingface.co/api/datasets/xuejun72/HR-VILAGE-3K3M",
+      "latest": "c68349578b97af04d1102eac5ad9f30f85362c53",
+      "pinned": "c68349578b97af04d1102eac5ad9f30f85362c53",
+      "status": "unchanged"
+    },
+    "HROVER": {
+      "endpoint": "https://api.github.com/repos/XuejunSun98/HR-VILAGE-3K3M/commits/HEAD",
+      "latest": "c8d0eb9616f2ad60f30c9882928798a9cd209130",
+      "pinned": "c8d0eb9616f2ad60f30c9882928798a9cd209130",
+      "status": "unchanged"
+    }
+  },
+  "started_utc": "2026-12-22T19:45:11Z"
+}

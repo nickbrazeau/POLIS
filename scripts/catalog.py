@@ -32,6 +32,8 @@ REVIEW = [
     'hr_mixed',
     'bibliography',
     'related_reports',
+    'report_aliases',
+    'resource_totals',
     'pilot',
     'additional',
     'registrations',
@@ -97,7 +99,24 @@ def public_url(value):
     )
 
 
-def read_table(path):
+def plain_cell(value, key, where):
+    """Public table cells contain plain text. Keep signed numeric time grids usable."""
+    require(all(c.isprintable() for c in value), f'{where} control character in {key}')
+    if value.startswith(('=', '+', '-', '@')):
+        numeric = (
+            key == 'observed_days'
+            and re.fullmatch(r'-?\d+(\.\d+)?(, *-?\d+(\.\d+)?)*', value)
+            or key == 'observed_hours'
+            and re.fullmatch(r'-?\d+(\|-?\d+)*', value)
+        )
+        require(numeric, f'{where} spreadsheet formula prefix in {key}')
+    if key != 'query':
+        require(
+            not re.search(r'</?[A-Za-z][^>]*>|\]\s*\(', value), f'{where} unexpected markup in {key}'
+        )
+
+
+def read_table(path, *, columns=None):
     """Keep source dates and identifiers verbatim. Empty scalar fields are null."""
     result = []
     with path.open(encoding='utf-8', newline='') as handle:
@@ -108,6 +127,8 @@ def read_table(path):
             and len(rows.fieldnames) == len(set(rows.fieldnames)),
             f'{path.name} has a missing or duplicate header',
         )
+        if columns is not None:
+            require(rows.fieldnames == columns, f'{path.name} differs from the declared column schema')
         for i, row in enumerate(rows, 2):
             where = f'{path.name} row {i}'
             require(
@@ -115,6 +136,7 @@ def read_table(path):
             )
             for key, val in row.items():
                 require(val == val.strip(), f'{where} has extra space in {key}')
+                plain_cell(val, key, where)
                 if key in MANY:
                     row[key] = val.split('|') if val else []
                 elif key == 'observed_days':
@@ -141,13 +163,18 @@ def indexed(records, key):
 def load_data(folder=DATA):
     from screening import read_decisions
 
-    tables = {k: read_table(folder / f'{k}.csv') for k in BASE}
-    for name in REVIEW:
-        tables[name] = read_table(folder / 'review' / f'{name}.csv')
+    schema = json.loads((folder / 'schema.json').read_text(encoding='utf-8'))
+    paths = {k: f'{k}.csv' for k in BASE}
+    paths.update({k: f'review/{k}.csv' for k in REVIEW})
+    require(set(schema.get('columns', {})) == set(paths.values()), 'Incomplete catalog schema')
+    tables = {
+        k: read_table(folder / path, columns=schema['columns'][path]) for k, path in paths.items()
+    }
     return {
         'decisions': read_decisions(folder / 'review/decisions.csv'),
         'snapshot': json.loads((folder / 'review/snapshot.json').read_text(encoding='utf-8')),
         'search_run': json.loads((folder / 'review/run.json').read_text(encoding='utf-8')),
+        'report_checks': json.loads((folder / 'review/report_checks.json').read_text(encoding='utf-8')),
         'metadata_audit': json.loads(
             (folder / 'review/metadata_audit.json').read_text(encoding='utf-8')
         ),
@@ -161,7 +188,25 @@ def load_data(folder=DATA):
     }
 
 
-def validate(d):
+def validate_edition(snapshot, schema):
+    for field in ('scope', 'protocol_version'):
+        require(
+            snapshot.get(field) and snapshot[field] == schema.get(field), f'Unreviewed {field} change'
+        )
+    stamp = snapshot.get('reviewed_utc', '')
+    require(
+        isinstance(stamp, str) and date.fromisoformat(stamp).isoformat() == stamp,
+        'Expected a UTC calendar date',
+    )
+    require(
+        re.fullmatch(re.escape(stamp) + r'\.[1-9][0-9]*', snapshot.get('version', '') or ''),
+        'Edition must be the review date and a positive revision number',
+    )
+    for field in ('backbone_revision', 'hct_revision'):
+        require(re.fullmatch('[a-f0-9]{40}', snapshot.get(field, '') or ''), f'Unpinned {field}')
+
+
+def validate(d, *, schema_path=DATA / 'schema.json'):
     studies = indexed(d['studies'], 'polis_id')
     sources = indexed(d['sources'], 'source_id')
     indexed(d['sources'], 'url')
@@ -205,6 +250,7 @@ def validate(d):
             f'{ref} related article needs reciprocal study links',
         )
     scope = d['snapshot']
+    validate_edition(scope, json.loads(schema_path.read_text(encoding='utf-8')))
     for tag, record in [('backbone_revision', 'HR'), ('hct_revision', 'HCT-DATA')]:
         require(scope[tag] in sources[record]['url'], f'Snapshot mismatch for {tag}')
     for table in BASE + REVIEW:
@@ -266,6 +312,8 @@ def validate(d):
         require(r['year'] is not None or r['year_basis'].startswith('Undated'), f'{pid} missing year')
         require((r['layer'] == 'Backbone') == (pid in hr), f'{pid} inconsistent HR membership')
         require(set(r['scope_sources']) <= set(r['source_ids']), f'{pid} missing scope evidence')
+        named = set(re.findall(r'\bH[13]N[12]\b', r['name']))
+        require(not named or named <= set(r['subtype']), f'{pid} subtype contradicts the catalog label')
         if r['disposition'] == 'Documented':
             require(any(x.startswith('PMID') for x in r['source_ids']), f'{pid} needs a publication')
             require(set(r['subtype']) <= {'H1N1', 'H3N2', 'Influenza A'}, f'{pid} review scope first')
@@ -274,6 +322,10 @@ def validate(d):
         require((r['records'] is None) == (r['unit'] is None), f'{key} missing count or unit')
         require(r['records'] is None or r['records'] > 0, f'{key} invalid count')
         if r['role'] == 'Dataset':
+            require(
+                all(set(r['modalities']) <= set(studies[pid]['modalities']) for pid in r['study_ids']),
+                f'{key} dataset modality absent from linked study',
+            )
             require(
                 not any(
                     studies[p]['disposition'] in ('Watch', 'Anchor', 'Excluded', 'Pipeline')
@@ -301,6 +353,15 @@ def validate(d):
             r['observed_days'] == sorted(set(r['observed_days'])), f'{pid} invalid observation times'
         )
         require(r['observations'] >= r['subjects'] > 0, f'{pid} invalid subject count')
+        # Compare time coverage only for explicitly full-series extracts.
+        if r['accession'] in {'GSE61754', 'GSE90732'}:
+            summary = detail.get(r['accession'])
+            require(
+                summary
+                and len(r['observed_days']) == summary['time_labels']
+                and r['observations'] == summary['samples'],
+                f'{pid} full-series coverage mismatch',
+            )
         require(
             any(
                 c['study_ids'] == [pid]
@@ -322,9 +383,17 @@ def validate(d):
     )
     protocols = indexed(d['dee_protocols'], 'polis_id')
     require(set(protocols) == set(DEES), 'Review the DEE crosswalk')
+    for record in d['pilot']:
+        pid = record['polis_id']
+        require(
+            pid in studies and studies[pid]['subtype'] == [record['virus_label']],
+            f'{pid} pilot subtype mismatch',
+        )
     for pid, r in protocols.items():
         require(
-            hr[pid]['subjects'] == r['report_people']
+            pid in hr
+            and pid in studies
+            and hr[pid]['subjects'] == r['report_people']
             and r['label'] == studies[pid]['name']
             and studies[pid]['year'] == r['report_year']
             and r['source_ids'],
@@ -456,6 +525,13 @@ def validate(d):
     from audit_metadata import validate_snapshot
 
     validate_snapshot(d)
+    from audit_resources import validate_totals
+    from audit_reports import validate_reports
+    from audit_versions import revisions
+
+    revisions(d)
+    validate_totals(d)
+    validate_reports(d)
     from screening import reconcile
 
     _, d['review_status'] = reconcile(d)
@@ -515,6 +591,11 @@ def statistics(d):
         'by_role': frequency(d['releases'], 'role'),
         'dataset_access': frequency(primary, 'access'),
         'open_datasets': resources,
+        'open_without_current_metadata': sorted(
+            r['accession']
+            for r in d['access']
+            if r['accession'] in resources and r['evidence_type'] != 'Metadata checked'
+        ),
         'geo_series': len(d['geo']),
         'hr_rows': len(d['hr_vilage']),
         'hr_series': len({r['accession'] for r in d['hr_vilage']}),
@@ -539,6 +620,6 @@ def statistics(d):
 
 def catalog(folder=DATA):
     data = load_data(folder)
-    validate(data)
+    validate(data, schema_path=folder / 'schema.json')
     data['metrics'] = statistics(data)
     return data

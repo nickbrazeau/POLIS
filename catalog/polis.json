@@ -449,6 +449,92 @@
     "complete": true,
     "finished_utc": "2026-12-22T18:10:22Z"
   },
+  "report_checks": {
+    "checked_on": "2026-12-22",
+    "counts": {
+      "C026": 145,
+      "C027": 118,
+      "C034": 74,
+      "C035": 76,
+      "C061": 161
+    },
+    "liu_table_1": {
+      "DEE2": {
+        "people": 17,
+        "protocol": "Pro00006750",
+        "visits": 21,
+        "year": 2009
+      },
+      "DEE3": {
+        "people": 24,
+        "protocol": "Pro00018132",
+        "visits": 20,
+        "year": 2009
+      },
+      "DEE4": {
+        "people": 19,
+        "protocol": "Pro00019238",
+        "visits": 21,
+        "year": 2010
+      },
+      "DEE5": {
+        "people": 21,
+        "protocol": "Pro00029521",
+        "visits": 23,
+        "year": 2011
+      }
+    },
+    "parts": [
+      20,
+      141
+    ],
+    "wording": {
+      "P006": {
+        "locator": "PubMed abstract, terminology check",
+        "source_id": "PMID25645025"
+      },
+      "P014": {
+        "locator": "PubMed abstract, terminology check",
+        "source_id": "PMID25416753"
+      },
+      "P015": {
+        "locator": "PubMed abstract, terminology check",
+        "source_id": "PMID27094330"
+      },
+      "P018": {
+        "locator": "ClinicalTrials.gov, armsInterventionsModule, identificationModule",
+        "source_id": "NCT04106817"
+      },
+      "P019": {
+        "locator": "ClinicalTrials.gov, descriptionModule",
+        "source_id": "NCT02918006"
+      },
+      "P020": {
+        "locator": "ClinicalTrials.gov, armsInterventionsModule",
+        "source_id": "NCT02071329"
+      },
+      "P028": {
+        "locator": "PubMed abstract, terminology check",
+        "source_id": "PMID30770534"
+      },
+      "P035": {
+        "locator": "ClinicalTrials.gov, conditionsModule, descriptionModule, identificationModule",
+        "source_id": "NCT02525055"
+      },
+      "P038": {
+        "locator": "PMC7126195, Methods, sec2 paragraph 1",
+        "source_id": "PMID29567461"
+      },
+      "P052": {
+        "locator": "ClinicalTrials.gov, armsInterventionsModule, identificationModule",
+        "source_id": "NCT04372719"
+      },
+      "P095": {
+        "locator": "PubMed abstract, terminology check",
+        "source_id": "PMID7399693"
+      }
+    }
+  },
   "metadata_audit": {
     "backbone_revision": "c68349578b97af04d1102eac5ad9f30f85362c53",
     "candidates": {
@@ -1158,7 +1244,11 @@
         "PMID42387215",
         "PMID39616162",
         "ANALYSIS",
-        "R-PAPER"
+        "R-PAPER",
+        "PMID42277039",
+        "EGA-ANC",
+        "ZEN-IM",
+        "ZEN-CODE"
       ],
       "scope_check": "Resolve parent",
       "scope_sources": [
@@ -1210,7 +1300,9 @@
         "ECHO-GEO",
         "ECHO-BP",
         "ECHO-13",
-        "EU-2018-004015-49"
+        "EU-2018-004015-49",
+        "GEO-B",
+        "ENA-BAR"
       ],
       "scope_check": "Verify wild type",
       "scope_sources": [
@@ -6052,6 +6144,12 @@
       "type": "Paper",
       "label": "Lan et al. • curated respiratory transcriptome collection (version 1)",
       "url": "https://doi.org/10.12688/f1000research.162267.1"
+    },
+    {
+      "source_id": "EGA-ANC",
+      "type": "Repository",
+      "label": "EGA • ancillary study and dataset listing",
+      "url": "https://ega-archive.org/studies/EGAS50000001677"
     }
   ],
   "releases": [
@@ -6697,7 +6795,8 @@
       "unit": "EGA samples",
       "selection_note": "Raw data under EGAS50000001677. This is the ancillary ex vivo analysis and is outside the primary pool.",
       "source_ids": [
-        "PMID42277039"
+        "PMID42277039",
+        "EGA-ANC"
       ],
       "url": "https://ega-archive.org/datasets/EGAD50000002407"
     },
@@ -6717,7 +6816,7 @@
       ],
       "records": 381,
       "unit": "profiles in paper",
-      "selection_note": "FlowRepository lists a public FCS download. The count is from the paper. Verify the raw file to profile mapping before import.",
+      "selection_note": "Earlier public listing reported. The repository could not be rechecked on 22 December 2026. The count is from the paper. Verify current access and file-to-profile mapping.",
       "source_ids": [
         "PMID33044226"
       ],
@@ -7963,7 +8062,7 @@
       "basis": "Observed",
       "parent_claim": null,
       "locator_source": "PMID38193710",
-      "locator": "Study design, combined cohorts",
+      "locator": "Results, Study Population, s2-1 paragraph 1 and Study design, s4-1 paragraph 2",
       "trace_status": "Located",
       "checked_on": "2026-12-22",
       "registry_total": null
@@ -43602,6 +43701,329 @@
       "interpretation": "Chakraborty identifies NCT01646138 for the experimental influenza samples. Keep the other human cohorts and cited public array analyses separate."
     }
   ],
+  "report_aliases": [
+    {
+      "source_id": "ANALYSIS",
+      "pmcid": "PMC11608262",
+      "pmid": "39616162",
+      "doi": "10.1038/s41467-024-54764-3",
+      "locator": "NCBI PMC ID Converter, article identifiers",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "source_id": "GIURGEA",
+      "pmcid": "PMC8844587",
+      "pmid": "34423369",
+      "doi": "10.1093/infdis/jiab422",
+      "locator": "NCBI PMC ID Converter, article identifiers",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "source_id": "HCT",
+      "pmcid": "PMC9938741",
+      "pmid": "36219704",
+      "doi": "10.1093/cid/ciac820",
+      "locator": "NCBI PMC ID Converter, article identifiers",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "source_id": "LIU",
+      "pmcid": "PMC4722633",
+      "pmid": "26801061",
+      "doi": "10.1186/s12859-016-0889-9",
+      "locator": "NCBI PMC ID Converter, article identifiers",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "source_id": "PMC6810285",
+      "pmcid": "PMC6810285",
+      "pmid": null,
+      "doi": "10.1093/ofid/ofz360.2425",
+      "locator": "NCBI PMC ID Converter, article identifiers",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "source_id": "R-PAPER",
+      "pmcid": "PMC13375583",
+      "pmid": "42387215",
+      "doi": "10.1038/s41591-026-04483-7",
+      "locator": "NCBI PMC ID Converter, article identifiers",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "source_id": "T-PAPER",
+      "pmcid": "PMC12375958",
+      "pmid": "40768601",
+      "doi": "10.1126/scitranslmed.adt1452",
+      "locator": "NCBI PMC ID Converter, article identifiers",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "source_id": "VARGAS",
+      "pmcid": "PMC12637780",
+      "pmid": "41282858",
+      "doi": "10.1101/2025.11.03.25339190",
+      "locator": "NCBI PMC ID Converter, article identifiers",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "source_id": "SCHOTT",
+      "pmcid": "PMC9718543",
+      "pmid": "36465279",
+      "doi": "10.1016/j.xgen.2022.100207",
+      "locator": "NCBI PMC ID Converter, article identifiers",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "source_id": "ECHO-13",
+      "pmcid": "PMC11404615",
+      "pmid": "39225561",
+      "doi": "10.1080/17501911.2024.2375187",
+      "locator": "NCBI PMC ID Converter, article identifiers",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "source_id": "CHAK",
+      "pmcid": "PMC11735284",
+      "pmid": "39541970",
+      "doi": "10.1016/j.immuni.2024.10.002",
+      "locator": "NCBI PMC ID Converter, article identifiers",
+      "checked_on": "2026-12-22"
+    }
+  ],
+  "resource_totals": [
+    {
+      "accession": "E-MTAB-12993",
+      "records": 470,
+      "unit": "repository samples",
+      "project": null,
+      "platform": null,
+      "public_date": null,
+      "source": "https://www.ebi.ac.uk/biostudies/api/v1/studies/E-MTAB-12993",
+      "locator": "BioStudies study metadata, Sample count",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "accession": "E-MTAB-13038",
+      "records": 119,
+      "unit": "repository samples",
+      "project": null,
+      "platform": null,
+      "public_date": null,
+      "source": "https://www.ebi.ac.uk/biostudies/api/v1/studies/E-MTAB-13038",
+      "locator": "BioStudies study metadata, Sample count",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "accession": "E-MTAB-13041",
+      "records": 146,
+      "unit": "repository samples",
+      "project": null,
+      "platform": null,
+      "public_date": null,
+      "source": "https://www.ebi.ac.uk/biostudies/api/v1/studies/E-MTAB-13041",
+      "locator": "BioStudies study metadata, Sample count",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "accession": "E-MTAB-15137",
+      "records": 229,
+      "unit": "repository samples",
+      "project": null,
+      "platform": null,
+      "public_date": null,
+      "source": "https://www.ebi.ac.uk/biostudies/api/v1/studies/E-MTAB-15137",
+      "locator": "BioStudies study metadata, Sample count",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "accession": "GSE118223",
+      "records": 414,
+      "unit": "GEO samples",
+      "project": "PRJNA484974",
+      "platform": "GPL6480",
+      "public_date": "2019-05-14",
+      "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gds&retmode=json&id=200118223",
+      "locator": "GDS series summary, accession, n_samples, bioproject, gpl, pdat",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "accession": "GSE17156",
+      "records": 113,
+      "unit": "GEO samples",
+      "project": "PRJNA119759",
+      "platform": "GPL571",
+      "public_date": "2009-08-06",
+      "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gds&retmode=json&id=200017156",
+      "locator": "GDS series summary, accession, n_samples, bioproject, gpl, pdat",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "accession": "GSE175551",
+      "records": 135,
+      "unit": "GEO samples",
+      "project": "PRJNA732702",
+      "platform": "GPL18460",
+      "public_date": "2021-07-01",
+      "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gds&retmode=json&id=200175551",
+      "locator": "GDS series summary, accession, n_samples, bioproject, gpl, pdat",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "accession": "GSE253685",
+      "records": 339,
+      "unit": "GEO samples",
+      "project": "PRJNA1066768",
+      "platform": "GPL6480",
+      "public_date": "2025-08-06",
+      "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gds&retmode=json&id=200253685",
+      "locator": "GDS series summary, accession, n_samples, bioproject, gpl, pdat",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "accession": "GSE253686",
+      "records": 297,
+      "unit": "GEO samples",
+      "project": "PRJNA1066769",
+      "platform": "GPL6480",
+      "public_date": "2025-07-23",
+      "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gds&retmode=json&id=200253686",
+      "locator": "GDS series summary, accession, n_samples, bioproject, gpl, pdat",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "accession": "GSE299820",
+      "records": 755,
+      "unit": "GEO samples",
+      "project": "PRJNA1276569",
+      "platform": "GPL24676",
+      "public_date": "2026-01-20",
+      "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gds&retmode=json&id=200299820",
+      "locator": "GDS series summary, accession, n_samples, bioproject, gpl, pdat",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "accession": "GSE30550",
+      "records": 268,
+      "unit": "GEO samples",
+      "project": "PRJNA144467",
+      "platform": "GPL9188",
+      "public_date": "2011-07-12",
+      "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gds&retmode=json&id=200030550",
+      "locator": "GDS series summary, accession, n_samples, bioproject, gpl, pdat",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "accession": "GSE306525",
+      "records": 92,
+      "unit": "GEO samples",
+      "project": "PRJNA1311046",
+      "platform": "GPL24676",
+      "public_date": "2025-11-04",
+      "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gds&retmode=json&id=200306525",
+      "locator": "GDS series summary, accession, n_samples, bioproject, gpl, pdat",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "accession": "GSE52428",
+      "records": 649,
+      "unit": "GEO samples",
+      "project": "PRJNA228916",
+      "platform": "GPL571",
+      "public_date": "2013-11-16",
+      "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gds&retmode=json&id=200052428",
+      "locator": "GDS series summary, accession, n_samples, bioproject, gpl, pdat",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "accession": "GSE61754",
+      "records": 88,
+      "unit": "GEO samples",
+      "project": "PRJNA262041",
+      "platform": "GPL10558",
+      "public_date": "2014-11-06",
+      "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gds&retmode=json&id=200061754",
+      "locator": "GDS series summary, accession, n_samples, bioproject, gpl, pdat",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "accession": "GSE73072",
+      "records": 2886,
+      "unit": "GEO samples",
+      "project": "PRJNA296033",
+      "platform": "GPL14604",
+      "public_date": "2016-06-22",
+      "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gds&retmode=json&id=200073072",
+      "locator": "GDS series summary, accession, n_samples, bioproject, gpl, pdat",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "accession": "GSE90732",
+      "records": 108,
+      "unit": "GEO samples",
+      "project": "PRJNA355641",
+      "platform": "GPL10558",
+      "public_date": "2017-06-10",
+      "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gds&retmode=json&id=200090732",
+      "locator": "GDS series summary, accession, n_samples, bioproject, gpl, pdat",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "accession": "PRJNA1273890",
+      "records": 44,
+      "unit": "ENA experiments",
+      "project": null,
+      "platform": null,
+      "public_date": null,
+      "source": "https://www.ebi.ac.uk/ena/portal/api/filereport?accession=PRJNA1273890&result=read_experiment&fields=experiment_accession&format=json",
+      "locator": "ENA file report, distinct experiment accessions",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "accession": "PRJNA1276501",
+      "records": 39,
+      "unit": "ENA experiments",
+      "project": null,
+      "platform": null,
+      "public_date": null,
+      "source": "https://www.ebi.ac.uk/ena/portal/api/filereport?accession=PRJNA1276501&result=read_experiment&fields=experiment_accession&format=json",
+      "locator": "ENA file report, distinct experiment accessions",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "accession": "PRJNA1276569",
+      "records": 755,
+      "unit": "ENA experiments",
+      "project": null,
+      "platform": null,
+      "public_date": null,
+      "source": "https://www.ebi.ac.uk/ena/portal/api/filereport?accession=PRJNA1276569&result=read_experiment&fields=experiment_accession&format=json",
+      "locator": "ENA file report, distinct experiment accessions",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "accession": "PRJNA1281646",
+      "records": 838,
+      "unit": "ENA experiments",
+      "project": null,
+      "platform": null,
+      "public_date": null,
+      "source": "https://www.ebi.ac.uk/ena/portal/api/filereport?accession=PRJNA1281646&result=read_experiment&fields=experiment_accession&format=json",
+      "locator": "ENA file report, distinct experiment accessions",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "accession": "PRJNA1300956",
+      "records": 24,
+      "unit": "ENA experiments",
+      "project": null,
+      "platform": null,
+      "public_date": null,
+      "source": "https://www.ebi.ac.uk/ena/portal/api/filereport?accession=PRJNA1300956&result=read_experiment&fields=experiment_accession&format=json",
+      "locator": "ENA file report, distinct experiment accessions",
+      "checked_on": "2026-12-22"
+    }
+  ],
   "pilot": [
     {
       "polis_id": "P001",
@@ -44933,8 +45355,8 @@
       "listed_records": null,
       "listed_unit": null,
       "evidence_url": "https://doi.org/10.21417/KAW2025STM",
-      "locator": "Landing page, file or access section. Baseline classification awaiting source check.",
-      "evidence_type": "Carried forward",
+      "locator": "Crossref dataset record and immuneACCESS landing page. The portal offers sign-in and access routes. File terms and availability are unresolved.",
+      "evidence_type": "Metadata checked",
       "as_of": "2026-12-22",
       "terms_url": "https://doi.org/10.21417/KAW2025STM",
       "use_scope": "Study-specific host-response reanalysis",
@@ -45066,8 +45488,8 @@
       "listed_records": null,
       "listed_unit": null,
       "evidence_url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs003204.v1.p1",
-      "locator": "dbGaP study and application instructions. Resolve the selected subset before requesting.",
-      "evidence_type": "Carried forward",
+      "locator": "BioProject index linked to the dbGaP study. The dbGaP request route was checked. Confirm the subset separately.",
+      "evidence_type": "Metadata checked",
       "as_of": "2026-12-22",
       "terms_url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs003204.v1.p1",
       "use_scope": "Study-specific host-response reanalysis",
@@ -45237,7 +45659,7 @@
       "listed_records": 381,
       "listed_unit": "profiles in paper",
       "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/33044226/",
-      "locator": "Published profile count. Recheck actual repository membership and terms before import.",
+      "locator": "The paper reports 381 profiles. The 22 December portal check failed twice. The earlier public listing and current file membership remain unconfirmed.",
       "evidence_type": "Carried forward",
       "as_of": "2026-12-22",
       "terms_url": "https://flowrepository.org/terms_of_service",
@@ -45248,7 +45670,7 @@
       "assessor": null,
       "decided_on": null,
       "owner_role": "Data steward",
-      "next_step": "Compare the file listing with the 381 cytometry profiles reported in the paper. Separate derived matrices."
+      "next_step": "Recheck the public record, file manifest, terms and correspondence with reported profiles before use."
     },
     {
       "accession": "Flu-Day-Prediction",
@@ -45256,8 +45678,8 @@
       "listed_records": null,
       "listed_unit": null,
       "evidence_url": "https://github.com/davemcilwain/Flu-Day-Prediction",
-      "locator": "Landing page, file or access section. Baseline classification awaiting source check.",
-      "evidence_type": "Carried forward",
+      "locator": "Public GitHub repository and file listing. Check each source and dependency before reuse.",
+      "evidence_type": "Metadata checked",
       "as_of": "2026-12-22",
       "terms_url": "https://github.com/davemcilwain/Flu-Day-Prediction",
       "use_scope": "Study-specific host-response reanalysis",
@@ -45275,8 +45697,8 @@
       "listed_records": null,
       "listed_unit": null,
       "evidence_url": "https://doi.org/10.6084/m9.figshare.c.3799267",
-      "locator": "Landing page, file or access section. Baseline classification awaiting source check.",
-      "evidence_type": "Carried forward",
+      "locator": "DataCite collection metadata and rights field. The collection record does not verify coverage or permissions for each file.",
+      "evidence_type": "Metadata checked",
       "as_of": "2026-12-22",
       "terms_url": "https://doi.org/10.6084/m9.figshare.c.3799267",
       "use_scope": "Study-specific host-response reanalysis",
@@ -45294,8 +45716,8 @@
       "listed_records": null,
       "listed_unit": null,
       "evidence_url": "https://doi.org/10.17639/nott.7051",
-      "locator": "Landing page, file or access section. Baseline classification awaiting source check.",
-      "evidence_type": "Carried forward",
+      "locator": "DataCite dataset record, rights and Nottingham archive page. Verify access conditions for each component.",
+      "evidence_type": "Metadata checked",
       "as_of": "2026-12-22",
       "terms_url": "https://doi.org/10.17639/nott.7051",
       "use_scope": "Study-specific host-response reanalysis",
@@ -45313,8 +45735,8 @@
       "listed_records": null,
       "listed_unit": null,
       "evidence_url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA473457",
-      "locator": "Landing page, file or access section. Baseline classification awaiting source check.",
-      "evidence_type": "Carried forward",
+      "locator": "NCBI BioProject accession and project description. A public project page does not confirm downloadable files.",
+      "evidence_type": "Metadata checked",
       "as_of": "2026-12-22",
       "terms_url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA473457",
       "use_scope": "Study-specific host-response reanalysis",
@@ -45408,8 +45830,8 @@
       "listed_records": null,
       "listed_unit": null,
       "evidence_url": "https://doi.org/10.1371/journal.pone.0342676.s011",
-      "locator": "Landing page, file or access section. Baseline classification awaiting source check.",
-      "evidence_type": "Carried forward",
+      "locator": "Crossref component DOI and publisher link. No table contents or file-level permissions checked.",
+      "evidence_type": "Metadata checked",
       "as_of": "2026-12-22",
       "terms_url": "https://doi.org/10.1371/journal.pone.0342676.s011",
       "use_scope": "Study-specific host-response reanalysis",
@@ -45426,9 +45848,9 @@
       "listed_access": "Request",
       "listed_records": null,
       "listed_unit": null,
-      "evidence_url": "https://doi.org/10.25934/00001969",
-      "locator": "Clinical archive record and request route. Review the specific application and agreement.",
-      "evidence_type": "Carried forward",
+      "evidence_url": "https://api.datacite.org/dois/10.25934/00001969",
+      "locator": "DataCite record, Vivli publisher and rightsList. Submission of a request is required. Availability and permission remain undecided.",
+      "evidence_type": "Metadata checked",
       "as_of": "2026-12-22",
       "terms_url": "https://doi.org/10.25934/00001969",
       "use_scope": "Study-specific host-response reanalysis",
@@ -45445,9 +45867,9 @@
       "listed_access": "Request",
       "listed_records": null,
       "listed_unit": null,
-      "evidence_url": "https://doi.org/10.25934/00001970",
-      "locator": "Clinical archive record and request route. Review the specific application and agreement.",
-      "evidence_type": "Carried forward",
+      "evidence_url": "https://api.datacite.org/dois/10.25934/00001970",
+      "locator": "DataCite record, Vivli publisher and rightsList. Submission of a request is required. Availability and permission remain undecided.",
+      "evidence_type": "Metadata checked",
       "as_of": "2026-12-22",
       "terms_url": "https://doi.org/10.25934/00001970",
       "use_scope": "Study-specific host-response reanalysis",
@@ -45464,9 +45886,9 @@
       "listed_access": "Request",
       "listed_records": null,
       "listed_unit": null,
-      "evidence_url": "https://doi.org/10.25934/00001971",
-      "locator": "Clinical archive record and request route. Review the specific application and agreement.",
-      "evidence_type": "Carried forward",
+      "evidence_url": "https://api.datacite.org/dois/10.25934/00001971",
+      "locator": "DataCite record, Vivli publisher and rightsList. Submission of a request is required. Availability and permission remain undecided.",
+      "evidence_type": "Metadata checked",
       "as_of": "2026-12-22",
       "terms_url": "https://doi.org/10.25934/00001971",
       "use_scope": "Study-specific host-response reanalysis",
@@ -45483,9 +45905,9 @@
       "listed_access": "Request",
       "listed_records": null,
       "listed_unit": null,
-      "evidence_url": "https://doi.org/10.25934/00001972",
-      "locator": "Clinical archive record and request route. Review the specific application and agreement.",
-      "evidence_type": "Carried forward",
+      "evidence_url": "https://api.datacite.org/dois/10.25934/00001972",
+      "locator": "DataCite record, Vivli publisher and rightsList. Submission of a request is required. Availability and permission remain undecided.",
+      "evidence_type": "Metadata checked",
       "as_of": "2026-12-22",
       "terms_url": "https://doi.org/10.25934/00001972",
       "use_scope": "Study-specific host-response reanalysis",
@@ -45502,9 +45924,9 @@
       "listed_access": "Request",
       "listed_records": null,
       "listed_unit": null,
-      "evidence_url": "https://doi.org/10.25934/00001973",
-      "locator": "Clinical archive record and request route. Review the specific application and agreement.",
-      "evidence_type": "Carried forward",
+      "evidence_url": "https://api.datacite.org/dois/10.25934/00001973",
+      "locator": "DataCite record, Vivli publisher and rightsList. Submission of a request is required. Availability and permission remain undecided.",
+      "evidence_type": "Metadata checked",
       "as_of": "2026-12-22",
       "terms_url": "https://doi.org/10.25934/00001973",
       "use_scope": "Study-specific host-response reanalysis",
@@ -45521,9 +45943,9 @@
       "listed_access": "Request",
       "listed_records": null,
       "listed_unit": null,
-      "evidence_url": "https://doi.org/10.25934/00005633",
-      "locator": "Clinical archive record and request route. Review the specific application and agreement.",
-      "evidence_type": "Carried forward",
+      "evidence_url": "https://api.datacite.org/dois/10.25934/00005633",
+      "locator": "DataCite record, Vivli publisher and rightsList. Submission of a request is required. Availability and permission remain undecided.",
+      "evidence_type": "Metadata checked",
       "as_of": "2026-12-22",
       "terms_url": "https://doi.org/10.25934/00005633",
       "use_scope": "Study-specific host-response reanalysis",
@@ -45540,9 +45962,9 @@
       "listed_access": "Request",
       "listed_records": null,
       "listed_unit": null,
-      "evidence_url": "https://doi.org/10.25934/00005634",
-      "locator": "Clinical archive record and request route. Review the specific application and agreement.",
-      "evidence_type": "Carried forward",
+      "evidence_url": "https://api.datacite.org/dois/10.25934/00005634",
+      "locator": "DataCite record, Vivli publisher and rightsList. Submission of a request is required. Availability and permission remain undecided.",
+      "evidence_type": "Metadata checked",
       "as_of": "2026-12-22",
       "terms_url": "https://doi.org/10.25934/00005634",
       "use_scope": "Study-specific host-response reanalysis",
@@ -45560,8 +45982,8 @@
       "listed_records": null,
       "listed_unit": null,
       "evidence_url": "https://doi.org/10.13016/dbao-qi2i",
-      "locator": "Landing page, file or access section. Baseline classification awaiting source check.",
-      "evidence_type": "Carried forward",
+      "locator": "DataCite identifier and Maryland DRUM archive page. No file-level license verified.",
+      "evidence_type": "Metadata checked",
       "as_of": "2026-12-22",
       "terms_url": "https://doi.org/10.13016/dbao-qi2i",
       "use_scope": "Study-specific host-response reanalysis",
@@ -45598,8 +46020,8 @@
       "listed_records": null,
       "listed_unit": null,
       "evidence_url": "https://www.cmu.edu/common-cold-project/data/index.html",
-      "locator": "CMU access and use instructions. Confirm the intended subset and registration.",
-      "evidence_type": "Carried forward",
+      "locator": "ICPSR dataset DOI and CMU access instructions. Confirm the applicable registration terms and selected study.",
+      "evidence_type": "Metadata checked",
       "as_of": "2026-12-22",
       "terms_url": "https://www.cmu.edu/common-cold-project/data/index.html",
       "use_scope": "Study-specific host-response reanalysis",
@@ -45617,8 +46039,8 @@
       "listed_records": null,
       "listed_unit": null,
       "evidence_url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs003204.v1.p1",
-      "locator": "dbGaP study and application instructions. Resolve the selected subset before requesting.",
-      "evidence_type": "Carried forward",
+      "locator": "dbGaP study description, influenza among multiple exposures and Request Access. No subgroup access has been granted.",
+      "evidence_type": "Metadata checked",
       "as_of": "2026-12-22",
       "terms_url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs003204.v1.p1",
       "use_scope": "Study-specific host-response reanalysis",
@@ -46262,6 +46684,31 @@
       "action": "Queue",
       "finding": "Retain as a collection report and citation lead. Check the component studies for reuse before assigning any new study or release.",
       "checked_on": "2026-12-22"
+    },
+    {
+      "target": "P012",
+      "field": "ancillary links",
+      "source_ids": [
+        "PMID42277039",
+        "EGA-ANC",
+        "AE-15137"
+      ],
+      "locator": "Report methods and data availability, EGA study dataset tab, BioStudies study description",
+      "action": "Link",
+      "finding": "The two registration IDs appear with the ancillary report. Its data statement names E-MTAB-15137 and EGAS50000001677. EGA links the latter to EGAD50000002407. Do not count a distinct cohort.",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "target": "P013",
+      "field": "release links",
+      "source_ids": [
+        "GEO-B",
+        "ENA-BAR"
+      ],
+      "locator": "GSE299820 BioProject field, PRJNA1276569 GEO link and PRJNA1281646 child project listing",
+      "action": "Link",
+      "finding": "The child and umbrella describe overlapping archive contents. Preserve separate accessions and avoid summing their totals.",
+      "checked_on": "2026-12-22"
     }
   ],
   "notices": [
@@ -46464,6 +46911,9 @@
       "10.5281/zenodo.17654451",
       "GSE306525"
     ],
+    "open_without_current_metadata": [
+      "FR-FCM-Z2NZ"
+    ],
     "geo_series": 12,
     "hr_rows": 6,
     "hr_series": 3,
@@ -46499,7 +46949,7 @@
     "historical_references": 140,
     "historical_linked": 31,
     "related_reports": 18,
-    "evidence_sources": 397,
+    "evidence_sources": 398,
     "pubmed_citations": 230,
     "population_claims": 96,
     "unique_people": null

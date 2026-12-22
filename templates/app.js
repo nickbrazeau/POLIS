@@ -113,14 +113,14 @@ const views = {
   },
   releases: {
     label:'Releases', rows:db.releases, noun:'resources',
-    help:'<strong>Count primary assays by filtering for Dataset.</strong> Open means a public listing. Check permissions and overlap with earlier releases, companion files and mirrors.',
+    help:'<strong>Count primary assays by filtering for Dataset.</strong> Open includes previously reported listings. Check the evidence date, permissions and overlap before use.',
     placeholder:'Find an accession, BioProject, study or repository',
     filters:[filter('All roles',r=>r.role,Object.keys(db.definitions.roles)),filter('All access',r=>r.access),
       filter('All repositories',r=>r.repository),filter('All modalities',r=>r.modalities)],
     heads:['Resource','Role','Access','Study','Records','Coverage and selection'],
     keys:['accession','role','access','study_ids','records','modalities'],
     cells:r=>[keyLink(r)+sub(r.repository)+(geo[r.accession]?sub(geo[r.accession].bioproject):''),
-      tag(r.role),tag(r.access),links(r.study_ids),fmt(r.records)+(r.unit?sub(r.unit):''),
+      tag(r.role),tag(r.access)+sub(permissions[r.accession].evidence_type),links(r.study_ids),fmt(r.records)+(r.unit?sub(r.unit):''),
       `<strong>${join(r.modalities)}</strong>${sub(r.selection_note)}`],
   },
   collation: {
@@ -346,7 +346,7 @@ function showMethods(){
     <p>Wild-type wording refers to a report. Registry wording describes a registration. Neither settles arm eligibility. Verify each arm independently. Definition review flags ambiguous terminology such as a report using both recombinant and wild-type descriptions.</p>
     <h3>Record categories</h3>
     ${definitions('dispositions')}
-    <h3>Dataset access</h3><p>Public listings have role Dataset and access Open. Redistribution rights require a separate check. A candidate release can be public before its parent trial is established. No assay data have been pooled.</p>
+    <h3>Dataset access</h3><p>The public listing count includes previously reported listings with role Dataset and access Open. Check the date and source. Redistribution rights require a separate check. A candidate release can be public before its parent trial is established. No assay data have been pooled.</p>
     ${definitions('access')}
     <h3>How each resource is used</h3>${definitions('roles')}
     <h3>HR-VILAGE and public study records</h3>

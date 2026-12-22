@@ -44,7 +44,7 @@ class Pages(unittest.TestCase):
             replay, 'request', side_effect=[clinical('A', total=2, token='next'), clinical('B')]
         ) as send:
             self.assertEqual(replay.clinic('{}'), {'A', 'B'})
-            self.assertEqual(send.call_args.args[1]['pageToken'], 'next')
+            self.assertEqual(send.call_args.args[1].get('pageToken'), 'next')
 
     def test_inconsistent_registry_page_is_never_complete(self):
         for pages in [
@@ -128,7 +128,20 @@ class Pages(unittest.TestCase):
             pages += [
                 {'result': {key: {field: 'x' + key} for key in part}} for part in [ids[:65], ids[65:]]
             ]
-            with patch.object(replay, 'request', side_effect=pages) as send:
+            expected = iter([None, ids[:65], ids[65:]])
+            replies = iter(pages)
+
+            def reply(endpoint, params):
+                batch = next(expected)
+                if batch is None:
+                    self.assertTrue(endpoint.endswith('esearch.fcgi'))
+                    self.assertEqual(params.get('retmax'), 5000)
+                else:
+                    self.assertTrue(endpoint.endswith('esummary.fcgi'))
+                    self.assertEqual(params.get('id'), ','.join(batch))
+                return next(replies)
+
+            with patch.object(replay, 'request', side_effect=reply) as send:
                 self.assertEqual(replay.ncbi(db, 'q'), {'x' + key for key in ids})
                 self.assertEqual(send.call_count, 3)
         with patch.object(
