@@ -23,7 +23,7 @@ def checksums(outputs):
     """Hash public inputs and generated products with stable, repository-relative names."""
     names = ['data/' + name + '.csv' for name in BASE]
     names += ['data/review/' + name + '.csv' for name in REVIEW + ['decisions']]
-    names += ['data/review/run.json', 'data/review/snapshot.json']
+    names += ['data/review/run.json', 'data/review/snapshot.json', 'data/review/metadata_audit.json']
     names += ['templates/' + name for name in ('app.js', 'style.css', 'index.html')]
     names += ['LICENSE.md', 'LICENSES/MIT.txt', 'LICENSES/CC-BY-4.0.txt']
     files = {name: (ROOT / name).read_bytes() for name in names}

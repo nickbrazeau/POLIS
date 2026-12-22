@@ -53,7 +53,7 @@ class Evidence(unittest.TestCase):
         self.assertEqual(STUDIES['P010']['disposition'], 'Excluded')
 
     def test_release_roles(self):
-        self.assertEqual(len(RESOURCES), 50)
+        self.assertEqual(len(RESOURCES), 53)
         self.assertEqual(
             METRICS['dataset_access'], {'Open': 15, 'Managed': 2, 'Check terms': 1, 'Registration': 1}
         )
@@ -112,7 +112,7 @@ class Evidence(unittest.TestCase):
         self.assertEqual(counts('P007'), {'Recruited': 39, 'Analyzed': 31, 'Genetic analysis': 38})
         self.assertNotIn('GSE205796', RESOURCES)
         self.assertEqual(len(DATA['related_reports']), 18)
-        self.assertEqual(METRICS['population_claims'], 80)
+        self.assertEqual(METRICS['population_claims'], 96)
         self.assertEqual(RESOURCES['10.3886/ICPSR36365.v1']['study_ids'], ['P088'])
 
     def test_backbone(self):

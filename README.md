@@ -7,14 +7,14 @@ POLIS maps public evidence about human influenza challenge studies. It connects 
 **Public evidence map** · POLIS is preparing a living systematic review. This repository contains aggregate metadata and review tools. There is no pooled participant dataset.
 
 <!-- review status -->
-**Last search 2026-12-22 UTC · 95 preliminary catalog records · 0 formal record inclusions · 3,265 pending**
+**Last search 2026-12-22 UTC · 95 preliminary catalog records · 0 formal record inclusions · 3,289 pending**
 
 | Review step | Current evidence |
 | --- | --- |
 | Protocol registration | Prospective registration pending. Initial curation preceded the protocol. |
 | Search validation | Known items checked. Independent validation and specialist review pending. |
-| Independent screening | 0 decisions recorded for 3,265 queued records. |
-| Full-text extraction | Selected claims located. Independent checking pending. |
+| Independent screening | 0 decisions recorded for 3,289 queued records. |
+| Full-text extraction | 96 of 96 population claims located. Independent checking pending. |
 | Study and release appraisal | Linkage, bias and permission assessments pending. |
 | AI use and accountability | ChatGPT/Codex and Claude assisted. Human roles and sign-off pending. |
 <!-- end review status -->

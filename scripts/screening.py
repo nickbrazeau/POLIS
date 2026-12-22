@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Prepare independent worksheets and reconcile evidence-record decisions offline."""
+
 import argparse
 from collections import Counter, defaultdict
 import csv
@@ -76,6 +77,15 @@ def candidates(d):
         add(db, key, LINKS[db].format(quote(key, safe='/.-_')), 'Search', h['query_ids'])
     for p in d['bibliography']:
         add('PubMed', p['pmid'], LINKS['PubMed'].format(p['pmid']), 'Cited literature')
+    for notice in d.get('notices', []):
+        ref = notice['related_pmid']
+        if ref.isdecimal():
+            add(
+                'PubMed',
+                ref,
+                LINKS['PubMed'].format(ref),
+                f'PubMed {notice["notice_type"]} · {notice["pmid"]}',
+            )
     for r in d['releases']:
         db, key = r['repository'], r['accession']
         if key.startswith('10.'):

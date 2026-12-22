@@ -8,6 +8,11 @@ The [work plan assessment](docs/plan-review.md) preceded implementation. This is
 - Preserved [PMID 43130251](https://pubmed.ncbi.nlm.nih.gov/43130251/) from the first search as a prior-search route. It still resolves. Replaying the unchanged pm1 lost this identifier too. An ID-restricted search matched without the animal-only exclusion and failed with it. PMID 4554123 moved from supplementary-only retrieval to a search hit.
 - Compared first-page totals across registry and archive pages. PRIDE uses its response header and DataCite uses cursor pagination. Missing totals, duplicate identifiers, stalled retrieval and changed denominators fail capture.
 
+- Published the [AI disclosure](docs/ai-and-governance.md), formal review status and [42 dated dispositions](data/review/corrections.csv). The 95 preliminary records remain stable. The revised queue has 3,289 distinct record identifiers including 81 outside the structured searches.
+- Attached source locations to 96 population claims. Corrected study denominators and registration links. Kept conflicting protocol codes and overlapping analysis populations separate. Six EU cross-registrations share sponsor codes with existing trials.
+- Rechecked 230 cited PubMed entries and 109 registry records. No selected metadata fields changed. [Correction and update notices](data/review/notices.csv) require separate evaluation.
+- Added three comparator records, for 53 resources in total. The 15 primary listings with public files or file metadata are unchanged. Added a [permissions ledger](data/review/access.csv) and [aggregate metadata comparisons](docs/metadata-audit.md) for the six backbone subsets and six other series.
+
 ## 2026-12-22.1 · First public evidence map
 
 This edition establishes the public baseline for protocol 1.0. The study map was assembled before formal independent screening. The numbering of stable record IDs is intentionally nonconsecutive.

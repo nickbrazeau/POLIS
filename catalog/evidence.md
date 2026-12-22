@@ -3,7 +3,7 @@
 
 [Overview](README.md) · [Interactive catalog](index.html) · [Population claims](../data/counts.csv) · [Source directory](../data/sources.csv)
 
-Each record is a curated unit of evidence. Shared populations, registries and resources appear under each applicable entry. Counts refer to the population specified in their row. A missing denominator is unknown.
+Each record is a curated unit of evidence. Shared populations, registries and resources appear under each applicable entry. Counts refer to the population specified in their row. A missing denominator is unknown. Located means a supporting passage or data field was found. All claims await an independent check. See the [correction ledger](../data/review/corrections.csv) and [use decisions](../data/review/access.csv).
 
 <a id="P001"></a>
 
@@ -23,20 +23,20 @@ Published Duke protocol **Pro00006750** · 17 people. [Liu et al. • Table 1, y
 
 HR-VILAGE `GSE73072_H3N2_DEE2` has 17 subject entries and 355 observations. [HR-VILAGE-3K3M • study metadata](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/blob/c68349578b97af04d1102eac5ad9f30f85362c53/study_meta.csv)
 
-| Population | People | Applies to | Definition | Evidence |
-| --- | --- | --- | --- | --- |
-| Profiled | 17 | P001 | Subjects in the HR-VILAGE extract GSE73072_H3N2_DEE2. | [HR-VILAGE-3K3M • study metadata](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/blob/c68349578b97af04d1102eac5ad9f30f85362c53/study_meta.csv) |
-| Profiled | 17 | P001 | GSE73072 subset in the GEO study design. | [GEO • GSE73072 study design](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE73072) |
-| Challenged | 17 | P001 | Published H3N2 group. Verify participant overlap with the public expression subset. | [Huang Y (2011)](https://pubmed.ncbi.nlm.nih.gov/21901105/) · [Woods CW (2013)](https://pubmed.ncbi.nlm.nih.gov/23326326/) |
-| Analyzed | 41 | P001, P002, P006 | First Muller validation set, 17 H3N2 and 24 H1N1 participants previously reported by Woods. | [Muller J (2017)](https://pubmed.ncbi.nlm.nih.gov/28595644/) · [Woods CW (2013)](https://pubmed.ncbi.nlm.nih.gov/23326326/) |
+| Claim | Population | People | Applies to | Definition | Sources | Trace |
+| --- | --- | --- | --- | --- | --- | --- |
+| C001 | Profiled · Observed | 17 | P001 | Subjects in the HR-VILAGE extract GSE73072_H3N2_DEE2. | [HR-VILAGE-3K3M • study metadata](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/blob/c68349578b97af04d1102eac5ad9f30f85362c53/study_meta.csv) | [HR-VILAGE-3K3M • study metadata](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/blob/c68349578b97af04d1102eac5ad9f30f85362c53/study_meta.csv) · study_meta.csv, study_ID GSE73072_H3N2_DEE2, num_subjects at pinned revision |
+| C002 | Profiled · Observed | 17 | P001 | GSE73072 subset in the GEO study design. | [GEO • GSE73072 study design](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE73072) | [GEO • GSE73072 study design](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE73072) · Series overall design, DEE2 subset |
+| C003 | Challenged · Observed | 17 | P001 | Published H3N2 group. Verify participant overlap with the public expression subset. | [Huang Y (2011)](https://pubmed.ncbi.nlm.nih.gov/21901105/) · [Woods CW (2013)](https://pubmed.ncbi.nlm.nih.gov/23326326/) | [Huang Y (2011)](https://pubmed.ncbi.nlm.nih.gov/21901105/) · Abstract, H3N2 volunteers |
+| C004 | Analyzed · Observed | 41 | P001, P002, P006 | First Muller validation set, 17 H3N2 and 24 H1N1 participants previously reported by Woods. | [Muller J (2017)](https://pubmed.ncbi.nlm.nih.gov/28595644/) · [Woods CW (2013)](https://pubmed.ncbi.nlm.nih.gov/23326326/) | [Muller J (2017)](https://pubmed.ncbi.nlm.nih.gov/28595644/) · Abstract Methods, first external validation set |
 
-| Record | Role and access | Recorded measurement | Selection rule |
-| --- | --- | --- | --- |
-| [GSE73072](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE73072) | Dataset · Open | Microarray | Mixed series. Use only the four influenza subsets. The HR extract keeps 1,700 influenza observations. Other pathogens share the GEO accession. |
-| [GSE17156](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE17156) | Overlap · Open | Microarray | Mixed pathogens and controls. The HR duplicate map flags an overlapping H3N2 subset. |
-| [GSE30550](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE30550) | Overlap · Open | Microarray | Earlier 17-person expression release. Prefer the harmonized subset. |
-| [GSE52428](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE52428) | Overlap · Open | Microarray | Potential reuse of early Woods H3N2 and H1N1 groups. The GEO study description also discusses clinical validation. Verify sample membership separately. |
-| [HR-VILAGE-3K3M](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/tree/c68349578b97af04d1102eac5ad9f30f85362c53) | Mirror · Open | Microarray | V3 harmonization of six selected entries. Same underlying subjects as the source series. |
+| Record | Role and access | Recorded measurement | Selection rule | Analysis / redistribution |
+| --- | --- | --- | --- | --- |
+| [GSE73072](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE73072) | Dataset · Open | Microarray | Mixed series. Use only the four influenza subsets. The HR extract keeps 1,700 influenza observations. Other pathogens share the GEO accession. | Undetermined / Undetermined |
+| [GSE17156](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE17156) | Overlap · Open | Microarray | Mixed pathogens and controls. The HR duplicate map flags an overlapping H3N2 subset. | Undetermined / Undetermined |
+| [GSE30550](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE30550) | Overlap · Open | Microarray | Earlier 17-person expression release. Prefer the harmonized subset. | Undetermined / Undetermined |
+| [GSE52428](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE52428) | Overlap · Open | Microarray | Of 649 CEL names, 267 match DEE2 and 380 match DEE3 one to one in GSE73072. Two baseline names are unmatched. These are candidate overlaps. Neither measurement identity nor unique participants can be inferred. | Undetermined / Undetermined |
+| [HR-VILAGE-3K3M](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/tree/c68349578b97af04d1102eac5ad9f30f85362c53) | Mirror · Open | Microarray | Harmonized descriptions of six selected subsets in three GEO series. Paired public record metadata agree. Avoid double counting the original measurements. | Undetermined / Undetermined |
 
 **Corresponding author**<br>
 Burke provides a request route for nasal protein data. Confirm cohort identifiers for both H3N2 groups. [Burke TW (2017)](https://pubmed.ncbi.nlm.nih.gov/28238698/)
@@ -44,8 +44,8 @@ Burke provides a request route for nasal protein data. Confirm cohort identifier
 **Corresponding author**<br>
 Poore gives a request route for small-RNA data. Do not mistake the linked mRNA arrays for a small-RNA release. [Poore GD (2018)](https://pubmed.ncbi.nlm.nih.gov/30619110/)
 
-**Ambiguous release · P001, P002, P003**<br>
-GSE52428 overlaps the earlier Woods series. HR names DEE2 and DEE4. The paper reports 17 H3N2 and 24 H1N1 participants, consistent with the DEE2 and DEE3 GEO counts. Keep H1N1 unassigned until checked. [HR-VILAGE duplicate map](https://github.com/XuejunSun98/HR-VILAGE-3K3M/blob/c8d0eb9616f2ad60f30c9882928798a9cd209130/README.md) · [GEO • GSE73072 study design](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE73072) · [GEO • GSE52428 study design](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE52428) · [Woods CW (2013)](https://pubmed.ncbi.nlm.nih.gov/23326326/)
+**Candidate measurement overlap · P001, P002**<br>
+The duplicate map names DEE4, but 647 one-to-one CEL name matches point to DEE2 and DEE3. Keep two unmatched baseline entries unresolved. Do not merge or delete measurements based on names. [HR-VILAGE duplicate map](https://github.com/XuejunSun98/HR-VILAGE-3K3M/blob/c8d0eb9616f2ad60f30c9882928798a9cd209130/README.md) · [GEO • GSE73072 study design](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE73072) · [GEO • GSE52428 study design](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE52428) · [Woods CW (2013)](https://pubmed.ncbi.nlm.nih.gov/23326326/)
 
 **Validation reuse · P001, P002, P006, P020**<br>
 Muller reuses the Woods comparison and a separate trial subset. The printed GSE5428 is a plant study. GSE52428 is the likely reference. Do not count the validation sets as new cohorts. [Muller J (2017)](https://pubmed.ncbi.nlm.nih.gov/28595644/) · [GEO • GSE5428 identity check](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE5428) · [GEO • GSE52428 study design](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE52428) · [Woods CW (2013)](https://pubmed.ncbi.nlm.nih.gov/23326326/)
@@ -98,21 +98,21 @@ Published Duke protocol **Pro00018132** · 24 people. [Liu et al. • Table 1, y
 
 HR-VILAGE `GSE73072_H1N1_DEE3` has 24 subject entries and 477 observations. [HR-VILAGE-3K3M • study metadata](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/blob/c68349578b97af04d1102eac5ad9f30f85362c53/study_meta.csv)
 
-| Population | People | Applies to | Definition | Evidence |
+| Claim | Population | People | Applies to | Definition | Sources | Trace |
+| --- | --- | --- | --- | --- | --- | --- |
+| C004 | Analyzed · Observed | 41 | P001, P002, P006 | First Muller validation set, 17 H3N2 and 24 H1N1 participants previously reported by Woods. | [Muller J (2017)](https://pubmed.ncbi.nlm.nih.gov/28595644/) · [Woods CW (2013)](https://pubmed.ncbi.nlm.nih.gov/23326326/) | [Muller J (2017)](https://pubmed.ncbi.nlm.nih.gov/28595644/) · Abstract Methods, first external validation set |
+| C005 | Profiled · Observed | 24 | P002 | Subjects in the HR-VILAGE extract GSE73072_H1N1_DEE3. | [HR-VILAGE-3K3M • study metadata](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/blob/c68349578b97af04d1102eac5ad9f30f85362c53/study_meta.csv) | [HR-VILAGE-3K3M • study metadata](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/blob/c68349578b97af04d1102eac5ad9f30f85362c53/study_meta.csv) · study_meta.csv, study_ID GSE73072_H1N1_DEE3, num_subjects at pinned revision |
+| C006 | Profiled · Observed | 24 | P002 | GSE73072 subset in the GEO study design. | [GEO • GSE73072 study design](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE73072) | [GEO • GSE73072 study design](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE73072) · Series overall design, DEE3 subset |
+| C007 | Challenged · Observed | 24 | P002 | Published H1N1 group. Provisional DEE3 assignment. | [Woods CW (2013)](https://pubmed.ncbi.nlm.nih.gov/23326326/) | [Woods CW (2013)](https://pubmed.ncbi.nlm.nih.gov/23326326/) · Results, Healthy Volunteers, H1N1 group |
+
+| Record | Role and access | Recorded measurement | Selection rule | Analysis / redistribution |
 | --- | --- | --- | --- | --- |
-| Analyzed | 41 | P001, P002, P006 | First Muller validation set, 17 H3N2 and 24 H1N1 participants previously reported by Woods. | [Muller J (2017)](https://pubmed.ncbi.nlm.nih.gov/28595644/) · [Woods CW (2013)](https://pubmed.ncbi.nlm.nih.gov/23326326/) |
-| Profiled | 24 | P002 | Subjects in the HR-VILAGE extract GSE73072_H1N1_DEE3. | [HR-VILAGE-3K3M • study metadata](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/blob/c68349578b97af04d1102eac5ad9f30f85362c53/study_meta.csv) |
-| Profiled | 24 | P002 | GSE73072 subset in the GEO study design. | [GEO • GSE73072 study design](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE73072) |
-| Challenged | 24 | P002 | Published H1N1 group. Provisional DEE3 assignment. | [Woods CW (2013)](https://pubmed.ncbi.nlm.nih.gov/23326326/) |
+| [GSE73072](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE73072) | Dataset · Open | Microarray | Mixed series. Use only the four influenza subsets. The HR extract keeps 1,700 influenza observations. Other pathogens share the GEO accession. | Undetermined / Undetermined |
+| [GSE52428](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE52428) | Overlap · Open | Microarray | Of 649 CEL names, 267 match DEE2 and 380 match DEE3 one to one in GSE73072. Two baseline names are unmatched. These are candidate overlaps. Neither measurement identity nor unique participants can be inferred. | Undetermined / Undetermined |
+| [HR-VILAGE-3K3M](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/tree/c68349578b97af04d1102eac5ad9f30f85362c53) | Mirror · Open | Microarray | Harmonized descriptions of six selected subsets in three GEO series. Paired public record metadata agree. Avoid double counting the original measurements. | Undetermined / Undetermined |
 
-| Record | Role and access | Recorded measurement | Selection rule |
-| --- | --- | --- | --- |
-| [GSE73072](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE73072) | Dataset · Open | Microarray | Mixed series. Use only the four influenza subsets. The HR extract keeps 1,700 influenza observations. Other pathogens share the GEO accession. |
-| [GSE52428](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE52428) | Overlap · Open | Microarray | Potential reuse of early Woods H3N2 and H1N1 groups. The GEO study description also discusses clinical validation. Verify sample membership separately. |
-| [HR-VILAGE-3K3M](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/tree/c68349578b97af04d1102eac5ad9f30f85362c53) | Mirror · Open | Microarray | V3 harmonization of six selected entries. Same underlying subjects as the source series. |
-
-**Ambiguous release · P001, P002, P003**<br>
-GSE52428 overlaps the earlier Woods series. HR names DEE2 and DEE4. The paper reports 17 H3N2 and 24 H1N1 participants, consistent with the DEE2 and DEE3 GEO counts. Keep H1N1 unassigned until checked. [HR-VILAGE duplicate map](https://github.com/XuejunSun98/HR-VILAGE-3K3M/blob/c8d0eb9616f2ad60f30c9882928798a9cd209130/README.md) · [GEO • GSE73072 study design](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE73072) · [GEO • GSE52428 study design](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE52428) · [Woods CW (2013)](https://pubmed.ncbi.nlm.nih.gov/23326326/)
+**Candidate measurement overlap · P001, P002**<br>
+The duplicate map names DEE4, but 647 one-to-one CEL name matches point to DEE2 and DEE3. Keep two unmatched baseline entries unresolved. Do not merge or delete measurements based on names. [HR-VILAGE duplicate map](https://github.com/XuejunSun98/HR-VILAGE-3K3M/blob/c8d0eb9616f2ad60f30c9882928798a9cd209130/README.md) · [GEO • GSE73072 study design](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE73072) · [GEO • GSE52428 study design](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE52428) · [Woods CW (2013)](https://pubmed.ncbi.nlm.nih.gov/23326326/)
 
 **Validation reuse · P001, P002, P006, P020**<br>
 Muller reuses the Woods comparison and a separate trial subset. The printed GSE5428 is a plant study. GSE52428 is the likely reference. Do not count the validation sets as new cohorts. [Muller J (2017)](https://pubmed.ncbi.nlm.nih.gov/28595644/) · [GEO • GSE5428 identity check](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE5428) · [GEO • GSE52428 study design](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE52428) · [Woods CW (2013)](https://pubmed.ncbi.nlm.nih.gov/23326326/)
@@ -156,19 +156,15 @@ Published Duke protocol **Pro00019238** · 19 people. [Liu et al. • Table 1, y
 
 HR-VILAGE `GSE73072_H1N1_DEE4` has 19 subject entries and 386 observations. [HR-VILAGE-3K3M • study metadata](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/blob/c68349578b97af04d1102eac5ad9f30f85362c53/study_meta.csv)
 
-| Population | People | Applies to | Definition | Evidence |
+| Claim | Population | People | Applies to | Definition | Sources | Trace |
+| --- | --- | --- | --- | --- | --- | --- |
+| C008 | Profiled · Observed | 19 | P003 | Subjects in the HR-VILAGE extract GSE73072_H1N1_DEE4. | [HR-VILAGE-3K3M • study metadata](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/blob/c68349578b97af04d1102eac5ad9f30f85362c53/study_meta.csv) | [HR-VILAGE-3K3M • study metadata](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/blob/c68349578b97af04d1102eac5ad9f30f85362c53/study_meta.csv) · study_meta.csv, study_ID GSE73072_H1N1_DEE4, num_subjects at pinned revision |
+| C009 | Profiled · Observed | 19 | P003 | GSE73072 subset in the GEO study design. | [GEO • GSE73072 study design](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE73072) | [GEO • GSE73072 study design](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE73072) · Series overall design, DEE4 subset |
+
+| Record | Role and access | Recorded measurement | Selection rule | Analysis / redistribution |
 | --- | --- | --- | --- | --- |
-| Profiled | 19 | P003 | Subjects in the HR-VILAGE extract GSE73072_H1N1_DEE4. | [HR-VILAGE-3K3M • study metadata](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/blob/c68349578b97af04d1102eac5ad9f30f85362c53/study_meta.csv) |
-| Profiled | 19 | P003 | GSE73072 subset in the GEO study design. | [GEO • GSE73072 study design](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE73072) |
-
-| Record | Role and access | Recorded measurement | Selection rule |
-| --- | --- | --- | --- |
-| [GSE73072](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE73072) | Dataset · Open | Microarray | Mixed series. Use only the four influenza subsets. The HR extract keeps 1,700 influenza observations. Other pathogens share the GEO accession. |
-| [GSE52428](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE52428) | Overlap · Open | Microarray | Potential reuse of early Woods H3N2 and H1N1 groups. The GEO study description also discusses clinical validation. Verify sample membership separately. |
-| [HR-VILAGE-3K3M](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/tree/c68349578b97af04d1102eac5ad9f30f85362c53) | Mirror · Open | Microarray | V3 harmonization of six selected entries. Same underlying subjects as the source series. |
-
-**Ambiguous release · P001, P002, P003**<br>
-GSE52428 overlaps the earlier Woods series. HR names DEE2 and DEE4. The paper reports 17 H3N2 and 24 H1N1 participants, consistent with the DEE2 and DEE3 GEO counts. Keep H1N1 unassigned until checked. [HR-VILAGE duplicate map](https://github.com/XuejunSun98/HR-VILAGE-3K3M/blob/c8d0eb9616f2ad60f30c9882928798a9cd209130/README.md) · [GEO • GSE73072 study design](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE73072) · [GEO • GSE52428 study design](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE52428) · [Woods CW (2013)](https://pubmed.ncbi.nlm.nih.gov/23326326/)
+| [GSE73072](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE73072) | Dataset · Open | Microarray | Mixed series. Use only the four influenza subsets. The HR extract keeps 1,700 influenza observations. Other pathogens share the GEO accession. | Undetermined / Undetermined |
+| [HR-VILAGE-3K3M](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/tree/c68349578b97af04d1102eac5ad9f30f85362c53) | Mirror · Open | Microarray | Harmonized descriptions of six selected subsets in three GEO series. Paired public record metadata agree. Avoid double counting the original measurements. | Undetermined / Undetermined |
 
 **Secondary analysis · P001, P002, P003, P004**<br>
 Respiratory Viral DREAM reuses GSE73072. Its train and test groups are analytic partitions. The underlying paper also uses the label DEE4X. [Fourati S (2018)](https://pubmed.ncbi.nlm.nih.gov/30356117/) · [GEO • GSE73072 study design](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE73072)
@@ -203,16 +199,16 @@ Published Duke protocol **Pro00029521** · 21 people. [Liu et al. • Table 1, y
 
 HR-VILAGE `GSE73072_H3N2_DEE5` has 21 subject entries and 482 observations. [HR-VILAGE-3K3M • study metadata](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/blob/c68349578b97af04d1102eac5ad9f30f85362c53/study_meta.csv)
 
-| Population | People | Applies to | Definition | Evidence |
-| --- | --- | --- | --- | --- |
-| Profiled | 21 | P004 | Subjects in the HR-VILAGE extract GSE73072_H3N2_DEE5. | [HR-VILAGE-3K3M • study metadata](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/blob/c68349578b97af04d1102eac5ad9f30f85362c53/study_meta.csv) |
-| Profiled | 21 | P004 | GSE73072 subset in the GEO study design. | [GEO • GSE73072 study design](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE73072) |
-| Challenged | 21 | P004 | Published treatment study. The correspondence to DEE5 is provisional. | [McClain MT (2016)](https://pubmed.ncbi.nlm.nih.gov/26933666/) · [Duke CIDDI BioBank](https://medicine.duke.edu/divisions/infectious-diseases/research/institutes-and-labs/center-infectious-disease-diagnostics-1) |
+| Claim | Population | People | Applies to | Definition | Sources | Trace |
+| --- | --- | --- | --- | --- | --- | --- |
+| C010 | Profiled · Observed | 21 | P004 | Subjects in the HR-VILAGE extract GSE73072_H3N2_DEE5. | [HR-VILAGE-3K3M • study metadata](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/blob/c68349578b97af04d1102eac5ad9f30f85362c53/study_meta.csv) | [HR-VILAGE-3K3M • study metadata](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/blob/c68349578b97af04d1102eac5ad9f30f85362c53/study_meta.csv) · study_meta.csv, study_ID GSE73072_H3N2_DEE5, num_subjects at pinned revision |
+| C011 | Profiled · Observed | 21 | P004 | GSE73072 subset in the GEO study design. | [GEO • GSE73072 study design](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE73072) | [GEO • GSE73072 study design](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE73072) · Series overall design, DEE5 subset |
+| C012 | Challenged · Observed | 21 | P004 | Published treatment study. The correspondence to DEE5 is provisional. | [McClain MT (2016)](https://pubmed.ncbi.nlm.nih.gov/26933666/) · [Duke CIDDI BioBank](https://medicine.duke.edu/divisions/infectious-diseases/research/institutes-and-labs/center-infectious-disease-diagnostics-1) | [McClain MT (2016)](https://pubmed.ncbi.nlm.nih.gov/26933666/) · Methods, Human Viral Challenges |
 
-| Record | Role and access | Recorded measurement | Selection rule |
-| --- | --- | --- | --- |
-| [GSE73072](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE73072) | Dataset · Open | Microarray | Mixed series. Use only the four influenza subsets. The HR extract keeps 1,700 influenza observations. Other pathogens share the GEO accession. |
-| [HR-VILAGE-3K3M](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/tree/c68349578b97af04d1102eac5ad9f30f85362c53) | Mirror · Open | Microarray | V3 harmonization of six selected entries. Same underlying subjects as the source series. |
+| Record | Role and access | Recorded measurement | Selection rule | Analysis / redistribution |
+| --- | --- | --- | --- | --- |
+| [GSE73072](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE73072) | Dataset · Open | Microarray | Mixed series. Use only the four influenza subsets. The HR extract keeps 1,700 influenza observations. Other pathogens share the GEO accession. | Undetermined / Undetermined |
+| [HR-VILAGE-3K3M](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/tree/c68349578b97af04d1102eac5ad9f30f85362c53) | Mirror · Open | Microarray | Harmonized descriptions of six selected subsets in three GEO series. Paired public record metadata agree. Avoid double counting the original measurements. | Undetermined / Undetermined |
 
 **Corresponding author**<br>
 Burke provides a request route for nasal protein data. Confirm cohort identifiers for both H3N2 groups. [Burke TW (2017)](https://pubmed.ncbi.nlm.nih.gov/28238698/)
@@ -254,19 +250,25 @@ Retain vaccination status. The HR extract has 22 participants. Distinguish the m
 
 HR-VILAGE `GSE61754` has 22 subject entries and 88 observations. [HR-VILAGE-3K3M • study metadata](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/blob/c68349578b97af04d1102eac5ad9f30f85362c53/study_meta.csv)
 
-| Population | People | Applies to | Definition | Evidence |
-| --- | --- | --- | --- | --- |
-| Profiled | 22 | P005 | HR-VILAGE subjects in the GSE61754 extract. | [HR-VILAGE-3K3M • study metadata](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/blob/c68349578b97af04d1102eac5ad9f30f85362c53/study_meta.csv) |
-| Challenged | 22 | P005 | Main trial comparison, 11 vaccinees and 11 controls. Distinguish earlier safety volunteers. | [Lillie PJ (2012)](https://pubmed.ncbi.nlm.nih.gov/22441650/) |
+| Claim | Population | People | Applies to | Definition | Sources | Trace |
+| --- | --- | --- | --- | --- | --- | --- |
+| C013 | Profiled · Observed | 22 | P005 | HR-VILAGE subjects in the GSE61754 extract. | [HR-VILAGE-3K3M • study metadata](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/blob/c68349578b97af04d1102eac5ad9f30f85362c53/study_meta.csv) | [HR-VILAGE-3K3M • study metadata](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/blob/c68349578b97af04d1102eac5ad9f30f85362c53/study_meta.csv) · study_meta.csv, study_ID GSE61754, num_subjects at pinned revision |
+| C014 | Challenged · Observed | 22 | P005 | Main trial comparison, 11 vaccinees and 11 controls. Distinguish earlier safety volunteers. | [Lillie PJ (2012)](https://pubmed.ncbi.nlm.nih.gov/22441650/) | [Lillie PJ (2012)](https://pubmed.ncbi.nlm.nih.gov/22441650/) · Abstract Results, two comparison groups of 11 |
+
+| Registration | Link | Evidence field |
+| --- | --- | --- |
+| [NCT00993083](https://clinicaltrials.gov/study/NCT00993083) | Linked | Identification module, NCT ID |
+
+**PubMed updates to review** · [Lillie PJ (2012)](https://pubmed.ncbi.nlm.nih.gov/22441650/) ErratumIn [31120522](https://pubmed.ncbi.nlm.nih.gov/31120522/)
 
 | Registry | Status | Enrollment | Results posted | Last update |
 | --- | --- | --- | --- | --- |
 | [NCT00993083](https://clinicaltrials.gov/study/NCT00993083) | Completed | 27 · actual | No | 2011-08-11 |
 
-| Record | Role and access | Recorded measurement | Selection rule |
-| --- | --- | --- | --- |
-| [GSE61754](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE61754) | Dataset · Open | Microarray | HR subset covers 22 people. Retain prior immunization as a study variable. |
-| [HR-VILAGE-3K3M](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/tree/c68349578b97af04d1102eac5ad9f30f85362c53) | Mirror · Open | Microarray | V3 harmonization of six selected entries. Same underlying subjects as the source series. |
+| Record | Role and access | Recorded measurement | Selection rule | Analysis / redistribution |
+| --- | --- | --- | --- | --- |
+| [GSE61754](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE61754) | Dataset · Open | Microarray | HR subset covers 22 people. Retain prior immunization as a study variable. | Undetermined / Undetermined |
+| [HR-VILAGE-3K3M](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/tree/c68349578b97af04d1102eac5ad9f30f85362c53) | Mirror · Open | Microarray | Harmonized descriptions of six selected subsets in three GEO series. Paired public record metadata agree. Avoid double counting the original measurements. | Undetermined / Undetermined |
 
 **Analytic selection · P001, P002, P003, P004, P005**<br>
 Bongen selects three influenza groups from the mixed GSE73072 release, then uses GSE61754 for validation. The H1N1 identity remains provisional. Do not count selected groups as new trials. [Bongen E (2018)](https://pubmed.ncbi.nlm.nih.gov/29898768/) · [GEO • GSE73072 study design](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE73072) · [HR-VILAGE-3K3M • study metadata](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/blob/c68349578b97af04d1102eac5ad9f30f85362c53/study_meta.csv)
@@ -293,21 +295,25 @@ The 19-gene model was developed in this programme. Its 108 GEO samples occupy 10
 
 HR-VILAGE `GSE90732` has 21 subject entries and 108 observations. [HR-VILAGE-3K3M • study metadata](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/blob/c68349578b97af04d1102eac5ad9f30f85362c53/study_meta.csv)
 
-| Population | People | Applies to | Definition | Evidence |
-| --- | --- | --- | --- | --- |
-| Analyzed | 41 | P001, P002, P006 | First Muller validation set, 17 H3N2 and 24 H1N1 participants previously reported by Woods. | [Muller J (2017)](https://pubmed.ncbi.nlm.nih.gov/28595644/) · [Woods CW (2013)](https://pubmed.ncbi.nlm.nih.gov/23326326/) |
-| Profiled | 21 | P006 | Subjects in the HR-VILAGE extract GSE90732. | [HR-VILAGE-3K3M • study metadata](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/blob/c68349578b97af04d1102eac5ad9f30f85362c53/study_meta.csv) |
-| Challenged | 29 | P006 | Watson clinical trial. The array series represents a subset. | [Watson JM (2015)](https://pubmed.ncbi.nlm.nih.gov/25645025/) |
+| Claim | Population | People | Applies to | Definition | Sources | Trace |
+| --- | --- | --- | --- | --- | --- | --- |
+| C004 | Analyzed · Observed | 41 | P001, P002, P006 | First Muller validation set, 17 H3N2 and 24 H1N1 participants previously reported by Woods. | [Muller J (2017)](https://pubmed.ncbi.nlm.nih.gov/28595644/) · [Woods CW (2013)](https://pubmed.ncbi.nlm.nih.gov/23326326/) | [Muller J (2017)](https://pubmed.ncbi.nlm.nih.gov/28595644/) · Abstract Methods, first external validation set |
+| C015 | Profiled · Observed | 21 | P006 | Subjects in the HR-VILAGE extract GSE90732. | [HR-VILAGE-3K3M • study metadata](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/blob/c68349578b97af04d1102eac5ad9f30f85362c53/study_meta.csv) | [HR-VILAGE-3K3M • study metadata](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/blob/c68349578b97af04d1102eac5ad9f30f85362c53/study_meta.csv) · study_meta.csv, study_ID GSE90732, num_subjects at pinned revision |
+| C016 | Challenged · Observed | 29 | P006 | Watson clinical trial. The array series represents a subset. | [Watson JM (2015)](https://pubmed.ncbi.nlm.nih.gov/25645025/) | [Watson JM (2015)](https://pubmed.ncbi.nlm.nih.gov/25645025/) · Clinical study, opening paragraph |
+
+| Registration | Link | Evidence field |
+| --- | --- | --- |
+| [NCT02014870](https://clinicaltrials.gov/study/NCT02014870) | Linked | Identification module, NCT ID |
 
 | Registry | Status | Enrollment | Results posted | Last update |
 | --- | --- | --- | --- | --- |
 | [NCT02014870](https://clinicaltrials.gov/study/NCT02014870) | Completed | 29 · actual | No | 2013-12-18 |
 
-| Record | Role and access | Recorded measurement | Selection rule |
-| --- | --- | --- | --- |
-| [GSE90732](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE90732) | Dataset · Open | Microarray | Symptom panel development. The 108 samples occupy 105 subject and time pairs. Retain the three additional rows until their purpose is known. |
-| [HR-VILAGE-3K3M](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/tree/c68349578b97af04d1102eac5ad9f30f85362c53) | Mirror · Open | Microarray | V3 harmonization of six selected entries. Same underlying subjects as the source series. |
-| [10.6084/m9.figshare.c.3799267](https://doi.org/10.6084/m9.figshare.c.3799267) | Companion · Open | Targeted RNA, Clinical | Supplement collection for the symptom panel. Verify the scope of each file, the model and the validation sets. |
+| Record | Role and access | Recorded measurement | Selection rule | Analysis / redistribution |
+| --- | --- | --- | --- | --- |
+| [GSE90732](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE90732) | Dataset · Open | Microarray | Symptom panel development. The 108 samples occupy 105 subject and time pairs. Retain the three additional rows until their purpose is known. | Undetermined / Undetermined |
+| [HR-VILAGE-3K3M](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/tree/c68349578b97af04d1102eac5ad9f30f85362c53) | Mirror · Open | Microarray | Harmonized descriptions of six selected subsets in three GEO series. Paired public record metadata agree. Avoid double counting the original measurements. | Undetermined / Undetermined |
+| [10.6084/m9.figshare.c.3799267](https://doi.org/10.6084/m9.figshare.c.3799267) | Companion · Open | Targeted RNA, Clinical | Supplement collection for the symptom panel. Verify the scope of each file, the model and the validation sets. | Undetermined / Undetermined |
 
 **Validation reuse · P001, P002, P006, P020**<br>
 Muller reuses the Woods comparison and a separate trial subset. The printed GSE5428 is a plant study. GSE52428 is the likely reference. Do not count the validation sets as new cohorts. [Muller J (2017)](https://pubmed.ncbi.nlm.nih.gov/28595644/) · [GEO • GSE5428 identity check](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE5428) · [GEO • GSE52428 study design](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE52428) · [Woods CW (2013)](https://pubmed.ncbi.nlm.nih.gov/23326326/)
@@ -325,18 +331,18 @@ Muller reuses the Woods comparison and a separate trial subset. The printed GSE5
 **Specimens** Blood<br>
 **Measurements** Wearables, Host genetics
 
-Duke names PROMETHEUS. Schott reports a group of 38 and cites the wearable analysis. Confirm the proposed link to PRESAGE before treating the two as one cohort. GSE205796 is a separate cell-line resource.
+Schott identifies the PROMETHEUS study and cites UK REC 17/LO/0965. Its 38-person analysis and the wearable report have different denominators. The full ethics title links this programme to P053. Confirm participant overlap before counting. GSE205796 is a separate cell-line resource.
 
 **Verify wild type** · [Duke CIDDI BioBank](https://medicine.duke.edu/divisions/infectious-diseases/research/institutes-and-labs/center-infectious-disease-diagnostics-1) · [Grzesiak E (2021)](https://pubmed.ncbi.nlm.nih.gov/34586364/) · [Schott et al. • PROMETHEUS analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC9718543/)
 
-| Population | People | Applies to | Definition | Evidence |
-| --- | --- | --- | --- | --- |
-| Analyzed | 31 | P007, P053 | Wearable influenza analysis, after exclusions. The exact programme crosswalk is provisional. | [Grzesiak E (2021)](https://pubmed.ncbi.nlm.nih.gov/34586364/) |
-| Genetic analysis | 38 | P007 | PROMETHEUS group reported by Schott. Establish which participants were also in the wearable analysis. | [Schott BH (2022)](https://pubmed.ncbi.nlm.nih.gov/36465279/) · [Schott et al. • PROMETHEUS analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC9718543/) |
-| Recruited | 39 | P007 | Influenza group recruited in Grzesiak. The wearable analysis retained 31. Exclude the separate rhinovirus group. | [Grzesiak E (2021)](https://pubmed.ncbi.nlm.nih.gov/34586364/) |
+| Claim | Population | People | Applies to | Definition | Sources | Trace |
+| --- | --- | --- | --- | --- | --- | --- |
+| C017 | Analyzed · Observed | 31 | P007, P053 | Wearable influenza analysis, after exclusions. The exact programme crosswalk is provisional. | [Grzesiak E (2021)](https://pubmed.ncbi.nlm.nih.gov/34586364/) | [Grzesiak E (2021)](https://pubmed.ncbi.nlm.nih.gov/34586364/) · Results, Study Summary, influenza models after preprocessing |
+| C076 | Genetic analysis · Observed | 38 | P007 | PROMETHEUS group reported by Schott. Establish which participants were also in the wearable analysis. | [Schott BH (2022)](https://pubmed.ncbi.nlm.nih.gov/36465279/) · [Schott et al. • PROMETHEUS analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC9718543/) | [Schott BH (2022)](https://pubmed.ncbi.nlm.nih.gov/36465279/) · Limitations of the study, PROMETHEUS cohort |
+| C080 | Recruited · Observed | 39 | P007 | Influenza group recruited in Grzesiak. The wearable analysis retained 31. Exclude the separate rhinovirus group. | [Grzesiak E (2021)](https://pubmed.ncbi.nlm.nih.gov/34586364/) | [Grzesiak E (2021)](https://pubmed.ncbi.nlm.nih.gov/34586364/) · Abstract, Design, Setting, and Participants |
 
-**Possible alias · P007, P053**<br>
-A Duke-sponsored UK registry entry and the PROMETHEUS programme have similar dates and objectives. Confirm the protocol ID and relationship to the wearable publication. [UK HRA • Prometheus](https://www.hra.nhs.uk/planning-and-improving-research/application-summaries/research-summaries/prometheus/) · [NCT03207152](https://clinicaltrials.gov/study/NCT03207152) · [Grzesiak E (2021)](https://pubmed.ncbi.nlm.nih.gov/34586364/)
+**Probable alias · P007, P053**<br>
+The registry and UK ethics entry have the same full title. Schott names PROMETHEUS and cites the same ethics reference, 17/LO/0965. Keep the separate record IDs. Confirm protocol and analysis populations before any person count. [UK HRA • Prometheus](https://www.hra.nhs.uk/planning-and-improving-research/application-summaries/research-summaries/prometheus/) · [NCT03207152](https://clinicaltrials.gov/study/NCT03207152) · [Grzesiak E (2021)](https://pubmed.ncbi.nlm.nih.gov/34586364/) · [Schott BH (2022)](https://pubmed.ncbi.nlm.nih.gov/36465279/)
 
 **Genetic analysis**<br>
 Schott names PROMETHEUS and cites the Grzesiak wearable paper. The linked GSE205796 profiles cell lines. Do not assign its single-cell measurements to the volunteers. [Schott BH (2022)](https://pubmed.ncbi.nlm.nih.gov/36465279/)
@@ -358,21 +364,25 @@ The trial registry names Sigma Plus. Temple and Mehta describe wearable and meta
 
 **Verify wild type** · [NCT04204993](https://clinicaltrials.gov/study/NCT04204993) · [Temple DS (2023)](https://pubmed.ncbi.nlm.nih.gov/35759279/)
 
-| Population | People | Applies to | Definition | Evidence |
-| --- | --- | --- | --- | --- |
-| Enrolled | 20 | P008 | Registry reports actual enrollment. | [NCT04204993](https://clinicaltrials.gov/study/NCT04204993) |
-| Analyzed | 20 | P008, P012 | Rosenheim H3N2 analysis. Blood samples came from 19 people and nasal samples from 17. Check overlap with the later combined study. | [Rosenheim J (2024)](https://pubmed.ncbi.nlm.nih.gov/39616162/) |
+| Claim | Population | People | Applies to | Definition | Sources | Trace |
+| --- | --- | --- | --- | --- | --- | --- |
+| C018 | Enrolled · Observed | 20 | P008 | Registry reports actual enrollment. | [NCT04204993](https://clinicaltrials.gov/study/NCT04204993) | [NCT04204993](https://clinicaltrials.gov/study/NCT04204993) · Study design, actual enrollment |
+| C019 | Analyzed · Observed | 20 | P008, P012 | Rosenheim H3N2 analysis. Blood samples came from 19 people and nasal samples from 17. Check overlap with the later combined study. | [Rosenheim J (2024)](https://pubmed.ncbi.nlm.nih.gov/39616162/) | [Rosenheim J (2024)](https://pubmed.ncbi.nlm.nih.gov/39616162/) · Methods, Human challenge and patient cohorts, H3N2 group |
+
+| Registration | Link | Evidence field |
+| --- | --- | --- |
+| [NCT04204993](https://clinicaltrials.gov/study/NCT04204993) | Linked | Identification module, NCT ID |
 
 | Registry | Status | Enrollment | Results posted | Last update |
 | --- | --- | --- | --- | --- |
 | [NCT04204993](https://clinicaltrials.gov/study/NCT04204993) | Completed | 20 · actual | Yes | 2023-08-21 |
 
-| Record | Role and access | Recorded measurement | Selection rule |
-| --- | --- | --- | --- |
-| [E-MTAB-13041](https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-13041) | Hold · Open | Bulk RNA-seq | Public processed series in a 20-volunteer H3N2 report. Verify membership against SIGMA Plus, the combined publication and the managed blood release. |
+| Record | Role and access | Recorded measurement | Selection rule | Analysis / redistribution |
+| --- | --- | --- | --- | --- |
+| [E-MTAB-13041](https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-13041) | Hold · Open | Bulk RNA-seq | Public processed series in a 20-volunteer H3N2 report. Verify membership against SIGMA Plus, the combined publication and the managed blood release. | Undetermined / Undetermined |
 
 **Shared registration · P008, P011, P012**<br>
-Papargyris combines participants from NCT02755948 and NCT04204993. The former also covers Paterson’s H1N1 arm. Do not merge H1N1 and H3N2 or allocate the combined release from totals. [Paterson S (2021)](https://pubmed.ncbi.nlm.nih.gov/34256007/) · [Papargyris L (2026)](https://pubmed.ncbi.nlm.nih.gov/42387215/) · [BioStudies • E-MTAB-13038 study description](https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-13038)
+Papargyris combines participants from NCT02755948 and NCT04204993. The former also covers Paterson’s H1N1 arm. Do not merge H1N1 and H3N2 or allocate the combined release from totals. [Paterson S (2021)](https://pubmed.ncbi.nlm.nih.gov/34256007/) · [Papargyris L (2026)](https://pubmed.ncbi.nlm.nih.gov/42387215/) · [BioStudies • E-MTAB-13038 study description](https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-13038) · [NCT02755948](https://clinicaltrials.gov/study/NCT02755948) · [NCT04204993](https://clinicaltrials.gov/study/NCT04204993)
 
 **Secondary analysis · P008, P012**<br>
 Mehta cites the Temple H3N2 study for a targeted plasma metabolite analysis. Rosenheim describes a 20-person study. Neither paper establishes an additional independent longitudinal cohort. [Temple DS (2023)](https://pubmed.ncbi.nlm.nih.gov/35759279/) · [Mehta R (2025)](https://pubmed.ncbi.nlm.nih.gov/40542254/) · [Rosenheim J (2024)](https://pubmed.ncbi.nlm.nih.gov/39616162/) · [Papargyris L (2026)](https://pubmed.ncbi.nlm.nih.gov/42387215/)
@@ -409,28 +419,32 @@ No separate population claim recorded.
 **Specimens** Blood, BAL<br>
 **Measurements** Bulk RNA-seq, Cellular immunity
 
-Paterson reports a 42-person cohort and a 12-person paired CD8 analysis. GEO has seven distinct patient field values. Verify the labels and cell subsets. The registration also covers a separate H3N2 analysis.
+The report distinguishes 42 enrolled and 12 in the paired CD8 analysis. GEO descriptions contain 12 codes while structured fields contain 7 labels. Reconcile the discrepancy before assigning any participant.
 
 **Verify wild type** · [NCT02755948](https://clinicaltrials.gov/study/NCT02755948)
 
-| Population | People | Applies to | Definition | Evidence |
-| --- | --- | --- | --- | --- |
-| Enrolled | 42 | P011 | Influenza arm reported by Paterson. The umbrella registration covers other arms. | [Paterson S (2021)](https://pubmed.ncbi.nlm.nih.gov/34256007/) |
-| Profiled | 12 | P011 | Paired CD8 analysis reported in the paper. Reconcile with seven distinct patient labels in the GEO metadata. | [Paterson S (2021)](https://pubmed.ncbi.nlm.nih.gov/34256007/) |
+| Claim | Population | People | Applies to | Definition | Sources | Trace |
+| --- | --- | --- | --- | --- | --- | --- |
+| C020 | Enrolled · Observed | 42 | P011 | Influenza arm reported by Paterson. The umbrella registration covers other arms. | [Paterson S (2021)](https://pubmed.ncbi.nlm.nih.gov/34256007/) · [Paterson et al. • accepted manuscript](https://api.repository.cam.ac.uk/server/api/core/bitstreams/3af5e85c-6b01-4d88-a50f-42551857c998/content) | [Paterson et al. • accepted manuscript](https://api.repository.cam.ac.uk/server/api/core/bitstreams/3af5e85c-6b01-4d88-a50f-42551857c998/content) · Accepted manuscript page 7, Results and Figure 1a and b |
+| C021 | Profiled · Observed | 12 | P011 | Paired CD8 analysis reported in the paper. Verify the relationship between 7 structured labels and 12 descriptive codes. | [Paterson S (2021)](https://pubmed.ncbi.nlm.nih.gov/34256007/) · [Paterson et al. • accepted manuscript](https://api.repository.cam.ac.uk/server/api/core/bitstreams/3af5e85c-6b01-4d88-a50f-42551857c998/content) | [Paterson et al. • accepted manuscript](https://api.repository.cam.ac.uk/server/api/core/bitstreams/3af5e85c-6b01-4d88-a50f-42551857c998/content) · Accepted manuscript page 10, RNA sequencing comparison and Supplementary Figure 3b and c |
+
+| Registration | Link | Evidence field |
+| --- | --- | --- |
+| [NCT02755948](https://clinicaltrials.gov/study/NCT02755948) | Linked | Identification module, NCT ID |
 
 | Registry | Status | Enrollment | Results posted | Last update |
 | --- | --- | --- | --- | --- |
 | [NCT02755948](https://clinicaltrials.gov/study/NCT02755948) | Completed | 75 · actual | Yes | 2024-12-06 |
 
-| Record | Role and access | Recorded measurement | Selection rule |
-| --- | --- | --- | --- |
-| [GSE175551](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE175551) | Dataset · Open | Bulk RNA-seq | Seven distinct patient labels span 135 records in the public series. Reconcile the labels with the 12-person paired T-cell analysis before linkage. |
+| Record | Role and access | Recorded measurement | Selection rule | Analysis / redistribution |
+| --- | --- | --- | --- | --- |
+| [GSE175551](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE175551) | Dataset · Open | Bulk RNA-seq | Seven distinct patient labels span 135 records in the public series. Reconcile the labels with the 12-person paired T-cell analysis before linkage. | Undetermined / Undetermined |
 
 **Shared registration · P008, P011, P012**<br>
-Papargyris combines participants from NCT02755948 and NCT04204993. The former also covers Paterson’s H1N1 arm. Do not merge H1N1 and H3N2 or allocate the combined release from totals. [Paterson S (2021)](https://pubmed.ncbi.nlm.nih.gov/34256007/) · [Papargyris L (2026)](https://pubmed.ncbi.nlm.nih.gov/42387215/) · [BioStudies • E-MTAB-13038 study description](https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-13038)
+Papargyris combines participants from NCT02755948 and NCT04204993. The former also covers Paterson’s H1N1 arm. Do not merge H1N1 and H3N2 or allocate the combined release from totals. [Paterson S (2021)](https://pubmed.ncbi.nlm.nih.gov/34256007/) · [Papargyris L (2026)](https://pubmed.ncbi.nlm.nih.gov/42387215/) · [BioStudies • E-MTAB-13038 study description](https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-13038) · [NCT02755948](https://clinicaltrials.gov/study/NCT02755948) · [NCT04204993](https://clinicaltrials.gov/study/NCT04204993)
 
 **Sources**<br>
-[NCT02755948](https://clinicaltrials.gov/study/NCT02755948) · [Paterson S (2021)](https://pubmed.ncbi.nlm.nih.gov/34256007/) · [Papargyris L (2026)](https://pubmed.ncbi.nlm.nih.gov/42387215/) · [GEO • BioVacSafe](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE175551)
+[NCT02755948](https://clinicaltrials.gov/study/NCT02755948) · [Paterson S (2021)](https://pubmed.ncbi.nlm.nih.gov/34256007/) · [Papargyris L (2026)](https://pubmed.ncbi.nlm.nih.gov/42387215/) · [GEO • BioVacSafe](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE175551) · [Paterson et al. • accepted manuscript](https://api.repository.cam.ac.uk/server/api/core/bitstreams/3af5e85c-6b01-4d88-a50f-42551857c998/content)
 
 <a id="P012"></a>
 
@@ -446,28 +460,33 @@ Papargyris combines two sequential studies. This record holds shared releases un
 
 **Resolve parent** · [NCT02755948](https://clinicaltrials.gov/study/NCT02755948) · [NCT04204993](https://clinicaltrials.gov/study/NCT04204993) · [Papargyris L (2026)](https://pubmed.ncbi.nlm.nih.gov/42387215/) · [Rosenheim J (2024)](https://pubmed.ncbi.nlm.nih.gov/39616162/) · [Rosenheim et al. • H3N2 analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC11608262/) · [Papargyris et al. • access statement](https://pmc.ncbi.nlm.nih.gov/articles/PMC13375583/)
 
-| Population | People | Applies to | Definition | Evidence |
-| --- | --- | --- | --- | --- |
-| Analyzed | 20 | P008, P012 | Rosenheim H3N2 analysis. Blood samples came from 19 people and nasal samples from 17. Check overlap with the later combined study. | [Rosenheim J (2024)](https://pubmed.ncbi.nlm.nih.gov/39616162/) |
-| Challenged | 27 | P012 | Combined H3N2 population from two registrations. Never add to the parent studies. | [Papargyris L (2026)](https://pubmed.ncbi.nlm.nih.gov/42387215/) |
-| Sent for sequencing | 21 | P012 | Nasal material sent for sequencing. | [Papargyris L (2026)](https://pubmed.ncbi.nlm.nih.gov/42387215/) |
-| Sent for sequencing | 19 | P012 | Blood material sent for sequencing. | [Papargyris L (2026)](https://pubmed.ncbi.nlm.nih.gov/42387215/) · [Rosenheim J (2024)](https://pubmed.ncbi.nlm.nih.gov/39616162/) |
-| Challenged | 30 | P012 | Broderick reports the broader two-study population for a separate ancillary analysis. Do not replace the 27 in Papargyris. | [Broderick CM (2026)](https://pubmed.ncbi.nlm.nih.gov/42277039/) |
+| Claim | Population | People | Applies to | Definition | Sources | Trace |
+| --- | --- | --- | --- | --- | --- | --- |
+| C019 | Analyzed · Observed | 20 | P008, P012 | Rosenheim H3N2 analysis. Blood samples came from 19 people and nasal samples from 17. Check overlap with the later combined study. | [Rosenheim J (2024)](https://pubmed.ncbi.nlm.nih.gov/39616162/) | [Rosenheim J (2024)](https://pubmed.ncbi.nlm.nih.gov/39616162/) · Methods, Human challenge and patient cohorts, H3N2 group |
+| C022 | Challenged · Observed | 27 | P012 | Combined H3N2 population from two registrations. Never add to the parent studies. | [Papargyris L (2026)](https://pubmed.ncbi.nlm.nih.gov/42387215/) | [Papargyris L (2026)](https://pubmed.ncbi.nlm.nih.gov/42387215/) · Main, opening paragraph on influenza participants |
+| C023 | Sent for sequencing · Observed | 21 | P012 | Nasal material sent for sequencing. | [Papargyris L (2026)](https://pubmed.ncbi.nlm.nih.gov/42387215/) | [Papargyris L (2026)](https://pubmed.ncbi.nlm.nih.gov/42387215/) · Methods, Transcriptional profiling, nasal participants |
+| C024 | Sent for sequencing · Observed | 19 | P012 | Blood material sent for sequencing. | [Papargyris L (2026)](https://pubmed.ncbi.nlm.nih.gov/42387215/) · [Rosenheim J (2024)](https://pubmed.ncbi.nlm.nih.gov/39616162/) | [Papargyris L (2026)](https://pubmed.ncbi.nlm.nih.gov/42387215/) · Methods, Transcriptional profiling, blood participants |
+| C025 | Challenged · Observed | 30 | P012 | Broderick reports the broader two-study population for a separate ancillary analysis. Do not replace the 27 in Papargyris. | [Broderick CM (2026)](https://pubmed.ncbi.nlm.nih.gov/42277039/) | [Broderick CM (2026)](https://pubmed.ncbi.nlm.nih.gov/42277039/) · Results, first paragraph and Figure 1 |
+
+| Registration | Link | Evidence field |
+| --- | --- | --- |
+| [NCT02755948](https://clinicaltrials.gov/study/NCT02755948) | Linked | Identification module, NCT ID |
+| [NCT04204993](https://clinicaltrials.gov/study/NCT04204993) | Linked | Identification module, NCT ID |
 
 | Registry | Status | Enrollment | Results posted | Last update |
 | --- | --- | --- | --- | --- |
 | [NCT02755948](https://clinicaltrials.gov/study/NCT02755948) | Completed | 75 · actual | Yes | 2024-12-06 |
 | [NCT04204993](https://clinicaltrials.gov/study/NCT04204993) | Completed | 20 · actual | Yes | 2023-08-21 |
 
-| Record | Role and access | Recorded measurement | Selection rule |
-| --- | --- | --- | --- |
-| [E-MTAB-13038](https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-13038) | Dataset · Open | Bulk RNA-seq | Processed nasal data across two registrations. PRJEB62868 is the linked ENA record. |
-| [EGAD50000000956](https://ega-archive.org/datasets/EGAD50000000956) | Dataset · Managed | Bulk RNA-seq | Managed raw blood data. Map blood samples back to the correct paper and study before any cross-compartment linkage. |
-| [E-MTAB-13041](https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-13041) | Hold · Open | Bulk RNA-seq | Public processed series in a 20-volunteer H3N2 report. Verify membership against SIGMA Plus, the combined publication and the managed blood release. |
-| [10.5281/zenodo.19682965](https://doi.org/10.5281/zenodo.19682965) | Derived · Request | Integrated omics | The processed MEFISTO data and models have a public landing page and restricted files. Request access. |
-| [10.5281/zenodo.19698806](https://doi.org/10.5281/zenodo.19698806) | Code · Open | Analysis code | Analysis code for the Imperial publication. Do not count as an independent participant dataset. |
-| [E-MTAB-15137](https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-15137) | Ancillary · Open | Bulk RNA-seq | Ex vivo ancillary study from the overlapping Imperial protocols. Keep separate from in vivo host trajectories. |
-| [EGAD50000002407](https://ega-archive.org/datasets/EGAD50000002407) | Ancillary · Managed | Bulk RNA-seq | Raw data under EGAS50000001677. This is the ancillary ex vivo analysis and is outside the primary pool. |
+| Record | Role and access | Recorded measurement | Selection rule | Analysis / redistribution |
+| --- | --- | --- | --- | --- |
+| [E-MTAB-13038](https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-13038) | Dataset · Open | Bulk RNA-seq | Processed nasal data from two registrations. The ENA project PRJEB62868 lists 119 distinct runs with file links. Verify assay-to-run correspondence, terms and arm assignment. | Undetermined / Undetermined |
+| [EGAD50000000956](https://ega-archive.org/datasets/EGAD50000000956) | Dataset · Managed | Bulk RNA-seq | Managed raw blood data. Map blood samples back to the correct paper and study before any cross-compartment linkage. | Undetermined / Undetermined |
+| [E-MTAB-13041](https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-13041) | Hold · Open | Bulk RNA-seq | Public processed series in a 20-volunteer H3N2 report. Verify membership against SIGMA Plus, the combined publication and the managed blood release. | Undetermined / Undetermined |
+| [10.5281/zenodo.19682965](https://doi.org/10.5281/zenodo.19682965) | Derived · Request | Integrated omics | The processed MEFISTO data and models have a public landing page and restricted files. Request access. | Undetermined / Undetermined |
+| [10.5281/zenodo.19698806](https://doi.org/10.5281/zenodo.19698806) | Code · Open | Analysis code | Analysis code for the Imperial publication. Do not count as an independent participant dataset. | Undetermined / Undetermined |
+| [E-MTAB-15137](https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-15137) | Ancillary · Open | Bulk RNA-seq | Ex vivo ancillary study from the overlapping Imperial protocols. Keep separate from in vivo host trajectories. | Undetermined / Undetermined |
+| [EGAD50000002407](https://ega-archive.org/datasets/EGAD50000002407) | Ancillary · Managed | Bulk RNA-seq | Raw data under EGAS50000001677. This is the ancillary ex vivo analysis and is outside the primary pool. | Undetermined / Undetermined |
 
 **Time-limited application**<br>
 Papargyris permits deidentified participant data requests for individual participant data meta-analysis from 12 months to five years after publication, subject to consent and agreement. [Papargyris L (2026)](https://pubmed.ncbi.nlm.nih.gov/42387215/) · [Papargyris et al. • access statement](https://pmc.ncbi.nlm.nih.gov/articles/PMC13375583/)
@@ -476,7 +495,7 @@ Papargyris permits deidentified participant data requests for individual partici
 The processed MEFISTO archive has restricted files. The analysis code is a separate public record. [Imperial MEFISTO archive](https://doi.org/10.5281/zenodo.19682965) · [Zenodo • Imperial code metadata](https://zenodo.org/records/19698806)
 
 **Shared registration · P008, P011, P012**<br>
-Papargyris combines participants from NCT02755948 and NCT04204993. The former also covers Paterson’s H1N1 arm. Do not merge H1N1 and H3N2 or allocate the combined release from totals. [Paterson S (2021)](https://pubmed.ncbi.nlm.nih.gov/34256007/) · [Papargyris L (2026)](https://pubmed.ncbi.nlm.nih.gov/42387215/) · [BioStudies • E-MTAB-13038 study description](https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-13038)
+Papargyris combines participants from NCT02755948 and NCT04204993. The former also covers Paterson’s H1N1 arm. Do not merge H1N1 and H3N2 or allocate the combined release from totals. [Paterson S (2021)](https://pubmed.ncbi.nlm.nih.gov/34256007/) · [Papargyris L (2026)](https://pubmed.ncbi.nlm.nih.gov/42387215/) · [BioStudies • E-MTAB-13038 study description](https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-13038) · [NCT02755948](https://clinicaltrials.gov/study/NCT02755948) · [NCT04204993](https://clinicaltrials.gov/study/NCT04204993)
 
 **Secondary analysis · P008, P012**<br>
 Mehta cites the Temple H3N2 study for a targeted plasma metabolite analysis. Rosenheim describes a 20-person study. Neither paper establishes an additional independent longitudinal cohort. [Temple DS (2023)](https://pubmed.ncbi.nlm.nih.gov/35759279/) · [Mehta R (2025)](https://pubmed.ncbi.nlm.nih.gov/40542254/) · [Rosenheim J (2024)](https://pubmed.ncbi.nlm.nih.gov/39616162/) · [Papargyris L (2026)](https://pubmed.ncbi.nlm.nih.gov/42387215/)
@@ -498,32 +517,39 @@ The 145 randomized, 118 entering challenge and 114 bulk contributors differ. Wan
 
 **Verify wild type** · [NCT03883113](https://clinicaltrials.gov/study/NCT03883113)
 
-| Population | People | Applies to | Definition | Evidence |
-| --- | --- | --- | --- | --- |
-| Randomized | 145 | P013 | Evans trial population prior to follow-up losses. | [Evans TG (2024)](https://pubmed.ncbi.nlm.nih.gov/38729196/) · [NCT03883113](https://clinicaltrials.gov/study/NCT03883113) |
-| Entered challenge | 118 | P013 | Volunteers who entered the challenge period. | [Evans TG (2024)](https://pubmed.ncbi.nlm.nih.gov/38729196/) |
-| Profiled | 114 | P013 | GSE299820 design reports 45 placebo and 69 vaccinated participants. | [GEO • GSE299820 design](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE299820) |
-| Methylation analysis | 18 | P013 | FLU010 placebo donors in Wang’s methylation analysis. The managed repository spans several exposures. | [Wang W (2026)](https://pubmed.ncbi.nlm.nih.gov/41593234/) · [Wang et al. • exposure cohorts and data statement](https://www.nature.com/articles/s41588-025-02479-6) |
-| Matched multi-omics | 13 | P013 | FLU010 participants with paired observations in the Schuetter analysis. Includes small RNA. The overlap with other assay subsets is unresolved. | [Schuetter J (2024)](https://pubmed.ncbi.nlm.nih.gov/39225561/) · [Schuetter et al. • FLU010 analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC11404615/) |
-| Chromatin subset | 5 | P013 | Influenza subgroup in the GSE306525 design. Wang links the companion data to FLU010. Confirm the donor-level correspondence to PRJNA1276501. | [NCBI • PRJNA1311046 study description](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1311046) · [GEO • GSE306525](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE306525) · [Wang et al. • exposure cohorts and data statement](https://www.nature.com/articles/s41588-025-02479-6) · [Wang • references 13, 52 and 53](https://api.crossref.org/works/10.1038/s41588-025-02479-6) |
+| Claim | Population | People | Applies to | Definition | Sources | Trace |
+| --- | --- | --- | --- | --- | --- | --- |
+| C026 | Randomized · Observed | 145 | P013 | Evans trial population prior to follow-up losses. | [Evans TG (2024)](https://pubmed.ncbi.nlm.nih.gov/38729196/) · [NCT03883113](https://clinicaltrials.gov/study/NCT03883113) | [Evans TG (2024)](https://pubmed.ncbi.nlm.nih.gov/38729196/) · Abstract Findings, random allocation |
+| C027 | Entered challenge · Observed | 118 | P013 | Volunteers who entered the challenge period. | [Evans TG (2024)](https://pubmed.ncbi.nlm.nih.gov/38729196/) | [Evans TG (2024)](https://pubmed.ncbi.nlm.nih.gov/38729196/) · Abstract Findings, entry into challenge period |
+| C028 | Profiled · Observed | 114 | P013 | GSE299820 design reports 45 placebo and 69 vaccinated participants. | [GEO • GSE299820 design](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE299820) | [GEO • GSE299820 design](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE299820) · Series overall design, placebo and vaccinated groups, 45 plus 69 |
+| C077 | Methylation analysis · Observed | 18 | P013 | FLU010 placebo donors in Wang’s methylation analysis. The managed repository spans several exposures. | [Wang W (2026)](https://pubmed.ncbi.nlm.nih.gov/41593234/) · [Wang et al. • exposure cohorts and data statement](https://www.nature.com/articles/s41588-025-02479-6) | [Wang W (2026)](https://pubmed.ncbi.nlm.nih.gov/41593234/) · Results, epigenomic study, influenza placebo subgroup |
+| C078 | Matched multi-omics · Observed | 13 | P013 | FLU010 participants with paired observations in the Schuetter analysis. Includes small RNA. The overlap with other assay subsets is unresolved. | [Schuetter J (2024)](https://pubmed.ncbi.nlm.nih.gov/39225561/) · [Schuetter et al. • FLU010 analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC11404615/) | [Schuetter J (2024)](https://pubmed.ncbi.nlm.nih.gov/39225561/) · Methods, Influenza A H3N2, FLU010 subset |
+| C079 | Chromatin subset · Observed | 5 | P013 | Influenza subgroup in the GSE306525 design. Wang links the companion data to FLU010. Confirm the donor-level correspondence to PRJNA1276501. | [NCBI • PRJNA1311046 study description](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1311046) · [GEO • GSE306525](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE306525) · [Wang et al. • exposure cohorts and data statement](https://www.nature.com/articles/s41588-025-02479-6) · [Wang • references 13, 52 and 53](https://api.crossref.org/works/10.1038/s41588-025-02479-6) | [NCBI • PRJNA1311046 study description](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1311046) · BioProject description, group ii |
+
+| Registration | Link | Evidence field |
+| --- | --- | --- |
+| [NCT03883113](https://clinicaltrials.gov/study/NCT03883113) | Linked | Identification module, NCT ID |
+| [EudraCT 2018-004015-49 • FLU010](https://www.clinicaltrialsregister.eu/ctr-search/trial/2018-004015-49/BE) | Linked | Sponsor protocol code and trial number |
+
+**PubMed updates to review** · [Evans TG (2024)](https://pubmed.ncbi.nlm.nih.gov/38729196/) ErratumIn [39855249](https://pubmed.ncbi.nlm.nih.gov/39855249/) · [Wang W (2026)](https://pubmed.ncbi.nlm.nih.gov/41593234/) UpdateOf [37425926](https://pubmed.ncbi.nlm.nih.gov/37425926/)
 
 | Registry | Status | Enrollment | Results posted | Last update |
 | --- | --- | --- | --- | --- |
 | [NCT03883113](https://clinicaltrials.gov/study/NCT03883113) | Completed | 145 · actual | Yes | 2021-03-18 |
 
-| Record | Role and access | Recorded measurement | Selection rule |
-| --- | --- | --- | --- |
-| [GSE299820](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE299820) | Dataset · Open | Bulk RNA-seq | 114 people in the design. The 755 records expose tissue and treatment as structured characteristics. The visit map is unresolved. |
-| [PRJNA1273890](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1273890) | Dataset · Open | Single-cell RNA | Single-cell RNA subset identified in ENA. Count is experiments. Verify the subject and time crosswalk. |
-| [PRJNA1276501](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1276501) | Dataset · Open | Chromatin | Single-cell ATAC subset. Count is experiments. Verify the subject and time crosswalk. Check overlap with the influenza subset of GSE306525. |
-| [PRJNA1300956](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1300956) | Dataset · Open | Chromatin | ChIP subset. Count is experiments. Verify the subject and time crosswalk. |
-| [PRJNA1276569](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1276569) | Mirror · Open | Bulk RNA-seq | GSE299820 is the primary series. This is the corresponding sequencing project. |
-| [PRJNA1281646](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1281646) | Index · Open | Bulk RNA-seq, Single-cell RNA, Chromatin | Umbrella for PRJNA1273890, PRJNA1276501 and PRJNA1276569. Contains the same experiments. |
-| [PRJNA934666](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA934666) | Index · Managed | Methylation | BioProject index for phs003204.v1.p1. The archive spans multiple exposures. Count the managed dataset once. Confirm the FLU010 subset. |
-| [10.5061/dryad.rr4xgxdgt](https://doi.org/10.5061/dryad.rr4xgxdgt) | Companion · Open | Clinical, Serology | Version 9 includes a README and clinical workbooks. The primary article is Evans. A verified bridge from GEO samples to clinical visits is still needed. |
-| [phs003204.v1.p1](https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs003204.v1.p1) | Dataset · Managed | Methylation | Wang identifies controlled molecular data and metadata. Its influenza analysis uses 18 placebo donors. Request only an authorized study subset. PRJNA934666 is the parent record. |
-| [GSE306525](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE306525) | Dataset · Open | Chromatin | Processed single-cell accessibility data. The 92 entries span several exposures. The design lists five influenza donors. Verify the study key and possible overlap with PRJNA1276501. Raw sequence files were withheld. |
-| [10.5281/zenodo.17307293](https://doi.org/10.5281/zenodo.17307293) | Code · Open | Analysis code | Code accompanying the Wang analysis. No independent participant cohort. |
+| Record | Role and access | Recorded measurement | Selection rule | Analysis / redistribution |
+| --- | --- | --- | --- | --- |
+| [GSE299820](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE299820) | Dataset · Open | Bulk RNA-seq | 114 people in the design. The 755 records expose tissue and treatment as structured characteristics. The visit map is unresolved. | Undetermined / Undetermined |
+| [PRJNA1273890](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1273890) | Dataset · Open | Single-cell RNA | Single-cell RNA subset identified in ENA. Count is experiments. Verify the subject and time crosswalk. | Undetermined / Undetermined |
+| [PRJNA1276501](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1276501) | Dataset · Open | Chromatin | Single-cell ATAC subset. Count is experiments. Verify the subject and time crosswalk. Check overlap with the influenza subset of GSE306525. | Undetermined / Undetermined |
+| [PRJNA1300956](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1300956) | Dataset · Open | Chromatin | ChIP subset. Count is experiments. Verify the subject and time crosswalk. | Undetermined / Undetermined |
+| [PRJNA1276569](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1276569) | Mirror · Open | Bulk RNA-seq | GSE299820 is the primary series. This is the corresponding sequencing project. | Undetermined / Undetermined |
+| [PRJNA1281646](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1281646) | Index · Open | Bulk RNA-seq, Single-cell RNA, Chromatin | Umbrella for PRJNA1273890, PRJNA1276501 and PRJNA1276569. Contains the same experiments. | Undetermined / Undetermined |
+| [PRJNA934666](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA934666) | Index · Managed | Methylation | BioProject index for phs003204.v1.p1. The archive spans multiple exposures. Count the managed dataset once. Confirm the FLU010 subset. | Undetermined / Undetermined |
+| [10.5061/dryad.rr4xgxdgt](https://doi.org/10.5061/dryad.rr4xgxdgt) | Companion · Open | Clinical, Serology | Version 9 includes a README and clinical workbooks. The primary article is Evans. A verified bridge from GEO samples to clinical visits is still needed. | Undetermined / Undetermined |
+| [phs003204.v1.p1](https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs003204.v1.p1) | Dataset · Managed | Methylation | Wang identifies controlled molecular data and metadata. Its influenza analysis uses 18 placebo donors. Request only an authorized study subset. PRJNA934666 is the parent record. | Undetermined / Undetermined |
+| [GSE306525](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE306525) | Dataset · Open | Chromatin | Processed single-cell accessibility data. The 92 entries span several exposures. The design lists five influenza donors. Verify the study key and possible overlap with PRJNA1276501. Raw sequence files were withheld. | Undetermined / Undetermined |
+| [10.5281/zenodo.17307293](https://doi.org/10.5281/zenodo.17307293) | Code · Open | Analysis code | Code accompanying the Wang analysis. No independent participant cohort. | Undetermined / Undetermined |
 
 **Custodian crosswalk**<br>
 Resolve the aliases in the Dryad, GEO and single-cell records against an approved, deidentified visit map. [Dryad • FLU010 metadata](https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.rr4xgxdgt) · [GEO • GSE299820 design](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE299820) · [Thistlethwaite W (2025)](https://pubmed.ncbi.nlm.nih.gov/40966076/)
@@ -544,7 +570,7 @@ Wang names FLU010 and describes 18 placebo donors. The dbGaP collection covers m
 Wang cites the Gündüz preprint as the companion analysis. The mixed GSE306525 design lists five influenza donors. Check for overlap with PRJNA1276501 before combining. [Gündüz IB (2025)](https://pubmed.ncbi.nlm.nih.gov/40964403/)
 
 **Sources**<br>
-[NCT03883113](https://clinicaltrials.gov/study/NCT03883113) · [Evans TG (2024)](https://pubmed.ncbi.nlm.nih.gov/38729196/) · [Thistlethwaite W (2025)](https://pubmed.ncbi.nlm.nih.gov/40966076/) · [Goldstein N (2021)](https://pubmed.ncbi.nlm.nih.gov/34768722/) · [Dryad • FLU010 metadata](https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.rr4xgxdgt) · [Wang W (2026)](https://pubmed.ncbi.nlm.nih.gov/41593234/) · [Gündüz IB (2025)](https://pubmed.ncbi.nlm.nih.gov/40964403/) · [Schuetter J (2024)](https://pubmed.ncbi.nlm.nih.gov/39225561/) · [Wang et al. • exposure cohorts and data statement](https://www.nature.com/articles/s41588-025-02479-6) · [Wang • references 13, 52 and 53](https://api.crossref.org/works/10.1038/s41588-025-02479-6) · [dbGaP • phs003204.v1.p1](https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs003204.v1.p1) · [GEO • GSE306525](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE306525) · [NCBI • PRJNA1311046 study description](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1311046) · [Schuetter et al. • FLU010 analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC11404615/)
+[NCT03883113](https://clinicaltrials.gov/study/NCT03883113) · [Evans TG (2024)](https://pubmed.ncbi.nlm.nih.gov/38729196/) · [Thistlethwaite W (2025)](https://pubmed.ncbi.nlm.nih.gov/40966076/) · [Goldstein N (2021)](https://pubmed.ncbi.nlm.nih.gov/34768722/) · [Dryad • FLU010 metadata](https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.rr4xgxdgt) · [Wang W (2026)](https://pubmed.ncbi.nlm.nih.gov/41593234/) · [Gündüz IB (2025)](https://pubmed.ncbi.nlm.nih.gov/40964403/) · [Schuetter J (2024)](https://pubmed.ncbi.nlm.nih.gov/39225561/) · [Wang et al. • exposure cohorts and data statement](https://www.nature.com/articles/s41588-025-02479-6) · [Wang • references 13, 52 and 53](https://api.crossref.org/works/10.1038/s41588-025-02479-6) · [dbGaP • phs003204.v1.p1](https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs003204.v1.p1) · [GEO • GSE306525](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE306525) · [NCBI • PRJNA1311046 study description](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1311046) · [Schuetter et al. • FLU010 analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC11404615/) · [EudraCT 2018-004015-49 • FLU010](https://www.clinicaltrialsregister.eu/ctr-search/trial/2018-004015-49/BE)
 
 <a id="P014"></a>
 
@@ -560,19 +586,23 @@ One of two protocols contributing leukocyte expression. Seven people later took 
 
 **Wild-type wording** · [Memoli MJ (2015)](https://pubmed.ncbi.nlm.nih.gov/25416753/)
 
-| Population | People | Applies to | Definition | Evidence |
-| --- | --- | --- | --- | --- |
-| Challenged | 46 | P014 | Participants in the initial H1N1 study. | [Memoli MJ (2015)](https://pubmed.ncbi.nlm.nih.gov/25416753/) · [Memoli MJ (2020)](https://pubmed.ncbi.nlm.nih.gov/30953061/) |
-| Profiled | 83 | P014, P015 | Combined PBL transcriptomics analysis. | [Walters KA (2019)](https://pubmed.ncbi.nlm.nih.gov/31088926/) |
-| Repeated | 7 | P014, P015 | Returning volunteers who contributed distinct episodes to both NIH protocols. | [Memoli MJ (2020)](https://pubmed.ncbi.nlm.nih.gov/30953061/) |
+| Claim | Population | People | Applies to | Definition | Sources | Trace |
+| --- | --- | --- | --- | --- | --- | --- |
+| C029 | Challenged · Observed | 46 | P014 | Participants in the initial H1N1 study. | [Memoli MJ (2015)](https://pubmed.ncbi.nlm.nih.gov/25416753/) · [Memoli MJ (2020)](https://pubmed.ncbi.nlm.nih.gov/30953061/) | [Memoli MJ (2020)](https://pubmed.ncbi.nlm.nih.gov/30953061/) · Sequential study, Table 1 and preceding text on returnees from the first cohort |
+| C030 | Profiled · Observed | 83 | P014, P015 | Combined PBL transcriptomics analysis. | [Walters KA (2019)](https://pubmed.ncbi.nlm.nih.gov/31088926/) | [Walters KA (2019)](https://pubmed.ncbi.nlm.nih.gov/31088926/) · Abstract, combined expression analysis |
+| C031 | Repeated · Observed | 7 | P014, P015 | Returning volunteers who contributed distinct episodes to both NIH protocols. | [Memoli MJ (2020)](https://pubmed.ncbi.nlm.nih.gov/30953061/) | [Memoli MJ (2020)](https://pubmed.ncbi.nlm.nih.gov/30953061/) · Abstract Methods, sequential enrollment |
+
+| Registration | Link | Evidence field |
+| --- | --- | --- |
+| [NCT01646138](https://clinicaltrials.gov/study/NCT01646138) | Linked | Identification module, NCT ID |
 
 | Registry | Status | Enrollment | Results posted | Last update |
 | --- | --- | --- | --- | --- |
 | [NCT01646138](https://clinicaltrials.gov/study/NCT01646138) | Completed | 49 · actual | Yes | 2016-05-09 |
 
-| Record | Role and access | Recorded measurement | Selection rule |
-| --- | --- | --- | --- |
-| [GSE118223](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE118223) | Dataset · Open | Microarray | Both earlier NIH trials contribute. Resolve returning volunteers before reuse. |
+| Record | Role and access | Recorded measurement | Selection rule | Analysis / redistribution |
+| --- | --- | --- | --- | --- |
+| [GSE118223](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE118223) | Dataset · Open | Microarray | Both earlier NIH trials contribute. Resolve returning volunteers before reuse. | Undetermined / Undetermined |
 
 **Returning volunteers · P014, P015**<br>
 Seven volunteers participated twice. Keep distinct episodes and use a verified person-level crosswalk before any combined count or train/test split. [Memoli MJ (2020)](https://pubmed.ncbi.nlm.nih.gov/30953061/)
@@ -599,24 +629,31 @@ Chakraborty identifies NCT01646138 for the experimental influenza samples. Keep 
 **Specimens** Blood, Airway<br>
 **Measurements** Microarray, Serology
 
-The primary antibody analysis includes 65 challenged participants. Some also contributed to the earlier protocol. Distinguish this study from the later mucosal papers that cite its registry number.
+The primary report distinguishes 74 enrolled, 71 challenged and 65 in the main analysis. The diary report describes symptoms in 61 of 65. Some volunteers returned from P014. Later P016 reports cite this registration in conflict with their study dates.
 
 **Wild-type wording** · [Memoli MJ (2016)](https://pubmed.ncbi.nlm.nih.gov/27094330/)
 
-| Population | People | Applies to | Definition | Evidence |
-| --- | --- | --- | --- | --- |
-| Profiled | 83 | P014, P015 | Combined PBL transcriptomics analysis. | [Walters KA (2019)](https://pubmed.ncbi.nlm.nih.gov/31088926/) |
-| Repeated | 7 | P014, P015 | Returning volunteers who contributed distinct episodes to both NIH protocols. | [Memoli MJ (2020)](https://pubmed.ncbi.nlm.nih.gov/30953061/) |
-| Analyzed | 65 | P015 | FLU-PRO diary analysis. | [Han A (2018)](https://pubmed.ncbi.nlm.nih.gov/30055573/) |
-| Challenged | 65 | P015 | Challenged participants in the primary antibody analysis. The registry lists 74 enrolled. | [Memoli MJ (2016)](https://pubmed.ncbi.nlm.nih.gov/27094330/) · [NCT01971255](https://clinicaltrials.gov/study/NCT01971255) |
+| Claim | Population | People | Applies to | Definition | Sources | Trace |
+| --- | --- | --- | --- | --- | --- | --- |
+| C030 | Profiled · Observed | 83 | P014, P015 | Combined PBL transcriptomics analysis. | [Walters KA (2019)](https://pubmed.ncbi.nlm.nih.gov/31088926/) | [Walters KA (2019)](https://pubmed.ncbi.nlm.nih.gov/31088926/) · Abstract, combined expression analysis |
+| C031 | Repeated · Observed | 7 | P014, P015 | Returning volunteers who contributed distinct episodes to both NIH protocols. | [Memoli MJ (2020)](https://pubmed.ncbi.nlm.nih.gov/30953061/) | [Memoli MJ (2020)](https://pubmed.ncbi.nlm.nih.gov/30953061/) · Abstract Methods, sequential enrollment |
+| C032 | Analyzed · Observed | 65 | P015 | Diary report population. The symptomatic subset is smaller. | [Han A (2018)](https://pubmed.ncbi.nlm.nih.gov/30055573/) | [Han A (2018)](https://pubmed.ncbi.nlm.nih.gov/30055573/) · Methods, Sample, and abstract Results |
+| C033 | Analyzed · Observed | 65 | P015 | Primary analysis after six post-challenge exclusions. Keep separate from diary analyses. | [Memoli MJ (2016)](https://pubmed.ncbi.nlm.nih.gov/27094330/) · [NCT01971255](https://clinicaltrials.gov/study/NCT01971255) | [Memoli MJ (2016)](https://pubmed.ncbi.nlm.nih.gov/27094330/) · Figure 1 flow diagram and Table 1 title |
+| C081 | Enrolled · Observed | 74 | P015 | Primary study enrollment before three exclusions. | [Memoli MJ (2016)](https://pubmed.ncbi.nlm.nih.gov/27094330/) · [NCT01971255](https://clinicaltrials.gov/study/NCT01971255) | [Memoli MJ (2016)](https://pubmed.ncbi.nlm.nih.gov/27094330/) · Figure 1 caption, enrollment |
+| C082 | Challenged · Observed | 71 | P015 | 31 and 40 in the two groups after the three pre-challenge exclusions. | [Memoli MJ (2016)](https://pubmed.ncbi.nlm.nih.gov/27094330/) | [Memoli MJ (2016)](https://pubmed.ncbi.nlm.nih.gov/27094330/) · Figure 1 caption, challenged groups of 31 and 40 |
+| C083 | Symptomatic · Observed | 61 | P015 | Participants reporting symptoms in the diary analysis. | [Han A (2018)](https://pubmed.ncbi.nlm.nih.gov/30055573/) | [Han A (2018)](https://pubmed.ncbi.nlm.nih.gov/30055573/) · Abstract Results, symptomatic subgroup |
+
+| Registration | Link | Evidence field |
+| --- | --- | --- |
+| [NCT01971255](https://clinicaltrials.gov/study/NCT01971255) | Linked | Identification module, NCT ID |
 
 | Registry | Status | Enrollment | Results posted | Last update |
 | --- | --- | --- | --- | --- |
 | [NCT01971255](https://clinicaltrials.gov/study/NCT01971255) | Completed | 74 · actual | Yes | 2017-04-24 |
 
-| Record | Role and access | Recorded measurement | Selection rule |
-| --- | --- | --- | --- |
-| [GSE118223](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE118223) | Dataset · Open | Microarray | Both earlier NIH trials contribute. Resolve returning volunteers before reuse. |
+| Record | Role and access | Recorded measurement | Selection rule | Analysis / redistribution |
+| --- | --- | --- | --- | --- |
+| [GSE118223](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE118223) | Dataset · Open | Microarray | Both earlier NIH trials contribute. Resolve returning volunteers before reuse. | Undetermined / Undetermined |
 
 **Returning volunteers · P014, P015**<br>
 Seven volunteers participated twice. Keep distinct episodes and use a verified person-level crosswalk before any combined count or train/test split. [Memoli MJ (2020)](https://pubmed.ncbi.nlm.nih.gov/30953061/)
@@ -634,7 +671,7 @@ Park identifies NCT01971255. Retain its antibody subset within the earlier NIH s
 The analysis includes selected participants from four earlier NIH trials. See the pooled record and relationship ledger. [Giurgea LT (2022)](https://pubmed.ncbi.nlm.nih.gov/34423369/)
 
 **Sources**<br>
-[NCT01971255](https://clinicaltrials.gov/study/NCT01971255) · [Memoli MJ (2016)](https://pubmed.ncbi.nlm.nih.gov/27094330/) · [Walters KA (2019)](https://pubmed.ncbi.nlm.nih.gov/31088926/) · [Memoli MJ (2020)](https://pubmed.ncbi.nlm.nih.gov/30953061/) · [Walters KA (2025)](https://pubmed.ncbi.nlm.nih.gov/40768601/) · [Park JK (2018)](https://pubmed.ncbi.nlm.nih.gov/29362240/) · [Giurgea LT (2022)](https://pubmed.ncbi.nlm.nih.gov/34423369/)
+[NCT01971255](https://clinicaltrials.gov/study/NCT01971255) · [Memoli MJ (2016)](https://pubmed.ncbi.nlm.nih.gov/27094330/) · [Walters KA (2019)](https://pubmed.ncbi.nlm.nih.gov/31088926/) · [Memoli MJ (2020)](https://pubmed.ncbi.nlm.nih.gov/30953061/) · [Walters KA (2025)](https://pubmed.ncbi.nlm.nih.gov/40768601/) · [Park JK (2018)](https://pubmed.ncbi.nlm.nih.gov/29362240/) · [Giurgea LT (2022)](https://pubmed.ncbi.nlm.nih.gov/34423369/) · [Han A (2018)](https://pubmed.ncbi.nlm.nih.gov/30055573/)
 
 <a id="P016"></a>
 
@@ -650,19 +687,24 @@ The study dates and protocol 19-I-0058 favor NCT03845231. Both papers cite NCT01
 
 **Verify wild type** · [NCT03845231](https://clinicaltrials.gov/study/NCT03845231)
 
-| Population | People | Applies to | Definition | Evidence |
-| --- | --- | --- | --- | --- |
-| Challenged | 74 | P016 | Mucosal study population in the publications. Protocol-to-registry link under review. | [Bean R (2024)](https://pubmed.ncbi.nlm.nih.gov/38193710/) · [Walters KA (2025)](https://pubmed.ncbi.nlm.nih.gov/40768601/) |
+| Claim | Population | People | Applies to | Definition | Sources | Trace |
+| --- | --- | --- | --- | --- | --- | --- |
+| C034 | Challenged · Observed | 74 | P016 | Mucosal study population in the publications. Protocol-to-registry link under review. | [Bean R (2024)](https://pubmed.ncbi.nlm.nih.gov/38193710/) · [Walters KA (2025)](https://pubmed.ncbi.nlm.nih.gov/40768601/) | [Bean R (2024)](https://pubmed.ncbi.nlm.nih.gov/38193710/) · Study design, combined cohorts |
+
+| Registration | Link | Evidence field |
+| --- | --- | --- |
+| [NCT03845231](https://clinicaltrials.gov/study/NCT03845231) | Linked | Identification module, NCT ID |
+| [NCT01971255](https://clinicaltrials.gov/study/NCT01971255) | Conflict | Walters and Bean registry citation versus earlier study start date and protocol 19-I-0058 |
 
 | Registry | Status | Enrollment | Results posted | Last update |
 | --- | --- | --- | --- | --- |
 | [NCT03845231](https://clinicaltrials.gov/study/NCT03845231) | Completed | 82 · actual | No | 2020-11-10 |
 
-| Record | Role and access | Recorded measurement | Selection rule |
-| --- | --- | --- | --- |
-| [GSE253685](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE253685) | Dataset · Open | Microarray | Study date is present. Four records lack a study-group value. Subject linkage requires a verified map to the companion series. |
-| [GSE253686](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE253686) | Dataset · Open | Microarray | Nasal epithelial microarrays. Four distinct study-date labels versus five in the blood series. Do not align by row order. |
-| [10.21417/KAW2025STM](https://doi.org/10.21417/KAW2025STM) | Dataset · Check terms | Repertoire | Paper and Crossref identify B- and T-cell repertoire records. Check access terms and file availability before use. |
+| Record | Role and access | Recorded measurement | Selection rule | Analysis / redistribution |
+| --- | --- | --- | --- | --- |
+| [GSE253685](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE253685) | Dataset · Open | Microarray | Study date is present. Four records lack a study-group value. Subject linkage requires a verified map to the companion series. | Undetermined / Undetermined |
+| [GSE253686](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE253686) | Dataset · Open | Microarray | Nasal epithelial microarrays. Four distinct study-date labels versus five in the blood series. Do not align by row order. | Undetermined / Undetermined |
+| [10.21417/KAW2025STM](https://doi.org/10.21417/KAW2025STM) | Dataset · Check terms | Repertoire | Paper and Crossref identify B- and T-cell repertoire records. Check access terms and file availability before use. | Undetermined / Undetermined |
 
 **Check supplements first**<br>
 Walters reports Olink results. Verify whether the supplements expose usable sample-level NPX data before asking the authors. [Walters KA (2025)](https://pubmed.ncbi.nlm.nih.gov/40768601/) · [Walters et al. • supplements and availability](https://pmc.ncbi.nlm.nih.gov/articles/PMC12375958/)
@@ -687,9 +729,13 @@ Ortiz reports 76 challenged across sites. No site-specific denominator is inferr
 
 **Definition review** · [NCT04044352](https://clinicaltrials.gov/study/NCT04044352)
 
-| Population | People | Applies to | Definition | Evidence |
-| --- | --- | --- | --- | --- |
-| Challenged | 76 | P017 | Multicenter total. Duke’s site-specific number remains unknown. | [Ortiz JR (2023)](https://pubmed.ncbi.nlm.nih.gov/36702771/) |
+| Claim | Population | People | Applies to | Definition | Sources | Trace |
+| --- | --- | --- | --- | --- | --- | --- |
+| C035 | Challenged · Observed | 76 | P017 | Multicenter total. Duke’s site-specific number remains unknown. | [Ortiz JR (2023)](https://pubmed.ncbi.nlm.nih.gov/36702771/) | [Ortiz JR (2023)](https://pubmed.ncbi.nlm.nih.gov/36702771/) · Abstract Results, challenged participants |
+
+| Registration | Link | Evidence field |
+| --- | --- | --- |
+| [NCT04044352](https://clinicaltrials.gov/study/NCT04044352) | Linked | Identification module, NCT ID |
 
 | Registry | Status | Enrollment | Results posted | Last update |
 | --- | --- | --- | --- | --- |
@@ -710,21 +756,25 @@ Ortiz reports 76 challenged across sites. No site-specific denominator is inferr
 
 Rahil reports 35 volunteers and 381 profiles. Study A in the later two-study analysis reuses this cohort.
 
-**Wild-type wording** · [NCT04106817](https://clinicaltrials.gov/study/NCT04106817)
+**Registry wording** · [NCT04106817](https://clinicaltrials.gov/study/NCT04106817)
 
-| Population | People | Applies to | Definition | Evidence |
-| --- | --- | --- | --- | --- |
-| Profiled | 35 | P018 | Study A in the derived analysis. | [Rahil Z (2020)](https://pubmed.ncbi.nlm.nih.gov/33044226/) · [Rizzo Nervo K (2026)](https://pubmed.ncbi.nlm.nih.gov/41939909/) |
-| Challenged | 35 | P018 | H1N1 clinical cohort, also used in the cytometry analysis. | [Rahil Z (2020)](https://pubmed.ncbi.nlm.nih.gov/33044226/) |
+| Claim | Population | People | Applies to | Definition | Sources | Trace |
+| --- | --- | --- | --- | --- | --- | --- |
+| C036 | Profiled · Observed | 35 | P018 | Study A in the derived analysis. | [Rahil Z (2020)](https://pubmed.ncbi.nlm.nih.gov/33044226/) · [Rizzo Nervo K (2026)](https://pubmed.ncbi.nlm.nih.gov/41939909/) | [Rizzo Nervo K (2026)](https://pubmed.ncbi.nlm.nih.gov/41939909/) · Methods, Mass cytometry and clinical cohorts, Study A |
+| C037 | Challenged · Observed | 35 | P018 | H1N1 clinical cohort, also used in the cytometry analysis. | [Rahil Z (2020)](https://pubmed.ncbi.nlm.nih.gov/33044226/) | [Rahil Z (2020)](https://pubmed.ncbi.nlm.nih.gov/33044226/) · Abstract, 35-person cohort |
+
+| Registration | Link | Evidence field |
+| --- | --- | --- |
+| [NCT04106817](https://clinicaltrials.gov/study/NCT04106817) | Linked | Identification module, NCT ID |
 
 | Registry | Status | Enrollment | Results posted | Last update |
 | --- | --- | --- | --- | --- |
 | [NCT04106817](https://clinicaltrials.gov/study/NCT04106817) | Completed | 35 · actual | Yes | 2020-01-14 |
 
-| Record | Role and access | Recorded measurement | Selection rule |
-| --- | --- | --- | --- |
-| [FR-FCM-Z2NZ](https://flowrepository.org/id/FR-FCM-Z2NZ) | Dataset · Open | Mass cytometry | FlowRepository lists a public FCS download. The count is from the paper. Verify the raw file to profile mapping before import. |
-| [Flu-Day-Prediction](https://github.com/davemcilwain/Flu-Day-Prediction) | Derived · Open | Mass cytometry | WCCT and VXA feature tables are secondary outputs for two existing cohorts. |
+| Record | Role and access | Recorded measurement | Selection rule | Analysis / redistribution |
+| --- | --- | --- | --- | --- |
+| [FR-FCM-Z2NZ](https://flowrepository.org/id/FR-FCM-Z2NZ) | Dataset · Open | Mass cytometry | FlowRepository lists a public FCS download. The count is from the paper. Verify the raw file to profile mapping before import. | Undetermined / Undetermined |
+| [Flu-Day-Prediction](https://github.com/davemcilwain/Flu-Day-Prediction) | Derived · Open | Mass cytometry | WCCT and VXA feature tables are secondary outputs for two existing cohorts. | Undetermined / Undetermined |
 
 **Secondary analysis · P018, P019**<br>
 Rizzo Nervo uses previously described cytometry from two distinct trials. Derived matrices do not add subjects. [Rizzo Nervo K (2026)](https://pubmed.ncbi.nlm.nih.gov/41939909/) · [Rizzo Nervo et al. • derived cytometry files](https://github.com/davemcilwain/Flu-Day-Prediction)
@@ -744,21 +794,27 @@ Rizzo Nervo uses previously described cytometry from two distinct trials. Derive
 
 Liebowitz reports 143 challenged from 179 randomized. The 31-person Study B is a selected reuse of this trial.
 
-**Wild-type wording** · [NCT02918006](https://clinicaltrials.gov/study/NCT02918006)
+**Registry wording** · [NCT02918006](https://clinicaltrials.gov/study/NCT02918006)
 
-| Population | People | Applies to | Definition | Evidence |
-| --- | --- | --- | --- | --- |
-| Randomized | 179 | P019 | Randomized population. | [Liebowitz D (2020)](https://pubmed.ncbi.nlm.nih.gov/31978354/) |
-| Challenged | 143 | P019 | Challenge population across three groups. | [Liebowitz D (2020)](https://pubmed.ncbi.nlm.nih.gov/31978354/) |
-| Analyzed | 31 | P019 | Study B in the derived cytometry analysis. | [Rizzo Nervo K (2026)](https://pubmed.ncbi.nlm.nih.gov/41939909/) |
+| Claim | Population | People | Applies to | Definition | Sources | Trace |
+| --- | --- | --- | --- | --- | --- | --- |
+| C038 | Randomized · Observed | 179 | P019 | Randomized population. | [Liebowitz D (2020)](https://pubmed.ncbi.nlm.nih.gov/31978354/) | [Liebowitz D (2020)](https://pubmed.ncbi.nlm.nih.gov/31978354/) · Abstract Results, random assignment |
+| C039 | Challenged · Observed | 143 | P019 | Challenge population across three groups. | [Liebowitz D (2020)](https://pubmed.ncbi.nlm.nih.gov/31978354/) | [Liebowitz D (2020)](https://pubmed.ncbi.nlm.nih.gov/31978354/) · Abstract Results, eligible participants after randomization |
+| C040 | Analyzed · Observed | 31 | P019 | Study B in the derived cytometry analysis. | [Rizzo Nervo K (2026)](https://pubmed.ncbi.nlm.nih.gov/41939909/) | [Rizzo Nervo K (2026)](https://pubmed.ncbi.nlm.nih.gov/41939909/) · Methods, Mass cytometry and clinical cohorts, Study B |
+
+| Registration | Link | Evidence field |
+| --- | --- | --- |
+| [NCT02918006](https://clinicaltrials.gov/study/NCT02918006) | Linked | Identification module, NCT ID |
+
+**PubMed updates to review** · [McIlwain DR (2021)](https://pubmed.ncbi.nlm.nih.gov/33632249/) ErratumIn [33722237](https://pubmed.ncbi.nlm.nih.gov/33722237/)
 
 | Registry | Status | Enrollment | Results posted | Last update |
 | --- | --- | --- | --- | --- |
 | [NCT02918006](https://clinicaltrials.gov/study/NCT02918006) | Completed | 179 · actual | Yes | 2022-10-06 |
 
-| Record | Role and access | Recorded measurement | Selection rule |
-| --- | --- | --- | --- |
-| [Flu-Day-Prediction](https://github.com/davemcilwain/Flu-Day-Prediction) | Derived · Open | Mass cytometry | WCCT and VXA feature tables are secondary outputs for two existing cohorts. |
+| Record | Role and access | Recorded measurement | Selection rule | Analysis / redistribution |
+| --- | --- | --- | --- | --- |
+| [Flu-Day-Prediction](https://github.com/davemcilwain/Flu-Day-Prediction) | Derived · Open | Mass cytometry | WCCT and VXA feature tables are secondary outputs for two existing cohorts. | Undetermined / Undetermined |
 
 **Secondary analysis · P018, P019**<br>
 Rizzo Nervo uses previously described cytometry from two distinct trials. Derived matrices do not add subjects. [Rizzo Nervo K (2026)](https://pubmed.ncbi.nlm.nih.gov/41939909/) · [Rizzo Nervo et al. • derived cytometry files](https://github.com/davemcilwain/Flu-Day-Prediction)
@@ -781,19 +837,23 @@ The assay comparison cites NCT02918006. It supplies clinical context for VXA-CHA
 
 Muller used a 33-person placebo group for independent testing. No separate GEO release was established for that validation set.
 
-**Wild-type wording** · [NCT02071329](https://clinicaltrials.gov/study/NCT02071329)
+**Registry wording** · [NCT02071329](https://clinicaltrials.gov/study/NCT02071329)
 
-| Population | People | Applies to | Definition | Evidence |
-| --- | --- | --- | --- | --- |
-| Analyzed | 33 | P020 | Second Muller validation set, qRT-PCR in the placebo subgroup. | [Muller J (2017)](https://pubmed.ncbi.nlm.nih.gov/28595644/) |
+| Claim | Population | People | Applies to | Definition | Sources | Trace |
+| --- | --- | --- | --- | --- | --- | --- |
+| C041 | Analyzed · Observed | 33 | P020 | Second Muller validation set, qRT-PCR in the placebo subgroup. | [Muller J (2017)](https://pubmed.ncbi.nlm.nih.gov/28595644/) | [Muller J (2017)](https://pubmed.ncbi.nlm.nih.gov/28595644/) · Abstract Methods, second validation set |
+
+| Registration | Link | Evidence field |
+| --- | --- | --- |
+| [NCT02071329](https://clinicaltrials.gov/study/NCT02071329) | Linked | Identification module, NCT ID |
 
 | Registry | Status | Enrollment | Results posted | Last update |
 | --- | --- | --- | --- | --- |
 | [NCT02071329](https://clinicaltrials.gov/study/NCT02071329) | Completed | 111 · actual | No | 2016-10-05 |
 
-| Record | Role and access | Recorded measurement | Selection rule |
-| --- | --- | --- | --- |
-| [10.6084/m9.figshare.c.3799267](https://doi.org/10.6084/m9.figshare.c.3799267) | Companion · Open | Targeted RNA, Clinical | Supplement collection for the symptom panel. Verify the scope of each file, the model and the validation sets. |
+| Record | Role and access | Recorded measurement | Selection rule | Analysis / redistribution |
+| --- | --- | --- | --- | --- |
+| [10.6084/m9.figshare.c.3799267](https://doi.org/10.6084/m9.figshare.c.3799267) | Companion · Open | Targeted RNA, Clinical | Supplement collection for the symptom panel. Verify the scope of each file, the model and the validation sets. | Undetermined / Undetermined |
 
 **Validation reuse · P001, P002, P006, P020**<br>
 Muller reuses the Woods comparison and a separate trial subset. The printed GSE5428 is a plant study. GSE52428 is the likely reference. Do not count the validation sets as new cohorts. [Muller J (2017)](https://pubmed.ncbi.nlm.nih.gov/28595644/) · [GEO • GSE5428 identity check](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE5428) · [GEO • GSE52428 study design](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE52428) · [Woods CW (2013)](https://pubmed.ncbi.nlm.nih.gov/23326326/)
@@ -815,18 +875,22 @@ Only the challenged donors meet the exposure criterion. The trial and its later 
 
 **Verify wild type** · [NCT01710111](https://clinicaltrials.gov/study/NCT01710111)
 
-| Population | People | Applies to | Definition | Evidence |
-| --- | --- | --- | --- | --- |
-| Challenged | 52 | P021 | Donors only. The registry includes contacts. | [Nguyen-Van-Tam JS (2020)](https://pubmed.ncbi.nlm.nih.gov/32658939/) |
+| Claim | Population | People | Applies to | Definition | Sources | Trace |
+| --- | --- | --- | --- | --- | --- | --- |
+| C042 | Challenged · Observed | 52 | P021 | Donors only. The registry includes contacts. | [Nguyen-Van-Tam JS (2020)](https://pubmed.ncbi.nlm.nih.gov/32658939/) | [Nguyen-Van-Tam JS (2020)](https://pubmed.ncbi.nlm.nih.gov/32658939/) · Abstract, donors |
+
+| Registration | Link | Evidence field |
+| --- | --- | --- |
+| [NCT01710111](https://clinicaltrials.gov/study/NCT01710111) | Linked | Identification module, NCT ID |
 
 | Registry | Status | Enrollment | Results posted | Last update |
 | --- | --- | --- | --- | --- |
 | [NCT01710111](https://clinicaltrials.gov/study/NCT01710111) | Completed | 127 · actual | No | 2014-01-15 |
 
-| Record | Role and access | Recorded measurement | Selection rule |
-| --- | --- | --- | --- |
-| [10.17639/nott.7051](https://doi.org/10.17639/nott.7051) | Companion · Open | Clinical | EMIT archive. Separate donors from contacts and review metadata and conditions before use. |
-| [10.13016/dbao-qi2i](https://doi.org/10.13016/dbao-qi2i) | Code · Open | Analysis code | Reproduction code for the EMIT publication. No additional cohort. |
+| Record | Role and access | Recorded measurement | Selection rule | Analysis / redistribution |
+| --- | --- | --- | --- | --- |
+| [10.17639/nott.7051](https://doi.org/10.17639/nott.7051) | Companion · Open | Clinical | EMIT archive. Separate donors from contacts and review metadata and conditions before use. | Undetermined / Undetermined |
+| [10.13016/dbao-qi2i](https://doi.org/10.13016/dbao-qi2i) | Code · Open | Analysis code | Reproduction code for the EMIT publication. No additional cohort. | Undetermined / Undetermined |
 
 **Possible reuse · P021, P023**<br>
 The programme, investigators and counts are consistent with a subset of EMIT. The subset key is missing. Treat the two denominators as potentially overlapping. [Nguyen-Van-Tam JS (2020)](https://pubmed.ncbi.nlm.nih.gov/32658939/) · [Ramos-Sevillano E (2019)](https://pubmed.ncbi.nlm.nih.gov/30445563/)
@@ -851,9 +915,13 @@ Count the challenged donors separately from contacts. A withdrawn registration w
 
 **Verify wild type** · [Killingley B (2012)](https://pubmed.ncbi.nlm.nih.gov/22131338/)
 
-| Population | People | Applies to | Definition | Evidence |
-| --- | --- | --- | --- | --- |
-| Challenged | 9 | P022 | Pilot donors. | [Killingley B (2012)](https://pubmed.ncbi.nlm.nih.gov/22131338/) |
+| Claim | Population | People | Applies to | Definition | Sources | Trace |
+| --- | --- | --- | --- | --- | --- | --- |
+| C043 | Challenged · Observed | 9 | P022 | Pilot donors. | [Killingley B (2012)](https://pubmed.ncbi.nlm.nih.gov/22131338/) | [Killingley B (2012)](https://pubmed.ncbi.nlm.nih.gov/22131338/) · Abstract Results, donors |
+
+| Registration | Link | Evidence field |
+| --- | --- | --- |
+| [NCT01150149](https://clinicaltrials.gov/study/NCT01150149) | Separate | Registry status and actual enrollment of zero |
 
 **Sources**<br>
 [Killingley B (2012)](https://pubmed.ncbi.nlm.nih.gov/22131338/) · [NCT01150149](https://clinicaltrials.gov/study/NCT01150149)
@@ -872,13 +940,13 @@ The paper describes 52 challenged adults and 35 controls. Confirm the parent coh
 
 **Resolve identity** · [Ramos-Sevillano E (2019)](https://pubmed.ncbi.nlm.nih.gov/30445563/)
 
-| Population | People | Applies to | Definition | Evidence |
-| --- | --- | --- | --- | --- |
-| Challenged | 52 | P023 | Excludes 35 controls. Potential overlap with EMIT. | [Ramos-Sevillano E (2019)](https://pubmed.ncbi.nlm.nih.gov/30445563/) |
+| Claim | Population | People | Applies to | Definition | Sources | Trace |
+| --- | --- | --- | --- | --- | --- | --- |
+| C044 | Challenged · Observed | 52 | P023 | Excludes 35 controls. Potential overlap with EMIT. | [Ramos-Sevillano E (2019)](https://pubmed.ncbi.nlm.nih.gov/30445563/) | [Ramos-Sevillano E (2019)](https://pubmed.ncbi.nlm.nih.gov/30445563/) · Abstract Results, challenged group |
 
-| Record | Role and access | Recorded measurement | Selection rule |
-| --- | --- | --- | --- |
-| [PRJNA473457](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA473457) | Hold · Check terms | Microbiome | Project description matches the published study. A usable public file set and the parent-study mapping remain unverified. |
+| Record | Role and access | Recorded measurement | Selection rule | Analysis / redistribution |
+| --- | --- | --- | --- | --- |
+| [PRJNA473457](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA473457) | Hold · Check terms | Microbiome | Project description matches the published study. A usable public file set and the parent-study mapping remain unverified. | Undetermined / Undetermined |
 
 **Possible reuse · P021, P023**<br>
 The programme, investigators and counts are consistent with a subset of EMIT. The subset key is missing. Treat the two denominators as potentially overlapping. [Nguyen-Van-Tam JS (2020)](https://pubmed.ncbi.nlm.nih.gov/32658939/) · [Ramos-Sevillano E (2019)](https://pubmed.ncbi.nlm.nih.gov/30445563/)
@@ -896,26 +964,32 @@ The programme, investigators and counts are consistent with a subset of EMIT. Th
 **Specimens** Blood, Airway<br>
 **Measurements** Clinical, Serology
 
-Distinct subreports share STUDY00000083. Pair each Rouphael and Vargas-Maldonado preprint with its article and read the Shetty correction. Resolve sample overlap within the registry before counting participants.
+Distinct subreports share STUDY00000083. Pair each Rouphael and Vargas-Maldonado preprint with its article and read the Shetty correction. Resolve sample overlap within the registry before counting participants. The restricted Emory deposit is an unresolved lead. Figshare collection 7265209 contains an already indexed item.
 
 **Verify wild type** · [NCT05332899](https://clinicaltrials.gov/study/NCT05332899)
 
-| Population | People | Applies to | Definition | Evidence |
-| --- | --- | --- | --- | --- |
-| Challenged | 8 | P024 | Shetty report only. The full Emory registry includes additional participants. | [Shetty N (2024)](https://pubmed.ncbi.nlm.nih.gov/39589151/) |
+| Claim | Population | People | Applies to | Definition | Sources | Trace |
+| --- | --- | --- | --- | --- | --- | --- |
+| C045 | Challenged · Observed | 8 | P024 | Shetty report only. The full Emory registry includes additional participants. | [Shetty N (2024)](https://pubmed.ncbi.nlm.nih.gov/39589151/) | [Shetty N (2024)](https://pubmed.ncbi.nlm.nih.gov/39589151/) · Abstract and Figure 1, study participants |
+
+| Registration | Link | Evidence field |
+| --- | --- | --- |
+| [NCT05332899](https://clinicaltrials.gov/study/NCT05332899) | Linked | Identification module, NCT ID |
+
+**PubMed updates to review** · [Shetty N (2024)](https://pubmed.ncbi.nlm.nih.gov/39589151/) ErratumIn [41055343](https://pubmed.ncbi.nlm.nih.gov/41055343/) · [Shetty N (2025)](https://pubmed.ncbi.nlm.nih.gov/41055343/) ErratumFor [39589151](https://pubmed.ncbi.nlm.nih.gov/39589151/) · [Shetty N (2025)](https://pubmed.ncbi.nlm.nih.gov/41055343/) Published Erratum Self · [Vargas-Maldonado N (2025)](https://pubmed.ncbi.nlm.nih.gov/41282858/) UpdateIn [41861822](https://pubmed.ncbi.nlm.nih.gov/41861822/) · [Vargas-Maldonado N (2026)](https://pubmed.ncbi.nlm.nih.gov/41861822/) UpdateOf [41282858](https://pubmed.ncbi.nlm.nih.gov/41282858/)
 
 | Registry | Status | Enrollment | Results posted | Last update |
 | --- | --- | --- | --- | --- |
 | [NCT05332899](https://clinicaltrials.gov/study/NCT05332899) | Recruiting | 80 · estimated | No | 2026-03-27 |
 
-| Record | Role and access | Recorded measurement | Selection rule |
-| --- | --- | --- | --- |
-| [10.6084/m9.figshare.25954900](https://doi.org/10.6084/m9.figshare.25954900) | Companion · Open | Symptoms | Version 3 includes a daily symptom score workbook. Check the correction and the subset against the registry. |
-| [10.6084/m9.figshare.29527262](https://doi.org/10.6084/m9.figshare.29527262) | Companion · Open | Clinical | Version 2 provides figure workbooks. Check clinical content, time fields and study subset before reuse. |
-| [10.6084/m9.figshare.28204976](https://doi.org/10.6084/m9.figshare.28204976) | Companion · Open | Clinical | Figure data and code. Verify any clinical columns against the final article. Exclude non-host material. |
+| Record | Role and access | Recorded measurement | Selection rule | Analysis / redistribution |
+| --- | --- | --- | --- | --- |
+| [10.6084/m9.figshare.25954900](https://doi.org/10.6084/m9.figshare.25954900) | Companion · Open | Symptoms | Version 3 includes a daily symptom score workbook. Check the correction and the subset against the registry. | Undetermined / Undetermined |
+| [10.6084/m9.figshare.29527262](https://doi.org/10.6084/m9.figshare.29527262) | Companion · Open | Clinical | Version 2 provides figure workbooks. Check clinical content, time fields and study subset before reuse. | Undetermined / Undetermined |
+| [10.6084/m9.figshare.28204976](https://doi.org/10.6084/m9.figshare.28204976) | Companion · Open | Clinical | Figure data and code. Verify any clinical columns against the final article. Exclude non-host material. | Undetermined / Undetermined |
 
 **Sources**<br>
-[NCT05332899](https://clinicaltrials.gov/study/NCT05332899) · [Shetty N (2024)](https://pubmed.ncbi.nlm.nih.gov/39589151/) · [Rouphael N (2026)](https://pubmed.ncbi.nlm.nih.gov/41400368/) · [Rouphael N (2025)](https://pubmed.ncbi.nlm.nih.gov/40778160/) · [Vargas-Maldonado N (2026)](https://pubmed.ncbi.nlm.nih.gov/41861822/) · [Vargas-Maldonado et al. • Emory protocol](https://pmc.ncbi.nlm.nih.gov/articles/PMC12637780/) · [Shetty N (2025)](https://pubmed.ncbi.nlm.nih.gov/41055343/) · [Vargas-Maldonado N (2025)](https://pubmed.ncbi.nlm.nih.gov/41282858/)
+[NCT05332899](https://clinicaltrials.gov/study/NCT05332899) · [Shetty N (2024)](https://pubmed.ncbi.nlm.nih.gov/39589151/) · [Rouphael N (2026)](https://pubmed.ncbi.nlm.nih.gov/41400368/) · [Rouphael N (2025)](https://pubmed.ncbi.nlm.nih.gov/40778160/) · [Vargas-Maldonado N (2026)](https://pubmed.ncbi.nlm.nih.gov/41861822/) · [Vargas-Maldonado et al. • Emory protocol](https://pmc.ncbi.nlm.nih.gov/articles/PMC12637780/) · [Shetty N (2025)](https://pubmed.ncbi.nlm.nih.gov/41055343/) · [Vargas-Maldonado N (2025)](https://pubmed.ncbi.nlm.nih.gov/41282858/) · [Figshare • collection 7265209](https://doi.org/10.6084/m9.figshare.c.7265209) · [Zenodo • Emory study deposit, restricted](https://doi.org/10.5281/zenodo.19472463)
 
 <a id="P025"></a>
 
@@ -931,13 +1005,13 @@ Adult challenge validation in a preprint. The main paediatric vaccine study is o
 
 **Resolve identity** · [ATomic Laboratory • FluPRINT and adult validation](https://atomic-lab.org/fluprint-preprint-influenza-t-cell-memory/) · [Zenodo • influenza CHIM mass cytometry](https://zenodo.org/records/17654451)
 
-| Population | People | Applies to | Definition | Evidence |
-| --- | --- | --- | --- | --- |
-| Profiled | 9 | P025 | Adult challenge validation set. | [Zenodo • influenza CHIM mass cytometry](https://zenodo.org/records/17654451) |
+| Claim | Population | People | Applies to | Definition | Sources | Trace |
+| --- | --- | --- | --- | --- | --- | --- |
+| C046 | Profiled · Observed | 9 | P025 | Adult challenge validation set. | [Zenodo • influenza CHIM mass cytometry](https://zenodo.org/records/17654451) | [Zenodo • influenza CHIM mass cytometry](https://zenodo.org/records/17654451) · Record description, CHIM validation cohort |
 
-| Record | Role and access | Recorded measurement | Selection rule |
-| --- | --- | --- | --- |
-| [10.5281/zenodo.17654451](https://doi.org/10.5281/zenodo.17654451) | Dataset · Open | Mass cytometry | Versioned record. Do not add the concept DOI 10.5281/zenodo.17654450 or the childhood vaccination cohort. |
+| Record | Role and access | Recorded measurement | Selection rule | Analysis / redistribution |
+| --- | --- | --- | --- | --- |
+| [10.5281/zenodo.17654451](https://doi.org/10.5281/zenodo.17654451) | Dataset · Open | Mass cytometry | Versioned record. Do not add the concept DOI 10.5281/zenodo.17654450 or the childhood vaccination cohort. | Undetermined / Undetermined |
 
 **Sources**<br>
 [ATomic Laboratory • FluPRINT and adult validation](https://atomic-lab.org/fluprint-preprint-influenza-t-cell-memory/) · [Zenodo • influenza CHIM mass cytometry](https://zenodo.org/records/17654451)
@@ -956,9 +1030,13 @@ The publication reports the challenged analysis by assignment. Preserve the plac
 
 **Verify wild type** · [NCT01226758](https://clinicaltrials.gov/study/NCT01226758)
 
-| Population | People | Applies to | Definition | Evidence |
-| --- | --- | --- | --- | --- |
-| Challenged | 28 | P026 | 15 vaccine and 13 placebo participants. | [Pleguezuelos O (2015)](https://pubmed.ncbi.nlm.nih.gov/25994549/) |
+| Claim | Population | People | Applies to | Definition | Sources | Trace |
+| --- | --- | --- | --- | --- | --- | --- |
+| C047 | Challenged · Observed | 28 | P026 | 15 vaccine and 13 placebo participants. | [Pleguezuelos O (2015)](https://pubmed.ncbi.nlm.nih.gov/25994549/) | [Pleguezuelos O (2015)](https://pubmed.ncbi.nlm.nih.gov/25994549/) · Abstract, comparison groups of 15 and 13 |
+
+| Registration | Link | Evidence field |
+| --- | --- | --- |
+| [NCT01226758](https://clinicaltrials.gov/study/NCT01226758) | Linked | Identification module, NCT ID |
 
 | Registry | Status | Enrollment | Results posted | Last update |
 | --- | --- | --- | --- | --- |
@@ -984,9 +1062,14 @@ Separate from the earlier H3N2 FLU-v study. The efficacy denominator differs fro
 
 **Verify wild type** · [NCT03180801](https://clinicaltrials.gov/study/NCT03180801)
 
-| Population | People | Applies to | Definition | Evidence |
-| --- | --- | --- | --- | --- |
-| Challenged | 123 | P027 | Intent-to-treat efficacy group that received the challenge, from 153 randomized. | [Pleguezuelos O (2020)](https://pubmed.ncbi.nlm.nih.gov/32194999/) · [NCT03180801](https://clinicaltrials.gov/study/NCT03180801) |
+| Claim | Population | People | Applies to | Definition | Sources | Trace |
+| --- | --- | --- | --- | --- | --- | --- |
+| C048 | Challenged · Observed | 123 | P027 | Intent-to-treat efficacy group that received the challenge, from 153 randomized. | [Pleguezuelos O (2020)](https://pubmed.ncbi.nlm.nih.gov/32194999/) · [NCT03180801](https://clinicaltrials.gov/study/NCT03180801) | [Pleguezuelos O (2020)](https://pubmed.ncbi.nlm.nih.gov/32194999/) · Results, Demographics and study population |
+
+| Registration | Link | Evidence field |
+| --- | --- | --- |
+| [NCT03180801](https://clinicaltrials.gov/study/NCT03180801) | Linked | Identification module, NCT ID |
+| [EudraCT 2016-002134-74 • FLU-v-004](https://www.clinicaltrialsregister.eu/ctr-search/trial/2016-002134-74/GB) | Linked | Sponsor protocol code and trial number |
 
 | Registry | Status | Enrollment | Results posted | Last update |
 | --- | --- | --- | --- | --- |
@@ -999,7 +1082,7 @@ Giurgea combines selected participants from four previous studies. The pooled an
 The analysis includes selected participants from four earlier NIH trials. See the pooled record and relationship ledger. [Giurgea LT (2022)](https://pubmed.ncbi.nlm.nih.gov/34423369/)
 
 **Sources**<br>
-[NCT03180801](https://clinicaltrials.gov/study/NCT03180801) · [Pleguezuelos O (2020)](https://pubmed.ncbi.nlm.nih.gov/32194999/) · [Giurgea LT (2022)](https://pubmed.ncbi.nlm.nih.gov/34423369/)
+[NCT03180801](https://clinicaltrials.gov/study/NCT03180801) · [Pleguezuelos O (2020)](https://pubmed.ncbi.nlm.nih.gov/32194999/) · [Giurgea LT (2022)](https://pubmed.ncbi.nlm.nih.gov/34423369/) · [EudraCT 2016-002134-74 • FLU-v-004](https://www.clinicaltrialsregister.eu/ctr-search/trial/2016-002134-74/GB)
 
 <a id="P028"></a>
 
@@ -1015,9 +1098,13 @@ Clinical and immune endpoints are reported. Do not infer an omics deposit from t
 
 **Wild-type wording** · [Han A (2019)](https://pubmed.ncbi.nlm.nih.gov/30770534/)
 
-| Population | People | Applies to | Definition | Evidence |
-| --- | --- | --- | --- | --- |
-| Challenged | 37 | P028 | Reported by Han and colleagues. | [Han A (2019)](https://pubmed.ncbi.nlm.nih.gov/30770534/) |
+| Claim | Population | People | Applies to | Definition | Sources | Trace |
+| --- | --- | --- | --- | --- | --- | --- |
+| C049 | Challenged · Observed | 37 | P028 | Reported by Han and colleagues. | [Han A (2019)](https://pubmed.ncbi.nlm.nih.gov/30770534/) | [Han A (2019)](https://pubmed.ncbi.nlm.nih.gov/30770534/) · Abstract Results, challenged participants |
+
+| Registration | Link | Evidence field |
+| --- | --- | --- |
+| [NCT02594189](https://clinicaltrials.gov/study/NCT02594189) | Linked | Identification module, NCT ID |
 
 | Registry | Status | Enrollment | Results posted | Last update |
 | --- | --- | --- | --- | --- |
@@ -1040,9 +1127,13 @@ Preserve intervention assignment and check for prior participation in other NIH 
 
 **Verify wild type** · [NCT02371668](https://clinicaltrials.gov/study/NCT02371668)
 
-| Population | People | Applies to | Definition | Evidence |
-| --- | --- | --- | --- | --- |
-| Challenged | 91 | P029 | Randomized and challenged. | [Han A (2021)](https://pubmed.ncbi.nlm.nih.gov/33211860/) |
+| Claim | Population | People | Applies to | Definition | Sources | Trace |
+| --- | --- | --- | --- | --- | --- | --- |
+| C050 | Challenged · Observed | 91 | P029 | Randomized and challenged. | [Han A (2021)](https://pubmed.ncbi.nlm.nih.gov/33211860/) | [Han A (2021)](https://pubmed.ncbi.nlm.nih.gov/33211860/) · Abstract Results, randomized group |
+
+| Registration | Link | Evidence field |
+| --- | --- | --- |
+| [NCT02371668](https://clinicaltrials.gov/study/NCT02371668) | Linked | Identification module, NCT ID |
 
 | Registry | Status | Enrollment | Results posted | Last update |
 | --- | --- | --- | --- | --- |
@@ -1071,9 +1162,13 @@ The report combines two studies under one registration. Retain as a study family
 
 **Verify wild type** · [NCT02522754](https://clinicaltrials.gov/study/NCT02522754)
 
-| Population | People | Applies to | Definition | Evidence |
-| --- | --- | --- | --- | --- |
-| Completed challenge | 145 | P030 | Combined challenge phase completion across two trials. | [Lambkin-Williams R (2016)](https://pubmed.ncbi.nlm.nih.gov/28005959/) |
+| Claim | Population | People | Applies to | Definition | Sources | Trace |
+| --- | --- | --- | --- | --- | --- | --- |
+| C051 | Completed challenge · Observed | 145 | P030 | Combined challenge phase completion across two trials. | [Lambkin-Williams R (2016)](https://pubmed.ncbi.nlm.nih.gov/28005959/) | [Lambkin-Williams R (2016)](https://pubmed.ncbi.nlm.nih.gov/28005959/) · Results, Study Population, challenge phase completers |
+
+| Registration | Link | Evidence field |
+| --- | --- | --- |
+| [NCT02522754](https://clinicaltrials.gov/study/NCT02522754) | Linked | Identification module, NCT ID |
 
 | Registry | Status | Enrollment | Results posted | Last update |
 | --- | --- | --- | --- | --- |
@@ -1098,6 +1193,10 @@ Jones reports a compatible vaccine study. Match to PM FLS-002 is provisional. Do
 
 No separate population claim recorded.
 
+| Registration | Link | Evidence field |
+| --- | --- | --- |
+| [NCT00349037](https://clinicaltrials.gov/study/NCT00349037) | Linked | Identification module, NCT ID |
+
 | Registry | Status | Enrollment | Results posted | Last update |
 | --- | --- | --- | --- | --- |
 | [NCT00349037](https://clinicaltrials.gov/study/NCT00349037) | Completed | 105 · type unspecified | No | 2007-01-29 |
@@ -1119,16 +1218,21 @@ The agent and design link the publication and trial. Confirm linkage before atta
 
 **Verify wild type** · [NCT01561807](https://clinicaltrials.gov/study/NCT01561807)
 
-| Population | People | Applies to | Definition | Evidence |
-| --- | --- | --- | --- | --- |
-| Challenged | 104 | P032 | Trevejo publication, crosswalk to the registry provisional. | [Trevejo JM (2018)](https://pubmed.ncbi.nlm.nih.gov/29244026/) |
+| Claim | Population | People | Applies to | Definition | Sources | Trace |
+| --- | --- | --- | --- | --- | --- | --- |
+| C052 | Challenged · Observed | 104 | P032 | Trevejo publication, crosswalk to the registry provisional. | [Trevejo JM (2018)](https://pubmed.ncbi.nlm.nih.gov/29244026/) | [Trevejo JM (2018)](https://pubmed.ncbi.nlm.nih.gov/29244026/) · Abstract Methods, healthy volunteers |
+
+| Registration | Link | Evidence field |
+| --- | --- | --- |
+| [NCT01561807](https://clinicaltrials.gov/study/NCT01561807) | Linked | Identification module, NCT ID |
+| [EudraCT 2011-005929-49 • VX11-787-101](https://www.clinicaltrialsregister.eu/ctr-search/trial/2011-005929-49/GB) | Linked | Sponsor protocol code and trial number |
 
 | Registry | Status | Enrollment | Results posted | Last update |
 | --- | --- | --- | --- | --- |
 | [NCT01561807](https://clinicaltrials.gov/study/NCT01561807) | Completed | 140 · actual | No | 2016-09-02 |
 
 **Sources**<br>
-[NCT01561807](https://clinicaltrials.gov/study/NCT01561807) · [Trevejo JM (2018)](https://pubmed.ncbi.nlm.nih.gov/29244026/)
+[NCT01561807](https://clinicaltrials.gov/study/NCT01561807) · [Trevejo JM (2018)](https://pubmed.ncbi.nlm.nih.gov/29244026/) · [EudraCT 2011-005929-49 • VX11-787-101](https://www.clinicaltrialsregister.eu/ctr-search/trial/2011-005929-49/GB)
 
 <a id="P033"></a>
 
@@ -1146,12 +1250,17 @@ The article reports the trial. The registry status is stale and enrollment is es
 
 No separate population claim recorded.
 
+| Registration | Link | Evidence field |
+| --- | --- | --- |
+| [NCT01719874](https://clinicaltrials.gov/study/NCT01719874) | Linked | Identification module, NCT ID |
+| [EudraCT 2012-000854-73 • TCN-032-002](https://www.clinicaltrialsregister.eu/ctr-search/trial/2012-000854-73/GB) | Linked | Sponsor protocol code and trial number |
+
 | Registry | Status | Enrollment | Results posted | Last update |
 | --- | --- | --- | --- | --- |
 | [NCT01719874](https://clinicaltrials.gov/study/NCT01719874) | Unknown | 64 · estimated | No | 2012-11-01 |
 
 **Sources**<br>
-[NCT01719874](https://clinicaltrials.gov/study/NCT01719874) · [Ramos EL (2015)](https://pubmed.ncbi.nlm.nih.gov/25281755/)
+[NCT01719874](https://clinicaltrials.gov/study/NCT01719874) · [Ramos EL (2015)](https://pubmed.ncbi.nlm.nih.gov/25281755/) · [EudraCT 2012-000854-73 • TCN-032-002](https://www.clinicaltrialsregister.eu/ctr-search/trial/2012-000854-73/GB)
 
 <a id="P034"></a>
 
@@ -1167,16 +1276,21 @@ The clinical, pharmacokinetic and ADCC publications reuse this registration. Ext
 
 **Verify wild type** · [NCT01980966](https://clinicaltrials.gov/study/NCT01980966)
 
-| Population | People | Applies to | Definition | Evidence |
-| --- | --- | --- | --- | --- |
-| Challenged | 100 | P034 | Deng pharmacokinetic report, compared with 101 enrolled in the trial. | [Deng R (2018)](https://pubmed.ncbi.nlm.nih.gov/28639229/) · [McBride JM (2017)](https://pubmed.ncbi.nlm.nih.gov/28807912/) |
+| Claim | Population | People | Applies to | Definition | Sources | Trace |
+| --- | --- | --- | --- | --- | --- | --- |
+| C053 | Challenged · Observed | 100 | P034 | Deng pharmacokinetic report, compared with 101 enrolled in the trial. | [Deng R (2018)](https://pubmed.ncbi.nlm.nih.gov/28639229/) · [McBride JM (2017)](https://pubmed.ncbi.nlm.nih.gov/28807912/) | [Deng R (2018)](https://pubmed.ncbi.nlm.nih.gov/28639229/) · Abstract Methods, all subjects |
+
+| Registration | Link | Evidence field |
+| --- | --- | --- |
+| [NCT01980966](https://clinicaltrials.gov/study/NCT01980966) | Linked | Identification module, NCT ID |
+| [EudraCT 2013-001983-52 • GV28985](https://www.clinicaltrialsregister.eu/ctr-search/trial/2013-001983-52/GB) | Linked | Sponsor protocol code and trial number |
 
 | Registry | Status | Enrollment | Results posted | Last update |
 | --- | --- | --- | --- | --- |
 | [NCT01980966](https://clinicaltrials.gov/study/NCT01980966) | Completed | 101 · actual | No | 2017-03-09 |
 
 **Sources**<br>
-[NCT01980966](https://clinicaltrials.gov/study/NCT01980966) · [McBride JM (2017)](https://pubmed.ncbi.nlm.nih.gov/28807912/) · [Deng R (2018)](https://pubmed.ncbi.nlm.nih.gov/28639229/) · [Jegaskanda S (2016)](https://pubmed.ncbi.nlm.nih.gov/27354365/)
+[NCT01980966](https://clinicaltrials.gov/study/NCT01980966) · [McBride JM (2017)](https://pubmed.ncbi.nlm.nih.gov/28807912/) · [Deng R (2018)](https://pubmed.ncbi.nlm.nih.gov/28639229/) · [Jegaskanda S (2016)](https://pubmed.ncbi.nlm.nih.gov/27354365/) · [EudraCT 2013-001983-52 • GV28985](https://www.clinicaltrialsregister.eu/ctr-search/trial/2013-001983-52/GB)
 
 <a id="P035"></a>
 
@@ -1190,9 +1304,15 @@ The clinical, pharmacokinetic and ADCC publications reuse this registration. Ext
 
 Use the primary report together with its correction. Distinguish from subsequent hVIVO trials.
 
-**Wild-type wording** · [NCT02525055](https://clinicaltrials.gov/study/NCT02525055)
+**Registry wording** · [NCT02525055](https://clinicaltrials.gov/study/NCT02525055)
 
 No separate population claim recorded.
+
+| Registration | Link | Evidence field |
+| --- | --- | --- |
+| [NCT02525055](https://clinicaltrials.gov/study/NCT02525055) | Linked | Identification module, NCT ID |
+
+**PubMed updates to review** · [Fullen DJ (2016)](https://pubmed.ncbi.nlm.nih.gov/26761707/) ErratumIn [27280602](https://pubmed.ncbi.nlm.nih.gov/27280602/) · [Fullen DJ (2016)](https://pubmed.ncbi.nlm.nih.gov/27280602/) ErratumFor [26761707](https://pubmed.ncbi.nlm.nih.gov/26761707/) · [Fullen DJ (2016)](https://pubmed.ncbi.nlm.nih.gov/27280602/) Published Erratum Self
 
 | Registry | Status | Enrollment | Results posted | Last update |
 | --- | --- | --- | --- | --- |
@@ -1217,6 +1337,10 @@ Report and registry identify the trial. A host omics release remains unconfirmed
 
 No separate population claim recorded.
 
+| Registration | Link | Evidence field |
+| --- | --- | --- |
+| [NCT02468115](https://clinicaltrials.gov/study/NCT02468115) | Linked | Identification module, NCT ID |
+
 | Registry | Status | Enrollment | Results posted | Last update |
 | --- | --- | --- | --- | --- |
 | [NCT02468115](https://clinicaltrials.gov/study/NCT02468115) | Completed | 46 · actual | No | 2016-04-05 |
@@ -1238,9 +1362,13 @@ Registry enrollment spans multiple parts. Select only the challenged group in th
 
 **Verify wild type** · [NCT02588521](https://clinicaltrials.gov/study/NCT02588521)
 
-| Population | People | Applies to | Definition | Evidence |
-| --- | --- | --- | --- | --- |
-| Challenged | 61 | P037 | Published challenge part. The complete registration covers 152 participants. | [Yogaratnam J (2019)](https://pubmed.ncbi.nlm.nih.gov/30053042/) · [NCT02588521](https://clinicaltrials.gov/study/NCT02588521) |
+| Claim | Population | People | Applies to | Definition | Sources | Trace |
+| --- | --- | --- | --- | --- | --- | --- |
+| C054 | Challenged · Observed | 61 | P037 | Published challenge part. The complete registration covers 152 participants. | [Yogaratnam J (2019)](https://pubmed.ncbi.nlm.nih.gov/30053042/) · [NCT02588521](https://clinicaltrials.gov/study/NCT02588521) | [Yogaratnam J (2019)](https://pubmed.ncbi.nlm.nih.gov/30053042/) · Abstract Results, total participants |
+
+| Registration | Link | Evidence field |
+| --- | --- | --- |
+| [NCT02588521](https://clinicaltrials.gov/study/NCT02588521) | Linked | Identification module, NCT ID |
 
 | Registry | Status | Enrollment | Results posted | Last update |
 | --- | --- | --- | --- | --- |
@@ -1259,13 +1387,20 @@ Registry enrollment spans multiple parts. Select only the challenged group in th
 **Specimens** Airway<br>
 **Measurements** Clinical
 
-The paper includes a separate rhinovirus trial. Keep only the influenza study.
+Study 2 reports 55 enrolled and 52 challenged. The registration includes 11 additional sentinel participants in cohort A. Keep that denominator separate. The publication explicitly uses wild-type wording for the influenza arm. Eligibility still requires review.
 
-**Verify wild type** · [NCT03220048](https://clinicaltrials.gov/study/NCT03220048)
+**Wild-type wording** · [Malcolm BA (2018)](https://pubmed.ncbi.nlm.nih.gov/29567461/)
 
-| Population | People | Applies to | Definition | Evidence |
-| --- | --- | --- | --- | --- |
-| Challenged | 52 | P038 | Influenza study only. Three of 55 enrolled in this part withdrew before challenge. | [Malcolm BA (2018)](https://pubmed.ncbi.nlm.nih.gov/29567461/) |
+| Claim | Population | People | Applies to | Definition | Sources | Trace |
+| --- | --- | --- | --- | --- | --- | --- |
+| C055 | Challenged · Observed | 52 | P038 | Influenza study only. Three of 55 enrolled in this part withdrew before challenge. | [Malcolm BA (2018)](https://pubmed.ncbi.nlm.nih.gov/29567461/) | [Malcolm BA (2018)](https://pubmed.ncbi.nlm.nih.gov/29567461/) · Results 3.1, Study 2 disposition |
+| C084 | Enrolled · Observed | 66 | P038 | Registration total including both sentinel and main study participants. | [NCT03220048](https://clinicaltrials.gov/study/NCT03220048) | [NCT03220048](https://clinicaltrials.gov/study/NCT03220048) · Study design, actual enrollment |
+| C085 | Sentinel · Observed | 11 | P038 | Registry cohort A started. Do not add this group to the published main study comparison. | [NCT03220048](https://clinicaltrials.gov/study/NCT03220048) | [NCT03220048](https://clinicaltrials.gov/study/NCT03220048) · Results, Participant Flow, cohort A started |
+| C086 | Enrolled · Observed | 55 | P038 | Published influenza Study 2 before three withdrawals. Registry cohort B starts in groups of 27 and 28. | [Malcolm BA (2018)](https://pubmed.ncbi.nlm.nih.gov/29567461/) · [NCT03220048](https://clinicaltrials.gov/study/NCT03220048) | [Malcolm BA (2018)](https://pubmed.ncbi.nlm.nih.gov/29567461/) · Results 3.1, Study 2 disposition |
+
+| Registration | Link | Evidence field |
+| --- | --- | --- |
+| [NCT03220048](https://clinicaltrials.gov/study/NCT03220048) | Linked | Identification module, NCT ID |
 
 | Registry | Status | Enrollment | Results posted | Last update |
 | --- | --- | --- | --- | --- |
@@ -1288,10 +1423,14 @@ Nasal immune gene expression was assessed. Confirm the platform, matrix release 
 
 **Verify wild type** · [NCT05255822](https://clinicaltrials.gov/study/NCT05255822)
 
-| Population | People | Applies to | Definition | Evidence |
-| --- | --- | --- | --- | --- |
-| Randomized | 123 | P039 | Participants randomized to three groups. | [Mercuri FA (2024)](https://pubmed.ncbi.nlm.nih.gov/39655168/) |
-| Analyzed | 119 | P039 | Intent-to-treat population of 40, 38 and 41. | [Mercuri FA (2024)](https://pubmed.ncbi.nlm.nih.gov/39655168/) |
+| Claim | Population | People | Applies to | Definition | Sources | Trace |
+| --- | --- | --- | --- | --- | --- | --- |
+| C056 | Randomized · Observed | 123 | P039 | Participants randomized to three groups. | [Mercuri FA (2024)](https://pubmed.ncbi.nlm.nih.gov/39655168/) | [Mercuri FA (2024)](https://pubmed.ncbi.nlm.nih.gov/39655168/) · Results, influenza challenge study population |
+| C057 | Analyzed · Observed | 119 | P039 | Intent-to-treat population of 40, 38 and 41. | [Mercuri FA (2024)](https://pubmed.ncbi.nlm.nih.gov/39655168/) | [Mercuri FA (2024)](https://pubmed.ncbi.nlm.nih.gov/39655168/) · Figure 1, enrolled to intent-to-treat flow, page 5 |
+
+| Registration | Link | Evidence field |
+| --- | --- | --- |
+| [NCT05255822](https://clinicaltrials.gov/study/NCT05255822) | Linked | Identification module, NCT ID |
 
 | Registry | Status | Enrollment | Results posted | Last update |
 | --- | --- | --- | --- | --- |
@@ -1310,13 +1449,19 @@ Nasal immune gene expression was assessed. Confirm the platform, matrix release 
 **Specimens** Airway<br>
 **Measurements** Clinical
 
-Separate the per-protocol population from registry enrollment.
+Registry participant flow shows 104 started, 101 entered the second period and 99 completed it. The paper reports 99 per protocol. The matching totals alone cannot establish identical membership.
 
 **Verify wild type** · [NCT05507567](https://clinicaltrials.gov/study/NCT05507567)
 
-| Population | People | Applies to | Definition | Evidence |
-| --- | --- | --- | --- | --- |
-| Per protocol | 99 | P040 | Reported per-protocol population, compared with 104 enrolled. | [Kitson G (2025)](https://pubmed.ncbi.nlm.nih.gov/40593264/) · [NCT05507567](https://clinicaltrials.gov/study/NCT05507567) |
+| Claim | Population | People | Applies to | Definition | Sources | Trace |
+| --- | --- | --- | --- | --- | --- | --- |
+| C058 | Per protocol · Observed | 99 | P040 | Reported per-protocol population, compared with 104 enrolled. | [Kitson G (2025)](https://pubmed.ncbi.nlm.nih.gov/40593264/) · [NCT05507567](https://clinicaltrials.gov/study/NCT05507567) | [Kitson G (2025)](https://pubmed.ncbi.nlm.nih.gov/40593264/) · Abstract Results, per-protocol population |
+| C087 | Enrolled · Observed | 104 | P040 | Paper and registered enrollment for the trial. | [Kitson G (2025)](https://pubmed.ncbi.nlm.nih.gov/40593264/) · [NCT05507567](https://clinicaltrials.gov/study/NCT05507567) | [Kitson G (2025)](https://pubmed.ncbi.nlm.nih.gov/40593264/) · Abstract Results, total enrolled |
+| C088 | Entered period · Observed | 101 | P040 | Registry participant flow, second period starts in groups of 30, 31 and 40. | [NCT05507567](https://clinicaltrials.gov/study/NCT05507567) | [NCT05507567](https://clinicaltrials.gov/study/NCT05507567) · Results, Participant Flow, second period started |
+
+| Registration | Link | Evidence field |
+| --- | --- | --- |
+| [NCT05507567](https://clinicaltrials.gov/study/NCT05507567) | Linked | Identification module, NCT ID |
 
 | Registry | Status | Enrollment | Results posted | Last update |
 | --- | --- | --- | --- | --- |
@@ -1339,10 +1484,15 @@ The UK ethics summary also gives an ISRCTN identifier. Treat both listings as on
 
 **Verify wild type** · [NCT05523089](https://clinicaltrials.gov/study/NCT05523089)
 
-| Population | People | Applies to | Definition | Evidence |
-| --- | --- | --- | --- | --- |
-| Randomized | 59 | P041 | Randomized and treated population. | [Rojas RE (2025)](https://pubmed.ncbi.nlm.nih.gov/41060047/) |
-| Per protocol | 58 | P041 | Per-protocol analysis set. | [Rojas RE (2025)](https://pubmed.ncbi.nlm.nih.gov/41060047/) |
+| Claim | Population | People | Applies to | Definition | Sources | Trace |
+| --- | --- | --- | --- | --- | --- | --- |
+| C059 | Randomized · Observed | 59 | P041 | Randomized and treated population. | [Rojas RE (2025)](https://pubmed.ncbi.nlm.nih.gov/41060047/) | [Rojas RE (2025)](https://pubmed.ncbi.nlm.nih.gov/41060047/) · Results, Participant Disposition, Figure 1 and Table 1 |
+| C060 | Per protocol · Observed | 58 | P041 | Per-protocol analysis set. | [Rojas RE (2025)](https://pubmed.ncbi.nlm.nih.gov/41060047/) | [Rojas RE (2025)](https://pubmed.ncbi.nlm.nih.gov/41060047/) · Results, Participant Disposition, per-protocol set |
+
+| Registration | Link | Evidence field |
+| --- | --- | --- |
+| [NCT05523089](https://clinicaltrials.gov/study/NCT05523089) | Linked | Identification module, NCT ID |
+| [ISRCTN14841526](https://www.isrctn.com/ISRCTN14841526) | Linked | Registry identifier and scientific title |
 
 | Registry | Status | Enrollment | Results posted | Last update |
 | --- | --- | --- | --- | --- |
@@ -1365,9 +1515,13 @@ Registry and 2026 publication agree on identity. No separate host assay release 
 
 **Verify wild type** · [NCT05818124](https://clinicaltrials.gov/study/NCT05818124)
 
-| Population | People | Applies to | Definition | Evidence |
-| --- | --- | --- | --- | --- |
-| Challenged | 161 | P042 | Two study parts, 20 and 141 participants. | [Nussbaum J (2026)](https://pubmed.ncbi.nlm.nih.gov/43010566/) |
+| Claim | Population | People | Applies to | Definition | Sources | Trace |
+| --- | --- | --- | --- | --- | --- | --- |
+| C061 | Challenged · Observed | 161 | P042 | Two study parts, 20 and 141 participants. | [Nussbaum J (2026)](https://pubmed.ncbi.nlm.nih.gov/43010566/) | [Nussbaum J (2026)](https://pubmed.ncbi.nlm.nih.gov/43010566/) · Results, Participants, parts 1 and 2 |
+
+| Registration | Link | Evidence field |
+| --- | --- | --- |
+| [NCT05818124](https://clinicaltrials.gov/study/NCT05818124) | Linked | Identification module, NCT ID |
 
 | Registry | Status | Enrollment | Results posted | Last update |
 | --- | --- | --- | --- | --- |
@@ -1390,10 +1544,15 @@ EU results identify the challenge study. NCT03999554 is a separate immunogenicit
 
 **Verify wild type** · [EudraCT 2017-004971-30 • results](https://www.clinicaltrialsregister.eu/ctr-search/trial/2017-004971-30/results)
 
-| Population | People | Applies to | Definition | Evidence |
-| --- | --- | --- | --- | --- |
-| Randomized | 108 | P043 | Initial vaccine and control allocation. | [Eiden J (2022)](https://pubmed.ncbi.nlm.nih.gov/34323977/) |
-| Challenged | 99 | P043 | Challenge cohort following randomization. | [EudraCT 2017-004971-30 • results](https://www.clinicaltrialsregister.eu/ctr-search/trial/2017-004971-30/results) · [Eiden J (2022)](https://pubmed.ncbi.nlm.nih.gov/34323977/) · [Eiden et al. • conference report](https://pmc.ncbi.nlm.nih.gov/articles/PMC6810285/) |
+| Claim | Population | People | Applies to | Definition | Sources | Trace |
+| --- | --- | --- | --- | --- | --- | --- |
+| C062 | Randomized · Observed | 108 | P043 | Initial vaccine and control allocation. | [Eiden J (2022)](https://pubmed.ncbi.nlm.nih.gov/34323977/) | [Eiden J (2022)](https://pubmed.ncbi.nlm.nih.gov/34323977/) · Results, Vaccine Safety, randomized participants |
+| C063 | Challenged · Observed | 99 | P043 | Challenge cohort following randomization. | [EudraCT 2017-004971-30 • results](https://www.clinicaltrialsregister.eu/ctr-search/trial/2017-004971-30/results) · [Eiden J (2022)](https://pubmed.ncbi.nlm.nih.gov/34323977/) · [Eiden et al. • conference report](https://pmc.ncbi.nlm.nih.gov/articles/PMC6810285/) | [Eiden et al. • conference report](https://pmc.ncbi.nlm.nih.gov/articles/PMC6810285/) · Conference report, Methods, Figures 1 and 2 |
+
+| Registration | Link | Evidence field |
+| --- | --- | --- |
+| [EudraCT 2017-004971-30 • results](https://www.clinicaltrialsregister.eu/ctr-search/trial/2017-004971-30/results) | Linked | EU results, trial identification |
+| [NCT03999554](https://clinicaltrials.gov/study/NCT03999554) | Separate | Registry design compared with EudraCT 2017-004971-30 results |
 
 **Sources**<br>
 [EudraCT 2017-004971-30 • results](https://www.clinicaltrialsregister.eu/ctr-search/trial/2017-004971-30/results) · [Eiden J (2022)](https://pubmed.ncbi.nlm.nih.gov/34323977/) · [NCT03999554](https://clinicaltrials.gov/study/NCT03999554)
@@ -1408,13 +1567,18 @@ EU results identify the challenge study. NCT03999554 is a separate immunogenicit
 **Specimens** Blood, Airway<br>
 **Measurements** Clinical, Serology
 
-Three study groups are reported. This is distinct from the influenza B registration.
+The registry reports 285 finally enrolled. The published analysis covers a narrower three-group comparison. Keep the populations separate from one another and from the influenza B registration.
 
 **Verify wild type** · [ISRCTN13789612](https://www.isrctn.com/ISRCTN13789612)
 
-| Population | People | Applies to | Definition | Evidence |
-| --- | --- | --- | --- | --- |
-| Per protocol | 155 | P044 | Sum of 55, 48 and 52 per-protocol participants across three groups. | [Lindert KA (2025)](https://pubmed.ncbi.nlm.nih.gov/41259791/) |
+| Claim | Population | People | Applies to | Definition | Sources | Trace |
+| --- | --- | --- | --- | --- | --- | --- |
+| C064 | Per protocol · Observed | 155 | P044 | Sum of 55, 48 and 52 per-protocol participants across three groups. | [Lindert KA (2025)](https://pubmed.ncbi.nlm.nih.gov/41259791/) | [Lindert KA (2025)](https://pubmed.ncbi.nlm.nih.gov/41259791/) · Abstract Results, three per-protocol groups of 55, 48 and 52 |
+| C089 | Enrolled · Observed | 285 | P044 | Final registry enrollment. Reconcile the population covered by the report before nesting counts. | [ISRCTN13789612](https://www.isrctn.com/ISRCTN13789612) | [ISRCTN13789612](https://www.isrctn.com/ISRCTN13789612) · Registry, Total final enrolment |
+
+| Registration | Link | Evidence field |
+| --- | --- | --- |
+| [ISRCTN13789612](https://www.isrctn.com/ISRCTN13789612) | Linked | Registry identifier and scientific title |
 
 **Sources**<br>
 [ISRCTN13789612](https://www.isrctn.com/ISRCTN13789612) · [Lindert KA (2025)](https://pubmed.ncbi.nlm.nih.gov/41259791/)
@@ -1423,13 +1587,13 @@ Three study groups are reported. This is distinct from the influenza B registrat
 
 ## P045 · Wilkinson · CD4 analysis
 
-**Combined** · External · Imperial / Retroscreen · H1N1, H3N2 · 2012 (Publication)
+**Combined** · External · Wilkinson / Southampton · H1N1, H3N2 · 2012 (Publication)
 
 **Design** Two-cohort immune analysis<br>
 **Specimens** Blood<br>
 **Measurements** Cellular immunity
 
-Cohort sizes and subtypes suggest possible reuse of early DEE studies. Verify trial identities before treating this paper as new participants.
+The label follows the first author’s Southampton affiliation. It does not assign sponsorship or a recruitment site. The relationship to early DEE cohorts is unresolved.
 
 **Resolve parent** · [Wilkinson TM (2012)](https://pubmed.ncbi.nlm.nih.gov/22286307/)
 
@@ -1476,6 +1640,10 @@ Retrospective registration. Look for earlier linked publications and any reusabl
 
 No separate population claim recorded.
 
+| Registration | Link | Evidence field |
+| --- | --- | --- |
+| [NCT02746211](https://clinicaltrials.gov/study/NCT02746211) | Linked | Identification module, NCT ID |
+
 | Registry | Status | Enrollment | Results posted | Last update |
 | --- | --- | --- | --- | --- |
 | [NCT02746211](https://clinicaltrials.gov/study/NCT02746211) | Completed | 24 · actual | No | 2016-04-21 |
@@ -1498,6 +1666,10 @@ The UK ethics summary provides a subtype clue. Verify that it covers this regist
 **Verify cohort** · [NCT00947687](https://clinicaltrials.gov/study/NCT00947687)
 
 No separate population claim recorded.
+
+| Registration | Link | Evidence field |
+| --- | --- | --- |
+| [NCT00947687](https://clinicaltrials.gov/study/NCT00947687) | Linked | Identification module, NCT ID |
 
 | Registry | Status | Enrollment | Results posted | Last update |
 | --- | --- | --- | --- | --- |
@@ -1522,6 +1694,10 @@ The registry also lists 2013-002185-39. Distinguish this study from the CR6261 t
 
 No separate population claim recorded.
 
+| Registration | Link | Evidence field |
+| --- | --- | --- |
+| [NCT01938352](https://clinicaltrials.gov/study/NCT01938352) | Linked | Identification module, NCT ID |
+
 | Registry | Status | Enrollment | Results posted | Last update |
 | --- | --- | --- | --- | --- |
 | [NCT01938352](https://clinicaltrials.gov/study/NCT01938352) | Completed | 22 · actual | No | 2019-04-12 |
@@ -1545,12 +1721,17 @@ UK ethics summary supports the subtype. Check the clinical report against CT-P27
 
 No separate population claim recorded.
 
+| Registration | Link | Evidence field |
+| --- | --- | --- |
+| [NCT02071914](https://clinicaltrials.gov/study/NCT02071914) | Linked | Identification module, NCT ID |
+| [EudraCT 2013-004544-32 • CT-P27 2.1](https://www.clinicaltrialsregister.eu/ctr-search/trial/2013-004544-32/GB) | Linked | Sponsor protocol code and trial number |
+
 | Registry | Status | Enrollment | Results posted | Last update |
 | --- | --- | --- | --- | --- |
 | [NCT02071914](https://clinicaltrials.gov/study/NCT02071914) | Completed | 81 · actual | Yes | 2020-04-08 |
 
 **Sources**<br>
-[NCT02071914](https://clinicaltrials.gov/study/NCT02071914) · [UK HRA • CT-P27](https://www.hra.nhs.uk/planning-and-improving-research/application-summaries/research-summaries/phase-2a-study-of-intravenous-ct-p27-post-exposure-to-influenza-a-h3n2/)
+[NCT02071914](https://clinicaltrials.gov/study/NCT02071914) · [UK HRA • CT-P27](https://www.hra.nhs.uk/planning-and-improving-research/application-summaries/research-summaries/phase-2a-study-of-intravenous-ct-p27-post-exposure-to-influenza-a-h3n2/) · [EudraCT 2013-004544-32 • CT-P27 2.1](https://www.clinicaltrialsregister.eu/ctr-search/trial/2013-004544-32/GB)
 
 <a id="P051"></a>
 
@@ -1567,6 +1748,10 @@ DMID 14-0052 and 2015-001103-31 are aliases. Specific subtype and host assay ava
 **Verify cohort** · [NCT02423577](https://clinicaltrials.gov/study/NCT02423577)
 
 No separate population claim recorded.
+
+| Registration | Link | Evidence field |
+| --- | --- | --- |
+| [NCT02423577](https://clinicaltrials.gov/study/NCT02423577) | Linked | Identification module, NCT ID |
 
 | Registry | Status | Enrollment | Results posted | Last update |
 | --- | --- | --- | --- | --- |
@@ -1587,9 +1772,13 @@ No separate population claim recorded.
 
 A 2016 cohort with a later registration. Do not attach FLU010 releases on the basis of the shared site.
 
-**Wild-type wording** · [NCT04372719](https://clinicaltrials.gov/study/NCT04372719)
+**Registry wording** · [NCT04372719](https://clinicaltrials.gov/study/NCT04372719)
 
 No separate population claim recorded.
+
+| Registration | Link | Evidence field |
+| --- | --- | --- |
+| [NCT04372719](https://clinicaltrials.gov/study/NCT04372719) | Linked | Identification module, NCT ID |
 
 | Registry | Status | Enrollment | Results posted | Last update |
 | --- | --- | --- | --- | --- |
@@ -1602,29 +1791,33 @@ No separate population claim recorded.
 
 ## P053 · PRESAGE
 
-**Candidate** · External · Duke · Unresolved · 2017 (Registry start)
+**Candidate** · External · Duke / Imperial · H1N1 · 2017 (Registry start)
 
 **Design** Registered challenge study<br>
 **Specimens** Blood, Nasal<br>
-**Measurements** Gene expression
+**Measurements** Gene expression, Metabolomics
 
-PRESAGE may overlap with PROMETHEUS. A shared sponsor and similar dates are insufficient for a match. Gene expression is a registered objective.
+ClinicalTrials.gov lists Duke University as sponsor and the US Department of Defense and Imperial College London as collaborators. UK ethics lists Imperial as sponsor. The full title matches the PROMETHEUS ethics entry. Subtype and assays are registered or reported, subject to arm confirmation.
 
 **Resolve identity** · [NCT03207152](https://clinicaltrials.gov/study/NCT03207152)
 
-| Population | People | Applies to | Definition | Evidence |
-| --- | --- | --- | --- | --- |
-| Analyzed | 31 | P007, P053 | Wearable influenza analysis, after exclusions. The exact programme crosswalk is provisional. | [Grzesiak E (2021)](https://pubmed.ncbi.nlm.nih.gov/34586364/) |
+| Claim | Population | People | Applies to | Definition | Sources | Trace |
+| --- | --- | --- | --- | --- | --- | --- |
+| C017 | Analyzed · Observed | 31 | P007, P053 | Wearable influenza analysis, after exclusions. The exact programme crosswalk is provisional. | [Grzesiak E (2021)](https://pubmed.ncbi.nlm.nih.gov/34586364/) | [Grzesiak E (2021)](https://pubmed.ncbi.nlm.nih.gov/34586364/) · Results, Study Summary, influenza models after preprocessing |
+
+| Registration | Link | Evidence field |
+| --- | --- | --- |
+| [NCT03207152](https://clinicaltrials.gov/study/NCT03207152) | Linked | Identification module, NCT ID |
 
 | Registry | Status | Enrollment | Results posted | Last update |
 | --- | --- | --- | --- | --- |
 | [NCT03207152](https://clinicaltrials.gov/study/NCT03207152) | Unknown | 50 · estimated | No | 2018-07-06 |
 
-**Possible alias · P007, P053**<br>
-A Duke-sponsored UK registry entry and the PROMETHEUS programme have similar dates and objectives. Confirm the protocol ID and relationship to the wearable publication. [UK HRA • Prometheus](https://www.hra.nhs.uk/planning-and-improving-research/application-summaries/research-summaries/prometheus/) · [NCT03207152](https://clinicaltrials.gov/study/NCT03207152) · [Grzesiak E (2021)](https://pubmed.ncbi.nlm.nih.gov/34586364/)
+**Probable alias · P007, P053**<br>
+The registry and UK ethics entry have the same full title. Schott names PROMETHEUS and cites the same ethics reference, 17/LO/0965. Keep the separate record IDs. Confirm protocol and analysis populations before any person count. [UK HRA • Prometheus](https://www.hra.nhs.uk/planning-and-improving-research/application-summaries/research-summaries/prometheus/) · [NCT03207152](https://clinicaltrials.gov/study/NCT03207152) · [Grzesiak E (2021)](https://pubmed.ncbi.nlm.nih.gov/34586364/) · [Schott BH (2022)](https://pubmed.ncbi.nlm.nih.gov/36465279/)
 
 **Sources**<br>
-[NCT03207152](https://clinicaltrials.gov/study/NCT03207152) · [UK HRA • Prometheus](https://www.hra.nhs.uk/planning-and-improving-research/application-summaries/research-summaries/prometheus/) · [Grzesiak E (2021)](https://pubmed.ncbi.nlm.nih.gov/34586364/)
+[NCT03207152](https://clinicaltrials.gov/study/NCT03207152) · [UK HRA • Prometheus](https://www.hra.nhs.uk/planning-and-improving-research/application-summaries/research-summaries/prometheus/) · [Grzesiak E (2021)](https://pubmed.ncbi.nlm.nih.gov/34586364/) · [Schott BH (2022)](https://pubmed.ncbi.nlm.nih.gov/36465279/)
 
 <a id="P054"></a>
 
@@ -1642,6 +1835,10 @@ Results are posted in the trial register. Check for a linked host-response datas
 
 No separate population claim recorded.
 
+| Registration | Link | Evidence field |
+| --- | --- | --- |
+| [NCT04850898](https://clinicaltrials.gov/study/NCT04850898) | Linked | Identification module, NCT ID |
+
 | Registry | Status | Enrollment | Results posted | Last update |
 | --- | --- | --- | --- | --- |
 | [NCT04850898](https://clinicaltrials.gov/study/NCT04850898) | Completed | 62 · actual | Yes | 2025-01-22 |
@@ -1656,21 +1853,25 @@ No separate population claim recorded.
 **Candidate** · External · NIH / DMID · H3N2 · 2021 (Registry start)
 
 **Design** Registered challenge study<br>
-**Specimens** Unresolved<br>
-**Measurements** Clinical
+**Specimens** Blood, Nasal<br>
+**Measurements** Clinical, Serology
 
-Registry describes a recombinant challenge. Hold pending the project’s wild-type eligibility rule. Posted results do not identify a public omics matrix.
+The primary report identifies DMID 20-0005 and reports systemic and mucosal antibody measures including IgG and IgA. Keep exposure classification under review. No public assay matrix is inferred.
 
 **Definition review** · [NCT04978454](https://clinicaltrials.gov/study/NCT04978454)
 
 No separate population claim recorded.
+
+| Registration | Link | Evidence field |
+| --- | --- | --- |
+| [NCT04978454](https://clinicaltrials.gov/study/NCT04978454) | Linked | Identification module, NCT ID |
 
 | Registry | Status | Enrollment | Results posted | Last update |
 | --- | --- | --- | --- | --- |
 | [NCT04978454](https://clinicaltrials.gov/study/NCT04978454) | Completed | 60 · actual | Yes | 2025-08-28 |
 
 **Sources**<br>
-[NCT04978454](https://clinicaltrials.gov/study/NCT04978454)
+[NCT04978454](https://clinicaltrials.gov/study/NCT04978454) · [DMID 20-0005 • primary report](https://doi.org/10.1038/s41541-026-01601-x)
 
 <a id="P056"></a>
 
@@ -1687,6 +1888,10 @@ Completed clinical registry entry. Check for papers and shared participants acro
 **Verify cohort** · [NCT05572450](https://clinicaltrials.gov/study/NCT05572450)
 
 No separate population claim recorded.
+
+| Registration | Link | Evidence field |
+| --- | --- | --- |
+| [NCT05572450](https://clinicaltrials.gov/study/NCT05572450) | Linked | Identification module, NCT ID |
 
 | Registry | Status | Enrollment | Results posted | Last update |
 | --- | --- | --- | --- | --- |
@@ -1705,18 +1910,22 @@ No separate population claim recorded.
 **Specimens** Unresolved<br>
 **Measurements** Clinical
 
-Sponsor reporting identifies the subtype. Check the study code against later publications.
+A sponsor update describes the H3N2 programme. The registry and UK ethics summary share CC-42344-P2-001. Sponsor terminology varies. Confirm the subtype in the primary report.
 
 **Verify cohort** · [NCT06160531](https://clinicaltrials.gov/study/NCT06160531)
 
 No separate population claim recorded.
+
+| Registration | Link | Evidence field |
+| --- | --- | --- |
+| [NCT06160531](https://clinicaltrials.gov/study/NCT06160531) | Linked | Identification module, NCT ID |
 
 | Registry | Status | Enrollment | Results posted | Last update |
 | --- | --- | --- | --- | --- |
 | [NCT06160531](https://clinicaltrials.gov/study/NCT06160531) | Completed | 78 · actual | No | 2025-08-05 |
 
 **Sources**<br>
-[NCT06160531](https://clinicaltrials.gov/study/NCT06160531) · [UK HRA • CC-42344](https://www.hra.nhs.uk/planning-and-improving-research/application-summaries/research-summaries/phase-2a-study-of-antiviral-activity-of-cc-42344-in-a-human-viral-challenge-model-in-healthy-adults/) · [Cocrystal • CC-42344 clinical update](https://ir.cocrystalpharma.com/all-sec-filings/content/0001493152-26-056701/form424b5.htm)
+[NCT06160531](https://clinicaltrials.gov/study/NCT06160531) · [UK HRA • CC-42344](https://www.hra.nhs.uk/planning-and-improving-research/application-summaries/research-summaries/phase-2a-study-of-antiviral-activity-of-cc-42344-in-a-human-viral-challenge-model-in-healthy-adults/) · [Cocrystal • CC-42344 clinical update](https://ir.cocrystalpharma.com/all-sec-filings/content/0001493152-26-056701/form424b5.htm) · [Cocrystal • clinical update, 31 December 2024](https://ir.cocrystalpharma.com/press-releases/detail/199/cocrystal-pharma-to-extend-phase-2a-influenza-challenge)
 
 <a id="P058"></a>
 
@@ -1733,6 +1942,10 @@ The public trial record lists 33 participants. Enrollment does not identify a ho
 **Definition review** · [NCT06476275](https://clinicaltrials.gov/study/NCT06476275)
 
 No separate population claim recorded.
+
+| Registration | Link | Evidence field |
+| --- | --- | --- |
+| [NCT06476275](https://clinicaltrials.gov/study/NCT06476275) | Linked | Identification module, NCT ID |
 
 | Registry | Status | Enrollment | Results posted | Last update |
 | --- | --- | --- | --- | --- |
@@ -1757,6 +1970,10 @@ Registry results posted. The 33-person total also appears in a different Duke re
 
 No separate population claim recorded.
 
+| Registration | Link | Evidence field |
+| --- | --- | --- |
+| [NCT06613737](https://clinicaltrials.gov/study/NCT06613737) | Linked | Identification module, NCT ID |
+
 | Registry | Status | Enrollment | Results posted | Last update |
 | --- | --- | --- | --- | --- |
 | [NCT06613737](https://clinicaltrials.gov/study/NCT06613737) | Completed | 33 · actual | Yes | 2026-04-23 |
@@ -1780,6 +1997,10 @@ Australian registration describes a recombinant challenge. Hold for the scope de
 
 No separate population claim recorded.
 
+| Registration | Link | Evidence field |
+| --- | --- | --- |
+| [NCT06972810](https://clinicaltrials.gov/study/NCT06972810) | Linked | Identification module, NCT ID |
+
 | Registry | Status | Enrollment | Results posted | Last update |
 | --- | --- | --- | --- | --- |
 | [NCT06972810](https://clinicaltrials.gov/study/NCT06972810) | Completed | 11 · actual | No | 2026-04-30 |
@@ -1802,6 +2023,10 @@ Separate subtype outside the seasonal comparison. Retain for scope review only.
 **Other subtype** · [NCT05436444](https://clinicaltrials.gov/study/NCT05436444)
 
 No separate population claim recorded.
+
+| Registration | Link | Evidence field |
+| --- | --- | --- |
+| [NCT05436444](https://clinicaltrials.gov/study/NCT05436444) | Linked | Identification module, NCT ID |
 
 | Registry | Status | Enrollment | Results posted | Last update |
 | --- | --- | --- | --- | --- |
@@ -1829,6 +2054,10 @@ Distinct protocol from the earlier Emory cohort. Review recombinant eligibility 
 
 No separate population claim recorded.
 
+| Registration | Link | Evidence field |
+| --- | --- | --- |
+| [NCT06753474](https://clinicaltrials.gov/study/NCT06753474) | Linked | Identification module, NCT ID |
+
 | Registry | Status | Enrollment | Results posted | Last update |
 | --- | --- | --- | --- | --- |
 | [NCT06753474](https://clinicaltrials.gov/study/NCT06753474) | Recruiting | 50 · estimated | No | 2026-03-03 |
@@ -1852,6 +2081,10 @@ Only the challenge arm is potentially eligible. Separate the LAIV comparison arm
 
 No separate population claim recorded.
 
+| Registration | Link | Evidence field |
+| --- | --- | --- |
+| [NCT06620185](https://clinicaltrials.gov/study/NCT06620185) | Linked | Identification module, NCT ID |
+
 | Registry | Status | Enrollment | Results posted | Last update |
 | --- | --- | --- | --- | --- |
 | [NCT06620185](https://clinicaltrials.gov/study/NCT06620185) | Recruiting | 36 · estimated | No | 2026-04-20 |
@@ -1869,11 +2102,15 @@ No separate population claim recorded.
 **Specimens** Unresolved<br>
 **Measurements** Clinical
 
-Ongoing follow-up at the registry snapshot. Require challenge and sampling denominators.
+Ongoing follow-up at the registry snapshot. Require challenge and sampling denominators. The registered exposure requires definition review. Results and actual participation remain under follow-up.
 
-**Await results** · [NCT07063849](https://clinicaltrials.gov/study/NCT07063849)
+**Definition review** · [NCT07063849](https://clinicaltrials.gov/study/NCT07063849)
 
 No separate population claim recorded.
+
+| Registration | Link | Evidence field |
+| --- | --- | --- |
+| [NCT07063849](https://clinicaltrials.gov/study/NCT07063849) | Linked | Identification module, NCT ID |
 
 | Registry | Status | Enrollment | Results posted | Last update |
 | --- | --- | --- | --- | --- |
@@ -1892,11 +2129,15 @@ No separate population claim recorded.
 **Specimens** Unresolved<br>
 **Measurements** Clinical
 
-Confirm study-arm eligibility before extracting any future clinical or assay reports.
+Confirm study-arm eligibility before extracting any future clinical or assay reports. The registered exposure requires definition review. Results and actual participation remain under follow-up.
 
-**Await results** · [NCT07110532](https://clinicaltrials.gov/study/NCT07110532)
+**Definition review** · [NCT07110532](https://clinicaltrials.gov/study/NCT07110532)
 
 No separate population claim recorded.
+
+| Registration | Link | Evidence field |
+| --- | --- | --- |
+| [NCT07110532](https://clinicaltrials.gov/study/NCT07110532) | Linked | Identification module, NCT ID |
 
 | Registry | Status | Enrollment | Results posted | Last update |
 | --- | --- | --- | --- | --- |
@@ -1921,6 +2162,10 @@ Distinguish the challenge cohort from any earlier vaccine-only work.
 
 No separate population claim recorded.
 
+| Registration | Link | Evidence field |
+| --- | --- | --- |
+| [NCT07215858](https://clinicaltrials.gov/study/NCT07215858) | Linked | Identification module, NCT ID |
+
 | Registry | Status | Enrollment | Results posted | Last update |
 | --- | --- | --- | --- | --- |
 | [NCT07215858](https://clinicaltrials.gov/study/NCT07215858) | Recruiting | 129 · estimated | No | 2026-12-15 |
@@ -1944,6 +2189,11 @@ Registration describes repeat participation. Keep with the other nonseasonal sub
 
 No separate population claim recorded.
 
+| Registration | Link | Evidence field |
+| --- | --- | --- |
+| [NCT07215871](https://clinicaltrials.gov/study/NCT07215871) | Linked | Identification module, NCT ID |
+| [NCT05436444](https://clinicaltrials.gov/study/NCT05436444) | Related | Prior registration for repeat cohort, eligibility criteria |
+
 | Registry | Status | Enrollment | Results posted | Last update |
 | --- | --- | --- | --- | --- |
 | [NCT07215871](https://clinicaltrials.gov/study/NCT07215871) | Enrolling By Invitation | 33 · estimated | No | 2026-10-15 |
@@ -1964,11 +2214,15 @@ Repeat participation is part of the registry design. Both records are outside th
 **Specimens** Unresolved<br>
 **Measurements** Clinical
 
-Canadian registration. Require observed flow and results before counting any cohort.
+Canadian registration. Require observed flow and results before counting any cohort. The registered exposure requires definition review. Results and actual participation remain under follow-up.
 
-**Await results** · [NCT07305207](https://clinicaltrials.gov/study/NCT07305207)
+**Definition review** · [NCT07305207](https://clinicaltrials.gov/study/NCT07305207)
 
 No separate population claim recorded.
+
+| Registration | Link | Evidence field |
+| --- | --- | --- |
+| [NCT07305207](https://clinicaltrials.gov/study/NCT07305207) | Linked | Identification module, NCT ID |
 
 | Registry | Status | Enrollment | Results posted | Last update |
 | --- | --- | --- | --- | --- |
@@ -1993,6 +2247,10 @@ Planned trial at the registry snapshot. Keep estimated enrollment out of observe
 
 No separate population claim recorded.
 
+| Registration | Link | Evidence field |
+| --- | --- | --- |
+| [NCT07503405](https://clinicaltrials.gov/study/NCT07503405) | Linked | Identification module, NCT ID |
+
 | Registry | Status | Enrollment | Results posted | Last update |
 | --- | --- | --- | --- | --- |
 | [NCT07503405](https://clinicaltrials.gov/study/NCT07503405) | Not Yet Recruiting | 165 · estimated | No | 2026-03-31 |
@@ -2015,6 +2273,10 @@ A decision about influenza B is pending. The registry has no reliable current re
 **Type B decision** · [NCT06254820](https://clinicaltrials.gov/study/NCT06254820)
 
 No separate population claim recorded.
+
+| Registration | Link | Evidence field |
+| --- | --- | --- |
+| [NCT06254820](https://clinicaltrials.gov/study/NCT06254820) | Linked | Identification module, NCT ID |
 
 | Registry | Status | Enrollment | Results posted | Last update |
 | --- | --- | --- | --- | --- |
@@ -2039,6 +2301,10 @@ A separate registration from the A trial and the hVIVO B cohort. Determine scope
 
 No separate population claim recorded.
 
+| Registration | Link | Evidence field |
+| --- | --- | --- |
+| [ISRCTN13559330](https://www.isrctn.com/ISRCTN13559330) | Linked | Registry identifier and scientific title |
+
 **Sources**<br>
 [ISRCTN13559330](https://www.isrctn.com/ISRCTN13559330)
 
@@ -2046,17 +2312,21 @@ No separate population claim recorded.
 
 ## P072 · SPX-001
 
-**Watch** · External · SPX programme · Unresolved · 2023 (Registration)
+**Watch** · External · SPX programme · H3N2 · 2023 (Registration)
 
-**Design** Stopped trial<br>
+**Design** Stopped trial · planned H3N2<br>
 **Specimens** Unresolved<br>
 **Measurements** Clinical
 
-The registry reports stopped status. Do not infer that participants were challenged or that data exist.
+The registration names H3N2 as planned. The trial was stopped. There is no inference of exposure, enrolled participants or released data.
 
 **Stopped** · [ISRCTN52435761](https://www.isrctn.com/ISRCTN52435761)
 
 No separate population claim recorded.
+
+| Registration | Link | Evidence field |
+| --- | --- | --- |
+| [ISRCTN52435761](https://www.isrctn.com/ISRCTN52435761) | Linked | Registry identifier and scientific title |
 
 **Sources**<br>
 [ISRCTN52435761](https://www.isrctn.com/ISRCTN52435761)
@@ -2065,17 +2335,23 @@ No separate population claim recorded.
 
 ## P073 · ECLIPSE
 
-**Watch** · External · Liverpool · LAIV · 2026 (Protocol)
+**Watch** · External · University of Oxford · LAIV · 2026 (Protocol)
 
 **Design** LAIV and pneumococcal study<br>
 **Specimens** Nasal, Blood, Lymph node<br>
 **Measurements** Single-cell RNA, Cellular immunity
 
-A protocol for older adults aged 55–80 with controls including adults aged 18–49. Single-cell RNA sequencing is exploratory. Nasal sampling is planned. No eligible wild-type influenza arm identified.
+The registry names Oxford as sponsor and records 65 enrolled, with final recruitment on 20 February 2026. The protocol includes adults aged 55–80 and younger controls aged 18–49. Single-cell work is exploratory. The exposure is LAIV.
 
 **LAIV only** · [Jackson RI (2026)](https://pubmed.ncbi.nlm.nih.gov/42864130/)
 
-No separate population claim recorded.
+| Claim | Population | People | Applies to | Definition | Sources | Trace |
+| --- | --- | --- | --- | --- | --- | --- |
+| C090 | Enrolled · Observed | 65 | P073 | Final enrollment reported by the registry. This does not establish eligible observations. | [ISRCTN13284643](https://www.isrctn.com/ISRCTN13284643) | [ISRCTN13284643](https://www.isrctn.com/ISRCTN13284643) · Registry PDF page 6, Total final enrolment |
+
+| Registration | Link | Evidence field |
+| --- | --- | --- |
+| [ISRCTN13284643](https://www.isrctn.com/ISRCTN13284643) | Linked | Registry identifier and scientific title |
 
 **Sources**<br>
 [ISRCTN13284643](https://www.isrctn.com/ISRCTN13284643) · [Jackson RI (2026)](https://pubmed.ncbi.nlm.nih.gov/42864130/)
@@ -2095,6 +2371,12 @@ The source population acquired influenza naturally. Retain as an exclusion to di
 **Outside scope** · [NCT05666245](https://clinicaltrials.gov/study/NCT05666245)
 
 No separate population claim recorded.
+
+| Registration | Link | Evidence field |
+| --- | --- | --- |
+| [NCT05666245](https://clinicaltrials.gov/study/NCT05666245) | Linked | Identification module, NCT ID |
+
+**PubMed updates to review** · [Lai J (2025)](https://pubmed.ncbi.nlm.nih.gov/40657316/) UpdateIn [41499634](https://pubmed.ncbi.nlm.nih.gov/41499634/) · [Lai J (2026)](https://pubmed.ncbi.nlm.nih.gov/41499634/) UpdateOf [40657316](https://pubmed.ncbi.nlm.nih.gov/40657316/)
 
 | Registry | Status | Enrollment | Results posted | Last update |
 | --- | --- | --- | --- | --- |
@@ -2122,6 +2404,10 @@ The study uses community-acquired influenza in donors. It falls outside the expe
 
 No separate population claim recorded.
 
+| Registration | Link | Evidence field |
+| --- | --- | --- |
+| [NCT07342556](https://clinicaltrials.gov/study/NCT07342556) | Linked | Identification module, NCT ID |
+
 | Registry | Status | Enrollment | Results posted | Last update |
 | --- | --- | --- | --- | --- |
 | [NCT07342556](https://clinicaltrials.gov/study/NCT07342556) | Not Yet Recruiting | 80 · estimated | No | 2026-01-15 |
@@ -2145,6 +2431,10 @@ Long-term observation after earlier participation. Link to original episodes if 
 
 No separate population claim recorded.
 
+| Registration | Link | Evidence field |
+| --- | --- | --- |
+| [NCT02511002](https://clinicaltrials.gov/study/NCT02511002) | Linked | Identification module, NCT ID |
+
 | Registry | Status | Enrollment | Results posted | Last update |
 | --- | --- | --- | --- | --- |
 | [NCT02511002](https://clinicaltrials.gov/study/NCT02511002) | Enrolling By Invitation | 200 · estimated | No | 2026-12-10 |
@@ -2167,6 +2457,10 @@ Ancillary digital measures across respiratory studies. Requires parent-study ide
 **Resolve parent** · [NCT04772170](https://clinicaltrials.gov/study/NCT04772170)
 
 No separate population claim recorded.
+
+| Registration | Link | Evidence field |
+| --- | --- | --- |
+| [NCT04772170](https://clinicaltrials.gov/study/NCT04772170) | Linked | Identification module, NCT ID |
 
 | Registry | Status | Enrollment | Results posted | Last update |
 | --- | --- | --- | --- | --- |
@@ -2242,11 +2536,19 @@ No separate population claim recorded.
 **Specimens** Blood, Nasal<br>
 **Measurements** Single-cell RNA
 
-HR identifier challenge_covid19. Optional comparator for longitudinal single-cell analysis.
+Outside the influenza synthesis. The data availability statement distinguishes controlled raw data, processed bulk data and single-cell count matrices. Verify terms at each location before any use.
 
 **Outside scope** · [HR-VILAGE-3K3M • study metadata](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/blob/c68349578b97af04d1102eac5ad9f30f85362c53/study_meta.csv)
 
 No separate population claim recorded.
+
+**PubMed updates to review** · [Lindeboom RGH (2024)](https://pubmed.ncbi.nlm.nih.gov/38898278/) ErratumIn [39090314](https://pubmed.ncbi.nlm.nih.gov/39090314/)
+
+| Record | Role and access | Recorded measurement | Selection rule | Analysis / redistribution |
+| --- | --- | --- | --- | --- |
+| [EGAD00001012227](https://ega-archive.org/datasets/EGAD00001012227) | Ancillary · Managed | Single-cell RNA | Comparator only. The paper directs readers to controlled raw data. No permission or download assumed. | Undetermined / Undetermined |
+| [E-MTAB-12993](https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-12993) | Ancillary · Open | Bulk RNA-seq | Comparator only. The paper identifies processed bulk data. Verify the released tissue subset and files. | Undetermined / Undetermined |
+| [COVID19-CellAtlas](https://covid19cellatlas.org/) | Ancillary · Check terms | Single-cell RNA | Comparator only. Portal cited for single-cell count matrices. This is a local portal label. Confirm the study version and terms. | Undetermined / Undetermined |
 
 **Sources**<br>
 [HR-VILAGE-3K3M • study metadata](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/blob/c68349578b97af04d1102eac5ad9f30f85362c53/study_meta.csv) · [Lindeboom RGH (2024)](https://pubmed.ncbi.nlm.nih.gov/38898278/)
@@ -2261,14 +2563,19 @@ No separate population claim recorded.
 **Specimens** Unresolved<br>
 **Measurements** Clinical
 
-UK ethics summary identifies a challenge component in Part B. Treat as a pipeline lead until actual recruitment and results are verified.
+The UK ethics summary identifies Part B of F21-CLD-203. A separate EU record for F21-CLD-201 concerns the same product. Keep the two protocols separate.
 
 **Await results** · [ISRCTN85449588](https://www.isrctn.com/ISRCTN85449588)
 
 No separate population claim recorded.
 
+| Registration | Link | Evidence field |
+| --- | --- | --- |
+| [ISRCTN85449588](https://www.isrctn.com/ISRCTN85449588) | Linked | Registry identifier and scientific title |
+| [CTIS 2023-505020-57-00](https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2023-505020-57-00) | Separate | ISRCTN PDF page 3, HRA title and CTIS short title |
+
 **Sources**<br>
-[ISRCTN85449588](https://www.isrctn.com/ISRCTN85449588) · [UK HRA • F21-CLD-203](https://www.hra.nhs.uk/planning-and-improving-research/application-summaries/research-summaries/f21-cld-203-cr9114-human-influenza-a-challenge-model/)
+[ISRCTN85449588](https://www.isrctn.com/ISRCTN85449588) · [UK HRA • F21-CLD-203](https://www.hra.nhs.uk/planning-and-improving-research/application-summaries/research-summaries/f21-cld-203-cr9114-human-influenza-a-challenge-model/) · [CTIS 2023-505020-57-00](https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2023-505020-57-00)
 
 <a id="P083"></a>
 
@@ -2277,19 +2584,23 @@ No separate population claim recorded.
 **Documented** · External · Historical clinical trials · H1N1 · 1999 (Publication)
 
 **Design** Prevention and treatment study family<br>
-**Specimens** Blood<br>
-**Measurements** Clinical, Symptoms
+**Specimens** Blood, Nasal<br>
+**Measurements** Clinical, Symptoms, Cytokines
 
-A later analysis links clinical and laboratory supplements to the influenza A treatment study. Distinguish trial arms and source documents.
+The publication covers prevention and treatment studies. The later reanalysis covers the treatment study. Distinguish trial arms and keep nasal measurements separate from blood.
 
 **Verify wild type** · [Hayden FG (1999)](https://pubmed.ncbi.nlm.nih.gov/10517426/)
 
-No separate population claim recorded.
+| Claim | Population | People | Applies to | Definition | Sources | Trace |
+| --- | --- | --- | --- | --- | --- | --- |
+| C091 | Enrolled · Observed | 117 | P083 | Total volunteers across the prevention and treatment studies. | [Hayden FG (1999)](https://pubmed.ncbi.nlm.nih.gov/10517426/) · [Hayden et al. • influenza A report](https://jamanetwork.com/journals/jama/fullarticle/191957) | [Hayden FG (1999)](https://pubmed.ncbi.nlm.nih.gov/10517426/) · Abstract Participants |
+| C092 | Prevention · Observed | 37 | P083 | Prevention comparison. Sum of 12, 12 and 13 assigned. | [Hayden FG (1999)](https://pubmed.ncbi.nlm.nih.gov/10517426/) · [Hayden et al. • influenza A report](https://jamanetwork.com/journals/jama/fullarticle/191957) | [Hayden FG (1999)](https://pubmed.ncbi.nlm.nih.gov/10517426/) · Abstract Interventions, three prevention groups |
+| C093 | Treatment · Observed | 80 | P083 | Treatment comparison. Five groups of 16 assigned. | [Hayden FG (1999)](https://pubmed.ncbi.nlm.nih.gov/10517426/) · [Hayden et al. • influenza A report](https://jamanetwork.com/journals/jama/fullarticle/191957) | [Hayden FG (1999)](https://pubmed.ncbi.nlm.nih.gov/10517426/) · Abstract Interventions, five treatment groups |
 
-| Record | Role and access | Recorded measurement | Selection rule |
-| --- | --- | --- | --- |
-| [10.5061/dryad.77471](https://doi.org/10.5061/dryad.77471) | Companion · Open | Clinical | Broad clinical report archive. The relevant trial documents are a subset, as described by Hooker. Check data versions and terms. |
-| [10.1371/journal.pone.0342676.s011](https://doi.org/10.1371/journal.pone.0342676.s011) | Companion · Open | Clinical, Symptoms | Supplementary clinical table linked to the 2026 reanalysis. Split by study and type before use. |
+| Record | Role and access | Recorded measurement | Selection rule | Analysis / redistribution |
+| --- | --- | --- | --- | --- |
+| [10.5061/dryad.77471](https://doi.org/10.5061/dryad.77471) | Companion · Open | Clinical | Broad clinical report archive. The relevant trial documents are a subset, as described by Hooker. Check data versions and terms. | Undetermined / Undetermined |
+| [10.1371/journal.pone.0342676.s011](https://doi.org/10.1371/journal.pone.0342676.s011) | Companion · Open | Clinical, Symptoms | Supplementary clinical table linked to the 2026 reanalysis. Split by study and type before use. | Undetermined / Undetermined |
 
 **Shared archive · P083, P084**<br>
 Two reanalyses cover an influenza A study and two influenza B studies. Keep the original reports, extracted tables and wider clinical archive linked. [Hooker KL (2021)](https://pubmed.ncbi.nlm.nih.gov/33732224/) · [Fujita Y (2026)](https://pubmed.ncbi.nlm.nih.gov/41666202/)
@@ -2301,7 +2612,7 @@ Drug names and study descriptions suggest possible overlap. An exact protocol ma
 Two earlier oseltamivir study populations contribute. The trial-to-archive map is provisional. [Rayner CR (2013)](https://pubmed.ncbi.nlm.nih.gov/23669386/)
 
 **Sources**<br>
-[Hayden FG (1999)](https://pubmed.ncbi.nlm.nih.gov/10517426/) · [Hooker KL (2021)](https://pubmed.ncbi.nlm.nih.gov/33732224/) · [Fujita Y (2026)](https://pubmed.ncbi.nlm.nih.gov/41666202/) · [Rayner CR (2013)](https://pubmed.ncbi.nlm.nih.gov/23669386/)
+[Hayden FG (1999)](https://pubmed.ncbi.nlm.nih.gov/10517426/) · [Hooker KL (2021)](https://pubmed.ncbi.nlm.nih.gov/33732224/) · [Fujita Y (2026)](https://pubmed.ncbi.nlm.nih.gov/41666202/) · [Rayner CR (2013)](https://pubmed.ncbi.nlm.nih.gov/23669386/) · [Hayden et al. • influenza A report](https://jamanetwork.com/journals/jama/fullarticle/191957)
 
 <a id="P084"></a>
 
@@ -2309,20 +2620,24 @@ Two earlier oseltamivir study populations contribute. The trial-to-archive map i
 
 **Watch** · External · Historical clinical trials · Influenza B · 2000 (Publication)
 
-**Design** Two historical treatment trials<br>
-**Specimens** Blood<br>
+**Design** Two treatment studies and one prevention study<br>
+**Specimens** Blood, Nasal<br>
 **Measurements** Clinical, Symptoms
 
-Separate two B trials within the report if the scope expands. The later clinical analysis labels the studies A and B within influenza B.
+The primary report describes treatment studies A and B and prevention study C. The two treatment studies recur in reanalysis. Preserve all three study-specific denominators and retain influenza B for separate scope review.
 
 **Type B decision** · [Hayden FG (2000)](https://pubmed.ncbi.nlm.nih.gov/11075941/)
 
-No separate population claim recorded.
+| Claim | Population | People | Applies to | Definition | Sources | Trace |
+| --- | --- | --- | --- | --- | --- | --- |
+| C094 | Treatment · Observed | 60 | P084 | Influenza B treatment study A only. | [Hayden FG (2000)](https://pubmed.ncbi.nlm.nih.gov/11075941/) · [Hayden et al. • influenza B report](https://doi.org/10.1177/135965350000500305) | [Hayden FG (2000)](https://pubmed.ncbi.nlm.nih.gov/11075941/) · Abstract, treatment study A |
+| C095 | Treatment · Observed | 117 | P084 | Influenza B treatment study B only. | [Hayden FG (2000)](https://pubmed.ncbi.nlm.nih.gov/11075941/) · [Hayden et al. • influenza B report](https://doi.org/10.1177/135965350000500305) | [Hayden FG (2000)](https://pubmed.ncbi.nlm.nih.gov/11075941/) · Abstract, treatment study B |
+| C096 | Prevention · Observed | 58 | P084 | Influenza B prevention study C only. | [Hayden FG (2000)](https://pubmed.ncbi.nlm.nih.gov/11075941/) · [Hayden et al. • influenza B report](https://doi.org/10.1177/135965350000500305) | [Hayden FG (2000)](https://pubmed.ncbi.nlm.nih.gov/11075941/) · Abstract, prevention study C |
 
-| Record | Role and access | Recorded measurement | Selection rule |
-| --- | --- | --- | --- |
-| [10.5061/dryad.77471](https://doi.org/10.5061/dryad.77471) | Companion · Open | Clinical | Broad clinical report archive. The relevant trial documents are a subset, as described by Hooker. Check data versions and terms. |
-| [10.1371/journal.pone.0342676.s011](https://doi.org/10.1371/journal.pone.0342676.s011) | Companion · Open | Clinical, Symptoms | Supplementary clinical table linked to the 2026 reanalysis. Split by study and type before use. |
+| Record | Role and access | Recorded measurement | Selection rule | Analysis / redistribution |
+| --- | --- | --- | --- | --- |
+| [10.5061/dryad.77471](https://doi.org/10.5061/dryad.77471) | Companion · Open | Clinical | Broad clinical report archive. The relevant trial documents are a subset, as described by Hooker. Check data versions and terms. | Undetermined / Undetermined |
+| [10.1371/journal.pone.0342676.s011](https://doi.org/10.1371/journal.pone.0342676.s011) | Companion · Open | Clinical, Symptoms | Supplementary clinical table linked to the 2026 reanalysis. Split by study and type before use. | Undetermined / Undetermined |
 
 **Shared archive · P083, P084**<br>
 Two reanalyses cover an influenza A study and two influenza B studies. Keep the original reports, extracted tables and wider clinical archive linked. [Hooker KL (2021)](https://pubmed.ncbi.nlm.nih.gov/33732224/) · [Fujita Y (2026)](https://pubmed.ncbi.nlm.nih.gov/41666202/)
@@ -2334,7 +2649,7 @@ Drug names and study descriptions suggest possible overlap. An exact protocol ma
 Two earlier oseltamivir study populations contribute. The trial-to-archive map is provisional. [Rayner CR (2013)](https://pubmed.ncbi.nlm.nih.gov/23669386/)
 
 **Sources**<br>
-[Hayden FG (2000)](https://pubmed.ncbi.nlm.nih.gov/11075941/) · [Hooker KL (2021)](https://pubmed.ncbi.nlm.nih.gov/33732224/) · [Fujita Y (2026)](https://pubmed.ncbi.nlm.nih.gov/41666202/) · [Rayner CR (2013)](https://pubmed.ncbi.nlm.nih.gov/23669386/)
+[Hayden FG (2000)](https://pubmed.ncbi.nlm.nih.gov/11075941/) · [Hooker KL (2021)](https://pubmed.ncbi.nlm.nih.gov/33732224/) · [Fujita Y (2026)](https://pubmed.ncbi.nlm.nih.gov/41666202/) · [Rayner CR (2013)](https://pubmed.ncbi.nlm.nih.gov/23669386/) · [Hayden et al. • influenza B report](https://doi.org/10.1177/135965350000500305)
 
 <a id="P085"></a>
 
@@ -2352,12 +2667,12 @@ Four catalogue entries describe older experimental influenza A studies. Identify
 
 No separate population claim recorded.
 
-| Record | Role and access | Recorded measurement | Selection rule |
-| --- | --- | --- | --- |
-| [10.25934/00001969](https://doi.org/10.25934/00001969) | Companion · Request | Clinical | Vivli describes an application route. Verify study number, current availability and approved uses before including data. |
-| [10.25934/00001970](https://doi.org/10.25934/00001970) | Companion · Request | Clinical | Vivli describes an application route. Verify study number, current availability and approved uses before including data. |
-| [10.25934/00001971](https://doi.org/10.25934/00001971) | Companion · Request | Clinical | Vivli describes an application route. Verify study number, current availability and approved uses before including data. |
-| [10.25934/00001972](https://doi.org/10.25934/00001972) | Companion · Request | Clinical | Vivli describes an application route. Verify study number, current availability and approved uses before including data. |
+| Record | Role and access | Recorded measurement | Selection rule | Analysis / redistribution |
+| --- | --- | --- | --- | --- |
+| [10.25934/00001969](https://doi.org/10.25934/00001969) | Companion · Request | Clinical | Vivli describes an application route. Verify study number, current availability and approved uses before including data. | Undetermined / Undetermined |
+| [10.25934/00001970](https://doi.org/10.25934/00001970) | Companion · Request | Clinical | Vivli describes an application route. Verify study number, current availability and approved uses before including data. | Undetermined / Undetermined |
+| [10.25934/00001971](https://doi.org/10.25934/00001971) | Companion · Request | Clinical | Vivli describes an application route. Verify study number, current availability and approved uses before including data. | Undetermined / Undetermined |
+| [10.25934/00001972](https://doi.org/10.25934/00001972) | Companion · Request | Clinical | Vivli describes an application route. Verify study number, current availability and approved uses before including data. | Undetermined / Undetermined |
 
 **Trial attribution · P093, P094, P085**<br>
 The serial immune cohorts have distinct publication denominators. Check which treatment study and sponsor archives, if any, represent the same participants. [Hayden FG (1998)](https://pubmed.ncbi.nlm.nih.gov/9449698/) · [Fritz RS (1999)](https://pubmed.ncbi.nlm.nih.gov/10438343/) · [Vivli • 00001969](https://doi.org/10.25934/00001969) · [Vivli • 00001970](https://doi.org/10.25934/00001970)
@@ -2381,9 +2696,9 @@ This record predates the recent B registrations. Resolve publication identity if
 
 No separate population claim recorded.
 
-| Record | Role and access | Recorded measurement | Selection rule |
-| --- | --- | --- | --- |
-| [10.25934/00001973](https://doi.org/10.25934/00001973) | Companion · Request | Clinical | Vivli describes an application route. Verify study number, current availability and approved uses before including data. |
+| Record | Role and access | Recorded measurement | Selection rule | Analysis / redistribution |
+| --- | --- | --- | --- | --- |
+| [10.25934/00001973](https://doi.org/10.25934/00001973) | Companion · Request | Clinical | Vivli describes an application route. Verify study number, current availability and approved uses before including data. | Undetermined / Undetermined |
 
 **Sources**<br>
 [Vivli • 00001973](https://doi.org/10.25934/00001973)
@@ -2404,10 +2719,10 @@ Two older clinical records cover prevention and treatment. Confirm subtypes and 
 
 No separate population claim recorded.
 
-| Record | Role and access | Recorded measurement | Selection rule |
-| --- | --- | --- | --- |
-| [10.25934/00005633](https://doi.org/10.25934/00005633) | Companion · Request | Clinical | Vivli describes an application route. Verify study number, current availability and approved uses before including data. |
-| [10.25934/00005634](https://doi.org/10.25934/00005634) | Companion · Request | Clinical | Vivli describes an application route. Verify study number, current availability and approved uses before including data. |
+| Record | Role and access | Recorded measurement | Selection rule | Analysis / redistribution |
+| --- | --- | --- | --- | --- |
+| [10.25934/00005633](https://doi.org/10.25934/00005633) | Companion · Request | Clinical | Vivli describes an application route. Verify study number, current availability and approved uses before including data. | Undetermined / Undetermined |
+| [10.25934/00005634](https://doi.org/10.25934/00005634) | Companion · Request | Clinical | Vivli describes an application route. Verify study number, current availability and approved uses before including data. | Undetermined / Undetermined |
 
 **Possible reuse · P083, P084, P087**<br>
 Drug names and study descriptions suggest possible overlap. An exact protocol mapping is missing. [Hayden FG (1999)](https://pubmed.ncbi.nlm.nih.gov/10517426/) · [Hayden FG (2000)](https://pubmed.ncbi.nlm.nih.gov/11075941/) · [Vivli • 00005633](https://doi.org/10.25934/00005633) · [Vivli • 00005634](https://doi.org/10.25934/00005634)
@@ -2432,15 +2747,15 @@ The 193-person PMBC cohort includes 38 influenza A and 155 rhinovirus participan
 
 **Verify wild type** · [Carnegie Mellon • Mind-Body Center Study](https://www.cmu.edu/common-cold-project/mind-body-center/index.html) · [Cohen S (2006)](https://pubmed.ncbi.nlm.nih.gov/17101814/)
 
-| Population | People | Applies to | Definition | Evidence |
-| --- | --- | --- | --- | --- |
-| Enrolled | 193 | P088 | PMBC study across two respiratory exposures. Only the influenza subgroup is relevant. | [Carnegie Mellon • Mind-Body Center Study](https://www.cmu.edu/common-cold-project/mind-body-center/index.html) · [Carnegie Mellon • five-study comparison](https://www.cmu.edu/common-cold-project/the-5-studies/title.html) · [Cohen S (2006)](https://pubmed.ncbi.nlm.nih.gov/17101814/) |
-| Challenged | 38 | P088 | Influenza A subgroup. The other 155 volunteers had a rhinovirus exposure. | [Carnegie Mellon • Mind-Body Center Study](https://www.cmu.edu/common-cold-project/mind-body-center/index.html) · [Carnegie Mellon • five-study comparison](https://www.cmu.edu/common-cold-project/the-5-studies/title.html) |
-| Analyzed | 189 | P088 | Janicki-Deverts analysis across both pathogens. The retained influenza count needs confirmation. | [Janicki-Deverts D (2007)](https://pubmed.ncbi.nlm.nih.gov/17055218/) |
+| Claim | Population | People | Applies to | Definition | Sources | Trace |
+| --- | --- | --- | --- | --- | --- | --- |
+| C065 | Enrolled · Observed | 193 | P088 | PMBC study across two respiratory exposures. Only the influenza subgroup is relevant. | [Carnegie Mellon • Mind-Body Center Study](https://www.cmu.edu/common-cold-project/mind-body-center/index.html) · [Carnegie Mellon • five-study comparison](https://www.cmu.edu/common-cold-project/the-5-studies/title.html) · [Cohen S (2006)](https://pubmed.ncbi.nlm.nih.gov/17101814/) | [Carnegie Mellon • five-study comparison](https://www.cmu.edu/common-cold-project/the-5-studies/title.html) · Five-study comparison, PMBC column, sample size |
+| C066 | Challenged · Observed | 38 | P088 | Influenza A subgroup. The other 155 volunteers had a rhinovirus exposure. | [Carnegie Mellon • Mind-Body Center Study](https://www.cmu.edu/common-cold-project/mind-body-center/index.html) · [Carnegie Mellon • five-study comparison](https://www.cmu.edu/common-cold-project/the-5-studies/title.html) | [Carnegie Mellon • Mind-Body Center Study](https://www.cmu.edu/common-cold-project/mind-body-center/index.html) · Study description, influenza subgroup |
+| C067 | Analyzed · Observed | 189 | P088 | Janicki-Deverts analysis across both pathogens. The retained influenza count needs confirmation. | [Janicki-Deverts D (2007)](https://pubmed.ncbi.nlm.nih.gov/17055218/) | [Janicki-Deverts D (2007)](https://pubmed.ncbi.nlm.nih.gov/17055218/) · Abstract, participants exposed to either respiratory virus |
 
-| Record | Role and access | Recorded measurement | Selection rule |
-| --- | --- | --- | --- |
-| [10.3886/ICPSR36365.v1](https://doi.org/10.3886/ICPSR36365.v1) | Dataset · Registration | Cytokines, Clinical, Symptoms | The five-study archive includes the PMBC study. Carnegie Mellon describes registration and use terms. Select the influenza arm only after confirming the codebook, missingness and cohort labels. The two archive routes refer to the same study. |
+| Record | Role and access | Recorded measurement | Selection rule | Analysis / redistribution |
+| --- | --- | --- | --- | --- |
+| [10.3886/ICPSR36365.v1](https://doi.org/10.3886/ICPSR36365.v1) | Dataset · Registration | Cytokines, Clinical, Symptoms | The five-study archive includes the PMBC study. Carnegie Mellon describes registration and use terms. Select the influenza arm only after confirming the codebook, missingness and cohort labels. The two archive routes refer to the same study. | Undetermined / Undetermined |
 
 **Study registration**<br>
 Check CMU registration, analysis notice and citation instructions. Confirm ICPSR file terms separately. No access form was submitted. [Common Cold Project • registration and terms](https://www.cmu.edu/common-cold-project/data/index.html) · [Common Cold Project • PMBC codebook, p. 25](https://www.cmu.edu/common-cold-project/data/codebooks/pmbc_codebook.pdf#page=25) · [ICPSR 36365 • version 1](https://www.icpsr.umich.edu/web/ICPSR/studies/36365/versions/V1)
@@ -2464,20 +2779,20 @@ The mixed-pathogen analysis includes 189 adults. Use the 38-person influenza fig
 **Specimens** Nasal<br>
 **Measurements** Cytokines, Symptoms
 
-The paper describes an earlier Pittsburgh study with 75 enrolled and 55 retained for the stress analysis. Do not transfer these counts or assume data access through the later Mind-Body Center study.
+The study enrolled 75 adults and analyzed 55 with complete data. The earlier repository copy is unavailable. Keep these denominators separate from the later Mind-Body Center study.
 
-**Verify wild type** · [Cohen S (1999)](https://pubmed.ncbi.nlm.nih.gov/10204970/) · [Cohen • enrollment and analyzed subset, p. 2](https://citeseerx.ist.psu.edu/document?doi=110bd21c742a4d47d2197eb64087e0032d169592&repid=rep1&type=pdf#page=2)
+**Verify wild type** · [Cohen S (1999)](https://pubmed.ncbi.nlm.nih.gov/10204970/) · [Cohen et al. • enrollment and analyzed subset, Methods p. 176](https://doi.org/10.1097/00006842-199903000-00009)
 
-| Population | People | Applies to | Definition | Evidence |
-| --- | --- | --- | --- | --- |
-| Enrolled | 75 | P089 | Adults enrolled in the earlier Pittsburgh stress and cytokine study. | [Cohen • enrollment and analyzed subset, p. 2](https://citeseerx.ist.psu.edu/document?doi=110bd21c742a4d47d2197eb64087e0032d169592&repid=rep1&type=pdf#page=2) |
-| Analyzed | 55 | P089 | Participants with complete study variables in Cohen’s 1999 analysis. | [Cohen S (1999)](https://pubmed.ncbi.nlm.nih.gov/10204970/) · [Cohen • enrollment and analyzed subset, p. 2](https://citeseerx.ist.psu.edu/document?doi=110bd21c742a4d47d2197eb64087e0032d169592&repid=rep1&type=pdf#page=2) |
+| Claim | Population | People | Applies to | Definition | Sources | Trace |
+| --- | --- | --- | --- | --- | --- | --- |
+| C068 | Enrolled · Observed | 75 | P089 | Enrolled adults in the earlier Pittsburgh stress and cytokine study. | [Cohen S (1999)](https://pubmed.ncbi.nlm.nih.gov/10204970/) · [Cohen et al. • enrollment and analyzed subset, Methods p. 176](https://doi.org/10.1097/00006842-199903000-00009) | [Cohen et al. • enrollment and analyzed subset, Methods p. 176](https://doi.org/10.1097/00006842-199903000-00009) · Methods, Subjects, page 176 |
+| C069 | Analyzed · Observed | 55 | P089 | Adults with complete observations in the Pittsburgh stress and cytokine analysis. | [Cohen S (1999)](https://pubmed.ncbi.nlm.nih.gov/10204970/) · [Cohen et al. • enrollment and analyzed subset, Methods p. 176](https://doi.org/10.1097/00006842-199903000-00009) | [Cohen et al. • enrollment and analyzed subset, Methods p. 176](https://doi.org/10.1097/00006842-199903000-00009) · Methods, Subjects, page 176 |
 
 **Separate institutional cohorts · P088, P089, P090**<br>
 The Common Cold Project documents a 2000–2004 study with 38 influenza participants. It cannot establish the availability of the earlier Pittsburgh populations. Resolve overlap among the earlier reports independently. [Carnegie Mellon • Mind-Body Center Study](https://www.cmu.edu/common-cold-project/mind-body-center/index.html) · [Carnegie Mellon • five-study comparison](https://www.cmu.edu/common-cold-project/the-5-studies/title.html) · [Cohen S (1999)](https://pubmed.ncbi.nlm.nih.gov/10204970/) · [Gentile D (1998)](https://pubmed.ncbi.nlm.nih.gov/9729523/)
 
 **Sources**<br>
-[Cohen S (1999)](https://pubmed.ncbi.nlm.nih.gov/10204970/) · [Cohen • enrollment and analyzed subset, p. 2](https://citeseerx.ist.psu.edu/document?doi=110bd21c742a4d47d2197eb64087e0032d169592&repid=rep1&type=pdf#page=2)
+[Cohen S (1999)](https://pubmed.ncbi.nlm.nih.gov/10204970/) · [Cohen et al. • enrollment and analyzed subset, Methods p. 176](https://doi.org/10.1097/00006842-199903000-00009)
 
 <a id="P090"></a>
 
@@ -2493,9 +2808,9 @@ These reports describe nasal, circulating or urinary host measurements. Map thei
 
 **Resolve identity** · [Gentile D (1998)](https://pubmed.ncbi.nlm.nih.gov/9729523/) · [Gentile DA (2001)](https://pubmed.ncbi.nlm.nih.gov/11770697/)
 
-| Population | People | Applies to | Definition | Evidence |
-| --- | --- | --- | --- | --- |
-| Analyzed | 25 | P090 | IL-10 assessment with 11 allergic and 14 nonallergic participants. Confirm the overlap with other Pittsburgh reports. | [Gentile DA (1999)](https://pubmed.ncbi.nlm.nih.gov/10359884/) |
+| Claim | Population | People | Applies to | Definition | Sources | Trace |
+| --- | --- | --- | --- | --- | --- | --- |
+| C070 | Analyzed · Observed | 25 | P090 | IL-10 assessment with 11 allergic and 14 nonallergic participants. Confirm the overlap with other Pittsburgh reports. | [Gentile DA (1999)](https://pubmed.ncbi.nlm.nih.gov/10359884/) | [Gentile DA (1999)](https://pubmed.ncbi.nlm.nih.gov/10359884/) · Abstract Methods, allergy groups of 11 and 14 |
 
 **Separate institutional cohorts · P088, P089, P090**<br>
 The Common Cold Project documents a 2000–2004 study with 38 influenza participants. It cannot establish the availability of the earlier Pittsburgh populations. Resolve overlap among the earlier reports independently. [Carnegie Mellon • Mind-Body Center Study](https://www.cmu.edu/common-cold-project/mind-body-center/index.html) · [Carnegie Mellon • five-study comparison](https://www.cmu.edu/common-cold-project/the-5-studies/title.html) · [Cohen S (1999)](https://pubmed.ncbi.nlm.nih.gov/10204970/) · [Gentile D (1998)](https://pubmed.ncbi.nlm.nih.gov/9729523/)
@@ -2517,9 +2832,9 @@ The primary paper describes 63 volunteers and uses the term unattenuated. A late
 
 **Verify wild type** · [McMichael AJ (1983)](https://pubmed.ncbi.nlm.nih.gov/6602294/)
 
-| Population | People | Applies to | Definition | Evidence |
-| --- | --- | --- | --- | --- |
-| Challenged | 63 | P091 | McMichael clinical study with a T-cell immunity comparison. | [McMichael AJ (1983)](https://pubmed.ncbi.nlm.nih.gov/6602294/) |
+| Claim | Population | People | Applies to | Definition | Sources | Trace |
+| --- | --- | --- | --- | --- | --- | --- |
+| C071 | Challenged · Observed | 63 | P091 | McMichael clinical study with a T-cell immunity comparison. | [McMichael AJ (1983)](https://pubmed.ncbi.nlm.nih.gov/6602294/) | [McMichael AJ (1983)](https://pubmed.ncbi.nlm.nih.gov/6602294/) · Abstract, volunteer count |
 
 **Sources**<br>
 [McMichael AJ (1983)](https://pubmed.ncbi.nlm.nih.gov/6602294/) · [Melbourne repository • historical T-cell study subtype, p. 9](https://hdl.handle.net/11343/233188#page=9)
@@ -2538,9 +2853,9 @@ The challenge group and the separate vaccination group have different exposures.
 
 **Verify wild type** · [Reichman RC (1979)](https://pubmed.ncbi.nlm.nih.gov/231094/)
 
-| Population | People | Applies to | Definition | Evidence |
-| --- | --- | --- | --- | --- |
-| Challenged | 31 | P092 | Reichman challenge group only. The separate 22 vaccine participants are outside the working set. | [Reichman RC (1979)](https://pubmed.ncbi.nlm.nih.gov/231094/) |
+| Claim | Population | People | Applies to | Definition | Sources | Trace |
+| --- | --- | --- | --- | --- | --- | --- |
+| C072 | Challenged · Observed | 31 | P092 | Reichman challenge group only. The separate 22 vaccine participants are outside the working set. | [Reichman RC (1979)](https://pubmed.ncbi.nlm.nih.gov/231094/) | [Reichman RC (1979)](https://pubmed.ncbi.nlm.nih.gov/231094/) · Abstract, challenge group |
 
 **Sources**<br>
 [Reichman RC (1979)](https://pubmed.ncbi.nlm.nih.gov/231094/)
@@ -2559,9 +2874,9 @@ The publication describes nasal, plasma and serum measurements in 19 volunteers.
 
 **Verify wild type** · [Hayden FG (1998)](https://pubmed.ncbi.nlm.nih.gov/9449698/)
 
-| Population | People | Applies to | Definition | Evidence |
-| --- | --- | --- | --- | --- |
-| Profiled | 19 | P093 | Hayden serial inflammatory-marker analysis. | [Hayden FG (1998)](https://pubmed.ncbi.nlm.nih.gov/9449698/) |
+| Claim | Population | People | Applies to | Definition | Sources | Trace |
+| --- | --- | --- | --- | --- | --- | --- |
+| C073 | Profiled · Observed | 19 | P093 | Hayden serial inflammatory-marker analysis. | [Hayden FG (1998)](https://pubmed.ncbi.nlm.nih.gov/9449698/) | [Hayden FG (1998)](https://pubmed.ncbi.nlm.nih.gov/9449698/) · Abstract, serial sample cohort |
 
 **Trial attribution · P093, P094, P085**<br>
 The serial immune cohorts have distinct publication denominators. Check which treatment study and sponsor archives, if any, represent the same participants. [Hayden FG (1998)](https://pubmed.ncbi.nlm.nih.gov/9449698/) · [Fritz RS (1999)](https://pubmed.ncbi.nlm.nih.gov/10438343/) · [Vivli • 00001969](https://doi.org/10.25934/00001969) · [Vivli • 00001970](https://doi.org/10.25934/00001970)
@@ -2583,9 +2898,9 @@ Serial nasal measurements in 15 volunteers. Resolve the parent trial and overlap
 
 **Verify wild type** · [Fritz RS (1999)](https://pubmed.ncbi.nlm.nih.gov/10438343/)
 
-| Population | People | Applies to | Definition | Evidence |
-| --- | --- | --- | --- | --- |
-| Profiled | 15 | P094 | Fritz nasal immune substudy. | [Fritz RS (1999)](https://pubmed.ncbi.nlm.nih.gov/10438343/) |
+| Claim | Population | People | Applies to | Definition | Sources | Trace |
+| --- | --- | --- | --- | --- | --- | --- |
+| C074 | Profiled · Observed | 15 | P094 | Fritz nasal immune substudy. | [Fritz RS (1999)](https://pubmed.ncbi.nlm.nih.gov/10438343/) | [Fritz RS (1999)](https://pubmed.ncbi.nlm.nih.gov/10438343/) · Abstract, serial sample cohort |
 
 **Trial attribution · P093, P094, P085**<br>
 The serial immune cohorts have distinct publication denominators. Check which treatment study and sponsor archives, if any, represent the same participants. [Hayden FG (1998)](https://pubmed.ncbi.nlm.nih.gov/9449698/) · [Fritz RS (1999)](https://pubmed.ncbi.nlm.nih.gov/10438343/) · [Vivli • 00001969](https://doi.org/10.25934/00001969) · [Vivli • 00001970](https://doi.org/10.25934/00001970)
@@ -2626,9 +2941,9 @@ Giurgea analyzes 164 selected participants from four published trials. The trial
 
 **Resolve parent** · [Giurgea • pooled study table](https://pmc.ncbi.nlm.nih.gov/articles/PMC8844587/) · [Giurgea • references 19 and 23 to 25](https://api.crossref.org/works/10.1093/infdis/jiab422)
 
-| Population | People | Applies to | Definition | Evidence |
-| --- | --- | --- | --- | --- |
-| Analyzed | 164 | P096 | Published analysis subset from four earlier trials after exclusions. Do not add to the parent reports. | [Giurgea LT (2022)](https://pubmed.ncbi.nlm.nih.gov/34423369/) · [Giurgea • pooled study table](https://pmc.ncbi.nlm.nih.gov/articles/PMC8844587/) |
+| Claim | Population | People | Applies to | Definition | Sources | Trace |
+| --- | --- | --- | --- | --- | --- | --- |
+| C075 | Analyzed · Observed | 164 | P096 | Published analysis subset from four earlier trials after exclusions. Do not add to the parent reports. | [Giurgea LT (2022)](https://pubmed.ncbi.nlm.nih.gov/34423369/) · [Giurgea • pooled study table](https://pmc.ncbi.nlm.nih.gov/articles/PMC8844587/) | [Giurgea LT (2022)](https://pubmed.ncbi.nlm.nih.gov/34423369/) · Abstract Methods, four-study population |
 
 **Four-study analysis · P014, P015, P027, P029, P096**<br>
 Giurgea combines selected participants from four previous studies. The pooled analysis has its own eligibility criteria. The registry and source trial totals are not interchangeable. [Giurgea LT (2022)](https://pubmed.ncbi.nlm.nih.gov/34423369/) · [Giurgea • pooled study table](https://pmc.ncbi.nlm.nih.gov/articles/PMC8844587/) · [Giurgea • references 19 and 23 to 25](https://api.crossref.org/works/10.1093/infdis/jiab422) · [Memoli MJ (2016)](https://pubmed.ncbi.nlm.nih.gov/27094330/) · [Memoli MJ (2015)](https://pubmed.ncbi.nlm.nih.gov/25416753/) · [Pleguezuelos O (2020)](https://pubmed.ncbi.nlm.nih.gov/32194999/) · [Han A (2021)](https://pubmed.ncbi.nlm.nih.gov/33211860/)

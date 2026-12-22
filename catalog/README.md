@@ -9,17 +9,17 @@ This edition maps **95 records** to public evidence. **46 documented records** d
 
 ## What can be collated first
 
-Among 50 public resource records, 19 are classified as primary datasets. **15 have public files or listings**. Each has a [next action and an acceptance check](collation.csv). Access, reuse permissions, cohort eligibility and readiness to combine are separate decisions. No study-level values have been pooled.
+Among 53 public resource records, 19 are classified as primary datasets. **15 have public files or listings**. Each has a [next action and an acceptance check](collation.csv). Access, reuse permissions, cohort eligibility and readiness to combine are separate decisions. No study-level values have been pooled.
 
 | Order | Listing | Stage | Next action |
 | --- | --- | --- | --- |
-| 1 | [GSE73072](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE73072) | Pilot | The four public influenza subsets match HR-VILAGE in aggregate. Verify reuse terms and determine which release represents each measurement. Exclude other respiratory groups and earlier overlaps. |
-| 2 | [GSE90732](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE90732) | Queued | Explain the three extra records across 105 subject–time pairs in 108 records. Document replicate and validation roles. |
-| 2 | [GSE61754](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE61754) | Queued | Check the public study identifiers and visit definitions against the 22 entries and 88 observations in HR-VILAGE. |
+| 1 | [GSE73072](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE73072) | Pilot | Check the two unresolved GSE52428 baseline names. Preserve nominal hours and separate the four influenza groups. |
+| 2 | [GSE90732](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE90732) | Queued | Retain all three repeating label and time pairs. Explain them with assay documentation. |
+| 2 | [GSE61754](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE61754) | Queued | Confirm title-derived labels and nominal hours against a study key and vaccination records. |
 
 ## Review progress
 
-The 42 saved searches returned 4,384 query matches and 3,208 distinct database–identifier pairs. The [independent screening queue](screening.csv) also accounts for 57 additional identifiers. Multiple identifiers can represent one study.
+The 42 saved searches returned 4,384 query matches and 3,208 distinct database–identifier pairs. The [independent screening queue](screening.csv) also accounts for 81 additional identifiers. Multiple identifiers can represent one study.
 
 | Source | Distinct identifiers within source |
 | --- | --- |
@@ -31,9 +31,11 @@ The 42 saved searches returned 4,384 query matches and 3,208 distinct database�
 | PRIDE | 2 |
 | PubMed | 2,603 |
 
-Independent review has resolved 0 inclusions and 0 exclusions at the record level. 3,265 records still require a decision. Curated leads and preliminary archive or registry decisions remain separate from formal screening.
+Independent review has resolved 0 inclusions and 0 exclusions at the record level. 3,289 records still require a decision. Curated leads and preliminary archive or registry decisions remain separate from formal screening.
 
 [Screening progress](review-progress.md) · [Exact queries](../data/review/queries.csv) · [Identifier ledger](../data/review/hits.csv) · [Search log](../data/review/run.json) · [Trial triage](../data/review/trials.csv) · [Repository triage](../data/review/repository_screen.csv)
+
+[Population locators](../data/counts.csv) · [Corrections](../data/review/corrections.csv) · [Publication updates](../data/review/notices.csv) · [Release permissions](../data/review/access.csv) · [Aggregate metadata checks](../data/review/metadata_audit.json)
 
 ## Public host measurements
 
@@ -43,7 +45,7 @@ The matrix shows selected measurements. Clinical-only and other unplotted record
 
 ## HR-VILAGE and public Duke studies
 
-The pinned metadata yields **124 study-level subject entries and 1,896 observations**. These are sums of source fields. No cross-study identity matching was attempted. [HR-VILAGE-3K3M • study metadata](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/blob/c68349578b97af04d1102eac5ad9f30f85362c53/study_meta.csv) · [HR-VILAGE • versioned repository](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/tree/c68349578b97af04d1102eac5ad9f30f85362c53/) · [Sun et al. • HR-VILAGE-3K3M](https://arxiv.org/abs/2505.14725) · [HR-VILAGE-3K3M • study citations](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/blob/c68349578b97af04d1102eac5ad9f30f85362c53/study_citations.csv)
+The pinned metadata yields **124 study-level subject entries and 1,896 observations**. These are sums of source fields. No cross-study identity matching was attempted. [HR-VILAGE-3K3M • study metadata](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/blob/c68349578b97af04d1102eac5ad9f30f85362c53/study_meta.csv) · [HR-VILAGE • versioned repository](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/tree/c68349578b97af04d1102eac5ad9f30f85362c53/) · [Sun et al. • HR-VILAGE-3K3M](https://arxiv.org/abs/2505.14725) · [Sun et al. • HR-VILAGE data descriptor](https://doi.org/10.1038/s41597-026-08752-5) · [HR-VILAGE-3K3M • study citations](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/blob/c68349578b97af04d1102eac5ad9f30f85362c53/study_citations.csv)
 
 | Record | HR subset | Subjects | Observations | Distinct relative days |
 | --- | --- | --- | --- | --- |
@@ -54,7 +56,7 @@ The pinned metadata yields **124 study-level subject entries and 1,896 observati
 | [P005 · Oxford MVA-NP+M1](evidence.md#P005) | GSE61754 | 22 | 88 | 4 |
 | [P006 · ITS symptom panel](evidence.md#P006) | GSE90732 | 21 | 108 | 5 |
 
-[GSE73072](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE73072) contains 2,886 samples across several respiratory viruses. Its four influenza subsets contribute 1,700 HR observations. Keep [GSE17156](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE17156), [GSE30550](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE30550) and [GSE52428](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE52428) as overlap checks. The HR duplicate map and the Woods paper disagree about the likely H1N1 subset. Muller prints GSE5428, which is a plant series. The Woods paper points to GSE52428. [HR-VILAGE duplicate map](https://github.com/XuejunSun98/HR-VILAGE-3K3M/blob/c8d0eb9616f2ad60f30c9882928798a9cd209130/README.md) · [GEO • GSE5428 identity check](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE5428) · [GEO • GSE52428 study design](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE52428) · [Woods CW (2013)](https://pubmed.ncbi.nlm.nih.gov/23326326/) · [Muller J (2017)](https://pubmed.ncbi.nlm.nih.gov/28595644/)
+[GSE73072](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE73072) contains 2,886 samples across several respiratory viruses. Its four influenza subsets contribute 1,700 HR observations. Keep [GSE17156](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE17156), [GSE30550](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE30550) and [GSE52428](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE52428) as overlap checks. One-to-one filename matches support DEE2 (267) and DEE3 (380). Two baseline names remain unmatched. The HR duplicate map names DEE4. Review the conflicting attribution before combining any data. Muller prints GSE5428, which is a plant series. The Woods paper points to GSE52428. [HR-VILAGE duplicate map](https://github.com/XuejunSun98/HR-VILAGE-3K3M/blob/c8d0eb9616f2ad60f30c9882928798a9cd209130/README.md) · [GEO • GSE5428 identity check](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE5428) · [GEO • GSE52428 study design](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE52428) · [Woods CW (2013)](https://pubmed.ncbi.nlm.nih.gov/23326326/) · [Muller J (2017)](https://pubmed.ncbi.nlm.nih.gov/28595644/)
 
 [GSE90732](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE90732) has 108 records and 105 unique subject and time pairs. A participant-day key alone would collapse measurements. [GEO field audit](../data/review/geo_fields.csv)
 
@@ -71,7 +73,7 @@ The public series labels, the HR-VILAGE metadata and the denominators in Liu et 
 
 [Aggregate pilot results](../data/review/pilot.csv) · [Published crosswalk](../data/review/dee_protocols.csv) · [Earlier and overlapping reports](../data/overlaps.csv)
 
-Keep [P007 · PROMETHEUS](evidence.md#P007) and [P053 · PRESAGE](evidence.md#P053) linked as a possible alias. The published wearable and genetics analyses use different denominators. Sigma Plus has a public registry entry. The combined Imperial release needs an arm-level crosswalk. [Duke CIDDI BioBank](https://medicine.duke.edu/divisions/infectious-diseases/research/institutes-and-labs/center-infectious-disease-diagnostics-1) · [UK HRA • Prometheus](https://www.hra.nhs.uk/planning-and-improving-research/application-summaries/research-summaries/prometheus/) · [Grzesiak E (2021)](https://pubmed.ncbi.nlm.nih.gov/34586364/) · [Schott BH (2022)](https://pubmed.ncbi.nlm.nih.gov/36465279/) · [NCT04204993](https://clinicaltrials.gov/study/NCT04204993)
+Keep [P007 · PROMETHEUS](evidence.md#P007) and [P053 · PRESAGE](evidence.md#P053) linked as a probable alias. The published wearable and genetics analyses use different denominators. Sigma Plus has a public registry entry. The combined Imperial release needs an arm-level crosswalk. [Duke CIDDI BioBank](https://medicine.duke.edu/divisions/infectious-diseases/research/institutes-and-labs/center-infectious-disease-diagnostics-1) · [UK HRA • Prometheus](https://www.hra.nhs.uk/planning-and-improving-research/application-summaries/research-summaries/prometheus/) · [NCT03207152](https://clinicaltrials.gov/study/NCT03207152) · [Grzesiak E (2021)](https://pubmed.ncbi.nlm.nih.gov/34586364/) · [Schott BH (2022)](https://pubmed.ncbi.nlm.nih.gov/36465279/) · [NCT04204993](https://clinicaltrials.gov/study/NCT04204993)
 
 ## Other cohorts and related analyses
 
@@ -91,7 +93,7 @@ Schuetter describes **13 matched participants** with chromatin, RNA and small-RN
 
 Papargyris analyzes **27** across NCT02755948 and NCT04204993. Nasal material from 21 and blood from 19 participants went for sequencing. Rosenheim describes a 20-person analysis, while Broderick reports a broader 30-person ancillary cohort. Do not add these groups or assign the combined series to SIGMA Plus. The BioVacSafe H1N1 analysis is a separate use of the umbrella registration. [Papargyris et al. • access statement](https://pmc.ncbi.nlm.nih.gov/articles/PMC13375583/) · [Rosenheim et al. • H3N2 analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC11608262/) · [Broderick CM (2026)](https://pubmed.ncbi.nlm.nih.gov/42277039/) · [Paterson S (2021)](https://pubmed.ncbi.nlm.nih.gov/34256007/)
 
-Public nasal counts are at [E-MTAB-13038](https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-13038). Blood reads are managed at [EGAD50000000956](https://ega-archive.org/datasets/EGAD50000000956). Check [E-MTAB-13041](https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-13041) against the processed blood subset. [10.5281/zenodo.19682965](https://doi.org/10.5281/zenodo.19682965) has restricted integrated data, while [10.5281/zenodo.19698806](https://doi.org/10.5281/zenodo.19698806) provides code. Individual-level meta-analysis requests are described for 12 months to five years after publication (approximately July 2027 to July 2031), subject to consent and agreement. This is separate from repository access. [Papargyris et al. • access statement](https://pmc.ncbi.nlm.nih.gov/articles/PMC13375583/) · [Imperial MEFISTO archive](https://doi.org/10.5281/zenodo.19682965)
+Public nasal counts are at [E-MTAB-13038](https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-13038). The linked ENA project lists 119 runs. Blood reads are managed at [EGAD50000000956](https://ega-archive.org/datasets/EGAD50000000956). Check [E-MTAB-13041](https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-13041) against the processed blood subset. [10.5281/zenodo.19682965](https://doi.org/10.5281/zenodo.19682965) has restricted integrated data, while [10.5281/zenodo.19698806](https://doi.org/10.5281/zenodo.19698806) provides code. Individual-level meta-analysis requests are described for 12 months to five years after publication (approximately July 2027 to July 2031), subject to consent and agreement. This is separate from repository access. [Papargyris et al. • access statement](https://pmc.ncbi.nlm.nih.gov/articles/PMC13375583/) · [Imperial MEFISTO archive](https://doi.org/10.5281/zenodo.19682965)
 
 ### NIH · keep the protocols separate
 
@@ -145,9 +147,9 @@ Year reflects the study, registration or report date shown in each record. An em
 | [P015 · NIH antibody correlates](evidence.md#P015) | 2013 | NIH | H1N1 | Microarray, Serology | Wild-type wording |
 | [P016 · NIH mucosal immunity · Walters](evidence.md#P016) | 2019 | NIH | H1N1 | Microarray, Repertoire, Targeted proteins, Serology | Verify wild type |
 | [P017 · NIH multicenter H1N1](evidence.md#P017) | 2019 | NIH / DMID | H1N1 | Serology, Symptoms | Definition review |
-| [P018 · WCCT · Stanford](evidence.md#P018) | 2015 | Stanford / WCCT | H1N1 | Mass cytometry, Serology | Wild-type wording |
-| [P019 · VXA-CHAL-201](evidence.md#P019) | 2016 | Vaxart / Stanford | H1N1 | Mass cytometry, Serology | Wild-type wording |
-| [P020 · FP-01.1](evidence.md#P020) | 2014 | ITS / SGS | H1N1 | Targeted RNA, Serology | Wild-type wording |
+| [P018 · WCCT · Stanford](evidence.md#P018) | 2015 | Stanford / WCCT | H1N1 | Mass cytometry, Serology | Registry wording |
+| [P019 · VXA-CHAL-201](evidence.md#P019) | 2016 | Vaxart / Stanford | H1N1 | Mass cytometry, Serology | Registry wording |
+| [P020 · FP-01.1](evidence.md#P020) | 2014 | ITS / SGS | H1N1 | Targeted RNA, Serology | Registry wording |
 | [P021 · EMIT · Nottingham](evidence.md#P021) | 2013 | EMIT | H3N2 | Clinical, Serology | Verify wild type |
 | [P022 · EMIT pilot](evidence.md#P022) | 2012 | EMIT | H3N2 | Clinical, Serology | Verify wild type |
 | [P024 · Emory H3N2](evidence.md#P024) | 2022 | Emory | H3N2 | Clinical, Serology | Verify wild type |
@@ -159,17 +161,17 @@ Year reflects the study, registration or report date shown in each record. An em
 | [P032 · VX-787 · pimodivir](evidence.md#P032) | 2012 | Vertex | H3N2 | Clinical | Verify wild type |
 | [P033 · TCN-032](evidence.md#P033) | 2012 | Theraclone | H3N2 | Clinical | Verify wild type |
 | [P034 · MHAA4549A](evidence.md#P034) | 2013 | Genentech / hVIVO | H3N2 | Serology, Clinical, Cellular immunity | Verify wild type |
-| [P035 · hVIVO H3N2 · 2014](evidence.md#P035) | 2014 | hVIVO | H3N2 | Clinical, Serology | Wild-type wording |
+| [P035 · hVIVO H3N2 · 2014](evidence.md#P035) | 2014 | hVIVO | H3N2 | Clinical, Serology | Registry wording |
 | [P036 · VIS410](evidence.md#P036) | 2015 | Visterra | H1N1 | Clinical | Verify wild type |
 | [P037 · AL-794](evidence.md#P037) | 2015 | Alios | H3N2 | Clinical | Verify wild type |
-| [P038 · PrEP-001](evidence.md#P038) | 2015 | PrEP Biopharm / hVIVO | H3N2 | Clinical | Verify wild type |
+| [P038 · PrEP-001](evidence.md#P038) | 2015 | PrEP Biopharm / hVIVO | H3N2 | Clinical | Wild-type wording |
 | [P039 · INNA-051](evidence.md#P039) | 2022 | ENA Respiratory | H3N2 | Gene expression, Clinical | Verify wild type |
 | [P040 · Neumifil · HEX17](evidence.md#P040) | 2022 | Pneumagen | H3N2 | Clinical | Verify wild type |
 | [P041 · CD388](evidence.md#P041) | 2022 | Cidara | H3N2 | Clinical | Verify wild type |
 | [P042 · Molnupiravir](evidence.md#P042) | 2023 | Merck | H1N1 | Clinical | Verify wild type |
 | [P043 · M2SR vaccine · challenge](evidence.md#P043) | 2022 | FluGen | H3N2 | Serology, Clinical | Verify wild type |
 | [P044 · modRNA vaccine · influenza A](evidence.md#P044) | 2025 | Pfizer / hVIVO | H1N1 | Clinical, Serology | Verify wild type |
-| [P083 · Oseltamivir · influenza A](evidence.md#P083) | 1999 | Historical clinical trials | H1N1 | Clinical, Symptoms | Verify wild type |
+| [P083 · Oseltamivir · influenza A](evidence.md#P083) | 1999 | Historical clinical trials | H1N1 | Clinical, Symptoms, Cytokines | Verify wild type |
 | [P088 · Pittsburgh Mind-Body Center](evidence.md#P088) | 2000 | Common Cold Project | H1N1 | Cytokines, Symptoms, Clinical | Verify wild type |
 | [P089 · Pittsburgh · stress and IL-6](evidence.md#P089) | 1999 | Pittsburgh | H1N1 | Cytokines, Symptoms | Verify wild type |
 | [P091 · McMichael · T-cell immunity](evidence.md#P091) | 1983 | UK volunteer studies | H1N1 | Cellular immunity, Serology, Symptoms | Verify wild type |
@@ -191,10 +193,10 @@ Year reflects the study, registration or report date shown in each record. An em
 | [P049 · CR8020](evidence.md#P049) | 2013 | Crucell | H3N2 | Clinical | Verify cohort |
 | [P050 · CT-P27](evidence.md#P050) | 2014 | Celltrion | H3N2 | Clinical | Verify cohort |
 | [P051 · FF-3](evidence.md#P051) | 2015 | Autoimmune Technologies | Influenza A | Clinical | Verify cohort |
-| [P052 · CHAMP-H3N2](evidence.md#P052) | 2016 | SGS | H3N2 | Clinical | Wild-type wording |
-| [P053 · PRESAGE](evidence.md#P053) | 2017 | Duke | Unresolved | Gene expression | Resolve identity |
+| [P052 · CHAMP-H3N2](evidence.md#P052) | 2016 | SGS | H3N2 | Clinical | Registry wording |
+| [P053 · PRESAGE](evidence.md#P053) | 2017 | Duke / Imperial | H1N1 | Gene expression, Metabolomics | Resolve identity |
 | [P054 · SAB-176](evidence.md#P054) | 2021 | SAB Biotherapeutics | H1N1 | Clinical | Verify cohort |
-| [P055 · DMID 20-0005](evidence.md#P055) | 2021 | NIH / DMID | H3N2 | Clinical | Definition review |
+| [P055 · DMID 20-0005](evidence.md#P055) | 2021 | NIH / DMID | H3N2 | Clinical, Serology | Definition review |
 | [P056 · hVIVO H1N1 · 2022](evidence.md#P056) | 2022 | hVIVO | H1N1 | Clinical | Verify cohort |
 | [P057 · CC-42344](evidence.md#P057) | 2023 | Cocrystal | H3N2 | Clinical | Verify cohort |
 | [P058 · Duke · Pro00114712](evidence.md#P058) | 2024 | Duke | H3N2 | Clinical | Definition review |
@@ -209,7 +211,7 @@ Year reflects the study, registration or report date shown in each record. An em
 | Record | Year | Programme | Subtype | Measurements | Scope check |
 | --- | --- | --- | --- | --- | --- |
 | [P012 · Imperial H3N2 combined analysis](evidence.md#P012) | 2026 | Imperial | H3N2 | Bulk RNA-seq, Cellular immunity, Targeted proteins | Resolve parent |
-| [P045 · Wilkinson · CD4 analysis](evidence.md#P045) | 2012 | Imperial / Retroscreen | H1N1, H3N2 | Cellular immunity | Resolve parent |
+| [P045 · Wilkinson · CD4 analysis](evidence.md#P045) | 2012 | Wilkinson / Southampton | H1N1, H3N2 | Cellular immunity | Resolve parent |
 | [P076 · NIH long-term antibodies](evidence.md#P076) | 2015 | NIH | H1N1, H3N2 | Serology | Resolve parent |
 | [P077 · NIH digital biomarkers](evidence.md#P077) | 2023 | NIH | Mixed | Wearables | Resolve parent |
 | [P096 · NIH · pooled sex analysis](evidence.md#P096) | 2022 | NIH | H1N1 | Serology, Symptoms | Resolve parent |
@@ -220,10 +222,10 @@ Year reflects the study, registration or report date shown in each record. An em
 | --- | --- | --- | --- | --- | --- |
 | [P062 · Emory · second registration](evidence.md#P062) | 2025 | Emory | H3N2 | Clinical | Definition review |
 | [P063 · GERMINATE](evidence.md#P063) | 2025 | Imperial | H3N2 | Clinical | Await results |
-| [P064 · SLU-25-001 pilot](evidence.md#P064) | 2025 | Saint Louis University | H3N2 | Clinical | Await results |
-| [P065 · DMID 23-0011](evidence.md#P065) | 2025 | NIH / DMID | H1N1 | Clinical | Await results |
+| [P064 · SLU-25-001 pilot](evidence.md#P064) | 2025 | Saint Louis University | H3N2 | Clinical | Definition review |
+| [P065 · DMID 23-0011](evidence.md#P065) | 2025 | NIH / DMID | H1N1 | Clinical | Definition review |
 | [P066 · BPL-1357](evidence.md#P066) | 2026 | NIH | H1N1 | Clinical | Await results |
-| [P068 · Dalhousie · CI2403](evidence.md#P068) | 2026 | Dalhousie | H3N2 | Clinical | Await results |
+| [P068 · Dalhousie · CI2403](evidence.md#P068) | 2026 | Dalhousie | H3N2 | Clinical | Definition review |
 | [P069 · TRX-100](evidence.md#P069) | 2026 | Traws Pharma | H1N1 | Clinical | Await results |
 | [P082 · CR9114 · F21-CLD-203](evidence.md#P082) | 2026 | UK challenge programme | Influenza A | Clinical | Await results |
 
@@ -235,8 +237,8 @@ Year reflects the study, registration or report date shown in each record. An em
 | [P067 · NIH · repeat cohort](evidence.md#P067) | 2026 | NIH | H10N7 | Clinical | Other subtype |
 | [P070 · hVIVO influenza B](evidence.md#P070) | 2023 | hVIVO | Influenza B | Clinical | Type B decision |
 | [P071 · modRNA vaccine · influenza B](evidence.md#P071) | 2023 | hVIVO | Influenza B | Clinical | Type B decision |
-| [P072 · SPX-001](evidence.md#P072) | 2023 | SPX programme | Unresolved | Clinical | Stopped |
-| [P073 · ECLIPSE](evidence.md#P073) | 2026 | Liverpool | LAIV | Single-cell RNA, Cellular immunity | LAIV only |
+| [P072 · SPX-001](evidence.md#P072) | 2023 | SPX programme | H3N2 | Clinical | Stopped |
+| [P073 · ECLIPSE](evidence.md#P073) | 2026 | University of Oxford | LAIV | Single-cell RNA, Cellular immunity | LAIV only |
 | [P084 · Oseltamivir · influenza B](evidence.md#P084) | 2000 | Historical clinical trials | Influenza B | Clinical, Symptoms | Type B decision |
 | [P086 · Vivli · historical influenza B](evidence.md#P086) | 2018 | Historical clinical trials | Influenza B | Clinical | Type B decision |
 
@@ -316,7 +318,7 @@ Each resource appears once here. A single study can have several releases. Count
 | --- | --- | --- | --- | --- | --- |
 | [GSE17156](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE17156) | P001 | Overlap | Open | Microarray | 113 GEO samples |
 | [GSE30550](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE30550) | P001 | Overlap | Open | Microarray | 268 GEO samples |
-| [GSE52428](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE52428) | P001, P002, P003 | Overlap | Open | Microarray | 649 GEO samples |
+| [GSE52428](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE52428) | P001, P002 | Overlap | Open | Microarray | 649 GEO samples |
 | [HR-VILAGE-3K3M](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/tree/c68349578b97af04d1102eac5ad9f30f85362c53) | P001, P002, P003, P004, P005, P006 | Mirror | Open | Microarray | 1,896 influenza observations |
 | [PRJNA1276569](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1276569) | P013 | Mirror | Open | Bulk RNA-seq | 755 ENA experiments |
 | [PRJNA1281646](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1281646) | P013 | Index | Open | Bulk RNA-seq, Single-cell RNA, Chromatin | 838 ENA experiments |
@@ -325,6 +327,9 @@ Each resource appears once here. A single study can have several releases. Count
 | [E-MTAB-15137](https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-15137) | P012 | Ancillary | Open | Bulk RNA-seq | 229 assays |
 | [EGAD50000002407](https://ega-archive.org/datasets/EGAD50000002407) | P012 | Ancillary | Managed | Bulk RNA-seq | 746 EGA samples |
 | [PRJNA473457](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA473457) | P023 | Hold | Check terms | Microbiome | — |
+| [EGAD00001012227](https://ega-archive.org/datasets/EGAD00001012227) | P081 | Ancillary | Managed | Single-cell RNA | — |
+| [E-MTAB-12993](https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-12993) | P081 | Ancillary | Open | Bulk RNA-seq | 470 repository samples |
+| [COVID19-CellAtlas](https://covid19cellatlas.org/) | P081 | Ancillary | Check terms | Single-cell RNA | — |
 
 ## Evidence trail
 

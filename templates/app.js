@@ -23,6 +23,7 @@ const decisions = db.repository_screen.map(r => ({
   study_ids:releases[r.accession]?.study_ids || []
 }));
 const geofields = index(db.geo_fields, 'accession');
+const permissions = index(db.access, 'accession');
 const tasks = db.collation.map(r => {
   const {study_ids, repository, modalities, records, unit, url} = releases[r.accession];
   return {...r, study_ids, repository, modalities, records, unit, url};
@@ -287,26 +288,35 @@ function showStudy(pid){
   })+'<p class="help">Day values are rounded here for display. The downloadable metadata preserves source precision.</p>';
   content+='<h3>Population evidence</h3>';
   if (counts.length) content+='<p class="help">These claims overlap. Keep the population definitions and do not add rows.</p>'+notes(counts,x=>
-    `<span class="metric">${fmt(x.people)}</span> <b>${e(x.population)}</b> ${x.study_ids.length>1?links(x.study_ids):''}<p>${e(x.definition)}</p>${cites(x.source_ids)}`);
+    `<span class="metric">${fmt(x.people)}</span> <b>${e(x.population)}</b> ${x.study_ids.length>1?links(x.study_ids):''}<p>${e(x.definition)}</p>
+    <p class="help">${e(x.claim_id)} · ${e(x.basis)} · ${e(x.trace_status)}${x.locator?' · '+cite(x.locator_source)+' · '+e(x.locator):''}</p>${cites(x.source_ids)}`);
   else content+='<p class="muted">No separately verified population claim recorded.</p>';
+  const registrations=db.registrations.filter(x=>x.polis_id===pid);
+  if(registrations.length)content+='<h3>Registration links</h3>'+notes(registrations,x=>
+    `${cite(x.source_id)} · ${e(x.relationship)}${sub(x.locator)}`);
   if (trials.length) content+='<h3>Registry enrollment</h3>'+notes(trials,x=>
     `${external(x.url,x.trial_id)} · ${e(x.status.replaceAll('_',' '))}<p>${fmt(x.enrollment)} enrolled or planned · ${e(x.enrollment_type||'Type unspecified')} · Updated ${e(x.last_update||'—')}</p>`);
   content+='<h3>Releases and related records</h3>';
   content+=files.length?notes(files,x=>{
-    const g=geo[x.accession], a=geofields[x.accession];
+    const g=geo[x.accession], a=geofields[x.accession], rights=permissions[x.accession];
     return `${keyLink(x)} &nbsp; ${tag(x.access)} ${tag(x.role)}
       <p>${join(x.modalities)}${x.records===null?'':' · '+fmt(x.records)+' '+e(x.unit)}</p>
-      <p>${e(x.selection_note)}</p>`+(g?
+      <p>${e(x.selection_note)}</p>
+      <p class="help">Analysis · ${e(rights.analysis)} &nbsp; Redistribution · ${e(rights.redistribution)}<br>
+      ${external(rights.evidence_url,rights.evidence_type)} · ${e(rights.as_of)} · ${e(rights.locator)}</p>`+(g?
       `<p class="help">${e(g.bioproject)} · ${e(g.platform)} · ${e(a.samples)} sample records<br>
         Structured fields include ${e(a.characteristic_names.join(', '))}.${a.distinct_pairs!==null?
           ' '+fmt(a.distinct_pairs)+' distinct person and time pairs within the full series.':''}</p>`:'')+cites(x.source_ids);
   }):'<p class="muted">No release mapped in this review. An unpublished or controlled dataset may still exist.</p>';
-  if(reqs.length)content+='<h3>Access follow-up</h3>'+notes(reqs,x=>`<b>${e(x.channel)}</b> · ${e(x.modalities.join(', '))}<p>${e(x.evidence_note)}</p>${cites(x.source_ids)}`);
+  if(reqs.length)content+='<h3>Access follow-up</h3>'+notes(reqs,x=>`<b>${e(x.channel)}</b> · ${e(x.status)} · ${e(x.owner_role)} · ${e(x.modalities.join(', '))}<p>${e(x.evidence_note)}</p>${cites(x.source_ids)}`);
   if(related.length)content+='<h3>Shared participants and conflicting links</h3>'+notes(related,x=>
     `<b>${e(x.relationship)}</b> ${links(x.study_ids.filter(k=>k!==pid))}<p>${e(x.interpretation)}</p>${cites(x.source_ids)}`);
   const relatedReports=byStudy('related_reports',pid);
   if(relatedReports.length)content+='<h3>Related publications and reuse</h3>'+notes(relatedReports,x=>
     `<b>${e(x.focus)}</b> ${links(x.study_ids.filter(k=>k!==pid))}<p>${e(x.interpretation)}</p>${cite(x.source_id)}`);
+  const notices=db.notices.filter(n=>r.source_ids.includes('PMID'+n.pmid));
+  if(notices.length)content+='<h3>PubMed updates to review</h3>'+notes(notices,n=>
+    `${cite('PMID'+n.pmid)} · ${e(n.notice_type)} · ${/^\d+$/.test(n.related_pmid)?external('https://pubmed.ncbi.nlm.nih.gov/'+n.related_pmid+'/',n.related_pmid):e(n.related_pmid)}`);
   content+='<h3>Study sources</h3>'+cites(r.source_ids);
   const papersForStudy=r.source_ids.filter(k=>publication(k));
   if(papersForStudy.length)content+=`<details><summary>Article titles and citations (${papersForStudy.length})</summary>${notes(papersForStudy,paperLink)}</details>`;
@@ -333,7 +343,7 @@ function showMethods(){
     <h3>Counting rules</h3><p>${stats.catalog_records} records include ${stats.dispositions.Documented} documented study records. A record can span multiple cohorts or reuse participants. No unique-person total is reported.</p>
     <h3>Wild-type review of documented records</h3>
     ${pairs(stats.documented_by_scope)}
-    <p>Explicit wording is one piece of evidence. Verify the study arm independently. Definition review flags ambiguous terminology such as a report using both recombinant and wild-type descriptions.</p>
+    <p>Wild-type wording refers to a report. Registry wording describes a registration. Neither settles arm eligibility. Verify each arm independently. Definition review flags ambiguous terminology such as a report using both recombinant and wild-type descriptions.</p>
     <h3>Record categories</h3>
     ${definitions('dispositions')}
     <h3>Dataset access</h3><p>Public listings have role Dataset and access Open. Redistribution rights require a separate check. A candidate release can be public before its parent trial is established. No assay data have been pooled.</p>
@@ -341,7 +351,7 @@ function showMethods(){
     <h3>How each resource is used</h3>${definitions('roles')}
     <h3>HR-VILAGE and public study records</h3>
     <p>${stats.hr_rows} influenza subsets from ${stats.hr_series} series contribute ${stats.hr_subject_entries} subject entries and ${fmt(stats.hr_observations)} observations to HR-VILAGE. The public DEE records can be checked against Liu and colleagues, Table 1.</p>
-    <p>${cites(['HR','HRPUB','HROVER','LIU','DUKE'])}</p>
+    <p>${cites(['HR','HRPUB','HROVER','HR-DESC','LIU','DUKE'])}</p>
     <h3>Participant and visit identifiers</h3>
     <p>Retain study, episode, local person, relative time, specimen, assay and replicate identifiers. Preserve fractional days. Repeated measures can share a time point. Collapsing by day alone loses information.</p>
     <h3>What remains uncertain</h3>

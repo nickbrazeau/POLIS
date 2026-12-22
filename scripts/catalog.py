@@ -1,4 +1,5 @@
 """Load the editable metadata, check crosswalks and calculate reproducible totals."""
+
 from collections import Counter
 import csv
 import json
@@ -33,6 +34,10 @@ REVIEW = [
     'related_reports',
     'pilot',
     'additional',
+    'registrations',
+    'access',
+    'corrections',
+    'notices',
 ]
 MANY = set(
     'study_ids source_ids scope_sources modalities specimens query_ids subtype '
@@ -41,7 +46,7 @@ MANY = set(
 INTEGER = set(
     'records people year subjects observations report_year report_people hits enrollment '
     'geo_samples samples person_labels time_labels distinct_pairs extra_pair_rows missing_person '
-    'missing_time missing_study_group carrat_reference priority'.split()
+    'missing_time missing_study_group carrat_reference priority listed_records'.split()
 )
 DISPOSITIONS = {
     'Documented': 'Evidence of a human influenza A challenge cohort or study family. Eligibility and linkage still require review.',
@@ -142,6 +147,9 @@ def load_data(folder=DATA):
         'decisions': read_decisions(folder / 'review/decisions.csv'),
         'snapshot': json.loads((folder / 'review/snapshot.json').read_text(encoding='utf-8')),
         'search_run': json.loads((folder / 'review/run.json').read_text(encoding='utf-8')),
+        'metadata_audit': json.loads(
+            (folder / 'review/metadata_audit.json').read_text(encoding='utf-8')
+        ),
         'definitions': {
             'dispositions': DISPOSITIONS,
             'layers': LAYERS,
@@ -178,7 +186,8 @@ def validate(d):
     for sid, source in sources.items():
         if sid.startswith('PMID'):
             require(
-                source['url'] == f'https://pubmed.ncbi.nlm.nih.gov/{sid[4:]}/', f'{sid} wrong PubMed URL'
+                source['url'] == f'https://pubmed.ncbi.nlm.nih.gov/{sid[4:]}/',
+                f'{sid} wrong PubMed URL',
             )
         if sid.startswith('NCT'):
             require(
@@ -215,12 +224,16 @@ def validate(d):
                 require(row['source_id'] in sources, f'{where} unknown source')
             if 'study_ids' in row:
                 require(
-                    bool(row['study_ids']) or table in ('historical', 'trials'), f'{where} missing study'
+                    bool(row['study_ids']) or table in ('historical', 'trials'),
+                    f'{where} missing study',
                 )
             for pid in row.get('study_ids', [row.get('polis_id')] if 'polis_id' in row else []):
                 require(pid in studies, f'{where} unknown study {pid}')
             if 'url' in row:
                 require(public_url(row['url']), f'{where} invalid source URL')
+    from integrity import validate_evidence
+
+    validate_evidence(d)
     for pid, r in studies.items():
         require(re.fullmatch(r'P\d{3,}', pid), f'Invalid study {pid}')
         require(
@@ -243,7 +256,9 @@ def validate(d):
             ),
             f'{pid} incomplete',
         )
-        require((r['disposition'] == 'Anchor') == (r['layer'] == 'Comparator'), f'{pid} comparator leak')
+        require(
+            (r['disposition'] == 'Anchor') == (r['layer'] == 'Comparator'), f'{pid} comparator leak'
+        )
         require(r['year'] is not None or r['year_basis'].startswith('Undated'), f'{pid} missing year')
         require((r['layer'] == 'Backbone') == (pid in hr), f'{pid} inconsistent HR membership')
         require(set(r['scope_sources']) <= set(r['source_ids']), f'{pid} missing scope evidence')
@@ -274,7 +289,10 @@ def validate(d):
     require(len(unique_claims) == len(d['counts']), 'Duplicate population claim')
     require(all(len(r['study_ids']) > 1 for r in d['overlaps']), 'Orphan overlap')
     for pid, r in hr.items():
-        require(pid in releases[r['accession']]['study_ids'], f'{pid} missing HR release crosswalk')
+        require(
+            r['accession'] in releases and pid in releases[r['accession']]['study_ids'],
+            f'{pid} missing HR release crosswalk',
+        )
         require(
             r['observed_days'] == sorted(set(r['observed_days'])), f'{pid} invalid observation times'
         )
@@ -290,7 +308,8 @@ def validate(d):
             f'{pid} HR denominator mismatch',
         )
     require(
-        sum(r['observations'] for r in hr.values()) == releases['HR-VILAGE-3K3M']['records'],
+        'HR-VILAGE-3K3M' in releases
+        and sum(r['observations'] for r in hr.values()) == releases['HR-VILAGE-3K3M']['records'],
         'Backbone total mismatch',
     )
     require(
@@ -323,7 +342,8 @@ def validate(d):
         ]:
             if a[field]:
                 require(
-                    a[field] in a['characteristic_names'] and 0 < a[values] <= a['samples'] - a[missing],
+                    a[field] in a['characteristic_names']
+                    and 0 < a[values] <= a['samples'] - a[missing],
                     f'{key} field coverage inconsistent',
                 )
             else:
@@ -349,7 +369,8 @@ def validate(d):
         pairs.add(pair)
         for q in hit['query_ids']:
             require(
-                q in queries and queries[q]['database'] == hit['database'], f'Invalid query match {pair}'
+                q in queries and queries[q]['database'] == hit['database'],
+                f'Invalid query match {pair}',
             )
             matches[q] += 1
     for q, r in queries.items():
@@ -368,7 +389,8 @@ def validate(d):
             f'{tid} inconsistent screening decision',
         )
         require(
-            all(tid in studies[k]['source_ids'] for k in r['study_ids']), f'{tid} missing study citation'
+            all(tid in studies[k]['source_ids'] for k in r['study_ids']),
+            f'{tid} missing study citation',
         )
     screened = set()
     for r in d['repository_screen']:
@@ -384,7 +406,7 @@ def validate(d):
             f'Invalid repository screen for {pair}',
         )
         if r['accession']:
-            require(r['accession'] in releases, f"Unmatched release {r['accession']}")
+            require(r['accession'] in releases, f'Unmatched release {r["accession"]}')
         if r['decision'] == 'Catalogued':
             require(r['identifier'] == r['accession'], f'Check repository alias for {pair}')
     expected = {pair for pair in pairs if pair[0] not in ('PubMed', 'ClinicalTrials.gov')}
@@ -427,6 +449,9 @@ def validate(d):
     from audit_pilot import verify
 
     verify(d['pilot'], d['hr_vilage'], d['dee_protocols'], detail['GSE73072']['samples'])
+    from audit_metadata import validate_snapshot
+
+    validate_snapshot(d)
     from screening import reconcile
 
     _, d['review_status'] = reconcile(d)

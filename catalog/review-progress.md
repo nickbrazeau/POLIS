@@ -9,13 +9,16 @@ This is a work log. Reporting a final study flow requires record deduplication, 
 
 | Source or identifier type | Queries | Query matches | Distinct search IDs | Additional IDs |
 | --- | --- | --- | --- | --- |
-| ArrayExpress | 4 | 31 | 19 | 0 |
-| BioProject | 1 | 19 | 19 | 1 |
+| ArrayExpress | 4 | 31 | 19 | 1 |
+| BioProject | 1 | 19 | 19 | 2 |
+| CTIS | 0 | 0 | 0 | 2 |
+| Cell Atlas | 0 | 0 | 0 | 1 |
 | ClinicalTrials.gov | 9 | 390 | 109 | 0 |
-| DOI | 0 | 0 | 0 | 6 |
-| DataCite | 12 | 319 | 155 | 0 |
-| EGA | 0 | 0 | 0 | 2 |
-| EudraCT | 0 | 0 | 0 | 1 |
+| DOI | 0 | 0 | 0 | 8 |
+| DataCite | 12 | 319 | 155 | 1 |
+| EGA | 0 | 0 | 0 | 3 |
+| ENA | 0 | 0 | 0 | 1 |
+| EudraCT | 0 | 0 | 0 | 9 |
 | FlowRepository | 0 | 0 | 0 | 1 |
 | GEO DataSets | 3 | 394 | 301 | 0 |
 | GitHub | 0 | 0 | 0 | 1 |
@@ -23,13 +26,14 @@ This is a work log. Reporting a final study flow requires record deduplication, 
 | ISRCTN | 0 | 0 | 0 | 6 |
 | Institution | 0 | 0 | 0 | 4 |
 | PRIDE | 5 | 2 | 2 | 0 |
-| PubMed | 8 | 3,229 | 2,603 | 24 |
+| PubMed | 8 | 3,229 | 2,603 | 28 |
 | PubMed Central | 0 | 0 | 0 | 1 |
-| Sponsor | 0 | 0 | 0 | 1 |
+| Sponsor | 0 | 0 | 0 | 2 |
+| Synapse | 0 | 0 | 0 | 1 |
 | UK HRA | 0 | 0 | 0 | 6 |
 | arXiv | 0 | 0 | 0 | 1 |
 | dbGaP | 0 | 0 | 0 | 1 |
-| **Total** | 42 | 4,384 | 3,208 | 57 |
+| **Total** | 42 | 4,384 | 3,208 | 81 |
 
 | Query purpose | Queries |
 | --- | --- |
@@ -40,7 +44,7 @@ This is a work log. Reporting a final study flow requires record deduplication, 
 
 6 identifiers came only from reference checks. Count these separately when evaluating discovery performance.
 
-Collapsing 1,176 repeat query matches leaves 3,208 database–identifier pairs. Supplementary routes add 57 records for a queue of **3,265**. These records can refer to the same publication, study or release. Historical and cited references that already matched a search are counted once.
+Collapsing 1,176 repeat query matches leaves 3,208 database–identifier pairs. Supplementary routes add 81 records for a queue of **3,289**. These records can refer to the same publication, study or release. Historical and cited references that already matched a search are counted once.
 
 ## Which known records needed other routes?
 
@@ -56,11 +60,11 @@ Documented records needing other routes for their linked papers include [P038 ·
 
 ## Independent review
 
-**3,265 pending** · 0 included records · 0 excluded records, including confirmed duplicates.
+**3,289 pending** · 0 included records · 0 excluded records, including confirmed duplicates.
 
 | State | Initial screen | Full evidence |
 | --- | --- | --- |
-| No independent decision | 3,265 | 0 |
+| No independent decision | 3,289 | 0 |
 | One review | 0 | 0 |
 | Adjudication needed | 0 | 0 |
 | Evidence unavailable | — | 0 |

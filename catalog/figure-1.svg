@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1512 1456" width="1512" height="1456" role="img" aria-labelledby="f-title f-description">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1512 1490" width="1512" height="1490" role="img" aria-labelledby="f-title f-description">
 <title id="f-title">POLIS Figure 1. Host measurements and access by study record</title>
 <desc id="f-description">Assay coverage for records with a mapped modality, grouped by source. Several rows may point to the same release. The catalog supplies a text alternative with source links.</desc>
 <style>text{font-family:Inter,Arial,sans-serif;fill:#192f3c}.serif{font-family:Georgia,serif}.mono{font-family:Menlo,Consolas,monospace}.faint{fill:#566d77}.bold{font-weight:600}</style>
-<rect x="0.00" y="0" width="1512.00" height="1456" fill="#fdfdf9" rx="0"/>
+<rect x="0.00" y="0" width="1512.00" height="1490" fill="#fdfdf9" rx="0"/>
 <rect x="46.00" y="35" width="39.00" height="5" fill="#067867" rx="0"/>
 <text x="98.00" y="43" font-size="15" class="mono bold" text-anchor="start" >POLIS    /    FIGURE  01</text>
 <text x="1466.00" y="43" font-size="14" class="mono faint" text-anchor="end" >2026-12-22   •   STUDY METADATA</text>
@@ -174,7 +174,7 @@
 <rect x="1306.62" y="481" width="1.00" height="34" fill="#dce5e2" rx="0"/>
 <rect x="46.00" y="521" width="1420.00" height="33" fill="#e0eee9" rx="4"/>
 <text x="56.00" y="543" font-size="15.5" class="bold" text-anchor="start" >02    Other cohorts and related analyses</text>
-<text x="1454.00" y="543" font-size="13.5" class="mono faint" text-anchor="end" >21 records</text>
+<text x="1454.00" y="543" font-size="13.5" class="mono faint" text-anchor="end" >22 records</text>
 <text x="55.00" y="578" font-size="14" class="mono faint" text-anchor="start" >P007</text>
 <text x="122.00" y="578" font-size="15.5" class="" text-anchor="start" >PROMETHEUS</text>
 <text x="409.00" y="578" font-size="13" class="mono faint" text-anchor="end" >H1N1</text>
@@ -422,7 +422,7 @@
 <rect x="1306.62" y="998" width="1.00" height="34" fill="#dce5e2" rx="0"/>
 <text x="55.00" y="1054" font-size="14" class="mono faint" text-anchor="start" >P053</text>
 <text x="122.00" y="1054" font-size="15.5" class="" text-anchor="start" >PRESAGE</text>
-<text x="409.00" y="1054" font-size="13" class="mono faint" text-anchor="end" >—</text>
+<text x="409.00" y="1054" font-size="13" class="mono faint" text-anchor="end" >H1N1</text>
 <rect x="430.00" y="1032" width="1.00" height="34" fill="#dce5e2" rx="0"/>
 <g><title>P053 · Other RNA · Reported or planned</title>
 <g transform="translate(629.2 1048)" fill="#6a7782">
@@ -431,6 +431,11 @@
 </g>
 <rect x="828.46" y="1032" width="1.00" height="34" fill="#dce5e2" rx="0"/>
 <rect x="987.85" y="1032" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<g><title>P053 · Metabolites · Reported or planned</title>
+<g transform="translate(1107.4 1048)" fill="#6a7782">
+<circle r="3.9"/>
+</g>
+</g>
 <rect x="1147.23" y="1032" width="1.00" height="34" fill="#dce5e2" rx="0"/>
 <rect x="1306.62" y="1032" width="1.00" height="34" fill="#dce5e2" rx="0"/>
 <rect x="46.00" y="1066" width="1420.00" height="34" fill="#f2f5f2" rx="0"/>
@@ -447,83 +452,97 @@
 <circle r="3.9"/>
 </g>
 </g>
-<text x="55.00" y="1122" font-size="14" class="mono faint" text-anchor="start" >P088</text>
-<text x="122.00" y="1122" font-size="15.5" class="" text-anchor="start" >Pittsburgh · PMBC</text>
+<text x="55.00" y="1122" font-size="14" class="mono faint" text-anchor="start" >P083</text>
+<text x="122.00" y="1122" font-size="15.5" class="" text-anchor="start" >Oseltamivir · influenza A</text>
 <text x="409.00" y="1122" font-size="13" class="mono faint" text-anchor="end" >H1N1</text>
 <rect x="430.00" y="1100" width="1.00" height="34" fill="#dce5e2" rx="0"/>
 <rect x="828.46" y="1100" width="1.00" height="34" fill="#dce5e2" rx="0"/>
 <rect x="987.85" y="1100" width="1.00" height="34" fill="#dce5e2" rx="0"/>
-<g><title>P088 · Proteins · Registration</title>
-<g transform="translate(1027.7 1116)" fill="#1c718a">
-<rect x="-7" y="-7" width="14" height="14" rx="1.5"/>
+<g><title>P083 · Proteins · Reported or planned</title>
+<g transform="translate(1027.7 1116)" fill="#6a7782">
+<circle r="3.9"/>
 </g>
 </g>
 <rect x="1147.23" y="1100" width="1.00" height="34" fill="#dce5e2" rx="0"/>
 <rect x="1306.62" y="1100" width="1.00" height="34" fill="#dce5e2" rx="0"/>
 <rect x="46.00" y="1134" width="1420.00" height="34" fill="#f2f5f2" rx="0"/>
-<text x="55.00" y="1156" font-size="14" class="mono faint" text-anchor="start" >P089</text>
-<text x="122.00" y="1156" font-size="15.5" class="" text-anchor="start" >Pittsburgh · stress and IL-6</text>
+<text x="55.00" y="1156" font-size="14" class="mono faint" text-anchor="start" >P088</text>
+<text x="122.00" y="1156" font-size="15.5" class="" text-anchor="start" >Pittsburgh · PMBC</text>
 <text x="409.00" y="1156" font-size="13" class="mono faint" text-anchor="end" >H1N1</text>
 <rect x="430.00" y="1134" width="1.00" height="34" fill="#dce5e2" rx="0"/>
 <rect x="828.46" y="1134" width="1.00" height="34" fill="#dce5e2" rx="0"/>
 <rect x="987.85" y="1134" width="1.00" height="34" fill="#dce5e2" rx="0"/>
-<g><title>P089 · Proteins · Reported or planned</title>
-<g transform="translate(1027.7 1150)" fill="#6a7782">
-<circle r="3.9"/>
+<g><title>P088 · Proteins · Registration</title>
+<g transform="translate(1027.7 1150)" fill="#1c718a">
+<rect x="-7" y="-7" width="14" height="14" rx="1.5"/>
 </g>
 </g>
 <rect x="1147.23" y="1134" width="1.00" height="34" fill="#dce5e2" rx="0"/>
 <rect x="1306.62" y="1134" width="1.00" height="34" fill="#dce5e2" rx="0"/>
-<text x="55.00" y="1190" font-size="14" class="mono faint" text-anchor="start" >P090</text>
-<text x="122.00" y="1190" font-size="15.5" class="" text-anchor="start" >Pittsburgh · immune reports</text>
+<text x="55.00" y="1190" font-size="14" class="mono faint" text-anchor="start" >P089</text>
+<text x="122.00" y="1190" font-size="15.5" class="" text-anchor="start" >Pittsburgh · stress and IL-6</text>
 <text x="409.00" y="1190" font-size="13" class="mono faint" text-anchor="end" >H1N1</text>
 <rect x="430.00" y="1168" width="1.00" height="34" fill="#dce5e2" rx="0"/>
 <rect x="828.46" y="1168" width="1.00" height="34" fill="#dce5e2" rx="0"/>
 <rect x="987.85" y="1168" width="1.00" height="34" fill="#dce5e2" rx="0"/>
-<g><title>P090 · Proteins · Reported or planned</title>
+<g><title>P089 · Proteins · Reported or planned</title>
 <g transform="translate(1027.7 1184)" fill="#6a7782">
-<circle r="3.9"/>
-</g>
-</g>
-<g><title>P090 · Metabolites · Reported or planned</title>
-<g transform="translate(1107.4 1184)" fill="#6a7782">
 <circle r="3.9"/>
 </g>
 </g>
 <rect x="1147.23" y="1168" width="1.00" height="34" fill="#dce5e2" rx="0"/>
 <rect x="1306.62" y="1168" width="1.00" height="34" fill="#dce5e2" rx="0"/>
 <rect x="46.00" y="1202" width="1420.00" height="34" fill="#f2f5f2" rx="0"/>
-<text x="55.00" y="1224" font-size="14" class="mono faint" text-anchor="start" >P093</text>
-<text x="122.00" y="1224" font-size="15.5" class="" text-anchor="start" >Hayden · cytokines</text>
+<text x="55.00" y="1224" font-size="14" class="mono faint" text-anchor="start" >P090</text>
+<text x="122.00" y="1224" font-size="15.5" class="" text-anchor="start" >Pittsburgh · immune reports</text>
 <text x="409.00" y="1224" font-size="13" class="mono faint" text-anchor="end" >H1N1</text>
 <rect x="430.00" y="1202" width="1.00" height="34" fill="#dce5e2" rx="0"/>
 <rect x="828.46" y="1202" width="1.00" height="34" fill="#dce5e2" rx="0"/>
 <rect x="987.85" y="1202" width="1.00" height="34" fill="#dce5e2" rx="0"/>
-<g><title>P093 · Proteins · Reported or planned</title>
+<g><title>P090 · Proteins · Reported or planned</title>
 <g transform="translate(1027.7 1218)" fill="#6a7782">
+<circle r="3.9"/>
+</g>
+</g>
+<g><title>P090 · Metabolites · Reported or planned</title>
+<g transform="translate(1107.4 1218)" fill="#6a7782">
 <circle r="3.9"/>
 </g>
 </g>
 <rect x="1147.23" y="1202" width="1.00" height="34" fill="#dce5e2" rx="0"/>
 <rect x="1306.62" y="1202" width="1.00" height="34" fill="#dce5e2" rx="0"/>
-<text x="55.00" y="1258" font-size="14" class="mono faint" text-anchor="start" >P094</text>
-<text x="122.00" y="1258" font-size="15.5" class="" text-anchor="start" >Fritz · nasal cytokines</text>
+<text x="55.00" y="1258" font-size="14" class="mono faint" text-anchor="start" >P093</text>
+<text x="122.00" y="1258" font-size="15.5" class="" text-anchor="start" >Hayden · cytokines</text>
 <text x="409.00" y="1258" font-size="13" class="mono faint" text-anchor="end" >H1N1</text>
 <rect x="430.00" y="1236" width="1.00" height="34" fill="#dce5e2" rx="0"/>
 <rect x="828.46" y="1236" width="1.00" height="34" fill="#dce5e2" rx="0"/>
 <rect x="987.85" y="1236" width="1.00" height="34" fill="#dce5e2" rx="0"/>
-<g><title>P094 · Proteins · Reported or planned</title>
+<g><title>P093 · Proteins · Reported or planned</title>
 <g transform="translate(1027.7 1252)" fill="#6a7782">
 <circle r="3.9"/>
 </g>
 </g>
 <rect x="1147.23" y="1236" width="1.00" height="34" fill="#dce5e2" rx="0"/>
 <rect x="1306.62" y="1236" width="1.00" height="34" fill="#dce5e2" rx="0"/>
-<rect x="46.00" y="1285" width="1420.00" height="1" fill="#b0c6bf" rx="0"/>
-<text x="46.00" y="1320" font-size="19" class="bold" text-anchor="start" >Reading the matrix</text>
-<text x="46.00" y="1348" font-size="16" class="faint" text-anchor="start" >The same dataset can appear on multiple rows. The two bulk RNA symbols for P012 refer to open nasal counts and managed blood data.</text>
-<text x="46.00" y="1373" font-size="16" class="faint" text-anchor="start" >Small RNA and protein studies need cohort confirmation. “Other RNA” includes targeted and planned expression assays. Blank cells indicate no mapped evidence.</text>
-<text x="46.00" y="1398" font-size="16" class="faint" text-anchor="start" >Selected records have at least one listed modality. The matrix omits clinical-only studies, comparators, pipeline and watch records. Access does not establish eligibility.</text>
-<text x="46.00" y="1431" font-size="13" class="mono faint" text-anchor="start" >SOURCE    POLIS   /   studies.csv   +   releases.csv   +   requests.csv</text>
-<text x="1466.00" y="1431" font-size="14" class="faint" text-anchor="end" >Pooled Omics of Longitudinal Immune Studies</text>
+<rect x="46.00" y="1270" width="1420.00" height="34" fill="#f2f5f2" rx="0"/>
+<text x="55.00" y="1292" font-size="14" class="mono faint" text-anchor="start" >P094</text>
+<text x="122.00" y="1292" font-size="15.5" class="" text-anchor="start" >Fritz · nasal cytokines</text>
+<text x="409.00" y="1292" font-size="13" class="mono faint" text-anchor="end" >H1N1</text>
+<rect x="430.00" y="1270" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="828.46" y="1270" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="987.85" y="1270" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<g><title>P094 · Proteins · Reported or planned</title>
+<g transform="translate(1027.7 1286)" fill="#6a7782">
+<circle r="3.9"/>
+</g>
+</g>
+<rect x="1147.23" y="1270" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="1306.62" y="1270" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="46.00" y="1319" width="1420.00" height="1" fill="#b0c6bf" rx="0"/>
+<text x="46.00" y="1354" font-size="19" class="bold" text-anchor="start" >Reading the matrix</text>
+<text x="46.00" y="1382" font-size="16" class="faint" text-anchor="start" >The same dataset can appear on multiple rows. The two bulk RNA symbols for P012 refer to open nasal counts and managed blood data.</text>
+<text x="46.00" y="1407" font-size="16" class="faint" text-anchor="start" >Small RNA and protein studies need cohort confirmation. “Other RNA” includes targeted and planned expression assays. Blank cells indicate no mapped evidence.</text>
+<text x="46.00" y="1432" font-size="16" class="faint" text-anchor="start" >Selected records have at least one listed modality. The matrix omits clinical-only studies, comparators, pipeline and watch records. Access does not establish eligibility.</text>
+<text x="46.00" y="1465" font-size="13" class="mono faint" text-anchor="start" >SOURCE    POLIS   /   studies.csv   +   releases.csv   +   requests.csv</text>
+<text x="1466.00" y="1465" font-size="14" class="faint" text-anchor="end" >Pooled Omics of Longitudinal Immune Studies</text>
 </svg>

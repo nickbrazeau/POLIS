@@ -1,0 +1,80 @@
+polis_id,source_id,database,identifier,relationship,locator
+P005,NCT00993083,ClinicalTrials.gov,NCT00993083,Linked,"Identification module, NCT ID"
+P006,NCT02014870,ClinicalTrials.gov,NCT02014870,Linked,"Identification module, NCT ID"
+P008,NCT04204993,ClinicalTrials.gov,NCT04204993,Linked,"Identification module, NCT ID"
+P011,NCT02755948,ClinicalTrials.gov,NCT02755948,Linked,"Identification module, NCT ID"
+P012,NCT02755948,ClinicalTrials.gov,NCT02755948,Linked,"Identification module, NCT ID"
+P012,NCT04204993,ClinicalTrials.gov,NCT04204993,Linked,"Identification module, NCT ID"
+P013,NCT03883113,ClinicalTrials.gov,NCT03883113,Linked,"Identification module, NCT ID"
+P013,EU-2018-004015-49,EudraCT,2018-004015-49,Linked,Sponsor protocol code and trial number
+P014,NCT01646138,ClinicalTrials.gov,NCT01646138,Linked,"Identification module, NCT ID"
+P015,NCT01971255,ClinicalTrials.gov,NCT01971255,Linked,"Identification module, NCT ID"
+P016,NCT03845231,ClinicalTrials.gov,NCT03845231,Linked,"Identification module, NCT ID"
+P016,NCT01971255,ClinicalTrials.gov,NCT01971255,Conflict,Walters and Bean registry citation versus earlier study start date and protocol 19-I-0058
+P017,NCT04044352,ClinicalTrials.gov,NCT04044352,Linked,"Identification module, NCT ID"
+P018,NCT04106817,ClinicalTrials.gov,NCT04106817,Linked,"Identification module, NCT ID"
+P019,NCT02918006,ClinicalTrials.gov,NCT02918006,Linked,"Identification module, NCT ID"
+P020,NCT02071329,ClinicalTrials.gov,NCT02071329,Linked,"Identification module, NCT ID"
+P021,NCT01710111,ClinicalTrials.gov,NCT01710111,Linked,"Identification module, NCT ID"
+P022,NCT01150149,ClinicalTrials.gov,NCT01150149,Separate,Registry status and actual enrollment of zero
+P024,NCT05332899,ClinicalTrials.gov,NCT05332899,Linked,"Identification module, NCT ID"
+P026,NCT01226758,ClinicalTrials.gov,NCT01226758,Linked,"Identification module, NCT ID"
+P027,NCT03180801,ClinicalTrials.gov,NCT03180801,Linked,"Identification module, NCT ID"
+P027,EU-2016-002134-74,EudraCT,2016-002134-74,Linked,Sponsor protocol code and trial number
+P028,NCT02594189,ClinicalTrials.gov,NCT02594189,Linked,"Identification module, NCT ID"
+P029,NCT02371668,ClinicalTrials.gov,NCT02371668,Linked,"Identification module, NCT ID"
+P030,NCT02522754,ClinicalTrials.gov,NCT02522754,Linked,"Identification module, NCT ID"
+P031,NCT00349037,ClinicalTrials.gov,NCT00349037,Linked,"Identification module, NCT ID"
+P032,NCT01561807,ClinicalTrials.gov,NCT01561807,Linked,"Identification module, NCT ID"
+P032,EU-2011-005929-49,EudraCT,2011-005929-49,Linked,Sponsor protocol code and trial number
+P033,NCT01719874,ClinicalTrials.gov,NCT01719874,Linked,"Identification module, NCT ID"
+P033,EU-2012-000854-73,EudraCT,2012-000854-73,Linked,Sponsor protocol code and trial number
+P034,NCT01980966,ClinicalTrials.gov,NCT01980966,Linked,"Identification module, NCT ID"
+P034,EU-2013-001983-52,EudraCT,2013-001983-52,Linked,Sponsor protocol code and trial number
+P035,NCT02525055,ClinicalTrials.gov,NCT02525055,Linked,"Identification module, NCT ID"
+P036,NCT02468115,ClinicalTrials.gov,NCT02468115,Linked,"Identification module, NCT ID"
+P037,NCT02588521,ClinicalTrials.gov,NCT02588521,Linked,"Identification module, NCT ID"
+P038,NCT03220048,ClinicalTrials.gov,NCT03220048,Linked,"Identification module, NCT ID"
+P039,NCT05255822,ClinicalTrials.gov,NCT05255822,Linked,"Identification module, NCT ID"
+P040,NCT05507567,ClinicalTrials.gov,NCT05507567,Linked,"Identification module, NCT ID"
+P041,NCT05523089,ClinicalTrials.gov,NCT05523089,Linked,"Identification module, NCT ID"
+P041,ISRCTN14841526,ISRCTN,ISRCTN14841526,Linked,Registry identifier and scientific title
+P042,NCT05818124,ClinicalTrials.gov,NCT05818124,Linked,"Identification module, NCT ID"
+P043,M2SR,EudraCT,2017-004971-30,Linked,"EU results, trial identification"
+P043,NCT03999554,ClinicalTrials.gov,NCT03999554,Separate,Registry design compared with EudraCT 2017-004971-30 results
+P044,ISRCTN13789612,ISRCTN,ISRCTN13789612,Linked,Registry identifier and scientific title
+P047,NCT02746211,ClinicalTrials.gov,NCT02746211,Linked,"Identification module, NCT ID"
+P048,NCT00947687,ClinicalTrials.gov,NCT00947687,Linked,"Identification module, NCT ID"
+P049,NCT01938352,ClinicalTrials.gov,NCT01938352,Linked,"Identification module, NCT ID"
+P050,NCT02071914,ClinicalTrials.gov,NCT02071914,Linked,"Identification module, NCT ID"
+P050,EU-2013-004544-32,EudraCT,2013-004544-32,Linked,Sponsor protocol code and trial number
+P051,NCT02423577,ClinicalTrials.gov,NCT02423577,Linked,"Identification module, NCT ID"
+P052,NCT04372719,ClinicalTrials.gov,NCT04372719,Linked,"Identification module, NCT ID"
+P053,NCT03207152,ClinicalTrials.gov,NCT03207152,Linked,"Identification module, NCT ID"
+P054,NCT04850898,ClinicalTrials.gov,NCT04850898,Linked,"Identification module, NCT ID"
+P055,NCT04978454,ClinicalTrials.gov,NCT04978454,Linked,"Identification module, NCT ID"
+P056,NCT05572450,ClinicalTrials.gov,NCT05572450,Linked,"Identification module, NCT ID"
+P057,NCT06160531,ClinicalTrials.gov,NCT06160531,Linked,"Identification module, NCT ID"
+P058,NCT06476275,ClinicalTrials.gov,NCT06476275,Linked,"Identification module, NCT ID"
+P059,NCT06613737,ClinicalTrials.gov,NCT06613737,Linked,"Identification module, NCT ID"
+P060,NCT06972810,ClinicalTrials.gov,NCT06972810,Linked,"Identification module, NCT ID"
+P061,NCT05436444,ClinicalTrials.gov,NCT05436444,Linked,"Identification module, NCT ID"
+P062,NCT06753474,ClinicalTrials.gov,NCT06753474,Linked,"Identification module, NCT ID"
+P063,NCT06620185,ClinicalTrials.gov,NCT06620185,Linked,"Identification module, NCT ID"
+P064,NCT07063849,ClinicalTrials.gov,NCT07063849,Linked,"Identification module, NCT ID"
+P065,NCT07110532,ClinicalTrials.gov,NCT07110532,Linked,"Identification module, NCT ID"
+P066,NCT07215858,ClinicalTrials.gov,NCT07215858,Linked,"Identification module, NCT ID"
+P067,NCT07215871,ClinicalTrials.gov,NCT07215871,Linked,"Identification module, NCT ID"
+P067,NCT05436444,ClinicalTrials.gov,NCT05436444,Related,"Prior registration for repeat cohort, eligibility criteria"
+P068,NCT07305207,ClinicalTrials.gov,NCT07305207,Linked,"Identification module, NCT ID"
+P069,NCT07503405,ClinicalTrials.gov,NCT07503405,Linked,"Identification module, NCT ID"
+P070,NCT06254820,ClinicalTrials.gov,NCT06254820,Linked,"Identification module, NCT ID"
+P071,ISRCTN13559330,ISRCTN,ISRCTN13559330,Linked,Registry identifier and scientific title
+P072,ISRCTN52435761,ISRCTN,ISRCTN52435761,Linked,Registry identifier and scientific title
+P073,ISRCTN13284643,ISRCTN,ISRCTN13284643,Linked,Registry identifier and scientific title
+P074,NCT05666245,ClinicalTrials.gov,NCT05666245,Linked,"Identification module, NCT ID"
+P075,NCT07342556,ClinicalTrials.gov,NCT07342556,Linked,"Identification module, NCT ID"
+P076,NCT02511002,ClinicalTrials.gov,NCT02511002,Linked,"Identification module, NCT ID"
+P077,NCT04772170,ClinicalTrials.gov,NCT04772170,Linked,"Identification module, NCT ID"
+P082,ISRCTN85449588,ISRCTN,ISRCTN85449588,Linked,Registry identifier and scientific title
+P082,CTIS-2023-505020-57-00,CTIS,2023-505020-57-00,Separate,"ISRCTN PDF page 3, HRA title and CTIS short title"

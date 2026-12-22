@@ -90,6 +90,7 @@ def verify(page, width, deep=False):
     assert page.locator('#detail').is_visible()
     content = page.locator('#detailBody').text_content()
     assert all(v in content for v in ('145', '118', '114', '755', 'Dryad', 'PRJNA1273890'))
+    assert all(v in content for v in ('2018-004015-49', 'Located', '39855249', 'Undetermined'))
     layout()
     page.keyboard.press('Escape')
     assert not page.locator('#detail').is_visible()

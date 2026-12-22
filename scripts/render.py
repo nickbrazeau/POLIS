@@ -1,4 +1,5 @@
 """Generate the human-facing catalog, evidence appendix and public collation plan."""
+
 from html import escape
 import csv
 import io
@@ -69,13 +70,15 @@ def study_index(d):
         pid = s['polis_id']
         releases = related(d, 'releases', pid)
         populations = related(d, 'counts', pid)
-        defs = [f"{r['population']} {r['people']} ({r['definition']})" for r in populations]
+        defs = [f'{r["population"]} {r["people"]} ({r["definition"]})' for r in populations]
         row = [s[col] for col in cols] + [
             protocols.get(pid, {}).get('duke_irb'),
             hr.get(pid, {}).get('hr_id'),
-            [r['trial_id'] for r in related(d, 'trials', pid)]
-            + [k for k in s['source_ids'] if k.startswith('ISRCTN')]
-            + (['2017-004971-30'] if 'M2SR' in s['source_ids'] else []),
+            [
+                r['identifier']
+                for r in d['registrations']
+                if r['polis_id'] == pid and r['relationship'] == 'Linked'
+            ],
             [r['accession'] for r in releases if r['role'] == 'Dataset' and r['access'] == 'Open'],
             [r['accession'] for r in releases],
             defs,
@@ -92,9 +95,9 @@ def matrix_text(d):
         for (label, _), markers in zip(COLUMNS, cells):
             if markers:
                 items.append(
-                    f"<li>{escape(label)} · {escape(join([MARKS[m][1] for m in markers]))}</li>"
+                    f'<li>{escape(label)} · {escape(join([MARKS[m][1] for m in markers]))}</li>'
                 )
-        rows.append(f"<h3>{r['polis_id']} · {escape(r['name'])}</h3><ul>{''.join(items)}</ul>")
+        rows.append(f'<h3>{r["polis_id"]} · {escape(r["name"])}</h3><ul>{"".join(items)}</ul>')
     return ''.join(rows)
 
 
@@ -102,36 +105,63 @@ def review_steps(d):
     """Keep the public status and units consistent on the two entry points."""
     flow = d['review_status']
     headline = (
-        f"Last search {d['search_run']['finished_utc'][:10]} UTC · "
-        f"{fmt(d['metrics']['catalog_records'])} preliminary catalog records · "
-        f"{fmt(flow['included'])} formal record inclusions · {fmt(flow['pending'])} pending"
+        f'Last search {d["search_run"]["finished_utc"][:10]} UTC · '
+        f'{fmt(d["metrics"]["catalog_records"])} preliminary catalog records · '
+        f'{fmt(flow["included"])} formal record inclusions · {fmt(flow["pending"])} pending'
     )
     return headline, [
-        ('Protocol registration', 'Prospective registration pending. Initial curation preceded the protocol.'),
-        ('Search validation', 'Known items checked. Independent validation and specialist review pending.'),
-        ('Independent screening', f"{fmt(len(d['decisions']))} decisions recorded for {fmt(flow['records'])} queued records."),
-        ('Full-text extraction', 'Selected claims located. Independent checking pending.'),
+        (
+            'Protocol registration',
+            'Prospective registration pending. Initial curation preceded the protocol.',
+        ),
+        (
+            'Search validation',
+            'Known items checked. Independent validation and specialist review pending.',
+        ),
+        (
+            'Independent screening',
+            f'{fmt(len(d["decisions"]))} decisions recorded for {fmt(flow["records"])} queued records.',
+        ),
+        (
+            'Full-text extraction',
+            f'{sum(c["trace_status"] == "Located" for c in d["counts"])} of {len(d["counts"])} population claims located. Independent checking pending.',
+        ),
         ('Study and release appraisal', 'Linkage, bias and permission assessments pending.'),
-        ('AI use and accountability', 'ChatGPT/Codex and Claude assisted. Human roles and sign-off pending.'),
+        (
+            'AI use and accountability',
+            'ChatGPT/Codex and Claude assisted. Human roles and sign-off pending.',
+        ),
     ]
 
 
 def front_page(d, original):
     first, last = '<!-- review status -->', '<!-- end review status -->'
-    if original.count(first) != 1 or original.count(last) != 1 or original.index(first) >= original.index(last):
+    if (
+        original.count(first) != 1
+        or original.count(last) != 1
+        or original.index(first) >= original.index(last)
+    ):
         raise ValueError('Expected one ordered pair of review status markers')
     headline, rows = review_steps(d)
     return (
-        original.split(first)[0] + first + '\n**' + headline + '**\n\n'
+        original.split(first)[0]
+        + first
+        + '\n**'
+        + headline
+        + '**\n\n'
         + table(['Review step', 'Current evidence'], rows)
-        + '\n' + last + original.split(last)[1]
+        + '\n'
+        + last
+        + original.split(last)[1]
     )
 
 
 def review_panel(d):
     headline, rows = review_steps(d)
     return (
-        '<details id="review-status"><summary>' + escape(headline) + '</summary><dl>'
+        '<details id="review-status"><summary>'
+        + escape(headline)
+        + '</summary><dl>'
         + ''.join(f'<div><dt>{escape(key)}</dt><dd>{escape(value)}</dd></div>' for key, value in rows)
         + '</dl></details>'
     )
@@ -177,47 +207,54 @@ def detailed_records(d):
     cite = references(d)
     protocols = indexed(d['dee_protocols'], 'polis_id')
     subjects = indexed(d['hr_vilage'], 'polis_id')
+    access = indexed(d['access'], 'accession')
     out = [
         GENERATED + '# POLIS · record-level evidence',
         '[Overview](README.md) · [Interactive catalog](index.html) · '
         '[Population claims](../data/counts.csv) · [Source directory](../data/sources.csv)',
         'Each record is a curated unit of evidence. Shared populations, registries and resources appear under each applicable entry. '
-        'Counts refer to the population specified in their row. A missing denominator is unknown.',
+        'Counts refer to the population specified in their row. A missing denominator is unknown. '
+        'Located means a supporting passage or data field was found. All claims await an independent check. '
+        'See the [correction ledger](../data/review/corrections.csv) and [use decisions](../data/review/access.csv).',
     ]
     for s in d['studies']:
         k = s['polis_id']
         out += [
             f'<a id="{k}"></a>\n\n## {k} · {s["name"]}',
-            f"**{s['disposition']}** · {s['layer']} · {s['programme']} · {join(s['subtype'])} · {s['year'] or '—'} ({s['year_basis']})",
-            f"**Design** {s['design']}<br>\n**Specimens** {join(s['specimens'])}<br>\n"
-            f"**Measurements** {join(s['modalities'])}",
+            f'**{s["disposition"]}** · {s["layer"]} · {s["programme"]} · {join(s["subtype"])} · {s["year"] or "—"} ({s["year_basis"]})',
+            f'**Design** {s["design"]}<br>\n**Specimens** {join(s["specimens"])}<br>\n'
+            f'**Measurements** {join(s["modalities"])}',
             s['evidence_note'],
-            f"**{s['scope_check']}** · {cite(s['scope_sources'])}",
+            f'**{s["scope_check"]}** · {cite(s["scope_sources"])}',
         ]
         if k in protocols:
             pr = protocols[k]
             out.append(
-                f"Published Duke protocol **{pr['duke_irb']}** · {pr['report_people']} people. "
+                f'Published Duke protocol **{pr["duke_irb"]}** · {pr["report_people"]} people. '
                 + cite(pr['source_ids'])
             )
         if k in subjects:
             h = subjects[k]
             out.append(
-                f"HR-VILAGE `{h['hr_id']}` has {fmt(h['subjects'])} subject entries and {fmt(h['observations'])} observations. "
+                f'HR-VILAGE `{h["hr_id"]}` has {fmt(h["subjects"])} subject entries and {fmt(h["observations"])} observations. '
                 + cite('HR')
             )
         counts = related(d, 'counts', k)
         if counts:
             out.append(
                 table(
-                    ['Population', 'People', 'Applies to', 'Definition', 'Evidence'],
+                    ['Claim', 'Population', 'People', 'Applies to', 'Definition', 'Sources', 'Trace'],
                     [
                         [
-                            r['population'],
+                            r['claim_id'],
+                            r['population'] + ' · ' + r['basis'],
                             fmt(r['people']),
                             join(r['study_ids']),
                             r['definition'],
                             cite(r['source_ids']),
+                            (cite([r['locator_source']]) + ' · ' + r['locator'])
+                            if r['trace_status'] == 'Located'
+                            else r['trace_status'],
                         ]
                         for r in counts
                     ],
@@ -225,6 +262,34 @@ def detailed_records(d):
             )
         else:
             out.append('No separate population claim recorded.')
+        registrations = [r for r in d['registrations'] if r['polis_id'] == k]
+        if registrations:
+            out.append(
+                table(
+                    ['Registration', 'Link', 'Evidence field'],
+                    [[cite([r['source_id']]), r['relationship'], r['locator']] for r in registrations],
+                )
+            )
+        notices = [n for n in d['notices'] if 'PMID' + n['pmid'] in s['source_ids']]
+        if notices:
+            out.append(
+                '**PubMed updates to review** · '
+                + ' · '.join(
+                    cite(['PMID' + n['pmid']])
+                    + ' '
+                    + n['notice_type']
+                    + ' '
+                    + (
+                        link(
+                            n['related_pmid'],
+                            'https://pubmed.ncbi.nlm.nih.gov/' + n['related_pmid'] + '/',
+                        )
+                        if n['related_pmid'].isdecimal()
+                        else n['related_pmid']
+                    )
+                    for n in notices
+                )
+            )
         trials = related(d, 'trials', k)
         if trials:
             out.append(
@@ -248,27 +313,36 @@ def detailed_records(d):
         if release:
             out.append(
                 table(
-                    ['Record', 'Role and access', 'Recorded measurement', 'Selection rule'],
+                    [
+                        'Record',
+                        'Role and access',
+                        'Recorded measurement',
+                        'Selection rule',
+                        'Analysis / redistribution',
+                    ],
                     [
                         [
                             link(r['accession'], r['url']),
                             r['role'] + ' · ' + r['access'],
                             join(r['modalities']),
                             r['selection_note'],
+                            access[r['accession']]['analysis']
+                            + ' / '
+                            + access[r['accession']]['redistribution'],
                         ]
                         for r in release
                     ],
                 )
             )
         for r in related(d, 'requests', k):
-            out.append(f"**{r['channel']}**<br>\n{r['evidence_note']} " + cite(r['source_ids']))
+            out.append(f'**{r["channel"]}**<br>\n{r["evidence_note"]} ' + cite(r['source_ids']))
         for r in related(d, 'overlaps', k):
             out.append(
-                f"**{r['relationship']} · {join(r['study_ids'])}**<br>\n{r['interpretation']} "
+                f'**{r["relationship"]} · {join(r["study_ids"])}**<br>\n{r["interpretation"]} '
                 + cite(r['source_ids'])
             )
         for r in related(d, 'related_reports', k):
-            out.append(f"**{r['focus']}**<br>\n{r['interpretation']} " + cite(r['source_id']))
+            out.append(f'**{r["focus"]}**<br>\n{r["interpretation"]} ' + cite(r['source_id']))
         out.append('**Sources**<br>\n' + cite(s['source_ids']))
     return '\n\n'.join(out) + '\n'
 
@@ -302,17 +376,17 @@ def main_catalog(d):
     num = lambda key: fmt(releases[key]['records'])
     clauses = [
         GENERATED + '# POLIS · Influenza challenge study catalog',
-        f"**{d['snapshot']['version']}** · Public evidence through {d['snapshot']['reviewed_utc']} UTC · "
+        f'**{d["snapshot"]["version"]}** · Public evidence through {d["snapshot"]["reviewed_utc"]} UTC · '
         '[Review protocol](../docs/protocol.md) · [Collation plan](../docs/open-data-plan.md) · [Reproduce this edition](../docs/update.md)',
-        f"This edition maps **{metrics['catalog_records']} records** to public evidence. "
-        f"**{documented} documented records** describe human influenza A challenge cohorts or study families. "
-        "Records can overlap. Final eligibility and a unique participant count remain open.",
+        f'This edition maps **{metrics["catalog_records"]} records** to public evidence. '
+        f'**{documented} documented records** describe human influenza A challenge cohorts or study families. '
+        'Records can overlap. Final eligibility and a unique participant count remain open.',
         '[Full evidence by ID](evidence.md) · [Study CSV](study-index.csv) · [Resource CSV](../data/releases.csv) · '
         '[Interactive catalog for download](index.html) · [JSON](polis.json)',
         '## What can be collated first',
-        f"Among {metrics['release_records']} public resource records, {metrics['by_role']['Dataset']} are classified as primary datasets. "
-        f"**{len(metrics['open_datasets'])} have public files or listings**. Each has a [next action and an acceptance check](collation.csv). "
-        "Access, reuse permissions, cohort eligibility and readiness to combine are separate decisions. No study-level values have been pooled.",
+        f'Among {metrics["release_records"]} public resource records, {metrics["by_role"]["Dataset"]} are classified as primary datasets. '
+        f'**{len(metrics["open_datasets"])} have public files or listings**. Each has a [next action and an acceptance check](collation.csv). '
+        'Access, reuse permissions, cohort eligibility and readiness to combine are separate decisions. No study-level values have been pooled.',
         table(
             ['Order', 'Listing', 'Stage', 'Next action'],
             [
@@ -322,24 +396,27 @@ def main_catalog(d):
             ],
         ),
         '## Review progress',
-        f"The {metrics['queries']} saved searches returned {fmt(metrics['raw_search_hits'])} query matches and "
-        f"{fmt(metrics['distinct_hits'])} distinct database–identifier pairs. The [independent screening queue](screening.csv) "
-        f"also accounts for {fmt(flow['supplemental'])} additional identifiers. Multiple identifiers can represent one study.",
+        f'The {metrics["queries"]} saved searches returned {fmt(metrics["raw_search_hits"])} query matches and '
+        f'{fmt(metrics["distinct_hits"])} distinct database–identifier pairs. The [independent screening queue](screening.csv) '
+        f'also accounts for {fmt(flow["supplemental"])} additional identifiers. Multiple identifiers can represent one study.',
         table(
             ['Source', 'Distinct identifiers within source'],
             [[k, fmt(v)] for k, v in metrics['database_hits'].items()],
         ),
-        f"Independent review has resolved {fmt(flow['included'])} inclusions and {fmt(flow['excluded'])} exclusions at the record level. "
-        f"{fmt(flow['pending'])} records still require a decision. Curated leads and preliminary archive or registry decisions remain separate from formal screening.",
+        f'Independent review has resolved {fmt(flow["included"])} inclusions and {fmt(flow["excluded"])} exclusions at the record level. '
+        f'{fmt(flow["pending"])} records still require a decision. Curated leads and preliminary archive or registry decisions remain separate from formal screening.',
         '[Screening progress](review-progress.md) · [Exact queries](../data/review/queries.csv) · [Identifier ledger](../data/review/hits.csv) · '
         '[Search log](../data/review/run.json) · [Trial triage](../data/review/trials.csv) · [Repository triage](../data/review/repository_screen.csv)',
+        '[Population locators](../data/counts.csv) · [Corrections](../data/review/corrections.csv) · '
+        '[Publication updates](../data/review/notices.csv) · [Release permissions](../data/review/access.csv) · '
+        '[Aggregate metadata checks](../data/review/metadata_audit.json)',
         '## Public host measurements',
         '![Study-level host measurement coverage and access routes](figure-1.svg)',
         'The matrix shows selected measurements. Clinical-only and other unplotted records remain in the index. [Text and sources](evidence.md)',
         '## HR-VILAGE and public Duke studies',
-        f"The pinned metadata yields **{fmt(metrics['hr_subject_entries'])} study-level subject entries and "
-        f"{fmt(metrics['hr_observations'])} observations**. These are sums of source fields. No cross-study identity matching was attempted. "
-        + cite('HR HRCIT HRPAPER HRPUB'),
+        f'The pinned metadata yields **{fmt(metrics["hr_subject_entries"])} study-level subject entries and '
+        f'{fmt(metrics["hr_observations"])} observations**. These are sums of source fields. No cross-study identity matching was attempted. '
+        + cite('HR HRCIT HRPAPER HR-DESC HRPUB'),
         table(
             ['Record', 'HR subset', 'Subjects', 'Observations', 'Distinct relative days'],
             [
@@ -353,13 +430,14 @@ def main_catalog(d):
                 for r in hr
             ],
         ),
-        f"{resource('GSE73072')} contains {num('GSE73072')} samples across several respiratory viruses. Its "
-        f"four influenza subsets contribute {fmt(sum(r['observations'] for r in hr if r['accession']=='GSE73072'))} HR observations. "
-        f"Keep {resource('GSE17156')}, {resource('GSE30550')} and {resource('GSE52428')} as overlap checks. "
-        'The HR duplicate map and the Woods paper disagree about the likely H1N1 subset. '
+        f'{resource("GSE73072")} contains {num("GSE73072")} samples across several respiratory viruses. Its '
+        f'four influenza subsets contribute {fmt(sum(r["observations"] for r in hr if r["accession"] == "GSE73072"))} HR observations. '
+        f'Keep {resource("GSE17156")}, {resource("GSE30550")} and {resource("GSE52428")} as overlap checks. '
+        'One-to-one filename matches support DEE2 (267) and DEE3 (380). Two baseline names remain unmatched. '
+        'The HR duplicate map names DEE4. Review the conflicting attribution before combining any data. '
         'Muller prints GSE5428, which is a plant series. The Woods paper points to GSE52428. '
         + cite('HROVER GEO-X GEO-5 PMID23326326 PMID28595644'),
-        f"{resource('GSE90732')} has {geo['GSE90732']['samples']} records and {geo['GSE90732']['distinct_pairs']} unique subject and time pairs. "
+        f'{resource("GSE90732")} has {geo["GSE90732"]["samples"]} records and {geo["GSE90732"]["distinct_pairs"]} unique subject and time pairs. '
         'A participant-day key alone would collapse measurements. [GEO field audit](../data/review/geo_fields.csv)',
         '### GSE73072 metadata audit',
         'The public series labels, the HR-VILAGE metadata and the denominators in Liu et al. agree for the four rows below. '
@@ -381,72 +459,73 @@ def main_catalog(d):
         ),
         '[Aggregate pilot results](../data/review/pilot.csv) · [Published crosswalk](../data/review/dee_protocols.csv) · '
         '[Earlier and overlapping reports](../data/overlaps.csv)',
-        f"Keep {study('P007')} and {study('P053')} linked as a possible alias. The published wearable and genetics "
-        "analyses use different denominators. Sigma Plus has a public registry entry. The combined Imperial "
-        "release needs an arm-level crosswalk. "
-        + cite('DUKE HRA-P PMID34586364 PMID36465279 NCT04204993'),
+        f'Keep {study("P007")} and {study("P053")} linked as a probable alias. The published wearable and genetics '
+        'analyses use different denominators. Sigma Plus has a public registry entry. The combined Imperial '
+        'release needs an arm-level crosswalk. '
+        + cite('DUKE HRA-P NCT03207152 PMID34586364 PMID36465279 NCT04204993'),
         '## Other cohorts and related analyses',
         '### FLU010 · Barinthus / SGS',
-        f"Evans reports **{count('P013','Randomized','PMID38729196')} randomized** and "
-        f"**{count('P013','Entered challenge','PMID38729196')} entering the challenge period**. "
-        f"The design for {resource('GSE299820')} lists **{count('P013','Profiled','GEO-B')} bulk contributors** "
-        f"(45 placebo, 69 vaccinated) and **{num('GSE299820')} samples**. "
+        f'Evans reports **{count("P013", "Randomized", "PMID38729196")} randomized** and '
+        f'**{count("P013", "Entered challenge", "PMID38729196")} entering the challenge period**. '
+        f'The design for {resource("GSE299820")} lists **{count("P013", "Profiled", "GEO-B")} bulk contributors** '
+        f'(45 placebo, 69 vaccinated) and **{num("GSE299820")} samples**. '
         + cite('PMID38729196 PMID40966076 GEO-B'),
-        f"The GEO metadata exposes {join(geo['GSE299820']['characteristic_names'])} as structured characteristics. "
-        f"{resource('10.5061/dryad.rr4xgxdgt')} is the linked clinical deposit. Its version 9 listing includes "
-        f"{num('10.5061/dryad.rr4xgxdgt')} workbooks and a README. A public sample-to-person-to-visit crosswalk has yet to be verified. "
+        f'The GEO metadata exposes {join(geo["GSE299820"]["characteristic_names"])} as structured characteristics. '
+        f'{resource("10.5061/dryad.rr4xgxdgt")} is the linked clinical deposit. Its version 9 listing includes '
+        f'{num("10.5061/dryad.rr4xgxdgt")} workbooks and a README. A public sample-to-person-to-visit crosswalk has yet to be verified. '
         + cite('DRY')
         + ' · [Field audit](../data/review/geo_fields.csv)',
-        f"Distinct release leads include {resource('PRJNA1273890')} for single-cell RNA, {resource('PRJNA1276501')} for single-cell ATAC "
-        f"and {resource('PRJNA1300956')} for ChIP. {resource('PRJNA1276569')} mirrors the bulk series. "
-        f"{resource('PRJNA1281646')} aggregates child projects. " + cite('BAR-ARCHIVE ENA-BAR'),
-        f"Wang names FLU010 and reports **{count('P013','Methylation analysis','ECHO-REPORT')} placebo donors**. "
-        f"The controlled methylation collection {resource('phs003204.v1.p1')} is indexed by {resource('PRJNA934666')}. "
-        f"The processed chromatin series {resource('GSE306525')} has {num('GSE306525')} entries across multiple exposures. "
-        f"Its study description lists **{count('P013','Chromatin subset','ECHO-BP')} influenza donors**. "
+        f'Distinct release leads include {resource("PRJNA1273890")} for single-cell RNA, {resource("PRJNA1276501")} for single-cell ATAC '
+        f'and {resource("PRJNA1300956")} for ChIP. {resource("PRJNA1276569")} mirrors the bulk series. '
+        f'{resource("PRJNA1281646")} aggregates child projects. ' + cite('BAR-ARCHIVE ENA-BAR'),
+        f'Wang names FLU010 and reports **{count("P013", "Methylation analysis", "ECHO-REPORT")} placebo donors**. '
+        f'The controlled methylation collection {resource("phs003204.v1.p1")} is indexed by {resource("PRJNA934666")}. '
+        f'The processed chromatin series {resource("GSE306525")} has {num("GSE306525")} entries across multiple exposures. '
+        f'Its study description lists **{count("P013", "Chromatin subset", "ECHO-BP")} influenza donors**. '
         'Confirm any overlap with PRJNA1276501. Neither the repository total nor these subsets should be added to FLU010 enrollment. '
         + cite('ECHO-REPORT ECHO-REF ECHO-BP ECHO-DB'),
-        f"Schuetter describes **{count('P013','Matched multi-omics','ECHO-13')} matched participants** with chromatin, RNA and small-RNA measurements. "
+        f'Schuetter describes **{count("P013", "Matched multi-omics", "ECHO-13")} matched participants** with chromatin, RNA and small-RNA measurements. '
         'The planned DTRA release remains unverified. ' + cite('ECHO-13'),
         '### Imperial · use the publication-specific denominators',
-        f"Papargyris analyzes **{count('P012','Challenged','PMID42387215')}** across NCT02755948 and NCT04204993. "
+        f'Papargyris analyzes **{count("P012", "Challenged", "PMID42387215")}** across NCT02755948 and NCT04204993. '
         'Nasal material from 21 and blood from 19 participants went for sequencing. Rosenheim describes a 20-person analysis, while Broderick reports a broader 30-person ancillary cohort. '
         'Do not add these groups or assign the combined series to SIGMA Plus. The BioVacSafe H1N1 analysis is a separate use of the umbrella registration. '
         + cite('R-PAPER ANALYSIS PMID42277039 PMID34256007'),
-        f"Public nasal counts are at {resource('E-MTAB-13038')}. Blood reads are managed at {resource('EGAD50000000956')}. "
-        f"Check {resource('E-MTAB-13041')} against the processed blood subset. {resource('10.5281/zenodo.19682965')} has restricted integrated data, "
-        f"while {resource('10.5281/zenodo.19698806')} provides code. Individual-level meta-analysis requests are described for 12 months to five years after publication "
+        f'Public nasal counts are at {resource("E-MTAB-13038")}. The linked ENA project lists 119 runs. '
+        f'Blood reads are managed at {resource("EGAD50000000956")}. '
+        f'Check {resource("E-MTAB-13041")} against the processed blood subset. {resource("10.5281/zenodo.19682965")} has restricted integrated data, '
+        f'while {resource("10.5281/zenodo.19698806")} provides code. Individual-level meta-analysis requests are described for 12 months to five years after publication '
         '(approximately July 2027 to July 2031), subject to consent and agreement. This is separate from repository access. '
         + cite('R-PAPER ZEN-IM'),
         '### NIH · keep the protocols separate',
-        f"Walters and Bean analyze **{count('P016','Challenged','PMID40768601')}** participants. Their printed NCT01971255 dates to an earlier study. "
+        f'Walters and Bean analyze **{count("P016", "Challenged", "PMID40768601")}** participants. Their printed NCT01971255 dates to an earlier study. '
         'The 2019 dates and protocol 19-I-0058 make NCT03845231 a provisional match. '
         + cite('T-PAPER PMID38193710 NCT01971255 NCT03845231'),
-        f"{resource('GSE253685')} lists {num('GSE253685')} PBMC samples and {resource('GSE253686')} lists {num('GSE253686')} nasal samples. "
-        f"The paper identifies {resource('10.21417/KAW2025STM')} for immune repertoire data. Verify file access. Olink measurements were reported, "
+        f'{resource("GSE253685")} lists {num("GSE253685")} PBMC samples and {resource("GSE253686")} lists {num("GSE253686")} nasal samples. '
+        f'The paper identifies {resource("10.21417/KAW2025STM")} for immune repertoire data. Verify file access. Olink measurements were reported, '
         'but a standalone sample-level NPX release was not established. ' + cite('T-PAPER ADAPT'),
-        f"The earlier {resource('GSE118223')} combines NIH protocols with returning volunteers. The separate multicenter study NCT04044352 includes "
-        f"{count('P017','Challenged','PMID36702771')} challenged participants across sites. "
+        f'The earlier {resource("GSE118223")} combines NIH protocols with returning volunteers. The separate multicenter study NCT04044352 includes '
+        f'{count("P017", "Challenged", "PMID36702771")} challenged participants across sites. '
         + cite('PMID31088926 PMID30953061 PMID36702771'),
-        f"Giurgea analyzes {count('P096','Analyzed','PMID34423369')} selected participants from four previous trials. "
+        f'Giurgea analyzes {count("P096", "Analyzed", "PMID34423369")} selected participants from four previous trials. '
         'The references point to P014, P015, P027 and P029. The pooled report has no independent enrollment population. '
         + cite('GIURGEA GIURGEA-REF'),
         '### Pittsburgh · the influenza arm of the Common Cold Project',
-        f"{study('P088')} includes **{count('P088','Challenged','CMU-PMBC')} influenza A participants** in a "
-        f"{count('P088','Enrolled','CMU-PMBC')}-person respiratory study. The other 155 had rhinovirus exposure. "
+        f'{study("P088")} includes **{count("P088", "Challenged", "CMU-PMBC")} influenza A participants** in a '
+        f'{count("P088", "Enrolled", "CMU-PMBC")}-person respiratory study. The other 155 had rhinovirus exposure. '
         'The codebook includes serial nasal cytokine fields. The related mood analysis combines both exposures. '
         + cite('CMU-PMBC CCP-KEY PMID17101814 PMID17055218'),
-        f"{resource('10.3886/ICPSR36365.v1')} covers five studies. Carnegie Mellon describes registration and data-use terms. "
+        f'{resource("10.3886/ICPSR36365.v1")} covers five studies. Carnegie Mellon describes registration and data-use terms. '
         'Check the available files and subgroup labels before reuse. The earlier 55-person Pittsburgh stress analysis and related immune reports need separate attribution. '
         + cite('CCP-USE CCP-SCOPE PMID10204970 PMID9729523'),
         '### Earlier host measurements',
-        f"Published immune studies include {study('P091')} and {study('P092')}. The latter report separates the challenge and vaccination groups. "
-        f"{study('P093')} reports serial systemic and nasal measurements, while {study('P094')} describes an antiviral trial subset. "
+        f'Published immune studies include {study("P091")} and {study("P092")}. The latter report separates the challenge and vaccination groups. '
+        f'{study("P093")} reports serial systemic and nasal measurements, while {study("P094")} describes an antiviral trial subset. '
         'The Beare reports mix exposure groups. Additional study and file checks are needed for each. '
         + cite('PMID6602294 PMID231094 PMID9449698 PMID10438343 PMID7399693'),
         '### Additional evidence',
-        f"Rahil links {resource('FR-FCM-Z2NZ')}, and {resource('Flu-Day-Prediction')} reuses cytometry from two trials. "
-        f"The adult FluPRINT subset in {resource('10.5281/zenodo.17654451')} needs a parent trial ID. EMIT donors and Emory substudies have supporting clinical archives. "
+        f'Rahil links {resource("FR-FCM-Z2NZ")}, and {resource("Flu-Day-Prediction")} reuses cytometry from two trials. '
+        f'The adult FluPRINT subset in {resource("10.5281/zenodo.17654451")} needs a parent trial ID. EMIT donors and Emory substudies have supporting clinical archives. '
         + cite('PMID33044226 PMID41939909 TOMIC EMIT PMID39589151'),
         'A separate [related-report table](../data/review/related_reports.csv) records analytic reuse. '
         'Bongen selects groups from GSE73072 and validates in GSE61754. Reuse across papers matters for independent evaluation of host signatures. '
@@ -516,8 +595,8 @@ def main_catalog(d):
     clauses.extend(
         [
             '## Evidence trail',
-            f"The historical bibliography contains {metrics['historical_references']} leads. "
-            "Papers, protocols, repository listings and cohorts require separate counts.",
+            f'The historical bibliography contains {metrics["historical_references"]} leads. '
+            'Papers, protocols, repository listings and cohorts require separate counts.',
             '[Historical references](../data/historical.csv) · [Bibliography](../data/review/bibliography.csv) · '
             '[Source directory](../data/sources.csv) · [Dictionary](../docs/data-dictionary.md) · [Reuse terms](../LICENSE.md)',
         ]
@@ -557,7 +636,7 @@ def review_progress(d, queue):
     known_hits = sum(x['source_id'][4:] in retrieved for x in historical)
     lines = [
         GENERATED + '# Review progress',
-        f"Version {d['snapshot']['version']} · [Protocol](../docs/protocol.md) · "
+        f'Version {d["snapshot"]["version"]} · [Protocol](../docs/protocol.md) · '
         '[All records](screening.csv) · [Independent decisions](../data/review/decisions.csv)',
         'This is a work log. Reporting a final study flow requires record deduplication, full-evidence review and cohort linkage.',
         '## Retrieval',
@@ -592,11 +671,11 @@ def review_progress(d, queue):
         table(
             ['Query purpose', 'Queries'], [[label, count] for label, count in sorted(purposes.items())]
         ),
-        f"{fmt(check_only)} identifiers came only from reference checks. Count these separately when evaluating discovery performance.",
-        f"Collapsing {fmt(m['raw_search_hits']-m['distinct_hits'])} repeat query matches leaves "
-        f"{fmt(m['distinct_hits'])} database–identifier pairs. Supplementary routes add "
-        f"{fmt(flow['supplemental'])} records for a queue of **{fmt(flow['records'])}**. "
-        "These records can refer to the same publication, study or release. Historical and cited references that already matched a search are counted once.",
+        f'{fmt(check_only)} identifiers came only from reference checks. Count these separately when evaluating discovery performance.',
+        f'Collapsing {fmt(m["raw_search_hits"] - m["distinct_hits"])} repeat query matches leaves '
+        f'{fmt(m["distinct_hits"])} database–identifier pairs. Supplementary routes add '
+        f'{fmt(flow["supplemental"])} records for a queue of **{fmt(flow["records"])}**. '
+        'These records can refer to the same publication, study or release. Historical and cited references that already matched a search are counted once.',
         '## Which known records needed other routes?',
         'These are checks against the curated map. It helped shape the search, so the fractions cannot estimate sensitivity in the wider literature.',
         table(
@@ -604,12 +683,12 @@ def review_progress(d, queue):
             [
                 [
                     'Documented catalog records',
-                    f'{len(documented)-len(missing_papers)} of {len(documented)}',
+                    f'{len(documented) - len(missing_papers)} of {len(documented)}',
                     'At least one linked PMID appeared in the PubMed search.',
                 ],
                 [
                     'Public primary listings',
-                    f"{len(m['open_datasets'])-len(missing_releases)} of {len(m['open_datasets'])}",
+                    f'{len(m["open_datasets"]) - len(missing_releases)} of {len(m["open_datasets"])}',
                     'The same accession or DOI appeared in a structured archive search.',
                 ],
                 [
@@ -629,11 +708,15 @@ def review_progress(d, queue):
             else 'none'
         )
         + '. Public primary listings needing other routes include '
-        + (', '.join(link(k, release_urls[k]) for k in missing_releases) if missing_releases else 'none')
+        + (
+            ', '.join(link(k, release_urls[k]) for k in missing_releases)
+            if missing_releases
+            else 'none'
+        )
         + '.',
         '## Independent review',
-        f"**{fmt(flow['pending'])} pending** · {fmt(flow['included'])} included records · "
-        f"{fmt(flow['excluded'])} excluded records, including confirmed duplicates.",
+        f'**{fmt(flow["pending"])} pending** · {fmt(flow["included"])} included records · '
+        f'{fmt(flow["excluded"])} excluded records, including confirmed duplicates.',
         table(
             ['State', 'Initial screen', 'Full evidence'],
             [
@@ -655,8 +738,8 @@ def review_progress(d, queue):
                 ]
             ],
         ),
-        f"Each record appears at its latest stage. {fmt(sum(v for k,v in n.items() if k.startswith('full_')))} "
-        "advanced to full review. Unavailable and unclear records stay pending. An em dash indicates an inapplicable state.",
+        f'Each record appears at its latest stage. {fmt(sum(v for k, v in n.items() if k.startswith("full_")))} '
+        'advanced to full review. Unavailable and unclear records stay pending. An em dash indicates an inapplicable state.',
         '## Reasons for resolved exclusions',
         table(
             ['Reason', 'Initial screen', 'Full evidence'],
@@ -669,8 +752,8 @@ def review_progress(d, queue):
             ],
         ),
         '## Preliminary mapping',
-        f"{len(d['trials'])} ClinicalTrials.gov records and {len(d['repository_screen'])} archive records have preliminary classifications. "
-        f"The bibliography covers {m['pubmed_citations']} cited PubMed records. These activities did not constitute independent screening.",
+        f'{len(d["trials"])} ClinicalTrials.gov records and {len(d["repository_screen"])} archive records have preliminary classifications. '
+        f'The bibliography covers {m["pubmed_citations"]} cited PubMed records. These activities did not constitute independent screening.',
         '[Trial notes](../data/review/trials.csv) · [Archive notes](../data/review/repository_screen.csv) · '
         '[Historical leads](../data/historical.csv) · [Additional sources](../data/review/additional.csv) · '
         '[How to contribute](../CONTRIBUTING.md)',

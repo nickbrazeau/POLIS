@@ -449,6 +449,279 @@
     "complete": true,
     "finished_utc": "2026-12-22T18:10:22Z"
   },
+  "metadata_audit": {
+    "backbone_revision": "c68349578b97af04d1102eac5ad9f30f85362c53",
+    "candidates": {
+      "GSE118223": {
+        "complete_rows": 414,
+        "day_disagreements": 0,
+        "distinct_pairs": 406,
+        "extra_rows": 8,
+        "inconsistent_groups": null,
+        "labels": 83,
+        "missing_day": 0,
+        "missing_group": null,
+        "missing_label": 0,
+        "outside_title_filter": 0,
+        "records": 414,
+        "repeated_pairs": 8,
+        "structured_labels_with_multiple_codes": null
+      },
+      "GSE175551": {
+        "complete_rows": 135,
+        "day_disagreements": 0,
+        "distinct_pairs": 35,
+        "extra_rows": 100,
+        "inconsistent_groups": null,
+        "labels": 12,
+        "missing_day": 0,
+        "missing_group": null,
+        "missing_label": 0,
+        "outside_title_filter": 0,
+        "records": 135,
+        "repeated_pairs": 35,
+        "structured_labels_with_multiple_codes": 5
+      },
+      "GSE253685": {
+        "complete_rows": 339,
+        "day_disagreements": 0,
+        "distinct_pairs": 336,
+        "extra_rows": 3,
+        "inconsistent_groups": 0,
+        "labels": 74,
+        "missing_day": 0,
+        "missing_group": 4,
+        "missing_label": 0,
+        "outside_title_filter": 0,
+        "records": 339,
+        "repeated_pairs": 3,
+        "structured_labels_with_multiple_codes": null
+      },
+      "GSE253686": {
+        "complete_rows": 297,
+        "day_disagreements": 3,
+        "distinct_pairs": 295,
+        "extra_rows": 2,
+        "inconsistent_groups": 3,
+        "labels": 75,
+        "missing_day": 0,
+        "missing_group": 0,
+        "missing_label": 0,
+        "outside_title_filter": 0,
+        "records": 297,
+        "repeated_pairs": 2,
+        "structured_labels_with_multiple_codes": null
+      },
+      "GSE299820": {
+        "complete_rows": 0,
+        "day_disagreements": 0,
+        "distinct_pairs": 0,
+        "extra_rows": 0,
+        "inconsistent_groups": null,
+        "labels": 0,
+        "missing_day": 755,
+        "missing_group": null,
+        "missing_label": 755,
+        "outside_title_filter": 0,
+        "records": 755,
+        "repeated_pairs": 0,
+        "structured_labels_with_multiple_codes": null
+      },
+      "GSE306525": {
+        "complete_rows": 15,
+        "day_disagreements": 0,
+        "distinct_pairs": 15,
+        "extra_rows": 0,
+        "inconsistent_groups": null,
+        "labels": 5,
+        "missing_day": 5,
+        "missing_group": null,
+        "missing_label": 0,
+        "outside_title_filter": 72,
+        "records": 92,
+        "repeated_pairs": 0,
+        "structured_labels_with_multiple_codes": null
+      }
+    },
+    "concordance": {
+      "GSE61754": {
+        "ambiguous_backbone_rows": 0,
+        "ambiguous_geo_rows": 0,
+        "ambiguous_keys": 0,
+        "backbone": 88,
+        "backbone_only": 0,
+        "distinct_pairs": 88,
+        "expected": 88,
+        "extra_rows": 0,
+        "field_disagreements": 0,
+        "geo": 88,
+        "geo_only": 0,
+        "group_disagreements": 0,
+        "incomplete_rows": 0,
+        "label_disagreements": 0,
+        "labels": 22,
+        "one_to_one": 88,
+        "repeated_pairs": 0,
+        "time_disagreements": 0
+      },
+      "GSE73072_H1N1_DEE3": {
+        "ambiguous_backbone_rows": 0,
+        "ambiguous_geo_rows": 0,
+        "ambiguous_keys": 0,
+        "backbone": 477,
+        "backbone_only": 0,
+        "distinct_pairs": 477,
+        "expected": 477,
+        "extra_rows": 0,
+        "field_disagreements": 0,
+        "geo": 477,
+        "geo_only": 0,
+        "group_disagreements": 0,
+        "incomplete_rows": 0,
+        "label_disagreements": 0,
+        "labels": 24,
+        "one_to_one": 477,
+        "repeated_pairs": 0,
+        "time_disagreements": 0
+      },
+      "GSE73072_H1N1_DEE4": {
+        "ambiguous_backbone_rows": 0,
+        "ambiguous_geo_rows": 0,
+        "ambiguous_keys": 0,
+        "backbone": 386,
+        "backbone_only": 0,
+        "distinct_pairs": 386,
+        "expected": 386,
+        "extra_rows": 0,
+        "field_disagreements": 0,
+        "geo": 386,
+        "geo_only": 0,
+        "group_disagreements": 0,
+        "incomplete_rows": 0,
+        "label_disagreements": 0,
+        "labels": 19,
+        "one_to_one": 386,
+        "repeated_pairs": 0,
+        "time_disagreements": 0
+      },
+      "GSE73072_H3N2_DEE2": {
+        "ambiguous_backbone_rows": 0,
+        "ambiguous_geo_rows": 0,
+        "ambiguous_keys": 0,
+        "backbone": 355,
+        "backbone_only": 0,
+        "distinct_pairs": 355,
+        "expected": 355,
+        "extra_rows": 0,
+        "field_disagreements": 0,
+        "geo": 355,
+        "geo_only": 0,
+        "group_disagreements": 0,
+        "incomplete_rows": 0,
+        "label_disagreements": 0,
+        "labels": 17,
+        "one_to_one": 355,
+        "repeated_pairs": 0,
+        "time_disagreements": 0
+      },
+      "GSE73072_H3N2_DEE5": {
+        "ambiguous_backbone_rows": 0,
+        "ambiguous_geo_rows": 0,
+        "ambiguous_keys": 0,
+        "backbone": 482,
+        "backbone_only": 0,
+        "distinct_pairs": 482,
+        "expected": 482,
+        "extra_rows": 0,
+        "field_disagreements": 0,
+        "geo": 482,
+        "geo_only": 0,
+        "group_disagreements": 0,
+        "incomplete_rows": 0,
+        "label_disagreements": 0,
+        "labels": 21,
+        "one_to_one": 482,
+        "repeated_pairs": 0,
+        "time_disagreements": 0
+      },
+      "GSE90732": {
+        "ambiguous_backbone_rows": 0,
+        "ambiguous_geo_rows": 0,
+        "ambiguous_keys": 0,
+        "backbone": 108,
+        "backbone_only": 0,
+        "distinct_pairs": 105,
+        "expected": 108,
+        "extra_rows": 3,
+        "field_disagreements": 0,
+        "geo": 108,
+        "geo_only": 0,
+        "group_disagreements": 0,
+        "incomplete_rows": 0,
+        "label_disagreements": 0,
+        "labels": 21,
+        "one_to_one": 108,
+        "repeated_pairs": 3,
+        "time_disagreements": 0
+      }
+    },
+    "file_labels": {
+      "GSE17156": {
+        "ambiguous": 0,
+        "by_subset": {},
+        "generic": 113,
+        "multiple": 0,
+        "no_name": 0,
+        "one_to_one": 0,
+        "records": 113,
+        "reference_ambiguous_rows": 0,
+        "reference_records": 2886,
+        "reference_with_no_key": 0,
+        "unmatched": 0,
+        "unmatched_baseline": 0
+      },
+      "GSE30550": {
+        "ambiguous": 0,
+        "by_subset": {},
+        "generic": 268,
+        "multiple": 0,
+        "no_name": 0,
+        "one_to_one": 0,
+        "records": 268,
+        "reference_ambiguous_rows": 0,
+        "reference_records": 2886,
+        "reference_with_no_key": 0,
+        "unmatched": 0,
+        "unmatched_baseline": 0
+      },
+      "GSE52428": {
+        "ambiguous": 0,
+        "by_subset": {
+          "GSE73072_H1N1_DEE3": 380,
+          "GSE73072_H3N2_DEE2": 267
+        },
+        "generic": 0,
+        "multiple": 0,
+        "no_name": 0,
+        "one_to_one": 647,
+        "records": 649,
+        "reference_ambiguous_rows": 0,
+        "reference_records": 2886,
+        "reference_with_no_key": 0,
+        "unmatched": 2,
+        "unmatched_baseline": 2
+      }
+    },
+    "nova_groups": {
+      "ambiguous_groups": 3,
+      "blood_only": 3,
+      "conflicting_groups": 0,
+      "consistent_groups": 68,
+      "missing_groups": 0,
+      "nasal_only": 4,
+      "shared_labels": 71
+    }
+  },
   "definitions": {
     "dispositions": {
       "Documented": "Evidence of a human influenza A challenge cohort or study family. Eligibility and linkage still require review.",
@@ -745,7 +1018,7 @@
         "Wearables",
         "Host genetics"
       ],
-      "evidence_note": "Duke names PROMETHEUS. Schott reports a group of 38 and cites the wearable analysis. Confirm the proposed link to PRESAGE before treating the two as one cohort. GSE205796 is a separate cell-line resource.",
+      "evidence_note": "Schott identifies the PROMETHEUS study and cites UK REC 17/LO/0965. Its 38-person analysis and the wearable report have different denominators. The full ethics title links this programme to P053. Confirm participant overlap before counting. GSE205796 is a separate cell-line resource.",
       "source_ids": [
         "DUKE",
         "HRA-P",
@@ -844,12 +1117,13 @@
         "Bulk RNA-seq",
         "Cellular immunity"
       ],
-      "evidence_note": "Paterson reports a 42-person cohort and a 12-person paired CD8 analysis. GEO has seven distinct patient field values. Verify the labels and cell subsets. The registration also covers a separate H3N2 analysis.",
+      "evidence_note": "The report distinguishes 42 enrolled and 12 in the paired CD8 analysis. GEO descriptions contain 12 codes while structured fields contain 7 labels. Reconcile the discrepancy before assigning any participant.",
       "source_ids": [
         "NCT02755948",
         "PMID34256007",
         "PMID42387215",
-        "GEO-A"
+        "GEO-A",
+        "PATERSON"
       ],
       "scope_check": "Verify wild type",
       "scope_sources": [
@@ -935,7 +1209,8 @@
         "ECHO-DB",
         "ECHO-GEO",
         "ECHO-BP",
-        "ECHO-13"
+        "ECHO-13",
+        "EU-2018-004015-49"
       ],
       "scope_check": "Verify wild type",
       "scope_sources": [
@@ -997,7 +1272,7 @@
         "Microarray",
         "Serology"
       ],
-      "evidence_note": "The primary antibody analysis includes 65 challenged participants. Some also contributed to the earlier protocol. Distinguish this study from the later mucosal papers that cite its registry number.",
+      "evidence_note": "The primary report distinguishes 74 enrolled, 71 challenged and 65 in the main analysis. The diary report describes symptoms in 61 of 65. Some volunteers returned from P014. Later P016 reports cite this registration in conflict with their study dates.",
       "source_ids": [
         "NCT01971255",
         "PMID27094330",
@@ -1005,7 +1280,8 @@
         "PMID30953061",
         "PMID40768601",
         "PMID29362240",
-        "PMID34423369"
+        "PMID34423369",
+        "PMID30055573"
       ],
       "scope_check": "Wild-type wording",
       "scope_sources": [
@@ -1105,7 +1381,7 @@
         "PMID33044226",
         "PMID41939909"
       ],
-      "scope_check": "Wild-type wording",
+      "scope_check": "Registry wording",
       "scope_sources": [
         "NCT04106817"
       ]
@@ -1137,7 +1413,7 @@
         "PMID41939909",
         "PMID33632249"
       ],
-      "scope_check": "Wild-type wording",
+      "scope_check": "Registry wording",
       "scope_sources": [
         "NCT02918006"
       ]
@@ -1168,7 +1444,7 @@
         "PMID28595644",
         "PMID28567036"
       ],
-      "scope_check": "Wild-type wording",
+      "scope_check": "Registry wording",
       "scope_sources": [
         "NCT02071329"
       ]
@@ -1283,7 +1559,7 @@
         "Clinical",
         "Serology"
       ],
-      "evidence_note": "Distinct subreports share STUDY00000083. Pair each Rouphael and Vargas-Maldonado preprint with its article and read the Shetty correction. Resolve sample overlap within the registry before counting participants.",
+      "evidence_note": "Distinct subreports share STUDY00000083. Pair each Rouphael and Vargas-Maldonado preprint with its article and read the Shetty correction. Resolve sample overlap within the registry before counting participants. The restricted Emory deposit is an unresolved lead. Figshare collection 7265209 contains an already indexed item.",
       "source_ids": [
         "NCT05332899",
         "PMID39589151",
@@ -1292,7 +1568,9 @@
         "PMID41861822",
         "VARGAS",
         "PMID41055343",
-        "PMID41282858"
+        "PMID41282858",
+        "FG-COL",
+        "EMU-ACCESS"
       ],
       "scope_check": "Verify wild type",
       "scope_sources": [
@@ -1382,7 +1660,8 @@
       "source_ids": [
         "NCT03180801",
         "PMID32194999",
-        "PMID34423369"
+        "PMID34423369",
+        "EU-2016-002134-74"
       ],
       "scope_check": "Verify wild type",
       "scope_sources": [
@@ -1530,7 +1809,8 @@
       "evidence_note": "The agent and design link the publication and trial. Confirm linkage before attaching data. Registry enrollment exceeds the published challenged denominator.",
       "source_ids": [
         "NCT01561807",
-        "PMID29244026"
+        "PMID29244026",
+        "EU-2011-005929-49"
       ],
       "scope_check": "Verify wild type",
       "scope_sources": [
@@ -1558,7 +1838,8 @@
       "evidence_note": "The article reports the trial. The registry status is stale and enrollment is estimated.",
       "source_ids": [
         "NCT01719874",
-        "PMID25281755"
+        "PMID25281755",
+        "EU-2012-000854-73"
       ],
       "scope_check": "Verify wild type",
       "scope_sources": [
@@ -1591,7 +1872,8 @@
         "NCT01980966",
         "PMID28807912",
         "PMID28639229",
-        "PMID27354365"
+        "PMID27354365",
+        "EU-2013-001983-52"
       ],
       "scope_check": "Verify wild type",
       "scope_sources": [
@@ -1624,7 +1906,7 @@
         "PMID26761707",
         "PMID27280602"
       ],
-      "scope_check": "Wild-type wording",
+      "scope_check": "Registry wording",
       "scope_sources": [
         "NCT02525055"
       ]
@@ -1704,14 +1986,14 @@
       "modalities": [
         "Clinical"
       ],
-      "evidence_note": "The paper includes a separate rhinovirus trial. Keep only the influenza study.",
+      "evidence_note": "Study 2 reports 55 enrolled and 52 challenged. The registration includes 11 additional sentinel participants in cohort A. Keep that denominator separate. The publication explicitly uses wild-type wording for the influenza arm. Eligibility still requires review.",
       "source_ids": [
         "NCT03220048",
         "PMID29567461"
       ],
-      "scope_check": "Verify wild type",
+      "scope_check": "Wild-type wording",
       "scope_sources": [
-        "NCT03220048"
+        "PMID29567461"
       ]
     },
     {
@@ -1761,7 +2043,7 @@
       "modalities": [
         "Clinical"
       ],
-      "evidence_note": "Separate the per-protocol population from registry enrollment.",
+      "evidence_note": "Registry participant flow shows 104 started, 101 entered the second period and 99 completed it. The paper reports 99 per protocol. The matching totals alone cannot establish identical membership.",
       "source_ids": [
         "NCT05507567",
         "PMID40593264"
@@ -1880,7 +2162,7 @@
         "Clinical",
         "Serology"
       ],
-      "evidence_note": "Three study groups are reported. This is distinct from the influenza B registration.",
+      "evidence_note": "The registry reports 285 finally enrolled. The published analysis covers a narrower three-group comparison. Keep the populations separate from one another and from the influenza B registration.",
       "source_ids": [
         "ISRCTN13789612",
         "PMID41259791"
@@ -1893,7 +2175,7 @@
     {
       "polis_id": "P045",
       "name": "Wilkinson · CD4 analysis",
-      "programme": "Imperial / Retroscreen",
+      "programme": "Wilkinson / Southampton",
       "year": 2012,
       "year_basis": "Publication",
       "layer": "External",
@@ -1909,7 +2191,7 @@
       "modalities": [
         "Cellular immunity"
       ],
-      "evidence_note": "Cohort sizes and subtypes suggest possible reuse of early DEE studies. Verify trial identities before treating this paper as new participants.",
+      "evidence_note": "The label follows the first author’s Southampton affiliation. It does not assign sponsorship or a recruitment site. The relationship to early DEE cohorts is unresolved.",
       "source_ids": [
         "PMID22286307"
       ],
@@ -2049,7 +2331,8 @@
       "evidence_note": "UK ethics summary supports the subtype. Check the clinical report against CT-P27 2.1.",
       "source_ids": [
         "NCT02071914",
-        "HRA-CT"
+        "HRA-CT",
+        "EU-2013-004544-32"
       ],
       "scope_check": "Verify cohort",
       "scope_sources": [
@@ -2105,7 +2388,7 @@
       "source_ids": [
         "NCT04372719"
       ],
-      "scope_check": "Wild-type wording",
+      "scope_check": "Registry wording",
       "scope_sources": [
         "NCT04372719"
       ]
@@ -2113,13 +2396,13 @@
     {
       "polis_id": "P053",
       "name": "PRESAGE",
-      "programme": "Duke",
+      "programme": "Duke / Imperial",
       "year": 2017,
       "year_basis": "Registry start",
       "layer": "External",
       "disposition": "Candidate",
       "subtype": [
-        "Unresolved"
+        "H1N1"
       ],
       "design": "Registered challenge study",
       "specimens": [
@@ -2127,13 +2410,15 @@
         "Nasal"
       ],
       "modalities": [
-        "Gene expression"
+        "Gene expression",
+        "Metabolomics"
       ],
-      "evidence_note": "PRESAGE may overlap with PROMETHEUS. A shared sponsor and similar dates are insufficient for a match. Gene expression is a registered objective.",
+      "evidence_note": "ClinicalTrials.gov lists Duke University as sponsor and the US Department of Defense and Imperial College London as collaborators. UK ethics lists Imperial as sponsor. The full title matches the PROMETHEUS ethics entry. Subtype and assays are registered or reported, subject to arm confirmation.",
       "source_ids": [
         "NCT03207152",
         "HRA-P",
-        "PMID34586364"
+        "PMID34586364",
+        "PMID36465279"
       ],
       "scope_check": "Resolve identity",
       "scope_sources": [
@@ -2180,14 +2465,17 @@
       ],
       "design": "Registered challenge study",
       "specimens": [
-        "Unresolved"
+        "Blood",
+        "Nasal"
       ],
       "modalities": [
-        "Clinical"
+        "Clinical",
+        "Serology"
       ],
-      "evidence_note": "Registry describes a recombinant challenge. Hold pending the project’s wild-type eligibility rule. Posted results do not identify a public omics matrix.",
+      "evidence_note": "The primary report identifies DMID 20-0005 and reports systemic and mucosal antibody measures including IgG and IgA. Keep exposure classification under review. No public assay matrix is inferred.",
       "source_ids": [
-        "NCT04978454"
+        "NCT04978454",
+        "DMID20"
       ],
       "scope_check": "Definition review",
       "scope_sources": [
@@ -2239,11 +2527,12 @@
       "modalities": [
         "Clinical"
       ],
-      "evidence_note": "Sponsor reporting identifies the subtype. Check the study code against later publications.",
+      "evidence_note": "A sponsor update describes the H3N2 programme. The registry and UK ethics summary share CC-42344-P2-001. Sponsor terminology varies. Confirm the subtype in the primary report.",
       "source_ids": [
         "NCT06160531",
         "HRA-CC",
-        "CC-R"
+        "CC-R",
+        "CC-SUB"
       ],
       "scope_check": "Verify cohort",
       "scope_sources": [
@@ -2430,11 +2719,11 @@
       "modalities": [
         "Clinical"
       ],
-      "evidence_note": "Ongoing follow-up at the registry snapshot. Require challenge and sampling denominators.",
+      "evidence_note": "Ongoing follow-up at the registry snapshot. Require challenge and sampling denominators. The registered exposure requires definition review. Results and actual participation remain under follow-up.",
       "source_ids": [
         "NCT07063849"
       ],
-      "scope_check": "Await results",
+      "scope_check": "Definition review",
       "scope_sources": [
         "NCT07063849"
       ]
@@ -2457,11 +2746,11 @@
       "modalities": [
         "Clinical"
       ],
-      "evidence_note": "Confirm study-arm eligibility before extracting any future clinical or assay reports.",
+      "evidence_note": "Confirm study-arm eligibility before extracting any future clinical or assay reports. The registered exposure requires definition review. Results and actual participation remain under follow-up.",
       "source_ids": [
         "NCT07110532"
       ],
-      "scope_check": "Await results",
+      "scope_check": "Definition review",
       "scope_sources": [
         "NCT07110532"
       ]
@@ -2539,11 +2828,11 @@
       "modalities": [
         "Clinical"
       ],
-      "evidence_note": "Canadian registration. Require observed flow and results before counting any cohort.",
+      "evidence_note": "Canadian registration. Require observed flow and results before counting any cohort. The registered exposure requires definition review. Results and actual participation remain under follow-up.",
       "source_ids": [
         "NCT07305207"
       ],
-      "scope_check": "Await results",
+      "scope_check": "Definition review",
       "scope_sources": [
         "NCT07305207"
       ]
@@ -2638,16 +2927,16 @@
       "layer": "External",
       "disposition": "Watch",
       "subtype": [
-        "Unresolved"
+        "H3N2"
       ],
-      "design": "Stopped trial",
+      "design": "Stopped trial · planned H3N2",
       "specimens": [
         "Unresolved"
       ],
       "modalities": [
         "Clinical"
       ],
-      "evidence_note": "The registry reports stopped status. Do not infer that participants were challenged or that data exist.",
+      "evidence_note": "The registration names H3N2 as planned. The trial was stopped. There is no inference of exposure, enrolled participants or released data.",
       "source_ids": [
         "ISRCTN52435761"
       ],
@@ -2659,7 +2948,7 @@
     {
       "polis_id": "P073",
       "name": "ECLIPSE",
-      "programme": "Liverpool",
+      "programme": "University of Oxford",
       "year": 2026,
       "year_basis": "Protocol",
       "layer": "External",
@@ -2677,7 +2966,7 @@
         "Single-cell RNA",
         "Cellular immunity"
       ],
-      "evidence_note": "A protocol for older adults aged 55–80 with controls including adults aged 18–49. Single-cell RNA sequencing is exploratory. Nasal sampling is planned. No eligible wild-type influenza arm identified.",
+      "evidence_note": "The registry names Oxford as sponsor and records 65 enrolled, with final recruitment on 20 February 2026. The protocol includes adults aged 55–80 and younger controls aged 18–49. Single-cell work is exploratory. The exposure is LAIV.",
       "source_ids": [
         "ISRCTN13284643",
         "PMID42864130"
@@ -2904,7 +3193,7 @@
       "modalities": [
         "Single-cell RNA"
       ],
-      "evidence_note": "HR identifier challenge_covid19. Optional comparator for longitudinal single-cell analysis.",
+      "evidence_note": "Outside the influenza synthesis. The data availability statement distinguishes controlled raw data, processed bulk data and single-cell count matrices. Verify terms at each location before any use.",
       "source_ids": [
         "HR",
         "PMID38898278"
@@ -2932,10 +3221,11 @@
       "modalities": [
         "Clinical"
       ],
-      "evidence_note": "UK ethics summary identifies a challenge component in Part B. Treat as a pipeline lead until actual recruitment and results are verified.",
+      "evidence_note": "The UK ethics summary identifies Part B of F21-CLD-203. A separate EU record for F21-CLD-201 concerns the same product. Keep the two protocols separate.",
       "source_ids": [
         "ISRCTN85449588",
-        "HRA-CR"
+        "HRA-CR",
+        "CTIS-2023-505020-57-00"
       ],
       "scope_check": "Await results",
       "scope_sources": [
@@ -2955,18 +3245,21 @@
       ],
       "design": "Prevention and treatment study family",
       "specimens": [
-        "Blood"
+        "Blood",
+        "Nasal"
       ],
       "modalities": [
         "Clinical",
-        "Symptoms"
+        "Symptoms",
+        "Cytokines"
       ],
-      "evidence_note": "A later analysis links clinical and laboratory supplements to the influenza A treatment study. Distinguish trial arms and source documents.",
+      "evidence_note": "The publication covers prevention and treatment studies. The later reanalysis covers the treatment study. Distinguish trial arms and keep nasal measurements separate from blood.",
       "source_ids": [
         "PMID10517426",
         "PMID33732224",
         "PMID41666202",
-        "PMID23669386"
+        "PMID23669386",
+        "HAYDEN-A"
       ],
       "scope_check": "Verify wild type",
       "scope_sources": [
@@ -2984,20 +3277,22 @@
       "subtype": [
         "Influenza B"
       ],
-      "design": "Two historical treatment trials",
+      "design": "Two treatment studies and one prevention study",
       "specimens": [
-        "Blood"
+        "Blood",
+        "Nasal"
       ],
       "modalities": [
         "Clinical",
         "Symptoms"
       ],
-      "evidence_note": "Separate two B trials within the report if the scope expands. The later clinical analysis labels the studies A and B within influenza B.",
+      "evidence_note": "The primary report describes treatment studies A and B and prevention study C. The two treatment studies recur in reanalysis. Preserve all three study-specific denominators and retain influenza B for separate scope review.",
       "source_ids": [
         "PMID11075941",
         "PMID33732224",
         "PMID41666202",
-        "PMID23669386"
+        "PMID23669386",
+        "HAYDEN-B"
       ],
       "scope_check": "Type B decision",
       "scope_sources": [
@@ -3147,7 +3442,7 @@
         "Cytokines",
         "Symptoms"
       ],
-      "evidence_note": "The paper describes an earlier Pittsburgh study with 75 enrolled and 55 retained for the stress analysis. Do not transfer these counts or assume data access through the later Mind-Body Center study.",
+      "evidence_note": "The study enrolled 75 adults and analyzed 55 with complete data. The earlier repository copy is unavailable. Keep these denominators separate from the later Mind-Body Center study.",
       "source_ids": [
         "PMID10204970",
         "COHEN-FULL"
@@ -3445,8 +3740,8 @@
     {
       "source_id": "COHEN-FULL",
       "type": "Paper",
-      "label": "Cohen • enrollment and analyzed subset, p. 2",
-      "url": "https://citeseerx.ist.psu.edu/document?doi=110bd21c742a4d47d2197eb64087e0032d169592&repid=rep1&type=pdf#page=2"
+      "label": "Cohen et al. • enrollment and analyzed subset, Methods p. 176",
+      "url": "https://doi.org/10.1097/00006842-199903000-00009"
     },
     {
       "source_id": "DRY",
@@ -5595,6 +5890,144 @@
       "type": "Search history",
       "label": "First public search • former pm1 hit",
       "url": "https://github.com/nickbrazeau/POLIS/blob/7331845d3cd267d16ee17632abd58110eb8cf95c/data/review/hits.csv#L2697"
+    },
+    {
+      "source_id": "PATERSON",
+      "type": "Paper",
+      "label": "Paterson et al. • accepted manuscript",
+      "url": "https://api.repository.cam.ac.uk/server/api/core/bitstreams/3af5e85c-6b01-4d88-a50f-42551857c998/content"
+    },
+    {
+      "source_id": "HR-DESC",
+      "type": "Paper",
+      "label": "Sun et al. • HR-VILAGE data descriptor",
+      "url": "https://doi.org/10.1038/s41597-026-08752-5"
+    },
+    {
+      "source_id": "DMID20",
+      "type": "Paper",
+      "label": "DMID 20-0005 • primary report",
+      "url": "https://doi.org/10.1038/s41541-026-01601-x"
+    },
+    {
+      "source_id": "CC-SUB",
+      "type": "Sponsor report",
+      "label": "Cocrystal • clinical update, 31 December 2024",
+      "url": "https://ir.cocrystalpharma.com/press-releases/detail/199/cocrystal-pharma-to-extend-phase-2a-influenza-challenge"
+    },
+    {
+      "source_id": "HAYDEN-B",
+      "type": "Paper",
+      "label": "Hayden et al. • influenza B report",
+      "url": "https://doi.org/10.1177/135965350000500305"
+    },
+    {
+      "source_id": "HAYDEN-A",
+      "type": "Paper",
+      "label": "Hayden et al. • influenza A report",
+      "url": "https://jamanetwork.com/journals/jama/fullarticle/191957"
+    },
+    {
+      "source_id": "ENA-62868",
+      "type": "Repository",
+      "label": "ENA • PRJEB62868 project",
+      "url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB62868"
+    },
+    {
+      "source_id": "EMU-ACCESS",
+      "type": "Repository",
+      "label": "Zenodo • Emory study deposit, restricted",
+      "url": "https://doi.org/10.5281/zenodo.19472463"
+    },
+    {
+      "source_id": "DREAM-PROJECT",
+      "type": "Repository",
+      "label": "Synapse • Respiratory Viral DREAM Challenge",
+      "url": "https://www.synapse.org/Synapse:syn5647810"
+    },
+    {
+      "source_id": "DUKE-COMP",
+      "type": "Repository",
+      "label": "BioProject • potential companion record",
+      "url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA347853"
+    },
+    {
+      "source_id": "FG-COL",
+      "type": "Repository",
+      "label": "Figshare • collection 7265209",
+      "url": "https://doi.org/10.6084/m9.figshare.c.7265209"
+    },
+    {
+      "source_id": "ZEN-POSTER",
+      "type": "Repository",
+      "label": "Zenodo • poster record",
+      "url": "https://doi.org/10.5281/zenodo.22102476"
+    },
+    {
+      "source_id": "EU-2018-004015-49",
+      "type": "Registry",
+      "label": "EudraCT 2018-004015-49 • FLU010",
+      "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2018-004015-49/BE"
+    },
+    {
+      "source_id": "EU-2016-002134-74",
+      "type": "Registry",
+      "label": "EudraCT 2016-002134-74 • FLU-v-004",
+      "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2016-002134-74/GB"
+    },
+    {
+      "source_id": "EU-2011-005929-49",
+      "type": "Registry",
+      "label": "EudraCT 2011-005929-49 • VX11-787-101",
+      "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2011-005929-49/GB"
+    },
+    {
+      "source_id": "EU-2012-000854-73",
+      "type": "Registry",
+      "label": "EudraCT 2012-000854-73 • TCN-032-002",
+      "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2012-000854-73/GB"
+    },
+    {
+      "source_id": "EU-2013-001983-52",
+      "type": "Registry",
+      "label": "EudraCT 2013-001983-52 • GV28985",
+      "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2013-001983-52/GB"
+    },
+    {
+      "source_id": "EU-2013-004544-32",
+      "type": "Registry",
+      "label": "EudraCT 2013-004544-32 • CT-P27 2.1",
+      "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2013-004544-32/GB"
+    },
+    {
+      "source_id": "EU-2021-003463-97",
+      "type": "Registry",
+      "label": "EudraCT 2021-003463-97 • RVL-VRL01",
+      "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-003463-97/BE"
+    },
+    {
+      "source_id": "EU-2007-004660-47",
+      "type": "Registry",
+      "label": "EudraCT 2007-004660-47 • BCX1812-203",
+      "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2007-004660-47/GB"
+    },
+    {
+      "source_id": "CTIS-2023-505020-57-00",
+      "type": "Registry",
+      "label": "CTIS 2023-505020-57-00",
+      "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2023-505020-57-00"
+    },
+    {
+      "source_id": "CTIS-2024-514832-26-00",
+      "type": "Registry",
+      "label": "CTIS 2024-514832-26-00",
+      "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2024-514832-26-00"
+    },
+    {
+      "source_id": "NCT02950688",
+      "type": "Registry",
+      "label": "NCT02950688",
+      "url": "https://clinicaltrials.gov/study/NCT02950688"
     }
   ],
   "releases": [
@@ -5722,8 +6155,7 @@
       "accession": "GSE52428",
       "study_ids": [
         "P001",
-        "P002",
-        "P003"
+        "P002"
       ],
       "repository": "GEO",
       "role": "Overlap",
@@ -5736,7 +6168,7 @@
       ],
       "records": 649,
       "unit": "GEO samples",
-      "selection_note": "Potential reuse of early Woods H3N2 and H1N1 groups. The GEO study description also discusses clinical validation. Verify sample membership separately.",
+      "selection_note": "Of 649 CEL names, 267 match DEE2 and 380 match DEE3 one to one in GSE73072. Two baseline names are unmatched. These are candidate overlaps. Neither measurement identity nor unique participants can be inferred.",
       "source_ids": [
         "PMID23326326",
         "HROVER",
@@ -5765,11 +6197,12 @@
       ],
       "records": 1896,
       "unit": "influenza observations",
-      "selection_note": "V3 harmonization of six selected entries. Same underlying subjects as the source series.",
+      "selection_note": "Harmonized descriptions of six selected subsets in three GEO series. Paired public record metadata agree. Avoid double counting the original measurements.",
       "source_ids": [
         "HR",
         "HRPUB",
-        "HRPAPER"
+        "HRPAPER",
+        "HR-DESC"
       ],
       "url": "https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/tree/c68349578b97af04d1102eac5ad9f30f85362c53"
     },
@@ -6096,10 +6529,11 @@
       ],
       "records": 119,
       "unit": "assays",
-      "selection_note": "Processed nasal data across two registrations. PRJEB62868 is the linked ENA record.",
+      "selection_note": "Processed nasal data from two registrations. The ENA project PRJEB62868 lists 119 distinct runs with file links. Verify assay-to-run correspondence, terms and arm assignment.",
       "source_ids": [
         "PMID42387215",
-        "GEO-IM"
+        "GEO-IM",
+        "ENA-62868"
       ],
       "url": "https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-13038"
     },
@@ -6774,6 +7208,74 @@
         "ECHO-CODE"
       ],
       "url": "https://doi.org/10.5281/zenodo.17307293"
+    },
+    {
+      "accession": "EGAD00001012227",
+      "study_ids": [
+        "P081"
+      ],
+      "repository": "EGA",
+      "role": "Ancillary",
+      "access": "Managed",
+      "modalities": [
+        "Single-cell RNA"
+      ],
+      "specimens": [
+        "Blood",
+        "Nasal"
+      ],
+      "records": null,
+      "unit": null,
+      "selection_note": "Comparator only. The paper directs readers to controlled raw data. No permission or download assumed.",
+      "source_ids": [
+        "PMID38898278"
+      ],
+      "url": "https://ega-archive.org/datasets/EGAD00001012227"
+    },
+    {
+      "accession": "E-MTAB-12993",
+      "study_ids": [
+        "P081"
+      ],
+      "repository": "ArrayExpress",
+      "role": "Ancillary",
+      "access": "Open",
+      "modalities": [
+        "Bulk RNA-seq"
+      ],
+      "specimens": [
+        "Unresolved"
+      ],
+      "records": 470,
+      "unit": "repository samples",
+      "selection_note": "Comparator only. The paper identifies processed bulk data. Verify the released tissue subset and files.",
+      "source_ids": [
+        "PMID38898278"
+      ],
+      "url": "https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-12993"
+    },
+    {
+      "accession": "COVID19-CellAtlas",
+      "study_ids": [
+        "P081"
+      ],
+      "repository": "Cell Atlas",
+      "role": "Ancillary",
+      "access": "Check terms",
+      "modalities": [
+        "Single-cell RNA"
+      ],
+      "specimens": [
+        "Blood",
+        "Nasal"
+      ],
+      "records": null,
+      "unit": null,
+      "selection_note": "Comparator only. Portal cited for single-cell count matrices. This is a local portal label. Confirm the study version and terms.",
+      "source_ids": [
+        "PMID38898278"
+      ],
+      "url": "https://covid19cellatlas.org/"
     }
   ],
   "counts": [
@@ -6786,7 +7288,15 @@
       "definition": "Subjects in the HR-VILAGE extract GSE73072_H3N2_DEE2.",
       "source_ids": [
         "HR"
-      ]
+      ],
+      "claim_id": "C001",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "HR",
+      "locator": "study_meta.csv, study_ID GSE73072_H3N2_DEE2, num_subjects at pinned revision",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -6797,7 +7307,15 @@
       "definition": "GSE73072 subset in the GEO study design.",
       "source_ids": [
         "GEO-D"
-      ]
+      ],
+      "claim_id": "C002",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "GEO-D",
+      "locator": "Series overall design, DEE2 subset",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -6809,7 +7327,15 @@
       "source_ids": [
         "PMID21901105",
         "PMID23326326"
-      ]
+      ],
+      "claim_id": "C003",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "PMID21901105",
+      "locator": "Abstract, H3N2 volunteers",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -6823,7 +7349,15 @@
       "source_ids": [
         "PMID28595644",
         "PMID23326326"
-      ]
+      ],
+      "claim_id": "C004",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "PMID28595644",
+      "locator": "Abstract Methods, first external validation set",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -6834,7 +7368,15 @@
       "definition": "Subjects in the HR-VILAGE extract GSE73072_H1N1_DEE3.",
       "source_ids": [
         "HR"
-      ]
+      ],
+      "claim_id": "C005",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "HR",
+      "locator": "study_meta.csv, study_ID GSE73072_H1N1_DEE3, num_subjects at pinned revision",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -6845,7 +7387,15 @@
       "definition": "GSE73072 subset in the GEO study design.",
       "source_ids": [
         "GEO-D"
-      ]
+      ],
+      "claim_id": "C006",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "GEO-D",
+      "locator": "Series overall design, DEE3 subset",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -6856,7 +7406,15 @@
       "definition": "Published H1N1 group. Provisional DEE3 assignment.",
       "source_ids": [
         "PMID23326326"
-      ]
+      ],
+      "claim_id": "C007",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "PMID23326326",
+      "locator": "Results, Healthy Volunteers, H1N1 group",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -6867,7 +7425,15 @@
       "definition": "Subjects in the HR-VILAGE extract GSE73072_H1N1_DEE4.",
       "source_ids": [
         "HR"
-      ]
+      ],
+      "claim_id": "C008",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "HR",
+      "locator": "study_meta.csv, study_ID GSE73072_H1N1_DEE4, num_subjects at pinned revision",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -6878,7 +7444,15 @@
       "definition": "GSE73072 subset in the GEO study design.",
       "source_ids": [
         "GEO-D"
-      ]
+      ],
+      "claim_id": "C009",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "GEO-D",
+      "locator": "Series overall design, DEE4 subset",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -6889,7 +7463,15 @@
       "definition": "Subjects in the HR-VILAGE extract GSE73072_H3N2_DEE5.",
       "source_ids": [
         "HR"
-      ]
+      ],
+      "claim_id": "C010",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "HR",
+      "locator": "study_meta.csv, study_ID GSE73072_H3N2_DEE5, num_subjects at pinned revision",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -6900,7 +7482,15 @@
       "definition": "GSE73072 subset in the GEO study design.",
       "source_ids": [
         "GEO-D"
-      ]
+      ],
+      "claim_id": "C011",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "GEO-D",
+      "locator": "Series overall design, DEE5 subset",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -6912,7 +7502,15 @@
       "source_ids": [
         "PMID26933666",
         "DUKE"
-      ]
+      ],
+      "claim_id": "C012",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "PMID26933666",
+      "locator": "Methods, Human Viral Challenges",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -6923,7 +7521,15 @@
       "definition": "HR-VILAGE subjects in the GSE61754 extract.",
       "source_ids": [
         "HR"
-      ]
+      ],
+      "claim_id": "C013",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "HR",
+      "locator": "study_meta.csv, study_ID GSE61754, num_subjects at pinned revision",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -6934,7 +7540,15 @@
       "definition": "Main trial comparison, 11 vaccinees and 11 controls. Distinguish earlier safety volunteers.",
       "source_ids": [
         "PMID22441650"
-      ]
+      ],
+      "claim_id": "C014",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "PMID22441650",
+      "locator": "Abstract Results, two comparison groups of 11",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -6945,7 +7559,15 @@
       "definition": "Subjects in the HR-VILAGE extract GSE90732.",
       "source_ids": [
         "HR"
-      ]
+      ],
+      "claim_id": "C015",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "HR",
+      "locator": "study_meta.csv, study_ID GSE90732, num_subjects at pinned revision",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -6956,7 +7578,15 @@
       "definition": "Watson clinical trial. The array series represents a subset.",
       "source_ids": [
         "PMID25645025"
-      ]
+      ],
+      "claim_id": "C016",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "PMID25645025",
+      "locator": "Clinical study, opening paragraph",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -6968,7 +7598,15 @@
       "definition": "Wearable influenza analysis, after exclusions. The exact programme crosswalk is provisional.",
       "source_ids": [
         "PMID34586364"
-      ]
+      ],
+      "claim_id": "C017",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "PMID34586364",
+      "locator": "Results, Study Summary, influenza models after preprocessing",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -6979,7 +7617,15 @@
       "definition": "Registry reports actual enrollment.",
       "source_ids": [
         "NCT04204993"
-      ]
+      ],
+      "claim_id": "C018",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "NCT04204993",
+      "locator": "Study design, actual enrollment",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": "NCT04204993"
     },
     {
       "study_ids": [
@@ -6991,7 +7637,15 @@
       "definition": "Rosenheim H3N2 analysis. Blood samples came from 19 people and nasal samples from 17. Check overlap with the later combined study.",
       "source_ids": [
         "PMID39616162"
-      ]
+      ],
+      "claim_id": "C019",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "PMID39616162",
+      "locator": "Methods, Human challenge and patient cohorts, H3N2 group",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -7001,8 +7655,17 @@
       "people": 42,
       "definition": "Influenza arm reported by Paterson. The umbrella registration covers other arms.",
       "source_ids": [
-        "PMID34256007"
-      ]
+        "PMID34256007",
+        "PATERSON"
+      ],
+      "claim_id": "C020",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "PATERSON",
+      "locator": "Accepted manuscript page 7, Results and Figure 1a and b",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -7010,10 +7673,19 @@
       ],
       "population": "Profiled",
       "people": 12,
-      "definition": "Paired CD8 analysis reported in the paper. Reconcile with seven distinct patient labels in the GEO metadata.",
+      "definition": "Paired CD8 analysis reported in the paper. Verify the relationship between 7 structured labels and 12 descriptive codes.",
       "source_ids": [
-        "PMID34256007"
-      ]
+        "PMID34256007",
+        "PATERSON"
+      ],
+      "claim_id": "C021",
+      "basis": "Observed",
+      "parent_claim": "C020",
+      "locator_source": "PATERSON",
+      "locator": "Accepted manuscript page 10, RNA sequencing comparison and Supplementary Figure 3b and c",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -7024,7 +7696,15 @@
       "definition": "Combined H3N2 population from two registrations. Never add to the parent studies.",
       "source_ids": [
         "PMID42387215"
-      ]
+      ],
+      "claim_id": "C022",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "PMID42387215",
+      "locator": "Main, opening paragraph on influenza participants",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -7035,7 +7715,15 @@
       "definition": "Nasal material sent for sequencing.",
       "source_ids": [
         "PMID42387215"
-      ]
+      ],
+      "claim_id": "C023",
+      "basis": "Observed",
+      "parent_claim": "C022",
+      "locator_source": "PMID42387215",
+      "locator": "Methods, Transcriptional profiling, nasal participants",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -7047,7 +7735,15 @@
       "source_ids": [
         "PMID42387215",
         "PMID39616162"
-      ]
+      ],
+      "claim_id": "C024",
+      "basis": "Observed",
+      "parent_claim": "C022",
+      "locator_source": "PMID42387215",
+      "locator": "Methods, Transcriptional profiling, blood participants",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -7058,7 +7754,15 @@
       "definition": "Broderick reports the broader two-study population for a separate ancillary analysis. Do not replace the 27 in Papargyris.",
       "source_ids": [
         "PMID42277039"
-      ]
+      ],
+      "claim_id": "C025",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "PMID42277039",
+      "locator": "Results, first paragraph and Figure 1",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -7070,7 +7774,15 @@
       "source_ids": [
         "PMID38729196",
         "NCT03883113"
-      ]
+      ],
+      "claim_id": "C026",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "PMID38729196",
+      "locator": "Abstract Findings, random allocation",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -7081,7 +7793,15 @@
       "definition": "Volunteers who entered the challenge period.",
       "source_ids": [
         "PMID38729196"
-      ]
+      ],
+      "claim_id": "C027",
+      "basis": "Observed",
+      "parent_claim": "C026",
+      "locator_source": "PMID38729196",
+      "locator": "Abstract Findings, entry into challenge period",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -7092,7 +7812,15 @@
       "definition": "GSE299820 design reports 45 placebo and 69 vaccinated participants.",
       "source_ids": [
         "GEO-B"
-      ]
+      ],
+      "claim_id": "C028",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "GEO-B",
+      "locator": "Series overall design, placebo and vaccinated groups, 45 plus 69",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -7104,7 +7832,15 @@
       "source_ids": [
         "PMID25416753",
         "PMID30953061"
-      ]
+      ],
+      "claim_id": "C029",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "PMID30953061",
+      "locator": "Sequential study, Table 1 and preceding text on returnees from the first cohort",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -7116,7 +7852,15 @@
       "definition": "Combined PBL transcriptomics analysis.",
       "source_ids": [
         "PMID31088926"
-      ]
+      ],
+      "claim_id": "C030",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "PMID31088926",
+      "locator": "Abstract, combined expression analysis",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -7128,7 +7872,15 @@
       "definition": "Returning volunteers who contributed distinct episodes to both NIH protocols.",
       "source_ids": [
         "PMID30953061"
-      ]
+      ],
+      "claim_id": "C031",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "PMID30953061",
+      "locator": "Abstract Methods, sequential enrollment",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -7136,22 +7888,38 @@
       ],
       "population": "Analyzed",
       "people": 65,
-      "definition": "FLU-PRO diary analysis.",
+      "definition": "Diary report population. The symptomatic subset is smaller.",
       "source_ids": [
         "PMID30055573"
-      ]
+      ],
+      "claim_id": "C032",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "PMID30055573",
+      "locator": "Methods, Sample, and abstract Results",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
         "P015"
       ],
-      "population": "Challenged",
+      "population": "Analyzed",
       "people": 65,
-      "definition": "Challenged participants in the primary antibody analysis. The registry lists 74 enrolled.",
+      "definition": "Primary analysis after six post-challenge exclusions. Keep separate from diary analyses.",
       "source_ids": [
         "PMID27094330",
         "NCT01971255"
-      ]
+      ],
+      "claim_id": "C033",
+      "basis": "Observed",
+      "parent_claim": "C082",
+      "locator_source": "PMID27094330",
+      "locator": "Figure 1 flow diagram and Table 1 title",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -7163,7 +7931,15 @@
       "source_ids": [
         "PMID38193710",
         "PMID40768601"
-      ]
+      ],
+      "claim_id": "C034",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "PMID38193710",
+      "locator": "Study design, combined cohorts",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -7174,7 +7950,15 @@
       "definition": "Multicenter total. Duke’s site-specific number remains unknown.",
       "source_ids": [
         "PMID36702771"
-      ]
+      ],
+      "claim_id": "C035",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "PMID36702771",
+      "locator": "Abstract Results, challenged participants",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -7186,7 +7970,15 @@
       "source_ids": [
         "PMID33044226",
         "PMID41939909"
-      ]
+      ],
+      "claim_id": "C036",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "PMID41939909",
+      "locator": "Methods, Mass cytometry and clinical cohorts, Study A",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -7197,7 +7989,15 @@
       "definition": "H1N1 clinical cohort, also used in the cytometry analysis.",
       "source_ids": [
         "PMID33044226"
-      ]
+      ],
+      "claim_id": "C037",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "PMID33044226",
+      "locator": "Abstract, 35-person cohort",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -7208,7 +8008,15 @@
       "definition": "Randomized population.",
       "source_ids": [
         "PMID31978354"
-      ]
+      ],
+      "claim_id": "C038",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "PMID31978354",
+      "locator": "Abstract Results, random assignment",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -7219,7 +8027,15 @@
       "definition": "Challenge population across three groups.",
       "source_ids": [
         "PMID31978354"
-      ]
+      ],
+      "claim_id": "C039",
+      "basis": "Observed",
+      "parent_claim": "C038",
+      "locator_source": "PMID31978354",
+      "locator": "Abstract Results, eligible participants after randomization",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -7230,7 +8046,15 @@
       "definition": "Study B in the derived cytometry analysis.",
       "source_ids": [
         "PMID41939909"
-      ]
+      ],
+      "claim_id": "C040",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "PMID41939909",
+      "locator": "Methods, Mass cytometry and clinical cohorts, Study B",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -7241,7 +8065,15 @@
       "definition": "Second Muller validation set, qRT-PCR in the placebo subgroup.",
       "source_ids": [
         "PMID28595644"
-      ]
+      ],
+      "claim_id": "C041",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "PMID28595644",
+      "locator": "Abstract Methods, second validation set",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -7252,7 +8084,15 @@
       "definition": "Donors only. The registry includes contacts.",
       "source_ids": [
         "PMID32658939"
-      ]
+      ],
+      "claim_id": "C042",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "PMID32658939",
+      "locator": "Abstract, donors",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -7263,7 +8103,15 @@
       "definition": "Pilot donors.",
       "source_ids": [
         "PMID22131338"
-      ]
+      ],
+      "claim_id": "C043",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "PMID22131338",
+      "locator": "Abstract Results, donors",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -7274,7 +8122,15 @@
       "definition": "Excludes 35 controls. Potential overlap with EMIT.",
       "source_ids": [
         "PMID30445563"
-      ]
+      ],
+      "claim_id": "C044",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "PMID30445563",
+      "locator": "Abstract Results, challenged group",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -7285,7 +8141,15 @@
       "definition": "Shetty report only. The full Emory registry includes additional participants.",
       "source_ids": [
         "PMID39589151"
-      ]
+      ],
+      "claim_id": "C045",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "PMID39589151",
+      "locator": "Abstract and Figure 1, study participants",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -7296,7 +8160,15 @@
       "definition": "Adult challenge validation set.",
       "source_ids": [
         "FLUPRINT"
-      ]
+      ],
+      "claim_id": "C046",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "FLUPRINT",
+      "locator": "Record description, CHIM validation cohort",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -7307,7 +8179,15 @@
       "definition": "15 vaccine and 13 placebo participants.",
       "source_ids": [
         "PMID25994549"
-      ]
+      ],
+      "claim_id": "C047",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "PMID25994549",
+      "locator": "Abstract, comparison groups of 15 and 13",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -7319,7 +8199,15 @@
       "source_ids": [
         "PMID32194999",
         "NCT03180801"
-      ]
+      ],
+      "claim_id": "C048",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "PMID32194999",
+      "locator": "Results, Demographics and study population",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -7330,7 +8218,15 @@
       "definition": "Reported by Han and colleagues.",
       "source_ids": [
         "PMID30770534"
-      ]
+      ],
+      "claim_id": "C049",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "PMID30770534",
+      "locator": "Abstract Results, challenged participants",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -7341,7 +8237,15 @@
       "definition": "Randomized and challenged.",
       "source_ids": [
         "PMID33211860"
-      ]
+      ],
+      "claim_id": "C050",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "PMID33211860",
+      "locator": "Abstract Results, randomized group",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -7352,7 +8256,15 @@
       "definition": "Combined challenge phase completion across two trials.",
       "source_ids": [
         "PMID28005959"
-      ]
+      ],
+      "claim_id": "C051",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "PMID28005959",
+      "locator": "Results, Study Population, challenge phase completers",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -7363,7 +8275,15 @@
       "definition": "Trevejo publication, crosswalk to the registry provisional.",
       "source_ids": [
         "PMID29244026"
-      ]
+      ],
+      "claim_id": "C052",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "PMID29244026",
+      "locator": "Abstract Methods, healthy volunteers",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -7375,7 +8295,15 @@
       "source_ids": [
         "PMID28639229",
         "PMID28807912"
-      ]
+      ],
+      "claim_id": "C053",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "PMID28639229",
+      "locator": "Abstract Methods, all subjects",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -7387,7 +8315,15 @@
       "source_ids": [
         "PMID30053042",
         "NCT02588521"
-      ]
+      ],
+      "claim_id": "C054",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "PMID30053042",
+      "locator": "Abstract Results, total participants",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -7398,7 +8334,15 @@
       "definition": "Influenza study only. Three of 55 enrolled in this part withdrew before challenge.",
       "source_ids": [
         "PMID29567461"
-      ]
+      ],
+      "claim_id": "C055",
+      "basis": "Observed",
+      "parent_claim": "C086",
+      "locator_source": "PMID29567461",
+      "locator": "Results 3.1, Study 2 disposition",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -7409,7 +8353,15 @@
       "definition": "Participants randomized to three groups.",
       "source_ids": [
         "PMID39655168"
-      ]
+      ],
+      "claim_id": "C056",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "PMID39655168",
+      "locator": "Results, influenza challenge study population",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -7420,7 +8372,15 @@
       "definition": "Intent-to-treat population of 40, 38 and 41.",
       "source_ids": [
         "PMID39655168"
-      ]
+      ],
+      "claim_id": "C057",
+      "basis": "Observed",
+      "parent_claim": "C056",
+      "locator_source": "PMID39655168",
+      "locator": "Figure 1, enrolled to intent-to-treat flow, page 5",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -7432,7 +8392,15 @@
       "source_ids": [
         "PMID40593264",
         "NCT05507567"
-      ]
+      ],
+      "claim_id": "C058",
+      "basis": "Observed",
+      "parent_claim": "C087",
+      "locator_source": "PMID40593264",
+      "locator": "Abstract Results, per-protocol population",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -7443,7 +8411,15 @@
       "definition": "Randomized and treated population.",
       "source_ids": [
         "PMID41060047"
-      ]
+      ],
+      "claim_id": "C059",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "PMID41060047",
+      "locator": "Results, Participant Disposition, Figure 1 and Table 1",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -7454,7 +8430,15 @@
       "definition": "Per-protocol analysis set.",
       "source_ids": [
         "PMID41060047"
-      ]
+      ],
+      "claim_id": "C060",
+      "basis": "Observed",
+      "parent_claim": "C059",
+      "locator_source": "PMID41060047",
+      "locator": "Results, Participant Disposition, per-protocol set",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -7465,7 +8449,15 @@
       "definition": "Two study parts, 20 and 141 participants.",
       "source_ids": [
         "PMID43010566"
-      ]
+      ],
+      "claim_id": "C061",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "PMID43010566",
+      "locator": "Results, Participants, parts 1 and 2",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -7476,7 +8468,15 @@
       "definition": "Initial vaccine and control allocation.",
       "source_ids": [
         "PMID34323977"
-      ]
+      ],
+      "claim_id": "C062",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "PMID34323977",
+      "locator": "Results, Vaccine Safety, randomized participants",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -7489,7 +8489,15 @@
         "M2SR",
         "PMID34323977",
         "PMC6810285"
-      ]
+      ],
+      "claim_id": "C063",
+      "basis": "Observed",
+      "parent_claim": "C062",
+      "locator_source": "PMC6810285",
+      "locator": "Conference report, Methods, Figures 1 and 2",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -7500,7 +8508,15 @@
       "definition": "Sum of 55, 48 and 52 per-protocol participants across three groups.",
       "source_ids": [
         "PMID41259791"
-      ]
+      ],
+      "claim_id": "C064",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "PMID41259791",
+      "locator": "Abstract Results, three per-protocol groups of 55, 48 and 52",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -7513,7 +8529,15 @@
         "CMU-PMBC",
         "CCP-SCOPE",
         "PMID17101814"
-      ]
+      ],
+      "claim_id": "C065",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "CCP-SCOPE",
+      "locator": "Five-study comparison, PMBC column, sample size",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -7525,7 +8549,15 @@
       "source_ids": [
         "CMU-PMBC",
         "CCP-SCOPE"
-      ]
+      ],
+      "claim_id": "C066",
+      "basis": "Observed",
+      "parent_claim": "C065",
+      "locator_source": "CMU-PMBC",
+      "locator": "Study description, influenza subgroup",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -7536,7 +8568,15 @@
       "definition": "Janicki-Deverts analysis across both pathogens. The retained influenza count needs confirmation.",
       "source_ids": [
         "PMID17055218"
-      ]
+      ],
+      "claim_id": "C067",
+      "basis": "Observed",
+      "parent_claim": "C065",
+      "locator_source": "PMID17055218",
+      "locator": "Abstract, participants exposed to either respiratory virus",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -7544,10 +8584,19 @@
       ],
       "population": "Enrolled",
       "people": 75,
-      "definition": "Adults enrolled in the earlier Pittsburgh stress and cytokine study.",
+      "definition": "Enrolled adults in the earlier Pittsburgh stress and cytokine study.",
       "source_ids": [
+        "PMID10204970",
         "COHEN-FULL"
-      ]
+      ],
+      "claim_id": "C068",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "COHEN-FULL",
+      "locator": "Methods, Subjects, page 176",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -7555,11 +8604,19 @@
       ],
       "population": "Analyzed",
       "people": 55,
-      "definition": "Participants with complete study variables in Cohen’s 1999 analysis.",
+      "definition": "Adults with complete observations in the Pittsburgh stress and cytokine analysis.",
       "source_ids": [
         "PMID10204970",
         "COHEN-FULL"
-      ]
+      ],
+      "claim_id": "C069",
+      "basis": "Observed",
+      "parent_claim": "C068",
+      "locator_source": "COHEN-FULL",
+      "locator": "Methods, Subjects, page 176",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -7570,7 +8627,15 @@
       "definition": "IL-10 assessment with 11 allergic and 14 nonallergic participants. Confirm the overlap with other Pittsburgh reports.",
       "source_ids": [
         "PMID10359884"
-      ]
+      ],
+      "claim_id": "C070",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "PMID10359884",
+      "locator": "Abstract Methods, allergy groups of 11 and 14",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -7581,7 +8646,15 @@
       "definition": "McMichael clinical study with a T-cell immunity comparison.",
       "source_ids": [
         "PMID6602294"
-      ]
+      ],
+      "claim_id": "C071",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "PMID6602294",
+      "locator": "Abstract, volunteer count",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -7592,7 +8665,15 @@
       "definition": "Reichman challenge group only. The separate 22 vaccine participants are outside the working set.",
       "source_ids": [
         "PMID231094"
-      ]
+      ],
+      "claim_id": "C072",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "PMID231094",
+      "locator": "Abstract, challenge group",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -7603,7 +8684,15 @@
       "definition": "Hayden serial inflammatory-marker analysis.",
       "source_ids": [
         "PMID9449698"
-      ]
+      ],
+      "claim_id": "C073",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "PMID9449698",
+      "locator": "Abstract, serial sample cohort",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -7614,7 +8703,15 @@
       "definition": "Fritz nasal immune substudy.",
       "source_ids": [
         "PMID10438343"
-      ]
+      ],
+      "claim_id": "C074",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "PMID10438343",
+      "locator": "Abstract, serial sample cohort",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -7626,7 +8723,15 @@
       "source_ids": [
         "PMID34423369",
         "GIURGEA"
-      ]
+      ],
+      "claim_id": "C075",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "PMID34423369",
+      "locator": "Abstract Methods, four-study population",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -7638,7 +8743,15 @@
       "source_ids": [
         "PMID36465279",
         "SCHOTT"
-      ]
+      ],
+      "claim_id": "C076",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "PMID36465279",
+      "locator": "Limitations of the study, PROMETHEUS cohort",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -7650,7 +8763,15 @@
       "source_ids": [
         "PMID41593234",
         "ECHO-REPORT"
-      ]
+      ],
+      "claim_id": "C077",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "PMID41593234",
+      "locator": "Results, epigenomic study, influenza placebo subgroup",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -7662,7 +8783,15 @@
       "source_ids": [
         "PMID39225561",
         "ECHO-13"
-      ]
+      ],
+      "claim_id": "C078",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "PMID39225561",
+      "locator": "Methods, Influenza A H3N2, FLU010 subset",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -7676,7 +8805,15 @@
         "ECHO-GEO",
         "ECHO-REPORT",
         "ECHO-REF"
-      ]
+      ],
+      "claim_id": "C079",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "ECHO-BP",
+      "locator": "BioProject description, group ii",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     },
     {
       "study_ids": [
@@ -7687,24 +8824,348 @@
       "definition": "Influenza group recruited in Grzesiak. The wearable analysis retained 31. Exclude the separate rhinovirus group.",
       "source_ids": [
         "PMID34586364"
-      ]
+      ],
+      "claim_id": "C080",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "PMID34586364",
+      "locator": "Abstract, Design, Setting, and Participants",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
+    },
+    {
+      "study_ids": [
+        "P015"
+      ],
+      "population": "Enrolled",
+      "people": 74,
+      "definition": "Primary study enrollment before three exclusions.",
+      "source_ids": [
+        "PMID27094330",
+        "NCT01971255"
+      ],
+      "claim_id": "C081",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "PMID27094330",
+      "locator": "Figure 1 caption, enrollment",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": "NCT01971255"
+    },
+    {
+      "study_ids": [
+        "P015"
+      ],
+      "population": "Challenged",
+      "people": 71,
+      "definition": "31 and 40 in the two groups after the three pre-challenge exclusions.",
+      "source_ids": [
+        "PMID27094330"
+      ],
+      "claim_id": "C082",
+      "basis": "Observed",
+      "parent_claim": "C081",
+      "locator_source": "PMID27094330",
+      "locator": "Figure 1 caption, challenged groups of 31 and 40",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
+    },
+    {
+      "study_ids": [
+        "P015"
+      ],
+      "population": "Symptomatic",
+      "people": 61,
+      "definition": "Participants reporting symptoms in the diary analysis.",
+      "source_ids": [
+        "PMID30055573"
+      ],
+      "claim_id": "C083",
+      "basis": "Observed",
+      "parent_claim": "C032",
+      "locator_source": "PMID30055573",
+      "locator": "Abstract Results, symptomatic subgroup",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
+    },
+    {
+      "study_ids": [
+        "P038"
+      ],
+      "population": "Enrolled",
+      "people": 66,
+      "definition": "Registration total including both sentinel and main study participants.",
+      "source_ids": [
+        "NCT03220048"
+      ],
+      "claim_id": "C084",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "NCT03220048",
+      "locator": "Study design, actual enrollment",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": "NCT03220048"
+    },
+    {
+      "study_ids": [
+        "P038"
+      ],
+      "population": "Sentinel",
+      "people": 11,
+      "definition": "Registry cohort A started. Do not add this group to the published main study comparison.",
+      "source_ids": [
+        "NCT03220048"
+      ],
+      "claim_id": "C085",
+      "basis": "Observed",
+      "parent_claim": "C084",
+      "locator_source": "NCT03220048",
+      "locator": "Results, Participant Flow, cohort A started",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
+    },
+    {
+      "study_ids": [
+        "P038"
+      ],
+      "population": "Enrolled",
+      "people": 55,
+      "definition": "Published influenza Study 2 before three withdrawals. Registry cohort B starts in groups of 27 and 28.",
+      "source_ids": [
+        "PMID29567461",
+        "NCT03220048"
+      ],
+      "claim_id": "C086",
+      "basis": "Observed",
+      "parent_claim": "C084",
+      "locator_source": "PMID29567461",
+      "locator": "Results 3.1, Study 2 disposition",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
+    },
+    {
+      "study_ids": [
+        "P040"
+      ],
+      "population": "Enrolled",
+      "people": 104,
+      "definition": "Paper and registered enrollment for the trial.",
+      "source_ids": [
+        "PMID40593264",
+        "NCT05507567"
+      ],
+      "claim_id": "C087",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "PMID40593264",
+      "locator": "Abstract Results, total enrolled",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": "NCT05507567"
+    },
+    {
+      "study_ids": [
+        "P040"
+      ],
+      "population": "Entered period",
+      "people": 101,
+      "definition": "Registry participant flow, second period starts in groups of 30, 31 and 40.",
+      "source_ids": [
+        "NCT05507567"
+      ],
+      "claim_id": "C088",
+      "basis": "Observed",
+      "parent_claim": "C087",
+      "locator_source": "NCT05507567",
+      "locator": "Results, Participant Flow, second period started",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
+    },
+    {
+      "study_ids": [
+        "P044"
+      ],
+      "population": "Enrolled",
+      "people": 285,
+      "definition": "Final registry enrollment. Reconcile the population covered by the report before nesting counts.",
+      "source_ids": [
+        "ISRCTN13789612"
+      ],
+      "claim_id": "C089",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "ISRCTN13789612",
+      "locator": "Registry, Total final enrolment",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
+    },
+    {
+      "study_ids": [
+        "P073"
+      ],
+      "population": "Enrolled",
+      "people": 65,
+      "definition": "Final enrollment reported by the registry. This does not establish eligible observations.",
+      "source_ids": [
+        "ISRCTN13284643"
+      ],
+      "claim_id": "C090",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "ISRCTN13284643",
+      "locator": "Registry PDF page 6, Total final enrolment",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
+    },
+    {
+      "study_ids": [
+        "P083"
+      ],
+      "population": "Enrolled",
+      "people": 117,
+      "definition": "Total volunteers across the prevention and treatment studies.",
+      "source_ids": [
+        "PMID10517426",
+        "HAYDEN-A"
+      ],
+      "claim_id": "C091",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "PMID10517426",
+      "locator": "Abstract Participants",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
+    },
+    {
+      "study_ids": [
+        "P083"
+      ],
+      "population": "Prevention",
+      "people": 37,
+      "definition": "Prevention comparison. Sum of 12, 12 and 13 assigned.",
+      "source_ids": [
+        "PMID10517426",
+        "HAYDEN-A"
+      ],
+      "claim_id": "C092",
+      "basis": "Observed",
+      "parent_claim": "C091",
+      "locator_source": "PMID10517426",
+      "locator": "Abstract Interventions, three prevention groups",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
+    },
+    {
+      "study_ids": [
+        "P083"
+      ],
+      "population": "Treatment",
+      "people": 80,
+      "definition": "Treatment comparison. Five groups of 16 assigned.",
+      "source_ids": [
+        "PMID10517426",
+        "HAYDEN-A"
+      ],
+      "claim_id": "C093",
+      "basis": "Observed",
+      "parent_claim": "C091",
+      "locator_source": "PMID10517426",
+      "locator": "Abstract Interventions, five treatment groups",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
+    },
+    {
+      "study_ids": [
+        "P084"
+      ],
+      "population": "Treatment",
+      "people": 60,
+      "definition": "Influenza B treatment study A only.",
+      "source_ids": [
+        "PMID11075941",
+        "HAYDEN-B"
+      ],
+      "claim_id": "C094",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "PMID11075941",
+      "locator": "Abstract, treatment study A",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
+    },
+    {
+      "study_ids": [
+        "P084"
+      ],
+      "population": "Treatment",
+      "people": 117,
+      "definition": "Influenza B treatment study B only.",
+      "source_ids": [
+        "PMID11075941",
+        "HAYDEN-B"
+      ],
+      "claim_id": "C095",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "PMID11075941",
+      "locator": "Abstract, treatment study B",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
+    },
+    {
+      "study_ids": [
+        "P084"
+      ],
+      "population": "Prevention",
+      "people": 58,
+      "definition": "Influenza B prevention study C only.",
+      "source_ids": [
+        "PMID11075941",
+        "HAYDEN-B"
+      ],
+      "claim_id": "C096",
+      "basis": "Observed",
+      "parent_claim": null,
+      "locator_source": "PMID11075941",
+      "locator": "Abstract, prevention study C",
+      "trace_status": "Located",
+      "checked_on": "2026-12-22",
+      "registry_total": null
     }
   ],
   "overlaps": [
     {
       "study_ids": [
         "P001",
-        "P002",
-        "P003"
+        "P002"
       ],
-      "relationship": "Ambiguous release",
-      "interpretation": "GSE52428 overlaps the earlier Woods series. HR names DEE2 and DEE4. The paper reports 17 H3N2 and 24 H1N1 participants, consistent with the DEE2 and DEE3 GEO counts. Keep H1N1 unassigned until checked.",
+      "relationship": "Candidate measurement overlap",
+      "interpretation": "The duplicate map names DEE4, but 647 one-to-one CEL name matches point to DEE2 and DEE3. Keep two unmatched baseline entries unresolved. Do not merge or delete measurements based on names.",
       "source_ids": [
         "HROVER",
         "GEO-D",
         "GEO-5",
         "PMID23326326"
-      ]
+      ],
+      "overlap_id": "O001",
+      "link_type": "Measurement",
+      "locator": "GEO supplementary filenames and aggregate comparison, GSE52428",
+      "assessment": "Pending"
     },
     {
       "study_ids": [
@@ -7720,7 +9181,11 @@
         "GEO-X",
         "GEO-5",
         "PMID23326326"
-      ]
+      ],
+      "overlap_id": "O002",
+      "link_type": "Reanalysis",
+      "locator": "Muller abstract Methods and validation set descriptions",
+      "assessment": "Pending"
     },
     {
       "study_ids": [
@@ -7733,8 +9198,14 @@
       "source_ids": [
         "PMID34256007",
         "PMID42387215",
-        "GEO-IM"
-      ]
+        "GEO-IM",
+        "NCT02755948",
+        "NCT04204993"
+      ],
+      "overlap_id": "O003",
+      "link_type": "Registration",
+      "locator": "ClinicalTrials.gov registration IDs, Papargyris Ethics statement and study design",
+      "assessment": "Pending"
     },
     {
       "study_ids": [
@@ -7745,7 +9216,11 @@
       "interpretation": "Seven volunteers participated twice. Keep distinct episodes and use a verified person-level crosswalk before any combined count or train/test split.",
       "source_ids": [
         "PMID30953061"
-      ]
+      ],
+      "overlap_id": "O004",
+      "link_type": "Participants",
+      "locator": "Sequential study abstract Methods and Table 1",
+      "assessment": "Pending"
     },
     {
       "study_ids": [
@@ -7759,7 +9234,11 @@
         "PMID38193710",
         "NCT01971255",
         "NCT03845231"
-      ]
+      ],
+      "overlap_id": "O005",
+      "link_type": "Registration",
+      "locator": "Report Methods, cited registration and registry start dates",
+      "assessment": "Pending"
     },
     {
       "study_ids": [
@@ -7771,7 +9250,11 @@
       "source_ids": [
         "PMID41939909",
         "GITHUB-CY"
-      ]
+      ],
+      "overlap_id": "O006",
+      "link_type": "Reanalysis",
+      "locator": "Mass cytometry and clinical cohorts, studies A and B",
+      "assessment": "Pending"
     },
     {
       "study_ids": [
@@ -7783,7 +9266,11 @@
       "source_ids": [
         "PMID32658939",
         "PMID30445563"
-      ]
+      ],
+      "overlap_id": "O007",
+      "link_type": "Participants",
+      "locator": "Donor group definitions in both abstracts",
+      "assessment": "Pending"
     },
     {
       "study_ids": [
@@ -7796,20 +9283,29 @@
       "source_ids": [
         "PMID22286307",
         "PMID23326326"
-      ]
+      ],
+      "overlap_id": "O008",
+      "link_type": "Participants",
+      "locator": "Cohort descriptions and Woods report, H3N2 and H1N1 groups",
+      "assessment": "Pending"
     },
     {
       "study_ids": [
         "P007",
         "P053"
       ],
-      "relationship": "Possible alias",
-      "interpretation": "A Duke-sponsored UK registry entry and the PROMETHEUS programme have similar dates and objectives. Confirm the protocol ID and relationship to the wearable publication.",
+      "relationship": "Probable alias",
+      "interpretation": "The registry and UK ethics entry have the same full title. Schott names PROMETHEUS and cites the same ethics reference, 17/LO/0965. Keep the separate record IDs. Confirm protocol and analysis populations before any person count.",
       "source_ids": [
         "HRA-P",
         "NCT03207152",
-        "PMID34586364"
-      ]
+        "PMID34586364",
+        "PMID36465279"
+      ],
+      "overlap_id": "O009",
+      "link_type": "Study",
+      "locator": "HRA full title and REC reference, Schott study ethics, PRESAGE full title",
+      "assessment": "Pending"
     },
     {
       "study_ids": [
@@ -7821,7 +9317,11 @@
       "source_ids": [
         "NCT05436444",
         "NCT07215871"
-      ]
+      ],
+      "overlap_id": "O010",
+      "link_type": "Participants",
+      "locator": "Registry eligibility for the repeat cohort",
+      "assessment": "Pending"
     },
     {
       "study_ids": [
@@ -7833,7 +9333,11 @@
       "source_ids": [
         "PMID33732224",
         "PMID41666202"
-      ]
+      ],
+      "overlap_id": "O011",
+      "link_type": "Reanalysis",
+      "locator": "Study labels in both reanalyses",
+      "assessment": "Pending"
     },
     {
       "study_ids": [
@@ -7848,7 +9352,11 @@
         "PMID11075941",
         "VIV5633",
         "VIV5634"
-      ]
+      ],
+      "overlap_id": "O012",
+      "link_type": "Study",
+      "locator": "Registry archive titles and publication abstracts, agreement uncertain",
+      "assessment": "Pending"
     },
     {
       "study_ids": [
@@ -7862,7 +9370,11 @@
         "PMID40542254",
         "PMID39616162",
         "PMID42387215"
-      ]
+      ],
+      "overlap_id": "O013",
+      "link_type": "Reanalysis",
+      "locator": "Study populations and cited study reports",
+      "assessment": "Pending"
     },
     {
       "study_ids": [
@@ -7874,7 +9386,11 @@
       "source_ids": [
         "PMID28238698",
         "PMID30619110"
-      ]
+      ],
+      "overlap_id": "O014",
+      "link_type": "Measurement",
+      "locator": "Report abstracts, study group descriptions",
+      "assessment": "Pending"
     },
     {
       "study_ids": [
@@ -7888,7 +9404,11 @@
       "source_ids": [
         "PMID30356117",
         "GEO-D"
-      ]
+      ],
+      "overlap_id": "O015",
+      "link_type": "Reanalysis",
+      "locator": "Challenge report and GEO overall design",
+      "assessment": "Pending"
     },
     {
       "study_ids": [
@@ -7908,7 +9428,11 @@
         "PMID25416753",
         "PMID32194999",
         "PMID33211860"
-      ]
+      ],
+      "overlap_id": "O016",
+      "link_type": "Reanalysis",
+      "locator": "Giurgea Methods and references to parent trials",
+      "assessment": "Pending"
     },
     {
       "study_ids": [
@@ -7923,7 +9447,11 @@
         "CCP-SCOPE",
         "PMID10204970",
         "PMID9729523"
-      ]
+      ],
+      "overlap_id": "O017",
+      "link_type": "Study",
+      "locator": "CMU five-study table, PMBC and earlier publication dates",
+      "assessment": "Pending"
     },
     {
       "study_ids": [
@@ -7938,7 +9466,11 @@
         "PMID10438343",
         "VIV1969",
         "VIV1970"
-      ]
+      ],
+      "overlap_id": "O018",
+      "link_type": "Study",
+      "locator": "Clinical archive titles and article publication dates",
+      "assessment": "Pending"
     },
     {
       "study_ids": [
@@ -7954,7 +9486,11 @@
         "PMID29898768",
         "GEO-D",
         "HR"
-      ]
+      ],
+      "overlap_id": "O019",
+      "link_type": "Reanalysis",
+      "locator": "GEO overall design and HR study table at the pinned revision",
+      "assessment": "Pending"
     }
   ],
   "requests": [
@@ -7970,7 +9506,11 @@
       "evidence_note": "Burke provides a request route for nasal protein data. Confirm cohort identifiers for both H3N2 groups.",
       "source_ids": [
         "PMID28238698"
-      ]
+      ],
+      "request_id": "Q001",
+      "owner_role": "Data steward",
+      "status": "Unsent",
+      "next_step": "Verify published contact route, scope and permissions before seeking authorization."
     },
     {
       "study_ids": [
@@ -7984,7 +9524,11 @@
       "evidence_note": "Poore gives a request route for small-RNA data. Do not mistake the linked mRNA arrays for a small-RNA release.",
       "source_ids": [
         "PMID30619110"
-      ]
+      ],
+      "request_id": "Q002",
+      "owner_role": "Data steward",
+      "status": "Unsent",
+      "next_step": "Verify published contact route, scope and permissions before seeking authorization."
     },
     {
       "study_ids": [
@@ -7998,7 +9542,11 @@
       "source_ids": [
         "PMID42387215",
         "R-PAPER"
-      ]
+      ],
+      "request_id": "Q003",
+      "owner_role": "Data steward",
+      "status": "Unsent",
+      "next_step": "Verify published contact route, scope and permissions before seeking authorization."
     },
     {
       "study_ids": [
@@ -8012,7 +9560,11 @@
       "source_ids": [
         "ZEN-IM",
         "ZEN-CODE"
-      ]
+      ],
+      "request_id": "Q004",
+      "owner_role": "Data steward",
+      "status": "Unsent",
+      "next_step": "Verify published contact route, scope and permissions before seeking authorization."
     },
     {
       "study_ids": [
@@ -8026,7 +9578,11 @@
       "source_ids": [
         "PMID40768601",
         "T-PAPER"
-      ]
+      ],
+      "request_id": "Q005",
+      "owner_role": "Curator",
+      "status": "Unsent",
+      "next_step": "Review public supplementary records and log any remaining gap."
     },
     {
       "study_ids": [
@@ -8041,7 +9597,11 @@
         "DRY",
         "GEO-B",
         "PMID40966076"
-      ]
+      ],
+      "request_id": "Q006",
+      "owner_role": "Data steward",
+      "status": "Unsent",
+      "next_step": "Verify published contact route, scope and permissions before seeking authorization."
     },
     {
       "study_ids": [
@@ -8057,7 +9617,11 @@
         "CCP-USE",
         "CCP-KEY",
         "CCP-ICPSR"
-      ]
+      ],
+      "request_id": "Q007",
+      "owner_role": "Data steward",
+      "status": "Unsent",
+      "next_step": "Verify published contact route, scope and permissions before seeking authorization."
     },
     {
       "study_ids": [
@@ -8073,7 +9637,11 @@
         "ECHO-DB",
         "ECHO-REPORT",
         "ECHO-BP"
-      ]
+      ],
+      "request_id": "Q008",
+      "owner_role": "Data steward",
+      "status": "Unsent",
+      "next_step": "Verify published contact route, scope and permissions before seeking authorization."
     },
     {
       "study_ids": [
@@ -8087,7 +9655,11 @@
       "source_ids": [
         "ECHO-13",
         "PMID39225561"
-      ]
+      ],
+      "request_id": "Q009",
+      "owner_role": "Curator",
+      "status": "Unsent",
+      "next_step": "Review public supplementary records and log any remaining gap."
     }
   ],
   "hr_vilage": [
@@ -10397,7 +11969,7 @@
       "terms_level": "Repository",
       "terms_note": "GEO describes broad access and possible submitter claims. Check this series and any linked publications or companions separately.",
       "verified_use": null,
-      "next_step": "The four public influenza subsets match HR-VILAGE in aggregate. Verify reuse terms and determine which release represents each measurement. Exclude other respiratory groups and earlier overlaps.",
+      "next_step": "Check the two unresolved GSE52428 baseline names. Preserve nominal hours and separate the four influenza groups.",
       "acceptance": "The four group totals and time fields match independently. No unresolved group assignments enter the pilot. Verify use terms and retain a single representation per measurement."
     },
     {
@@ -10411,7 +11983,7 @@
       "terms_level": "Repository",
       "terms_note": "GEO describes broad access and possible submitter claims. Check this series and any linked publications or companions separately.",
       "verified_use": null,
-      "next_step": "Explain the three extra records across 105 subject–time pairs in 108 records. Document replicate and validation roles.",
+      "next_step": "Retain all three repeating label and time pairs. Explain them with assay documentation.",
       "acceptance": "All 108 source records are accounted for. Repeat measurements keep distinct keys. No model development subjects are labeled as external validation."
     },
     {
@@ -10425,7 +11997,7 @@
       "terms_level": "Repository",
       "terms_note": "GEO describes broad access and possible submitter claims. Check this series and any linked publications or companions separately.",
       "verified_use": null,
-      "next_step": "Check the public study identifiers and visit definitions against the 22 entries and 88 observations in HR-VILAGE.",
+      "next_step": "Confirm title-derived labels and nominal hours against a study key and vaccination records.",
       "acceptance": "An authoritative person and arm map covers the 88 records. A visit label or row order alone cannot link an individual."
     },
     {
@@ -10439,7 +12011,7 @@
       "terms_level": "Repository",
       "terms_note": "GEO describes broad access and possible submitter claims. Check this series and any linked publications or companions separately.",
       "verified_use": null,
-      "next_step": "Resolve the two NIH protocols and returning participants before defining independent episodes.",
+      "next_step": "Separate study episodes and explain eight extra label and day rows.",
       "acceptance": "Both protocols and repeat episodes have an explicit mapping. Unresolved people remain outside any unique-person count."
     },
     {
@@ -10453,7 +12025,7 @@
       "terms_level": "Repository",
       "terms_note": "GEO describes broad access and possible submitter claims. Check this series and any linked publications or companions separately.",
       "verified_use": null,
-      "next_step": "Reconcile the registry citation and four missing group values. Look for a documented key shared with GSE253686.",
+      "next_step": "Review three extra label and day rows, four missing study groups and tissue-specific label discrepancies.",
       "acceptance": "Every retained blood record has a group and visit assignment. Unlinked records are counted by reason."
     },
     {
@@ -10467,7 +12039,7 @@
       "terms_level": "Repository",
       "terms_note": "GEO describes broad access and possible submitter claims. Check this series and any linked publications or companions separately.",
       "verified_use": null,
-      "next_step": "Check the four nasal date labels against five blood dates. Preserve tissue-specific visits.",
+      "next_step": "Resolve three day discrepancies and three inconsistent study-group labels before pairing tissues.",
       "acceptance": "The publication and source dictionary justify every cross-tissue match. Unpaired visits remain explicit."
     },
     {
@@ -10481,7 +12053,7 @@
       "terms_level": "Repository",
       "terms_note": "GEO describes broad access and possible submitter claims. Check this series and any linked publications or companions separately.",
       "verified_use": null,
-      "next_step": "Find an approved sample-to-visit key and compare the clinical Dryad companion with the 755 bulk records.",
+      "next_step": "Obtain an authorized visit assignment. No usable person and day pair was found in the tested fields.",
       "acceptance": "Reconcile 145 randomized, 118 entering challenge and 114 bulk contributors. No assignment is inferred from file order or the visit schedule."
     },
     {
@@ -10495,7 +12067,7 @@
       "terms_level": "Repository",
       "terms_note": "GEO describes broad access and possible submitter claims. Check this series and any linked publications or companions separately.",
       "verified_use": null,
-      "next_step": "Explain seven distinct public patient labels against the 12-person paired analysis. Identify the role of repeated profiles.",
+      "next_step": "Reconcile 7 structured labels with 12 description codes, sampling fractions and study visits.",
       "acceptance": "A documented subset map distinguishes people, visits and cell fractions. Preserve all source records and account for excluded groups."
     },
     {
@@ -10509,7 +12081,7 @@
       "terms_level": "Repository",
       "terms_note": "EMBL-EBI asks for attribution. Check the terms and scope of the study files and any linked archives.",
       "verified_use": null,
-      "next_step": "Separate the two registrations contributing to the Imperial nasal study and check processed file coverage.",
+      "next_step": "Check the assay and run mapping, registration assignments and terms for each release.",
       "acceptance": "Each retained measurement has a supported study assignment or an explicit combined-study flag. No managed blood data are assumed available."
     },
     {
@@ -10565,7 +12137,7 @@
       "terms_level": "Repository",
       "terms_note": "GEO describes broad access and possible submitter claims. Check this series and any linked publications or companions separately.",
       "verified_use": null,
-      "next_step": "Identify the influenza component of this 92-record mixed release. Check the five reported donors against PRJNA1276501.",
+      "next_step": "Verify five undated candidate records and separate the 72 records outside the title filter.",
       "acceptance": "Non-influenza groups are separated using documented metadata. Keep processed and controlled releases distinct."
     },
     {
@@ -34551,7 +36123,7 @@
       "last_update": "2017-11-29",
       "study_ids": [],
       "decision": "Screened out",
-      "basis": "Live attenuated vaccine or comparator exposure. No wild-type influenza arm identified.",
+      "basis": "Withdrawn with zero enrollment. No cohort to count.",
       "url": "https://clinicaltrials.gov/study/NCT02950688"
     },
     {
@@ -42175,16 +43747,2332 @@
       "identifier": "43130251",
       "source_id": "HISTORY-PM1",
       "route": "Previous search · pm1"
+    },
+    {
+      "database": "DOI",
+      "identifier": "10.1038/s41597-026-08752-5",
+      "source_id": "HR-DESC",
+      "route": "Companion report"
+    },
+    {
+      "database": "DOI",
+      "identifier": "10.1038/s41541-026-01601-x",
+      "source_id": "DMID20",
+      "route": "Registry follow-up"
+    },
+    {
+      "database": "Sponsor",
+      "identifier": "CC-SUB",
+      "source_id": "CC-SUB",
+      "route": "Sponsor report"
+    },
+    {
+      "database": "ENA",
+      "identifier": "PRJEB62868",
+      "source_id": "ENA-62868",
+      "route": "Linked public project"
+    },
+    {
+      "database": "DataCite",
+      "identifier": "10.5281/zenodo.19472463",
+      "source_id": "EMU-ACCESS",
+      "route": "Repository follow-up"
+    },
+    {
+      "database": "Synapse",
+      "identifier": "syn5647810",
+      "source_id": "DREAM-PROJECT",
+      "route": "Companion resource"
+    },
+    {
+      "database": "BioProject",
+      "identifier": "PRJNA347853",
+      "source_id": "DUKE-COMP",
+      "route": "Companion resource"
+    },
+    {
+      "database": "EudraCT",
+      "identifier": "2018-004015-49",
+      "source_id": "EU-2018-004015-49",
+      "route": "Registry follow-up"
+    },
+    {
+      "database": "EudraCT",
+      "identifier": "2016-002134-74",
+      "source_id": "EU-2016-002134-74",
+      "route": "Registry follow-up"
+    },
+    {
+      "database": "EudraCT",
+      "identifier": "2011-005929-49",
+      "source_id": "EU-2011-005929-49",
+      "route": "Registry follow-up"
+    },
+    {
+      "database": "EudraCT",
+      "identifier": "2012-000854-73",
+      "source_id": "EU-2012-000854-73",
+      "route": "Registry follow-up"
+    },
+    {
+      "database": "EudraCT",
+      "identifier": "2013-001983-52",
+      "source_id": "EU-2013-001983-52",
+      "route": "Registry follow-up"
+    },
+    {
+      "database": "EudraCT",
+      "identifier": "2013-004544-32",
+      "source_id": "EU-2013-004544-32",
+      "route": "Registry follow-up"
+    },
+    {
+      "database": "EudraCT",
+      "identifier": "2021-003463-97",
+      "source_id": "EU-2021-003463-97",
+      "route": "Registry follow-up"
+    },
+    {
+      "database": "EudraCT",
+      "identifier": "2007-004660-47",
+      "source_id": "EU-2007-004660-47",
+      "route": "Registry follow-up"
+    },
+    {
+      "database": "CTIS",
+      "identifier": "2023-505020-57-00",
+      "source_id": "CTIS-2023-505020-57-00",
+      "route": "Registry follow-up"
+    },
+    {
+      "database": "CTIS",
+      "identifier": "2024-514832-26-00",
+      "source_id": "CTIS-2024-514832-26-00",
+      "route": "Registry follow-up"
+    }
+  ],
+  "registrations": [
+    {
+      "polis_id": "P005",
+      "source_id": "NCT00993083",
+      "database": "ClinicalTrials.gov",
+      "identifier": "NCT00993083",
+      "relationship": "Linked",
+      "locator": "Identification module, NCT ID"
+    },
+    {
+      "polis_id": "P006",
+      "source_id": "NCT02014870",
+      "database": "ClinicalTrials.gov",
+      "identifier": "NCT02014870",
+      "relationship": "Linked",
+      "locator": "Identification module, NCT ID"
+    },
+    {
+      "polis_id": "P008",
+      "source_id": "NCT04204993",
+      "database": "ClinicalTrials.gov",
+      "identifier": "NCT04204993",
+      "relationship": "Linked",
+      "locator": "Identification module, NCT ID"
+    },
+    {
+      "polis_id": "P011",
+      "source_id": "NCT02755948",
+      "database": "ClinicalTrials.gov",
+      "identifier": "NCT02755948",
+      "relationship": "Linked",
+      "locator": "Identification module, NCT ID"
+    },
+    {
+      "polis_id": "P012",
+      "source_id": "NCT02755948",
+      "database": "ClinicalTrials.gov",
+      "identifier": "NCT02755948",
+      "relationship": "Linked",
+      "locator": "Identification module, NCT ID"
+    },
+    {
+      "polis_id": "P012",
+      "source_id": "NCT04204993",
+      "database": "ClinicalTrials.gov",
+      "identifier": "NCT04204993",
+      "relationship": "Linked",
+      "locator": "Identification module, NCT ID"
+    },
+    {
+      "polis_id": "P013",
+      "source_id": "NCT03883113",
+      "database": "ClinicalTrials.gov",
+      "identifier": "NCT03883113",
+      "relationship": "Linked",
+      "locator": "Identification module, NCT ID"
+    },
+    {
+      "polis_id": "P013",
+      "source_id": "EU-2018-004015-49",
+      "database": "EudraCT",
+      "identifier": "2018-004015-49",
+      "relationship": "Linked",
+      "locator": "Sponsor protocol code and trial number"
+    },
+    {
+      "polis_id": "P014",
+      "source_id": "NCT01646138",
+      "database": "ClinicalTrials.gov",
+      "identifier": "NCT01646138",
+      "relationship": "Linked",
+      "locator": "Identification module, NCT ID"
+    },
+    {
+      "polis_id": "P015",
+      "source_id": "NCT01971255",
+      "database": "ClinicalTrials.gov",
+      "identifier": "NCT01971255",
+      "relationship": "Linked",
+      "locator": "Identification module, NCT ID"
+    },
+    {
+      "polis_id": "P016",
+      "source_id": "NCT03845231",
+      "database": "ClinicalTrials.gov",
+      "identifier": "NCT03845231",
+      "relationship": "Linked",
+      "locator": "Identification module, NCT ID"
+    },
+    {
+      "polis_id": "P016",
+      "source_id": "NCT01971255",
+      "database": "ClinicalTrials.gov",
+      "identifier": "NCT01971255",
+      "relationship": "Conflict",
+      "locator": "Walters and Bean registry citation versus earlier study start date and protocol 19-I-0058"
+    },
+    {
+      "polis_id": "P017",
+      "source_id": "NCT04044352",
+      "database": "ClinicalTrials.gov",
+      "identifier": "NCT04044352",
+      "relationship": "Linked",
+      "locator": "Identification module, NCT ID"
+    },
+    {
+      "polis_id": "P018",
+      "source_id": "NCT04106817",
+      "database": "ClinicalTrials.gov",
+      "identifier": "NCT04106817",
+      "relationship": "Linked",
+      "locator": "Identification module, NCT ID"
+    },
+    {
+      "polis_id": "P019",
+      "source_id": "NCT02918006",
+      "database": "ClinicalTrials.gov",
+      "identifier": "NCT02918006",
+      "relationship": "Linked",
+      "locator": "Identification module, NCT ID"
+    },
+    {
+      "polis_id": "P020",
+      "source_id": "NCT02071329",
+      "database": "ClinicalTrials.gov",
+      "identifier": "NCT02071329",
+      "relationship": "Linked",
+      "locator": "Identification module, NCT ID"
+    },
+    {
+      "polis_id": "P021",
+      "source_id": "NCT01710111",
+      "database": "ClinicalTrials.gov",
+      "identifier": "NCT01710111",
+      "relationship": "Linked",
+      "locator": "Identification module, NCT ID"
+    },
+    {
+      "polis_id": "P022",
+      "source_id": "NCT01150149",
+      "database": "ClinicalTrials.gov",
+      "identifier": "NCT01150149",
+      "relationship": "Separate",
+      "locator": "Registry status and actual enrollment of zero"
+    },
+    {
+      "polis_id": "P024",
+      "source_id": "NCT05332899",
+      "database": "ClinicalTrials.gov",
+      "identifier": "NCT05332899",
+      "relationship": "Linked",
+      "locator": "Identification module, NCT ID"
+    },
+    {
+      "polis_id": "P026",
+      "source_id": "NCT01226758",
+      "database": "ClinicalTrials.gov",
+      "identifier": "NCT01226758",
+      "relationship": "Linked",
+      "locator": "Identification module, NCT ID"
+    },
+    {
+      "polis_id": "P027",
+      "source_id": "NCT03180801",
+      "database": "ClinicalTrials.gov",
+      "identifier": "NCT03180801",
+      "relationship": "Linked",
+      "locator": "Identification module, NCT ID"
+    },
+    {
+      "polis_id": "P027",
+      "source_id": "EU-2016-002134-74",
+      "database": "EudraCT",
+      "identifier": "2016-002134-74",
+      "relationship": "Linked",
+      "locator": "Sponsor protocol code and trial number"
+    },
+    {
+      "polis_id": "P028",
+      "source_id": "NCT02594189",
+      "database": "ClinicalTrials.gov",
+      "identifier": "NCT02594189",
+      "relationship": "Linked",
+      "locator": "Identification module, NCT ID"
+    },
+    {
+      "polis_id": "P029",
+      "source_id": "NCT02371668",
+      "database": "ClinicalTrials.gov",
+      "identifier": "NCT02371668",
+      "relationship": "Linked",
+      "locator": "Identification module, NCT ID"
+    },
+    {
+      "polis_id": "P030",
+      "source_id": "NCT02522754",
+      "database": "ClinicalTrials.gov",
+      "identifier": "NCT02522754",
+      "relationship": "Linked",
+      "locator": "Identification module, NCT ID"
+    },
+    {
+      "polis_id": "P031",
+      "source_id": "NCT00349037",
+      "database": "ClinicalTrials.gov",
+      "identifier": "NCT00349037",
+      "relationship": "Linked",
+      "locator": "Identification module, NCT ID"
+    },
+    {
+      "polis_id": "P032",
+      "source_id": "NCT01561807",
+      "database": "ClinicalTrials.gov",
+      "identifier": "NCT01561807",
+      "relationship": "Linked",
+      "locator": "Identification module, NCT ID"
+    },
+    {
+      "polis_id": "P032",
+      "source_id": "EU-2011-005929-49",
+      "database": "EudraCT",
+      "identifier": "2011-005929-49",
+      "relationship": "Linked",
+      "locator": "Sponsor protocol code and trial number"
+    },
+    {
+      "polis_id": "P033",
+      "source_id": "NCT01719874",
+      "database": "ClinicalTrials.gov",
+      "identifier": "NCT01719874",
+      "relationship": "Linked",
+      "locator": "Identification module, NCT ID"
+    },
+    {
+      "polis_id": "P033",
+      "source_id": "EU-2012-000854-73",
+      "database": "EudraCT",
+      "identifier": "2012-000854-73",
+      "relationship": "Linked",
+      "locator": "Sponsor protocol code and trial number"
+    },
+    {
+      "polis_id": "P034",
+      "source_id": "NCT01980966",
+      "database": "ClinicalTrials.gov",
+      "identifier": "NCT01980966",
+      "relationship": "Linked",
+      "locator": "Identification module, NCT ID"
+    },
+    {
+      "polis_id": "P034",
+      "source_id": "EU-2013-001983-52",
+      "database": "EudraCT",
+      "identifier": "2013-001983-52",
+      "relationship": "Linked",
+      "locator": "Sponsor protocol code and trial number"
+    },
+    {
+      "polis_id": "P035",
+      "source_id": "NCT02525055",
+      "database": "ClinicalTrials.gov",
+      "identifier": "NCT02525055",
+      "relationship": "Linked",
+      "locator": "Identification module, NCT ID"
+    },
+    {
+      "polis_id": "P036",
+      "source_id": "NCT02468115",
+      "database": "ClinicalTrials.gov",
+      "identifier": "NCT02468115",
+      "relationship": "Linked",
+      "locator": "Identification module, NCT ID"
+    },
+    {
+      "polis_id": "P037",
+      "source_id": "NCT02588521",
+      "database": "ClinicalTrials.gov",
+      "identifier": "NCT02588521",
+      "relationship": "Linked",
+      "locator": "Identification module, NCT ID"
+    },
+    {
+      "polis_id": "P038",
+      "source_id": "NCT03220048",
+      "database": "ClinicalTrials.gov",
+      "identifier": "NCT03220048",
+      "relationship": "Linked",
+      "locator": "Identification module, NCT ID"
+    },
+    {
+      "polis_id": "P039",
+      "source_id": "NCT05255822",
+      "database": "ClinicalTrials.gov",
+      "identifier": "NCT05255822",
+      "relationship": "Linked",
+      "locator": "Identification module, NCT ID"
+    },
+    {
+      "polis_id": "P040",
+      "source_id": "NCT05507567",
+      "database": "ClinicalTrials.gov",
+      "identifier": "NCT05507567",
+      "relationship": "Linked",
+      "locator": "Identification module, NCT ID"
+    },
+    {
+      "polis_id": "P041",
+      "source_id": "NCT05523089",
+      "database": "ClinicalTrials.gov",
+      "identifier": "NCT05523089",
+      "relationship": "Linked",
+      "locator": "Identification module, NCT ID"
+    },
+    {
+      "polis_id": "P041",
+      "source_id": "ISRCTN14841526",
+      "database": "ISRCTN",
+      "identifier": "ISRCTN14841526",
+      "relationship": "Linked",
+      "locator": "Registry identifier and scientific title"
+    },
+    {
+      "polis_id": "P042",
+      "source_id": "NCT05818124",
+      "database": "ClinicalTrials.gov",
+      "identifier": "NCT05818124",
+      "relationship": "Linked",
+      "locator": "Identification module, NCT ID"
+    },
+    {
+      "polis_id": "P043",
+      "source_id": "M2SR",
+      "database": "EudraCT",
+      "identifier": "2017-004971-30",
+      "relationship": "Linked",
+      "locator": "EU results, trial identification"
+    },
+    {
+      "polis_id": "P043",
+      "source_id": "NCT03999554",
+      "database": "ClinicalTrials.gov",
+      "identifier": "NCT03999554",
+      "relationship": "Separate",
+      "locator": "Registry design compared with EudraCT 2017-004971-30 results"
+    },
+    {
+      "polis_id": "P044",
+      "source_id": "ISRCTN13789612",
+      "database": "ISRCTN",
+      "identifier": "ISRCTN13789612",
+      "relationship": "Linked",
+      "locator": "Registry identifier and scientific title"
+    },
+    {
+      "polis_id": "P047",
+      "source_id": "NCT02746211",
+      "database": "ClinicalTrials.gov",
+      "identifier": "NCT02746211",
+      "relationship": "Linked",
+      "locator": "Identification module, NCT ID"
+    },
+    {
+      "polis_id": "P048",
+      "source_id": "NCT00947687",
+      "database": "ClinicalTrials.gov",
+      "identifier": "NCT00947687",
+      "relationship": "Linked",
+      "locator": "Identification module, NCT ID"
+    },
+    {
+      "polis_id": "P049",
+      "source_id": "NCT01938352",
+      "database": "ClinicalTrials.gov",
+      "identifier": "NCT01938352",
+      "relationship": "Linked",
+      "locator": "Identification module, NCT ID"
+    },
+    {
+      "polis_id": "P050",
+      "source_id": "NCT02071914",
+      "database": "ClinicalTrials.gov",
+      "identifier": "NCT02071914",
+      "relationship": "Linked",
+      "locator": "Identification module, NCT ID"
+    },
+    {
+      "polis_id": "P050",
+      "source_id": "EU-2013-004544-32",
+      "database": "EudraCT",
+      "identifier": "2013-004544-32",
+      "relationship": "Linked",
+      "locator": "Sponsor protocol code and trial number"
+    },
+    {
+      "polis_id": "P051",
+      "source_id": "NCT02423577",
+      "database": "ClinicalTrials.gov",
+      "identifier": "NCT02423577",
+      "relationship": "Linked",
+      "locator": "Identification module, NCT ID"
+    },
+    {
+      "polis_id": "P052",
+      "source_id": "NCT04372719",
+      "database": "ClinicalTrials.gov",
+      "identifier": "NCT04372719",
+      "relationship": "Linked",
+      "locator": "Identification module, NCT ID"
+    },
+    {
+      "polis_id": "P053",
+      "source_id": "NCT03207152",
+      "database": "ClinicalTrials.gov",
+      "identifier": "NCT03207152",
+      "relationship": "Linked",
+      "locator": "Identification module, NCT ID"
+    },
+    {
+      "polis_id": "P054",
+      "source_id": "NCT04850898",
+      "database": "ClinicalTrials.gov",
+      "identifier": "NCT04850898",
+      "relationship": "Linked",
+      "locator": "Identification module, NCT ID"
+    },
+    {
+      "polis_id": "P055",
+      "source_id": "NCT04978454",
+      "database": "ClinicalTrials.gov",
+      "identifier": "NCT04978454",
+      "relationship": "Linked",
+      "locator": "Identification module, NCT ID"
+    },
+    {
+      "polis_id": "P056",
+      "source_id": "NCT05572450",
+      "database": "ClinicalTrials.gov",
+      "identifier": "NCT05572450",
+      "relationship": "Linked",
+      "locator": "Identification module, NCT ID"
+    },
+    {
+      "polis_id": "P057",
+      "source_id": "NCT06160531",
+      "database": "ClinicalTrials.gov",
+      "identifier": "NCT06160531",
+      "relationship": "Linked",
+      "locator": "Identification module, NCT ID"
+    },
+    {
+      "polis_id": "P058",
+      "source_id": "NCT06476275",
+      "database": "ClinicalTrials.gov",
+      "identifier": "NCT06476275",
+      "relationship": "Linked",
+      "locator": "Identification module, NCT ID"
+    },
+    {
+      "polis_id": "P059",
+      "source_id": "NCT06613737",
+      "database": "ClinicalTrials.gov",
+      "identifier": "NCT06613737",
+      "relationship": "Linked",
+      "locator": "Identification module, NCT ID"
+    },
+    {
+      "polis_id": "P060",
+      "source_id": "NCT06972810",
+      "database": "ClinicalTrials.gov",
+      "identifier": "NCT06972810",
+      "relationship": "Linked",
+      "locator": "Identification module, NCT ID"
+    },
+    {
+      "polis_id": "P061",
+      "source_id": "NCT05436444",
+      "database": "ClinicalTrials.gov",
+      "identifier": "NCT05436444",
+      "relationship": "Linked",
+      "locator": "Identification module, NCT ID"
+    },
+    {
+      "polis_id": "P062",
+      "source_id": "NCT06753474",
+      "database": "ClinicalTrials.gov",
+      "identifier": "NCT06753474",
+      "relationship": "Linked",
+      "locator": "Identification module, NCT ID"
+    },
+    {
+      "polis_id": "P063",
+      "source_id": "NCT06620185",
+      "database": "ClinicalTrials.gov",
+      "identifier": "NCT06620185",
+      "relationship": "Linked",
+      "locator": "Identification module, NCT ID"
+    },
+    {
+      "polis_id": "P064",
+      "source_id": "NCT07063849",
+      "database": "ClinicalTrials.gov",
+      "identifier": "NCT07063849",
+      "relationship": "Linked",
+      "locator": "Identification module, NCT ID"
+    },
+    {
+      "polis_id": "P065",
+      "source_id": "NCT07110532",
+      "database": "ClinicalTrials.gov",
+      "identifier": "NCT07110532",
+      "relationship": "Linked",
+      "locator": "Identification module, NCT ID"
+    },
+    {
+      "polis_id": "P066",
+      "source_id": "NCT07215858",
+      "database": "ClinicalTrials.gov",
+      "identifier": "NCT07215858",
+      "relationship": "Linked",
+      "locator": "Identification module, NCT ID"
+    },
+    {
+      "polis_id": "P067",
+      "source_id": "NCT07215871",
+      "database": "ClinicalTrials.gov",
+      "identifier": "NCT07215871",
+      "relationship": "Linked",
+      "locator": "Identification module, NCT ID"
+    },
+    {
+      "polis_id": "P067",
+      "source_id": "NCT05436444",
+      "database": "ClinicalTrials.gov",
+      "identifier": "NCT05436444",
+      "relationship": "Related",
+      "locator": "Prior registration for repeat cohort, eligibility criteria"
+    },
+    {
+      "polis_id": "P068",
+      "source_id": "NCT07305207",
+      "database": "ClinicalTrials.gov",
+      "identifier": "NCT07305207",
+      "relationship": "Linked",
+      "locator": "Identification module, NCT ID"
+    },
+    {
+      "polis_id": "P069",
+      "source_id": "NCT07503405",
+      "database": "ClinicalTrials.gov",
+      "identifier": "NCT07503405",
+      "relationship": "Linked",
+      "locator": "Identification module, NCT ID"
+    },
+    {
+      "polis_id": "P070",
+      "source_id": "NCT06254820",
+      "database": "ClinicalTrials.gov",
+      "identifier": "NCT06254820",
+      "relationship": "Linked",
+      "locator": "Identification module, NCT ID"
+    },
+    {
+      "polis_id": "P071",
+      "source_id": "ISRCTN13559330",
+      "database": "ISRCTN",
+      "identifier": "ISRCTN13559330",
+      "relationship": "Linked",
+      "locator": "Registry identifier and scientific title"
+    },
+    {
+      "polis_id": "P072",
+      "source_id": "ISRCTN52435761",
+      "database": "ISRCTN",
+      "identifier": "ISRCTN52435761",
+      "relationship": "Linked",
+      "locator": "Registry identifier and scientific title"
+    },
+    {
+      "polis_id": "P073",
+      "source_id": "ISRCTN13284643",
+      "database": "ISRCTN",
+      "identifier": "ISRCTN13284643",
+      "relationship": "Linked",
+      "locator": "Registry identifier and scientific title"
+    },
+    {
+      "polis_id": "P074",
+      "source_id": "NCT05666245",
+      "database": "ClinicalTrials.gov",
+      "identifier": "NCT05666245",
+      "relationship": "Linked",
+      "locator": "Identification module, NCT ID"
+    },
+    {
+      "polis_id": "P075",
+      "source_id": "NCT07342556",
+      "database": "ClinicalTrials.gov",
+      "identifier": "NCT07342556",
+      "relationship": "Linked",
+      "locator": "Identification module, NCT ID"
+    },
+    {
+      "polis_id": "P076",
+      "source_id": "NCT02511002",
+      "database": "ClinicalTrials.gov",
+      "identifier": "NCT02511002",
+      "relationship": "Linked",
+      "locator": "Identification module, NCT ID"
+    },
+    {
+      "polis_id": "P077",
+      "source_id": "NCT04772170",
+      "database": "ClinicalTrials.gov",
+      "identifier": "NCT04772170",
+      "relationship": "Linked",
+      "locator": "Identification module, NCT ID"
+    },
+    {
+      "polis_id": "P082",
+      "source_id": "ISRCTN85449588",
+      "database": "ISRCTN",
+      "identifier": "ISRCTN85449588",
+      "relationship": "Linked",
+      "locator": "Registry identifier and scientific title"
+    },
+    {
+      "polis_id": "P082",
+      "source_id": "CTIS-2023-505020-57-00",
+      "database": "CTIS",
+      "identifier": "2023-505020-57-00",
+      "relationship": "Separate",
+      "locator": "ISRCTN PDF page 3, HRA title and CTIS short title"
+    }
+  ],
+  "access": [
+    {
+      "accession": "GSE73072",
+      "listed_access": "Open",
+      "listed_records": 2886,
+      "listed_unit": "GEO samples",
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE73072",
+      "locator": "GEO series, sample count and public record metadata. File contents and consent need review.",
+      "evidence_type": "Metadata checked",
+      "as_of": "2026-12-22",
+      "terms_url": "https://www.ncbi.nlm.nih.gov/geo/info/disclaimer.html",
+      "use_scope": "Study-specific host-response reanalysis",
+      "analysis": "Undetermined",
+      "redistribution": "Undetermined",
+      "decision_source": null,
+      "assessor": null,
+      "decided_on": null,
+      "owner_role": "Data steward",
+      "next_step": "Check the two unresolved GSE52428 baseline names. Preserve nominal hours and separate the four influenza groups."
+    },
+    {
+      "accession": "GSE61754",
+      "listed_access": "Open",
+      "listed_records": 88,
+      "listed_unit": "GEO samples",
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE61754",
+      "locator": "GEO series, sample count and public record metadata. File contents and consent need review.",
+      "evidence_type": "Metadata checked",
+      "as_of": "2026-12-22",
+      "terms_url": "https://www.ncbi.nlm.nih.gov/geo/info/disclaimer.html",
+      "use_scope": "Study-specific host-response reanalysis",
+      "analysis": "Undetermined",
+      "redistribution": "Undetermined",
+      "decision_source": null,
+      "assessor": null,
+      "decided_on": null,
+      "owner_role": "Data steward",
+      "next_step": "Confirm title-derived labels and nominal hours against a study key and vaccination records."
+    },
+    {
+      "accession": "GSE90732",
+      "listed_access": "Open",
+      "listed_records": 108,
+      "listed_unit": "GEO samples",
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE90732",
+      "locator": "GEO series, sample count and public record metadata. File contents and consent need review.",
+      "evidence_type": "Metadata checked",
+      "as_of": "2026-12-22",
+      "terms_url": "https://www.ncbi.nlm.nih.gov/geo/info/disclaimer.html",
+      "use_scope": "Study-specific host-response reanalysis",
+      "analysis": "Undetermined",
+      "redistribution": "Undetermined",
+      "decision_source": null,
+      "assessor": null,
+      "decided_on": null,
+      "owner_role": "Data steward",
+      "next_step": "Retain all three repeating label and time pairs. Explain them with assay documentation."
+    },
+    {
+      "accession": "GSE17156",
+      "listed_access": "Open",
+      "listed_records": 113,
+      "listed_unit": "GEO samples",
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE17156",
+      "locator": "GEO series, sample count and public record metadata. File contents and consent need review.",
+      "evidence_type": "Metadata checked",
+      "as_of": "2026-12-22",
+      "terms_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE17156",
+      "use_scope": "Study-specific host-response reanalysis",
+      "analysis": "Undetermined",
+      "redistribution": "Undetermined",
+      "decision_source": null,
+      "assessor": null,
+      "decided_on": null,
+      "owner_role": "Data steward",
+      "next_step": "Check deposit terms, consent scope, linkage and intended use before requesting access or data."
+    },
+    {
+      "accession": "GSE30550",
+      "listed_access": "Open",
+      "listed_records": 268,
+      "listed_unit": "GEO samples",
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE30550",
+      "locator": "GEO series, sample count and public record metadata. File contents and consent need review.",
+      "evidence_type": "Metadata checked",
+      "as_of": "2026-12-22",
+      "terms_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE30550",
+      "use_scope": "Study-specific host-response reanalysis",
+      "analysis": "Undetermined",
+      "redistribution": "Undetermined",
+      "decision_source": null,
+      "assessor": null,
+      "decided_on": null,
+      "owner_role": "Data steward",
+      "next_step": "Check deposit terms, consent scope, linkage and intended use before requesting access or data."
+    },
+    {
+      "accession": "GSE52428",
+      "listed_access": "Open",
+      "listed_records": 649,
+      "listed_unit": "GEO samples",
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE52428",
+      "locator": "GEO series, sample count and public record metadata. File contents and consent need review.",
+      "evidence_type": "Metadata checked",
+      "as_of": "2026-12-22",
+      "terms_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE52428",
+      "use_scope": "Study-specific host-response reanalysis",
+      "analysis": "Undetermined",
+      "redistribution": "Undetermined",
+      "decision_source": null,
+      "assessor": null,
+      "decided_on": null,
+      "owner_role": "Data steward",
+      "next_step": "Check deposit terms, consent scope, linkage and intended use before requesting access or data."
+    },
+    {
+      "accession": "HR-VILAGE-3K3M",
+      "listed_access": "Open",
+      "listed_records": 1896,
+      "listed_unit": "influenza observations",
+      "evidence_url": "https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/tree/c68349578b97af04d1102eac5ad9f30f85362c53",
+      "locator": "Pinned study_meta.csv and six metadata files. Total counts include repeated observations.",
+      "evidence_type": "Metadata checked",
+      "as_of": "2026-12-22",
+      "terms_url": "https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/tree/c68349578b97af04d1102eac5ad9f30f85362c53",
+      "use_scope": "Study-specific host-response reanalysis",
+      "analysis": "Undetermined",
+      "redistribution": "Undetermined",
+      "decision_source": null,
+      "assessor": null,
+      "decided_on": null,
+      "owner_role": "Data steward",
+      "next_step": "Check deposit terms, consent scope, linkage and intended use before requesting access or data."
+    },
+    {
+      "accession": "GSE175551",
+      "listed_access": "Open",
+      "listed_records": 135,
+      "listed_unit": "GEO samples",
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE175551",
+      "locator": "GEO series, sample count and public record metadata. File contents and consent need review.",
+      "evidence_type": "Metadata checked",
+      "as_of": "2026-12-22",
+      "terms_url": "https://www.ncbi.nlm.nih.gov/geo/info/disclaimer.html",
+      "use_scope": "Study-specific host-response reanalysis",
+      "analysis": "Undetermined",
+      "redistribution": "Undetermined",
+      "decision_source": null,
+      "assessor": null,
+      "decided_on": null,
+      "owner_role": "Data steward",
+      "next_step": "Reconcile 7 structured labels with 12 description codes, sampling fractions and study visits."
+    },
+    {
+      "accession": "GSE118223",
+      "listed_access": "Open",
+      "listed_records": 414,
+      "listed_unit": "GEO samples",
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE118223",
+      "locator": "GEO series, sample count and public record metadata. File contents and consent need review.",
+      "evidence_type": "Metadata checked",
+      "as_of": "2026-12-22",
+      "terms_url": "https://www.ncbi.nlm.nih.gov/geo/info/disclaimer.html",
+      "use_scope": "Study-specific host-response reanalysis",
+      "analysis": "Undetermined",
+      "redistribution": "Undetermined",
+      "decision_source": null,
+      "assessor": null,
+      "decided_on": null,
+      "owner_role": "Data steward",
+      "next_step": "Separate study episodes and explain eight extra label and day rows."
+    },
+    {
+      "accession": "GSE253685",
+      "listed_access": "Open",
+      "listed_records": 339,
+      "listed_unit": "GEO samples",
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE253685",
+      "locator": "GEO series, sample count and public record metadata. File contents and consent need review.",
+      "evidence_type": "Metadata checked",
+      "as_of": "2026-12-22",
+      "terms_url": "https://www.ncbi.nlm.nih.gov/geo/info/disclaimer.html",
+      "use_scope": "Study-specific host-response reanalysis",
+      "analysis": "Undetermined",
+      "redistribution": "Undetermined",
+      "decision_source": null,
+      "assessor": null,
+      "decided_on": null,
+      "owner_role": "Data steward",
+      "next_step": "Review three extra label and day rows, four missing study groups and tissue-specific label discrepancies."
+    },
+    {
+      "accession": "GSE253686",
+      "listed_access": "Open",
+      "listed_records": 297,
+      "listed_unit": "GEO samples",
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE253686",
+      "locator": "GEO series, sample count and public record metadata. File contents and consent need review.",
+      "evidence_type": "Metadata checked",
+      "as_of": "2026-12-22",
+      "terms_url": "https://www.ncbi.nlm.nih.gov/geo/info/disclaimer.html",
+      "use_scope": "Study-specific host-response reanalysis",
+      "analysis": "Undetermined",
+      "redistribution": "Undetermined",
+      "decision_source": null,
+      "assessor": null,
+      "decided_on": null,
+      "owner_role": "Data steward",
+      "next_step": "Resolve three day discrepancies and three inconsistent study-group labels before pairing tissues."
+    },
+    {
+      "accession": "10.21417/KAW2025STM",
+      "listed_access": "Check terms",
+      "listed_records": null,
+      "listed_unit": null,
+      "evidence_url": "https://doi.org/10.21417/KAW2025STM",
+      "locator": "Landing page, file or access section. Baseline classification awaiting source check.",
+      "evidence_type": "Carried forward",
+      "as_of": "2026-12-22",
+      "terms_url": "https://doi.org/10.21417/KAW2025STM",
+      "use_scope": "Study-specific host-response reanalysis",
+      "analysis": "Undetermined",
+      "redistribution": "Undetermined",
+      "decision_source": null,
+      "assessor": null,
+      "decided_on": null,
+      "owner_role": "Data steward",
+      "next_step": "Check deposit terms, consent scope, linkage and intended use before requesting access or data."
+    },
+    {
+      "accession": "GSE299820",
+      "listed_access": "Open",
+      "listed_records": 755,
+      "listed_unit": "GEO samples",
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE299820",
+      "locator": "GEO series, sample count and public record metadata. File contents and consent need review.",
+      "evidence_type": "Metadata checked",
+      "as_of": "2026-12-22",
+      "terms_url": "https://www.ncbi.nlm.nih.gov/geo/info/disclaimer.html",
+      "use_scope": "Study-specific host-response reanalysis",
+      "analysis": "Undetermined",
+      "redistribution": "Undetermined",
+      "decision_source": null,
+      "assessor": null,
+      "decided_on": null,
+      "owner_role": "Data steward",
+      "next_step": "Obtain an authorized visit assignment. No usable person and day pair was found in the tested fields."
+    },
+    {
+      "accession": "PRJNA1273890",
+      "listed_access": "Open",
+      "listed_records": 44,
+      "listed_unit": "ENA experiments",
+      "evidence_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1273890",
+      "locator": "ENA project file report, distinct experiment_accession values. Check coverage and reuse terms separately.",
+      "evidence_type": "Metadata checked",
+      "as_of": "2026-12-22",
+      "terms_url": "https://www.ncbi.nlm.nih.gov/home/about/policies/",
+      "use_scope": "Study-specific host-response reanalysis",
+      "analysis": "Undetermined",
+      "redistribution": "Undetermined",
+      "decision_source": null,
+      "assessor": null,
+      "decided_on": null,
+      "owner_role": "Data steward",
+      "next_step": "Identify the public host RNA file versions and match the 44 experiment records to the FLU010 release manifest."
+    },
+    {
+      "accession": "PRJNA1276501",
+      "listed_access": "Open",
+      "listed_records": 39,
+      "listed_unit": "ENA experiments",
+      "evidence_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1276501",
+      "locator": "ENA project file report, distinct experiment_accession values. Check coverage and reuse terms separately.",
+      "evidence_type": "Metadata checked",
+      "as_of": "2026-12-22",
+      "terms_url": "https://www.ncbi.nlm.nih.gov/home/about/policies/",
+      "use_scope": "Study-specific host-response reanalysis",
+      "analysis": "Undetermined",
+      "redistribution": "Undetermined",
+      "decision_source": null,
+      "assessor": null,
+      "decided_on": null,
+      "owner_role": "Data steward",
+      "next_step": "Check whether the 39 experiment records overlap the processed chromatin profiles in GSE306525."
+    },
+    {
+      "accession": "PRJNA1300956",
+      "listed_access": "Open",
+      "listed_records": 24,
+      "listed_unit": "ENA experiments",
+      "evidence_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1300956",
+      "locator": "ENA project file report, distinct experiment_accession values. Check coverage and reuse terms separately.",
+      "evidence_type": "Metadata checked",
+      "as_of": "2026-12-22",
+      "terms_url": "https://www.ncbi.nlm.nih.gov/home/about/policies/",
+      "use_scope": "Study-specific host-response reanalysis",
+      "analysis": "Undetermined",
+      "redistribution": "Undetermined",
+      "decision_source": null,
+      "assessor": null,
+      "decided_on": null,
+      "owner_role": "Data steward",
+      "next_step": "Trace the 24 experiment records to published FLU010 histone assay subsets."
+    },
+    {
+      "accession": "PRJNA1276569",
+      "listed_access": "Open",
+      "listed_records": 755,
+      "listed_unit": "ENA experiments",
+      "evidence_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1276569",
+      "locator": "ENA project file report, distinct experiment_accession values. Check coverage and reuse terms separately.",
+      "evidence_type": "Metadata checked",
+      "as_of": "2026-12-22",
+      "terms_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1276569",
+      "use_scope": "Study-specific host-response reanalysis",
+      "analysis": "Undetermined",
+      "redistribution": "Undetermined",
+      "decision_source": null,
+      "assessor": null,
+      "decided_on": null,
+      "owner_role": "Data steward",
+      "next_step": "Check deposit terms, consent scope, linkage and intended use before requesting access or data."
+    },
+    {
+      "accession": "PRJNA1281646",
+      "listed_access": "Open",
+      "listed_records": 838,
+      "listed_unit": "ENA experiments",
+      "evidence_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1281646",
+      "locator": "ENA project file report, distinct experiment_accession values. Check coverage and reuse terms separately.",
+      "evidence_type": "Metadata checked",
+      "as_of": "2026-12-22",
+      "terms_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1281646",
+      "use_scope": "Study-specific host-response reanalysis",
+      "analysis": "Undetermined",
+      "redistribution": "Undetermined",
+      "decision_source": null,
+      "assessor": null,
+      "decided_on": null,
+      "owner_role": "Data steward",
+      "next_step": "Check deposit terms, consent scope, linkage and intended use before requesting access or data."
+    },
+    {
+      "accession": "PRJNA934666",
+      "listed_access": "Managed",
+      "listed_records": null,
+      "listed_unit": null,
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs003204.v1.p1",
+      "locator": "dbGaP study and application instructions. Resolve the selected subset before requesting.",
+      "evidence_type": "Carried forward",
+      "as_of": "2026-12-22",
+      "terms_url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs003204.v1.p1",
+      "use_scope": "Study-specific host-response reanalysis",
+      "analysis": "Undetermined",
+      "redistribution": "Undetermined",
+      "decision_source": null,
+      "assessor": null,
+      "decided_on": null,
+      "owner_role": "Data steward",
+      "next_step": "Check deposit terms, consent scope, linkage and intended use before requesting access or data."
+    },
+    {
+      "accession": "10.5061/dryad.rr4xgxdgt",
+      "listed_access": "Open",
+      "listed_records": 13,
+      "listed_unit": "workbooks",
+      "evidence_url": "https://doi.org/10.5061/dryad.rr4xgxdgt",
+      "locator": "Dryad published version and file listing. Count workbooks separately from README files.",
+      "evidence_type": "Metadata checked",
+      "as_of": "2026-12-22",
+      "terms_url": "https://doi.org/10.5061/dryad.rr4xgxdgt",
+      "use_scope": "Study-specific host-response reanalysis",
+      "analysis": "Undetermined",
+      "redistribution": "Undetermined",
+      "decision_source": null,
+      "assessor": null,
+      "decided_on": null,
+      "owner_role": "Data steward",
+      "next_step": "Check deposit terms, consent scope, linkage and intended use before requesting access or data."
+    },
+    {
+      "accession": "E-MTAB-13038",
+      "listed_access": "Open",
+      "listed_records": 119,
+      "listed_unit": "assays",
+      "evidence_url": "https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-13038",
+      "locator": "BioStudies record, Sample count and Processed Data section. Verify assay mapping before use.",
+      "evidence_type": "Metadata checked",
+      "as_of": "2026-12-22",
+      "terms_url": "https://www.ebi.ac.uk/about/terms-of-use/",
+      "use_scope": "Study-specific host-response reanalysis",
+      "analysis": "Undetermined",
+      "redistribution": "Undetermined",
+      "decision_source": null,
+      "assessor": null,
+      "decided_on": null,
+      "owner_role": "Data steward",
+      "next_step": "Check the assay and run mapping, registration assignments and terms for each release."
+    },
+    {
+      "accession": "EGAD50000000956",
+      "listed_access": "Managed",
+      "listed_records": 178,
+      "listed_unit": "EGA samples",
+      "evidence_url": "https://ega-archive.org/datasets/EGAD50000000956",
+      "locator": "EGA dataset page, sample count, data access committee and Request Access.",
+      "evidence_type": "Metadata checked",
+      "as_of": "2026-12-22",
+      "terms_url": "https://ega-archive.org/datasets/EGAD50000000956",
+      "use_scope": "Study-specific host-response reanalysis",
+      "analysis": "Undetermined",
+      "redistribution": "Undetermined",
+      "decision_source": null,
+      "assessor": null,
+      "decided_on": null,
+      "owner_role": "Data steward",
+      "next_step": "Check deposit terms, consent scope, linkage and intended use before requesting access or data."
+    },
+    {
+      "accession": "E-MTAB-13041",
+      "listed_access": "Open",
+      "listed_records": 146,
+      "listed_unit": "assays",
+      "evidence_url": "https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-13041",
+      "locator": "BioStudies record, Sample count and Processed Data section. Verify assay mapping before use.",
+      "evidence_type": "Metadata checked",
+      "as_of": "2026-12-22",
+      "terms_url": "https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-13041",
+      "use_scope": "Study-specific host-response reanalysis",
+      "analysis": "Undetermined",
+      "redistribution": "Undetermined",
+      "decision_source": null,
+      "assessor": null,
+      "decided_on": null,
+      "owner_role": "Data steward",
+      "next_step": "Check deposit terms, consent scope, linkage and intended use before requesting access or data."
+    },
+    {
+      "accession": "10.5281/zenodo.19682965",
+      "listed_access": "Request",
+      "listed_records": null,
+      "listed_unit": null,
+      "evidence_url": "https://doi.org/10.5281/zenodo.19682965",
+      "locator": "Zenodo record, metadata.access_right and file list where public.",
+      "evidence_type": "Metadata checked",
+      "as_of": "2026-12-22",
+      "terms_url": "https://doi.org/10.5281/zenodo.19682965",
+      "use_scope": "Study-specific host-response reanalysis",
+      "analysis": "Undetermined",
+      "redistribution": "Undetermined",
+      "decision_source": null,
+      "assessor": null,
+      "decided_on": null,
+      "owner_role": "Data steward",
+      "next_step": "Check deposit terms, consent scope, linkage and intended use before requesting access or data."
+    },
+    {
+      "accession": "10.5281/zenodo.19698806",
+      "listed_access": "Open",
+      "listed_records": 1,
+      "listed_unit": "archive",
+      "evidence_url": "https://doi.org/10.5281/zenodo.19698806",
+      "locator": "Zenodo record, metadata.access_right and file list where public.",
+      "evidence_type": "Metadata checked",
+      "as_of": "2026-12-22",
+      "terms_url": "https://doi.org/10.5281/zenodo.19698806",
+      "use_scope": "Study-specific host-response reanalysis",
+      "analysis": "Undetermined",
+      "redistribution": "Undetermined",
+      "decision_source": null,
+      "assessor": null,
+      "decided_on": null,
+      "owner_role": "Data steward",
+      "next_step": "Check deposit terms, consent scope, linkage and intended use before requesting access or data."
+    },
+    {
+      "accession": "E-MTAB-15137",
+      "listed_access": "Open",
+      "listed_records": 229,
+      "listed_unit": "assays",
+      "evidence_url": "https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-15137",
+      "locator": "BioStudies record, Sample count and Processed Data section. Verify assay mapping before use.",
+      "evidence_type": "Metadata checked",
+      "as_of": "2026-12-22",
+      "terms_url": "https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-15137",
+      "use_scope": "Study-specific host-response reanalysis",
+      "analysis": "Undetermined",
+      "redistribution": "Undetermined",
+      "decision_source": null,
+      "assessor": null,
+      "decided_on": null,
+      "owner_role": "Data steward",
+      "next_step": "Check deposit terms, consent scope, linkage and intended use before requesting access or data."
+    },
+    {
+      "accession": "EGAD50000002407",
+      "listed_access": "Managed",
+      "listed_records": 746,
+      "listed_unit": "EGA samples",
+      "evidence_url": "https://ega-archive.org/datasets/EGAD50000002407",
+      "locator": "EGA dataset page, sample count, data access committee and Request Access.",
+      "evidence_type": "Metadata checked",
+      "as_of": "2026-12-22",
+      "terms_url": "https://ega-archive.org/datasets/EGAD50000002407",
+      "use_scope": "Study-specific host-response reanalysis",
+      "analysis": "Undetermined",
+      "redistribution": "Undetermined",
+      "decision_source": null,
+      "assessor": null,
+      "decided_on": null,
+      "owner_role": "Data steward",
+      "next_step": "Check deposit terms, consent scope, linkage and intended use before requesting access or data."
+    },
+    {
+      "accession": "FR-FCM-Z2NZ",
+      "listed_access": "Open",
+      "listed_records": 381,
+      "listed_unit": "profiles in paper",
+      "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/33044226/",
+      "locator": "Published profile count. Recheck actual repository membership and terms before import.",
+      "evidence_type": "Carried forward",
+      "as_of": "2026-12-22",
+      "terms_url": "https://flowrepository.org/terms_of_service",
+      "use_scope": "Study-specific host-response reanalysis",
+      "analysis": "Undetermined",
+      "redistribution": "Undetermined",
+      "decision_source": null,
+      "assessor": null,
+      "decided_on": null,
+      "owner_role": "Data steward",
+      "next_step": "Compare the file listing with the 381 cytometry profiles reported in the paper. Separate derived matrices."
+    },
+    {
+      "accession": "Flu-Day-Prediction",
+      "listed_access": "Open",
+      "listed_records": null,
+      "listed_unit": null,
+      "evidence_url": "https://github.com/davemcilwain/Flu-Day-Prediction",
+      "locator": "Landing page, file or access section. Baseline classification awaiting source check.",
+      "evidence_type": "Carried forward",
+      "as_of": "2026-12-22",
+      "terms_url": "https://github.com/davemcilwain/Flu-Day-Prediction",
+      "use_scope": "Study-specific host-response reanalysis",
+      "analysis": "Undetermined",
+      "redistribution": "Undetermined",
+      "decision_source": null,
+      "assessor": null,
+      "decided_on": null,
+      "owner_role": "Data steward",
+      "next_step": "Check deposit terms, consent scope, linkage and intended use before requesting access or data."
+    },
+    {
+      "accession": "10.6084/m9.figshare.c.3799267",
+      "listed_access": "Open",
+      "listed_records": null,
+      "listed_unit": null,
+      "evidence_url": "https://doi.org/10.6084/m9.figshare.c.3799267",
+      "locator": "Landing page, file or access section. Baseline classification awaiting source check.",
+      "evidence_type": "Carried forward",
+      "as_of": "2026-12-22",
+      "terms_url": "https://doi.org/10.6084/m9.figshare.c.3799267",
+      "use_scope": "Study-specific host-response reanalysis",
+      "analysis": "Undetermined",
+      "redistribution": "Undetermined",
+      "decision_source": null,
+      "assessor": null,
+      "decided_on": null,
+      "owner_role": "Data steward",
+      "next_step": "Check deposit terms, consent scope, linkage and intended use before requesting access or data."
+    },
+    {
+      "accession": "10.17639/nott.7051",
+      "listed_access": "Open",
+      "listed_records": null,
+      "listed_unit": null,
+      "evidence_url": "https://doi.org/10.17639/nott.7051",
+      "locator": "Landing page, file or access section. Baseline classification awaiting source check.",
+      "evidence_type": "Carried forward",
+      "as_of": "2026-12-22",
+      "terms_url": "https://doi.org/10.17639/nott.7051",
+      "use_scope": "Study-specific host-response reanalysis",
+      "analysis": "Undetermined",
+      "redistribution": "Undetermined",
+      "decision_source": null,
+      "assessor": null,
+      "decided_on": null,
+      "owner_role": "Data steward",
+      "next_step": "Check deposit terms, consent scope, linkage and intended use before requesting access or data."
+    },
+    {
+      "accession": "PRJNA473457",
+      "listed_access": "Check terms",
+      "listed_records": null,
+      "listed_unit": null,
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA473457",
+      "locator": "Landing page, file or access section. Baseline classification awaiting source check.",
+      "evidence_type": "Carried forward",
+      "as_of": "2026-12-22",
+      "terms_url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA473457",
+      "use_scope": "Study-specific host-response reanalysis",
+      "analysis": "Undetermined",
+      "redistribution": "Undetermined",
+      "decision_source": null,
+      "assessor": null,
+      "decided_on": null,
+      "owner_role": "Data steward",
+      "next_step": "Check deposit terms, consent scope, linkage and intended use before requesting access or data."
+    },
+    {
+      "accession": "10.6084/m9.figshare.25954900",
+      "listed_access": "Open",
+      "listed_records": null,
+      "listed_unit": null,
+      "evidence_url": "https://doi.org/10.6084/m9.figshare.25954900",
+      "locator": "Figshare item, version, embargo indicator and file listing.",
+      "evidence_type": "Metadata checked",
+      "as_of": "2026-12-22",
+      "terms_url": "https://doi.org/10.6084/m9.figshare.25954900",
+      "use_scope": "Study-specific host-response reanalysis",
+      "analysis": "Undetermined",
+      "redistribution": "Undetermined",
+      "decision_source": null,
+      "assessor": null,
+      "decided_on": null,
+      "owner_role": "Data steward",
+      "next_step": "Check deposit terms, consent scope, linkage and intended use before requesting access or data."
+    },
+    {
+      "accession": "10.6084/m9.figshare.29527262",
+      "listed_access": "Open",
+      "listed_records": null,
+      "listed_unit": null,
+      "evidence_url": "https://doi.org/10.6084/m9.figshare.29527262",
+      "locator": "Figshare item, version, embargo indicator and file listing.",
+      "evidence_type": "Metadata checked",
+      "as_of": "2026-12-22",
+      "terms_url": "https://doi.org/10.6084/m9.figshare.29527262",
+      "use_scope": "Study-specific host-response reanalysis",
+      "analysis": "Undetermined",
+      "redistribution": "Undetermined",
+      "decision_source": null,
+      "assessor": null,
+      "decided_on": null,
+      "owner_role": "Data steward",
+      "next_step": "Check deposit terms, consent scope, linkage and intended use before requesting access or data."
+    },
+    {
+      "accession": "10.5281/zenodo.17654451",
+      "listed_access": "Open",
+      "listed_records": 18,
+      "listed_unit": "files",
+      "evidence_url": "https://doi.org/10.5281/zenodo.17654451",
+      "locator": "Zenodo record, metadata.access_right and file list where public.",
+      "evidence_type": "Metadata checked",
+      "as_of": "2026-12-22",
+      "terms_url": "https://zenodo.org/records/17654451",
+      "use_scope": "Study-specific host-response reanalysis",
+      "analysis": "Undetermined",
+      "redistribution": "Undetermined",
+      "decision_source": null,
+      "assessor": null,
+      "decided_on": null,
+      "owner_role": "Data steward",
+      "next_step": "Verify the parent trial and scope of the adult validation group in the versioned release."
+    },
+    {
+      "accession": "10.5061/dryad.77471",
+      "listed_access": "Open",
+      "listed_records": null,
+      "listed_unit": null,
+      "evidence_url": "https://doi.org/10.5061/dryad.77471",
+      "locator": "Dryad published version and file listing. Count workbooks separately from README files.",
+      "evidence_type": "Metadata checked",
+      "as_of": "2026-12-22",
+      "terms_url": "https://doi.org/10.5061/dryad.77471",
+      "use_scope": "Study-specific host-response reanalysis",
+      "analysis": "Undetermined",
+      "redistribution": "Undetermined",
+      "decision_source": null,
+      "assessor": null,
+      "decided_on": null,
+      "owner_role": "Data steward",
+      "next_step": "Check deposit terms, consent scope, linkage and intended use before requesting access or data."
+    },
+    {
+      "accession": "10.1371/journal.pone.0342676.s011",
+      "listed_access": "Open",
+      "listed_records": null,
+      "listed_unit": null,
+      "evidence_url": "https://doi.org/10.1371/journal.pone.0342676.s011",
+      "locator": "Landing page, file or access section. Baseline classification awaiting source check.",
+      "evidence_type": "Carried forward",
+      "as_of": "2026-12-22",
+      "terms_url": "https://doi.org/10.1371/journal.pone.0342676.s011",
+      "use_scope": "Study-specific host-response reanalysis",
+      "analysis": "Undetermined",
+      "redistribution": "Undetermined",
+      "decision_source": null,
+      "assessor": null,
+      "decided_on": null,
+      "owner_role": "Data steward",
+      "next_step": "Check deposit terms, consent scope, linkage and intended use before requesting access or data."
+    },
+    {
+      "accession": "10.25934/00001969",
+      "listed_access": "Request",
+      "listed_records": null,
+      "listed_unit": null,
+      "evidence_url": "https://doi.org/10.25934/00001969",
+      "locator": "Clinical archive record and request route. Review the specific application and agreement.",
+      "evidence_type": "Carried forward",
+      "as_of": "2026-12-22",
+      "terms_url": "https://doi.org/10.25934/00001969",
+      "use_scope": "Study-specific host-response reanalysis",
+      "analysis": "Undetermined",
+      "redistribution": "Undetermined",
+      "decision_source": null,
+      "assessor": null,
+      "decided_on": null,
+      "owner_role": "Data steward",
+      "next_step": "Check deposit terms, consent scope, linkage and intended use before requesting access or data."
+    },
+    {
+      "accession": "10.25934/00001970",
+      "listed_access": "Request",
+      "listed_records": null,
+      "listed_unit": null,
+      "evidence_url": "https://doi.org/10.25934/00001970",
+      "locator": "Clinical archive record and request route. Review the specific application and agreement.",
+      "evidence_type": "Carried forward",
+      "as_of": "2026-12-22",
+      "terms_url": "https://doi.org/10.25934/00001970",
+      "use_scope": "Study-specific host-response reanalysis",
+      "analysis": "Undetermined",
+      "redistribution": "Undetermined",
+      "decision_source": null,
+      "assessor": null,
+      "decided_on": null,
+      "owner_role": "Data steward",
+      "next_step": "Check deposit terms, consent scope, linkage and intended use before requesting access or data."
+    },
+    {
+      "accession": "10.25934/00001971",
+      "listed_access": "Request",
+      "listed_records": null,
+      "listed_unit": null,
+      "evidence_url": "https://doi.org/10.25934/00001971",
+      "locator": "Clinical archive record and request route. Review the specific application and agreement.",
+      "evidence_type": "Carried forward",
+      "as_of": "2026-12-22",
+      "terms_url": "https://doi.org/10.25934/00001971",
+      "use_scope": "Study-specific host-response reanalysis",
+      "analysis": "Undetermined",
+      "redistribution": "Undetermined",
+      "decision_source": null,
+      "assessor": null,
+      "decided_on": null,
+      "owner_role": "Data steward",
+      "next_step": "Check deposit terms, consent scope, linkage and intended use before requesting access or data."
+    },
+    {
+      "accession": "10.25934/00001972",
+      "listed_access": "Request",
+      "listed_records": null,
+      "listed_unit": null,
+      "evidence_url": "https://doi.org/10.25934/00001972",
+      "locator": "Clinical archive record and request route. Review the specific application and agreement.",
+      "evidence_type": "Carried forward",
+      "as_of": "2026-12-22",
+      "terms_url": "https://doi.org/10.25934/00001972",
+      "use_scope": "Study-specific host-response reanalysis",
+      "analysis": "Undetermined",
+      "redistribution": "Undetermined",
+      "decision_source": null,
+      "assessor": null,
+      "decided_on": null,
+      "owner_role": "Data steward",
+      "next_step": "Check deposit terms, consent scope, linkage and intended use before requesting access or data."
+    },
+    {
+      "accession": "10.25934/00001973",
+      "listed_access": "Request",
+      "listed_records": null,
+      "listed_unit": null,
+      "evidence_url": "https://doi.org/10.25934/00001973",
+      "locator": "Clinical archive record and request route. Review the specific application and agreement.",
+      "evidence_type": "Carried forward",
+      "as_of": "2026-12-22",
+      "terms_url": "https://doi.org/10.25934/00001973",
+      "use_scope": "Study-specific host-response reanalysis",
+      "analysis": "Undetermined",
+      "redistribution": "Undetermined",
+      "decision_source": null,
+      "assessor": null,
+      "decided_on": null,
+      "owner_role": "Data steward",
+      "next_step": "Check deposit terms, consent scope, linkage and intended use before requesting access or data."
+    },
+    {
+      "accession": "10.25934/00005633",
+      "listed_access": "Request",
+      "listed_records": null,
+      "listed_unit": null,
+      "evidence_url": "https://doi.org/10.25934/00005633",
+      "locator": "Clinical archive record and request route. Review the specific application and agreement.",
+      "evidence_type": "Carried forward",
+      "as_of": "2026-12-22",
+      "terms_url": "https://doi.org/10.25934/00005633",
+      "use_scope": "Study-specific host-response reanalysis",
+      "analysis": "Undetermined",
+      "redistribution": "Undetermined",
+      "decision_source": null,
+      "assessor": null,
+      "decided_on": null,
+      "owner_role": "Data steward",
+      "next_step": "Check deposit terms, consent scope, linkage and intended use before requesting access or data."
+    },
+    {
+      "accession": "10.25934/00005634",
+      "listed_access": "Request",
+      "listed_records": null,
+      "listed_unit": null,
+      "evidence_url": "https://doi.org/10.25934/00005634",
+      "locator": "Clinical archive record and request route. Review the specific application and agreement.",
+      "evidence_type": "Carried forward",
+      "as_of": "2026-12-22",
+      "terms_url": "https://doi.org/10.25934/00005634",
+      "use_scope": "Study-specific host-response reanalysis",
+      "analysis": "Undetermined",
+      "redistribution": "Undetermined",
+      "decision_source": null,
+      "assessor": null,
+      "decided_on": null,
+      "owner_role": "Data steward",
+      "next_step": "Check deposit terms, consent scope, linkage and intended use before requesting access or data."
+    },
+    {
+      "accession": "10.13016/dbao-qi2i",
+      "listed_access": "Open",
+      "listed_records": null,
+      "listed_unit": null,
+      "evidence_url": "https://doi.org/10.13016/dbao-qi2i",
+      "locator": "Landing page, file or access section. Baseline classification awaiting source check.",
+      "evidence_type": "Carried forward",
+      "as_of": "2026-12-22",
+      "terms_url": "https://doi.org/10.13016/dbao-qi2i",
+      "use_scope": "Study-specific host-response reanalysis",
+      "analysis": "Undetermined",
+      "redistribution": "Undetermined",
+      "decision_source": null,
+      "assessor": null,
+      "decided_on": null,
+      "owner_role": "Data steward",
+      "next_step": "Check deposit terms, consent scope, linkage and intended use before requesting access or data."
+    },
+    {
+      "accession": "10.6084/m9.figshare.28204976",
+      "listed_access": "Open",
+      "listed_records": null,
+      "listed_unit": null,
+      "evidence_url": "https://doi.org/10.6084/m9.figshare.28204976",
+      "locator": "Figshare item, version, embargo indicator and file listing.",
+      "evidence_type": "Metadata checked",
+      "as_of": "2026-12-22",
+      "terms_url": "https://doi.org/10.6084/m9.figshare.28204976",
+      "use_scope": "Study-specific host-response reanalysis",
+      "analysis": "Undetermined",
+      "redistribution": "Undetermined",
+      "decision_source": null,
+      "assessor": null,
+      "decided_on": null,
+      "owner_role": "Data steward",
+      "next_step": "Check deposit terms, consent scope, linkage and intended use before requesting access or data."
+    },
+    {
+      "accession": "10.3886/ICPSR36365.v1",
+      "listed_access": "Registration",
+      "listed_records": null,
+      "listed_unit": null,
+      "evidence_url": "https://www.cmu.edu/common-cold-project/data/index.html",
+      "locator": "CMU access and use instructions. Confirm the intended subset and registration.",
+      "evidence_type": "Carried forward",
+      "as_of": "2026-12-22",
+      "terms_url": "https://www.cmu.edu/common-cold-project/data/index.html",
+      "use_scope": "Study-specific host-response reanalysis",
+      "analysis": "Undetermined",
+      "redistribution": "Undetermined",
+      "decision_source": null,
+      "assessor": null,
+      "decided_on": null,
+      "owner_role": "Data steward",
+      "next_step": "Check deposit terms, consent scope, linkage and intended use before requesting access or data."
+    },
+    {
+      "accession": "phs003204.v1.p1",
+      "listed_access": "Managed",
+      "listed_records": null,
+      "listed_unit": null,
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs003204.v1.p1",
+      "locator": "dbGaP study and application instructions. Resolve the selected subset before requesting.",
+      "evidence_type": "Carried forward",
+      "as_of": "2026-12-22",
+      "terms_url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs003204.v1.p1",
+      "use_scope": "Study-specific host-response reanalysis",
+      "analysis": "Undetermined",
+      "redistribution": "Undetermined",
+      "decision_source": null,
+      "assessor": null,
+      "decided_on": null,
+      "owner_role": "Data steward",
+      "next_step": "Check deposit terms, consent scope, linkage and intended use before requesting access or data."
+    },
+    {
+      "accession": "GSE306525",
+      "listed_access": "Open",
+      "listed_records": 92,
+      "listed_unit": "GEO samples",
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE306525",
+      "locator": "GEO series, sample count and public record metadata. File contents and consent need review.",
+      "evidence_type": "Metadata checked",
+      "as_of": "2026-12-22",
+      "terms_url": "https://www.ncbi.nlm.nih.gov/geo/info/disclaimer.html",
+      "use_scope": "Study-specific host-response reanalysis",
+      "analysis": "Undetermined",
+      "redistribution": "Undetermined",
+      "decision_source": null,
+      "assessor": null,
+      "decided_on": null,
+      "owner_role": "Data steward",
+      "next_step": "Verify five undated candidate records and separate the 72 records outside the title filter."
+    },
+    {
+      "accession": "10.5281/zenodo.17307293",
+      "listed_access": "Open",
+      "listed_records": 1,
+      "listed_unit": "archive",
+      "evidence_url": "https://doi.org/10.5281/zenodo.17307293",
+      "locator": "Zenodo record, metadata.access_right and file list where public.",
+      "evidence_type": "Metadata checked",
+      "as_of": "2026-12-22",
+      "terms_url": "https://doi.org/10.5281/zenodo.17307293",
+      "use_scope": "Study-specific host-response reanalysis",
+      "analysis": "Undetermined",
+      "redistribution": "Undetermined",
+      "decision_source": null,
+      "assessor": null,
+      "decided_on": null,
+      "owner_role": "Data steward",
+      "next_step": "Check deposit terms, consent scope, linkage and intended use before requesting access or data."
+    },
+    {
+      "accession": "EGAD00001012227",
+      "listed_access": "Managed",
+      "listed_records": null,
+      "listed_unit": null,
+      "evidence_url": "https://ega-archive.org/datasets/EGAD00001012227",
+      "locator": "EGA dataset page, sample count, data access committee and Request Access.",
+      "evidence_type": "Metadata checked",
+      "as_of": "2026-12-22",
+      "terms_url": "https://ega-archive.org/datasets/EGAD00001012227",
+      "use_scope": "Study-specific host-response reanalysis",
+      "analysis": "Undetermined",
+      "redistribution": "Undetermined",
+      "decision_source": null,
+      "assessor": null,
+      "decided_on": null,
+      "owner_role": "Data steward",
+      "next_step": "Check deposit terms, consent scope, linkage and intended use before requesting access or data."
+    },
+    {
+      "accession": "E-MTAB-12993",
+      "listed_access": "Open",
+      "listed_records": 470,
+      "listed_unit": "repository samples",
+      "evidence_url": "https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-12993",
+      "locator": "BioStudies record, Sample count and Processed Data section. Verify assay mapping before use.",
+      "evidence_type": "Metadata checked",
+      "as_of": "2026-12-22",
+      "terms_url": "https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-12993",
+      "use_scope": "Study-specific host-response reanalysis",
+      "analysis": "Undetermined",
+      "redistribution": "Undetermined",
+      "decision_source": null,
+      "assessor": null,
+      "decided_on": null,
+      "owner_role": "Data steward",
+      "next_step": "Check deposit terms, consent scope, linkage and intended use before requesting access or data."
+    },
+    {
+      "accession": "COVID19-CellAtlas",
+      "listed_access": "Check terms",
+      "listed_records": null,
+      "listed_unit": null,
+      "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/38898278/",
+      "locator": "Data availability statement, count matrix portal. No identifier assigned by the portal has been verified.",
+      "evidence_type": "Report checked",
+      "as_of": "2026-12-22",
+      "terms_url": "https://pubmed.ncbi.nlm.nih.gov/38898278/",
+      "use_scope": "Study-specific host-response reanalysis",
+      "analysis": "Undetermined",
+      "redistribution": "Undetermined",
+      "decision_source": null,
+      "assessor": null,
+      "decided_on": null,
+      "owner_role": "Data steward",
+      "next_step": "Check deposit terms, consent scope, linkage and intended use before requesting access or data."
+    }
+  ],
+  "corrections": [
+    {
+      "target": "P013",
+      "field": "cross-registration",
+      "source_ids": [
+        "EU-2018-004015-49",
+        "NCT03883113"
+      ],
+      "locator": "EU sponsor protocol number and ClinicalTrials.gov organization study ID",
+      "action": "Link",
+      "finding": "Protocol FLU010 agrees after punctuation and case normalization. Retain both registrations and count no additional people.",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "target": "P027",
+      "field": "cross-registration",
+      "source_ids": [
+        "EU-2016-002134-74",
+        "NCT03180801"
+      ],
+      "locator": "EU sponsor protocol number and ClinicalTrials.gov organization study ID",
+      "action": "Link",
+      "finding": "Protocol FLU-v-004 agrees after punctuation and case normalization. Retain both registrations and count no additional people.",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "target": "P032",
+      "field": "cross-registration",
+      "source_ids": [
+        "EU-2011-005929-49",
+        "NCT01561807"
+      ],
+      "locator": "EU sponsor protocol number and ClinicalTrials.gov organization study ID",
+      "action": "Link",
+      "finding": "Protocol VX11-787-101 agrees after punctuation and case normalization. Retain both registrations and count no additional people.",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "target": "P033",
+      "field": "cross-registration",
+      "source_ids": [
+        "EU-2012-000854-73",
+        "NCT01719874"
+      ],
+      "locator": "EU sponsor protocol number and ClinicalTrials.gov organization study ID",
+      "action": "Link",
+      "finding": "Protocol TCN-032-002 agrees after punctuation and case normalization. Retain both registrations and count no additional people.",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "target": "P034",
+      "field": "cross-registration",
+      "source_ids": [
+        "EU-2013-001983-52",
+        "NCT01980966"
+      ],
+      "locator": "EU sponsor protocol number and ClinicalTrials.gov organization study ID",
+      "action": "Link",
+      "finding": "Protocol GV28985 agrees after punctuation and case normalization. Retain both registrations and count no additional people.",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "target": "P050",
+      "field": "cross-registration",
+      "source_ids": [
+        "EU-2013-004544-32",
+        "NCT02071914"
+      ],
+      "locator": "EU sponsor protocol number and ClinicalTrials.gov organization study ID",
+      "action": "Link",
+      "finding": "Protocol CT-P27 2.1 agrees after punctuation and case normalization. Retain both registrations and count no additional people.",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "target": "EU-2021-003463-97",
+      "field": "lead",
+      "source_ids": [
+        "EU-2021-003463-97"
+      ],
+      "locator": "Sponsor protocol number and full title",
+      "action": "Queue",
+      "finding": "RVL-VRL01 needs independent assessment of study eligibility, completion and any existing report.",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "target": "EU-2007-004660-47",
+      "field": "lead",
+      "source_ids": [
+        "EU-2007-004660-47"
+      ],
+      "locator": "Sponsor protocol number and full title",
+      "action": "Queue",
+      "finding": "BCX1812-203 needs independent assessment of study eligibility, completion and any existing report.",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "target": "P082",
+      "field": "cross-registration",
+      "source_ids": [
+        "HRA-CR",
+        "ISRCTN85449588",
+        "CTIS-2023-505020-57-00"
+      ],
+      "locator": "HRA record name, ISRCTN PDF page 3, and CTIS short title, EU start and end dates",
+      "action": "Separate",
+      "finding": "The UK protocol is F21-CLD-203. CTIS identifies F21-CLD-201, ended in 2024. Preserve the latter as a separate screening lead.",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "target": "CTIS-2024-514832-26-00",
+      "field": "lead",
+      "source_ids": [
+        "CTIS-2024-514832-26-00"
+      ],
+      "locator": "Public title, trial status and EU end date",
+      "action": "Queue",
+      "finding": "EV25 study reported ended in May 2025. Check results, reports and relevant arm before curation.",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "target": "DREAM-PROJECT",
+      "field": "lead",
+      "source_ids": [
+        "DREAM-PROJECT"
+      ],
+      "locator": "Project name and identifier",
+      "action": "Queue",
+      "finding": "The public project record exists. Contents, linkage and file permissions require review.",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "target": "DUKE-COMP",
+      "field": "lead",
+      "source_ids": [
+        "DUKE-COMP"
+      ],
+      "locator": "Project title and description",
+      "action": "Queue",
+      "finding": "Possible companion record. Host measurements and exact parentage remain unresolved.",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "target": "P024",
+      "field": "release",
+      "source_ids": [
+        "EMU-ACCESS"
+      ],
+      "locator": "Record title, description and access indicator",
+      "action": "Hold",
+      "finding": "Restricted Emory deposit. No direct trial identifier established. Keep outside the release ledger pending corroboration.",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "target": "P024",
+      "field": "alias",
+      "source_ids": [
+        "FG-COL"
+      ],
+      "locator": "Collection 7265209, item list",
+      "action": "Link",
+      "finding": "The collection points to the existing item 25954900. The two collection DOIs are aliases in repository triage.",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "target": "P065",
+      "field": "lead",
+      "source_ids": [
+        "ZEN-POSTER"
+      ],
+      "locator": "Record type and description",
+      "action": "Queue",
+      "finding": "Poster found in the amended search. Review the link to the registration before assigning a report.",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "target": "P007|P053",
+      "field": "identity",
+      "source_ids": [
+        "NCT03207152",
+        "HRA-P",
+        "PMID36465279"
+      ],
+      "locator": "Identification, HRA full title and REC reference, Schott methods and ethics, PMC9718543",
+      "action": "Link",
+      "finding": "Full titles match. UK REC 17/LO/0965 connects the PROMETHEUS report to the ethics entry. Treat as a probable alias with no participant merge.",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "target": "P053",
+      "field": "programme and subtype",
+      "source_ids": [
+        "NCT03207152",
+        "HRA-P",
+        "PMID34586364"
+      ],
+      "locator": "Registry sponsor, collaborators, arms and outcomes, HRA sponsor, wearable abstract participants",
+      "action": "Revise",
+      "finding": "Duke sponsors the US registration. Imperial sponsors the UK ethics record. Registry arm and linked H1N1 report support the provisional subtype. Confirm the actual arm before inclusion.",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "target": "P015",
+      "field": "population",
+      "source_ids": [
+        "PMID27094330",
+        "PMID30055573",
+        "NCT01971255"
+      ],
+      "locator": "Primary Figure 1 and Table 1, diary Sample and Results, registry participant flow",
+      "action": "Revise",
+      "finding": "Figure 1 calls the 74 enrolled. Three were excluded before challenge. The primary analysis excludes another six. Keep diary analyses distinct.",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "target": "P038",
+      "field": "scope and population",
+      "source_ids": [
+        "PMID29567461",
+        "NCT03220048"
+      ],
+      "locator": "Methods, Study 2 and Results 3.1, registry results participant flow, groups A and B",
+      "action": "Revise",
+      "finding": "The paper supports the wording flag. The 52 challenged participants in Study 2 exclude the registry sentinel group. Distinguish registry enrollment from the main study.",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "target": "P040",
+      "field": "population",
+      "source_ids": [
+        "PMID40593264",
+        "NCT05507567"
+      ],
+      "locator": "Abstract Results and registry participant flow, period 2 started",
+      "action": "Revise",
+      "finding": "Differentiate 104 enrolled, 101 entering the second period and 99 per protocol.",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "target": "P044",
+      "field": "population",
+      "source_ids": [
+        "PMID41259791",
+        "ISRCTN13789612"
+      ],
+      "locator": "Abstract Results and registry Total final enrolment",
+      "action": "Revise",
+      "finding": "285 registry enrollees and 155 in the three per-protocol groups have different definitions. Reconcile intermediate populations before assigning subsets.",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "target": "P045",
+      "field": "attribution",
+      "source_ids": [
+        "PMID22286307"
+      ],
+      "locator": "PubMed first author affiliation",
+      "action": "Revise",
+      "finding": "Use Southampton as an affiliation. There is insufficient support for the previous Imperial attribution.",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "target": "P055",
+      "field": "primary report",
+      "source_ids": [
+        "DMID20",
+        "NCT04978454"
+      ],
+      "locator": "Primary report abstract and ethics oversight, registry organization study ID",
+      "action": "Link",
+      "finding": "The common protocol code supports linkage and antibody measurements. Maintain the definition review flag.",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "target": "P057",
+      "field": "subtype",
+      "source_ids": [
+        "CC-SUB",
+        "HRA-CC",
+        "NCT06160531"
+      ],
+      "locator": "Sponsor release of 31 December 2024 opening paragraph, HRA and registry study codes",
+      "action": "Qualify",
+      "finding": "H3N2 is supported at sponsor-report level. Verify study identity and subtype in a primary report.",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "target": "P064",
+      "field": "scope",
+      "source_ids": [
+        "NCT07063849"
+      ],
+      "locator": "ClinicalTrials.gov arms and interventions",
+      "action": "Revise",
+      "finding": "Registration wording raises an eligibility question. Keep pipeline status. Do not infer an outcome.",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "target": "P065",
+      "field": "scope",
+      "source_ids": [
+        "NCT07110532"
+      ],
+      "locator": "ClinicalTrials.gov identification and official title",
+      "action": "Revise",
+      "finding": "Registration wording raises an eligibility question. Keep pipeline status. Do not infer an outcome.",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "target": "P068",
+      "field": "scope",
+      "source_ids": [
+        "NCT07305207"
+      ],
+      "locator": "ClinicalTrials.gov identification and official title",
+      "action": "Revise",
+      "finding": "Registration wording raises an eligibility question. Keep pipeline status. Do not infer an outcome.",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "target": "P072",
+      "field": "planned subtype",
+      "source_ids": [
+        "ISRCTN52435761"
+      ],
+      "locator": "Registry PDF page 8 and recruitment status",
+      "action": "Qualify",
+      "finding": "Index the planned H3N2 subtype. The study is stopped and remains on watch.",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "target": "P073",
+      "field": "programme and enrollment",
+      "source_ids": [
+        "ISRCTN13284643",
+        "PMID42864130"
+      ],
+      "locator": "ISRCTN PDF pages 6 and 8, total final enrolment, date of final enrolment and sponsor",
+      "action": "Revise",
+      "finding": "65 enrolled. Recruitment closed on 20 February 2026. The scope decision remains unchanged.",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "target": "P081",
+      "field": "releases",
+      "source_ids": [
+        "PMID38898278"
+      ],
+      "locator": "Data availability, PMC11222146",
+      "action": "Link",
+      "finding": "Index the three cited routes as comparator resources only. Do not include these in influenza collation or infer permission.",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "target": "P083",
+      "field": "population and specimens",
+      "source_ids": [
+        "PMID10517426",
+        "HAYDEN-A"
+      ],
+      "locator": "Abstract Participants and Interventions, Methods laboratory assessments",
+      "action": "Revise",
+      "finding": "117 enrolled across two studies. Prevention is 12 + 12 + 13 and treatment is five groups of 16. Nasal washings are reported.",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "target": "P084",
+      "field": "studies, populations and specimens",
+      "source_ids": [
+        "PMID11075941",
+        "HAYDEN-B"
+      ],
+      "locator": "Abstract, treatment A and B and prevention C, Methods page 206",
+      "action": "Revise",
+      "finding": "Three report-specific denominators, including prevention. Nasal washes are documented. Keep distinct from treatment-only reanalysis.",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "target": "P089",
+      "field": "denominator",
+      "source_ids": [
+        "PMID10204970",
+        "COHEN-FULL"
+      ],
+      "locator": "Methods, Subjects, page 176. Indexed text of article 93678956 on Academia.edu",
+      "action": "Revise",
+      "finding": "The former CiteSeerX link returned HTTP 404. The indexed copy reports 75 enrolled and 55 with complete data. Cite the journal DOI and retain both counts.",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "target": "NCT02950688",
+      "field": "triage",
+      "source_ids": [
+        "NCT02950688"
+      ],
+      "locator": "Overall status and enrollment type and count",
+      "action": "Revise",
+      "finding": "The registration reports withdrawn and zero actual enrollment. Remove the earlier exposure rationale.",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "target": "GSE52428",
+      "field": "overlap",
+      "source_ids": [
+        "GEO-5",
+        "GEO-D",
+        "HROVER",
+        "PMID23326326"
+      ],
+      "locator": "GEO supplementary CEL basenames in both series and audit_metadata.py file_labels",
+      "action": "Revise",
+      "finding": "267 DEE2 and 380 DEE3 names match uniquely in both directions. Two baseline names are unmatched. Preserve the contrary duplicate-map claim in the overlap note.",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "target": "HR-VILAGE-3K3M",
+      "field": "report",
+      "source_ids": [
+        "HR-DESC",
+        "HRPAPER",
+        "HR"
+      ],
+      "locator": "Data descriptor title and publication date, earlier preprint, pinned study table",
+      "action": "Link",
+      "finding": "Add the December 2026 descriptor alongside the preprint. Keep the data revision pinned independently.",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "target": "E-MTAB-13038",
+      "field": "file listing",
+      "source_ids": [
+        "GEO-IM",
+        "ENA-62868"
+      ],
+      "locator": "BioStudies study record and ENA file report for PRJEB62868, run_accession and nonempty fastq_ftp",
+      "action": "Revise",
+      "finding": "The project lists 119 distinct runs with file links. Matching the assay count alone does not establish a bijection or reuse rights.",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "target": "P018",
+      "field": "scope",
+      "source_ids": [
+        "NCT04106817"
+      ],
+      "locator": "ClinicalTrials.gov identification and arms",
+      "action": "Qualify",
+      "finding": "The registration describes the intended exposure. Check the actual arm and report before a determination.",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "target": "P019",
+      "field": "scope",
+      "source_ids": [
+        "NCT02918006"
+      ],
+      "locator": "ClinicalTrials.gov description",
+      "action": "Qualify",
+      "finding": "The registration describes the intended exposure. Check the actual arm and report before a determination.",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "target": "P020",
+      "field": "scope",
+      "source_ids": [
+        "NCT02071329"
+      ],
+      "locator": "ClinicalTrials.gov arms and interventions",
+      "action": "Qualify",
+      "finding": "The registration describes the intended exposure. Check the actual arm and report before a determination.",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "target": "P035",
+      "field": "scope",
+      "source_ids": [
+        "NCT02525055"
+      ],
+      "locator": "ClinicalTrials.gov identification",
+      "action": "Qualify",
+      "finding": "The registration describes the intended exposure. Check the actual arm and report before a determination.",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "target": "P052",
+      "field": "scope",
+      "source_ids": [
+        "NCT04372719"
+      ],
+      "locator": "ClinicalTrials.gov identification and arms",
+      "action": "Qualify",
+      "finding": "The registration describes the intended exposure. Check the actual arm and report before a determination.",
+      "checked_on": "2026-12-22"
+    }
+  ],
+  "notices": [
+    {
+      "pmid": "22441650",
+      "notice_type": "ErratumIn",
+      "related_pmid": "31120522"
+    },
+    {
+      "pmid": "26761707",
+      "notice_type": "ErratumIn",
+      "related_pmid": "27280602"
+    },
+    {
+      "pmid": "27280602",
+      "notice_type": "ErratumFor",
+      "related_pmid": "26761707"
+    },
+    {
+      "pmid": "27280602",
+      "notice_type": "Published Erratum",
+      "related_pmid": "Self"
+    },
+    {
+      "pmid": "33632249",
+      "notice_type": "ErratumIn",
+      "related_pmid": "33722237"
+    },
+    {
+      "pmid": "38729196",
+      "notice_type": "ErratumIn",
+      "related_pmid": "39855249"
+    },
+    {
+      "pmid": "38898278",
+      "notice_type": "ErratumIn",
+      "related_pmid": "39090314"
+    },
+    {
+      "pmid": "39589151",
+      "notice_type": "ErratumIn",
+      "related_pmid": "41055343"
+    },
+    {
+      "pmid": "40657316",
+      "notice_type": "UpdateIn",
+      "related_pmid": "41499634"
+    },
+    {
+      "pmid": "41055343",
+      "notice_type": "ErratumFor",
+      "related_pmid": "39589151"
+    },
+    {
+      "pmid": "41055343",
+      "notice_type": "Published Erratum",
+      "related_pmid": "Self"
+    },
+    {
+      "pmid": "41282858",
+      "notice_type": "UpdateIn",
+      "related_pmid": "41861822"
+    },
+    {
+      "pmid": "41499634",
+      "notice_type": "UpdateOf",
+      "related_pmid": "40657316"
+    },
+    {
+      "pmid": "41593234",
+      "notice_type": "UpdateOf",
+      "related_pmid": "37425926"
+    },
+    {
+      "pmid": "41861822",
+      "notice_type": "UpdateOf",
+      "related_pmid": "41282858"
     }
   ],
   "review_status": {
-    "records": 3265,
-    "supplemental": 57,
+    "records": 3289,
+    "supplemental": 81,
     "included": 0,
     "excluded": 0,
-    "pending": 3265,
+    "pending": 3289,
     "by_status": {
-      "screen_unreviewed": 3265
+      "screen_unreviewed": 3289
     },
     "exclusion_reasons": {}
   },
@@ -42201,8 +46089,9 @@
     },
     "documented_by_scope": {
       "Definition review": 1,
-      "Verify wild type": 36,
-      "Wild-type wording": 9
+      "Registry wording": 4,
+      "Verify wild type": 35,
+      "Wild-type wording": 6
     },
     "documented_by_layer": {
       "Backbone": 6,
@@ -42249,9 +46138,9 @@
       "H3N2": 21,
       "Influenza A": 1
     },
-    "release_records": 50,
+    "release_records": 53,
     "by_role": {
-      "Ancillary": 2,
+      "Ancillary": 5,
       "Code": 3,
       "Companion": 15,
       "Dataset": 19,
@@ -42319,9 +46208,9 @@
     "historical_references": 140,
     "historical_linked": 31,
     "related_reports": 18,
-    "evidence_sources": 370,
+    "evidence_sources": 393,
     "pubmed_citations": 230,
-    "population_claims": 80,
+    "population_claims": 96,
     "unique_people": null
   }
 }

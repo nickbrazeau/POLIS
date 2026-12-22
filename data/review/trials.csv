@@ -1,6 +1,6 @@
 trial_id,start_date,status,enrollment,enrollment_type,results_posted,last_update,study_ids,decision,basis,url
 NCT00766285,,WITHDRAWN,0,ACTUAL,false,2015-08-03,,Screened out,Vaccination or vaccine response. No eligible challenge arm identified.,https://clinicaltrials.gov/study/NCT00766285
-NCT02950688,,WITHDRAWN,0,ACTUAL,false,2017-11-29,,Screened out,Live attenuated vaccine or comparator exposure. No wild-type influenza arm identified.,https://clinicaltrials.gov/study/NCT02950688
+NCT02950688,,WITHDRAWN,0,ACTUAL,false,2017-11-29,,Screened out,Withdrawn with zero enrollment. No cohort to count.,https://clinicaltrials.gov/study/NCT02950688
 NCT02522754,2002-01,COMPLETED,174,ACTUAL,false,2015-08-13,P030,Catalogued,See the linked catalog entry for scope and uncertainties.,https://clinicaltrials.gov/study/NCT02522754
 NCT00307177,2004-08,COMPLETED,28,ACTUAL,false,2014-12-05,,Screened out,Vaccination or vaccine response. No eligible challenge arm identified.,https://clinicaltrials.gov/study/NCT00307177
 NCT00885105,2005-10,COMPLETED,242,ACTUAL,true,2016-04-14,,Screened out,Vaccination or vaccine response. No eligible challenge arm identified.,https://clinicaltrials.gov/study/NCT00885105
