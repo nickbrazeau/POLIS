@@ -44,3 +44,4 @@ P052,scope,NCT04372719,ClinicalTrials.gov identification and arms,Qualify,The re
 E-MTAB-13038,unit,GEO-IM,"BioStudies study metadata, Sample count",Revise,"The public total counts samples. Assay, run and participant counts need separate evidence.",2026-12-22
 E-MTAB-13041,unit,AE-13041,"BioStudies study metadata, Sample count",Revise,"The public total counts samples. Assay, run and participant counts need separate evidence.",2026-12-22
 E-MTAB-15137,unit,AE-15137,"BioStudies study metadata, Sample count",Revise,"The public total counts samples. Assay, run and participant counts need separate evidence.",2026-12-22
+LAN-COLLECTION,lead,LAN-COLLECTION,"Crossref DOI record, version 1 and Europe PMC PPR1019288",Queue,Retain as a collection report and citation lead. Check the component studies for reuse before assigning any new study or release.,2026-12-22

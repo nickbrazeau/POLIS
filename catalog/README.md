@@ -19,7 +19,7 @@ Among 53 public resource records, 19 are classified as primary datasets. **15 ha
 
 ## Review progress
 
-The 42 saved searches returned 4,384 query matches and 3,208 distinct database鈥搃dentifier pairs. The [independent screening queue](screening.csv) also accounts for 80 additional identifiers. Multiple identifiers can represent one study.
+The 42 saved searches returned 4,384 query matches and 3,208 distinct database鈥搃dentifier pairs. The [independent screening queue](screening.csv) also accounts for 81 additional identifiers. Multiple identifiers can represent one study.
 
 | Source | Distinct identifiers within source |
 | --- | --- |
@@ -31,7 +31,7 @@ The 42 saved searches returned 4,384 query matches and 3,208 distinct database鈥
 | PRIDE | 2 |
 | PubMed | 2,603 |
 
-Independent review has resolved 0 inclusions and 0 exclusions at the record level. 3,288 records still require a decision. Curated leads and preliminary archive or registry decisions remain separate from formal screening.
+Independent review has resolved 0 inclusions and 0 exclusions at the record level. 3,289 records still require a decision. Curated leads and preliminary archive or registry decisions remain separate from formal screening.
 
 [Screening progress](review-progress.md) 路 [Exact queries](../data/review/queries.csv) 路 [Identifier ledger](../data/review/hits.csv) 路 [Search log](../data/review/run.json) 路 [Trial triage](../data/review/trials.csv) 路 [Repository triage](../data/review/repository_screen.csv)
 

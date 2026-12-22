@@ -45,11 +45,13 @@ The capture writes `queries.csv`, `hits.csv` and `run.json` after successful sea
 
 ### December grouping amendment
 
-`python3 scripts/audit_search.py` reconstructs the grouped strategy from the archived first edition, verifies its change ledger and compares the two complete captures. Before the next search promotion, preserve the current `run.json` under `data/review/history/2026-12-22.2/` alongside its replication. Continue to retain complete inputs and differences for later editions.
+`python3 scripts/audit_search.py` reconstructs the grouped strategy from the archived first edition, verifies its change ledger and compares the two complete captures. The initial grouped capture is [archived alongside its replication](../data/review/history/2026-12-22.2/run.json). Continue to retain complete inputs and differences for later editions.
 
 The [six edits](../data/review/history/2026-12-22.1/strategy-to-2026-12-22.2.csv) only add parentheses. In pm5 the last qualification applies to the human-volunteer phrase. In pm6 the topic filter applies to the author branch. In ct12 each name has its own qualifier. In dc2 each generic title phrase has its own influenza condition. In dc7 and dc11 the title condition applies only to the last generic description phrase. This is the broader of the two plausible readings. Compare any later change by membership, including lost records.
 
 The [development items](../data/review/history/2026-12-22.2/development-items.csv) contain the 103 distinct PMIDs and publication years from the December AI audit's 108-row known-item list. Four IDs recur across the source lists. Verify retrieval from the archived queries and hits, independently of the old list's status labels. The list was available during query design and includes off-scope material. It is unsuitable for formal validation. All three incremental matches were published before 1990.
+
+See the [coverage analysis](search-validation.md) for the separate supplementary replay, known-item development checks and prospective independent panel. The [reporting record](search-reporting.md) tracks method gaps and outstanding peer review.
 
 ### Retrieval limits
 

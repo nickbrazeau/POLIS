@@ -1,0 +1,270 @@
+{
+  "edition": "2026-12-22.2",
+  "status": "Exploratory",
+  "started_utc": "2026-12-22T19:13:28Z",
+  "routes": {
+    "ep-title": {
+      "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "parameters": {
+        "query": "(TITLE_ABS:\"influenza challenge\" OR TITLE_ABS:\"human influenza challenge\")",
+        "format": "json",
+        "resultType": "lite",
+        "pageSize": 200
+      },
+      "method": "cursor",
+      "started_utc": "2026-12-22T19:13:28Z",
+      "reported": 309,
+      "pages": 2,
+      "captured": 309,
+      "matches": {
+        "yes": 171,
+        "no": 138
+      },
+      "selection": "All returned",
+      "sha256": "abc7654bb102f476614c3408dedff5e29ba053818d9c0883243b53275d624c75",
+      "finished_utc": "2026-12-22T19:13:31Z"
+    },
+    "ep-text": {
+      "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "parameters": {
+        "query": "BODY:\"influenza challenge\" AND HAS_FT:Y",
+        "format": "json",
+        "resultType": "lite",
+        "pageSize": 200
+      },
+      "method": "cursor",
+      "started_utc": "2026-12-22T19:13:31Z",
+      "reported": 1599,
+      "pages": 8,
+      "captured": 1599,
+      "matches": {
+        "yes": 221,
+        "no": 1378
+      },
+      "selection": "All returned",
+      "sha256": "847f06afaa8391d3f328ad5397964e18952810f67b561d54d763fa501204aa4d",
+      "finished_utc": "2026-12-22T19:13:50Z"
+    },
+    "ep-preprint": {
+      "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "parameters": {
+        "query": "(TITLE_ABS:\"influenza challenge\" OR TITLE_ABS:\"human influenza challenge\") AND SRC:PPR",
+        "format": "json",
+        "resultType": "lite",
+        "pageSize": 200
+      },
+      "method": "cursor",
+      "started_utc": "2026-12-22T19:13:50Z",
+      "reported": 23,
+      "pages": 1,
+      "captured": 23,
+      "matches": {
+        "yes": 5,
+        "no": 18
+      },
+      "selection": "All returned",
+      "sha256": "dd5b3183a99923065cda7dcb9154dfa7b1fafd270dd517cf8f38b6046c44e16c",
+      "finished_utc": "2026-12-22T19:13:51Z"
+    },
+    "oa-text": {
+      "endpoint": "https://api.openalex.org/works",
+      "parameters": {
+        "search": "\"human influenza challenge\"",
+        "per_page": 100,
+        "select": "id,doi,ids"
+      },
+      "method": "basic",
+      "started_utc": "2026-12-22T19:13:51Z",
+      "reported": 362,
+      "pages": 4,
+      "captured": 362,
+      "matches": {
+        "yes": 71,
+        "no": 291
+      },
+      "selection": "All returned",
+      "sha256": "0e661e948801a442ff51e41a729476794d151a1eaa0a20bcb047a87a396d2385",
+      "finished_utc": "2026-12-22T19:13:53Z"
+    },
+    "ep-references-18230677": {
+      "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/MED/18230677/references",
+      "parameters": {
+        "format": "json",
+        "pageSize": 200
+      },
+      "method": "citation",
+      "started_utc": "2026-12-22T19:13:53Z",
+      "reported": 111,
+      "pages": 1,
+      "captured": 111,
+      "matches": {
+        "no": 35,
+        "yes": 75,
+        "unresolved": 1
+      },
+      "selection": "All returned",
+      "sha256": "090d419c0005ee8b4f58af40c443a3349536c2619069c057f4ccd36cc7bec5f0",
+      "finished_utc": "2026-12-22T19:13:54Z"
+    },
+    "ep-citations-18230677": {
+      "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/MED/18230677/citations",
+      "parameters": {
+        "format": "json",
+        "pageSize": 200
+      },
+      "method": "citation",
+      "started_utc": "2026-12-22T19:13:54Z",
+      "reported": 864,
+      "pages": 5,
+      "captured": 864,
+      "matches": {
+        "no": 815,
+        "yes": 49
+      },
+      "selection": "All returned",
+      "sha256": "df11256446bbbc8e5972d0980438ec8809e1c0743117ad761613a95a5868f1ca",
+      "finished_utc": "2026-12-22T19:14:04Z"
+    },
+    "ep-references-36219704": {
+      "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/MED/36219704/references",
+      "parameters": {
+        "format": "json",
+        "pageSize": 200
+      },
+      "method": "citation",
+      "started_utc": "2026-12-22T19:14:04Z",
+      "reported": 26,
+      "pages": 1,
+      "captured": 26,
+      "matches": {
+        "no": 20,
+        "yes": 6
+      },
+      "selection": "All returned",
+      "sha256": "38e298082ef1a077fd9510bc8adff14de234a74d956673b60bdca491ac5216d8",
+      "finished_utc": "2026-12-22T19:14:05Z"
+    },
+    "ep-citations-36219704": {
+      "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/MED/36219704/citations",
+      "parameters": {
+        "format": "json",
+        "pageSize": 200
+      },
+      "method": "citation",
+      "started_utc": "2026-12-22T19:14:05Z",
+      "reported": 40,
+      "pages": 1,
+      "captured": 40,
+      "matches": {
+        "no": 38,
+        "yes": 2
+      },
+      "selection": "All returned",
+      "sha256": "68cc115cd549f7067278a23be52ef52791f21d2869205591dfe95a1158508dd2",
+      "finished_utc": "2026-12-22T19:14:06Z"
+    },
+    "eu-register": {
+      "endpoint": "https://www.clinicaltrialsregister.eu/ctr-search/search",
+      "parameters": {
+        "query": "influenza AND challenge"
+      },
+      "method": "euctr",
+      "started_utc": "2026-12-22T19:14:06Z",
+      "reported": 23,
+      "pages": 2,
+      "captured": 23,
+      "matches": {
+        "no": 14,
+        "yes": 9
+      },
+      "selection": "All returned",
+      "sha256": "30c187406eccac01eb0ee15b07a58fa25fd60c1cf2314e6b11a870f0fd62a363",
+      "finished_utc": "2026-12-22T19:14:12Z"
+    },
+    "cr-register": {
+      "endpoint": "https://api.crossref.org/works",
+      "parameters": {
+        "query.title": "influenza challenge",
+        "filter": "prefix:10.1186,type:dataset",
+        "select": "DOI",
+        "rows": 200
+      },
+      "method": "registry",
+      "started_utc": "2026-12-22T19:14:12Z",
+      "reported": 93,
+      "pages": 1,
+      "captured": 93,
+      "matches": {
+        "yes": 4,
+        "no": 89
+      },
+      "selection": "All returned",
+      "sha256": "3352f3a07924364fcfe539dd31c92bbba43950e72c079ecea2a5a5312700d3b8",
+      "finished_utc": "2026-12-22T19:14:17Z"
+    },
+    "cr-recent": {
+      "endpoint": "https://api.crossref.org/works",
+      "parameters": {
+        "query.title": "human influenza challenge",
+        "rows": 100,
+        "select": "DOI",
+        "filter": "from-pub-date:2026-11-01,until-pub-date:2026-12-22"
+      },
+      "method": "ranked",
+      "started_utc": "2026-12-22T19:14:17Z",
+      "reported": 17538,
+      "pages": 1,
+      "captured": 100,
+      "matches": {
+        "yes": 6,
+        "no": 94
+      },
+      "selection": "Top 100",
+      "sha256": "fb74e6e8aa61164170bac5c2327dc36485f2d03387639caeac3fbabad82e2e74",
+      "finished_utc": "2026-12-22T19:14:24Z"
+    },
+    "cr-resource": {
+      "endpoint": "https://api.crossref.org/works",
+      "parameters": {
+        "query.title": "respiratory longitudinal gene expression dataset",
+        "rows": 100,
+        "select": "DOI",
+        "filter": "from-pub-date:2026-11-01,until-pub-date:2026-12-22"
+      },
+      "method": "ranked",
+      "started_utc": "2026-12-22T19:14:24Z",
+      "reported": 16955,
+      "pages": 1,
+      "captured": 100,
+      "matches": {
+        "yes": 1,
+        "no": 99
+      },
+      "selection": "Top 100",
+      "sha256": "2431d1cb7b7a937851c9b71733e8e71fa871e60e90746466761af5b26e417ea4",
+      "finished_utc": "2026-12-22T19:14:29Z"
+    },
+    "cr-collection": {
+      "endpoint": "https://api.crossref.org/works",
+      "parameters": {
+        "query.title": "respiratory transcriptome datasets",
+        "rows": 100,
+        "select": "DOI",
+        "filter": "from-pub-date:2025-01-01,until-pub-date:2026-12-22"
+      },
+      "method": "ranked",
+      "started_utc": "2026-12-22T19:14:29Z",
+      "reported": 50074,
+      "pages": 1,
+      "captured": 100,
+      "matches": {
+        "no": 99,
+        "yes": 1
+      },
+      "selection": "Top 100",
+      "sha256": "80b333c0f81b91151349e311c63b09b217643fd93dbc3984cdd8b739c1f16375",
+      "finished_utc": "2026-12-22T19:14:35Z"
+    }
+  },
+  "finished_utc": "2026-12-22T19:14:35Z"
+}

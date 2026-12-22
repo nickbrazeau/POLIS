@@ -1,0 +1,45 @@
+{
+  "alias_check": {
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi",
+    "database": "pubmed",
+    "started_utc": "2026-12-22T19:12:09Z",
+    "finished_utc": "2026-12-22T19:12:50Z",
+    "batch_size": 75,
+    "frame": "frame.csv",
+    "file": "aliases.csv"
+  },
+  "attempts": [
+    {
+      "run": "initial/run.json",
+      "alias_coverage": "Cited bibliography only",
+      "failure": "OpenAlex cursor paging returned HTTP 401 on page 2. Partial results discarded."
+    },
+    {
+      "run": "run.json",
+      "alias_coverage": "All queued PubMed identifiers",
+      "change": "Used documented basic OpenAlex paging for a result set below 10000. Compared identifier sets across all other routes."
+    }
+  ],
+  "manual_reference_checks": [
+    {
+      "key": "18230677#11",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/MED/18230677/references?format=json&pageSize=200&page=1",
+      "location": "citedOrder 11, match N",
+      "possible_doi": "10.2307/3001666",
+      "comparison": "https://api.crossref.org/works/10.2307/3001666",
+      "basis": "Author, year, journal, volume and title agree. Methods reference. No study inference or screening decision.",
+      "checked_on": "2026-12-22"
+    }
+  ],
+  "known_doi_checks": {
+    "checked_on": "2026-12-22",
+    "crossref": "https://api.crossref.org/works/{doi}",
+    "pubmed": "ESearch, db=pubmed, term={doi}[AID]",
+    "europe_pmc": "Europe PMC search, query=DOI:\"{doi}\"",
+    "results": [
+      {"doi":"10.1038/s41541-026-01601-x","crossref":true,"pubmed":[],"europe_pmc":[]},
+      {"doi":"10.1038/s41597-026-08752-5","crossref":true,"pubmed":[],"europe_pmc":[]},
+      {"doi":"10.12688/f1000research.162267.1","crossref":true,"pubmed":[],"europe_pmc":["PPR1019288"]}
+    ]
+  }
+}

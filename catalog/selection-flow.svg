@@ -7,11 +7,11 @@
 <text x="774" y="35" font-size="14" text-anchor="end">2026-12-22.2</text>
 <rect x="26" y="59" width="363" height="58" rx="9" fill="#e2f0eb" stroke="#93b8ad"/>
 <text x="42" y="94" font-size="16">Identified</text>
-<text x="370" y="95" text-anchor="end" font-size="20" font-weight="700">3,288</text>
+<text x="370" y="95" text-anchor="end" font-size="20" font-weight="700">3,289</text>
 <path d="M207 117V137M202 132l5 5 5-5M390 88h30" fill="none" stroke="#526e72" stroke-width="2"/>
 <rect x="422" y="59" width="351" height="58" rx="8" fill="#f4eee3"/>
 <text x="439" y="94" font-size="15">Pending initial review</text>
-<text x="755" y="94" text-anchor="end" font-size="16" font-weight="600">3,288</text>
+<text x="755" y="94" text-anchor="end" font-size="16" font-weight="600">3,289</text>
 <rect x="26" y="143" width="363" height="58" rx="9" fill="#e2f0eb" stroke="#93b8ad"/>
 <text x="42" y="178" font-size="16">Initial review resolved</text>
 <text x="370" y="179" text-anchor="end" font-size="20" font-weight="700">0</text>
