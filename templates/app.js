@@ -1,0 +1,446 @@
+'use strict';
+const el = id => document.getElementById(id);
+const db = JSON.parse(el('catalog-data').textContent);
+const stats = db.metrics;
+const index = (rows, key) => Object.fromEntries(rows.map(r => [r[key], r]));
+const studies = index(db.studies, 'polis_id');
+const refs = index(db.sources, 'source_id');
+const papers = index(db.bibliography, 'pmid');
+const publication = key => papers[refs[key]?.url.match(/^https:\/\/pubmed\.ncbi\.nlm\.nih\.gov\/(\d+)\//)?.[1]];
+const geo = index(db.geo, 'accession');
+const releases = index(db.releases, 'accession');
+const hitQueries = new Map(db.hits.map(r => [r.database + ':' + r.identifier, r.query_ids]));
+const archives = {
+  'GEO DataSets':'https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=',
+  'BioProject':'https://www.ncbi.nlm.nih.gov/bioproject/',
+  'DataCite':'https://doi.org/',
+  'ArrayExpress':'https://www.ebi.ac.uk/biostudies/arrayexpress/studies/',
+  'PRIDE':'https://www.ebi.ac.uk/pride/archive/projects/'
+};
+const decisions = db.repository_screen.map(r => ({
+  ...r,
+  query_ids:hitQueries.get(r.database + ':' + r.identifier),
+  study_ids:releases[r.accession]?.study_ids || []
+}));
+const geofields = index(db.geo_fields, 'accession');
+const tasks = db.collation.map(r => {
+  const {study_ids, repository, modalities, records, unit, url} = releases[r.accession];
+  return {...r, study_ids, repository, modalities, records, unit, url};
+});
+const reviewURL = path => 'https://github.com/nickbrazeau/POLIS/blob/main/' + path;
+const hr = index(db.hr_vilage, 'polis_id');
+const protocols = index(db.dee_protocols, 'polis_id');
+const list = value => (Array.isArray(value) ? value : [value]).filter(x => x != null && x !== '');
+const escapeHTML = value => String(value ?? '').replace(/[&<>"']/g, ch => ({
+  '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;'
+}[ch]));
+const e = escapeHTML;
+const fmt = x => x == null ? '—' : x.toLocaleString('en-US');
+const join = values => list(values).map(e).join(' · ');
+const sub = value => `<span class="subline">${e(value)}</span>`;
+const external = (url, text) => `<a href="${e(url)}" target="_blank" rel="noopener noreferrer">${e(text)} ↗</a>`;
+const cite = id => external(refs[id].url, refs[id].label);
+function paperLink(key) {
+  const p=publication(key);
+  return cite(key)+(p?sub(p.short_title)+sub([p.journal,p.published,p.doi].filter(Boolean).join(' · ')):'');
+}
+const cites = ids => `<span class="links">${ids.map(cite).join('')}</span>`;
+const links = ids => ids.map(k => `<button class="idlink" data-open="${e(k)}" title="${e(studies[k].name)}">${e(k)}</button>`).join('');
+const tag = name => {
+  const style = ['Documented','Open','Catalogued'].includes(name) ? 'good'
+    : ['Watch','Candidate','Check terms','Request','Hold','Unresolved'].includes(name) ? 'warn'
+    : ['Managed','Combined','Pipeline','Registration','Alias'].includes(name) ? 'cool' : 'soft';
+  return `<span class="tag ${style}">${e(name)}</span>`;
+};
+const byStudy = (table, pid) => db[table].filter(r => r.study_ids.includes(pid));
+const resources = pid => byStudy('releases', pid);
+const mapped = pid => resources(pid).filter(r => r.role === 'Dataset');
+const keyLink = r => external(r.url, r.accession);
+const pairs = info => '<dl>' + Object.entries(info).map(([k,v]) => `<dt>${e(k)}</dt><dd>${v}</dd>`).join('') + '</dl>';
+const filter = (label, get, options=null) => ({label,get,options});
+const inspector = el('detail');
+const byText = (x, y) => String(x ?? '').localeCompare(String(y ?? ''), 'en', {numeric:true});
+const clean = x => String(x ?? '').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'');
+const recordText = row => {
+  const strings = Object.values(row).flat();
+  for (const key of (row.source_ids || (row.source_id ? [row.source_id] : []))) {
+    strings.push(refs[key].label, refs[key].url);
+    const p=publication(key);
+    if(p)strings.push(...Object.values(p));
+    if (key.startsWith('PMID')) strings.push(key.slice(4));
+  }
+  if (row.polis_id) {
+    const pid = row.polis_id;
+    strings.push(...resources(pid).flatMap(r => [r.accession, r.repository, geo[r.accession]?.bioproject]),
+      hr[pid]?.hr_id, protocols[pid]?.duke_irb);
+  }
+  if (row.accession) strings.push(geo[row.accession]?.bioproject, geo[row.accession]?.platform);
+  for (const pid of row.study_ids || []) strings.push(studies[pid].name, studies[pid].programme);
+  return strings.filter(x => x != null).map(clean).join(' ');
+};
+const searched = new Map();
+function match(row, term) {
+  if (!searched.has(row)) searched.set(row, recordText(row));
+  return term.trim().split(/\s+/).every(x => searched.get(row).includes(clean(x)));
+}
+const primaryStatus = r => mapped(r.polis_id).length
+  ? [...new Set(mapped(r.polis_id).map(x => x.access))]
+  : ['No primary release'];
+const views = {
+  studies: {
+    label:'Studies', rows:db.studies, noun:'records',
+    help:'<strong>Open a record to see its evidence.</strong> Documented studies still need checks for eligibility and overlapping participants.',
+    placeholder:'Find a study, protocol, trial, PMID or accession',
+    filters:[
+      filter('All dispositions', r=>r.disposition, Object.keys(db.definitions.dispositions)),
+      filter('All layers', r=>r.layer, db.definitions.layers),
+      filter('All subtypes', r=>r.subtype),
+      filter('All modalities', r=>r.modalities),
+      filter('Dataset access', primaryStatus),
+      filter('Scope check', r=>r.scope_check),
+    ],
+    heads:['ID','Study','Disposition','Subtype','Host measurements','Datasets','Year'],
+    keys:['polis_id','name','disposition','subtype','modalities',r=>mapped(r.polis_id).length,'year'],
+    cells:r => {
+      const has = mapped(r.polis_id);
+      const badge = has.length ? `<strong>${has.length}</strong> ${sub(primaryStatus(r).join(' · '))}`
+        : `<span class="muted">—</span>${resources(r.polis_id).length ? sub('Other links') : ''}`;
+      return [`<span class="mono">${e(r.polis_id)}</span>`,
+        `<button data-open="${e(r.polis_id)}" class="name" aria-haspopup="dialog">${e(r.name)}</button>${sub(r.programme)}`,
+        tag(r.disposition)+sub(r.layer),join(r.subtype),join(r.modalities),badge,e(r.year ?? '—')+sub(r.year_basis)];
+    },
+  },
+  releases: {
+    label:'Releases', rows:db.releases, noun:'resources',
+    help:'<strong>Count primary assays by filtering for Dataset.</strong> Open means a public listing. Check permissions and overlap with earlier releases, companion files and mirrors.',
+    placeholder:'Find an accession, BioProject, study or repository',
+    filters:[filter('All roles',r=>r.role,Object.keys(db.definitions.roles)),filter('All access',r=>r.access),
+      filter('All repositories',r=>r.repository),filter('All modalities',r=>r.modalities)],
+    heads:['Resource','Role','Access','Study','Records','Coverage and selection'],
+    keys:['accession','role','access','study_ids','records','modalities'],
+    cells:r=>[keyLink(r)+sub(r.repository)+(geo[r.accession]?sub(geo[r.accession].bioproject):''),
+      tag(r.role),tag(r.access),links(r.study_ids),fmt(r.records)+(r.unit?sub(r.unit):''),
+      `<strong>${join(r.modalities)}</strong>${sub(r.selection_note)}`],
+  },
+  collation: {
+    label:'Collation plan', rows:tasks, noun:'public listings',
+    help:`<strong>Start with the mixed GEO series.</strong> Each primary public listing has a next step and an acceptance check. See the ${external(reviewURL('docs/open-data-plan.md'),'full plan')}.`,
+    placeholder:'Find a study, accession, modality or next step',
+    filters:[filter('All priorities',r=>String(r.priority)),filter('All stages',r=>r.status),
+      filter('All repositories',r=>r.repository),filter('All modalities',r=>r.modalities),filter('Reuse terms',r=>r.reuse_status)],
+    heads:['Priority','Resource','Records','Study','Next action','Acceptance check'],
+    keys:['priority','accession','records','study_ids','next_step','acceptance'],
+    cells:r=>[`<strong>${r.priority}</strong> `+tag(r.status)+sub(r.owner_role),
+      keyLink(r)+sub(r.repository)+sub(r.modalities.join(' · ')),
+      fmt(r.records)+sub(r.unit||'Unit pending'),links(r.study_ids),
+      e(r.next_step)+sub(r.reuse_status)+external(r.terms_url,r.terms_level+' terms')+
+        `<details><summary>${e(r.terms_date)}</summary>${e(r.terms_note)}${r.verified_use?sub(r.verified_use):''}</details>`,
+      e(r.acceptance)],
+  },
+  coverage: {label:'Figure 1',help:'<strong>Coverage by study and modality.</strong> Symbols show evidence of access. Multiple records can point to the same release.'},
+  trials: {
+    label:'Trial screen', rows:db.trials, noun:'registrations',
+    help:'<strong>These are preliminary registry decisions.</strong> Enrollment includes estimates and may cover controls or other arms. Posted results do not establish an omics release.',
+    placeholder:'Find a trial ID, catalog record or reason',
+    filters:[filter('All decisions',r=>r.decision),filter('All statuses',r=>r.status),filter('Enrollment type',r=>r.enrollment_type)],
+    heads:['Trial','Status','Enrollment','Results','Decision','Reason'],
+    keys:['trial_id','status','enrollment','results_posted','decision','basis'],
+    cells:r=>[external(r.url,r.trial_id)+sub('Start '+(r.start_date||'unknown')),
+      e(r.status.replaceAll('_',' '))+sub('Updated '+(r.last_update||'unknown')),
+      fmt(r.enrollment)+sub(r.enrollment_type||'Type unknown'),
+      r.results_posted===null?'Unknown':r.results_posted?'Posted':'No',tag(r.decision),
+      links(r.study_ids)+`<div class="small">${e(r.basis)}</div>`],
+  },
+  archive: {
+    label:'Repository screen', rows:decisions, noun:'identifiers',
+    help:'<strong>These are preliminary archive decisions.</strong> Aliases include mirrors, versions and component files. A screened-out hit can still refer to a relevant paper. The retained resource and its study links appear separately.',
+    placeholder:'Find a DOI, accession, study, query ID or reason',
+    filters:[filter('All archives',r=>r.database),filter('All decisions',r=>r.decision),
+      filter('All queries',r=>r.query_ids)],
+    heads:['Identifier','Decision','Retained resource','Review note','Queries'],
+    keys:['identifier','decision','accession','note','query_ids'],
+    cells:r=>[external(archives[r.database]+r.identifier,r.identifier)+sub(r.database),
+      tag(r.decision), r.accession?keyLink(releases[r.accession])+'<br>'+links(r.study_ids):'—',
+      e(r.note),join(r.query_ids)],
+  },
+  history: {
+    label:'Historical papers', rows:db.historical, noun:'citations',
+    help:'<strong>A bibliography for resolving older studies.</strong> A paper can cover multiple trials. A workbook row can be a study arm or a total. Linked reports recur in the main catalog.',
+    placeholder:'Find an author, title, DOI, PMID or year',
+    filters:[filter('All topics',r=>r.topic),filter('All decisions',r=>r.decision),
+      filter('All sources',r=>[r.hct_rows.length?'HCT review':'',r.carrat_reference?'Carrat bibliography':'',r.review_sources.length?'':'PubMed additions'].filter(Boolean))],
+    heads:['Year','Paper','Topic','Reference trail','Decision','Linked study'],
+    keys:['year','first_author','topic','review_sources','decision','study_ids'],
+    cells:r=>[e(r.year),paperLink(r.source_id)+sub(r.source_id),e(r.topic),
+      (r.carrat_reference?cite('CARRAT')+sub('Reference '+r.carrat_reference):'')+
+      (r.hct_rows.length?cite('HCT-DATA')+sub('Rows '+r.hct_rows.join(', ')):'')+
+      (!r.review_sources.length?'PubMed search':''),e(r.decision),links(r.study_ids)||'—'],
+  },
+  sources: {
+    label:'Sources', rows:db.sources, noun:'sources',
+    help:'<strong>Evidence behind individual records.</strong> Use the publication or registry ID when author names recur. Repository links are also available in Releases.',
+    placeholder:'Find a paper, trial ID, source name or URL',
+    filters:[filter('All source types',r=>r.type)],
+    heads:['Source ID','Source','Type','Study links'],
+    keys:['source_id','label','type',r=>linkedStudies(r.source_id).length],
+    cells:r=>[`<span class="mono">${e(r.source_id)}</span>`,paperLink(r.source_id),e(r.type),links(linkedStudies(r.source_id))||'—'],
+  },
+  methods: {label:'Methods',help:'<strong>How to read these results.</strong> This public evidence map is the starting point for a living systematic review. Independent screening is pending.'},
+};
+function linkedStudies(sid) {
+  return [...new Set([
+    ...db.studies.filter(r=>r.source_ids.includes(sid)).map(r=>r.polis_id),
+    ...['counts','overlaps','requests','releases'].flatMap(t=>db[t].filter(r=>r.source_ids.includes(sid)).flatMap(r=>r.study_ids)),
+    ...db.historical.filter(r=>r.source_id===sid).flatMap(r=>r.study_ids),
+  ])].sort();
+}
+let view = 'studies', filtered = [], direction = 1, sortKey = null;
+const optionsHTML = (opt) => opt.map(v=>`<option value="${e(v)}">${e(v)}</option>`).join('');
+function table(heads, rows, opts={}) {
+  const header = heads.map((h,i)=>{
+    const sorted = opts.sortable && sortKey===i;
+    const aria = sorted?` aria-sort="${direction>0?'ascending':'descending'}"`:'';
+    const special = opts.studies && i===1 ? ' class="studycol"' : opts.studies && i===4?' class="modalcol"':'';
+    const name = opts.sortable?`<button data-sort="${i}" title="Sort by ${e(h)}">${e(h)}<span aria-hidden="true">${sorted?(direction>0?' ↑':' ↓'):' ↕'}</span></button>`:e(h);
+    return `<th scope="col"${aria}${special}>${name}</th>`;
+  }).join('');
+  const body = rows.map((row,i)=>{
+    const attrs=opts.studies?` data-pid="${e(filtered[i].polis_id)}"`:'';
+    return `<tr${attrs}>${row.map((c,j)=>`<td data-label="${e(heads[j])}"><div class="inner">${c}</div></td>`).join('')}</tr>`;
+  }).join('');
+  return `<div class="tablebox"><table><thead><tr>${header}</tr></thead><tbody>${body}</tbody></table></div>`;
+}
+function filterView(){
+  const v=views[view];
+  const term=el('search').value;
+  const selected=v.filters.map((_,i)=>el('filter'+i).value);
+  filtered=v.rows.filter(r=>(!term||match(r,term))&&v.filters.every((f,i)=>!selected[i]||list(f.get(r)).includes(selected[i])));
+  if (sortKey!==null) {
+    const key=v.keys[sortKey], val=typeof key==='function'?key:r=>r[key];
+    filtered.sort((a,b)=>{
+      const x=val(a), y=val(b);
+      if(x==null||y==null)return Number(x==null)-Number(y==null);
+      return direction*byText(x,y);
+    });
+  }
+  el('reset').disabled=!term&&!selected.some(Boolean)&&sortKey===null;
+  el('export').disabled=!filtered.length;
+  el('counter').innerHTML=`<span role="status" aria-live="polite"><b>${filtered.length}</b> of ${v.rows.length} ${v.noun}</span>`+
+    (view==='studies'?'<span>Dataset counts exclude mirrors and companions. Year basis is shown below each year.</span>':'');
+  el('results').innerHTML=filtered.length?
+    table(v.heads,filtered.map(v.cells),{sortable:true,studies:view==='studies'}):
+    `<div class="empty"><b>No matching records</b><button class="linkbutton" data-tab="${view}">Clear filters</button></div>`;
+}
+function buildFilters(v) {
+  const filters=v.filters.map((f,i)=>{
+    const opts=f.options || [...new Set(v.rows.flatMap(r=>list(f.get(r))))].sort(byText);
+    return `<label><span class="sr">${e(f.label)}</span><select id="filter${i}"><option value="">${e(f.label)}</option>${optionsHTML(opts)}</select></label>`;
+  }).join('');
+  el('tools').innerHTML=`<div class="searchbar"><label class="search">
+    <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke-width="1.8" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="m12.75 12.75 5.4 5.4"/></svg>
+    <span class="sr">${e(v.placeholder)}</span><input type="search" id="search" placeholder="${e(v.placeholder)}"></label>
+    <button class="quiet" id="export" title="Export the current filtered table">Save CSV ↓</button></div>
+    <div class="filterbar">${filters}<button id="reset">Reset</button></div>`;
+  setPlaceholder();
+  el('search').addEventListener('input',filterView);
+  for(const f of el('tools').querySelectorAll('select')) f.addEventListener('change',filterView);
+  el('reset').onclick=()=>{changeView(view); el('search').focus();};
+  el('export').onclick=exportCSV;
+}
+const narrow = matchMedia('(max-width:520px)');
+function setPlaceholder(){
+  if(!el('search')) return;
+  const short = {studies:'Study or ID',releases:'Study or accession',sources:'Name or DOI',
+    collation:'Accession or next step',history:'Author or title',trials:'Trial ID or reason',archive:'DOI or accession'};
+  el('search').placeholder = narrow.matches && short[view] ? short[view] : views[view].placeholder;
+}
+narrow.addEventListener('change',setPlaceholder);
+function showStudy(pid){
+  const r=studies[pid];
+  if (!r) return;
+  const counts=byStudy('counts',pid), related=byStudy('overlaps',pid), files=resources(pid);
+  const reqs=byStudy('requests',pid), trials=byStudy('trials',pid);
+  const h=hr[pid], pr=protocols[pid];
+  const prior=filtered.findIndex(x=>x.polis_id===pid);
+  el('drawerid').textContent=pid+'   /   '+r.layer;
+  const notes=(items,fn)=>items.map(x=>`<div class="note">${fn(x)}</div>`).join('');
+  let content=`<h2 id="detailHeading">${e(r.name)}</h2>
+    <p>${tag(r.disposition)} &nbsp; ${e(r.programme)} &nbsp; · &nbsp; ${join(r.subtype)}</p>
+    <div class="notebox">${e(r.evidence_note)}</div>`;
+  content+=pairs({'Year':e(r.year ?? '—')+' · '+e(r.year_basis),'Design':e(r.design),
+    'Specimens':join(r.specimens),'Measurements':join(r.modalities),'Scope check':e(r.scope_check)});
+  content+=`<p class="help">${e(db.definitions.dispositions[r.disposition])}</p>`;
+  if(pr){
+    content+='<h3>Published study information</h3>'+pairs({
+      'Duke protocol':e(pr.duke_irb),'Study year':e(pr.report_year),
+      'Reported subset':fmt(pr.report_people)+' people'})+cites(pr.source_ids);
+  }
+  const plan=tasks.filter(x=>x.study_ids.includes(pid));
+  if(plan.length)content+='<h3>Data collation</h3>'+notes(plan,x=>
+    `${keyLink(x)} · ${tag(x.status)} ${e(x.reuse_status)}<p>${e(x.next_step)}</p>
+    ${external(x.terms_url,x.terms_level+' terms')} · ${e(x.terms_date)}${sub(x.terms_note)}`);
+  if(h)content+='<h3>HR-VILAGE extract</h3>'+pairs({
+    'HR identifier':`<span class="mono">${e(h.hr_id)}</span>`,
+    'Coverage':fmt(h.subjects)+' subjects · '+fmt(h.observations)+' observations',
+    'Material':e(h.specimen)+' · '+e(h.platform),
+    'Relative days':h.observed_days.map(x=>String(+x.toFixed(4))).join(', '),
+  })+'<p class="help">Day values are rounded here for display. The downloadable metadata preserves source precision.</p>';
+  content+='<h3>Population evidence</h3>';
+  if (counts.length) content+='<p class="help">These claims overlap. Keep the population definitions and do not add rows.</p>'+notes(counts,x=>
+    `<span class="metric">${fmt(x.people)}</span> <b>${e(x.population)}</b> ${x.study_ids.length>1?links(x.study_ids):''}<p>${e(x.definition)}</p>${cites(x.source_ids)}`);
+  else content+='<p class="muted">No separately verified population claim recorded.</p>';
+  if (trials.length) content+='<h3>Registry enrollment</h3>'+notes(trials,x=>
+    `${external(x.url,x.trial_id)} · ${e(x.status.replaceAll('_',' '))}<p>${fmt(x.enrollment)} enrolled or planned · ${e(x.enrollment_type||'Type unspecified')} · Updated ${e(x.last_update||'—')}</p>`);
+  content+='<h3>Releases and related records</h3>';
+  content+=files.length?notes(files,x=>{
+    const g=geo[x.accession], a=geofields[x.accession];
+    return `${keyLink(x)} &nbsp; ${tag(x.access)} ${tag(x.role)}
+      <p>${join(x.modalities)}${x.records===null?'':' · '+fmt(x.records)+' '+e(x.unit)}</p>
+      <p>${e(x.selection_note)}</p>`+(g?
+      `<p class="help">${e(g.bioproject)} · ${e(g.platform)} · ${e(a.samples)} sample records<br>
+        Structured fields include ${e(a.characteristic_names.join(', '))}.${a.distinct_pairs!==null?
+          ' '+fmt(a.distinct_pairs)+' distinct person and time pairs within the full series.':''}</p>`:'')+cites(x.source_ids);
+  }):'<p class="muted">No release mapped in this review. An unpublished or controlled dataset may still exist.</p>';
+  if(reqs.length)content+='<h3>Access follow-up</h3>'+notes(reqs,x=>`<b>${e(x.channel)}</b> · ${e(x.modalities.join(', '))}<p>${e(x.evidence_note)}</p>${cites(x.source_ids)}`);
+  if(related.length)content+='<h3>Shared participants and conflicting links</h3>'+notes(related,x=>
+    `<b>${e(x.relationship)}</b> ${links(x.study_ids.filter(k=>k!==pid))}<p>${e(x.interpretation)}</p>${cites(x.source_ids)}`);
+  const relatedReports=byStudy('related_reports',pid);
+  if(relatedReports.length)content+='<h3>Related publications and reuse</h3>'+notes(relatedReports,x=>
+    `<b>${e(x.focus)}</b> ${links(x.study_ids.filter(k=>k!==pid))}<p>${e(x.interpretation)}</p>${cite(x.source_id)}`);
+  content+='<h3>Study sources</h3>'+cites(r.source_ids);
+  const papersForStudy=r.source_ids.filter(k=>publication(k));
+  if(papersForStudy.length)content+=`<details><summary>Article titles and citations (${papersForStudy.length})</summary>${notes(papersForStudy,paperLink)}</details>`;
+  if (prior>=0)content+=`<div class="detailnav">${prior>0?`<button class="linkbutton" data-open="${filtered[prior-1].polis_id}">← Previous record</button>`:'<span></span>'}
+    ${prior<filtered.length-1?`<button class="linkbutton" data-open="${filtered[prior+1].polis_id}">Next record →</button>`:''}</div>`;
+  el('detailBody').innerHTML=content;
+  if(!inspector.open) inspector.showModal();
+  inspector.scrollTop=0;
+  el('close').focus({preventScroll:true});
+}
+function showMethods(){
+  const definitions=group=>pairs(Object.fromEntries(Object.entries(db.definitions[group]).map(([k,v])=>[k,e(v)])));
+  el('results').innerHTML=`<div class="textblock">
+    <h2>What the review covers</h2>
+    <p>${e(db.snapshot.scope)}. The working set centers on influenza A. Keep prior vaccination and intervention assignment as study variables. Separate natural infection, vaccine-only and nonhuman data. Type B and ECLIPSE remain outside the working set.</p>
+    <p>${stats.queries} structured searches were supplemented by citation tracing, direct checks of study and repository pages, the published Duke study descriptions and the pinned HR-VILAGE metadata. Database counts below are unique identifiers within each database. Search hits include false positives.</p>
+    ${pairs(Object.fromEntries(Object.entries(stats.database_hits).map(([k,v])=>[k,fmt(v)])))}
+    <p>The ${db.trials.length} registry hits and ${decisions.length} repository hits have preliminary decisions. PubMed citations in the catalog are selected references. Older or unindexed studies can be missing.</p>
+    <p>${external(reviewURL('docs/protocol.md'),'Review protocol')} · ${external(reviewURL('catalog/screening.csv'),'Screening queue')} · ${external(reviewURL('docs/update.md'),'Reproduction guide')}</p>
+    <p>${fmt(db.review_status.records)} records in the screening queue. ${fmt(db.review_status.included)} independently resolved inclusions. Records and cohorts are counted separately.</p>
+    <h3>Repository decisions</h3>${pairs(stats.repository_decisions)}
+    <p><button class="linkbutton" data-tab="archive">Inspect the decisions</button> · <button class="linkbutton" id="saveQueries">Save the search terms as CSV ↓</button></p>
+    <p>The historical register contains ${stats.historical_references} citation leads, including ${stats.historical_linked} with a study link. The review also tracks ${stats.related_reports} supplementary report mappings, including reuse of existing study participants.</p>
+    <h3>Counting rules</h3><p>${stats.catalog_records} records include ${stats.dispositions.Documented} documented study records. A record can span multiple cohorts or reuse participants. No unique-person total is reported.</p>
+    <h3>Wild-type review of documented records</h3>
+    ${pairs(stats.documented_by_scope)}
+    <p>Explicit wording is one piece of evidence. Verify the study arm independently. Definition review flags ambiguous terminology such as a report using both recombinant and wild-type descriptions.</p>
+    <h3>Record categories</h3>
+    ${definitions('dispositions')}
+    <h3>Dataset access</h3><p>Public listings have role Dataset and access Open. Redistribution rights require a separate check. A candidate release can be public before its parent trial is established. No assay data have been pooled.</p>
+    ${definitions('access')}
+    <h3>How each resource is used</h3>${definitions('roles')}
+    <h3>HR-VILAGE and public study records</h3>
+    <p>${stats.hr_rows} influenza subsets from ${stats.hr_series} series contribute ${stats.hr_subject_entries} subject entries and ${fmt(stats.hr_observations)} observations to HR-VILAGE. The public DEE records can be checked against Liu and colleagues, Table 1.</p>
+    <p>${cites(['HR','HRPUB','HROVER','LIU','DUKE'])}</p>
+    <h3>Participant and visit identifiers</h3>
+    <p>Retain study, episode, local person, relative time, specimen, assay and replicate identifiers. Preserve fractional days. Repeated measures can share a time point. Collapsing by day alone loses information.</p>
+    <h3>What remains uncertain</h3>
+    <p>The review has not resolved consent, all original protocol identities, the interpretation of wild type across programmes or the completeness of released files. The historical references are screening leads. Confirm identifiers, study arms and permitted uses before any import.</p>
+    <p>${cites(['CARRAT','HCT','HCT-DATA','GEO-B','R-PAPER','T-PAPER'])}</p>
+    <button class="quiet" id="saveJSON">Save complete metadata as JSON ↓</button></div>`;
+  el('saveJSON').onclick=()=>download('polis.json','application/json',JSON.stringify(db,null,2)+'\n');
+  el('saveQueries').onclick=()=>writeCSV(db.queries,'queries');
+}
+function changeView(name,preset={}) {
+  if (!Object.hasOwn(views,name)) name='studies';
+  view=name;
+  filtered=[]; direction=1; sortKey=null;
+  const v=views[view];
+  for(const btn of el('tabs').querySelectorAll('button')){
+    if(btn.dataset.tab===name)btn.setAttribute('aria-current','page');
+    else btn.removeAttribute('aria-current');
+  }
+  el('explanation').innerHTML=v.help;
+  for (const id of ['tools','counter','results'])el(id).replaceChildren();
+  el('tools').hidden=!v.rows;
+  el('figure').hidden=name!=='coverage';
+  if(v.rows){
+    buildFilters(v);
+    for(const [k,value] of Object.entries(preset))el('filter'+k).value=value;
+    filterView();
+  }else if(name==='methods')showMethods();
+}
+function download(name,type,source){
+  const url=URL.createObjectURL(new Blob([source],{type:type+';charset=utf-8'}));
+  const link=document.createElement('a');
+  link.href=url;link.download=name;document.body.appendChild(link);link.click();link.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),1000);
+}
+function exportCSV(){
+  if (!filtered.length)return;
+  const entries = view==='studies' ? filtered.map(r=>({...r,
+    accessions:resources(r.polis_id).map(x=>x.accession),
+    dataset_access:primaryStatus(r),
+    source_links:r.source_ids.map(k=>refs[k].url)
+  })) : filtered;
+  writeCSV(entries,view);
+}
+function writeCSV(entries,name){
+  const keys=Object.keys(entries[0]);
+  const field=v=>{
+    let out=Array.isArray(v)?v.join('|'):String(v??'');
+    if (/^[=+\-@\t\r]/.test(out))out="'"+out;
+    return '"'+out.replaceAll('"','""')+'"';
+  };
+  const text=[keys.join(','),...entries.map(r=>keys.map(k=>field(r[k])).join(','))].join('\r\n');
+  download('polis-'+name+'.csv','text/csv','\uFEFF'+text+'\r\n');
+}
+el('saveFig').onclick=()=>download('figure-1.svg','image/svg+xml',el('figure').querySelector('svg').outerHTML);
+const shortLabels = {collation:'Plan',history:'History',trials:'Trials',archive:'Archives'};
+el('tabs').innerHTML=Object.entries(views).map(([id,v])=>{
+  const label=shortLabels[id]?`<span class="longlabel">${e(v.label)}</span><span class="abbrev">${e(shortLabels[id])}</span>`:e(v.label);
+  return `<button data-tab="${id}" aria-label="${e(v.label)}">${label}</button>`;
+}).join('');
+el('stats').innerHTML=[
+  [stats.catalog_records,'catalog records','studies',''],
+  [stats.dispositions.Documented,'documented records','studies','documented'],
+  [stats.open_datasets.length,'public listings','releases','open']
+].map(([n,label,tab,preset])=>`<button data-tab="${tab}" data-preset="${preset}"><b>${n}</b><span>${label}</span></button>`).join('');
+document.addEventListener('click',event=>{
+  const node=event.target.closest('button');
+  if(node?.dataset.open){showStudy(node.dataset.open);return;}
+  if(node?.dataset.tab){
+    changeView(node.dataset.tab,node.dataset.preset==='open'?{0:'Dataset',1:'Open'}:
+      node.dataset.preset==='documented'?{0:'Documented'}:{});
+    const active=el('tabs').querySelector('[aria-current]');
+    if(active.offsetLeft+active.offsetWidth>el('tabs').scrollLeft+el('tabs').clientWidth||active.offsetLeft<el('tabs').scrollLeft)
+      active.scrollIntoView({block:'nearest',inline:'nearest'});
+    return;
+  }
+  if(node?.hasAttribute('data-sort')){
+    const i=+node.dataset.sort;
+    direction=i===sortKey?-direction:1; sortKey=i;filterView();
+    el('results').querySelector('[data-sort="'+i+'"]').focus({preventScroll:true});
+    return;
+  }
+  const row=event.target.closest('tr[data-pid]');
+  if(row&&!event.target.closest('a')&&!window.getSelection().toString())showStudy(row.dataset.pid);
+});
+el('close').onclick=()=>inspector.close();
+inspector.addEventListener('click',event=>{
+  if(event.target===inspector && event.clientX<inspector.getBoundingClientRect().left)inspector.close();
+});
+document.addEventListener('keydown',event=>{
+  if((event.ctrlKey||event.metaKey)&&event.key.toLowerCase()==='k'&&el('search')&&!inspector.open){
+    event.preventDefault();el('search').focus();el('search').select();
+  }
+});
+function openLocation(){
+  const fragment=location.hash.slice(1);
+  if(fragment==='main')return;
+  if(inspector.open)inspector.close();
+  changeView(Object.hasOwn(views,fragment)?fragment:'studies');
+  if(Object.hasOwn(studies,fragment))showStudy(fragment);
+}
+window.addEventListener('hashchange',openLocation);
+openLocation();

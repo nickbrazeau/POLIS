@@ -1,0 +1,370 @@
+source_id,type,label,url
+ADAPT,Repository,Adaptive • KAW2025STM DOI record,https://api.crossref.org/works/10.21417/KAW2025STM
+ANALYSIS,Paper,Rosenheim et al. • H3N2 analysis,https://pmc.ncbi.nlm.nih.gov/articles/PMC11608262/
+BAR-ARCHIVE,Repository,PubMed • linked Barinthus projects,https://pubmed.ncbi.nlm.nih.gov/40966076/#associated-data
+CARRAT,Review,Carrat et al. (2008) • influenza volunteer studies,https://pubmed.ncbi.nlm.nih.gov/18230677/
+CARRAT-BIB,Review,Carrat • bibliography in Crossref,https://api.crossref.org/works/10.1093/aje/kwm375
+CC-R,Sponsor report,Cocrystal • CC-42344 clinical update,https://ir.cocrystalpharma.com/all-sec-filings/content/0001493152-26-056701/form424b5.htm
+CCP-ICPSR,Repository,ICPSR 36365 • version 1,https://www.icpsr.umich.edu/web/ICPSR/studies/36365/versions/V1
+CCP-KEY,Repository,"Common Cold Project • PMBC codebook, p. 25",https://www.cmu.edu/common-cold-project/data/codebooks/pmbc_codebook.pdf#page=25
+CCP-SCOPE,Institution,Carnegie Mellon • five-study comparison,https://www.cmu.edu/common-cold-project/the-5-studies/title.html
+CCP-USE,Repository,Common Cold Project • registration and terms,https://www.cmu.edu/common-cold-project/data/index.html
+CMU-PMBC,Institution,Carnegie Mellon • Mind-Body Center Study,https://www.cmu.edu/common-cold-project/mind-body-center/index.html
+COHEN-FULL,Paper,"Cohen • enrollment and analyzed subset, p. 2",https://citeseerx.ist.psu.edu/document?doi=110bd21c742a4d47d2197eb64087e0032d169592&repid=rep1&type=pdf#page=2
+DRY,Repository,Dryad • FLU010 metadata,https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.rr4xgxdgt
+DUKE,Institution,Duke CIDDI BioBank,https://medicine.duke.edu/divisions/infectious-diseases/research/institutes-and-labs/center-infectious-disease-diagnostics-1
+EMIT,Repository,University of Nottingham • EMIT data,https://repository.nottingham.ac.uk/entities/product/b94a949e-6a6f-4f0b-81f1-93264d20c1d9
+ENA-BAR,Repository,ENA • Barinthus umbrella,https://www.ebi.ac.uk/ena/browser/view/PRJNA1281646
+FLUPRINT,Repository,Zenodo • influenza CHIM mass cytometry,https://zenodo.org/records/17654451
+GEO-5,Repository,GEO • GSE52428 study design,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE52428
+GEO-A,Repository,GEO • BioVacSafe,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE175551
+GEO-B,Repository,GEO • GSE299820 design,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE299820
+GEO-D,Repository,GEO • GSE73072 study design,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE73072
+GEO-H,Repository,GEO • NIH leukocytes,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE118223
+GEO-IM,Repository,BioStudies • E-MTAB-13038 study description,https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-13038
+GEO-N,Repository,GEO • Walters nasal,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE253686
+GEO-S,Repository,GEO • symptom panel,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE90732
+GEO-W,Repository,GEO • Walters blood,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE253685
+GEO-X,Repository,GEO • GSE5428 identity check,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE5428
+GITHUB-CY,Repository,Rizzo Nervo et al. • derived cytometry files,https://github.com/davemcilwain/Flu-Day-Prediction
+GIURGEA,Paper,Giurgea • pooled study table,https://pmc.ncbi.nlm.nih.gov/articles/PMC8844587/
+GIURGEA-REF,Review,Giurgea • references 19 and 23 to 25,https://api.crossref.org/works/10.1093/infdis/jiab422
+HCT,Review,Adams-Phipps et al. (2023) • challenge trial review,https://pmc.ncbi.nlm.nih.gov/articles/PMC9938741/
+HCT-DATA,Review,1Day Sooner • Included sheet at 7df469c,https://github.com/1DaySooner/HCTSystematicReview/blob/7df469c05b0e73b4232847268c4080260866013c/dataset.xlsm
+HR,Backbone,HR-VILAGE-3K3M • study metadata,https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/blob/c68349578b97af04d1102eac5ad9f30f85362c53/study_meta.csv
+HRA-CC,Ethics summary,UK HRA • CC-42344,https://www.hra.nhs.uk/planning-and-improving-research/application-summaries/research-summaries/phase-2a-study-of-antiviral-activity-of-cc-42344-in-a-human-viral-challenge-model-in-healthy-adults/
+HRA-CD,Ethics summary,UK HRA • CD388,https://www.hra.nhs.uk/planning-and-improving-research/application-summaries/research-summaries/phase-2a-study-of-the-prophylactic-antiviral-activity-of-cd388-in-an-influenza-challenge-model/
+HRA-CR,Ethics summary,UK HRA • F21-CLD-203,https://www.hra.nhs.uk/planning-and-improving-research/application-summaries/research-summaries/f21-cld-203-cr9114-human-influenza-a-challenge-model/
+HRA-CT,Ethics summary,UK HRA • CT-P27,https://www.hra.nhs.uk/planning-and-improving-research/application-summaries/research-summaries/phase-2a-study-of-intravenous-ct-p27-post-exposure-to-influenza-a-h3n2/
+HRA-P,Ethics summary,UK HRA • Prometheus,https://www.hra.nhs.uk/planning-and-improving-research/application-summaries/research-summaries/prometheus/
+HRA-PUR,Ethics summary,UK HRA • PUR003,https://www.hra.nhs.uk/planning-and-improving-research/application-summaries/research-summaries/dose-ranging-double-blind-placebo-controlled-study-of-inhaled-pur003/
+HRCIT,Repository,HR-VILAGE • versioned repository,https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/tree/c68349578b97af04d1102eac5ad9f30f85362c53/
+HROVER,Backbone,HR-VILAGE duplicate map,https://github.com/XuejunSun98/HR-VILAGE-3K3M/blob/c8d0eb9616f2ad60f30c9882928798a9cd209130/README.md
+HRPAPER,Paper,Sun et al. • HR-VILAGE-3K3M,https://arxiv.org/abs/2505.14725
+HRPUB,Backbone,HR-VILAGE-3K3M • study citations,https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/blob/c68349578b97af04d1102eac5ad9f30f85362c53/study_citations.csv
+ISRCTN13284643,Registry,ISRCTN13284643,https://www.isrctn.com/ISRCTN13284643
+ISRCTN13559330,Registry,ISRCTN13559330,https://www.isrctn.com/ISRCTN13559330
+ISRCTN13789612,Registry,ISRCTN13789612,https://www.isrctn.com/ISRCTN13789612
+ISRCTN14841526,Registry,ISRCTN14841526,https://www.isrctn.com/ISRCTN14841526
+ISRCTN52435761,Registry,ISRCTN52435761,https://www.isrctn.com/ISRCTN52435761
+ISRCTN85449588,Registry,ISRCTN85449588,https://www.isrctn.com/ISRCTN85449588
+LIU,Paper,"Liu et al. • Table 1, years and IRB protocols",https://pmc.ncbi.nlm.nih.gov/articles/PMC4722633/#Tab1
+M2SR,Registry,EudraCT 2017-004971-30 • results,https://www.clinicaltrialsregister.eu/ctr-search/trial/2017-004971-30/results
+MCM-TYPE,Review,"Melbourne repository • historical T-cell study subtype, p. 9",https://hdl.handle.net/11343/233188#page=9
+MONACO,Method,Monaco et al. • reference series,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE107011
+NCT00349037,Registry,NCT00349037,https://clinicaltrials.gov/study/NCT00349037
+NCT00947687,Registry,NCT00947687,https://clinicaltrials.gov/study/NCT00947687
+NCT00993083,Registry,NCT00993083,https://clinicaltrials.gov/study/NCT00993083
+NCT01150149,Registry,NCT01150149,https://clinicaltrials.gov/study/NCT01150149
+NCT01226758,Registry,NCT01226758,https://clinicaltrials.gov/study/NCT01226758
+NCT01561807,Registry,NCT01561807,https://clinicaltrials.gov/study/NCT01561807
+NCT01646138,Registry,NCT01646138,https://clinicaltrials.gov/study/NCT01646138
+NCT01710111,Registry,NCT01710111,https://clinicaltrials.gov/study/NCT01710111
+NCT01719874,Registry,NCT01719874,https://clinicaltrials.gov/study/NCT01719874
+NCT01938352,Registry,NCT01938352,https://clinicaltrials.gov/study/NCT01938352
+NCT01971255,Registry,NCT01971255,https://clinicaltrials.gov/study/NCT01971255
+NCT01980966,Registry,NCT01980966,https://clinicaltrials.gov/study/NCT01980966
+NCT02014870,Registry,NCT02014870,https://clinicaltrials.gov/study/NCT02014870
+NCT02071329,Registry,NCT02071329,https://clinicaltrials.gov/study/NCT02071329
+NCT02071914,Registry,NCT02071914,https://clinicaltrials.gov/study/NCT02071914
+NCT02371668,Registry,NCT02371668,https://clinicaltrials.gov/study/NCT02371668
+NCT02423577,Registry,NCT02423577,https://clinicaltrials.gov/study/NCT02423577
+NCT02468115,Registry,NCT02468115,https://clinicaltrials.gov/study/NCT02468115
+NCT02511002,Registry,NCT02511002,https://clinicaltrials.gov/study/NCT02511002
+NCT02522754,Registry,NCT02522754,https://clinicaltrials.gov/study/NCT02522754
+NCT02525055,Registry,NCT02525055,https://clinicaltrials.gov/study/NCT02525055
+NCT02588521,Registry,NCT02588521,https://clinicaltrials.gov/study/NCT02588521
+NCT02594189,Registry,NCT02594189,https://clinicaltrials.gov/study/NCT02594189
+NCT02746211,Registry,NCT02746211,https://clinicaltrials.gov/study/NCT02746211
+NCT02755948,Registry,NCT02755948,https://clinicaltrials.gov/study/NCT02755948
+NCT02918006,Registry,NCT02918006,https://clinicaltrials.gov/study/NCT02918006
+NCT03180801,Registry,NCT03180801,https://clinicaltrials.gov/study/NCT03180801
+NCT03207152,Registry,NCT03207152,https://clinicaltrials.gov/study/NCT03207152
+NCT03220048,Registry,NCT03220048,https://clinicaltrials.gov/study/NCT03220048
+NCT03845231,Registry,NCT03845231,https://clinicaltrials.gov/study/NCT03845231
+NCT03883113,Registry,NCT03883113,https://clinicaltrials.gov/study/NCT03883113
+NCT03999554,Registry,NCT03999554,https://clinicaltrials.gov/study/NCT03999554
+NCT04044352,Registry,NCT04044352,https://clinicaltrials.gov/study/NCT04044352
+NCT04106817,Registry,NCT04106817,https://clinicaltrials.gov/study/NCT04106817
+NCT04204993,Registry,NCT04204993,https://clinicaltrials.gov/study/NCT04204993
+NCT04372719,Registry,NCT04372719,https://clinicaltrials.gov/study/NCT04372719
+NCT04772170,Registry,NCT04772170,https://clinicaltrials.gov/study/NCT04772170
+NCT04850898,Registry,NCT04850898,https://clinicaltrials.gov/study/NCT04850898
+NCT04978454,Registry,NCT04978454,https://clinicaltrials.gov/study/NCT04978454
+NCT05255822,Registry,NCT05255822,https://clinicaltrials.gov/study/NCT05255822
+NCT05332899,Registry,NCT05332899,https://clinicaltrials.gov/study/NCT05332899
+NCT05436444,Registry,NCT05436444,https://clinicaltrials.gov/study/NCT05436444
+NCT05507567,Registry,NCT05507567,https://clinicaltrials.gov/study/NCT05507567
+NCT05523089,Registry,NCT05523089,https://clinicaltrials.gov/study/NCT05523089
+NCT05572450,Registry,NCT05572450,https://clinicaltrials.gov/study/NCT05572450
+NCT05666245,Registry,NCT05666245,https://clinicaltrials.gov/study/NCT05666245
+NCT05818124,Registry,NCT05818124,https://clinicaltrials.gov/study/NCT05818124
+NCT06160531,Registry,NCT06160531,https://clinicaltrials.gov/study/NCT06160531
+NCT06254820,Registry,NCT06254820,https://clinicaltrials.gov/study/NCT06254820
+NCT06476275,Registry,NCT06476275,https://clinicaltrials.gov/study/NCT06476275
+NCT06613737,Registry,NCT06613737,https://clinicaltrials.gov/study/NCT06613737
+NCT06620185,Registry,NCT06620185,https://clinicaltrials.gov/study/NCT06620185
+NCT06753474,Registry,NCT06753474,https://clinicaltrials.gov/study/NCT06753474
+NCT06972810,Registry,NCT06972810,https://clinicaltrials.gov/study/NCT06972810
+NCT07063849,Registry,NCT07063849,https://clinicaltrials.gov/study/NCT07063849
+NCT07110532,Registry,NCT07110532,https://clinicaltrials.gov/study/NCT07110532
+NCT07215858,Registry,NCT07215858,https://clinicaltrials.gov/study/NCT07215858
+NCT07215871,Registry,NCT07215871,https://clinicaltrials.gov/study/NCT07215871
+NCT07305207,Registry,NCT07305207,https://clinicaltrials.gov/study/NCT07305207
+NCT07342556,Registry,NCT07342556,https://clinicaltrials.gov/study/NCT07342556
+NCT07503405,Registry,NCT07503405,https://clinicaltrials.gov/study/NCT07503405
+PMC6810285,Paper,Eiden et al. • conference report,https://pmc.ncbi.nlm.nih.gov/articles/PMC6810285/
+PMID10204970,Paper,Cohen S (1999),https://pubmed.ncbi.nlm.nih.gov/10204970/
+PMID10353855,Paper,Skoner DP (1999),https://pubmed.ncbi.nlm.nih.gov/10353855/
+PMID10359884,Paper,Gentile DA (1999),https://pubmed.ncbi.nlm.nih.gov/10359884/
+PMID10390212,Paper,Calfee DP (1999),https://pubmed.ncbi.nlm.nih.gov/10390212/
+PMID10438343,Paper,Fritz RS (1999),https://pubmed.ncbi.nlm.nih.gov/10438343/
+PMID10517426,Paper,Hayden FG (1999),https://pubmed.ncbi.nlm.nih.gov/10517426/
+PMID10580204,Paper,Treanor JJ (1999),https://pubmed.ncbi.nlm.nih.gov/10580204/
+PMID1083484,Paper,Scheinberg M (1976),https://pubmed.ncbi.nlm.nih.gov/1083484/
+PMID10890787,Paper,Doyle WJ (1999),https://pubmed.ncbi.nlm.nih.gov/10890787/
+PMID10996490,Paper,Doyle WJ (2000),https://pubmed.ncbi.nlm.nih.gov/10996490/
+PMID1107299,Paper,Arroyo M (1975),https://pubmed.ncbi.nlm.nih.gov/1107299/
+PMID11075941,Paper,Hayden FG (2000),https://pubmed.ncbi.nlm.nih.gov/11075941/
+PMID11130213,Paper,Plaisance KI (2000),https://pubmed.ncbi.nlm.nih.gov/11130213/
+PMID11170976,Paper,Gubareva LV (2001),https://pubmed.ncbi.nlm.nih.gov/11170976/
+PMID1126573,Paper,Couch RB (1975),https://pubmed.ncbi.nlm.nih.gov/1126573/
+PMID11424113,Paper,Kaiser L (2001),https://pubmed.ncbi.nlm.nih.gov/11424113/
+PMID11686422,Paper,Skoner DP (2001),https://pubmed.ncbi.nlm.nih.gov/11686422/
+PMID11770697,Paper,Gentile DA (2001),https://pubmed.ncbi.nlm.nih.gov/11770697/
+PMID1202110,Paper,Rytel MW (1975),https://pubmed.ncbi.nlm.nih.gov/1202110/
+PMID1211921,Paper,Douglas RG Jr (1975),https://pubmed.ncbi.nlm.nih.gov/1211921/
+PMID1221704,Paper,Agranovskaia EN (1975),https://pubmed.ncbi.nlm.nih.gov/1221704/
+PMID12645994,Paper,Iyer GR (2002),https://pubmed.ncbi.nlm.nih.gov/12645994/
+PMID12731753,Paper,Calfee DP (1999),https://pubmed.ncbi.nlm.nih.gov/12731753/
+PMID13475045,Paper,BELL JA (1957),https://pubmed.ncbi.nlm.nih.gov/13475045/
+PMID14295514,Paper,KNIGHT V (1965),https://pubmed.ncbi.nlm.nih.gov/14295514/
+PMID14533659,Paper,Gentile DA (2003),https://pubmed.ncbi.nlm.nih.gov/14533659/
+PMID14582815,Paper,Gentile DA (2003),https://pubmed.ncbi.nlm.nih.gov/14582815/
+PMID15088780,Paper,Treanor J (2003),https://pubmed.ncbi.nlm.nih.gov/15088780/
+PMID1522795,Paper,Roberts NJ Jr (1992),https://pubmed.ncbi.nlm.nih.gov/1522795/
+PMID1551982,Paper,Clements ML (1992),https://pubmed.ncbi.nlm.nih.gov/1551982/
+PMID16430195,Paper,Barroso L (2005),https://pubmed.ncbi.nlm.nih.gov/16430195/
+PMID16558116,Paper,Kantzler GB (1974),https://pubmed.ncbi.nlm.nih.gov/16558116/
+PMID17055218,Paper,Janicki-Deverts D (2007),https://pubmed.ncbi.nlm.nih.gov/17055218/
+PMID17101814,Paper,Cohen S (2006),https://pubmed.ncbi.nlm.nih.gov/17101814/
+PMID18974084,Paper,Basta NE (2008),https://pubmed.ncbi.nlm.nih.gov/18974084/
+PMID19368793,Paper,Jones S (2009),https://pubmed.ncbi.nlm.nih.gov/19368793/
+PMID19664979,Paper,Zaas AK (2009),https://pubmed.ncbi.nlm.nih.gov/19664979/
+PMID2024815,Paper,Bjornson AB (1991),https://pubmed.ncbi.nlm.nih.gov/2024815/
+PMID20643599,Paper,Chen M (2011),https://pubmed.ncbi.nlm.nih.gov/20643599/
+PMID20961438,Paper,Statnikov A (2010),https://pubmed.ncbi.nlm.nih.gov/20961438/
+PMID21062443,Paper,Chen B (2010),https://pubmed.ncbi.nlm.nih.gov/21062443/
+PMID2153185,Paper,Keitel WA (1990),https://pubmed.ncbi.nlm.nih.gov/2153185/
+PMID21901105,Paper,Huang Y (2011),https://pubmed.ncbi.nlm.nih.gov/21901105/
+PMID22039424,Paper,Moody MA (2011),https://pubmed.ncbi.nlm.nih.gov/22039424/
+PMID22131338,Paper,Killingley B (2012),https://pubmed.ncbi.nlm.nih.gov/22131338/
+PMID22286307,Paper,Wilkinson TM (2012),https://pubmed.ncbi.nlm.nih.gov/22286307/
+PMID22441650,Paper,Lillie PJ (2012),https://pubmed.ncbi.nlm.nih.gov/22441650/
+PMID22531678,Paper,Lillie PJ (2012),https://pubmed.ncbi.nlm.nih.gov/22531678/
+PMID2310304,Paper,Oxford JS (1990),https://pubmed.ncbi.nlm.nih.gov/2310304/
+PMID231094,Paper,Reichman RC (1979),https://pubmed.ncbi.nlm.nih.gov/231094/
+PMID2324538,Paper,Clements ML (1990),https://pubmed.ncbi.nlm.nih.gov/2324538/
+PMID23326326,Paper,Woods CW (2013),https://pubmed.ncbi.nlm.nih.gov/23326326/
+PMID2353803,Paper,Reuman PD (1990),https://pubmed.ncbi.nlm.nih.gov/2353803/
+PMID23658773,Paper,Powell TJ (2013),https://pubmed.ncbi.nlm.nih.gov/23658773/
+PMID23669386,Paper,Rayner CR (2013),https://pubmed.ncbi.nlm.nih.gov/23669386/
+PMID23704802,Paper,Chen M (2011),https://pubmed.ncbi.nlm.nih.gov/23704802/
+PMID24048524,Paper,Zaas AK (2013),https://pubmed.ncbi.nlm.nih.gov/24048524/
+PMID24140015,Paper,McClain MT (2013),https://pubmed.ncbi.nlm.nih.gov/24140015/
+PMID24415790,Paper,Huang KY (2014),https://pubmed.ncbi.nlm.nih.gov/24415790/
+PMID24678238,Paper,Carin L (2012),https://pubmed.ncbi.nlm.nih.gov/24678238/
+PMID25281755,Paper,Ramos EL (2015),https://pubmed.ncbi.nlm.nih.gov/25281755/
+PMID25345603,Paper,Davenport EE (2015),https://pubmed.ncbi.nlm.nih.gov/25345603/
+PMID25416753,Paper,Memoli MJ (2015),https://pubmed.ncbi.nlm.nih.gov/25416753/
+PMID2559360,Paper,Smith AP (1989),https://pubmed.ncbi.nlm.nih.gov/2559360/
+PMID25645025,Paper,Watson JM (2015),https://pubmed.ncbi.nlm.nih.gov/25645025/
+PMID2596839,Paper,Higgins PG (1989),https://pubmed.ncbi.nlm.nih.gov/2596839/
+PMID25994549,Paper,Pleguezuelos O (2015),https://pubmed.ncbi.nlm.nih.gov/25994549/
+PMID26084515,Paper,Pleguezuelos O (2015),https://pubmed.ncbi.nlm.nih.gov/26084515/
+PMID26193668,Paper,Rose JJ (2015),https://pubmed.ncbi.nlm.nih.gov/26193668/
+PMID26506932,Paper,McClain MT (2016),https://pubmed.ncbi.nlm.nih.gov/26506932/
+PMID26761707,Paper,Fullen DJ (2016),https://pubmed.ncbi.nlm.nih.gov/26761707/
+PMID26801061,Paper,Liu TY (2016),https://pubmed.ncbi.nlm.nih.gov/26801061/
+PMID26933666,Paper,McClain MT (2016),https://pubmed.ncbi.nlm.nih.gov/26933666/
+PMID27094330,Paper,Memoli MJ (2016),https://pubmed.ncbi.nlm.nih.gov/27094330/
+PMID2712549,Paper,Reuman PD (1989),https://pubmed.ncbi.nlm.nih.gov/2712549/
+PMID27280602,Paper,Fullen DJ (2016),https://pubmed.ncbi.nlm.nih.gov/27280602/
+PMID27354365,Paper,Jegaskanda S (2016),https://pubmed.ncbi.nlm.nih.gov/27354365/
+PMID28005959,Paper,Lambkin-Williams R (2016),https://pubmed.ncbi.nlm.nih.gov/28005959/
+PMID28238698,Paper,Burke TW (2017),https://pubmed.ncbi.nlm.nih.gov/28238698/
+PMID28567036,Paper,Gould VMW (2017),https://pubmed.ncbi.nlm.nih.gov/28567036/
+PMID28595644,Paper,Muller J (2017),https://pubmed.ncbi.nlm.nih.gov/28595644/
+PMID28639229,Paper,Deng R (2018),https://pubmed.ncbi.nlm.nih.gov/28639229/
+PMID28807912,Paper,McBride JM (2017),https://pubmed.ncbi.nlm.nih.gov/28807912/
+PMID2921600,Paper,Reuman PD (1989),https://pubmed.ncbi.nlm.nih.gov/2921600/
+PMID29244026,Paper,Trevejo JM (2018),https://pubmed.ncbi.nlm.nih.gov/29244026/
+PMID29362240,Paper,Park JK (2018),https://pubmed.ncbi.nlm.nih.gov/29362240/
+PMID29567461,Paper,Malcolm BA (2018),https://pubmed.ncbi.nlm.nih.gov/29567461/
+PMID29898768,Paper,Bongen E (2018),https://pubmed.ncbi.nlm.nih.gov/29898768/
+PMID29927386,Paper,Kakuda TN (2018),https://pubmed.ncbi.nlm.nih.gov/29927386/
+PMID30053042,Paper,Yogaratnam J (2019),https://pubmed.ncbi.nlm.nih.gov/30053042/
+PMID30055573,Paper,Han A (2018),https://pubmed.ncbi.nlm.nih.gov/30055573/
+PMID300761,Paper,Dolin R (1977),https://pubmed.ncbi.nlm.nih.gov/300761/
+PMID30356117,Paper,Fourati S (2018),https://pubmed.ncbi.nlm.nih.gov/30356117/
+PMID30445563,Paper,Ramos-Sevillano E (2019),https://pubmed.ncbi.nlm.nih.gov/30445563/
+PMID30619110,Paper,Poore GD (2018),https://pubmed.ncbi.nlm.nih.gov/30619110/
+PMID30726743,Paper,Monaco G (2019),https://pubmed.ncbi.nlm.nih.gov/30726743/
+PMID30770534,Paper,Han A (2019),https://pubmed.ncbi.nlm.nih.gov/30770534/
+PMID30953061,Paper,Memoli MJ (2020),https://pubmed.ncbi.nlm.nih.gov/30953061/
+PMID31088926,Paper,Walters KA (2019),https://pubmed.ncbi.nlm.nih.gov/31088926/
+PMID31978354,Paper,Liebowitz D (2020),https://pubmed.ncbi.nlm.nih.gov/31978354/
+PMID3198936,Paper,Sears SD (1988),https://pubmed.ncbi.nlm.nih.gov/3198936/
+PMID32151645,Paper,Sloan SE (2020),https://pubmed.ncbi.nlm.nih.gov/32151645/
+PMID32194999,Paper,Pleguezuelos O (2020),https://pubmed.ncbi.nlm.nih.gov/32194999/
+PMID32542890,Paper,Bueno de Mesquita PJ (2020),https://pubmed.ncbi.nlm.nih.gov/32542890/
+PMID32658939,Paper,Nguyen-Van-Tam JS (2020),https://pubmed.ncbi.nlm.nih.gov/32658939/
+PMID32705798,Paper,Bueno de Mesquita PJ (2021),https://pubmed.ncbi.nlm.nih.gov/32705798/
+PMID33044226,Paper,Rahil Z (2020),https://pubmed.ncbi.nlm.nih.gov/33044226/
+PMID33211860,Paper,Han A (2021),https://pubmed.ncbi.nlm.nih.gov/33211860/
+PMID3336068,Paper,Snyder MH (1988),https://pubmed.ncbi.nlm.nih.gov/3336068/
+PMID33632249,Paper,McIlwain DR (2021),https://pubmed.ncbi.nlm.nih.gov/33632249/
+PMID33732224,Paper,Hooker KL (2021),https://pubmed.ncbi.nlm.nih.gov/33732224/
+PMID342306,Paper,Donikian MA (1977),https://pubmed.ncbi.nlm.nih.gov/342306/
+PMID34256007,Paper,Paterson S (2021),https://pubmed.ncbi.nlm.nih.gov/34256007/
+PMID34323977,Paper,Eiden J (2022),https://pubmed.ncbi.nlm.nih.gov/34323977/
+PMID3435099,Paper,Sears SD (1987),https://pubmed.ncbi.nlm.nih.gov/3435099/
+PMID34423369,Paper,Giurgea LT (2022),https://pubmed.ncbi.nlm.nih.gov/34423369/
+PMID34433834,Paper,Aminian M (2021),https://pubmed.ncbi.nlm.nih.gov/34433834/
+PMID34586364,Paper,Grzesiak E (2021),https://pubmed.ncbi.nlm.nih.gov/34586364/
+PMID34768722,Paper,Goldstein N (2021),https://pubmed.ncbi.nlm.nih.gov/34768722/
+PMID34784508,Paper,McIlwain DR (2021),https://pubmed.ncbi.nlm.nih.gov/34784508/
+PMID3531141,Paper,Al-Nakib W (1986),https://pubmed.ncbi.nlm.nih.gov/3531141/
+PMID35759279,Paper,Temple DS (2023),https://pubmed.ncbi.nlm.nih.gov/35759279/
+PMID3598236,Paper,Treanor JJ (1987),https://pubmed.ncbi.nlm.nih.gov/3598236/
+PMID36702771,Paper,Ortiz JR (2023),https://pubmed.ncbi.nlm.nih.gov/36702771/
+PMID3700611,Paper,Clements ML (1986),https://pubmed.ncbi.nlm.nih.gov/3700611/
+PMID3711273,Paper,Snyder MH (1986),https://pubmed.ncbi.nlm.nih.gov/3711273/
+PMID3722363,Paper,Clements ML (1986),https://pubmed.ncbi.nlm.nih.gov/3722363/
+PMID38193710,Paper,Bean R (2024),https://pubmed.ncbi.nlm.nih.gov/38193710/
+PMID38729196,Paper,Evans TG (2024),https://pubmed.ncbi.nlm.nih.gov/38729196/
+PMID38898278,Paper,Lindeboom RGH (2024),https://pubmed.ncbi.nlm.nih.gov/38898278/
+PMID39589151,Paper,Shetty N (2024),https://pubmed.ncbi.nlm.nih.gov/39589151/
+PMID39616162,Paper,Rosenheim J (2024),https://pubmed.ncbi.nlm.nih.gov/39616162/
+PMID39655168,Paper,Mercuri FA (2024),https://pubmed.ncbi.nlm.nih.gov/39655168/
+PMID3973057,Paper,Whicher JT (1985),https://pubmed.ncbi.nlm.nih.gov/3973057/
+PMID3973422,Paper,Betts RF (1985),https://pubmed.ncbi.nlm.nih.gov/3973422/
+PMID4031039,Paper,Brown TA (1985),https://pubmed.ncbi.nlm.nih.gov/4031039/
+PMID40509995,Paper,Lai J (2025),https://pubmed.ncbi.nlm.nih.gov/40509995/
+PMID40542254,Paper,Mehta R (2025),https://pubmed.ncbi.nlm.nih.gov/40542254/
+PMID4056002,Paper,Snyder MH (1985),https://pubmed.ncbi.nlm.nih.gov/4056002/
+PMID40593264,Paper,Kitson G (2025),https://pubmed.ncbi.nlm.nih.gov/40593264/
+PMID40657316,Paper,Lai J (2025),https://pubmed.ncbi.nlm.nih.gov/40657316/
+PMID40768601,Paper,Walters KA (2025),https://pubmed.ncbi.nlm.nih.gov/40768601/
+PMID40778160,Paper,Rouphael N (2025),https://pubmed.ncbi.nlm.nih.gov/40778160/
+PMID40966076,Paper,Thistlethwaite W (2025),https://pubmed.ncbi.nlm.nih.gov/40966076/
+PMID41055343,Paper,Shetty N (2025),https://pubmed.ncbi.nlm.nih.gov/41055343/
+PMID41060047,Paper,Rojas RE (2025),https://pubmed.ncbi.nlm.nih.gov/41060047/
+PMID4112183,Paper,Beare AS (1972),https://pubmed.ncbi.nlm.nih.gov/4112183/
+PMID4120640,Paper,Merigan TC (1973),https://pubmed.ncbi.nlm.nih.gov/4120640/
+PMID41259791,Paper,Lindert KA (2025),https://pubmed.ncbi.nlm.nih.gov/41259791/
+PMID41282858,Paper,Vargas-Maldonado N (2025),https://pubmed.ncbi.nlm.nih.gov/41282858/
+PMID41400368,Paper,Rouphael N (2026),https://pubmed.ncbi.nlm.nih.gov/41400368/
+PMID41499634,Paper,Lai J (2026),https://pubmed.ncbi.nlm.nih.gov/41499634/
+PMID41666202,Paper,Fujita Y (2026),https://pubmed.ncbi.nlm.nih.gov/41666202/
+PMID41861822,Paper,Vargas-Maldonado N (2026),https://pubmed.ncbi.nlm.nih.gov/41861822/
+PMID41939909,Paper,Rizzo Nervo K (2026),https://pubmed.ncbi.nlm.nih.gov/41939909/
+PMID422239,Paper,Murphy BR (1979),https://pubmed.ncbi.nlm.nih.gov/422239/
+PMID422240,Paper,Murphy BR (1979),https://pubmed.ncbi.nlm.nih.gov/422240/
+PMID42277039,Paper,Broderick CM (2026),https://pubmed.ncbi.nlm.nih.gov/42277039/
+PMID42387215,Paper,Papargyris L (2026),https://pubmed.ncbi.nlm.nih.gov/42387215/
+PMID4286006,Paper,Douglas RG Jr (1966),https://pubmed.ncbi.nlm.nih.gov/4286006/
+PMID42864130,Paper,Jackson RI (2026),https://pubmed.ncbi.nlm.nih.gov/42864130/
+PMID43010566,Paper,Nussbaum J (2026),https://pubmed.ncbi.nlm.nih.gov/43010566/
+PMID4475057,Paper,Lauteria SF (1974),https://pubmed.ncbi.nlm.nih.gov/4475057/
+PMID4506997,Paper,Freestone DS (1972),https://pubmed.ncbi.nlm.nih.gov/4506997/
+PMID4509641,Paper,Hobson D (1972),https://pubmed.ncbi.nlm.nih.gov/4509641/
+PMID4554123,Paper,Togo Y (1972),https://pubmed.ncbi.nlm.nih.gov/4554123/
+PMID4597726,Paper,Longley S (1973),https://pubmed.ncbi.nlm.nih.gov/4597726/
+PMID4664176,Paper,Geiker VI (1972),https://pubmed.ncbi.nlm.nih.gov/4664176/
+PMID479857,Paper,Little JW (1979),https://pubmed.ncbi.nlm.nih.gov/479857/
+PMID4802537,Paper,Tyrrell DA (1973),https://pubmed.ncbi.nlm.nih.gov/4802537/
+PMID4868123,Paper,Togo Y (1968),https://pubmed.ncbi.nlm.nih.gov/4868123/
+PMID4870515,Paper,Dawkins AT Jr (1968),https://pubmed.ncbi.nlm.nih.gov/4870515/
+PMID4915518,Paper,Smorodintsev AA (1970),https://pubmed.ncbi.nlm.nih.gov/4915518/
+PMID5000515,Paper,Couch RB (1971),https://pubmed.ncbi.nlm.nih.gov/5000515/
+PMID500204,Paper,Douglas RG Jr (1979),https://pubmed.ncbi.nlm.nih.gov/500204/
+PMID5309454,Paper,Kasel JA (1969),https://pubmed.ncbi.nlm.nih.gov/5309454/
+PMID5441118,Paper,Jao RL (1970),https://pubmed.ncbi.nlm.nih.gov/5441118/
+PMID5868,Paper,Rudenko LG (1976),https://pubmed.ncbi.nlm.nih.gov/5868/
+PMID5907488,Paper,Morris JA (1966),https://pubmed.ncbi.nlm.nih.gov/5907488/
+PMID5918954,Paper,Alford RH (1966),https://pubmed.ncbi.nlm.nih.gov/5918954/
+PMID6094684,Paper,Phillpotts RJ (1984),https://pubmed.ncbi.nlm.nih.gov/6094684/
+PMID6143042,Paper,Clements ML (1984),https://pubmed.ncbi.nlm.nih.gov/6143042/
+PMID6170850,Paper,Ennis FA (1981),https://pubmed.ncbi.nlm.nih.gov/6170850/
+PMID632564,Paper,Larson HE (1978),https://pubmed.ncbi.nlm.nih.gov/632564/
+PMID640733,Paper,Dolin R (1978),https://pubmed.ncbi.nlm.nih.gov/640733/
+PMID6531960,Paper,Tian SF (1984),https://pubmed.ncbi.nlm.nih.gov/6531960/
+PMID6602294,Paper,McMichael AJ (1983),https://pubmed.ncbi.nlm.nih.gov/6602294/
+PMID669819,Paper,Murphy BR (1978),https://pubmed.ncbi.nlm.nih.gov/669819/
+PMID6750006,Paper,Hobbins TE (1982),https://pubmed.ncbi.nlm.nih.gov/6750006/
+PMID6822725,Paper,Goodeve A (1983),https://pubmed.ncbi.nlm.nih.gov/6822725/
+PMID6852910,Paper,Clements ML (1983),https://pubmed.ncbi.nlm.nih.gov/6852910/
+PMID6863910,Paper,Clark A (1983),https://pubmed.ncbi.nlm.nih.gov/6863910/
+PMID6965977,Paper,Fainstein V (1980),https://pubmed.ncbi.nlm.nih.gov/6965977/
+PMID7085075,Paper,Tolpin MD (1982),https://pubmed.ncbi.nlm.nih.gov/7085075/
+PMID7137990,Paper,Hayden FG (1982),https://pubmed.ncbi.nlm.nih.gov/7137990/
+PMID7141686,Paper,Cate TR (1982),https://pubmed.ncbi.nlm.nih.gov/7141686/
+PMID7216417,Paper,Murphy BR (1980),https://pubmed.ncbi.nlm.nih.gov/7216417/
+PMID723791,Paper,Jennings R (1978),https://pubmed.ncbi.nlm.nih.gov/723791/
+PMID7251144,Paper,Murphy BR (1981),https://pubmed.ncbi.nlm.nih.gov/7251144/
+PMID730356,Paper,Cretescu L (1978),https://pubmed.ncbi.nlm.nih.gov/730356/
+PMID7399693,Paper,Beare AS (1980),https://pubmed.ncbi.nlm.nih.gov/7399693/
+PMID7425858,Paper,Murphy BR (1980),https://pubmed.ncbi.nlm.nih.gov/7425858/
+PMID7594675,Paper,Buchman CA (1995),https://pubmed.ncbi.nlm.nih.gov/7594675/
+PMID778306,Paper,Togo Y (1976),https://pubmed.ncbi.nlm.nih.gov/778306/
+PMID778307,Paper,Cohen A (1976),https://pubmed.ncbi.nlm.nih.gov/778307/
+PMID7890365,Paper,Wadowsky RM (1995),https://pubmed.ncbi.nlm.nih.gov/7890365/
+PMID8067760,Paper,Hayden FG (1994),https://pubmed.ncbi.nlm.nih.gov/8067760/
+PMID8163832,Paper,Zuckerman MA (1994),https://pubmed.ncbi.nlm.nih.gov/8163832/
+PMID8195389,Paper,Youngner JS (1994),https://pubmed.ncbi.nlm.nih.gov/8195389/
+PMID8291861,Paper,Doyle WJ (1994),https://pubmed.ncbi.nlm.nih.gov/8291861/
+PMID8335984,Paper,Treanor JJ (1993),https://pubmed.ncbi.nlm.nih.gov/8335984/
+PMID8544269,Paper,Hayden FG (1996),https://pubmed.ncbi.nlm.nih.gov/8544269/
+PMID8635289,Paper,Skoner DP (1996),https://pubmed.ncbi.nlm.nih.gov/8635289/
+PMID8739859,Paper,Doyle WJ (1996),https://pubmed.ncbi.nlm.nih.gov/8739859/
+PMID8810602,Paper,Skoner DP (1996),https://pubmed.ncbi.nlm.nih.gov/8810602/
+PMID894078,Paper,Richman DD (1977),https://pubmed.ncbi.nlm.nih.gov/894078/
+PMID9119602,Paper,Skoner DP (1996),https://pubmed.ncbi.nlm.nih.gov/9119602/
+PMID921245,Paper,Magnussen CR (1977),https://pubmed.ncbi.nlm.nih.gov/921245/
+PMID925382,Paper,Betts RF (1977),https://pubmed.ncbi.nlm.nih.gov/925382/
+PMID9395349,Paper,Walker JB (1997),https://pubmed.ncbi.nlm.nih.gov/9395349/
+PMID9449698,Paper,Hayden FG (1998),https://pubmed.ncbi.nlm.nih.gov/9449698/
+PMID9593010,Paper,Doyle WJ (1998),https://pubmed.ncbi.nlm.nih.gov/9593010/
+PMID9726729,Paper,Murphy AW (1998),https://pubmed.ncbi.nlm.nih.gov/9726729/
+PMID9729523,Paper,Gentile D (1998),https://pubmed.ncbi.nlm.nih.gov/9729523/
+R-PAPER,Paper,Papargyris et al. • access statement,https://pmc.ncbi.nlm.nih.gov/articles/PMC13375583/
+T-PAPER,Paper,Walters et al. • supplements and availability,https://pmc.ncbi.nlm.nih.gov/articles/PMC12375958/
+TOMIC,Institution,ATomic Laboratory • FluPRINT and adult validation,https://atomic-lab.org/fluprint-preprint-influenza-t-cell-memory/
+TX-SUBTYPE,Institution,CDC surveillance • H1N1 classification,https://stacks.cdc.gov/view/cdc/248523/cdc_248523_DS1.pdf#page=44
+VARGAS,Paper,Vargas-Maldonado et al. • Emory protocol,https://pmc.ncbi.nlm.nih.gov/articles/PMC12637780/
+VIV1969,Repository,Vivli • 00001969,https://doi.org/10.25934/00001969
+VIV1970,Repository,Vivli • 00001970,https://doi.org/10.25934/00001970
+VIV1971,Repository,Vivli • 00001971,https://doi.org/10.25934/00001971
+VIV1972,Repository,Vivli • 00001972,https://doi.org/10.25934/00001972
+VIV1973,Repository,Vivli • 00001973,https://doi.org/10.25934/00001973
+VIV5633,Repository,Vivli • 00005633,https://doi.org/10.25934/00005633
+VIV5634,Repository,Vivli • 00005634,https://doi.org/10.25934/00005634
+ZEN-CODE,Repository,Zenodo • Imperial code metadata,https://zenodo.org/records/19698806
+ZEN-IM,Repository,Imperial MEFISTO archive,https://doi.org/10.5281/zenodo.19682965
+PMID36465279,Paper,Schott BH (2022),https://pubmed.ncbi.nlm.nih.gov/36465279/
+PMID39225561,Paper,Schuetter J (2024),https://pubmed.ncbi.nlm.nih.gov/39225561/
+PMID40964403,Preprint,Gündüz IB (2025),https://pubmed.ncbi.nlm.nih.gov/40964403/
+PMID41593234,Paper,Wang W (2026),https://pubmed.ncbi.nlm.nih.gov/41593234/
+SCHOTT,Paper,Schott et al. • PROMETHEUS analysis,https://pmc.ncbi.nlm.nih.gov/articles/PMC9718543/
+SCH-REF,Bibliography,Schott • wearable study citation,https://api.crossref.org/works/10.1016/j.xgen.2022.100207
+GEO-CELL,Repository,GEO • GSE205796 cell lines,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE205796
+ECHO-REPORT,Paper,Wang et al. • exposure cohorts and data statement,https://www.nature.com/articles/s41588-025-02479-6
+ECHO-REF,Bibliography,"Wang • references 13, 52 and 53",https://api.crossref.org/works/10.1038/s41588-025-02479-6
+ECHO-DB,Repository,dbGaP • phs003204.v1.p1,https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs003204.v1.p1
+ECHO-GEO,Repository,GEO • GSE306525,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE306525
+ECHO-BP,Repository,NCBI • PRJNA1311046 study description,https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1311046
+ECHO-13,Paper,Schuetter et al. • FLU010 analysis,https://pmc.ncbi.nlm.nih.gov/articles/PMC11404615/
+ECHO-CODE,Repository,Zenodo • Wang analysis code,https://zenodo.org/records/17307293
+PMID39541970,Paper,Chakraborty S (2025),https://pubmed.ncbi.nlm.nih.gov/39541970/
+CHAK,Paper,Chakraborty et al. • human cohorts,https://pmc.ncbi.nlm.nih.gov/articles/PMC11735284/

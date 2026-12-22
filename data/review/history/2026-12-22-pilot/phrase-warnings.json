@@ -1,0 +1,22 @@
+{
+  "pm1": [
+    "\"human influenza virus challenge\"[tiab]",
+    "\"influenza A challenge\"[tiab]",
+    "\"influenza B challenge\"[tiab]"
+  ],
+  "pm4": [
+    "\"challenge in humans\"[tiab]",
+    "\"challenge in healthy\"[tiab]",
+    "\"challenge in volunteers\"[tiab]",
+    "\"healthy human challenge\"[tiab]"
+  ],
+  "pm5": [
+    "\"study of volunteers\"[tiab]",
+    "\"in volunteers\"[ti]",
+    "\"in human volunteers\"[ti]",
+    "\"challenge of volunteers\"[tiab]"
+  ],
+  "pm6": [
+    "\"challenged with influenza\"[tiab]"
+  ]
+}

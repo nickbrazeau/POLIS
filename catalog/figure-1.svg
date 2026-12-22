@@ -1,0 +1,529 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1512 1456" width="1512" height="1456" role="img" aria-labelledby="f-title f-description">
+<title id="f-title">POLIS Figure 1. Host measurements and access by study record</title>
+<desc id="f-description">Assay coverage for records with a mapped modality, grouped by source. Several rows may point to the same release. The catalog supplies a text alternative with source links.</desc>
+<style>text{font-family:Inter,Arial,sans-serif;fill:#192f3c}.serif{font-family:Georgia,serif}.mono{font-family:Menlo,Consolas,monospace}.faint{fill:#566d77}.bold{font-weight:600}</style>
+<rect x="0.00" y="0" width="1512.00" height="1456" fill="#fdfdf9" rx="0"/>
+<rect x="46.00" y="35" width="39.00" height="5" fill="#067867" rx="0"/>
+<text x="98.00" y="43" font-size="15" class="mono bold" text-anchor="start" >POLIS    /    FIGURE  01</text>
+<text x="1466.00" y="43" font-size="14" class="mono faint" text-anchor="end" >2026-12-22   •   STUDY METADATA</text>
+<text x="46.00" y="103" font-size="47" class="serif" text-anchor="start" >Host measurements and data access</text>
+<text x="47.00" y="140" font-size="19" class="faint" text-anchor="start" >Each row is a catalog record. Symbols indicate evidence for an assay and the best identified route to its data.</text>
+<g transform="translate(56.0 181)" fill="#057668">
+<circle r="7.5"/>
+</g>
+<text x="75.00" y="187" font-size="16" class="" text-anchor="start" >Public listing</text>
+<g transform="translate(239.0 181)" fill="#384cad">
+<rect x="-6.5" y="-6.5" width="13" height="13" transform="rotate(45)"/>
+</g>
+<text x="258.00" y="187" font-size="16" class="" text-anchor="start" >Managed dataset</text>
+<g transform="translate(449.0 181)" fill="#1c718a">
+<rect x="-7" y="-7" width="14" height="14" rx="1.5"/>
+</g>
+<text x="468.00" y="187" font-size="16" class="" text-anchor="start" >Registration</text>
+<g transform="translate(623.0 181)" fill="#a04b17">
+<rect x="-6" y="-6" width="12" height="12" fill="none" stroke="#a04b17" stroke-width="3" rx="2"/>
+</g>
+<text x="642.00" y="187" font-size="16" class="" text-anchor="start" >Author request</text>
+<g transform="translate(823.0 181)" fill="#6b42a2">
+<path d="M0 -9 L9 7 H-9 Z"/>
+</g>
+<text x="842.00" y="187" font-size="16" class="" text-anchor="start" >Derived files</text>
+<g transform="translate(1000.0 181)" fill="#9c6706">
+<circle r="7" stroke="#9c6706" stroke-width="2.5" fill="none"/>
+<circle r="2.5"/>
+</g>
+<text x="1019.00" y="187" font-size="16" class="" text-anchor="start" >Verify link or access</text>
+<g transform="translate(1235.0 181)" fill="#6a7782">
+<circle r="3.9"/>
+</g>
+<text x="1254.00" y="187" font-size="16" class="" text-anchor="start" >Reported or planned</text>
+<rect x="46.00" y="207" width="1420.00" height="1" fill="#c3d0ce" rx="0"/>
+<text x="55.00" y="255" font-size="13" class="bold faint" text-anchor="start" >ID</text>
+<text x="122.00" y="255" font-size="13" class="bold faint" text-anchor="start" >STUDY OR ANALYSIS</text>
+<text x="409.00" y="255" font-size="13" class="bold faint" text-anchor="end" >TYPE</text>
+<text x="469.85" y="256" font-size="13.2" class="bold" text-anchor="middle" >Array</text>
+<text x="549.54" y="239" font-size="13.2" class="bold" text-anchor="middle" >Bulk</text>
+<text x="549.54" y="256" font-size="13.2" class="bold" text-anchor="middle" >RNA</text>
+<text x="629.23" y="239" font-size="13.2" class="bold" text-anchor="middle" >Other</text>
+<text x="629.23" y="256" font-size="13.2" class="bold" text-anchor="middle" >RNA</text>
+<text x="708.92" y="239" font-size="13.2" class="bold" text-anchor="middle" >Small</text>
+<text x="708.92" y="256" font-size="13.2" class="bold" text-anchor="middle" >RNA</text>
+<text x="788.62" y="256" font-size="13.2" class="bold" text-anchor="middle" >scRNA</text>
+<text x="868.31" y="256" font-size="13.2" class="bold" text-anchor="middle" >Chromatin</text>
+<text x="948.00" y="239" font-size="13.2" class="bold" text-anchor="middle" >DNA</text>
+<text x="948.00" y="256" font-size="13.2" class="bold" text-anchor="middle" >methyl.</text>
+<text x="1027.69" y="256" font-size="13.2" class="bold" text-anchor="middle" >Proteins</text>
+<text x="1107.38" y="256" font-size="12.0" class="bold" text-anchor="middle" >Metabolites</text>
+<text x="1187.08" y="256" font-size="13.2" class="bold" text-anchor="middle" >CyTOF</text>
+<text x="1266.77" y="256" font-size="13.2" class="bold" text-anchor="middle" >Repertoire</text>
+<text x="1346.46" y="256" font-size="13.2" class="bold" text-anchor="middle" >Wearables</text>
+<text x="1426.15" y="256" font-size="13.2" class="bold" text-anchor="middle" >Microbiome</text>
+<rect x="46.00" y="276" width="1420.00" height="33" fill="#e0eee9" rx="4"/>
+<text x="56.00" y="298" font-size="15.5" class="bold" text-anchor="start" >01    HR-VILAGE backbone</text>
+<text x="1454.00" y="298" font-size="13.5" class="mono faint" text-anchor="end" >6 records</text>
+<text x="55.00" y="333" font-size="14" class="mono faint" text-anchor="start" >P001</text>
+<text x="122.00" y="333" font-size="15.5" class="" text-anchor="start" >DEE2</text>
+<text x="409.00" y="333" font-size="13" class="mono faint" text-anchor="end" >H3N2</text>
+<rect x="430.00" y="311" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<g><title>P001 · Array · Public listing</title>
+<g transform="translate(469.8 327)" fill="#057668">
+<circle r="7.5"/>
+</g>
+</g>
+<g><title>P001 · Other RNA · Reported or planned</title>
+<g transform="translate(629.2 327)" fill="#6a7782">
+<circle r="3.9"/>
+</g>
+</g>
+<rect x="828.46" y="311" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="987.85" y="311" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<g><title>P001 · Proteins · Author request</title>
+<g transform="translate(1027.7 327)" fill="#a04b17">
+<rect x="-6" y="-6" width="12" height="12" fill="none" stroke="#a04b17" stroke-width="3" rx="2"/>
+</g>
+</g>
+<rect x="1147.23" y="311" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="1306.62" y="311" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="46.00" y="345" width="1420.00" height="34" fill="#f2f5f2" rx="0"/>
+<text x="55.00" y="367" font-size="14" class="mono faint" text-anchor="start" >P002</text>
+<text x="122.00" y="367" font-size="15.5" class="" text-anchor="start" >DEE3</text>
+<text x="409.00" y="367" font-size="13" class="mono faint" text-anchor="end" >H1N1</text>
+<rect x="430.00" y="345" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<g><title>P002 · Array · Public listing</title>
+<g transform="translate(469.8 361)" fill="#057668">
+<circle r="7.5"/>
+</g>
+</g>
+<g><title>P002 · Other RNA · Reported or planned</title>
+<g transform="translate(629.2 361)" fill="#6a7782">
+<circle r="3.9"/>
+</g>
+</g>
+<rect x="828.46" y="345" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="987.85" y="345" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="1147.23" y="345" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="1306.62" y="345" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<text x="55.00" y="401" font-size="14" class="mono faint" text-anchor="start" >P003</text>
+<text x="122.00" y="401" font-size="15.5" class="" text-anchor="start" >DEE4</text>
+<text x="409.00" y="401" font-size="13" class="mono faint" text-anchor="end" >H1N1</text>
+<rect x="430.00" y="379" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<g><title>P003 · Array · Public listing</title>
+<g transform="translate(469.8 395)" fill="#057668">
+<circle r="7.5"/>
+</g>
+</g>
+<rect x="828.46" y="379" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="987.85" y="379" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="1147.23" y="379" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="1306.62" y="379" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="46.00" y="413" width="1420.00" height="34" fill="#f2f5f2" rx="0"/>
+<text x="55.00" y="435" font-size="14" class="mono faint" text-anchor="start" >P004</text>
+<text x="122.00" y="435" font-size="15.5" class="" text-anchor="start" >DEE5</text>
+<text x="409.00" y="435" font-size="13" class="mono faint" text-anchor="end" >H3N2</text>
+<rect x="430.00" y="413" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<g><title>P004 · Array · Public listing</title>
+<g transform="translate(469.8 429)" fill="#057668">
+<circle r="7.5"/>
+</g>
+</g>
+<g><title>P004 · Small RNA · Author request</title>
+<g transform="translate(708.9 429)" fill="#a04b17">
+<rect x="-6" y="-6" width="12" height="12" fill="none" stroke="#a04b17" stroke-width="3" rx="2"/>
+</g>
+</g>
+<rect x="828.46" y="413" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="987.85" y="413" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<g><title>P004 · Proteins · Author request</title>
+<g transform="translate(1027.7 429)" fill="#a04b17">
+<rect x="-6" y="-6" width="12" height="12" fill="none" stroke="#a04b17" stroke-width="3" rx="2"/>
+</g>
+</g>
+<rect x="1147.23" y="413" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="1306.62" y="413" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<text x="55.00" y="469" font-size="14" class="mono faint" text-anchor="start" >P005</text>
+<text x="122.00" y="469" font-size="15.5" class="" text-anchor="start" >Oxford MVA-NP+M1</text>
+<text x="409.00" y="469" font-size="13" class="mono faint" text-anchor="end" >H3N2</text>
+<rect x="430.00" y="447" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<g><title>P005 · Array · Public listing</title>
+<g transform="translate(469.8 463)" fill="#057668">
+<circle r="7.5"/>
+</g>
+</g>
+<rect x="828.46" y="447" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="987.85" y="447" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="1147.23" y="447" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="1306.62" y="447" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="46.00" y="481" width="1420.00" height="34" fill="#f2f5f2" rx="0"/>
+<text x="55.00" y="503" font-size="14" class="mono faint" text-anchor="start" >P006</text>
+<text x="122.00" y="503" font-size="15.5" class="" text-anchor="start" >ITS symptom panel</text>
+<text x="409.00" y="503" font-size="13" class="mono faint" text-anchor="end" >H1N1</text>
+<rect x="430.00" y="481" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<g><title>P006 · Array · Public listing</title>
+<g transform="translate(469.8 497)" fill="#057668">
+<circle r="7.5"/>
+</g>
+</g>
+<g><title>P006 · Other RNA · Reported or planned</title>
+<g transform="translate(629.2 497)" fill="#6a7782">
+<circle r="3.9"/>
+</g>
+</g>
+<rect x="828.46" y="481" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="987.85" y="481" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="1147.23" y="481" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="1306.62" y="481" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="46.00" y="521" width="1420.00" height="33" fill="#e0eee9" rx="4"/>
+<text x="56.00" y="543" font-size="15.5" class="bold" text-anchor="start" >02    Other cohorts and related analyses</text>
+<text x="1454.00" y="543" font-size="13.5" class="mono faint" text-anchor="end" >21 records</text>
+<text x="55.00" y="578" font-size="14" class="mono faint" text-anchor="start" >P007</text>
+<text x="122.00" y="578" font-size="15.5" class="" text-anchor="start" >PROMETHEUS</text>
+<text x="409.00" y="578" font-size="13" class="mono faint" text-anchor="end" >H1N1</text>
+<rect x="430.00" y="556" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="828.46" y="556" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="987.85" y="556" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="1147.23" y="556" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="1306.62" y="556" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<g><title>P007 · Wearables · Reported or planned</title>
+<g transform="translate(1346.5 572)" fill="#6a7782">
+<circle r="3.9"/>
+</g>
+</g>
+<rect x="46.00" y="590" width="1420.00" height="34" fill="#f2f5f2" rx="0"/>
+<text x="55.00" y="612" font-size="14" class="mono faint" text-anchor="start" >P008</text>
+<text x="122.00" y="612" font-size="15.5" class="" text-anchor="start" >SIGMA Plus</text>
+<text x="409.00" y="612" font-size="13" class="mono faint" text-anchor="end" >H3N2</text>
+<rect x="430.00" y="590" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<g><title>P008 · Bulk RNA · Verify link or access</title>
+<g transform="translate(549.5 606)" fill="#9c6706">
+<circle r="7" stroke="#9c6706" stroke-width="2.5" fill="none"/>
+<circle r="2.5"/>
+</g>
+</g>
+<rect x="828.46" y="590" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="987.85" y="590" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<g><title>P008 · Metabolites · Reported or planned</title>
+<g transform="translate(1107.4 606)" fill="#6a7782">
+<circle r="3.9"/>
+</g>
+</g>
+<rect x="1147.23" y="590" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="1306.62" y="590" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<g><title>P008 · Wearables · Reported or planned</title>
+<g transform="translate(1346.5 606)" fill="#6a7782">
+<circle r="3.9"/>
+</g>
+</g>
+<text x="55.00" y="646" font-size="14" class="mono faint" text-anchor="start" >P011</text>
+<text x="122.00" y="646" font-size="15.5" class="" text-anchor="start" >BioVacSafe</text>
+<text x="409.00" y="646" font-size="13" class="mono faint" text-anchor="end" >H1N1</text>
+<rect x="430.00" y="624" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<g><title>P011 · Bulk RNA · Public listing</title>
+<g transform="translate(549.5 640)" fill="#057668">
+<circle r="7.5"/>
+</g>
+</g>
+<rect x="828.46" y="624" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="987.85" y="624" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="1147.23" y="624" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="1306.62" y="624" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="46.00" y="658" width="1420.00" height="34" fill="#f2f5f2" rx="0"/>
+<text x="55.00" y="680" font-size="14" class="mono faint" text-anchor="start" >P012</text>
+<text x="122.00" y="680" font-size="15.5" class="" text-anchor="start" >Imperial combined</text>
+<text x="409.00" y="680" font-size="13" class="mono faint" text-anchor="end" >H3N2</text>
+<rect x="430.00" y="658" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<g><title>P012 · Bulk RNA · Public listing, Managed dataset</title>
+<g transform="translate(539.5 674)" fill="#057668">
+<circle r="7.5"/>
+</g>
+<g transform="translate(559.5 674)" fill="#384cad">
+<rect x="-6.5" y="-6.5" width="13" height="13" transform="rotate(45)"/>
+</g>
+</g>
+<rect x="828.46" y="658" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="987.85" y="658" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<g><title>P012 · Proteins · Reported or planned</title>
+<g transform="translate(1027.7 674)" fill="#6a7782">
+<circle r="3.9"/>
+</g>
+</g>
+<rect x="1147.23" y="658" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="1306.62" y="658" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<text x="55.00" y="714" font-size="14" class="mono faint" text-anchor="start" >P013</text>
+<text x="122.00" y="714" font-size="15.5" class="" text-anchor="start" >FLU010 · Barinthus</text>
+<text x="409.00" y="714" font-size="13" class="mono faint" text-anchor="end" >H3N2</text>
+<rect x="430.00" y="692" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<g><title>P013 · Bulk RNA · Public listing</title>
+<g transform="translate(549.5 708)" fill="#057668">
+<circle r="7.5"/>
+</g>
+</g>
+<g><title>P013 · Small RNA · Reported or planned</title>
+<g transform="translate(708.9 708)" fill="#6a7782">
+<circle r="3.9"/>
+</g>
+</g>
+<g><title>P013 · scRNA · Public listing</title>
+<g transform="translate(788.6 708)" fill="#057668">
+<circle r="7.5"/>
+</g>
+</g>
+<rect x="828.46" y="692" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<g><title>P013 · Chromatin · Public listing</title>
+<g transform="translate(868.3 708)" fill="#057668">
+<circle r="7.5"/>
+</g>
+</g>
+<g><title>P013 · DNA methyl. · Managed dataset</title>
+<g transform="translate(948.0 708)" fill="#384cad">
+<rect x="-6.5" y="-6.5" width="13" height="13" transform="rotate(45)"/>
+</g>
+</g>
+<rect x="987.85" y="692" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="1147.23" y="692" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="1306.62" y="692" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<g><title>P013 · Wearables · Reported or planned</title>
+<g transform="translate(1346.5 708)" fill="#6a7782">
+<circle r="3.9"/>
+</g>
+</g>
+<rect x="46.00" y="726" width="1420.00" height="34" fill="#f2f5f2" rx="0"/>
+<text x="55.00" y="748" font-size="14" class="mono faint" text-anchor="start" >P014</text>
+<text x="122.00" y="748" font-size="15.5" class="" text-anchor="start" >NIH H1N1 initial cohort</text>
+<text x="409.00" y="748" font-size="13" class="mono faint" text-anchor="end" >H1N1</text>
+<rect x="430.00" y="726" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<g><title>P014 · Array · Public listing</title>
+<g transform="translate(469.8 742)" fill="#057668">
+<circle r="7.5"/>
+</g>
+</g>
+<rect x="828.46" y="726" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="987.85" y="726" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="1147.23" y="726" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="1306.62" y="726" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<text x="55.00" y="782" font-size="14" class="mono faint" text-anchor="start" >P015</text>
+<text x="122.00" y="782" font-size="15.5" class="" text-anchor="start" >NIH antibody correlates</text>
+<text x="409.00" y="782" font-size="13" class="mono faint" text-anchor="end" >H1N1</text>
+<rect x="430.00" y="760" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<g><title>P015 · Array · Public listing</title>
+<g transform="translate(469.8 776)" fill="#057668">
+<circle r="7.5"/>
+</g>
+</g>
+<rect x="828.46" y="760" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="987.85" y="760" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="1147.23" y="760" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="1306.62" y="760" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="46.00" y="794" width="1420.00" height="34" fill="#f2f5f2" rx="0"/>
+<text x="55.00" y="816" font-size="14" class="mono faint" text-anchor="start" >P016</text>
+<text x="122.00" y="816" font-size="15.5" class="" text-anchor="start" >NIH · Walters</text>
+<text x="409.00" y="816" font-size="13" class="mono faint" text-anchor="end" >H1N1</text>
+<rect x="430.00" y="794" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<g><title>P016 · Array · Public listing</title>
+<g transform="translate(469.8 810)" fill="#057668">
+<circle r="7.5"/>
+</g>
+</g>
+<rect x="828.46" y="794" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="987.85" y="794" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<g><title>P016 · Proteins · Reported or planned</title>
+<g transform="translate(1027.7 810)" fill="#6a7782">
+<circle r="3.9"/>
+</g>
+</g>
+<rect x="1147.23" y="794" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<g><title>P016 · Repertoire · Verify link or access</title>
+<g transform="translate(1266.8 810)" fill="#9c6706">
+<circle r="7" stroke="#9c6706" stroke-width="2.5" fill="none"/>
+<circle r="2.5"/>
+</g>
+</g>
+<rect x="1306.62" y="794" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<text x="55.00" y="850" font-size="14" class="mono faint" text-anchor="start" >P018</text>
+<text x="122.00" y="850" font-size="15.5" class="" text-anchor="start" >WCCT · Stanford</text>
+<text x="409.00" y="850" font-size="13" class="mono faint" text-anchor="end" >H1N1</text>
+<rect x="430.00" y="828" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="828.46" y="828" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="987.85" y="828" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="1147.23" y="828" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<g><title>P018 · CyTOF · Public listing</title>
+<g transform="translate(1187.1 844)" fill="#057668">
+<circle r="7.5"/>
+</g>
+</g>
+<rect x="1306.62" y="828" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="46.00" y="862" width="1420.00" height="34" fill="#f2f5f2" rx="0"/>
+<text x="55.00" y="884" font-size="14" class="mono faint" text-anchor="start" >P019</text>
+<text x="122.00" y="884" font-size="15.5" class="" text-anchor="start" >VXA-CHAL-201</text>
+<text x="409.00" y="884" font-size="13" class="mono faint" text-anchor="end" >H1N1</text>
+<rect x="430.00" y="862" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="828.46" y="862" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="987.85" y="862" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="1147.23" y="862" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<g><title>P019 · CyTOF · Derived files</title>
+<g transform="translate(1187.1 878)" fill="#6b42a2">
+<path d="M0 -9 L9 7 H-9 Z"/>
+</g>
+</g>
+<rect x="1306.62" y="862" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<text x="55.00" y="918" font-size="14" class="mono faint" text-anchor="start" >P020</text>
+<text x="122.00" y="918" font-size="15.5" class="" text-anchor="start" >FP-01.1</text>
+<text x="409.00" y="918" font-size="13" class="mono faint" text-anchor="end" >H1N1</text>
+<rect x="430.00" y="896" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<g><title>P020 · Other RNA · Reported or planned</title>
+<g transform="translate(629.2 912)" fill="#6a7782">
+<circle r="3.9"/>
+</g>
+</g>
+<rect x="828.46" y="896" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="987.85" y="896" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="1147.23" y="896" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="1306.62" y="896" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="46.00" y="930" width="1420.00" height="34" fill="#f2f5f2" rx="0"/>
+<text x="55.00" y="952" font-size="14" class="mono faint" text-anchor="start" >P023</text>
+<text x="122.00" y="952" font-size="15.5" class="" text-anchor="start" >Oropharyngeal study</text>
+<text x="409.00" y="952" font-size="13" class="mono faint" text-anchor="end" >H3N2</text>
+<rect x="430.00" y="930" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="828.46" y="930" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="987.85" y="930" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="1147.23" y="930" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="1306.62" y="930" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<g><title>P023 · Microbiome · Verify link or access</title>
+<g transform="translate(1426.2 946)" fill="#9c6706">
+<circle r="7" stroke="#9c6706" stroke-width="2.5" fill="none"/>
+<circle r="2.5"/>
+</g>
+</g>
+<text x="55.00" y="986" font-size="14" class="mono faint" text-anchor="start" >P025</text>
+<text x="122.00" y="986" font-size="15.5" class="" text-anchor="start" >FluPRINT · adults</text>
+<text x="409.00" y="986" font-size="13" class="mono faint" text-anchor="end" >—</text>
+<rect x="430.00" y="964" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="828.46" y="964" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="987.85" y="964" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="1147.23" y="964" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<g><title>P025 · CyTOF · Public listing</title>
+<g transform="translate(1187.1 980)" fill="#057668">
+<circle r="7.5"/>
+</g>
+</g>
+<rect x="1306.62" y="964" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="46.00" y="998" width="1420.00" height="34" fill="#f2f5f2" rx="0"/>
+<text x="55.00" y="1020" font-size="14" class="mono faint" text-anchor="start" >P039</text>
+<text x="122.00" y="1020" font-size="15.5" class="" text-anchor="start" >INNA-051</text>
+<text x="409.00" y="1020" font-size="13" class="mono faint" text-anchor="end" >H3N2</text>
+<rect x="430.00" y="998" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<g><title>P039 · Other RNA · Reported or planned</title>
+<g transform="translate(629.2 1014)" fill="#6a7782">
+<circle r="3.9"/>
+</g>
+</g>
+<rect x="828.46" y="998" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="987.85" y="998" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="1147.23" y="998" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="1306.62" y="998" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<text x="55.00" y="1054" font-size="14" class="mono faint" text-anchor="start" >P053</text>
+<text x="122.00" y="1054" font-size="15.5" class="" text-anchor="start" >PRESAGE</text>
+<text x="409.00" y="1054" font-size="13" class="mono faint" text-anchor="end" >—</text>
+<rect x="430.00" y="1032" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<g><title>P053 · Other RNA · Reported or planned</title>
+<g transform="translate(629.2 1048)" fill="#6a7782">
+<circle r="3.9"/>
+</g>
+</g>
+<rect x="828.46" y="1032" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="987.85" y="1032" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="1147.23" y="1032" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="1306.62" y="1032" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="46.00" y="1066" width="1420.00" height="34" fill="#f2f5f2" rx="0"/>
+<text x="55.00" y="1088" font-size="14" class="mono faint" text-anchor="start" >P077</text>
+<text x="122.00" y="1088" font-size="15.5" class="" text-anchor="start" >NIH digital follow-up</text>
+<text x="409.00" y="1088" font-size="13" class="mono faint" text-anchor="end" >Mixed</text>
+<rect x="430.00" y="1066" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="828.46" y="1066" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="987.85" y="1066" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="1147.23" y="1066" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="1306.62" y="1066" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<g><title>P077 · Wearables · Reported or planned</title>
+<g transform="translate(1346.5 1082)" fill="#6a7782">
+<circle r="3.9"/>
+</g>
+</g>
+<text x="55.00" y="1122" font-size="14" class="mono faint" text-anchor="start" >P088</text>
+<text x="122.00" y="1122" font-size="15.5" class="" text-anchor="start" >Pittsburgh · PMBC</text>
+<text x="409.00" y="1122" font-size="13" class="mono faint" text-anchor="end" >H1N1</text>
+<rect x="430.00" y="1100" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="828.46" y="1100" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="987.85" y="1100" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<g><title>P088 · Proteins · Registration</title>
+<g transform="translate(1027.7 1116)" fill="#1c718a">
+<rect x="-7" y="-7" width="14" height="14" rx="1.5"/>
+</g>
+</g>
+<rect x="1147.23" y="1100" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="1306.62" y="1100" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="46.00" y="1134" width="1420.00" height="34" fill="#f2f5f2" rx="0"/>
+<text x="55.00" y="1156" font-size="14" class="mono faint" text-anchor="start" >P089</text>
+<text x="122.00" y="1156" font-size="15.5" class="" text-anchor="start" >Pittsburgh · stress and IL-6</text>
+<text x="409.00" y="1156" font-size="13" class="mono faint" text-anchor="end" >H1N1</text>
+<rect x="430.00" y="1134" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="828.46" y="1134" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="987.85" y="1134" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<g><title>P089 · Proteins · Reported or planned</title>
+<g transform="translate(1027.7 1150)" fill="#6a7782">
+<circle r="3.9"/>
+</g>
+</g>
+<rect x="1147.23" y="1134" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="1306.62" y="1134" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<text x="55.00" y="1190" font-size="14" class="mono faint" text-anchor="start" >P090</text>
+<text x="122.00" y="1190" font-size="15.5" class="" text-anchor="start" >Pittsburgh · immune reports</text>
+<text x="409.00" y="1190" font-size="13" class="mono faint" text-anchor="end" >H1N1</text>
+<rect x="430.00" y="1168" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="828.46" y="1168" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="987.85" y="1168" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<g><title>P090 · Proteins · Reported or planned</title>
+<g transform="translate(1027.7 1184)" fill="#6a7782">
+<circle r="3.9"/>
+</g>
+</g>
+<g><title>P090 · Metabolites · Reported or planned</title>
+<g transform="translate(1107.4 1184)" fill="#6a7782">
+<circle r="3.9"/>
+</g>
+</g>
+<rect x="1147.23" y="1168" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="1306.62" y="1168" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="46.00" y="1202" width="1420.00" height="34" fill="#f2f5f2" rx="0"/>
+<text x="55.00" y="1224" font-size="14" class="mono faint" text-anchor="start" >P093</text>
+<text x="122.00" y="1224" font-size="15.5" class="" text-anchor="start" >Hayden · cytokines</text>
+<text x="409.00" y="1224" font-size="13" class="mono faint" text-anchor="end" >H1N1</text>
+<rect x="430.00" y="1202" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="828.46" y="1202" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="987.85" y="1202" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<g><title>P093 · Proteins · Reported or planned</title>
+<g transform="translate(1027.7 1218)" fill="#6a7782">
+<circle r="3.9"/>
+</g>
+</g>
+<rect x="1147.23" y="1202" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="1306.62" y="1202" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<text x="55.00" y="1258" font-size="14" class="mono faint" text-anchor="start" >P094</text>
+<text x="122.00" y="1258" font-size="15.5" class="" text-anchor="start" >Fritz · nasal cytokines</text>
+<text x="409.00" y="1258" font-size="13" class="mono faint" text-anchor="end" >H1N1</text>
+<rect x="430.00" y="1236" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="828.46" y="1236" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="987.85" y="1236" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<g><title>P094 · Proteins · Reported or planned</title>
+<g transform="translate(1027.7 1252)" fill="#6a7782">
+<circle r="3.9"/>
+</g>
+</g>
+<rect x="1147.23" y="1236" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="1306.62" y="1236" width="1.00" height="34" fill="#dce5e2" rx="0"/>
+<rect x="46.00" y="1285" width="1420.00" height="1" fill="#b0c6bf" rx="0"/>
+<text x="46.00" y="1320" font-size="19" class="bold" text-anchor="start" >Reading the matrix</text>
+<text x="46.00" y="1348" font-size="16" class="faint" text-anchor="start" >The same dataset can appear on multiple rows. The two bulk RNA symbols for P012 refer to open nasal counts and managed blood data.</text>
+<text x="46.00" y="1373" font-size="16" class="faint" text-anchor="start" >Small RNA and protein studies need cohort confirmation. “Other RNA” includes targeted and planned expression assays. Blank cells indicate no mapped evidence.</text>
+<text x="46.00" y="1398" font-size="16" class="faint" text-anchor="start" >Selected records have at least one listed modality. The matrix omits clinical-only studies, comparators, pipeline and watch records. Access does not establish eligibility.</text>
+<text x="46.00" y="1431" font-size="13" class="mono faint" text-anchor="start" >SOURCE    POLIS   /   studies.csv   +   releases.csv   +   requests.csv</text>
+<text x="1466.00" y="1431" font-size="14" class="faint" text-anchor="end" >Pooled Omics of Longitudinal Immune Studies</text>
+</svg>

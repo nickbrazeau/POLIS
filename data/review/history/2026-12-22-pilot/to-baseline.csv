@@ -1,0 +1,45 @@
+database,identifier,change,old_query_ids,new_query_ids
+PubMed,1126961,added,,pm5
+PubMed,1211921,query membership changed,pm1|pm8,pm1|pm5|pm8
+PubMed,14255658,query membership changed,pm8,pm6|pm8
+PubMed,14274988,added,,pm5
+PubMed,15575048,added,,pm1
+PubMed,1785182,query membership changed,pm3|pm8,pm3|pm5|pm8
+PubMed,2024815,query membership changed,pm1|pm3|pm5,pm1|pm3|pm5|pm6
+PubMed,21191031,query membership changed,pm3,pm3|pm6
+PubMed,21518876,query membership changed,pm6,pm1|pm6
+PubMed,22286307,query membership changed,pm1|pm3,pm1|pm3|pm4
+PubMed,22377585,added,,pm6
+PubMed,24257598,added,,pm1
+PubMed,24914314,added,,pm1
+PubMed,25005926,added,,pm1
+PubMed,25994549,query membership changed,pm3,pm3|pm4|pm6
+PubMed,27094330,query membership changed,pm1|pm3|pm6,pm1|pm3|pm4|pm6
+PubMed,27556481,added,,pm1
+PubMed,27713532,added,,pm1
+PubMed,28639229,query membership changed,pm3,pm3|pm6
+PubMed,30055573,query membership changed,pm1|pm3|pm6,pm1|pm3|pm4|pm6
+PubMed,30986224,added,,pm1
+PubMed,33044226,query membership changed,pm2,pm2|pm4
+PubMed,33211860,query membership changed,pm1|pm3|pm6,pm1|pm3|pm4|pm6
+PubMed,34301431,added,,pm1
+PubMed,34432416,added,,pm1
+PubMed,34784508,query membership changed,pm1,pm1|pm4
+PubMed,3531141,query membership changed,pm1|pm3,pm1|pm3|pm5
+PubMed,36248851,query membership changed,pm6,pm1|pm6
+PubMed,39066362,query membership changed,pm6,pm1|pm6
+PubMed,40266133,added,,pm6
+PubMed,40593264,query membership changed,pm1|pm3|pm4,pm1|pm3|pm4|pm6
+PubMed,4214175,query membership changed,pm3|pm8,pm3|pm5|pm8
+PubMed,42873867,added,,pm1
+PubMed,4506997,query membership changed,pm3|pm8,pm3|pm4|pm8
+PubMed,5441118,added,,pm5
+PubMed,5493220,query membership changed,pm3,pm3|pm5
+PubMed,5868,query membership changed,pm1,pm1|pm5
+PubMed,632564,query membership changed,pm3,pm3|pm4|pm5
+PubMed,6822725,query membership changed,pm3|pm8,pm3|pm5|pm8
+PubMed,712115,query membership changed,pm3|pm8,pm3|pm5|pm8
+PubMed,778306,added,,pm1
+PubMed,8440931,query membership changed,pm3|pm8,pm1|pm3|pm8
+PubMed,8852406,query membership changed,pm3|pm8,pm3|pm5|pm8
+PubMed,921245,query membership changed,pm1|pm3|pm8,pm1|pm3|pm5|pm8

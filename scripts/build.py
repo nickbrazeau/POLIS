@@ -1,0 +1,91 @@
+#!/usr/bin/env python3
+"""Build the synchronized POLIS catalog offline, or verify it with --check."""
+import argparse
+from hashlib import sha256
+import json
+import sys
+
+from catalog import ROOT, BASE, REVIEW, catalog
+from figure import render_figure
+from render import (
+    detailed_records,
+    render_html,
+    main_catalog,
+    collation_index,
+    study_index,
+    review_progress,
+)
+from screening import QUEUE, as_csv, reconcile
+
+
+def checksums(outputs):
+    """Hash public inputs and generated products with stable, repository-relative names."""
+    names = ['data/' + name + '.csv' for name in BASE]
+    names += ['data/review/' + name + '.csv' for name in REVIEW + ['decisions']]
+    names += ['data/review/run.json', 'data/review/snapshot.json']
+    names += ['templates/' + name for name in ('app.js', 'style.css', 'index.html')]
+    names += ['LICENSE.md', 'LICENSES/MIT.txt', 'LICENSES/CC-BY-4.0.txt']
+    files = {name: (ROOT / name).read_bytes() for name in names}
+    files.update({name: contents.encode('utf-8') for name, contents in outputs.items()})
+    return ''.join(f'{sha256(files[name]).hexdigest()}  {name}\n' for name in sorted(files))
+
+
+def products(d):
+    svg = render_figure(d)
+    queue, _ = reconcile(d)
+    out = {
+        'catalog/figure-1.svg': svg,
+        'catalog/polis.json': json.dumps(d, ensure_ascii=False, indent=2) + '\n',
+        'catalog/study-index.csv': study_index(d),
+        'catalog/index.html': render_html(d, svg),
+        'catalog/evidence.md': detailed_records(d),
+        'catalog/README.md': main_catalog(d),
+        'catalog/collation.csv': collation_index(d),
+        'catalog/screening.csv': as_csv(QUEUE, queue),
+        'catalog/review-progress.md': review_progress(d, queue),
+    }
+    out['catalog/SHA256SUMS'] = checksums(out)
+    return out
+
+
+def write(outputs, check=False, root=ROOT):
+    pending = []
+    for filename, content in outputs.items():
+        path = root / filename
+        desired = content.encode('utf-8')
+        if path.is_file() and path.read_bytes() == desired:
+            continue
+        pending.append(filename)
+        if not check:
+            path.parent.mkdir(exist_ok=True, parents=True)
+            path.write_bytes(desired)
+    return pending
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        '--check', action='store_true', help='Report stale or missing files without writing'
+    )
+    args = parser.parse_args()
+    data = catalog()
+    outputs = products(data)
+    pending = write(outputs, check=args.check)
+    if pending and args.check:
+        print('Missing or stale catalog products\n' + '\n'.join(pending), file=sys.stderr)
+        return 1
+    stats = data['metrics']
+    print(
+        f"Validated {stats['catalog_records']} records, {stats['release_records']} resources, "
+        f"{stats['population_claims']} population claims and {stats['evidence_sources']} sources."
+    )
+    print(
+        f"All {len(outputs)} products match."
+        if args.check
+        else f"Updated {len(pending)} of {len(outputs)} products."
+    )
+    return 0
+
+
+if __name__ == '__main__':
+    raise SystemExit(main())

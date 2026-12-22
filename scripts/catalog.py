@@ -1,0 +1,512 @@
+"""Load the editable metadata, check crosswalks and calculate reproducible totals."""
+from collections import Counter
+import csv
+import json
+from datetime import date, datetime
+from pathlib import Path
+import re
+from urllib.parse import urlsplit
+
+ROOT = Path(__file__).resolve().parents[1]
+DATA = ROOT / 'data'
+BASE = [
+    'studies',
+    'sources',
+    'releases',
+    'counts',
+    'overlaps',
+    'requests',
+    'hr_vilage',
+    'historical',
+    'collation',
+]
+REVIEW = [
+    'queries',
+    'hits',
+    'trials',
+    'repository_screen',
+    'dee_protocols',
+    'geo',
+    'geo_fields',
+    'hr_mixed',
+    'bibliography',
+    'related_reports',
+    'pilot',
+    'additional',
+]
+MANY = set(
+    'study_ids source_ids scope_sources modalities specimens query_ids subtype '
+    'review_sources hct_rows characteristic_names supplementary_files'.split()
+)
+INTEGER = set(
+    'records people year subjects observations report_year report_people hits enrollment '
+    'geo_samples samples person_labels time_labels distinct_pairs extra_pair_rows missing_person '
+    'missing_time missing_study_group carrat_reference priority'.split()
+)
+DISPOSITIONS = {
+    'Documented': 'Evidence of a human influenza A challenge cohort or study family. Eligibility and linkage still require review.',
+    'Candidate': 'Trial lead, repository family, or analysis with an unresolved parent or evidence gap.',
+    'Combined': 'Combined, secondary or follow-up analysis. Keep linked to parent records.',
+    'Pipeline': 'Registered or proposed work awaiting results or participant flow.',
+    'Watch': 'Pending scope, other subtype, LAIV or stopped work.',
+    'Excluded': 'Outside the current exposure definition. Retained to prevent accidental inclusion.',
+    'Anchor': 'Non-influenza comparator. Excluded from the influenza synthesis.',
+}
+LAYERS = ['Backbone', 'External', 'Comparator']
+ROLES = {
+    'Dataset': 'Primary host assay release or designated study data resource.',
+    'Companion': 'Clinical, symptom or supporting files.',
+    'Overlap': 'An earlier series that may repeat profiled participants.',
+    'Mirror': 'Alternative representation of data indexed elsewhere.',
+    'Index': 'Umbrella project covering child records.',
+    'Hold': 'Identity, file scope or the relevant subset is unresolved.',
+    'Ancillary': 'Associated analysis outside the primary longitudinal scope.',
+    'Derived': 'Downstream features or integrated analysis outputs.',
+    'Code': 'Analysis software.',
+}
+ACCESS = {
+    'Open': 'Public files or a public file listing were identified. Review licenses and row selection before use.',
+    'Managed': 'The repository requires controlled access.',
+    'Registration': 'The study custodian describes a registration step and terms for access.',
+    'Request': 'Apply to the named archive or custodian. No approval is implied.',
+    'Check terms': 'An identifier exists. File access or terms still need verification.',
+}
+DEES = ('P001', 'P002', 'P003', 'P004')
+
+
+def require(condition, message):
+    if not condition:
+        raise ValueError(message)
+
+
+def public_url(value):
+    """Basic URL hygiene. Content and sharing rights still require review."""
+    u = urlsplit(value or '')
+    return (
+        u.scheme == 'https'
+        and u.hostname
+        and not u.username
+        and not u.password
+        and not any(c.isspace() for c in value)
+    )
+
+
+def read_table(path):
+    """Keep source dates and identifiers verbatim. Empty scalar fields are null."""
+    result = []
+    with path.open(encoding='utf-8', newline='') as handle:
+        rows = csv.DictReader(handle)
+        require(
+            rows.fieldnames
+            and all(k and k.strip() == k for k in rows.fieldnames)
+            and len(rows.fieldnames) == len(set(rows.fieldnames)),
+            f'{path.name} has a missing or duplicate header',
+        )
+        for i, row in enumerate(rows, 2):
+            where = f'{path.name} row {i}'
+            require(
+                None not in row and None not in row.values(), f'{where} has an incorrect field count'
+            )
+            for key, val in row.items():
+                require(val == val.strip(), f'{where} has extra space in {key}')
+                if key in MANY:
+                    row[key] = val.split('|') if val else []
+                elif key == 'observed_days':
+                    row[key] = [float(x.strip()) for x in val.split(',')]
+                elif key == 'results_posted':
+                    require(val in ('true', 'false', ''), f'{where} has invalid results flag')
+                    row[key] = (val == 'true') if val else None
+                elif key in INTEGER and val:
+                    require(val.isdecimal(), f'{where} has non-integer {key}')
+                    row[key] = int(val)
+                else:
+                    row[key] = val or None
+            result.append(row)
+    require(result, f'Empty table {path}')
+    return result
+
+
+def indexed(records, key):
+    mapping = {r[key]: r for r in records}
+    require(len(records) == len(mapping) and None not in mapping, f'Missing or duplicate {key}')
+    return mapping
+
+
+def load_data(folder=DATA):
+    from screening import read_decisions
+
+    tables = {k: read_table(folder / f'{k}.csv') for k in BASE}
+    for name in REVIEW:
+        tables[name] = read_table(folder / 'review' / f'{name}.csv')
+    return {
+        'decisions': read_decisions(folder / 'review/decisions.csv'),
+        'snapshot': json.loads((folder / 'review/snapshot.json').read_text(encoding='utf-8')),
+        'search_run': json.loads((folder / 'review/run.json').read_text(encoding='utf-8')),
+        'definitions': {
+            'dispositions': DISPOSITIONS,
+            'layers': LAYERS,
+            'roles': ROLES,
+            'access': ACCESS,
+        },
+        **tables,
+    }
+
+
+def validate(d):
+    studies = indexed(d['studies'], 'polis_id')
+    sources = indexed(d['sources'], 'source_id')
+    indexed(d['sources'], 'url')
+    releases = indexed(d['releases'], 'accession')
+    queries = indexed(d['queries'], 'query_id')
+    trials = indexed(d['trials'], 'trial_id')
+    hr = indexed(d['hr_vilage'], 'polis_id')
+    indexed(d['hr_vilage'], 'hr_id')
+    geo = indexed(d['geo'], 'accession')
+    detail = indexed(d['geo_fields'], 'accession')
+    papers = indexed(d['bibliography'], 'pmid')
+    pubmed_links = {
+        urlsplit(r['url']).path.strip('/')
+        for r in sources.values()
+        if urlsplit(r['url']).netloc == 'pubmed.ncbi.nlm.nih.gov'
+    }
+    require(set(papers) == pubmed_links, 'Every PubMed reference needs a matching bibliography entry')
+    for pmid, paper in papers.items():
+        require(
+            pmid.isdecimal() and paper['short_title'] and paper['published'] and paper['journal'],
+            f'Incomplete citation for {pmid}',
+        )
+    for sid, source in sources.items():
+        if sid.startswith('PMID'):
+            require(
+                source['url'] == f'https://pubmed.ncbi.nlm.nih.gov/{sid[4:]}/', f'{sid} wrong PubMed URL'
+            )
+        if sid.startswith('NCT'):
+            require(
+                sid in trials and trials[sid]['url'] == source['url'], f'{sid} missing registry screen'
+            )
+    indexed(d['historical'], 'source_id')
+    for ref, report in indexed(d['related_reports'], 'source_id').items():
+        require(
+            report['focus'] and report['interpretation'] and ref.startswith('PMID'),
+            f'{ref} incomplete related report',
+        )
+        require(
+            all(ref in studies.get(pid, {}).get('source_ids', []) for pid in report['study_ids']),
+            f'{ref} related article needs reciprocal study links',
+        )
+    scope = d['snapshot']
+    for tag, record in [('backbone_revision', 'HR'), ('hct_revision', 'HCT-DATA')]:
+        require(scope[tag] in sources[record]['url'], f'Snapshot mismatch for {tag}')
+    for table in BASE + REVIEW:
+        for i, row in enumerate(d[table], 2):
+            where = f'{table} row {i}'
+            for key in MANY & row.keys():
+                vals = row[key]
+                require(
+                    len(vals) == len(set(vals)) and all(v and v.strip() == v for v in vals),
+                    f'{where} has duplicate or empty entries in {key}',
+                )
+            for key in ('source_ids', 'scope_sources', 'review_sources'):
+                if key in row:
+                    require(bool(row[key]) or key == 'review_sources', f'{where} lacks {key}')
+                    for ref in row[key]:
+                        require(ref in sources, f'{where} unknown source {ref}')
+            if 'source_id' in row:
+                require(row['source_id'] in sources, f'{where} unknown source')
+            if 'study_ids' in row:
+                require(
+                    bool(row['study_ids']) or table in ('historical', 'trials'), f'{where} missing study'
+                )
+            for pid in row.get('study_ids', [row.get('polis_id')] if 'polis_id' in row else []):
+                require(pid in studies, f'{where} unknown study {pid}')
+            if 'url' in row:
+                require(public_url(row['url']), f'{where} invalid source URL')
+    for pid, r in studies.items():
+        require(re.fullmatch(r'P\d{3,}', pid), f'Invalid study {pid}')
+        require(
+            r['disposition'] in DISPOSITIONS and r['layer'] in LAYERS, f'{pid} invalid classification'
+        )
+        require(
+            all(
+                r[k]
+                for k in (
+                    'name',
+                    'subtype',
+                    'modalities',
+                    'year_basis',
+                    'design',
+                    'specimens',
+                    'scope_check',
+                    'source_ids',
+                    'evidence_note',
+                )
+            ),
+            f'{pid} incomplete',
+        )
+        require((r['disposition'] == 'Anchor') == (r['layer'] == 'Comparator'), f'{pid} comparator leak')
+        require(r['year'] is not None or r['year_basis'].startswith('Undated'), f'{pid} missing year')
+        require((r['layer'] == 'Backbone') == (pid in hr), f'{pid} inconsistent HR membership')
+        require(set(r['scope_sources']) <= set(r['source_ids']), f'{pid} missing scope evidence')
+        if r['disposition'] == 'Documented':
+            require(any(x.startswith('PMID') for x in r['source_ids']), f'{pid} needs a publication')
+            require(set(r['subtype']) <= {'H1N1', 'H3N2', 'Influenza A'}, f'{pid} review scope first')
+    for key, r in releases.items():
+        require(r['role'] in ROLES and r['access'] in ACCESS, f'{key} unknown type')
+        require((r['records'] is None) == (r['unit'] is None), f'{key} missing count or unit')
+        require(r['records'] is None or r['records'] > 0, f'{key} invalid count')
+        if r['role'] == 'Dataset':
+            require(
+                not any(
+                    studies[p]['disposition'] in ('Watch', 'Anchor', 'Excluded', 'Pipeline')
+                    for p in r['study_ids']
+                ),
+                f'{key} outside scope',
+            )
+    for row in d['counts']:
+        require(
+            row['people'] and row['people'] > 0 and row['definition'] and row['population'],
+            'Every population count needs a definition and a positive value',
+        )
+    unique_claims = {
+        (tuple(r['study_ids']), r['population'], r['definition'], tuple(r['source_ids']))
+        for r in d['counts']
+    }
+    require(len(unique_claims) == len(d['counts']), 'Duplicate population claim')
+    require(all(len(r['study_ids']) > 1 for r in d['overlaps']), 'Orphan overlap')
+    for pid, r in hr.items():
+        require(pid in releases[r['accession']]['study_ids'], f'{pid} missing HR release crosswalk')
+        require(
+            r['observed_days'] == sorted(set(r['observed_days'])), f'{pid} invalid observation times'
+        )
+        require(r['observations'] >= r['subjects'] > 0, f'{pid} invalid subject count')
+        require(
+            any(
+                c['study_ids'] == [pid]
+                and c['people'] == r['subjects']
+                and 'HR' in c['source_ids']
+                and c['population'] == 'Profiled'
+                for c in d['counts']
+            ),
+            f'{pid} HR denominator mismatch',
+        )
+    require(
+        sum(r['observations'] for r in hr.values()) == releases['HR-VILAGE-3K3M']['records'],
+        'Backbone total mismatch',
+    )
+    require(
+        not set(indexed(d['hr_mixed'], 'accession')).intersection(r['accession'] for r in hr.values()),
+        'Mixed exposure included in backbone',
+    )
+    protocols = indexed(d['dee_protocols'], 'polis_id')
+    require(set(protocols) == set(DEES), 'Review the DEE crosswalk')
+    for pid, r in protocols.items():
+        require(
+            hr[pid]['subjects'] == r['report_people']
+            and r['label'] == studies[pid]['name']
+            and studies[pid]['year'] == r['report_year']
+            and r['source_ids'],
+            f'{pid} published subset discrepancy',
+        )
+    require(
+        set(geo) == set(detail) == {k for k, r in releases.items() if r['repository'] == 'GEO'},
+        'GEO registry and field audit must cover the same series',
+    )
+    for key, r in geo.items():
+        a = detail[key]
+        require(
+            r['geo_samples'] == releases[key]['records'] == a['samples'], f'{key} sample counts differ'
+        )
+        require(releases[key]['url'] == r['url'], f'{key} link mismatch')
+        for field, values, missing in [
+            ('person_field', 'person_labels', 'missing_person'),
+            ('time_field', 'time_labels', 'missing_time'),
+        ]:
+            if a[field]:
+                require(
+                    a[field] in a['characteristic_names'] and 0 < a[values] <= a['samples'] - a[missing],
+                    f'{key} field coverage inconsistent',
+                )
+            else:
+                require(
+                    a[values] is None and a[missing] is None, f'{key} unknown field silently imputed'
+                )
+        if a['distinct_pairs'] is not None:
+            require(a['distinct_pairs'] <= a['person_labels'] * a['time_labels'], f'{key} excess pairs')
+            grouped = a['distinct_pairs'] + a['extra_pair_rows']
+            require(
+                a['samples'] - a['missing_time'] - a['missing_person'] <= grouped <= a['samples'],
+                f'{key} pair count does not reconcile',
+            )
+        else:
+            require(a['extra_pair_rows'] is None, f'{key} paired records require both fields')
+    pairs, matches = set(), Counter()
+    for hit in d['hits']:
+        pair = (hit['database'], hit['identifier'])
+        require(
+            pair not in pairs and hit['query_ids'] and hit['identifier'],
+            f'Duplicate or untraceable hit {pair}',
+        )
+        pairs.add(pair)
+        for q in hit['query_ids']:
+            require(
+                q in queries and queries[q]['database'] == hit['database'], f'Invalid query match {pair}'
+            )
+            matches[q] += 1
+    for q, r in queries.items():
+        require(r['query'] and r['purpose'] and matches[q] == r['hits'], f'{q} search count mismatch')
+    trial_ids = {x for k, x in pairs if k == 'ClinicalTrials.gov'}
+    trial_ids.update(r['identifier'] for r in d['additional'] if r['database'] == 'ClinicalTrials.gov')
+    require(trial_ids == set(trials), 'Every registry hit must have a decision')
+    for tid, r in trials.items():
+        require(
+            r['url'] == f'https://clinicaltrials.gov/study/{tid}' and re.fullmatch(r'NCT\d{8}', tid),
+            f'{tid} wrong registry link',
+        )
+        require(r['decision'] in ('Catalogued', 'Screened out'), f'{tid} invalid registry decision')
+        require(
+            (r['decision'] == 'Catalogued') == bool(r['study_ids']) and r['basis'],
+            f'{tid} inconsistent screening decision',
+        )
+        require(
+            all(tid in studies[k]['source_ids'] for k in r['study_ids']), f'{tid} missing study citation'
+        )
+    screened = set()
+    for r in d['repository_screen']:
+        pair = (r['database'], r['identifier'])
+        require(pair in pairs and pair not in screened, f'Duplicate or untraceable screen {pair}')
+        screened.add(pair)
+        require(
+            r['decision'] in ('Catalogued', 'Alias', 'Screened out', 'Unresolved') and r['note'],
+            f'Missing repository decision or explanation for {pair}',
+        )
+        require(
+            (r['decision'] in ('Catalogued', 'Alias')) == bool(r['accession']),
+            f'Invalid repository screen for {pair}',
+        )
+        if r['accession']:
+            require(r['accession'] in releases, f"Unmatched release {r['accession']}")
+        if r['decision'] == 'Catalogued':
+            require(r['identifier'] == r['accession'], f'Check repository alias for {pair}')
+    expected = {pair for pair in pairs if pair[0] not in ('PubMed', 'ClinicalTrials.gov')}
+    require(screened == expected, 'Every repository hit must have one decision')
+    tasks = indexed(d['collation'], 'accession')
+    require(
+        set(tasks)
+        == {k for k, v in releases.items() if v['role'] == 'Dataset' and v['access'] == 'Open'},
+        'The collation plan must cover exactly the primary public listings',
+    )
+    for key, item in tasks.items():
+        require(
+            item['priority'] in (1, 2, 3, 4)
+            and item['owner_role']
+            and item['next_step']
+            and item['acceptance']
+            and item['status'] in ('Pilot', 'Queued', 'Hold'),
+            f'{key} incomplete collation task',
+        )
+        require(
+            item['reuse_status'] in ('Review terms', 'Restricted', 'Verified'),
+            f'{key} reuse status missing',
+        )
+        require(
+            public_url(item['terms_url'])
+            and item['terms_date']
+            and item['terms_note']
+            and item['terms_level'] in ('Repository', 'Deposit'),
+            f'{key} requires dated terms evidence',
+        )
+        require(
+            date.fromisoformat(item['terms_date']) <= date.fromisoformat(scope['reviewed_utc']),
+            f'{key} terms dated after review',
+        )
+        require(
+            (item['reuse_status'] == 'Verified') == bool(item['verified_use']),
+            f'{key} verified use must match the rights decision',
+        )
+    validate_run(d)
+    from audit_pilot import verify
+
+    verify(d['pilot'], d['hr_vilage'], d['dee_protocols'], detail['GSE73072']['samples'])
+    from screening import reconcile
+
+    _, d['review_status'] = reconcile(d)
+
+
+def validate_run(d):
+    from refresh import signature, ENTREZ
+
+    run = d['search_run']
+    require(run['complete'] is True, 'The saved search run was incomplete')
+    dt = lambda s: datetime.strptime(s, '%Y-%m-%dT%H:%M:%SZ')
+    start, end = dt(run['started_utc']), dt(run['finished_utc'])
+    require(
+        start <= end and end.date() <= date.fromisoformat(d['snapshot']['reviewed_utc']),
+        'Check the release and search dates',
+    )
+    groups = {q['query_id']: set() for q in d['queries']}
+    for hit in d['hits']:
+        for qid in hit['query_ids']:
+            groups[qid].add(hit['identifier'])
+    require(set(run['queries']) == set(groups), 'Search manifest differs from query ledger')
+    for q in d['queries']:
+        key = q['query_id']
+        entry = run['queries'][key]
+        if q['database'] in ENTREZ:
+            require(entry.get('translation'), f'{key} needs the NCBI translated query')
+        require(
+            start <= dt(entry['started_utc']) <= dt(entry['finished_utc']) <= end,
+            f'{key} invalid search dates',
+        )
+        expected = signature(q, groups[key])
+        require(
+            all(entry.get(k) == v for k, v in expected.items()),
+            f'{key} query or identifier digest mismatch',
+        )
+
+
+def statistics(d):
+    """Only count like units. No summation across people or distinct study arms."""
+    documented = [r for r in d['studies'] if r['disposition'] == 'Documented']
+    primary = [r for r in d['releases'] if r['role'] == 'Dataset']
+    resources = [r['accession'] for r in primary if r['access'] == 'Open']
+    frequency = lambda rows, key: dict(sorted(Counter(r[key] for r in rows).items()))
+    return {
+        'catalog_records': len(d['studies']),
+        'dispositions': frequency(d['studies'], 'disposition'),
+        'documented_by_scope': frequency(documented, 'scope_check'),
+        'documented_by_layer': frequency(documented, 'layer'),
+        'documented_by_programme': frequency(documented, 'programme'),
+        'documented_by_subtype': dict(
+            sorted(Counter(' / '.join(r['subtype']) for r in documented).items())
+        ),
+        'release_records': len(d['releases']),
+        'by_role': frequency(d['releases'], 'role'),
+        'dataset_access': frequency(primary, 'access'),
+        'open_datasets': resources,
+        'geo_series': len(d['geo']),
+        'hr_rows': len(d['hr_vilage']),
+        'hr_series': len({r['accession'] for r in d['hr_vilage']}),
+        'hr_subject_entries': sum(r['subjects'] for r in d['hr_vilage']),
+        'hr_observations': sum(r['observations'] for r in d['hr_vilage']),
+        'collation_status': frequency(d['collation'], 'status'),
+        'raw_search_hits': sum(q['hits'] for q in d['queries']),
+        'distinct_hits': len(d['hits']),
+        'queries': len(d['queries']),
+        'database_hits': frequency(d['hits'], 'database'),
+        'trial_decisions': frequency(d['trials'], 'decision'),
+        'repository_decisions': frequency(d['repository_screen'], 'decision'),
+        'historical_references': len(d['historical']),
+        'historical_linked': sum(bool(r['study_ids']) for r in d['historical']),
+        'related_reports': len(d['related_reports']),
+        'evidence_sources': len(d['sources']),
+        'pubmed_citations': len(d['bibliography']),
+        'population_claims': len(d['counts']),
+        'unique_people': None,
+    }
+
+
+def catalog(folder=DATA):
+    data = load_data(folder)
+    validate(data)
+    data['metrics'] = statistics(data)
+    return data

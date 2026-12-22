@@ -1,0 +1,50 @@
+# Catalog data dictionary
+
+[Catalog](../catalog/README.md) · [Methods](protocol.md) · [Rebuild and update](update.md)
+
+The editable sources live under `data/`. Files in `catalog/` are derived. CSV files use UTF-8, a header row and comma delimiters. Read accession numbers, PMIDs, query IDs, protocol identifiers and dates as text to preserve their spelling and precision. A blank field means unknown or inapplicable. A reported zero is meaningful. The year and its basis travel together.
+
+## Keys and relationships
+
+| File | Unit and primary key | Interpretation |
+| --- | --- | --- |
+| [Studies](../data/studies.csv) | Evidence record, `polis_id` | A persistent ID such as `P001`. It can refer to a study, study family, combined analysis or lead. Gaps are intentional. `year_basis` identifies the origin of the year. `scope_check` and `scope_sources` track remaining eligibility questions. |
+| [Sources](../data/sources.csv) | Evidence reference, `source_id` | Short citation, source type and HTTPS URL. More than one URL can describe the same paper. |
+| [Population claims](../data/counts.csv) | A population, definition, supporting source set and linked studies | `people` refers only to the specified population. One claim linked to multiple IDs is repeated in their detail views. Never add these views. |
+| [Releases](../data/releases.csv) | Resource, `accession` | Contains repository, resource role, access route, modality, specimen, count and original unit. Use `selection_note` for subset or duplication warnings. |
+| [Collation](../data/collation.csv) | One task per public primary listing, `accession` | Priority, stage, responsible role, rights review and acceptance criteria. [Joined worklist](../catalog/collation.csv) adds studies, repository, modalities, original count and URL. |
+| [Overlaps](../data/overlaps.csv) | An evidence-backed relationship between multiple IDs | Returning participants, shared registrations, possible aliases and secondary reuse. A link need not imply a confirmed match. |
+| [Access follow-up](../data/requests.csv) | A study group, measurement and access route | A published route or question. No application or approval is implied. |
+| [HR-VILAGE](../data/hr_vilage.csv) | Backbone subset, `hr_id` | Crosswalk from POLIS ID to a source accession and selected study row. `subjects` and `observations` are study-specific. `observed_days` preserves the original decimal grid. |
+| [Historical references](../data/historical.csv) | A citation, `source_id` | `carrat_reference` is a bibliography number. `hct_rows` are worksheet rows, which may describe arms or totals. `decision` is preliminary. |
+
+The lists `study_ids`, `source_ids`, `scope_sources`, `review_sources`, `query_ids`, `subtype`, `modalities`, `specimens`, `characteristic_names`, `supplementary_files` and `hct_rows` use `|` as a separator. In the JSON build these fields become arrays. `observed_days` is a comma-separated list of numbers within a quoted CSV field and a numeric array in JSON. `observed_hours` is a pipe-delimited text value in both outputs. The pilot must preserve negative signs and fractional days. Empty scalar values become `null` and empty lists become `[]` in the catalog JSON. The audit ledger retains empty decision fields as blank text.
+
+## Reading the categories
+
+- **Backbone** denotes a selected HR-VILAGE subset. **External** covers the remaining evidence map, including studies with public Duke reports outside that selection. **Comparator** denotes non-influenza reference records.
+- **Documented** requires public study evidence. **Candidate** needs further confirmation. **Combined** denotes pooled, follow-up or secondary reports. **Pipeline** indicates prospective or unreported work. **Watch** retains possible future scope decisions. **Excluded** and **Anchor** preserve out-of-scope examples or comparators. None of these values supplies an independent screening vote.
+- **Dataset** marks a designated primary resource. **Companion**, **Derived**, **Mirror**, **Overlap**, **Index**, **Ancillary**, **Code** and **Hold** distinguish different relationships to original observations. The JSON field `definitions.roles` supplies the full definitions.
+- **Open** denotes public files or a listing. **Managed**, **Registration**, **Request** and **Check terms** describe other access routes. A verified right to conduct one analysis never automatically confers redistribution rights.
+- `priority` runs from 1 through 4. `Pilot`, `Queued` and `Hold` describe work status. `reuse_status` starts at `Review terms`. Every row has a `terms_url`, `terms_date`, `terms_level` (repository or specific deposit) and `terms_note`. The date identifies when the evidence was checked. A later `Verified` decision needs the precise permitted activity in `verified_use`. `Restricted` indicates constraints. The [collation plan](open-data-plan.md) describes the separate release requirements.
+
+## Review records
+
+| Files | Fields and interpretation |
+| --- | --- |
+| [Edition](../data/review/snapshot.json) and [search run](../data/review/run.json) | Release and protocol versions, review date, fixed upstream revisions, search times, endpoint, purpose, returned counts and SHA-256 hashes. The query digest covers the compact UTF-8 JSON array `[database,query]`. Identifier digests cover sorted arrays of exact strings. |
+| [Queries](../data/review/queries.csv) and [hits](../data/review/hits.csv) | One exact query per `query_id`. ClinicalTrials.gov queries are JSON parameter objects. One hit per `database,identifier` with all matching query IDs. `hits` on a query counts identifier matches for that query. |
+| [Additional routes](../data/review/additional.csv) and [queue](../catalog/screening.csv) | Additional public evidence records are joined to sources. The queue combines searches, bibliography, releases and additional routes. `route` preserves multiple paths. An empty `query_ids` means the identifier came only from supplementary routes. DOI records matching structured DataCite results use that namespace. Other supplementary DOIs use `DOI`. |
+| [Decisions](../data/review/decisions.csv) | One vote per database, identifier, stage and reviewer. `role` distinguishes reviewers from the adjudicator. `decision` and `reason` are controlled by the [protocol](protocol.md). Duplicate targets use two separate columns. `locator` records evidence location and rationale. `decided_on` uses YYYY-MM-DD. |
+| [Trials](../data/review/trials.csv) | `trial_id` is a ClinicalTrials.gov ID. Enrollment type distinguishes estimated and actual counts when available. `results_posted` is a registry flag. `decision` and `basis` are preliminary triage. |
+| [Repository screen](../data/review/repository_screen.csv) | One initial classification per structured archive hit. `Catalogued` and `Alias` point to a retained resource. `Screened out` and `Unresolved` retain explanations. |
+| [Citations](../data/review/bibliography.csv) and [related reports](../data/review/related_reports.csv) | Cited PMID, journal, publication date, DOI and PMCID where available. Display titles are shortened to at most 21 words. Use the original record for the full citation. The related-report table describes reuse or ancillary analyses. |
+| [DEE protocols](../data/review/dee_protocols.csv) and [pilot](../data/review/pilot.csv) | Published study labels, Duke protocol IDs, reported years and denominators, with aggregate GEO counts and time grids. The ID identifies a protocol, never a person. |
+| [GEO](../data/review/geo.csv) and [GEO field audit](../data/review/geo_fields.csv) | Full-series accession, platform, dates, related project, supplementary filenames and sample totals. Person/time labels and pairs are counts within recognized structured characteristics. `extra_pair_rows` counts records beyond one per distinct recognized pair. A blank field means the expected key was not detected. Other locations may carry relevant metadata. |
+| [Other HR-VILAGE groups](../data/review/hr_mixed.csv) | Mixed-exposure rows with influenza-related descriptions and preliminary reasons for keeping them separate. |
+
+## Generated products
+
+[Study CSV](../catalog/study-index.csv) flattens one-to-many relationships as lists. [Evidence by ID](../catalog/evidence.md) includes population definitions and source links. [JSON](../catalog/polis.json) contains editable table values, definitions, the search manifest, screening progress and metrics. The [offline explorer](../catalog/index.html) embeds the same JSON. Browser exports represent the current filter and protect text that could be interpreted as a spreadsheet formula. Use the source tables for exact comparisons.
+
+The [coverage graphic](../catalog/figure-1.svg) describes study and measurement combinations. Its symbols indicate access evidence, including reported or planned work. It omits records without a plotted modality and out-of-scope categories. A blank cell means no mapped evidence. The same accession can contribute to multiple rows. The terminal field `metrics.unique_people` remains null.

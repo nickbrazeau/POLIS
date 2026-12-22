@@ -1,0 +1,13 @@
+accession,samples,characteristic_names,person_field,person_labels,time_field,time_labels,distinct_pairs,missing_person,missing_time,missing_study_group,extra_pair_rows
+GSE73072,2886,subject|time point|tissue|virus,subject,148,time point,62,2886,0,0,,0
+GSE61754,88,seroconversion|symptom severity|timepoint|vaccination status|viral shedding,,,timepoint,4,,,0,,
+GSE90732,108,subject id|time point|tissue,subject id,21,time point,5,105,0,0,,3
+GSE17156,113,subject id|symptom group|timepoint,subject id,57,timepoint,2,113,0,0,,0
+GSE30550,268,class_blu|clinic_pheno|time_hpi|tissue,,,time_hpi,16,,,0,,
+GSE52428,649,challenge virus|clinical phenotype|subject id|time point|tissue|total symptom score,subject id,41,time point,18,649,0,0,,0
+GSE175551,135,age|cd type|infection status|patient|sex|time [days],patient,7,time [days],3,21,0,0,,114
+GSE118223,414,time p.i.|tissue|virus strain,,,time p.i.,5,,,0,,
+GSE253685,339,disease state|study date|study group|tissue,,,study date,5,,,0,4,
+GSE253686,297,study date|study group|tissue|treatment,,,study date,4,,,0,0,
+GSE299820,755,tissue|treatment,,,,,,,,,
+GSE306525,92,batch|tissue|treatment,,,,,,,,,

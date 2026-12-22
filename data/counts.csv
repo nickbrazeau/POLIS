@@ -1,0 +1,81 @@
+study_ids,population,people,definition,source_ids
+P001,Profiled,17,Subjects in the HR-VILAGE extract GSE73072_H3N2_DEE2.,HR
+P001,Profiled,17,GSE73072 subset in the GEO study design.,GEO-D
+P001,Challenged,17,Published H3N2 group. Verify participant overlap with the public expression subset.,PMID21901105|PMID23326326
+P001|P002|P006,Analyzed,41,"First Muller validation set, 17 H3N2 and 24 H1N1 participants previously reported by Woods.",PMID28595644|PMID23326326
+P002,Profiled,24,Subjects in the HR-VILAGE extract GSE73072_H1N1_DEE3.,HR
+P002,Profiled,24,GSE73072 subset in the GEO study design.,GEO-D
+P002,Challenged,24,Published H1N1 group. Provisional DEE3 assignment.,PMID23326326
+P003,Profiled,19,Subjects in the HR-VILAGE extract GSE73072_H1N1_DEE4.,HR
+P003,Profiled,19,GSE73072 subset in the GEO study design.,GEO-D
+P004,Profiled,21,Subjects in the HR-VILAGE extract GSE73072_H3N2_DEE5.,HR
+P004,Profiled,21,GSE73072 subset in the GEO study design.,GEO-D
+P004,Challenged,21,Published treatment study. The correspondence to DEE5 is provisional.,PMID26933666|DUKE
+P005,Profiled,22,HR-VILAGE subjects in the GSE61754 extract.,HR
+P005,Challenged,22,"Main trial comparison, 11 vaccinees and 11 controls. Distinguish earlier safety volunteers.",PMID22441650
+P006,Profiled,21,Subjects in the HR-VILAGE extract GSE90732.,HR
+P006,Challenged,29,Watson clinical trial. The array series represents a subset.,PMID25645025
+P007|P053,Analyzed,31,"Wearable influenza analysis, after exclusions. The exact programme crosswalk is provisional.",PMID34586364
+P008,Enrolled,20,Registry reports actual enrollment.,NCT04204993
+P008|P012,Analyzed,20,Rosenheim H3N2 analysis. Blood samples came from 19 people and nasal samples from 17. Check overlap with the later combined study.,PMID39616162
+P011,Enrolled,42,Influenza arm reported by Paterson. The umbrella registration covers other arms.,PMID34256007
+P011,Profiled,12,Paired CD8 analysis reported in the paper. Reconcile with seven distinct patient labels in the GEO metadata.,PMID34256007
+P012,Challenged,27,Combined H3N2 population from two registrations. Never add to the parent studies.,PMID42387215
+P012,Sent for sequencing,21,Nasal material sent for sequencing.,PMID42387215
+P012,Sent for sequencing,19,Blood material sent for sequencing.,PMID42387215|PMID39616162
+P012,Challenged,30,Broderick reports the broader two-study population for a separate ancillary analysis. Do not replace the 27 in Papargyris.,PMID42277039
+P013,Randomized,145,Evans trial population prior to follow-up losses.,PMID38729196|NCT03883113
+P013,Entered challenge,118,Volunteers who entered the challenge period.,PMID38729196
+P013,Profiled,114,GSE299820 design reports 45 placebo and 69 vaccinated participants.,GEO-B
+P014,Challenged,46,Participants in the initial H1N1 study.,PMID25416753|PMID30953061
+P014|P015,Profiled,83,Combined PBL transcriptomics analysis.,PMID31088926
+P014|P015,Repeated,7,Returning volunteers who contributed distinct episodes to both NIH protocols.,PMID30953061
+P015,Analyzed,65,FLU-PRO diary analysis.,PMID30055573
+P015,Challenged,65,Challenged participants in the primary antibody analysis. The registry lists 74 enrolled.,PMID27094330|NCT01971255
+P016,Challenged,74,Mucosal study population in the publications. Protocol-to-registry link under review.,PMID38193710|PMID40768601
+P017,Challenged,76,Multicenter total. Duke’s site-specific number remains unknown.,PMID36702771
+P018,Profiled,35,Study A in the derived analysis.,PMID33044226|PMID41939909
+P018,Challenged,35,"H1N1 clinical cohort, also used in the cytometry analysis.",PMID33044226
+P019,Randomized,179,Randomized population.,PMID31978354
+P019,Challenged,143,Challenge population across three groups.,PMID31978354
+P019,Analyzed,31,Study B in the derived cytometry analysis.,PMID41939909
+P020,Analyzed,33,"Second Muller validation set, qRT-PCR in the placebo subgroup.",PMID28595644
+P021,Challenged,52,Donors only. The registry includes contacts.,PMID32658939
+P022,Challenged,9,Pilot donors.,PMID22131338
+P023,Challenged,52,Excludes 35 controls. Potential overlap with EMIT.,PMID30445563
+P024,Challenged,8,Shetty report only. The full Emory registry includes additional participants.,PMID39589151
+P025,Profiled,9,Adult challenge validation set.,FLUPRINT
+P026,Challenged,28,15 vaccine and 13 placebo participants.,PMID25994549
+P027,Challenged,123,"Intent-to-treat efficacy group that received the challenge, from 153 randomized.",PMID32194999|NCT03180801
+P028,Challenged,37,Reported by Han and colleagues.,PMID30770534
+P029,Challenged,91,Randomized and challenged.,PMID33211860
+P030,Completed challenge,145,Combined challenge phase completion across two trials.,PMID28005959
+P032,Challenged,104,"Trevejo publication, crosswalk to the registry provisional.",PMID29244026
+P034,Challenged,100,"Deng pharmacokinetic report, compared with 101 enrolled in the trial.",PMID28639229|PMID28807912
+P037,Challenged,61,Published challenge part. The complete registration covers 152 participants.,PMID30053042|NCT02588521
+P038,Challenged,52,Influenza study only. Three of 55 enrolled in this part withdrew before challenge.,PMID29567461
+P039,Randomized,123,Participants randomized to three groups.,PMID39655168
+P039,Analyzed,119,"Intent-to-treat population of 40, 38 and 41.",PMID39655168
+P040,Per protocol,99,"Reported per-protocol population, compared with 104 enrolled.",PMID40593264|NCT05507567
+P041,Randomized,59,Randomized and treated population.,PMID41060047
+P041,Per protocol,58,Per-protocol analysis set.,PMID41060047
+P042,Challenged,161,"Two study parts, 20 and 141 participants.",PMID43010566
+P043,Randomized,108,Initial vaccine and control allocation.,PMID34323977
+P043,Challenged,99,Challenge cohort following randomization.,M2SR|PMID34323977|PMC6810285
+P044,Per protocol,155,"Sum of 55, 48 and 52 per-protocol participants across three groups.",PMID41259791
+P088,Enrolled,193,PMBC study across two respiratory exposures. Only the influenza subgroup is relevant.,CMU-PMBC|CCP-SCOPE|PMID17101814
+P088,Challenged,38,Influenza A subgroup. The other 155 volunteers had a rhinovirus exposure.,CMU-PMBC|CCP-SCOPE
+P088,Analyzed,189,Janicki-Deverts analysis across both pathogens. The retained influenza count needs confirmation.,PMID17055218
+P089,Enrolled,75,Adults enrolled in the earlier Pittsburgh stress and cytokine study.,COHEN-FULL
+P089,Analyzed,55,Participants with complete study variables in Cohen’s 1999 analysis.,PMID10204970|COHEN-FULL
+P090,Analyzed,25,IL-10 assessment with 11 allergic and 14 nonallergic participants. Confirm the overlap with other Pittsburgh reports.,PMID10359884
+P091,Challenged,63,McMichael clinical study with a T-cell immunity comparison.,PMID6602294
+P092,Challenged,31,Reichman challenge group only. The separate 22 vaccine participants are outside the working set.,PMID231094
+P093,Profiled,19,Hayden serial inflammatory-marker analysis.,PMID9449698
+P094,Profiled,15,Fritz nasal immune substudy.,PMID10438343
+P096,Analyzed,164,Published analysis subset from four earlier trials after exclusions. Do not add to the parent reports.,PMID34423369|GIURGEA
+P007,Genetic analysis,38,PROMETHEUS group reported by Schott. Establish which participants were also in the wearable analysis.,PMID36465279|SCHOTT
+P013,Methylation analysis,18,FLU010 placebo donors in Wang’s methylation analysis. The managed repository spans several exposures.,PMID41593234|ECHO-REPORT
+P013,Matched multi-omics,13,FLU010 participants with paired observations in the Schuetter analysis. Includes small RNA. The overlap with other assay subsets is unresolved.,PMID39225561|ECHO-13
+P013,Chromatin subset,5,Influenza subgroup in the GSE306525 design. Wang links the companion data to FLU010. Confirm the donor-level correspondence to PRJNA1276501.,ECHO-BP|ECHO-GEO|ECHO-REPORT|ECHO-REF
+P007,Recruited,39,Influenza group recruited in Grzesiak. The wearable analysis retained 31. Exclude the separate rhinovirus group.,PMID34586364

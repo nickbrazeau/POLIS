@@ -1,0 +1,77 @@
+# Rebuild, refresh and publish
+
+A frozen edition is reproducible offline. A live database query can return different records tomorrow. Keep both results, examine the changes and record a new edition only after review. All commands below run from the repository root. `.work/` is ignored by Git. No process schedules or publishes updates automatically.
+
+## 1. Verify an existing edition
+
+Use Python 3.10 or newer. The build and unit tests use only the standard library. To cite or rerun an older edition, first check out the corresponding Git commit in a clean clone and record its full hash.
+
+```sh
+git rev-parse HEAD
+python3 scripts/build.py --check
+python3 -m unittest discover -s tests
+```
+
+`make check` runs the last two commands. `--check` performs validation and byte-for-byte comparison without overwriting files. To rebuild after intentional changes use `python3 scripts/build.py`. The [manifest](../catalog/SHA256SUMS) covers the current source tables, run and edition metadata, templates, license files and generated products other than itself. Git tracks the scripts, documentation and historical evidence. On macOS use `shasum -a 256 -c catalog/SHA256SUMS` or on Linux `sha256sum -c catalog/SHA256SUMS`.
+
+The optional browser test requires Playwright for Python and a local Chrome installation. The initial edition used Playwright 1.61.0. The test opens the local file offline at five viewport sizes, exercises the controls, checks exports and opens every study. For a separate environment with bundled Chromium, use the following commands.
+
+```sh
+python3 -m venv .venv
+.venv/bin/python -m pip install playwright==1.61.0
+.venv/bin/python -m playwright install chromium
+.venv/bin/python tests/browser_check.py --channel chromium
+```
+
+## 2. Capture the next search
+
+The proposed schedule is quarterly and event-driven. Start from a passing checkout. Record the prior commit, reason for the run, protocol version, UTC date and responsible reviewer. Run all searches even when looking for changes since a given date. Indexes can add older papers or revise existing records.
+
+```sh
+mkdir -p .work
+run=".work/search-$(date -u +%Y%m%dT%H%M%SZ)"
+python3 scripts/refresh.py "$run"
+```
+
+Use a fresh destination each time. The command never edits the reviewed tables. For a planned amendment, copy the current query table to a working location, edit the copy and add `--queries .work/proposed-queries.csv` to the command. Keep stable IDs for revised queries and assign fresh IDs to new searches. Preserve retired queries in version history. Review changed purposes even when search results do not change.
+
+| Result | Meaning and action |
+| --- | --- |
+| Exit 0 | Complete capture. Identifier sets, memberships and checked search definitions match. Review other evidence updates as well. |
+| Exit 1 | Complete capture with differences. Inspect `changes.csv` and `strategy_changes.csv`. No file is promoted automatically. |
+| Exit 2 or an exception | Incomplete, invalid or interrupted run. Inspect `run.json` if present. Correct the cause and rerun into a new directory. Never accept a partial response or interpret it as zero hits. |
+
+The capture writes `queries.csv`, `hits.csv` and `run.json` after successful searches. The hit diff lists additions, removals and changes in query membership. The strategy diff checks new, edited or retired queries and changes in NCBI translations. Inspect the run for date, endpoint and syntax differences. Verify the `complete` flag and all expected files before review. A run can stop without a manifest if interrupted. The read-only command `python3 scripts/recheck_searches.py pm1 geo1` compares selected identifier sets without capture. Omit IDs for the full comparison.
+
+### Retrieval limits
+
+The [search code](../scripts/recheck_searches.py) uses public metadata interfaces. ESearch requests up to 5,000 IDs per query. An incomplete count, duplicate page, missing accession, unexpected NCBI warning or ambiguous full PRIDE page stops acceptance. For a larger future search, document and test nonoverlapping date or field partitions and reconcile their union before adoption. Inspect service and indexing changes, and respect request limits. A zero-hit query remains visible. A service error is never a valid zero.
+
+## 3. Check source metadata independently
+
+Search membership alone does not reveal updated enrollment, file coverage or publication details. Run these checks separately from the offline build. Preserve the audit date and output for review. Do not redirect a live result into a reviewed source file.
+
+```sh
+mkdir -p .work
+python3 scripts/audit_trials.py > .work/trial-changes.csv
+python3 scripts/audit_citations.py > .work/citation-changes.csv
+python3 scripts/audit_backbone.py
+python3 scripts/audit_geo.py > .work/geo-fields.csv && diff -u data/review/geo_fields.csv .work/geo-fields.csv
+python3 scripts/audit_pilot.py > .work/pilot.csv && diff -u data/review/pilot.csv .work/pilot.csv
+```
+
+- Trial and citation audits compare saved public fields and write differences. Exit 0 is agreement, 1 indicates changes and 2 indicates incomplete retrieval. Confirm each difference before editing.
+- The backbone audit compares selected HR-VILAGE rows, times and mixed-exposure exclusions against the pinned revision. Check for subsequent revisions separately and document any upgrade before changing the pin and source URLs.
+- The GEO audit streams public sample characteristics and saves aggregate field counts. To check one accession run `python3 scripts/audit_geo.py GSE90732`. The pilot checks the whole series denominator, four public study groups, source counts and distinct time grids. It allows up to 10⁻⁸ day of rounding in the published decimal grid. Treat a new label, unit or unmatched count as a review item.
+- Revisit repository landing pages, rights, file versions, corrections, withdrawn reports and controlled-access routes. These checks do not establish licensing, consent, study independence or eligibility. No raw assay files are retrieved by these commands.
+
+## 4. Review and promote
+
+1. Inspect changed searches and validate them against known records. Include newly indexed citations, repository versions and public registry links. Investigate vanished records, merges, changes of access and withdrawals. Keep the original IDs and their history. Do not silently discard a screened item because it has disappeared from an index.
+2. Establish an auditable path for withdrawn or renamed items. Preserve any previously screened key outside the latest hit set as a supplementary route in [additional.csv](../data/review/additional.csv) with a public source and explanation. Keep ClinicalTrials.gov decisions for current hits and any retained supplementary registrations under their original namespace. The archive triage table covers the latest structured archive hits. Preserve prior archive decisions in version history. If a key changes namespace, retain its relationship to the new key and review the duplicate decision.
+3. After review replace `data/review/queries.csv`, `hits.csv` and `run.json` together using the new run. Preserve the prior commit, query changes, hit changes and review notes. Keep search results distinct from hand-curated eligibility or access decisions.
+4. Update studies, source citations, preliminary triage, accessions, counts, overlap notes, visit audits and the priority worklist together. Prepare independent review sheets according to the [contributor guide](../CONTRIBUTING.md). Report all remaining work. A map may be released with pending decisions if clearly described.
+5. Advance the `YYYY-MM-DD.n` edition and UTC review date in [snapshot.json](../data/review/snapshot.json), align [CITATION.cff](../CITATION.cff) and update [CHANGELOG.md](../CHANGELOG.md). Record material protocol changes with rationale, affected decisions and re-review requirements. Check the public source links, review dates and version pins. Explain any change to numerical regression expectations. Never weaken an invariant to make a build pass.
+6. Run the offline build and tests, the browser check if the interface changed, and the relevant live audits. Inspect the staged list and diff for unapproved data or identifiers. A second maintainer should reproduce the outputs and review the scope of the release. Publish only reviewed public material and retain a commit-specific citation. Verify the published commit from a fresh clone.
+
+For a no-change run, record the check date, baseline, scope, outcome and next planned review. If publishing new search dates, promote the complete run and advance the edition even when the identifier sets match. Keep the last verified edition available during outages or unresolved updates.

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+type: dataset
+title: "POLIS influenza challenge catalog"
+message: "Cite the catalog version and commit used. Also cite the original investigators and data repositories."
+authors:
+  - name: "POLIS contributors"
+version: "2026-12-22.1"
+date-released: 2026-12-22
+url: "https://github.com/nickbrazeau/POLIS"
+repository-code: "https://github.com/nickbrazeau/POLIS"
+license: CC-BY-4.0
+abstract: "Versioned public evidence map of longitudinal human host-response studies of influenza. This citation refers to original review text and curated metadata. Software is MIT licensed. Third-party material retains its original terms."
+keywords:
+  - influenza
+  - human challenge
+  - longitudinal studies
+  - host response
+  - systematic review
+  - research metadata

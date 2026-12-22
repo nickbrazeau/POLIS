@@ -1,0 +1,47 @@
+# POLIS
+
+**Pooled Omics of Longitudinal Immune Studies**
+
+POLIS maps public evidence about human influenza challenge studies. It connects study reports, trial registrations and host-response datasets so a reader can check **which participants were measured, what was released and where two reports might describe the same people**.
+
+**Status**  ·  Public evidence map and protocol for a living systematic review. Independent screening is pending. This repository contains aggregate metadata and review tools. There is no pooled participant dataset.
+
+[Browse the catalog](catalog/README.md) · [See the collation plan](docs/open-data-plan.md) · [Check review progress](catalog/review-progress.md) · [Read the protocol](docs/protocol.md)
+
+## Start here
+
+| If you want to… | Open |
+| --- | --- |
+| Find a study and follow the evidence | [Study index](catalog/study-index.csv) or [evidence by study ID](catalog/evidence.md) |
+| See what is available and what still needs checking | [Release ledger](data/releases.csv), [priority worklist](catalog/collation.csv) and [coverage figure](catalog/figure-1.svg) |
+| Understand the public Woods pilot | [Collation plan](docs/open-data-plan.md), [published protocols](data/review/dee_protocols.csv) and [aggregate checks](data/review/pilot.csv) |
+| Audit the search and selection process | [Queries](data/review/queries.csv), [run log](data/review/run.json), [screening queue](catalog/screening.csv) and [decision ledger](data/review/decisions.csv) |
+| Use the catalog programmatically | [JSON](catalog/polis.json), [field definitions](docs/data-dictionary.md) and [checksums](catalog/SHA256SUMS) |
+| Review a record or contribute a correction | [Contributor guide](CONTRIBUTING.md) and [change log](CHANGELOG.md) |
+
+For interactive search, [download the project](https://github.com/nickbrazeau/POLIS/archive/refs/heads/main.zip), extract it and open [catalog/index.html](catalog/index.html) in a browser. It works offline, including filtering, study details and CSV export. Following a source link requires internet access.
+
+## What the numbers mean
+
+A catalog entry can represent a study family, a follow-up analysis or a lead that falls outside the first synthesis. **Documented** means public evidence supports the existence of a human influenza A study. It still needs an eligibility decision. The [current totals](catalog/README.md) count records, resources and search results separately.
+
+**Open** describes a public file or listing. Access conditions, permission to redistribute, participant linkage and eligibility are separate checks. The [public Woods pilot](data/review/pilot.csv) illustrates this distinction. The four influenza groups in [GSE73072](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE73072) agree in aggregate with the [HR-VILAGE study metadata](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/blob/c68349578b97af04d1102eac5ad9f30f85362c53/study_meta.csv). Other respiratory groups share that accession. Counts alone cannot establish individual identity.
+
+## Reproduce this checkout
+
+The offline build and unit tests use Python 3.10 or newer with the standard library. No service credentials, server or data downloads are needed.
+
+```sh
+git clone https://github.com/nickbrazeau/POLIS.git
+cd POLIS
+python3 scripts/build.py --check
+python3 -m unittest discover -s tests
+```
+
+Run `python3 scripts/build.py` after editing the source tables. The [update guide](docs/update.md) explains live search reruns, independent verification and publication of a new edition. Historical results stay available through version control. Each edition identifies the reviewed search and the work still outstanding.
+
+## Citation and reuse
+
+Cite **POLIS contributors, POLIS influenza challenge catalog**, with the [version](CITATION.cff), commit and date used. Cite the source publications and data repositories for their own work.
+
+[MIT](LICENSES/MIT.txt) covers original code. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) covers original review text and curated metadata. Source data retain their own terms. See the [license and attribution guidance](LICENSE.md).

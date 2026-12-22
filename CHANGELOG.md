@@ -1,0 +1,23 @@
+# Release history
+
+## 2026-12-22.1 · First public evidence map
+
+This edition establishes the public baseline for protocol 1.0. The study map was assembled before formal independent screening. The numbering of stable record IDs is intentionally nonconsecutive.
+
+- Curated 95 evidence records, including 46 documented study records. Nine of these have explicit wild-type wording, 36 need verification and one has a definition conflict. None of these labels is an independent inclusion decision.
+- Linked 50 resources, 80 population claims and 369 source records. The 19 primary dataset listings include 15 with public listings, two managed resources, one registration route and one with file terms unresolved.
+- Captured 42 queries across seven sources, with 3,988 query matches and 2,902 distinct database–identifier pairs. The queue adds 57 supplementary identifiers. All 2,959 records await independent screening.
+- Checked 109 ClinicalTrials.gov records, 230 cited PubMed entries, the 12 GEO series and the pinned HR-VILAGE study metadata. The four-group GSE73072 aggregate audit reconciles 1,700 influenza observations. No individual identifiers, assay matrices or source archives are distributed.
+- Added reproducible catalog outputs, independent reviewer worksheets and reconciliation, a priority worklist, public methods and manual update instructions.
+
+### Search refinement before baseline
+
+The first run returned 2,886 distinct pairs. PubMed flagged 12 phrases in four queries. Replacing those phrases with zero-distance proximity added 16 identifiers and changed query membership for 28 existing identifiers. No prior hits were lost. Two of the 16 new identifiers were already captured by supplementary routes.
+
+The [pilot snapshot](data/review/history/2026-12-22-pilot/run.json), [warnings](data/review/history/2026-12-22-pilot/phrase-warnings.json) and [identifier changes](data/review/history/2026-12-22-pilot/to-baseline.csv) preserve the audit trail. The final manifest also records NCBI’s translated queries. A second full run on 22 December reproduced all revised query memberships and translations. No earlier search is added to the final totals.
+
+### Open work
+
+Arrange independent search review, calibration and dual screening. Confirm cohort identity, eligibility, public reuse terms and visit maps before authorizing collation. See the [plan](docs/open-data-plan.md).
+
+For subsequent entries, give the version, dates, protocol amendments and rationale, old and new retrieval totals, record changes, status of screening and adjudication, source or rights changes, affected products, reviewers and unresolved issues.

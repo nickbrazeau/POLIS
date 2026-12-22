@@ -1,0 +1,477 @@
+database,identifier,decision,accession,note
+ArrayExpress,E-ERAD-234,Screened out,,No qualifying longitudinal human influenza cohort identified.
+ArrayExpress,E-GEOD-17156,Alias,GSE17156,GEO mirror. Count once.
+ArrayExpress,E-GEOD-21802,Screened out,,Critical clinical illness.
+ArrayExpress,E-GEOD-30550,Alias,GSE30550,GEO mirror. Count once.
+ArrayExpress,E-GEOD-38197,Screened out,,Non-human.
+ArrayExpress,E-GEOD-41080,Screened out,,Pre-vaccination blood expression.
+ArrayExpress,E-GEOD-47353,Screened out,,Vaccination response.
+ArrayExpress,E-GEOD-52428,Alias,GSE52428,GEO mirror. Count once.
+ArrayExpress,E-GEOD-58741,Screened out,,In vitro research.
+ArrayExpress,E-GEOD-60572,Screened out,,No qualifying human challenge cohort identified.
+ArrayExpress,E-GEOD-60573,Screened out,,No qualifying human challenge cohort identified.
+ArrayExpress,E-GEOD-61754,Alias,GSE61754,GEO mirror. Count once.
+ArrayExpress,E-GEOD-62765,Screened out,,Non-human.
+ArrayExpress,E-MEXP-3696,Screened out,,No qualifying longitudinal human influenza cohort identified.
+ArrayExpress,E-MTAB-10031,Screened out,,Cell line.
+ArrayExpress,E-MTAB-11116,Screened out,,Non-human.
+ArrayExpress,E-MTAB-13038,Catalogued,E-MTAB-13038,See the curated release and its role.
+ArrayExpress,E-MTAB-13041,Catalogued,E-MTAB-13041,See the curated release and its role.
+ArrayExpress,E-MTAB-15137,Catalogued,E-MTAB-15137,See the curated release and its role.
+BioProject,PRJEB62868,Alias,E-MTAB-13038,Associated study archive. Count once.
+BioProject,PRJNA1066768,Alias,GSE253685,Associated study archive. Count once.
+BioProject,PRJNA1066769,Alias,GSE253686,Associated study archive. Count once.
+BioProject,PRJNA1196946,Screened out,,No independent longitudinal human host-response release established.
+BioProject,PRJNA1273890,Catalogued,PRJNA1273890,See the curated release and its role.
+BioProject,PRJNA1276501,Catalogued,PRJNA1276501,See the curated release and its role.
+BioProject,PRJNA1276569,Alias,GSE299820,Associated study archive. Count once.
+BioProject,PRJNA1281646,Catalogued,PRJNA1281646,See the curated release and its role.
+BioProject,PRJNA1300956,Catalogued,PRJNA1300956,See the curated release and its role.
+BioProject,PRJNA1367170,Screened out,,No independent longitudinal human host-response release established.
+BioProject,PRJNA144467,Alias,GSE30550,Associated study archive. Count once.
+BioProject,PRJNA262041,Alias,GSE61754,Associated study archive. Count once.
+BioProject,PRJNA311676,Screened out,,No independent longitudinal human host-response release established.
+BioProject,PRJNA355641,Alias,GSE90732,Associated study archive. Count once.
+BioProject,PRJNA473457,Catalogued,PRJNA473457,See the curated release and its role.
+BioProject,PRJNA484974,Alias,GSE118223,Associated study archive. Count once.
+BioProject,PRJNA528931,Screened out,,No independent longitudinal human host-response release established.
+BioProject,PRJNA577644,Screened out,,No independent longitudinal human host-response release established.
+BioProject,PRJNA732702,Alias,GSE175551,Associated study archive. Count once.
+DataCite,10.13016/dbao-qi2i,Catalogued,10.13016/dbao-qi2i,See the curated release and its role.
+DataCite,10.15482/usda.adc/27325716,Screened out,,Nonhuman study or associated supplement.
+DataCite,10.15482/usda.adc/27325716.v1,Screened out,,Nonhuman study or associated supplement.
+DataCite,10.15482/usda.adc/32025618,Screened out,,Nonhuman study or associated supplement.
+DataCite,10.15482/usda.adc/32025618.v1,Screened out,,Nonhuman study or associated supplement.
+DataCite,10.17615/vt2s-g134,Screened out,,Nonhuman study or associated supplement.
+DataCite,10.17863/cam.126036,Screened out,,"Article copy of Paterson, PMID 34256007. See P011 for the host assay release."
+DataCite,10.17863/cam.81042,Screened out,,Live attenuated influenza vaccine study in children.
+DataCite,10.21430/m3a995a0t1,Screened out,,Nonhuman study or associated supplement.
+DataCite,10.21430/m3se0evy36,Screened out,,Nonhuman study or associated supplement.
+DataCite,10.22004/ag.econ.33350,Screened out,,Industry presentation. No human host cohort.
+DataCite,10.25345/c51z41x5x,Screened out,,Nonhuman study or associated supplement.
+DataCite,10.25345/c52v2cn9x,Screened out,,Nonhuman study or associated supplement.
+DataCite,10.25345/c55q4rq86,Screened out,,Nonhuman study or associated supplement.
+DataCite,10.25345/c5887d,Screened out,,Isolated human cell stimulation. See also GSE189120.
+DataCite,10.25345/c59g5gj2z,Screened out,,Nonhuman study or associated supplement.
+DataCite,10.25345/c5gb1xx5c,Screened out,,Interaction atlas. No qualifying human challenge cohort in the study metadata.
+DataCite,10.25405/ncl.34262550,Screened out,,Nonhuman study or associated supplement.
+DataCite,10.25405/ncl.34262550.v1,Screened out,,Nonhuman study or associated supplement.
+DataCite,10.25418/crick.27647358,Screened out,,Workshop report. No primary cohort release.
+DataCite,10.25418/crick.27647358.v1,Screened out,,Workshop report. No primary cohort release.
+DataCite,10.25934/00000864,Screened out,,Treatment study. No controlled human exposure established by this record.
+DataCite,10.25934/00001126,Screened out,,Treatment study. No controlled human exposure established by this record.
+DataCite,10.25934/00001946,Screened out,,Vaccine comparison. No subsequent eligible challenge identified.
+DataCite,10.25934/00001947,Screened out,,Vaccine comparison. No subsequent eligible challenge identified.
+DataCite,10.25934/00001955,Screened out,,Treatment study. No controlled human exposure established by this record.
+DataCite,10.25934/00001969,Catalogued,10.25934/00001969,See the curated release and its role.
+DataCite,10.25934/00001970,Catalogued,10.25934/00001970,See the curated release and its role.
+DataCite,10.25934/00001971,Catalogued,10.25934/00001971,See the curated release and its role.
+DataCite,10.25934/00001972,Catalogued,10.25934/00001972,See the curated release and its role.
+DataCite,10.25934/00001973,Catalogued,10.25934/00001973,See the curated release and its role.
+DataCite,10.25934/00001975,Screened out,,Treatment study. No controlled human exposure established by this record.
+DataCite,10.25934/00003310,Screened out,,Clinical prophylaxis study. No controlled human exposure established by this record.
+DataCite,10.25934/00003311,Screened out,,Clinical prophylaxis study. No controlled human exposure established by this record.
+DataCite,10.25934/00005591,Screened out,,Treatment study. No controlled human exposure established by this record.
+DataCite,10.25934/00005606,Screened out,,Treatment study. No controlled human exposure established by this record.
+DataCite,10.25934/00005607,Screened out,,Treatment study. No controlled human exposure established by this record.
+DataCite,10.25934/00005608,Screened out,,Treatment study. No controlled human exposure established by this record.
+DataCite,10.25934/00005609,Screened out,,Treatment study. No controlled human exposure established by this record.
+DataCite,10.25934/00005610,Screened out,,Treatment study. No controlled human exposure established by this record.
+DataCite,10.25934/00005613,Screened out,,Treatment study. No controlled human exposure established by this record.
+DataCite,10.25934/00005614,Screened out,,Treatment study. No controlled human exposure established by this record.
+DataCite,10.25934/00005615,Screened out,,Treatment study. No controlled human exposure established by this record.
+DataCite,10.25934/00005616,Screened out,,Treatment study. No controlled human exposure established by this record.
+DataCite,10.25934/00005633,Catalogued,10.25934/00005633,See the curated release and its role.
+DataCite,10.25934/00005634,Catalogued,10.25934/00005634,See the curated release and its role.
+DataCite,10.25934/pr00005591.0,Screened out,,Treatment study. No controlled human exposure established by this record.
+DataCite,10.3886/e242791,Screened out,,Nonhuman study or associated supplement.
+DataCite,10.3886/e242791v1,Screened out,,Nonhuman study or associated supplement.
+DataCite,10.48350/168405,Screened out,,Nonhuman study or associated supplement.
+DataCite,10.5061/dryad.786b9q0,Screened out,,Patient and experimental cell studies. No qualifying human challenge identified.
+DataCite,10.5061/dryad.rr4xgxdgt,Catalogued,10.5061/dryad.rr4xgxdgt,See the curated release and its role.
+DataCite,10.5281/zenodo.17654450,Alias,10.5281/zenodo.17654451,Zenodo parent DOI. Count the specific release once.
+DataCite,10.5281/zenodo.17654451,Catalogued,10.5281/zenodo.17654451,See the curated release and its role.
+DataCite,10.5281/zenodo.19682964,Alias,10.5281/zenodo.19682965,Zenodo parent DOI. Count the specific release once.
+DataCite,10.5281/zenodo.19682965,Catalogued,10.5281/zenodo.19682965,See the curated release and its role.
+DataCite,10.5281/zenodo.19698805,Alias,10.5281/zenodo.19698806,Zenodo parent DOI. Count the specific release once.
+DataCite,10.5281/zenodo.19698806,Catalogued,10.5281/zenodo.19698806,See the curated release and its role.
+DataCite,10.57760/sciencedb.01ezu,Screened out,,No longitudinal human host measurements established for this release.
+DataCite,10.6082/2s5jy-7hh78,Screened out,,Dissertation on vaccine response. Compare GSE116500. No eligible exposure established.
+DataCite,10.6082/uchicago.1563,Screened out,,Dissertation on vaccine response. Compare GSE116500. No eligible exposure established.
+DataCite,10.6084/m9.figshare.14121714,Screened out,,"Diagnostic assay comparison supplements, PMID 33632249. See P019. No distinct host series established."
+DataCite,10.6084/m9.figshare.14121714.v1,Screened out,,"Diagnostic assay comparison supplements, PMID 33632249. See P019. No distinct host series established."
+DataCite,10.6084/m9.figshare.14121717,Screened out,,"Diagnostic assay comparison supplements, PMID 33632249. See P019. No distinct host series established."
+DataCite,10.6084/m9.figshare.14121717.v1,Screened out,,"Diagnostic assay comparison supplements, PMID 33632249. See P019. No distinct host series established."
+DataCite,10.6084/m9.figshare.24804227,Screened out,,Nonhuman study or associated supplement.
+DataCite,10.6084/m9.figshare.24804227.v1,Screened out,,Nonhuman study or associated supplement.
+DataCite,10.6084/m9.figshare.24804784,Screened out,,Nonhuman study or associated supplement.
+DataCite,10.6084/m9.figshare.24804784.v1,Screened out,,Nonhuman study or associated supplement.
+DataCite,10.6084/m9.figshare.25954900,Catalogued,10.6084/m9.figshare.25954900,See the curated release and its role.
+DataCite,10.6084/m9.figshare.25954900.v3,Alias,10.6084/m9.figshare.25954900,Figshare version of the listed deposit. Count once.
+DataCite,10.6084/m9.figshare.26586309,Screened out,,Nonhuman study or associated supplement.
+DataCite,10.6084/m9.figshare.26586309.v1,Screened out,,Nonhuman study or associated supplement.
+DataCite,10.6084/m9.figshare.26586315,Screened out,,Nonhuman study or associated supplement.
+DataCite,10.6084/m9.figshare.26586315.v1,Screened out,,Nonhuman study or associated supplement.
+DataCite,10.6084/m9.figshare.26653287,Screened out,,Nonhuman study or associated supplement.
+DataCite,10.6084/m9.figshare.26653287.v1,Screened out,,Nonhuman study or associated supplement.
+DataCite,10.6084/m9.figshare.26653290,Screened out,,Nonhuman study or associated supplement.
+DataCite,10.6084/m9.figshare.26653290.v1,Screened out,,Nonhuman study or associated supplement.
+DataCite,10.6084/m9.figshare.26653293,Screened out,,Nonhuman study or associated supplement.
+DataCite,10.6084/m9.figshare.26653293.v1,Screened out,,Nonhuman study or associated supplement.
+DataCite,10.6084/m9.figshare.26653296,Screened out,,Nonhuman study or associated supplement.
+DataCite,10.6084/m9.figshare.26653296.v1,Screened out,,Nonhuman study or associated supplement.
+DataCite,10.6084/m9.figshare.26653299,Screened out,,Nonhuman study or associated supplement.
+DataCite,10.6084/m9.figshare.26653299.v1,Screened out,,Nonhuman study or associated supplement.
+DataCite,10.6084/m9.figshare.26653302,Screened out,,Nonhuman study or associated supplement.
+DataCite,10.6084/m9.figshare.26653302.v1,Screened out,,Nonhuman study or associated supplement.
+DataCite,10.6084/m9.figshare.28204976,Catalogued,10.6084/m9.figshare.28204976,See the curated release and its role.
+DataCite,10.6084/m9.figshare.28204976.v1,Alias,10.6084/m9.figshare.28204976,Figshare version of the listed deposit. Count once.
+DataCite,10.6084/m9.figshare.29066585,Screened out,,Nonhuman study or associated supplement.
+DataCite,10.6084/m9.figshare.29066585.v1,Screened out,,Nonhuman study or associated supplement.
+DataCite,10.6084/m9.figshare.29527262,Catalogued,10.6084/m9.figshare.29527262,See the curated release and its role.
+DataCite,10.6084/m9.figshare.29527262.v2,Alias,10.6084/m9.figshare.29527262,Figshare version of the listed deposit. Count once.
+DataCite,10.6084/m9.figshare.30801677,Screened out,,No longitudinal human host measurements established for this release.
+DataCite,10.6084/m9.figshare.30801677.v1,Screened out,,No longitudinal human host measurements established for this release.
+DataCite,10.6084/m9.figshare.4397888,Screened out,,Epidemic prediction competition. Challenge refers to forecasting.
+DataCite,10.6084/m9.figshare.4397888.v1,Screened out,,Epidemic prediction competition. Challenge refers to forecasting.
+DataCite,10.6084/m9.figshare.5096545,Alias,10.6084/m9.figshare.c.3799267,Muller collection version or constituent supplement. No separate cohort.
+DataCite,10.6084/m9.figshare.5096545.v1,Alias,10.6084/m9.figshare.c.3799267,Muller collection version or constituent supplement. No separate cohort.
+DataCite,10.6084/m9.figshare.7772921,Screened out,,Nonhuman study or associated supplement.
+DataCite,10.6084/m9.figshare.7772921.v1,Screened out,,Nonhuman study or associated supplement.
+DataCite,10.6084/m9.figshare.9884675,Screened out,,Nonhuman study or associated supplement.
+DataCite,10.6084/m9.figshare.9884675.v1,Screened out,,Nonhuman study or associated supplement.
+DataCite,10.6084/m9.figshare.c.3622391,Screened out,,Epidemic prediction competition. Challenge refers to forecasting.
+DataCite,10.6084/m9.figshare.c.3622391.v1,Screened out,,Epidemic prediction competition. Challenge refers to forecasting.
+DataCite,10.6084/m9.figshare.c.3622391_d1,Screened out,,Epidemic prediction competition. Challenge refers to forecasting.
+DataCite,10.6084/m9.figshare.c.3622391_d1.v1,Screened out,,Epidemic prediction competition. Challenge refers to forecasting.
+DataCite,10.6084/m9.figshare.c.3799267,Catalogued,10.6084/m9.figshare.c.3799267,See the curated release and its role.
+DataCite,10.6084/m9.figshare.c.3799267.v1,Alias,10.6084/m9.figshare.c.3799267,Muller collection version or constituent supplement. No separate cohort.
+DataCite,10.6084/m9.figshare.c.3799267_d1,Alias,10.6084/m9.figshare.c.3799267,Muller collection version or constituent supplement. No separate cohort.
+DataCite,10.6084/m9.figshare.c.3799267_d1.v1,Alias,10.6084/m9.figshare.c.3799267,Muller collection version or constituent supplement. No separate cohort.
+DataCite,10.6084/m9.figshare.c.3799267_d10,Alias,10.6084/m9.figshare.c.3799267,Muller collection version or constituent supplement. No separate cohort.
+DataCite,10.6084/m9.figshare.c.3799267_d10.v1,Alias,10.6084/m9.figshare.c.3799267,Muller collection version or constituent supplement. No separate cohort.
+DataCite,10.6084/m9.figshare.c.3799267_d11,Alias,10.6084/m9.figshare.c.3799267,Muller collection version or constituent supplement. No separate cohort.
+DataCite,10.6084/m9.figshare.c.3799267_d11.v1,Alias,10.6084/m9.figshare.c.3799267,Muller collection version or constituent supplement. No separate cohort.
+DataCite,10.6084/m9.figshare.c.3799267_d2,Alias,10.6084/m9.figshare.c.3799267,Muller collection version or constituent supplement. No separate cohort.
+DataCite,10.6084/m9.figshare.c.3799267_d2.v1,Alias,10.6084/m9.figshare.c.3799267,Muller collection version or constituent supplement. No separate cohort.
+DataCite,10.6084/m9.figshare.c.3799267_d3,Alias,10.6084/m9.figshare.c.3799267,Muller collection version or constituent supplement. No separate cohort.
+DataCite,10.6084/m9.figshare.c.3799267_d3.v1,Alias,10.6084/m9.figshare.c.3799267,Muller collection version or constituent supplement. No separate cohort.
+DataCite,10.6084/m9.figshare.c.3799267_d4,Alias,10.6084/m9.figshare.c.3799267,Muller collection version or constituent supplement. No separate cohort.
+DataCite,10.6084/m9.figshare.c.3799267_d4.v1,Alias,10.6084/m9.figshare.c.3799267,Muller collection version or constituent supplement. No separate cohort.
+DataCite,10.6084/m9.figshare.c.3799267_d5,Alias,10.6084/m9.figshare.c.3799267,Muller collection version or constituent supplement. No separate cohort.
+DataCite,10.6084/m9.figshare.c.3799267_d5.v1,Alias,10.6084/m9.figshare.c.3799267,Muller collection version or constituent supplement. No separate cohort.
+DataCite,10.6084/m9.figshare.c.3799267_d6,Alias,10.6084/m9.figshare.c.3799267,Muller collection version or constituent supplement. No separate cohort.
+DataCite,10.6084/m9.figshare.c.3799267_d6.v1,Alias,10.6084/m9.figshare.c.3799267,Muller collection version or constituent supplement. No separate cohort.
+DataCite,10.6084/m9.figshare.c.3799267_d7,Alias,10.6084/m9.figshare.c.3799267,Muller collection version or constituent supplement. No separate cohort.
+DataCite,10.6084/m9.figshare.c.3799267_d7.v1,Alias,10.6084/m9.figshare.c.3799267,Muller collection version or constituent supplement. No separate cohort.
+DataCite,10.6084/m9.figshare.c.3799267_d8,Alias,10.6084/m9.figshare.c.3799267,Muller collection version or constituent supplement. No separate cohort.
+DataCite,10.6084/m9.figshare.c.3799267_d8.v1,Alias,10.6084/m9.figshare.c.3799267,Muller collection version or constituent supplement. No separate cohort.
+DataCite,10.6084/m9.figshare.c.3799267_d9,Alias,10.6084/m9.figshare.c.3799267,Muller collection version or constituent supplement. No separate cohort.
+DataCite,10.6084/m9.figshare.c.3799267_d9.v1,Alias,10.6084/m9.figshare.c.3799267,Muller collection version or constituent supplement. No separate cohort.
+DataCite,10.6084/m9.figshare.c.6979910,Screened out,,Nonhuman study or associated supplement.
+DataCite,10.6084/m9.figshare.c.6979910.v1,Screened out,,Nonhuman study or associated supplement.
+DataCite,10.7916/d8-ff60-9c21,Screened out,,Nonhuman study or associated supplement.
+DataCite,10.7924/r4g163n0s,Screened out,,Summary statistics from a separate cell-line analysis. Schott reports a PROMETHEUS validation group in the same article. See P007 and GSE205796.
+GEO DataSets,GSE100865,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE101589,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
+GEO DataSets,GSE101709,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE101710,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE102012,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE107990,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE109837,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
+GEO DataSets,GSE112293,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE112958,Screened out,,Human typhoid challenge.
+GEO DataSets,GSE114033,Screened out,,Non-influenza challenge.
+GEO DataSets,GSE116500,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE117580,Screened out,,Pneumococcal study with influenza vaccination.
+GEO DataSets,GSE117827,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
+GEO DataSets,GSE118223,Catalogued,GSE118223,See the curated release and its role.
+GEO DataSets,GSE118773,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE11907,Screened out,,Clinical or observational series. No experimental human influenza group established.
+GEO DataSets,GSE11908,Screened out,,Clinical or observational series. No experimental human influenza group established.
+GEO DataSets,GSE119767,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE120717,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE120718,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE124533,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE124689,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE124719,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE127792,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE128224,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE132923,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE133478,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE134227,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE134416,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE138167,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE142499,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE142708,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE142709,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE144540,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE147832,Screened out,,Animal model. Human material or terminology may also occur.
+GEO DataSets,GSE148633,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE151558,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE152563,Screened out,,Animal model. Human material or terminology may also occur.
+GEO DataSets,GSE153559,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
+GEO DataSets,GSE154386,Screened out,,Non-influenza challenge.
+GEO DataSets,GSE155237,Screened out,,RSV study.
+GEO DataSets,GSE155730,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE156727,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE157609,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE158123,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE159884,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE161731,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
+GEO DataSets,GSE162632,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE163959,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
+GEO DataSets,GSE163989,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE164649,Screened out,,Pneumococcal study with influenza vaccination.
+GEO DataSets,GSE165903,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE165904,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE165905,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE165906,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE165907,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE166063,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE166161,Screened out,,RSV study.
+GEO DataSets,GSE166180,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE166545,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE167309,Screened out,,Immune profiling. No human influenza challenge subgroup established.
+GEO DataSets,GSE167823,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE167893,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE17156,Catalogued,GSE17156,See the curated release and its role.
+GEO DataSets,GSE175522,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE175523,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE175524,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE175551,Catalogued,GSE175551,See the curated release and its role.
+GEO DataSets,GSE176447,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE177862,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE178158,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE178670,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE179487,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE183721,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
+GEO DataSets,GSE183744,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
+GEO DataSets,GSE186006,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE186888,Screened out,,Immune profiling. No human influenza challenge subgroup established.
+GEO DataSets,GSE189120,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE189610,Screened out,,Clinical or observational series. No experimental human influenza group established.
+GEO DataSets,GSE190074,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE190412,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE190413,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE191238,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE193164,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE19392,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE194378,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE195793,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE196122,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE196192,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
+GEO DataSets,GSE196793,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE196923,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE197125,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE197949,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE199668,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
+GEO DataSets,GSE202262,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
+GEO DataSets,GSE202380,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE202382,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE202383,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE202385,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE202387,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE202388,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE202389,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE202390,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE202392,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE203112,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE20346,Screened out,,Clinical or observational series. No experimental human influenza group established.
+GEO DataSets,GSE205796,Screened out,,Cell lines. The paper also reports a separate PROMETHEUS analysis. See P007 and PMID 36465279.
+GEO DataSets,GSE205964,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE206265,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE207750,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE208612,Screened out,,Clinical or observational series. No experimental human influenza group established.
+GEO DataSets,GSE211368,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE211560,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE211865,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE211869,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE214586,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
+GEO DataSets,GSE215087,Screened out,,Human rhinovirus challenge.
+GEO DataSets,GSE215157,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE217667,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
+GEO DataSets,GSE217770,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE217918,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE21802,Screened out,,Clinical or observational series. No experimental human influenza group established.
+GEO DataSets,GSE222128,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE222474,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE222476,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE222888,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE223316,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE224094,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE226633,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE230494,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE230785,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
+GEO DataSets,GSE233315,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
+GEO DataSets,GSE235604,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
+GEO DataSets,GSE236877,Screened out,,Clinical or observational series. No experimental human influenza group established.
+GEO DataSets,GSE238140,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
+GEO DataSets,GSE250377,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
+GEO DataSets,GSE252979,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE253685,Catalogued,GSE253685,See the curated release and its role.
+GEO DataSets,GSE253686,Catalogued,GSE253686,See the curated release and its role.
+GEO DataSets,GSE260836,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE260941,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE261277,Screened out,,Pneumococcal challenge.
+GEO DataSets,GSE261278,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
+GEO DataSets,GSE263298,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
+GEO DataSets,GSE263782,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE266907,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE269194,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE270312,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
+GEO DataSets,GSE27131,Screened out,,Clinical or observational series. No experimental human influenza group established.
+GEO DataSets,GSE271520,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE271896,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE274606,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE275240,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
+GEO DataSets,GSE275288,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE278045,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
+GEO DataSets,GSE279062,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
+GEO DataSets,GSE28166,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE282132,Screened out,,Non-influenza challenge.
+GEO DataSets,GSE282172,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
+GEO DataSets,GSE283403,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE285641,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
+GEO DataSets,GSE285642,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
+GEO DataSets,GSE285646,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
+GEO DataSets,GSE285647,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
+GEO DataSets,GSE286042,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE286979,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE287808,Screened out,,SARS-CoV-2 study. See PMID 39890933.
+GEO DataSets,GSE293078,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
+GEO DataSets,GSE294364,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
+GEO DataSets,GSE29614,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE29615,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE29617,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE29618,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE29619,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE299820,Catalogued,GSE299820,See the curated release and its role.
+GEO DataSets,GSE30059,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE30101,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE301133,Screened out,,Non-influenza challenge.
+GEO DataSets,GSE301348,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE303324,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
+GEO DataSets,GSE305372,Screened out,,Immune profiling. No human influenza challenge subgroup established.
+GEO DataSets,GSE30550,Catalogued,GSE30550,See the curated release and its role.
+GEO DataSets,GSE306043,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE306406,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE306525,Catalogued,GSE306525,Mixed release with an influenza subset. Compare access and overlap with the other P013 chromatin project.
+GEO DataSets,GSE307315,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE307746,Screened out,,Natural influenza B in symptomatic participants.
+GEO DataSets,GSE309140,Screened out,,Vaccination comparison with hospital patients. No eligible challenge established.
+GEO DataSets,GSE309593,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
+GEO DataSets,GSE309595,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
+GEO DataSets,GSE310641,Screened out,,FluPRINT pediatric LAIV response. Keep distinct from the adult challenge subset in P025.
+GEO DataSets,GSE310898,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE313156,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
+GEO DataSets,GSE314199,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE319406,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE319534,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE319537,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE32138,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE32139,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE32140,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE325835,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE325987,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
+GEO DataSets,GSE327614,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE328165,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE329962,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE33142,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE333412,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
+GEO DataSets,GSE336590,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE33687,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
+GEO DataSets,GSE338106,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE342810,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE351664,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
+GEO DataSets,GSE353571,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
+GEO DataSets,GSE356273,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE35713,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
+GEO DataSets,GSE37571,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE40844,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE41080,Screened out,,Pre-vaccination expression.
+GEO DataSets,GSE43203,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE43446,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE44452,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE44453,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE44455,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE44719,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE44720,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE44721,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE44722,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE45734,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE45735,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE45764,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE46567,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE47353,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE47960,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
+GEO DataSets,GSE47961,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
+GEO DataSets,GSE47962,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
+GEO DataSets,GSE47963,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
+GEO DataSets,GSE48018,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE48023,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE48024,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE48466,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE48575,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE48762,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE49840,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE52005,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE52428,Catalogued,GSE52428,See the curated release and its role.
+GEO DataSets,GSE56744,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE58741,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE58898,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE58943,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE58970,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE59226,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE59635,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE59654,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE59743,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE60009,Screened out,,Animal model. Human material or terminology may also occur.
+GEO DataSets,GSE60572,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE60573,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE61754,Catalogued,GSE61754,See the curated release and its role.
+GEO DataSets,GSE62110,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE63990,Screened out,,Clinical comparison in Poore. The separate challenge expression series is GSE73072.
+GEO DataSets,GSE64343,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE64346,Unresolved,,The title and summary match Stanford SLVP022 outpatient research (ImmPort SDY395 and SDY406). No explicit protocol link in the GEO series. Do not include without confirmation.
+GEO DataSets,GSE64361,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE64514,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE64655,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE65440,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE65442,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE65575,Screened out,,The five listed subseries describe cell and animal studies of other exposures.
+GEO DataSets,GSE66486,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE66597,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE68245,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE68310,Screened out,,Clinical or observational series. No experimental human influenza group established.
+GEO DataSets,GSE69026,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE69027,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE71766,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE73072,Catalogued,GSE73072,See the curated release and its role.
+GEO DataSets,GSE73942,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE74811,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE74813,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE74815,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE74816,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE74817,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE74975,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE76599,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE76600,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE80697,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE80698,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE81690,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE81691,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE81692,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE82050,Screened out,,Clinical or observational series. No experimental human influenza group established.
+GEO DataSets,GSE83331,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
+GEO DataSets,GSE89514,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE89880,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE90732,Catalogued,GSE90732,See the curated release and its role.
+GEO DataSets,GSE92904,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE95584,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE97668,Screened out,,Human rhinovirus challenge.
+GEO DataSets,GSE9834,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE9835,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE99006,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
+PRIDE,PXD016122,Screened out,,Bacterial proteome. No human challenge host assay.
+PRIDE,PXD016214,Screened out,,Bacterial proteome. No human challenge host assay.

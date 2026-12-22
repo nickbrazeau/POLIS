@@ -1,0 +1,25 @@
+# Local analysis, prospective review, caches and credentials
+.work/
+local-data/
+downloads/
+scratch/
+.env
+.env.*
+.venv/
+*.log
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+*.pem
+*.key
+*.sqlite*
+*.xlsx
+*.parquet
+*.tar
+*.gz
+*.zip
+*.h5*
+*.rds
+*.RData

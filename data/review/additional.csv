@@ -1,0 +1,21 @@
+database,identifier,source_id,route
+PubMed Central,PMC6810285,PMC6810285,Historical bibliography
+arXiv,2505.14725,HRPAPER,Backbone paper
+ISRCTN,ISRCTN13284643,ISRCTN13284643,Registry follow-up
+ISRCTN,ISRCTN13559330,ISRCTN13559330,Registry follow-up
+ISRCTN,ISRCTN13789612,ISRCTN13789612,Registry follow-up
+ISRCTN,ISRCTN14841526,ISRCTN14841526,Registry follow-up
+ISRCTN,ISRCTN52435761,ISRCTN52435761,Registry follow-up
+ISRCTN,ISRCTN85449588,ISRCTN85449588,Registry follow-up
+EudraCT,2017-004971-30,M2SR,Registry follow-up
+UK HRA,HRA-CC,HRA-CC,Ethics summary
+UK HRA,HRA-CD,HRA-CD,Ethics summary
+UK HRA,HRA-CR,HRA-CR,Ethics summary
+UK HRA,HRA-CT,HRA-CT,Ethics summary
+UK HRA,HRA-P,HRA-P,Ethics summary
+UK HRA,HRA-PUR,HRA-PUR,Ethics summary
+Sponsor,CC-R,CC-R,Sponsor report
+Institution,DUKE,DUKE,Study directory
+Institution,CMU-PMBC,CMU-PMBC,Study directory
+Institution,CCP-SCOPE,CCP-SCOPE,Study directory
+Institution,TOMIC,TOMIC,Study directory
