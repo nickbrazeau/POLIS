@@ -101,7 +101,7 @@ def keys(row, accession):
         v = row.get('time point', '')
         hours = 0 if v.lower() == 'baseline' else number(r'(\d+) hrs', v)
         return row.get('subject id'), hours, False
-    require(accession == 'GSE61754', 'Unknown backbone series')
+    require(accession == 'GSE61754', 'Unknown HR-VILAGE series')
     m = re.fullmatch(r'RNA_(-?\d+)hours_(subject\w+)', row.get('title', ''))
     v = row.get('timepoint', '')
     hours = 0 if v.lower() == 'pre-challenge' else number(r'(\d+) hours post-challenge', v)
@@ -140,13 +140,13 @@ def compare(geo, hr, entry):
     return dict(
         expected=entry['observations'],
         geo=len(geo),
-        backbone=len(hr),
+        hr_vilage=len(hr),
         one_to_one=len(shared),
         geo_only=len(left.keys() - right.keys() - ambiguous),
-        backbone_only=len(right.keys() - left.keys() - ambiguous),
+        hr_vilage_only=len(right.keys() - left.keys() - ambiguous),
         ambiguous_keys=len(ambiguous),
         ambiguous_geo_rows=sum(r['key'] in ambiguous for r in geo),
-        ambiguous_backbone_rows=sum(r['geo_accession'] in ambiguous for r in hr),
+        ambiguous_hr_vilage_rows=sum(r['geo_accession'] in ambiguous for r in hr),
         labels=len({label for label, _ in pairs}),
         distinct_pairs=len(pairs),
         repeated_pairs=sum(n > 1 for n in pairs.values()),
@@ -330,9 +330,9 @@ def live():
         require(len(rows) == r['geo_samples'], f'{key} series total changed. Inspect the update.')
         geo[key] = rows
         print(f'{key} · {len(rows)} records', file=sys.stderr, flush=True)
-    pin = json.loads((DATA / 'review' / 'snapshot.json').read_text())['backbone_revision']
+    pin = json.loads((DATA / 'review' / 'snapshot.json').read_text())['hr_vilage_revision']
     reports = {}
-    for entry in read_table(DATA / 'hr_vilage.csv'):
+    for entry in read_table(DATA / 'review/hr_vilage.csv'):
         key, series = entry['hr_id'], entry['accession']
         url = (
             f'https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/resolve/{pin}/meta/{key}_meta.csv'
@@ -342,7 +342,7 @@ def live():
         reports[key] = compare(selected, rows, entry)
         print(f'{key} · aggregate comparison complete', file=sys.stderr, flush=True)
     return dict(
-        backbone_revision=pin,
+        hr_vilage_revision=pin,
         concordance=reports,
         file_labels={s: overlap(geo[s], geo[MIXED]) for s in EARLIER},
         candidates={s: external(s, geo[s]) for s in EXTERNAL},
@@ -353,8 +353,8 @@ def live():
 def validate_snapshot(d):
     audit = d['metadata_audit']
     require(
-        set(audit) == {'backbone_revision', 'concordance', 'candidates', 'file_labels', 'nova_groups'}
-        and audit['backbone_revision'] == d['snapshot']['backbone_revision'],
+        set(audit) == {'hr_vilage_revision', 'concordance', 'candidates', 'file_labels', 'nova_groups'}
+        and audit['hr_vilage_revision'] == d['snapshot']['hr_vilage_revision'],
         'Metadata revision changed',
     )
     items = {item['hr_id']: item for item in d['hr_vilage']}
@@ -374,9 +374,9 @@ def validate_snapshot(d):
         )
         require(
             values['geo'] == values['one_to_one'] + values['geo_only'] + values['ambiguous_geo_rows']
-            and values['backbone']
-            == values['one_to_one'] + values['backbone_only'] + values['ambiguous_backbone_rows']
-            and values['backbone'] == values['expected'] == item['observations']
+            and values['hr_vilage']
+            == values['one_to_one'] + values['hr_vilage_only'] + values['ambiguous_hr_vilage_rows']
+            and values['hr_vilage'] == values['expected'] == item['observations']
             and values['labels'] == item['subjects']
             and values['geo']
             == values['distinct_pairs'] + values['extra_rows'] + values['incomplete_rows']
@@ -384,7 +384,7 @@ def validate_snapshot(d):
             f'{subset} aggregate count mismatch',
         )
         require(
-            values['one_to_one'] == values['geo'] == values['backbone']
+            values['one_to_one'] == values['geo'] == values['hr_vilage']
             and not any(
                 v for k, v in values.items() if k.endswith('_disagreements') or k == 'ambiguous_keys'
             ),

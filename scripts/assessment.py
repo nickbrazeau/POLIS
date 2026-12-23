@@ -29,6 +29,16 @@ FIELDS = (
     'available_data_and_terms',
     'overlap',
 )
+INSTRUCTIONS = {
+    'arm_and_scope': (
+        'Identify the intervention and assignment evidence per arm. Separate controlled infection, '
+        'trial-assigned vaccination, both in sequence, and natural or observational exposure.'
+    ),
+    'repeated_host_measures': (
+        'Locate observed host measurements in the same people across distinct visits. '
+        'For a vaccination response, verify an observation after assignment and receipt of vaccine.'
+    ),
+}
 PROMPT = ('edition', 'kind', 'record_ids', 'entity', 'field', 'question_context', 'source_hint')
 ANSWER = (
     'reviewer',
@@ -71,7 +81,8 @@ def prompts(d):
     for r in d['studies']:
         for field in FIELDS:
             yield task(
-                'record', [r['polis_id']], r['polis_id'], field, sources[r['source_ids'][0]]['url']
+                'record', [r['polis_id']], r['polis_id'], field, sources[r['source_ids'][0]]['url'],
+                INSTRUCTIONS.get(field, ''),
             )
     for g in d['groups']:
         for field in ('arm_and_scope', 'population_and_episode', 'longitudinal_host_evidence'):

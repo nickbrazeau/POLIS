@@ -21,18 +21,18 @@ from recheck_searches import TRIALS, request
 FILE = DATA / 'review/report_checks.json'
 OAI = 'https://pmc.ncbi.nlm.nih.gov/api/oai/v1/mh/'
 PAPERS = {
-    'P006': '25645025',
-    'P014': '25416753',
-    'P015': '27094330',
-    'P028': '30770534',
-    'P095': '7399693',
+    'P0006': '25645025',
+    'P0014': '25416753',
+    'P0015': '27094330',
+    'P0028': '30770534',
+    'P0095': '7399693',
 }
 REGISTRY = {
-    'P018': 'NCT04106817',
-    'P019': 'NCT02918006',
-    'P020': 'NCT02071329',
-    'P035': 'NCT02525055',
-    'P052': 'NCT04372719',
+    'P0018': 'NCT04106817',
+    'P0019': 'NCT02918006',
+    'P0020': 'NCT02071329',
+    'P0035': 'NCT02525055',
+    'P0052': 'NCT04372719',
 }
 COUNT_EVIDENCE = {
     'C026': ('PMID38729196', 'Randomized'),
@@ -125,7 +125,7 @@ def live():
         require(WORD.search(abstracts[pmid]), f'{pid} published wording changed')
         wording[pid] = dict(source_id='PMID' + pmid, locator='PubMed abstract, terminology check')
     require(WORD.search(paragraph(article('7126195'), 'sec2', 1)), 'Methods wording changed')
-    wording['P038'] = dict(source_id='PMID29567461', locator='PMC7126195, Methods, sec2 paragraph 1')
+    wording['P0038'] = dict(source_id='PMID29567461', locator='PMC7126195, Methods, sec2 paragraph 1')
     for pid, key in REGISTRY.items():
         record = request(
             TRIALS + '/' + key,

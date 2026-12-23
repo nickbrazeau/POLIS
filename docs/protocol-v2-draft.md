@@ -1,25 +1,26 @@
 # POLIS protocol v2 for review
 
-**Draft · 22 December 2026**
+**Draft · revised 23 December 2026**
 
-The owner confirmed the scope on 22 December. [Protocol 1.0](protocol.md) remains in force pending review, approval and registration of prospective work. The [public review log](../catalog/review-progress.md) starts with a retrospectively assembled evidence map. No person is named by inference. The owner will provide consenting names and roles.
+The owner amended the exposure criterion on 23 December. [Protocol 1.1](protocol.md) is in effect. The proposed review procedures below await review, approval and registration of prospective work. The [public review log](../catalog/review-progress.md) starts with a retrospectively assembled evidence map. No person is named by inference. The owner will provide consenting names and roles.
 
 ## Decision record
 
-The question remains which human influenza challenge arms have repeated host measurements, what public evidence describes them and which releases can be traced to those observations. The intended output is a **public evidence map**. We make no claim of an exhaustive census or a completed systematic review.
+The question remains which human controlled infection and assigned influenza vaccination arms have repeated host measurements, what public evidence describes them and which releases can be traced to those observations. The intended output is a **public evidence map**. We make no claim of an exhaustive census or a completed systematic review.
 
 | Decision | Application |
 | --- | --- |
-| Owner confirmed the current eligibility rules | Continue the longitudinal definition in protocol 1.0. Two different visits with repeated observation of at least a subset of the same people qualify. A baseline visit can count. A mandatory before-and-after pair would narrow eligibility and is outside this amendment. |
-| Owner confirmed a separate inventory of broader leads | Preserve other subtypes, attenuated exposures, unreported registrations, uncertain records and comparators for follow-up. Separate the inventory from synthesis denominators. |
-| Evidence for the exposure | Apply the existing requirement for documented wild-type seasonal influenza A, initially H1N1 or H3N2, to the observed arm. Neither a subtype nor a platform label settles it. Carry ambiguity to full evidence, including conflicting terminology or a planned arm without evidence of delivery. No decision is inherited solely from a shared label. |
+| Owner confirmed the current eligibility rules | Continue the longitudinal definition in protocol 1.1. Two different visits with repeated observation of at least a subset of the same people qualify. A baseline visit can count. A mandatory before-and-after pair would narrow eligibility and is outside this amendment. |
+| Owner confirmed a separate inventory of broader leads | Preserve other infection subtypes, uncertain exposures, unreported registrations, uncertain records and comparators for follow-up. Separate the inventory from synthesis denominators. |
+| Controlled infection | Apply the existing requirement for documented wild-type seasonal influenza A, initially H1N1 or H3N2, to the observed infection arm. A subtype label alone is insufficient. |
+| Assigned influenza vaccination | Include trial-assigned vaccination with repeated host measures in the same participants and at least one observation after vaccination. This includes eligible live attenuated vaccines. No subsequent controlled infection is required. Evaluate any infection phase separately. Exclude natural experiments, observational vaccination, usual-care vaccination and natural-exposure comparisons. See [the dated amendment](vaccination.md). |
 | Measurement and access | Retain repeated host outcomes allowed by the current protocol. Record molecular availability, source listing, permitted analysis and redistribution independently. No molecular file, fee, source language, calendar cutoff or approval is an eligibility requirement. |
 | People and authority | Two independent people at each required stage, plus a distinct adjudicator for conflicts. AI can prepare metadata and flag inconsistencies. It cannot supply votes, sign a protocol, adjudicate or grant rights. The owner will provide consenting names. Tasks and sign-off remain [open](ai-and-governance.md). |
 
 ## Apply the rules to an arm
 
 1. Identify the report, version, study family, arm and episode. Distinguish the same evidence item under different identifiers from a companion report. Record source URL, version, date and a page, table, heading, paragraph or stable metadata field. Record conflicting evidence alongside supporting evidence.
-2. Confirm a controlled human study. Natural infection alone, observational exposure alone and nonhuman experiments are outside the primary synthesis. Previous vaccination or a study intervention is an arm characteristic.
+2. Confirm a controlled human study. Natural infection alone, observational exposure alone and nonhuman experiments are outside the primary synthesis. Verify whether vaccination was assigned by the protocol. Prior immunization history alone does not establish assignment.
 3. Confirm an eligible exposure and evidence of actual observations in the relevant arm. A protocol can identify a lead. A registry with results can contribute observed data. A registration without evidence of observations remains on follow-up. Check mixed designs arm by arm.
 4. Confirm a qualifying host outcome across distinct visits in at least some of the same participants. Repeated assays at one visit and unrelated cross-sectional groups do not establish this. Two visits after the exposure may qualify. Pathogen-only observations are insufficient.
 5. Determine what the report contributes. Original observations or indispensable linkage evidence can qualify. Track other secondary reports, reference lists, reanalyses and data mirrors as links. Apply `inseparable_arm` only when full evidence establishes inseparability. A missing public key alone is insufficient.
@@ -35,11 +36,12 @@ These are prompts for checking the [source locations](../data/review/corrections
 
 | Case | How the rule changes the interpretation |
 | --- | --- |
-| [P007 and P053](../data/overlaps.csv) | A common ethics title and linked reports merit investigation of a possible alias. Preserve the two leads until identity and participant overlap are checked. Different reports about the same people are still distinct reports. |
-| [P015](https://pubmed.ncbi.nlm.nih.gov/27094330/) | Figure 1 distinguishes 74 enrolled, 71 challenged and 65 analyzed. A [diary report](https://pubmed.ncbi.nlm.nih.gov/30055573/) also describes 65. The matching number does not establish identical membership. |
-| [P038](https://clinicaltrials.gov/study/NCT03220048?tab=results) | The registry total of 66 includes an 11-person sentinel group. The [main comparison](https://pubmed.ncbi.nlm.nih.gov/29567461/) starts from 55 and reports 52 challenged. Keep group and analysis denominators explicit. |
-| [P082](https://www.isrctn.com/ISRCTN85449588) | Different protocol codes for a shared product warrant separate leads. Confirm observed study results before considering an inclusion. |
-| [P088](../data/counts.csv) | A subgroup of 38 and an analysis of 189 across both respiratory groups are compatible. Require a documented subset before enforcing an inequality. |
+| [P0007 and P0053](../data/overlaps.csv) | A common ethics title and linked reports merit investigation of a possible alias. Preserve the two leads until identity and participant overlap are checked. Different reports about the same people are still distinct reports. |
+| [P0015](https://pubmed.ncbi.nlm.nih.gov/27094330/) | Figure 1 distinguishes 74 enrolled, 71 challenged and 65 analyzed. A [diary report](https://pubmed.ncbi.nlm.nih.gov/30055573/) also describes 65. The matching number does not establish identical membership. |
+| [P0038](https://clinicaltrials.gov/study/NCT03220048?tab=results) | The registry total of 66 includes an 11-person sentinel group. The [main comparison](https://pubmed.ncbi.nlm.nih.gov/29567461/) starts from 55 and reports 52 challenged. Keep group and analysis denominators explicit. |
+| [P0082](https://www.isrctn.com/ISRCTN85449588) | Different protocol codes for a shared product warrant separate leads. Confirm observed study results before considering an inclusion. |
+| [P0088](../data/counts.csv) | A subgroup of 38 and an analysis of 189 across both respiratory groups are compatible. Require a documented subset before enforcing an inequality. |
+| [Vaccine-only examples](vaccination.md#four-documented-records) | Locate both the assignment and actual repeat outcomes. Keep the prior infection-challenge and vaccine-only protocols in P0043 and P0100 separate. |
 | [Mixed series](metadata-audit.md) | Titles, timing fields and filenames can identify possible repeated observations. Ambiguous identities, duplicate labels and incompatible timing remain unresolved until corroborated. Never use the count of samples as the count of people. |
 
 The [scope worklist](../catalog/scope-triage.csv) covers every inventory record. Its prompts, available evidence and release candidates came from preliminary curation. The [relationship table](../catalog/relationships.csv) and [group examples](../data/review/groups.csv) expose current mappings. Formal arm judgments remain pending. Keep these materials away from blind practice reviewers.

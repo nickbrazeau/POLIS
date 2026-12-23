@@ -37,14 +37,14 @@ class Integrity(unittest.TestCase):
             ('year_basis', 'Year'),
         ]:
             with self.subTest(field=field):
-                self.reject('studies', 'polis_id', 'P053', field, **{field: value})
+                self.reject('studies', 'polis_id', 'P0053', field, **{field: value})
         self.reject('releases', 'accession', 'GSE61754', 'modalities', modalities=['Unknown'])
         self.reject('requests', 'request_id', 'Q006', 'modalities', modalities=['Unknown'])
 
     def test_dates_are_typed(self):
-        self.reject('studies', 'polis_id', 'P015', 'start year', year=2019)
-        self.reject('studies', 'polis_id', 'P045', 'publication year', year=2011)
-        self.reject('studies', 'polis_id', 'P015', 'year', year=2400)
+        self.reject('studies', 'polis_id', 'P0015', 'start year', year=2019)
+        self.reject('studies', 'polis_id', 'P0045', 'publication year', year=2011)
+        self.reject('studies', 'polis_id', 'P0015', 'year', year=2400)
         self.reject('trials', 'trial_id', 'NCT01971255', 'start_date', start_date='2013-44-67')
 
     def test_registry_flow_and_shared_links(self):
@@ -58,7 +58,7 @@ class Integrity(unittest.TestCase):
     def test_counts_and_limits(self):
         d = deepcopy(BASE)
         row = next(
-            r for r in d['counts'] if r['study_ids'] == ['P015'] and r['population'] == 'Challenged'
+            r for r in d['counts'] if r['study_ids'] == ['P0015'] and r['population'] == 'Challenged'
         )
         row['people'] = 999
         with self.assertRaisesRegex(ValueError, 'subset|parent|denominator'):
@@ -68,7 +68,7 @@ class Integrity(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'population|denominator'):
             validate(d)
         # A subgroup cannot constrain a broader analysis covering two populations.
-        counts = {r['population']: r['people'] for r in BASE['counts'] if r['study_ids'] == ['P088']}
+        counts = {r['population']: r['people'] for r in BASE['counts'] if r['study_ids'] == ['P0088']}
         self.assertGreater(counts['Analyzed'], counts['Challenged'])
         validate(deepcopy(BASE))
 

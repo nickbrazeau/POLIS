@@ -19,8 +19,8 @@ Priorities describe dependencies. The roles below are proposed responsibilities,
 | --- | --- | --- | --- |
 | 0 | Review lead and two independent reviewers | Reviewed search strategy, calibrated decisions and a record-to-study crosswalk | Resolve disagreements and report missing evidence. Confirm the eligible human study arm, host outcome, repeated visits and exposure definition for every proposed import. |
 | 1 | Data curator and rights reviewer | Public Woods pilot manifest for [GSE73072](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE73072) | Reproduce the four subset totals below, log terms and document which representation is authoritative for each measurement. Keep ambiguous records out. |
-| 2 | Data curator | Remaining HR-VILAGE series, [GSE90732](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE90732) and [GSE61754](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE61754) | Account for repeated measurements in the first series and establish an authoritative participant and arm map in the second. |
-| 3 | Study reviewer | Six additional bulk, nasal and blood datasets | Document protocol, participant, tissue and visit evidence. Tabulate unresolved assignments and do not assume paired specimens. |
+| 2 | Data curator | Follow-up on two series with repeated measurements, [GSE90732](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE90732) and [GSE61754](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE61754) | Account for repeated measurements in the first series and establish an authoritative participant and arm map in the second. |
+| 3 | Study reviewer | Nine listings including the three vaccine series | Document protocol, participant, tissue and visit evidence. Tabulate unresolved assignments and do not assume paired specimens. |
 | 4 | Assay curator | Six complex single-cell, chromatin and cytometry listings | Identify the study subset and assay unit for each release. Resolve duplicate representations, umbrella projects and derived files. |
 | Release | Independent verifier and maintainer | Versioned manifest, aggregate reconciliation, decision log and reproducibility report | A clean checkout reproduces the public products. An independent reviewer signs off on eligibility, provenance, rights and residual uncertainties. |
 
@@ -30,10 +30,10 @@ The [pilot audit](../scripts/audit_pilot.py) reads public GEO characteristics an
 
 | Public group | POLIS record | Subject labels | GEO records | Distinct times |
 | --- | --- | --- | --- | --- |
-| DEE2 | [P001](../catalog/evidence.md#P001) | 17 | 355 | 21 |
-| DEE3 | [P002](../catalog/evidence.md#P002) | 24 | 477 | 20 |
-| DEE4 | [P003](../catalog/evidence.md#P003) | 19 | 386 | 21 |
-| DEE5 | [P004](../catalog/evidence.md#P004) | 21 | 482 | 23 |
+| DEE2 | [P0001](../catalog/evidence.md#P0001) | 17 | 355 | 21 |
+| DEE3 | [P0002](../catalog/evidence.md#P0002) | 24 | 477 | 20 |
+| DEE4 | [P0003](../catalog/evidence.md#P0003) | 19 | 386 | 21 |
+| DEE5 | [P0004](../catalog/evidence.md#P0004) | 21 | 482 | 23 |
 
 **The aggregate check passes.** Of 2,886 records in the full respiratory series, 1,700 are in these four groups and 1,186 are outside the influenza selection. The four groups sum to 81 study-specific subject labels. This check cannot establish that each record corresponds to the same person and visit across releases. See the [observed time grids](../data/review/pilot.csv) and [full-series field audit](../data/review/geo_fields.csv).
 
@@ -45,18 +45,19 @@ See the [six-subset comparison and external field checks](metadata-audit.md) for
 
 ### What the terms links establish
 
-The [worklist](../catalog/collation.csv) distinguishes a policy covering a repository from an explicit license on a deposit. At baseline, 14 listings point to the relevant policies from [GEO](https://www.ncbi.nlm.nih.gov/geo/info/disclaimer.html), [NCBI](https://www.ncbi.nlm.nih.gov/home/about/policies/), [EMBL-EBI](https://www.ebi.ac.uk/about/terms-of-use/) and [FlowRepository](https://flowrepository.org/terms_of_service). The [versioned Zenodo deposit](https://zenodo.org/records/17654451) lists CC BY 4.0. All 15 still require review against the proposed use. No rights over the underlying studies are granted by this worklist.
+The [worklist](../catalog/collation.csv) distinguishes a policy covering a repository from an explicit license on a deposit. In the 23 December edition, 17 listings point to the relevant policies from [GEO](https://www.ncbi.nlm.nih.gov/geo/info/disclaimer.html), [NCBI](https://www.ncbi.nlm.nih.gov/home/about/policies/), [EMBL-EBI](https://www.ebi.ac.uk/about/terms-of-use/) and [FlowRepository](https://flowrepository.org/terms_of_service). The [versioned Zenodo deposit](https://zenodo.org/records/17654451) lists CC BY 4.0. All 18 still require review against the proposed use. No rights over the underlying studies are granted by this worklist.
 
 ## What must be resolved next
 
 | Study family | Concrete problem | Decision before aggregation |
 | --- | --- | --- |
-| [ITS](../catalog/evidence.md#P006) | 108 GEO rows occupy 105 distinct subject–time pairs. | Explain the three additional rows. Keep the original measurements distinct. Record which cohorts contributed to model development and independent validation. |
-| [Oxford](../catalog/evidence.md#P005) | The 88 records have four structured time labels. The sample titles supply 22 distinct codes with four matches each to the pinned subset. | Verify assignment and vaccination group against a source key. |
-| [NIH](../catalog/evidence.md#P014) | GSE118223 spans repeat study episodes. GSE253685 and GSE253686 have different date grids and a registry discrepancy. | Resolve the protocol and repeated-participation evidence, reconcile four missing blood group labels and retain separate tissue-specific visits. |
-| [FLU010](../catalog/evidence.md#P013) | The 145 randomized, 118 entering the challenge period and 114 bulk contributors are different populations. GSE299820 has 755 records with no structured person or visit field recognized by the audit. | Verify the [Dryad companion](https://doi.org/10.5061/dryad.rr4xgxdgt) against a documented visit key. Check the three child BioProjects and GSE306525 for overlapping subsets. |
-| [BioVacSafe](../catalog/evidence.md#P011) and [Imperial](../catalog/evidence.md#P012) | In GSE175551, seven structured labels map to 12 description codes. E-MTAB-13038 spans registrations. | Resolve cell fractions and study assignment. Keep managed blood data separate from the nasal release. |
-| [Cytometry](../catalog/evidence.md#P018) and [FluPRINT](../catalog/evidence.md#P025) | Published profiles, repository files and derived matrices have different units. | Verify file coverage and parent trial identity. Separate adult study data from vaccine-only groups and avoid counting a version and concept DOI twice. |
+| [ITS](../catalog/evidence.md#P0006) | 108 GEO rows occupy 105 distinct subject–time pairs. | Explain the three additional rows. Keep the original measurements distinct. Record which cohorts contributed to model development and independent validation. |
+| [Oxford](../catalog/evidence.md#P0005) | The 88 records have four structured time labels. The sample titles supply 22 distinct codes with four matches each to the pinned subset. | Verify assignment and vaccination group against a source key. |
+| [NIH](../catalog/evidence.md#P0014) | GSE118223 spans repeat study episodes. GSE253685 and GSE253686 have different date grids and a registry discrepancy. | Resolve the protocol and repeated-participation evidence, reconcile four missing blood group labels and retain separate tissue-specific visits. |
+| [FLU010](../catalog/evidence.md#P0013) | The 145 randomized, 118 entering the challenge period and 114 bulk contributors are different populations. GSE299820 has 755 records with no structured person or visit field recognized by the audit. | Verify the [Dryad companion](https://doi.org/10.5061/dryad.rr4xgxdgt) against a documented visit key. Check the three child BioProjects and GSE306525 for overlapping subsets. |
+| [BioVacSafe](../catalog/evidence.md#P0011) and [Imperial](../catalog/evidence.md#P0012) | In GSE175551, seven structured labels map to 12 description codes. E-MTAB-13038 spans registrations. | Resolve cell fractions and study assignment. Keep managed blood data separate from the nasal release. |
+| [Vaccine trials](vaccination.md) | The three additional GEO listings include partial assay coverage, staggered visits and counts that refer to different stages. | Check source assignment and separability, reconcile the 140 listed and 136 analyzed samples for P0097, and document the basis for each repeated participant group. |
+| [Cytometry](../catalog/evidence.md#P0018) and [FluPRINT](../catalog/evidence.md#P0025) | Published profiles, repository files and derived matrices have different units. | Verify file coverage and parent trial identity. Assess the childhood vaccine and adult validation groups separately. Avoid counting a version and concept DOI twice. |
 
 ## Manifest and release rules
 

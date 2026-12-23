@@ -12,7 +12,7 @@ Do not submit identifiable information, participant or sample-level records, unp
 
 ## Prepare local review material
 
-[Protocol 1.0](docs/protocol.md) remains active. The [v2 draft](docs/protocol-v2-draft.md) records the scope decision and the work that precedes formal screening. The following commands use example codes, never assigned identities. They require Python 3.10 or newer. The first command retrieves public bibliographic metadata over the network. Use a Python installation with a current certificate store.
+[Protocol 1.1](docs/protocol.md) remains active. The [v2 draft](docs/protocol-v2-draft.md) records the scope decision and the work that precedes formal screening. The following commands use example codes, never assigned identities. They require Python 3.10 or newer. The first command retrieves public bibliographic metadata over the network. Use a Python installation with a current certificate store.
 
 ```sh
 python3 scripts/materials.py .work/neutral.csv
@@ -31,12 +31,14 @@ Keep the discrepancy list and reviewer codes local. Report the two strata separa
 
 ## Screen a frozen edition
 
-The [screening queue](catalog/screening.csv) shows current progress. It includes citations, registries, deposits and related records. The review lead should identify two reviewers, allocate distinct public codes and record the commit used. Run the following commands in that same checkout. Replace example codes with the assigned codes.
+The [screening queue](catalog/screening.csv) shows current progress. The [review guide](data/review/README.md) defines each column, stage and workload. Use the [vaccination rules](docs/vaccination.md) for vaccine and mixed trials. It includes citations, registries, deposits and related records. The review lead should identify two reviewers, allocate distinct public codes and record the commit used. Run the following commands in that same checkout. Replace example codes with the assigned codes.
 
 ```sh
 python3 scripts/screening.py export .work/initial-A.csv --reviewer R01 --material .work/neutral.csv
 python3 scripts/screening.py export .work/initial-B.csv --reviewer R02 --material .work/neutral.csv
 ```
+
+For a shared workload add `--batch 1/40` to **both** commands, then use `2/40` through `40/40` for the other pairs or sessions. Use a new output name for each worksheet. Assign every batch to two distinct people. The exporter uses the full sorted queue, so a later adjudication or a first vote cannot shift other records between batches. Keep the same edition and batch count. Worksheet preparation and prioritization cannot supply a vote.
 
 Both link-only and augmented exports identify the edition. Use a separate file per reviewer, stage and role. An unversioned decision ledger cannot substitute for a returned worksheet. Store review drafts and proposed imports under `.work/` or in an approved location outside the checkout.
 

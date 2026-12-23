@@ -24,7 +24,7 @@ def now():
 
 def revisions(d):
     sources = {key: r['url'] for key, r in indexed(d['sources'], 'source_id').items()}
-    hr = d['snapshot']['backbone_revision']
+    hr = d['snapshot']['hr_vilage_revision']
     root = 'https://huggingface.co/datasets/' + DATASET
     require(
         sources['HR'] == f'{root}/blob/{hr}/study_meta.csv'

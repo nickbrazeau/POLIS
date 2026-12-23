@@ -5,7 +5,8 @@ from collections import Counter
 import csv
 import json
 
-from catalog import ROOT, catalog, indexed, require
+from audit_frame import frozen
+from catalog import ROOT, indexed, require
 from fault_audit import HEADER, cases
 from audit_terms import REPORT
 
@@ -83,7 +84,7 @@ def alerts(d, rows, signals):
 
 
 def main():
-    d = catalog()
+    d = frozen()
     require(
         d['snapshot']['version'] == '2026-12-22.2',
         'Use the December 2026 amendment to verify these cases',

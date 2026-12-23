@@ -4,6 +4,8 @@ const db = JSON.parse(el('catalog-data').textContent);
 const stats = db.metrics;
 const index = (rows, key) => Object.fromEntries(rows.map(r => [r[key], r]));
 const studies = index(db.studies, 'polis_id');
+const aliases = new Map(db.legacy_ids.map(r => [r.previous_id, r.polis_id]));
+const canonical = value => aliases.get(value.toUpperCase()) ?? value;
 const refs = index(db.sources, 'source_id');
 const papers = index(db.bibliography, 'pmid');
 const publication = key => papers[refs[key]?.url.match(/^https:\/\/pubmed\.ncbi\.nlm\.nih\.gov\/(\d+)\//)?.[1]];
@@ -28,9 +30,16 @@ const tasks = db.collation.map(r => {
   const {study_ids, repository, modalities, records, unit, url} = releases[r.accession];
   return {...r, study_ids, repository, modalities, records, unit, url};
 });
-const reviewURL = path => 'https://github.com/nickbrazeau/POLIS/blob/main/' + path;
+// Use the edition beside this file, including when the download is a review branch.
+const reviewURL = path => '../' + path;
 const hr = index(db.hr_vilage, 'polis_id');
 const protocols = index(db.dee_protocols, 'polis_id');
+const populations = index(db.populations, 'population');
+const vaccineEvidence = index(db.vaccine_evidence, 'polis_id');
+const claims = db.counts.map(row => ({
+  ...row, category:populations[row.population].category,
+  meaning:populations[row.population].meaning, caution:populations[row.population].caution
+}));
 const list = value => (Array.isArray(value) ? value : [value]).filter(x => x != null && x !== '');
 const escapeHTML = value => String(value ?? '').replace(/[&<>"']/g, ch => ({
   '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;'
@@ -75,6 +84,7 @@ const recordText = row => {
     strings.push(...resources(pid).flatMap(r => [r.accession, r.repository, geo[r.accession]?.bioproject]),
       hr[pid]?.hr_id, protocols[pid]?.duke_irb);
   }
+  if (row.access==='Managed') strings.push('controlled access');
   if (row.accession) strings.push(geo[row.accession]?.bioproject, geo[row.accession]?.platform);
   for (const pid of row.study_ids || []) strings.push(studies[pid].name, studies[pid].programme);
   return strings.filter(x => x != null).map(clean).join(' ');
@@ -82,7 +92,7 @@ const recordText = row => {
 const searched = new Map();
 function match(row, term) {
   if (!searched.has(row)) searched.set(row, recordText(row));
-  return term.trim().split(/\s+/).every(x => searched.get(row).includes(clean(x)));
+  return term.trim().split(/\s+/).every(x => searched.get(row).includes(clean(canonical(x))));
 }
 const primaryStatus = r => mapped(r.polis_id).length
   ? [...new Set(mapped(r.polis_id).map(x => x.access))]
@@ -94,7 +104,7 @@ const views = {
     placeholder:'Find a study, protocol, trial, PMID or accession',
     filters:[
       filter('All dispositions', r=>r.disposition, Object.keys(db.definitions.dispositions)),
-      filter('All layers', r=>r.layer, db.definitions.layers),
+      filter('All exposure pathways', r=>r.pathway, Object.keys(db.definitions.pathways)),
       filter('All subtypes', r=>r.subtype),
       filter('All modalities', r=>r.modalities),
       filter('Dataset access', primaryStatus),
@@ -108,12 +118,25 @@ const views = {
         : `<span class="muted">—</span>${resources(r.polis_id).length ? sub('Other links') : ''}`;
       return [`<span class="mono">${e(r.polis_id)}</span>`,
         `<button data-open="${e(r.polis_id)}" class="name" aria-haspopup="dialog">${e(r.name)}</button>${sub(r.programme)}`,
-        tag(r.disposition)+sub(r.layer),join(r.subtype),join(r.modalities),badge,e(r.year ?? '—')+sub(r.year_basis)];
+        tag(r.disposition)+sub(r.pathway),join(r.subtype),join(r.modalities),badge,e(r.year ?? '—')+sub(r.year_basis)];
     },
+  },
+  counts: {
+    label:'Populations', rows:claims, noun:'claims',
+    help:'<strong>Read each count in context.</strong> One row gives a denominator for one group. People can appear in several rows. A blank parent means no subset relationship is asserted. Expand a label for its definition.',
+    placeholder:'Find a POLIS ID, claim, population or source',
+    filters:[filter('All labels',r=>r.population),filter('All categories',r=>r.category),
+      filter('All studies',r=>r.study_ids),filter('All evidence types',r=>r.basis),filter('All trace statuses',r=>r.trace_status)],
+    heads:['Claim','Study','Population','People','Study-specific definition','Source and locator'],
+    keys:['claim_id','study_ids','population','people','definition','locator_source'],
+    cells:r=>[e(r.claim_id)+(r.parent_claim?sub('Subset of '+r.parent_claim):''),links(r.study_ids),
+      `<details><summary>${e(r.population)}</summary>${e(r.meaning)}${sub(r.caution)}</details>`,
+      `<strong>${fmt(r.people)}</strong>${sub(r.basis)}`,e(r.definition),
+      (r.locator_source?cite(r.locator_source)+sub(r.locator):cites(r.source_ids))+sub(r.trace_status)],
   },
   releases: {
     label:'Releases', rows:db.releases, noun:'resources',
-    help:'<strong>Count primary assays by filtering for Dataset.</strong> Open includes previously reported listings. Check the evidence date, permissions and overlap before use.',
+    help:'<strong>Count primary assays by filtering for Dataset.</strong> Managed means controlled access. Approval is required for the underlying files. Open can mean a public listing. Check the date and use permissions.',
     placeholder:'Find an accession, BioProject, study or repository',
     filters:[filter('All roles',r=>r.role,Object.keys(db.definitions.roles)),filter('All access',r=>r.access),
       filter('All repositories',r=>r.repository),filter('All modalities',r=>r.modalities)],
@@ -251,7 +274,7 @@ function buildFilters(v) {
 const narrow = matchMedia('(max-width:520px)');
 function setPlaceholder(){
   if(!el('search')) return;
-  const short = {studies:'Study or ID',releases:'Study or accession',sources:'Name or DOI',
+  const short = {studies:'Study or ID',counts:'Study, group or claim',releases:'Study or accession',sources:'Name or DOI',
     collation:'Accession or next step',history:'Author or title',trials:'Trial ID or reason',archive:'DOI or accession'};
   el('search').placeholder = narrow.matches && short[view] ? short[view] : views[view].placeholder;
 }
@@ -263,14 +286,19 @@ function showStudy(pid){
   const reqs=byStudy('requests',pid), trials=byStudy('trials',pid);
   const h=hr[pid], pr=protocols[pid];
   const prior=filtered.findIndex(x=>x.polis_id===pid);
-  el('drawerid').textContent=pid+'   /   '+r.layer;
+  el('drawerid').textContent=pid+'   /   '+r.pathway;
   const notes=(items,fn)=>items.map(x=>`<div class="note">${fn(x)}</div>`).join('');
   let content=`<h2 id="detailHeading">${e(r.name)}</h2>
     <p>${tag(r.disposition)} &nbsp; ${e(r.programme)} &nbsp; · &nbsp; ${join(r.subtype)}</p>
     <div class="notebox">${e(r.evidence_note)}</div>`;
   content+=pairs({'Year':e(r.year ?? '—')+' · '+e(r.year_basis),'Design':e(r.design),
     'Specimens':join(r.specimens),'Measurements':join(r.modalities),'Scope check':e(r.scope_check)});
-  content+=`<p class="help">${e(db.definitions.dispositions[r.disposition])}</p>`;
+  content+=`<p class="help">${e(db.definitions.dispositions[r.disposition])} ${e(db.definitions.pathways[r.pathway])}</p>`;
+  const check=vaccineEvidence[pid];
+  if(check)content+='<h3>Assigned vaccination</h3>'+pairs({
+    'Assignment':e(check.assignment_locator),'Repeated measure':e(check.repeated_measure),
+    'Repeated observations':e(check.repeated_host_locator),
+    'Still to check':e(check.open_question)})+cites(check.source_ids);
   if(pr){
     content+='<h3>Published study information</h3>'+pairs({
       'Duke protocol':e(pr.duke_irb),'Study year':e(pr.report_year),
@@ -280,16 +308,17 @@ function showStudy(pid){
   if(plan.length)content+='<h3>Data collation</h3>'+notes(plan,x=>
     `${keyLink(x)} · ${tag(x.status)} ${e(x.reuse_status)}<p>${e(x.next_step)}</p>
     ${external(x.terms_url,x.terms_level+' terms')} · ${e(x.terms_date)}${sub(x.terms_note)}`);
-  if(h)content+='<h3>HR-VILAGE extract</h3>'+pairs({
-    'HR identifier':`<span class="mono">${e(h.hr_id)}</span>`,
+  if(h)content+='<h3>Source crosswalk · HR-VILAGE</h3>'+pairs({
+    'Source label':`<span class="mono">${e(h.hr_id)}</span>`,
     'Coverage':fmt(h.subjects)+' subjects · '+fmt(h.observations)+' observations',
     'Material':e(h.specimen)+' · '+e(h.platform),
     'Relative days':h.observed_days.map(x=>String(+x.toFixed(4))).join(', '),
   })+'<p class="help">Day values are rounded here for display. The downloadable metadata preserves source precision.</p>';
   content+='<h3>Population evidence</h3>';
-  if (counts.length) content+='<p class="help">These claims overlap. Keep the population definitions and do not add rows.</p>'+notes(counts,x=>
+  if (counts.length) content+='<p class="help">These groups can overlap. Read each definition before comparing counts.</p>'+notes(counts,x=>
     `<span class="metric">${fmt(x.people)}</span> <b>${e(x.population)}</b> ${x.study_ids.length>1?links(x.study_ids):''}<p>${e(x.definition)}</p>
-    <p class="help">${e(x.claim_id)} · ${e(x.basis)} · ${e(x.trace_status)}${x.locator?' · '+cite(x.locator_source)+' · '+e(x.locator):''}</p>${cites(x.source_ids)}`);
+    <details><summary>How to read this label</summary>${e(populations[x.population].meaning)} ${e(populations[x.population].caution)}</details>
+    <p class="help">${e(x.claim_id)}${x.parent_claim?' · Subset of '+e(x.parent_claim):''} · ${e(x.basis)} · ${e(x.trace_status)}${x.locator?' · '+cite(x.locator_source)+' · '+e(x.locator):''}</p>${cites(x.source_ids)}`);
   else content+='<p class="muted">No separately verified population claim recorded.</p>';
   const registrations=db.registrations.filter(x=>x.polis_id===pid);
   if(registrations.length)content+='<h3>Registration links</h3>'+notes(registrations,x=>
@@ -301,7 +330,7 @@ function showStudy(pid){
     const g=geo[x.accession], a=geofields[x.accession], rights=permissions[x.accession];
     return `${keyLink(x)} &nbsp; ${tag(x.access)} ${tag(x.role)}
       <p>${join(x.modalities)}${x.records===null?'':' · '+fmt(x.records)+' '+e(x.unit)}</p>
-      <p>${e(x.selection_note)}</p>
+      <p>${e(x.selection_note)}</p>${x.access==='Managed'?sub(db.definitions.access.Managed):''}
       <p class="help">Analysis · ${e(rights.analysis)} &nbsp; Redistribution · ${e(rights.redistribution)}<br>
       ${external(rights.evidence_url,rights.evidence_type)} · ${e(rights.as_of)} · ${e(rights.locator)}</p>`+(g?
       `<p class="help">${e(g.bioproject)} · ${e(g.platform)} · ${e(a.samples)} sample records<br>
@@ -331,26 +360,33 @@ function showMethods(){
   const definitions=group=>pairs(Object.fromEntries(Object.entries(db.definitions[group]).map(([k,v])=>[k,e(v)])));
   el('results').innerHTML=`<div class="textblock">
     <h2>What the review covers</h2>
-    <p>${e(db.snapshot.scope)}. The working set centers on influenza A. Keep prior vaccination and intervention assignment as study variables. Separate natural infection, vaccine-only and nonhuman data. Type B and ECLIPSE remain outside the working set.</p>
+    <p>${e(db.snapshot.scope)}. The same people must have host measurements at two or more visits, including a post-exposure measurement. A baseline can count. A trial may assign influenza vaccination without any deliberate infection. Treat later controlled infection as a separate episode. Exclude observational vaccination, natural experiments and natural-exposure studies.</p>
+    <h3>Exposure pathways</h3>${definitions('pathways')}
+    <p>Review the actual arm. The infection pathway retains the seasonal influenza A restriction. Check trial-assigned seasonal vaccines, including live attenuated or multivalent vaccines, separately. These labels guide screening and do not confirm eligibility.</p>
     <p>${stats.queries} structured searches were supplemented by citation tracing, direct checks of study and repository pages, the published Duke study descriptions and the pinned HR-VILAGE metadata. Database counts below are unique identifiers within each database. Search hits include false positives.</p>
     ${pairs(Object.fromEntries(Object.entries(stats.database_hits).map(([k,v])=>[k,fmt(v)])))}
     <p>The ${db.trials.length} registry hits and ${decisions.length} repository hits have preliminary decisions. PubMed citations in the catalog are selected references. Older or unindexed studies can be missing.</p>
     <p>${external(reviewURL('docs/protocol.md'),'Review protocol')} · ${external(reviewURL('docs/ai-and-governance.md'),'AI and responsibilities')} · ${external(reviewURL('catalog/screening.csv'),'Screening queue')} · ${external(reviewURL('docs/update.md'),'Reproduction guide')}</p>
-    <p>${fmt(db.review_status.records)} records in the screening queue. ${fmt(db.review_status.included)} independently resolved inclusions. Records and cohorts are counted separately.</p>
+    <h3>What screening involves</h3>
+    <p>${fmt(stats.raw_search_hits)} query matches reduce to ${fmt(stats.distinct_hits)} distinct database identifiers. Other routes add ${fmt(db.review_status.supplemental)}. The ${fmt(db.review_status.records)} records include citations, registrations and repository listings. A study can have several records.</p>
+    <p>Two reviewers independently read a short description first. Only plausible or uncertain records advance to full evidence. ${fmt(db.review_status.workload.screen.readings)} initial readings remain. ${fmt(db.review_status.included)} formal inclusions have been resolved. A third person handles disagreements.</p>
+    <p>The screening CSV tracks status. The ${external(reviewURL('data/review/README.md'),'review folder guide')} explains the columns, batches and formal decision ledger. Trial and repository notes are preliminary. See the ${external(reviewURL('docs/vaccination.md'),'vaccine screening examples')} and ${external(reviewURL('data/README.md'),'data and access definitions')}.</p>
     <h3>Repository decisions</h3>${pairs(stats.repository_decisions)}
     <p><button class="linkbutton" data-tab="archive">Inspect the decisions</button> · <button class="linkbutton" id="saveQueries">Save the search terms as CSV ↓</button></p>
     <p>The historical register contains ${stats.historical_references} citation leads, including ${stats.historical_linked} with a study link. The review also tracks ${stats.related_reports} supplementary report mappings, including reuse of existing study participants.</p>
     <h3>Counting rules</h3><p>${stats.catalog_records} records include ${stats.dispositions.Documented} documented study records. A record can span multiple cohorts or reuse participants. No unique-person total is reported.</p>
-    <h3>Wild-type review of documented records</h3>
+    <p><button class="linkbutton" data-tab="counts">Explore population claims and definitions</button> or <button class="linkbutton" id="savePopulations">save the glossary as CSV ↓</button>.</p>
+    <h3>Outstanding checks on documented records</h3>
     ${pairs(stats.documented_by_scope)}
     <p>Wild-type wording refers to a report. Registry wording describes a registration. Neither settles arm eligibility. Verify each arm independently. Definition review flags ambiguous terminology such as a report using both recombinant and wild-type descriptions.</p>
     <h3>Record categories</h3>
     ${definitions('dispositions')}
     <h3>Dataset access</h3><p>The public listing count includes previously reported listings with role Dataset and access Open. Check the date and source. Redistribution rights require a separate check. A candidate release can be public before its parent trial is established. No assay data have been pooled.</p>
     ${definitions('access')}
+    <p>Managed records comprise ${stats.managed_roles.Dataset} primary datasets, ${stats.managed_roles.Ancillary} ancillary resources and ${stats.managed_roles.Index} index. An index can point to an existing dataset.</p>
     <h3>How each resource is used</h3>${definitions('roles')}
-    <h3>HR-VILAGE and public study records</h3>
-    <p>${stats.hr_rows} influenza subsets from ${stats.hr_series} series contribute ${stats.hr_subject_entries} subject entries and ${fmt(stats.hr_observations)} observations to HR-VILAGE. The public DEE records can be checked against Liu and colleagues, Table 1.</p>
+    <h3>Source credit and study identifiers</h3>
+    <p>Each catalog record has one POLIS ID. We credit HR-VILAGE for the original subset labels and metadata. ${stats.hr_rows} influenza subsets from ${stats.hr_series} series contribute ${stats.hr_subject_entries} subject entries and ${fmt(stats.hr_observations)} observations to HR-VILAGE. The public DEE records can be checked against Liu and colleagues, Table 1.</p>
     <p>${cites(['HR','HRPUB','HROVER','HR-DESC','LIU','DUKE'])}</p>
     <h3>Participant and visit identifiers</h3>
     <p>Retain study, episode, local person, relative time, specimen, assay and replicate identifiers. Preserve fractional days. Repeated measures can share a time point. Collapsing by day alone loses information.</p>
@@ -360,6 +396,7 @@ function showMethods(){
     <button class="quiet" id="saveJSON">Save complete metadata as JSON ↓</button></div>`;
   el('saveJSON').onclick=()=>download('polis.json','application/json',JSON.stringify(db,null,2)+'\n');
   el('saveQueries').onclick=()=>writeCSV(db.queries,'queries');
+  el('savePopulations').onclick=()=>writeCSV(db.populations,'populations');
 }
 function changeView(name,preset={}) {
   if (!Object.hasOwn(views,name)) name='studies';
@@ -406,7 +443,7 @@ function writeCSV(entries,name){
   download('polis-'+name+'.csv','text/csv','\uFEFF'+text+'\r\n');
 }
 el('saveFig').onclick=()=>download('figure-1.svg','image/svg+xml',el('figure').querySelector('svg').outerHTML);
-const shortLabels = {collation:'Plan',history:'History',trials:'Trials',archive:'Archives'};
+const shortLabels = {counts:'Counts',collation:'Plan',history:'History',trials:'Trials',archive:'Archives'};
 el('tabs').innerHTML=Object.entries(views).map(([id,v])=>{
   const label=shortLabels[id]?`<span class="longlabel">${e(v.label)}</span><span class="abbrev">${e(shortLabels[id])}</span>`:e(v.label);
   return `<button data-tab="${id}" aria-label="${e(v.label)}">${label}</button>`;
@@ -446,7 +483,7 @@ document.addEventListener('keydown',event=>{
   }
 });
 function openLocation(){
-  const fragment=location.hash.slice(1);
+  const fragment=canonical(location.hash.slice(1));
   if(fragment==='main')return;
   if(inspector.open)inspector.close();
   changeView(Object.hasOwn(views,fragment)?fragment:'studies');

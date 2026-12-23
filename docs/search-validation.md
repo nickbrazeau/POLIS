@@ -1,8 +1,12 @@
 # Search evidence and validation plan
 
-**Edition 2026-12-22.2 · Searches on 22 December 2026 UTC**
+**Current search · 23 December 2026 UTC**
 
-The [primary search](../data/review/run.json) yielded 3,208 database–identifier pairs. The [queue](../catalog/screening.csv) has 81 additional identifiers. Leads from a separate feasibility exercise are preserved outside the screening denominator. A search hit, a record in a queue and an independently eligible report are three different observations.
+The [vaccination amendment](vaccination.md) added four targeted searches, reran the earlier 42 and followed publication links from registries and GEO. The [current workload](../catalog/review-progress.md) covers 3,969 source keys. The development checks below concern the 22 December infection question. They do not validate vaccine coverage.
+
+## Historical search on 22 December 2026
+
+The [primary search](../data/review/history/2026-12-22.2/run.json) yielded 3,208 database–identifier pairs. The [queue at that time](../data/review/history/2026-12-22.2/supplement/frame.csv) had 81 additional identifiers. Leads from a separate feasibility exercise are preserved outside the screening denominator. A search hit, a record in a queue and an independently eligible report are three different observations.
 
 ## What changed in the existing search
 
@@ -43,7 +47,7 @@ The unlinked entry was [Carrat](https://pubmed.ncbi.nlm.nih.gov/18230677/) refer
 
 The [initial attempt](../data/review/history/2026-12-22.2/supplement/initial/run.json) used aliases from the cited bibliography alone. OpenAlex returned HTTP 401 on the second cursor page. The repeated search used [documented basic paging](https://help.openalex.org/api/paging/) within its limit. The full PMID crosswalk changed several overlap counts. Among the 12 comparable searches the two ranked probes cr-resource and cr-collection each lost one DOI and gained one. The other ten sets were stable. The [initial identifiers](../data/review/history/2026-12-22.2/supplement/initial/occurrences.csv) preserve these differences. Each capture represents one observation of a mutable index.
 
-The three [Crossref](https://www.crossref.org/documentation/retrieve-metadata/rest-api/tips-for-using-the-crossref-rest-api/) ranked probes located the [P055 publication](https://doi.org/10.1038/s41541-026-01601-x) at rank 4, [HR-VILAGE descriptor](https://doi.org/10.1038/s41597-026-08752-5) at rank 1 and [Lan collection](https://doi.org/10.12688/f1000research.162267.1) at rank 4. Direct DOI checks found all three in Crossref, one in Europe PMC and none in PubMed. Indexing may change. These were known targets used to choose terms and time windows. All three are separate supplementary leads. The ranked probes are incomplete and too broad for routine promotion.
+The three [Crossref](https://www.crossref.org/documentation/retrieve-metadata/rest-api/tips-for-using-the-crossref-rest-api/) ranked probes located the [P0055 publication](https://doi.org/10.1038/s41541-026-01601-x) at rank 4, [HR-VILAGE descriptor](https://doi.org/10.1038/s41597-026-08752-5) at rank 1 and [Lan collection](https://doi.org/10.12688/f1000research.162267.1) at rank 4. Direct DOI checks found all three in Crossref, one in Europe PMC and none in PubMed. Indexing may change. These were known targets used to choose terms and time windows. All three are separate supplementary leads. The ranked probes are incomplete and too broad for routine promotion.
 
 ## Reproduce the checks
 

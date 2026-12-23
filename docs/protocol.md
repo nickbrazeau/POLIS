@@ -1,8 +1,10 @@
 # Living review protocol
 
-**Protocol 1.0 · 22 December 2026**
+**Protocol 1.1 · 23 December 2026**
 
-**Review question** Which published or registered human influenza challenge cohorts have repeated host-response measurements, which public records describe them, and which measurements can be traced to a reusable, nonduplicated release?
+This [scope amendment](vaccination.md) adds study-assigned influenza vaccination as an eligible exposure. It retains the longitudinal outcome rule and the controlled infection pathway in [protocol 1.0](https://github.com/nickbrazeau/POLIS/blob/406bf3f863dfcdd108560fbd5dbee00c0628411b/docs/protocol.md). It precedes any independent screening decisions. The [v2 process proposal](protocol-v2-draft.md) remains a draft.
+
+**Review question** Which human studies of controlled influenza infection or trial-assigned influenza vaccination have repeated host-response measurements, which public records describe them, and which measurements can be traced to a reusable, nonduplicated release?
 
 This protocol documents a **retrospectively assembled starting map** and sets out the prospective review process. Discovery and preliminary curation preceded this protocol. There is no claimed preregistration, independent certification or completed systematic review. [Current progress](../catalog/review-progress.md) separates the search from independent decisions. The [change log](../CHANGELOG.md) records amendments.
 
@@ -27,13 +29,18 @@ Apply the following rules to the relevant arm. Carry uncertain records forward f
 
 | Domain | Include | Set aside or exclude |
 | --- | --- | --- |
-| Population and design | Human volunteers in a documented controlled influenza study, including eligible arms of intervention studies. No age, country, publication year, sample size or language cutoff at eligibility. | Nonhuman and in vitro work, naturally acquired infections and observational household exposure alone. |
-| Exposure | Documented wild-type seasonal influenza A, initially H1N1 and H3N2. Prior vaccination or treatment is an arm variable. | Vaccine-only or live attenuated vaccine exposure, influenza B and other subtypes remain outside this edition’s primary synthesis. Preserve leads for scope amendments. |
-| Host outcome | A molecular, immune, cellular, physiological or other host response measured at two or more distinct visits with repeated observation of at least a subset of the same participants. Baseline can count as a visit. | Cross-sectional only, pathogen-only measurements or no separable repeated host outcome. Retain clinical companions as supporting evidence. |
+| Population and design | Human participants in an interventional study. Randomization is useful evidence of assignment, but single-group and nonrandomized trials can also qualify. No eligibility cutoff for age, country, publication year, sample size or language. | Nonhuman or in vitro work, natural experiments, routine or self-selected vaccination, observational comparisons by vaccine history and studies relying on community exposure alone. |
+| Controlled infection | Documented controlled wild-type seasonal influenza A infection challenge, initially H1N1 and H3N2. Check vaccination and subsequent infection as distinct exposures. | Keep influenza B infection, other subtypes and uncertain challenge definitions as leads outside the first infection synthesis. |
+| Assigned vaccine | The study protocol assigns influenza vaccination as the intervention. Vaccination itself can be the challenge. Include eligible seasonal, multivalent and live attenuated vaccine arms. A subsequent deliberate infection is unnecessary. | Prior vaccination status alone, attendance at a vaccination clinic, policy changes, vaccine uptake, ecological comparisons or natural infection surveillance do not establish a vaccine challenge. A live attenuated vaccine is assessed on the vaccination pathway. |
+| Host outcome | A molecular, immune, cellular, physiological or other host response measured at two or more distinct visits with repeated observation of at least a subset of the same participants. Baseline can count as a visit. For a vaccination response at least one measurement must follow the assigned vaccine. Two post-vaccination visits can qualify. | Cross-sectional only, pathogen-only measurements or no separable repeated host outcome. Retain clinical companions as supporting evidence. |
 | Evidence | A report or deposit that establishes an eligible arm or contributes original data or indispensable linkage evidence for it. Multiple reports may describe one study. | Reviews, methods references and secondary analyses with no new eligible evidence are citation leads. Registrations without evidence of completed observations remain under follow-up. |
 | Access | Study eligibility is assessed regardless of the presence of a download or the result of a data-access request. | Limit the public collation track to documented source listings. Evaluate use and redistribution independently of scientific inclusion. |
 
-Check the primary paper, supplement, registration, study description and repository for agreement. Subtype, an informal study label or the term “challenge” alone does not establish wild-type status. Record the exact source and location supporting the determination. If definitions conflict, use `unclear` pending adjudication. Split mixed populations only when supported by a documented assignment. Distinguish demonstrated inseparability from absence of a publicly downloadable key.
+**Apply the two exposure rules separately.** In a sequential trial, record which observations follow vaccination and which follow controlled infection. Evaluate the vaccination period up to the next intervention, and any separable infection period, against their own evidence. Keep placebo and comparison groups linked to their trial. Do not count the same people twice or infer a vaccine response from infection measurements alone. If a trial also monitors natural infection, only a distinct protocol-assigned vaccination response can qualify. Set aside the natural-exposure comparison.
+
+For vaccination, locate the assignment in a trial description and repeated host observations in a report, results record or deposit. Distinguish planned measurements from observed ones. A title containing “vaccine” or two sample dates from different people is insufficient. An observational vaccine study remains excluded even if it has paired samples. See [examples and open questions](vaccination.md#how-to-apply-the-amendment).
+
+Check the primary paper, supplement, registration, study description and repository for agreement. For the infection pathway, subtype, an informal study label or the term “challenge” alone does not establish wild-type status. Record the exact source and location supporting the determination. If definitions conflict, use `unclear` pending adjudication. Split mixed populations only when supported by a documented assignment. Distinguish demonstrated inseparability from absence of a publicly downloadable key.
 
 ## Discovery and reproducibility
 
@@ -50,6 +57,8 @@ Use the [exact query table](../data/review/queries.csv), [per-query run manifest
 
 Search from inception wherever no individual query specifies a date. Use no language filter. English search terms and database indexing may underrepresent other languages. Obtain appropriate translation for potentially relevant reports. Record unavailable reports and the limits of retrieved evidence.
 
+**Vaccination discovery.** Queries `vp1` and `vp2` cover complementary PubMed terminology, `vg1` searches GEO and `vc1` searches ClinicalTrials.gov. Trace the [linked publication identifiers](../data/review/vaccine_links.csv) and preserve [earlier triage flags](../data/review/reassessment.csv). The [amendment record](vaccination.md#what-the-search-can-miss) documents limits, including incomplete coverage of nonrandomized, non-omics and older vaccine trials.
+
 **Search quality check.** At baseline, PubMed reported 12 phrases missing from its phrase index in `pm1`, `pm4`, `pm5` and `pm6`. Following [PubMed search guidance](https://pubmed.ncbi.nlm.nih.gov/help/), the review used zero-distance proximity for those phrases. Proximity permits adjacent words in any order. Review the [pilot queries](../data/review/history/2026-12-22-pilot/queries.csv), [warnings](../data/review/history/2026-12-22-pilot/phrase-warnings.json) and [changes to the baseline](../data/review/history/2026-12-22-pilot/to-baseline.csv). The revision added 16 PubMed IDs and lost none. Two were already cited. The pilot and baseline are alternative runs, never additive sources.
 
 **Supplementary identification.** Add public citations from the [bibliography](../data/review/bibliography.csv), [release ledger](../data/releases.csv) and [additional study sources](../data/review/additional.csv). The historical search traces [Carrat et al.](https://pubmed.ncbi.nlm.nih.gov/18230677/) and the [Adams-Phipps review](https://pmc.ncbi.nlm.nih.gov/articles/PMC9938741/) with the [pinned historical workbook](https://github.com/1DaySooner/HCTSystematicReview/blob/7df469c05b0e73b4232847268c4080260866013c/dataset.xlsm). [Historical references](../data/historical.csv) record the source reference numbers, worksheet rows and preliminary links. Do not add these again to the queue total. The public [Duke study descriptions](https://medicine.duke.edu/divisions/infectious-diseases/research/institutes-and-labs/center-infectious-disease-diagnostics-1) and [Liu study table](https://pmc.ncbi.nlm.nih.gov/articles/PMC4722633/#Tab1) support the Woods crosswalk.
@@ -57,6 +66,8 @@ Search from inception wherever no individual query specifies a date. Use no lang
 At each update trace references and citing reports for eligible studies and relevant reviews, trial registrations, data-availability statements, corrections, retractions and related accessions. Record the discovery route, identifiers and evidence URL for each new lead. Check the continued availability and identity of old resources even when search IDs do not change. Manually identified records are reproducible as a saved ledger. The original browsing sequence and every discarded lead cannot be reconstructed.
 
 ## Independent screening
+
+[screening.csv](../catalog/screening.csv) shows the status of each source identifier. The [review folder guide](../data/review/README.md) explains the screening workload, batch assignments and decision ledger. The current procedure uses two independent humans at both stages. Any change to initial human screening must be dated and documented before use.
 
 1. **Freeze a version.** Have a second information specialist or reviewer critique search syntax, filters, coverage gaps and missed known papers. Pilot the eligibility rules on a common, varied set of records. Discuss ambiguous definitions, document amendments and repeat affected decisions.
 2. **Screen independently.** Two distinct reviewers use separate worksheets without prefilled judgments. Assess titles, abstracts, registry summaries or repository descriptions. Use `advance` for any potentially relevant or uncertain record. Only clear exclusions receive `exclude`. Keep a public URL, precise locator, date and reviewer code.
@@ -68,8 +79,8 @@ At each update trace references and citing reports for eligible studies and rele
 | --- | --- | --- |
 | 1 | `duplicate` | Another record represents the same evidence item. Supply the retained database and identifier. Similar cohorts or separate publications on the same participants are insufficient. |
 | 2 | `nonhuman` | No eligible human study population. |
-| 3 | `wrong_exposure` | No qualifying experimental arm, such as natural infection or vaccination alone. |
-| 4 | `wrong_influenza` | Wrong virus, type or subtype under the current definition. |
+| 3 | `wrong_exposure` | No qualifying experimental arm, including natural infection alone or observational vaccination without trial assignment. |
+| 4 | `wrong_influenza` | Wrong virus or ineligible type or subtype for the relevant pathway. A multivalent influenza vaccine can qualify independently of the infection subtype rule. |
 | 5 | `no_longitudinal_host_data` | Affirmative evidence that the study lacks a qualifying repeated host measurement. |
 | 6 | `inseparable_arm` | After full assessment the relevant arm cannot be distinguished for this synthesis. |
 | 7 | `no_primary_evidence` | No new eligible observations or essential linkage information. Preserve useful background citations. |
@@ -78,7 +89,7 @@ Consult the [contributor instructions](../CONTRIBUTING.md) for worksheet command
 
 ## Extraction, appraisal and synthesis
 
-An extractor and an independent checker should verify each included record. Capture citation, year basis, study and protocol IDs, arm and setting, eligibility criteria, allocation, study dates, population definitions, repeated participants, missing visits, specimen, assay, measurement units, source versions, public file status, use terms, conflicts and record-level source locators. Preserve discrepancies and the evidence behind each resolution. Never substitute planned registry enrollment for actual study flow or profiled participants.
+An extractor and an independent checker should verify each included record. Capture citation, year basis, study and protocol IDs, arm and setting, eligibility criteria, allocation, study dates, population definitions, repeated participants, missing visits, specimen, assay, measurement units, source versions, public file status, use terms, conflicts and record-level source locators. Preserve discrepancies and the evidence behind each resolution. Never substitute planned registry enrollment for actual study flow or profiled participants. Use the [population glossary and worked examples](../catalog/populations.md) with each claim’s specific definition.
 
 For each proposed study–release link record **supported**, **uncertain** or **conflicting** with evidence for the following domains.
 

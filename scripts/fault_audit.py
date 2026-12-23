@@ -15,7 +15,7 @@ import sys
 import tempfile
 
 from catalog import BASE, ROOT, catalog, require
-from fault_cases import SEED, code_cases, controls, data_cases, formatting_cases, sampled_cases
+from fault_cases import SEED, code_cases, controls, current_case, data_cases, formatting_cases, sampled_cases
 from screening import FIELDS, as_csv
 
 FILES = (
@@ -145,7 +145,8 @@ def inject(root, case):
         if case.change == 'delete':
             records.remove(row)
         elif case.change == 'duplicate':
-            records.append(dict(row, polis_id='P097'))
+            new_id = max(int(r['polis_id'][1:]) for r in records) + 1
+            records.append(dict(row, polis_id=f'P{new_id:04d}'))
         else:
             for field, replacement in case.change.items():
                 initial = row[field]
@@ -241,7 +242,7 @@ def run_one(source, case, suite, browser=False, channel='chrome'):
 def cases(d, seed):
     result = [*controls(), *data_cases(), *sampled_cases(d, seed), *formatting_cases(), *code_cases()]
     require(len(result) == len({c.code for c in result}), 'Repeated experiment ID')
-    return result
+    return [current_case(d, c) for c in result]
 
 
 def main():

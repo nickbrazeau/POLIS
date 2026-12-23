@@ -1,4 +1,4 @@
 accession,basis,decision,url
 GSE68310,Prospective respiratory illness cohort,Exclude natural infection,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE68310
-GSE117580,LAIV or vaccinated groups in a pneumococcal study,Exclude vaccine exposure,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE117580
-GSE194378,Influenza vaccination after prior COVID-19,Exclude vaccine exposure,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE194378
+GSE117580,LAIV or vaccinated groups in a pneumococcal study,Check trial assignment and paired host outcomes,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE117580
+GSE194378,Influenza vaccination after prior COVID-19,Check trial assignment and paired host outcomes,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE194378

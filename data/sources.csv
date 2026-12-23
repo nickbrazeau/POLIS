@@ -31,7 +31,7 @@ GIURGEA,Paper,Giurgea • pooled study table,https://pmc.ncbi.nlm.nih.gov/articl
 GIURGEA-REF,Review,Giurgea • references 19 and 23 to 25,https://api.crossref.org/works/10.1093/infdis/jiab422
 HCT,Review,Adams-Phipps et al. (2023) • challenge trial review,https://pmc.ncbi.nlm.nih.gov/articles/PMC9938741/
 HCT-DATA,Review,1Day Sooner • Included sheet at 7df469c,https://github.com/1DaySooner/HCTSystematicReview/blob/7df469c05b0e73b4232847268c4080260866013c/dataset.xlsm
-HR,Backbone,HR-VILAGE-3K3M • study metadata,https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/blob/c68349578b97af04d1102eac5ad9f30f85362c53/study_meta.csv
+HR,Repository,HR-VILAGE-3K3M • study metadata,https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/blob/c68349578b97af04d1102eac5ad9f30f85362c53/study_meta.csv
 HRA-CC,Ethics summary,UK HRA • CC-42344,https://www.hra.nhs.uk/planning-and-improving-research/application-summaries/research-summaries/phase-2a-study-of-antiviral-activity-of-cc-42344-in-a-human-viral-challenge-model-in-healthy-adults/
 HRA-CD,Ethics summary,UK HRA • CD388,https://www.hra.nhs.uk/planning-and-improving-research/application-summaries/research-summaries/phase-2a-study-of-the-prophylactic-antiviral-activity-of-cd388-in-an-influenza-challenge-model/
 HRA-CR,Ethics summary,UK HRA • F21-CLD-203,https://www.hra.nhs.uk/planning-and-improving-research/application-summaries/research-summaries/f21-cld-203-cr9114-human-influenza-a-challenge-model/
@@ -39,9 +39,9 @@ HRA-CT,Ethics summary,UK HRA • CT-P27,https://www.hra.nhs.uk/planning-and-impr
 HRA-P,Ethics summary,UK HRA • Prometheus,https://www.hra.nhs.uk/planning-and-improving-research/application-summaries/research-summaries/prometheus/
 HRA-PUR,Ethics summary,UK HRA • PUR003,https://www.hra.nhs.uk/planning-and-improving-research/application-summaries/research-summaries/dose-ranging-double-blind-placebo-controlled-study-of-inhaled-pur003/
 HRCIT,Repository,HR-VILAGE • versioned repository,https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/tree/c68349578b97af04d1102eac5ad9f30f85362c53/
-HROVER,Backbone,HR-VILAGE duplicate map,https://github.com/XuejunSun98/HR-VILAGE-3K3M/blob/c8d0eb9616f2ad60f30c9882928798a9cd209130/README.md
+HROVER,Repository,HR-VILAGE duplicate map,https://github.com/XuejunSun98/HR-VILAGE-3K3M/blob/c8d0eb9616f2ad60f30c9882928798a9cd209130/README.md
 HRPAPER,Paper,Sun et al. • HR-VILAGE-3K3M,https://arxiv.org/abs/2505.14725
-HRPUB,Backbone,HR-VILAGE-3K3M • study citations,https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/blob/c68349578b97af04d1102eac5ad9f30f85362c53/study_citations.csv
+HRPUB,Repository,HR-VILAGE-3K3M • study citations,https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/blob/c68349578b97af04d1102eac5ad9f30f85362c53/study_citations.csv
 ISRCTN13284643,Registry,ISRCTN13284643,https://www.isrctn.com/ISRCTN13284643
 ISRCTN13559330,Registry,ISRCTN13559330,https://www.isrctn.com/ISRCTN13559330
 ISRCTN13789612,Registry,ISRCTN13789612,https://www.isrctn.com/ISRCTN13789612
@@ -397,3 +397,11 @@ AE-15137,Repository,BioStudies • E-MTAB-15137 study description,https://www.eb
 AE-12993,Repository,BioStudies • E-MTAB-12993 study description,https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-12993
 LAN-COLLECTION,Paper,Lan et al. • curated respiratory transcriptome collection (version 1),https://doi.org/10.12688/f1000research.162267.1
 EGA-ANC,Repository,EGA • ancillary study and dataset listing,https://ega-archive.org/studies/EGAS50000001677
+PMID24495909,Paper,Cao et al. • Pediatric TIV and LAIV,https://pubmed.ncbi.nlm.nih.gov/24495909/
+GSE52005,Repository,GSE52005 • Pediatric TIV and LAIV,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE52005
+PMID26755593,Paper,Nakaya et al. • Childhood TIV comparison,https://pubmed.ncbi.nlm.nih.gov/26755593/
+GSE74975,Repository,GSE74975 • Childhood TIV comparison,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE74975
+PMID38052824,Paper,Thwaites et al. • Adult LAIV response,https://pubmed.ncbi.nlm.nih.gov/38052824/
+GSE230494,Repository,GSE230494 • Adult LAIV response,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE230494
+NCT04110366,Registry,NCT04110366,https://clinicaltrials.gov/study/NCT04110366
+PMID36350017,Paper,Eiden et al. • M2SR immunogenicity,https://pubmed.ncbi.nlm.nih.gov/36350017/

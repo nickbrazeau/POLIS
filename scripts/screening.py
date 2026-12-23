@@ -78,6 +78,12 @@ def candidates(d):
     for h in d['hits']:
         db, key = h['database'], h['identifier']
         add(db, key, LINKS[db].format(quote(key, safe='/.-_')), 'Search', h['query_ids'])
+    from vaccine_links import CITATIONS
+
+    for entry in d.get('vaccine_links', []):
+        for field, label in CITATIONS.items():
+            for pmid in entry[field]:
+                add('PubMed', pmid, LINKS['PubMed'].format(pmid), label + ' · ' + entry['identifier'])
     for p in d['bibliography']:
         add('PubMed', p['pmid'], LINKS['PubMed'].format(p['pmid']), 'Cited literature')
     for notice in d.get('notices', []):
@@ -289,6 +295,14 @@ def reconcile(d, decisions=None, *, as_of=None):
         included=included,
         duplicates_among_exclusions=len(duplicates),
     )
+    # Count outstanding readings separately from records and third-person adjudications.
+    flow['workload'] = {
+        stage: dict(
+            readings=2 * totals[stage + '_unreviewed'] + totals[stage + '_one_review'],
+            disagreements=totals[stage + '_conflict'],
+        )
+        for stage in OPTIONS
+    }
     stages = flow['stages']
     require(
         min(stages.values()) >= 0
@@ -309,13 +323,24 @@ def reconcile(d, decisions=None, *, as_of=None):
     return list(records.values()), flow
 
 
-def worksheet(d, reviewer, stage='screen', role='reviewer'):
+def batch_rows(records, batch):
+    """Partition the full sorted queue before filtering by stage, status or reviewer."""
+    if batch is None:
+        return records
+    require(isinstance(batch, str) and re.fullmatch('[1-9][0-9]*/[1-9][0-9]*', batch),
+            'Use --batch I/N, for example 1/40')
+    i, n = map(int, batch.split('/'))
+    require(1 <= i <= n <= len(records), 'Batch number or count outside the queue')
+    return sorted(records, key=record_key)[i - 1::n]
+
+
+def worksheet(d, reviewer, stage='screen', role='reviewer', *, batch=None):
     require(re.fullmatch('[A-Z][A-Z0-9_-]{1,19}', reviewer), 'Use an uppercase reviewer code')
     require(stage in OPTIONS and role in ROLES, 'Invalid stage or role')
     seen = {record_key(r) for r in d['decisions'] if r['stage'] == stage and r['reviewer'] == reviewer}
     records, _ = reconcile(d)
     allowed = ['conflict'] if role == 'adjudicator' else ['unreviewed', 'one_review']
-    for r in records:
+    for r in batch_rows(records, batch):
         if r['stage'] == stage and r['status'] in allowed and record_key(r) not in seen:
             # Exclude prior votes, catalog links, dispositions and other reviewers' names.
             yield dict(
@@ -405,6 +430,7 @@ def main():
     export = commands.add_parser('export', help='Write an independent worksheet')
     export.add_argument('output', type=Path)
     export.add_argument('--reviewer', required=True)
+    export.add_argument('--batch', metavar='I/N', help='One of N fixed batches in this edition (e.g. 1/40)')
     export.add_argument('--material', type=Path, help='Local cache prepared by materials.py')
     export.add_argument('--stage', choices=OPTIONS, default='screen')
     export.add_argument('--role', choices=ROLES, default='reviewer')
@@ -448,7 +474,7 @@ def main():
         args.output = private(args.output)
         fields = FIELDS
         if args.command == 'export':
-            rows = list(worksheet(d, args.reviewer, args.stage, args.role))
+            rows = list(worksheet(d, args.reviewer, args.stage, args.role, batch=args.batch))
             if args.material:
                 from materials import read_cache
 

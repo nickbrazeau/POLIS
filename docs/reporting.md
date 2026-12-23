@@ -1,6 +1,6 @@
 # What POLIS can report
 
-**Edition 2026-12-22.2 · 22 December 2026** · [Protocol in force](protocol.md) · [Record flow](../catalog/selection-flow.svg) · [Contributors and review status](ai-and-governance.md)
+**Edition 2026-12-23.1 · 23 December 2026** · [Protocol in force](protocol.md) · [Record flow](../catalog/selection-flow.svg) · [Contributors and review status](ai-and-governance.md)
 
 POLIS is a public evidence map with a prospective review plan. Its current outputs describe records and public metadata. The right-hand column below lists the gaps a future review must address. A filled row does not establish compliance. The checklist numbers refer to the cited guidance. The descriptions and judgments are POLIS's own.
 
@@ -13,15 +13,15 @@ The [PRISMA extension for scoping reviews](https://www.prisma-statement.org/scop
 | 1 | The [front page](../README.md) identifies a public evidence map. | Reserve a completed-review title for a completed process. |
 | 2 | The [catalog summary](../catalog/README.md) and [progress report](../catalog/review-progress.md) give counts by unit. | No structured review abstract or final results. |
 | 3–4 | The [question and objectives](protocol.md#objectives-and-units) address repeated host measures, public releases and overlapping reports. | Update the rationale at each approved release. |
-| 5 | [Protocol 1.0](protocol.md), [draft v2](protocol-v2-draft.md) and [amendments](../CHANGELOG.md) distinguish initial curation from proposed work. | No prospective registration or dated human approval. |
-| 6 | [Eligibility](protocol-v2-draft.md) preserves longitudinal observation in the same people and separates broader leads. | Calibration, interpretation of ambiguous evidence and formal arm decisions remain open. |
+| 5 | [Protocol 1.1](protocol.md), [draft v2](protocol-v2-draft.md) and [amendments](../CHANGELOG.md) distinguish initial curation from proposed work. | No prospective registration or dated human approval. |
+| 6 | [Eligibility](protocol.md#eligibility-for-the-first-synthesis) includes assigned vaccination, preserves longitudinal observation in the same people and separates broader leads. | Calibration, interpretation of ambiguous evidence and formal arm decisions remain open. |
 | 7–8 | The [search reporting record](search-reporting.md) follows all 16 PRISMA-S items. The [search history](search-validation.md) records dates, amendments, overlaps and feasibility checks. | Initial manual browsing cannot be reconstructed in full. Search peer review, independent validation, more sources and language coverage need work. |
 | 9 | [Worksheet and adjudication procedures](../CONTRIBUTING.md) describe two reviewers, a separate adjudicator and reopening. | No independent votes. Preliminary triage cannot supply formal exclusions. |
 | 10–11 | The [dictionary](data-dictionary.md), [population claims](../data/counts.csv) and [field-check tool](../scripts/assessment.py) identify entities, units, locators and questions. | No independent field comparison, translations or adjudicated extraction yet. |
 | 12 | The [protocol](protocol.md) specifies six domains per study–release link. | No completed independent appraisals. The chosen domains address data usability and identity. |
 | 13 | The [catalog](../catalog/README.md) separates disposition, availability and study linkage. | Do not add participants across reports or pool effects from the map. |
 | 14 | [Record-level accounting](../catalog/review-progress.md) reconciles the structured hits and supplementary queue. | A final flow needs reports sought, retrieved, assessed or unavailable, explicit exclusions and distinct eligible studies after linkage. |
-| 15 | [Evidence records](../catalog/evidence.md), [relationships](../catalog/relationships.csv) and [groups](../data/review/groups.csv) give source characteristics and examples. | The 95 preliminary records do not define 95 distinct eligible studies. Group coverage is partial. |
+| 15 | [Evidence records](../catalog/evidence.md), [relationships](../catalog/relationships.csv) and [groups](../data/review/groups.csv) give source characteristics and examples. | The preliminary records may share cohorts or describe ineligible arms. Group coverage is partial. |
 | 16 | [Metadata audit](metadata-audit.md) and [correction log](../data/review/corrections.csv) identify discrepancies. | Source checks cannot stand in for independent appraisals. |
 | 17–18 | [Counts with locators](../data/counts.csv) and [coverage graphic](../catalog/figure-1.svg) show descriptive findings by unit. | No eligible-arm synthesis, treatment comparison or effect estimate. |
 | 19–21 | [Coverage limits](search-validation.md), [measurement gaps](metadata-audit.md) and [next actions](open-data-plan.md) describe what is known and unresolved. | Selection, publication, language, affiliation and access bias remain possible. The data do not establish how many cohorts can be combined. |

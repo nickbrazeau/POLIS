@@ -296,7 +296,7 @@ class FlowAndGroups(unittest.TestCase):
         self.assertTrue(any(e['relationship'] == 'Subset of' for e in edges(D)))
         for change in (
             {'claim_ids': ['C999']},
-            {'polis_id': 'P005'},
+            {'polis_id': 'P0005'},
             {'source_ids': ['HR']},
             {'group_kind': 'Case'},
             {'locator': None},
@@ -318,6 +318,11 @@ class Assessment(LocalTest):
         self.assertEqual(len({assessment.task_key(p) for p in tasks}), len(tasks))
         self.assertEqual(sum(p['kind'] == 'count' for p in tasks), len(D['counts']))
         self.assertTrue(all(not set(p).intersection(assessment.ANSWER) for p in tasks))
+        for field, prompt in [('arm_and_scope', 'assignment evidence'),
+                              ('repeated_host_measures', 'same people')]:
+            subset = [p for p in tasks if p['kind'] == 'record' and p['field'] == field]
+            self.assertEqual(len(subset), len(D['studies']))
+            self.assertTrue(all(prompt in p['question_context'] for p in subset))
         self.assertEqual(
             sum(p['kind'] == 'link' for p in tasks), 6 * sum(len(r['study_ids']) for r in D['releases'])
         )

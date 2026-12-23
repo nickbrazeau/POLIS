@@ -13,6 +13,7 @@ import re
 import sys
 from xml.etree import ElementTree
 
+from audit_frame import frozen
 from catalog import DATA, catalog, require
 from integrity import VOCAB
 from materials import clean, entrez, pubmed, read_cache, trials
@@ -191,7 +192,7 @@ def main():
         '--cache', type=Path, help='Use a local materials.py file instead of live services'
     )
     args = parser.parse_args()
-    d = catalog()
+    d = catalog() if args.capture else frozen()
     if args.cache and not args.capture:
         parser.error('--cache requires --capture')
     try:

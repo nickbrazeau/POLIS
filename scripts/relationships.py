@@ -6,7 +6,7 @@ from screening import as_csv
 QUESTIONS = {
     'Await results': 'Is there evidence of actual observations for an eligible arm?',
     'Definition review': 'Which exposure definition applies to each observed arm?',
-    'LAIV only': 'Retain for context. Is there a distinct qualifying study arm?',
+    'Verify vaccination': 'Was influenza vaccination assigned in the trial, with repeated host responses in the same participants and at least one post-vaccination observation?',
     'Other subtype': 'Identify the subtype and preserve the lead for a possible scope amendment.',
     'Outside scope': 'Keep comparator evidence separate from the influenza analysis.',
     'Registry wording': 'Compare the planned exposure with a report of the observed study.',
@@ -169,6 +169,7 @@ def crosswalk(d):
 def scope_rows(d):
     """Carry forward only the evidence already coded. No enrollment or access proxy votes."""
     sources = indexed(d['sources'], 'source_id')
+    vaccine = indexed(d['vaccine_evidence'], 'polis_id')
     for r in d['studies']:
         pid = r['polis_id']
         groups = [s['group_id'] for s in d['groups'] if s['polis_id'] == pid]
@@ -180,15 +181,17 @@ def scope_rows(d):
         yield dict(
             polis_id=pid,
             inventory_status=r['disposition'],
+            pathway=r['pathway'],
             group_ids=groups,
             scope_prompt=r['scope_check'],
             scope_sources=r['scope_sources'],
             source_types=kinds,
-            direct_locator=d['report_checks']['wording'].get(pid, {}).get('locator')
+            direct_locator=vaccine.get(pid, {}).get('assignment_locator')
+            or d['report_checks']['wording'].get(pid, {}).get('locator')
             or ' / '.join(x['locator'] for x in references)
             or 'Review required',
             question=QUESTIONS[r['scope_check']],
-            repeated_host_evidence='Unassessed',
+            repeated_host_evidence=vaccine.get(pid, {}).get('repeated_host_locator', 'Unassessed'),
             release_candidates=[x['accession'] for x in releases if x['role'] == 'Dataset'],
             public_listings=[
                 x['accession'] for x in releases if x['role'] == 'Dataset' and x['access'] == 'Open'

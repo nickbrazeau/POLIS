@@ -1,6 +1,6 @@
 {
-  "protocol_version": "1.0",
-  "scope": "Longitudinal human host response to controlled wild-type influenza challenge",
+  "protocol_version": "1.1",
+  "scope": "Longitudinal human host response to controlled influenza infection or trial-assigned influenza vaccination",
   "columns": {
     "studies.csv": [
       "polis_id",
@@ -8,7 +8,6 @@
       "programme",
       "year",
       "year_basis",
-      "layer",
       "disposition",
       "subtype",
       "design",
@@ -17,7 +16,8 @@
       "evidence_note",
       "source_ids",
       "scope_check",
-      "scope_sources"
+      "scope_sources",
+      "pathway"
     ],
     "sources.csv": [
       "source_id",
@@ -74,16 +74,6 @@
       "owner_role",
       "status",
       "next_step"
-    ],
-    "hr_vilage.csv": [
-      "polis_id",
-      "hr_id",
-      "accession",
-      "platform",
-      "specimen",
-      "subjects",
-      "observations",
-      "observed_days"
     ],
     "historical.csv": [
       "source_id",
@@ -280,6 +270,52 @@
       "pmid",
       "notice_type",
       "related_pmid"
+    ],
+    "review/hr_vilage.csv": [
+      "polis_id",
+      "hr_id",
+      "accession",
+      "platform",
+      "specimen",
+      "subjects",
+      "observations",
+      "observed_days"
+    ],
+    "review/legacy_ids.csv": [
+      "previous_id",
+      "polis_id"
+    ],
+    "review/reassessment.csv": [
+      "database",
+      "identifier",
+      "prior_edition",
+      "prior_decision",
+      "trigger"
+    ],
+    "review/vaccine_links.csv": [
+      "database",
+      "identifier",
+      "study_type",
+      "allocation",
+      "geo_pmids",
+      "result_pmids",
+      "derived_pmids",
+      "checked_on"
+    ],
+    "review/vaccine_evidence.csv": [
+      "polis_id",
+      "assignment_locator",
+      "repeated_measure",
+      "repeated_host_locator",
+      "open_question",
+      "source_ids",
+      "checked_on"
+    ],
+    "populations.csv": [
+      "population",
+      "category",
+      "meaning",
+      "caution"
     ]
   }
 }

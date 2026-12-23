@@ -15,13 +15,18 @@ BASE = [
     'sources',
     'releases',
     'counts',
+    'populations',
     'overlaps',
     'requests',
-    'hr_vilage',
     'historical',
     'collation',
 ]
 REVIEW = [
+    'hr_vilage',
+    'legacy_ids',
+    'reassessment',
+    'vaccine_links',
+    'vaccine_evidence',
     'queries',
     'hits',
     'trials',
@@ -44,7 +49,8 @@ REVIEW = [
 ]
 MANY = set(
     'study_ids source_ids scope_sources modalities specimens query_ids subtype claim_ids '
-    'review_sources hct_rows characteristic_names supplementary_files'.split()
+    'review_sources hct_rows characteristic_names supplementary_files '
+    'geo_pmids result_pmids derived_pmids'.split()
 )
 INTEGER = set(
     'records people year subjects observations report_year report_people hits enrollment '
@@ -52,15 +58,21 @@ INTEGER = set(
     'missing_time missing_study_group carrat_reference priority listed_records'.split()
 )
 DISPOSITIONS = {
-    'Documented': 'Evidence of a human influenza A challenge cohort or study family. Eligibility and linkage still require review.',
+    'Documented': 'Evidence of a human influenza challenge or assigned vaccination study or study family. Eligibility and linkage still require review.',
     'Candidate': 'Trial lead, repository family, or analysis with an unresolved parent or evidence gap.',
     'Combined': 'Combined, secondary or follow-up analysis. Keep linked to parent records.',
     'Pipeline': 'Registered or proposed work awaiting results or participant flow.',
-    'Watch': 'Pending scope, other subtype, LAIV or stopped work.',
+    'Watch': 'Pending scope, other subtype or stopped work.',
     'Excluded': 'Outside the current exposure definition. Retained to prevent accidental inclusion.',
     'Anchor': 'Non-influenza comparator. Excluded from the influenza synthesis.',
 }
-LAYERS = ['Backbone', 'External', 'Comparator']
+PATHWAYS = {
+    'Infection challenge': 'Check the controlled influenza infection arm and its repeated host outcomes.',
+    'Vaccine then infection': 'Assess trial vaccination and subsequent controlled infection separately.',
+    'Assigned vaccine': 'The trial assigns influenza vaccination. Deliberate infection is unnecessary.',
+    'Check arms': 'Separate mixed groups, linked studies or uncertain exposure sequences before review.',
+    'Outside scope': 'Observational exposure alone or a non-influenza comparison.',
+}
 ROLES = {
     'Dataset': 'Primary host assay release or designated study data resource.',
     'Companion': 'Clinical, symptom or supporting files.',
@@ -74,12 +86,12 @@ ROLES = {
 }
 ACCESS = {
     'Open': 'Public files or a public file listing were identified. Review licenses and row selection before use.',
-    'Managed': 'The repository requires controlled access.',
+    'Managed': 'Controlled access. The public record describes files that require authorization for a specified use. A listing or login does not confer access or redistribution rights.',
     'Registration': 'The study custodian describes a registration step and terms for access.',
     'Request': 'Apply to the named archive or custodian. No approval is implied.',
     'Check terms': 'An identifier exists. File access or terms still need verification.',
 }
-DEES = ('P001', 'P002', 'P003', 'P004')
+DEES = ('P0001', 'P0002', 'P0003', 'P0004')
 
 
 def require(condition, message):
@@ -110,10 +122,11 @@ def plain_cell(value, key, where):
             and re.fullmatch(r'-?\d+(\|-?\d+)*', value)
         )
         require(numeric, f'{where} spreadsheet formula prefix in {key}')
-    if key != 'query':
-        require(
-            not re.search(r'</?[A-Za-z][^>]*>|\]\s*\(', value), f'{where} unexpected markup in {key}'
-        )
+    # ClinicalTrials.gov permits AREA[Field](terms) in a search expression.
+    markup = re.search(r'</?[A-Za-z][^>]*>', value)
+    if key not in {'query', 'old_query', 'new_query'}:
+        markup = markup or re.search(r'\]\s*\(', value)
+    require(not markup, f'{where} unexpected markup in {key}')
 
 
 def read_table(path, *, columns=None):
@@ -180,7 +193,7 @@ def load_data(folder=DATA):
         ),
         'definitions': {
             'dispositions': DISPOSITIONS,
-            'layers': LAYERS,
+            'pathways': PATHWAYS,
             'roles': ROLES,
             'access': ACCESS,
         },
@@ -202,12 +215,16 @@ def validate_edition(snapshot, schema):
         re.fullmatch(re.escape(stamp) + r'\.[1-9][0-9]*', snapshot.get('version', '') or ''),
         'Edition must be the review date and a positive revision number',
     )
-    for field in ('backbone_revision', 'hct_revision'):
+    for field in ('hr_vilage_revision', 'hct_revision'):
         require(re.fullmatch('[a-f0-9]{40}', snapshot.get(field, '') or ''), f'Unpinned {field}')
 
 
 def validate(d, *, schema_path=DATA / 'schema.json'):
     studies = indexed(d['studies'], 'polis_id')
+    aliases = indexed(d['legacy_ids'], 'previous_id')
+    indexed(d['legacy_ids'], 'polis_id')
+    expected = {f'P{i:03d}': f'P{i:04d}' for i in range(1, 97) if i != 9}
+    require({k: r['polis_id'] for k, r in aliases.items()} == expected, 'Changed legacy study mapping')
     sources = indexed(d['sources'], 'source_id')
     indexed(d['sources'], 'url')
     releases = indexed(d['releases'], 'accession')
@@ -251,7 +268,7 @@ def validate(d, *, schema_path=DATA / 'schema.json'):
         )
     scope = d['snapshot']
     validate_edition(scope, json.loads(schema_path.read_text(encoding='utf-8')))
-    for tag, record in [('backbone_revision', 'HR'), ('hct_revision', 'HCT-DATA')]:
+    for tag, record in [('hr_vilage_revision', 'HR'), ('hct_revision', 'HCT-DATA')]:
         require(scope[tag] in sources[record]['url'], f'Snapshot mismatch for {tag}')
     for table in BASE + REVIEW:
         for i, row in enumerate(d[table], 2):
@@ -285,9 +302,12 @@ def validate(d, *, schema_path=DATA / 'schema.json'):
 
     validate_groups(d)
     for pid, r in studies.items():
-        require(re.fullmatch(r'P\d{3,}', pid), f'Invalid study {pid}')
         require(
-            r['disposition'] in DISPOSITIONS and r['layer'] in LAYERS, f'{pid} invalid classification'
+            re.fullmatch(r'P[0-9]{4}', pid) and pid not in {'P0000', 'P0009'},
+            f'Invalid study {pid}',
+        )
+        require(
+            r['disposition'] in DISPOSITIONS and r['pathway'] in PATHWAYS, f'{pid} invalid classification'
         )
         require(
             all(
@@ -307,16 +327,23 @@ def validate(d, *, schema_path=DATA / 'schema.json'):
             f'{pid} incomplete',
         )
         require(
-            (r['disposition'] == 'Anchor') == (r['layer'] == 'Comparator'), f'{pid} comparator leak'
+            (r['disposition'] == 'Anchor') == bool(set(r['subtype']) & {'HRV', 'RSV', 'SARS-CoV-2'}),
+            f'{pid} comparator leak',
+        )
+        require(
+            (r['pathway'] == 'Outside scope') == (r['disposition'] in {'Excluded', 'Anchor'}),
+            f'{pid} exposure conflicts with disposition',
         )
         require(r['year'] is not None or r['year_basis'].startswith('Undated'), f'{pid} missing year')
-        require((r['layer'] == 'Backbone') == (pid in hr), f'{pid} inconsistent HR membership')
         require(set(r['scope_sources']) <= set(r['source_ids']), f'{pid} missing scope evidence')
         named = set(re.findall(r'\bH[13]N[12]\b', r['name']))
         require(not named or named <= set(r['subtype']), f'{pid} subtype contradicts the catalog label')
         if r['disposition'] == 'Documented':
             require(any(x.startswith('PMID') for x in r['source_ids']), f'{pid} needs a publication')
-            require(set(r['subtype']) <= {'H1N1', 'H3N2', 'Influenza A'}, f'{pid} review scope first')
+            allowed = {'H1N1', 'H3N2', 'Influenza A'}
+            if r['pathway'] == 'Assigned vaccine':
+                allowed.update({'Seasonal vaccine', 'LAIV'})
+            require(set(r['subtype']) <= allowed, f'{pid} review scope first')
     for key, r in releases.items():
         require(r['role'] in ROLES and r['access'] in ACCESS, f'{key} unknown type')
         require((r['records'] is None) == (r['unit'] is None), f'{key} missing count or unit')
@@ -375,11 +402,11 @@ def validate(d, *, schema_path=DATA / 'schema.json'):
     require(
         'HR-VILAGE-3K3M' in releases
         and sum(r['observations'] for r in hr.values()) == releases['HR-VILAGE-3K3M']['records'],
-        'Backbone total mismatch',
+        'HR-VILAGE total mismatch',
     )
     require(
         not set(indexed(d['hr_mixed'], 'accession')).intersection(r['accession'] for r in hr.values()),
-        'Mixed exposure included in backbone',
+        'Mixed exposure included in HR-VILAGE',
     )
     protocols = indexed(d['dee_protocols'], 'polis_id')
     require(set(protocols) == set(DEES), 'Review the DEE crosswalk')
@@ -456,7 +483,7 @@ def validate(d, *, schema_path=DATA / 'schema.json'):
             r['url'] == f'https://clinicaltrials.gov/study/{tid}' and re.fullmatch(r'NCT\d{8}', tid),
             f'{tid} wrong registry link',
         )
-        require(r['decision'] in ('Catalogued', 'Screened out'), f'{tid} invalid registry decision')
+        require(r['decision'] in ('Catalogued', 'Screened out', 'Unresolved'), f'{tid} invalid registry decision')
         require(
             (r['decision'] == 'Catalogued') == bool(r['study_ids']) and r['basis'],
             f'{tid} inconsistent screening decision',
@@ -518,6 +545,9 @@ def validate(d, *, schema_path=DATA / 'schema.json'):
             (item['reuse_status'] == 'Verified') == bool(item['verified_use']),
             f'{key} verified use must match the rights decision',
         )
+    from vaccine_links import validate_review
+
+    validate_review(d)
     validate_run(d)
     from audit_pilot import verify
 
@@ -582,7 +612,7 @@ def statistics(d):
         'catalog_records': len(d['studies']),
         'dispositions': frequency(d['studies'], 'disposition'),
         'documented_by_scope': frequency(documented, 'scope_check'),
-        'documented_by_layer': frequency(documented, 'layer'),
+        'documented_by_pathway': frequency(documented, 'pathway'),
         'documented_by_programme': frequency(documented, 'programme'),
         'documented_by_subtype': dict(
             sorted(Counter(' / '.join(r['subtype']) for r in documented).items())
@@ -590,6 +620,7 @@ def statistics(d):
         'release_records': len(d['releases']),
         'by_role': frequency(d['releases'], 'role'),
         'dataset_access': frequency(primary, 'access'),
+        'managed_roles': frequency([r for r in d['releases'] if r['access'] == 'Managed'], 'role'),
         'open_datasets': resources,
         'open_without_current_metadata': sorted(
             r['accession']

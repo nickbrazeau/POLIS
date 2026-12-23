@@ -81,15 +81,20 @@ def read(path):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('output', type=Path)
-    parser.add_argument('--compare', type=Path, help='Prior map for the same edition')
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument('--compare', type=Path, help='Prior map for the same edition')
+    mode.add_argument('--verify', action='store_true', help='Check an existing map offline')
     args = parser.parse_args()
     try:
         d = catalog()
-        require(not args.output.exists(), 'Choose a new output')
-        rows = list(articles(pmids(d)))
-        args.output.parent.mkdir(parents=True, exist_ok=True)
-        with args.output.open('x', encoding='utf-8', newline='') as f:
-            f.write(as_csv(HEADER, rows))
+        if args.verify:
+            rows = read(args.output)
+        else:
+            require(not args.output.exists(), 'Choose a new output')
+            rows = list(articles(pmids(d)))
+            args.output.parent.mkdir(parents=True, exist_ok=True)
+            with args.output.open('x', encoding='utf-8', newline='') as f:
+                f.write(as_csv(HEADER, rows))
         aliases = validate_aliases(d, rows)
         collisions = {key: sorted(v) for key, v in aliases.items() if len(v) > 1}
         print(
@@ -104,7 +109,8 @@ def main():
             old = indexed(prior, 'pmid')
             different = {k for k, r in indexed(rows, 'pmid').items() if r != old[k]}
             print(f'{len(different)} records changed.', *sorted(different))
-            return int(bool(different))
+            return int(bool(different or collisions))
+        return int(bool(collisions))
     except (OSError, KeyError, ValueError, TypeError) as e:
         print('Identifier check incomplete.', str(e)[:200], file=sys.stderr)
         return 2

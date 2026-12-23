@@ -97,10 +97,10 @@ def verify(page, width, deep=False):
     assert page.locator('#search').evaluate('el=>document.activeElement===el')
     for term in ['GSE299820', 'Barinthus', '38729196', 'NCT03883113', '10.1016/j.celrep.2025.116312']:
         search(term)
-        assert page.locator('#results [data-open="P013"]').count() == 1, term
+        assert page.locator('#results [data-open="P0013"]').count() == 1, term
     search('GSE299820')
     assert rows() == 1
-    page.locator('#results [data-open="P013"]').click()
+    page.locator('#results [data-open="P0013"]').click()
     assert page.locator('#detail').is_visible()
     content = page.locator('#detailBody').text_content()
     assert all(v in content for v in ('145', '118', '114', '755', 'Dryad', 'PRJNA1273890'))
@@ -110,17 +110,17 @@ def verify(page, width, deep=False):
     assert not page.locator('#detail').is_visible()
     search('ICPSR36365.v1')
     assert rows() == 1
-    page.locator('#results [data-open="P088"]').click()
+    page.locator('#results [data-open="P0088"]').click()
     content = page.locator('#detailBody').text_content()
     assert all(v in content for v in ('193', '38', '189', 'Registration', 'Cytokines'))
     page.keyboard.press('Escape')
     for term in ['phs003204', 'GSE306525', 'PRJNA1311046', '41593234']:
         search(term)
-        assert page.locator('#results [data-open="P013"]').count() == 1, term
+        assert page.locator('#results [data-open="P0013"]').count() == 1, term
     search('Pro00006750')
     assert rows() == 1
     search('Pro00019238')
-    assert page.locator('#results tr[data-pid="P003"]').count() == 1
+    assert page.locator('#results tr[data-pid="P0003"]').count() == 1
     search('absentstudy-000000')
     assert rows() == 0 and page.locator('#export').is_disabled()
     page.locator('.empty .linkbutton').click()
@@ -138,7 +138,7 @@ def verify(page, width, deep=False):
         evidence = next(row for row in DATA['access'] if row['accession'] == accession)
         assert evidence['evidence_type'] in page.locator('#results').inner_text()
     search('GSE73072')
-    page.locator('#results [data-open="P001"]').first.click()
+    page.locator('#results [data-open="P0001"]').first.click()
     assert 'Pro00006750' in page.locator('#detailBody').text_content()
     page.locator('#close').click()
     tab('collation')
@@ -148,14 +148,14 @@ def verify(page, width, deep=False):
     if deep:
         with save('#export').open(encoding='utf-8-sig', newline='') as handle:
             result = list(csv.DictReader(handle))
-        assert len(result) == 1 and result[0]['study_ids'] == 'P001|P002|P003|P004'
+        assert len(result) == 1 and result[0]['study_ids'] == 'P0001|P0002|P0003|P0004'
         assert result[0]['acceptance'] and result[0]['url'].startswith('https://')
     page.locator('#reset').click()
     page.locator('#filter1').select_option('Queued')
     assert rows() == METRICS['collation_status']['Queued']
     search('GSE90732')
     assert rows() == 1
-    page.locator('#results [data-open="P006"]').click()
+    page.locator('#results [data-open="P0006"]').click()
     assert 'Data collation' in page.locator('#detailBody').text_content()
     page.locator('#close').click()
     tab('coverage')
@@ -189,7 +189,7 @@ def verify(page, width, deep=False):
     if deep:
         with save('#export').open(encoding='utf-8-sig', newline='') as handle:
             result = list(csv.DictReader(handle))
-        assert len(result) == 1 and result[0]['study_ids'] == 'P006|P020'
+        assert len(result) == 1 and result[0]['study_ids'] == 'P0006|P0020'
         assert result[0]['accession'] == '10.6084/m9.figshare.c.3799267'
         assert 'dc1' in result[0]['query_ids'].split('|')
     page.locator('#reset').click()
@@ -199,7 +199,7 @@ def verify(page, width, deep=False):
     page.locator('#reset').click()
     search('GSE306525')
     assert rows() == 1
-    page.locator('#results [data-open="P013"]').click()
+    page.locator('#results [data-open="P0013"]').click()
     assert 'phs003204.v1.p1' in page.locator('#detailBody').text_content()
     page.locator('#close').click()
     tab('history')
@@ -210,8 +210,49 @@ def verify(page, width, deep=False):
     assert rows() == len(DATA['sources'])
     search('10.1038/s41591-026-04483-7')
     assert 'Papargyris' in page.locator('#results').text_content()
-    tab('methods')
+    tab('counts')
+    assert rows() == len(DATA['counts'])
+    page.locator('#filter2').select_option('P0015')
+    assert rows() == sum('P0015' in r['study_ids'] for r in DATA['counts'])
+    page.locator('#filter0').select_option('Challenged')
+    assert rows() == 1
+    assert 'Subset of C081' in page.locator('#results').inner_text()
+    page.locator('#results summary').click()
+    assert 'Receipt does not establish infection' in page.locator('#results').inner_text()
+    layout()
     if deep:
+        with save('#export').open(encoding='utf-8-sig', newline='') as handle:
+            exported = list(csv.DictReader(handle))
+        assert len(exported) == 1 and exported[0]['claim_id'] == 'C082'
+        assert exported[0]['people'] == '71' and exported[0]['meaning']
+    tab('studies')
+    page.locator('#filter1').select_option('Assigned vaccine')
+    assert rows() == sum(r['pathway'] == 'Assigned vaccine' for r in DATA['studies'])
+    page.locator('#results [data-open="P0099"]').click()
+    content = page.locator('#detailBody').inner_text()
+    assert all(x in content for x in ('Assignment', 'Repeated observations', 'GSE230494', 'NCT04110366'))
+    layout()
+    page.keyboard.press('Escape')
+    page.locator('#reset').click()
+    search('p013')
+    assert page.locator('#results [data-open="P0013"]').count() == 1
+    tab('releases')
+    page.locator('#filter1').select_option('Managed')
+    assert rows() == sum(METRICS['managed_roles'].values())
+    assert 'controlled access' in page.locator('#explanation').inner_text()
+    page.locator('#filter0').select_option('Dataset')
+    assert rows() == METRICS['dataset_access']['Managed']
+    tab('methods')
+    assert 'What screening involves' in page.locator('#results').inner_text()
+    files = page.locator('#results a[href^="../"]').evaluate_all(
+        'els => els.map(el => el.getAttribute("href"))'
+    )
+    assert {'../docs/protocol.md', '../data/review/README.md', '../docs/vaccination.md'} <= set(files)
+    assert all((ROOT / 'catalog' / name).is_file() for name in files)
+    assert f'{DATA["review_status"]["workload"]["screen"]["readings"]:,}' in page.locator('#results').inner_text()
+    if deep:
+        with save('#savePopulations').open(encoding='utf-8-sig', newline='') as handle:
+            assert list(csv.DictReader(handle)) == DATA['populations']
         assert json.loads(save('#saveJSON').read_text(encoding='utf-8')) == DATA
         with save('#saveQueries').open(encoding='utf-8-sig', newline='') as handle:
             queries = list(csv.DictReader(handle))
@@ -219,6 +260,10 @@ def verify(page, width, deep=False):
         page.locator('#results [data-tab="archive"]').click()
         assert rows() == len(DATA['repository_screen'])
     page.goto(CATALOG + '#P007')
+    page.locator('#detail[open]').wait_for()
+    assert page.locator('#drawerid').inner_text().startswith('P0007')
+    page.locator('#close').click()
+    page.goto(CATALOG + '#P0007')
     page.locator('#detail[open]').wait_for()
     assert 'PROMETHEUS' in page.locator('#detailHeading').inner_text()
     assert 'Recruited' in page.locator('#detailBody').inner_text()
@@ -236,6 +281,23 @@ def verify(page, width, deep=False):
             assert not page.locator('#detailBody a[href=""]').count()
             assert page.locator('#detailBody a[href^="https://"]').count() >= 1
             page.keyboard.press('Escape')
+
+
+def verify_figure_spacing(page):
+    """Check text widths after font selection, including the vaccine study names."""
+    page.goto((ROOT / 'catalog/figure-1.svg').as_uri())
+    collisions = page.evaluate("""() => {
+        const all = [...document.querySelectorAll('text')];
+        const labels = all.map(el => ({
+            label: el.textContent, line: el.getAttribute('y'), box: el.getBBox()
+        }));
+        return labels.slice(1).flatMap((b, i) => {
+            const a = labels[i];
+            const gap = b.box.x - a.box.x - a.box.width;
+            return a.line === b.line && gap < 3 ? [[a.label, b.label, gap]] : [];
+        });
+    }""")
+    assert not collisions, collisions
 
 
 def main():
@@ -265,6 +327,8 @@ def main():
             if w == 1390:
                 verify_sentinels(page)
             if not args.sentinels_only:
+                if w == 1390:
+                    verify_figure_spacing(page)
                 verify(page, w, deep=w == 1390)
             assert not issues, issues
             print(f'Passed offline browser checks at {w} × {h}.', flush=True)

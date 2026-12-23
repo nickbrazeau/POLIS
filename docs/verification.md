@@ -1,6 +1,6 @@
 # Verification and maintenance record
 
-**Edition 2026-12-22.2 · 22 December 2026 UTC** · [Changes](../CHANGELOG.md) · [Reporting gaps](reporting.md) · [Running the checks](update.md)
+**Edition 2026-12-23.1 · 23 December 2026 UTC** · [Changes](../CHANGELOG.md) · [Reporting gaps](reporting.md) · [Running the checks](update.md)
 
 The edition is a proposed amendment to a public evidence map. A clean rebuild establishes that the files agree. It does not verify every factual judgment in them. No scheduled maintenance cycles, formal votes, protocol registration, consented appointments, release DOI or permissions for reuse are claimed.
 
@@ -13,15 +13,34 @@ git rev-parse HEAD
 make verify-edition
 python3 scripts/verify_manifest.py --tracked
 python3 scripts/audit_migration.py --check
+python3 scripts/audit_frame.py --check-transition
 python3 tests/browser_check.py
 git status --porcelain
 ```
 
-- `make check` validates and rebuilds all public products in memory, compares their bytes and runs the standard-library tests. `make verify` adds the primary search history, both supplementary attempts and an independent rehash of the manifest. `make verify-edition` also checks the December landing-page log, term comparison and fault reports. It makes no network requests. For later editions preserve the historical checks and point the edition-specific target to the appropriate frozen evidence.
+- `make check` validates the data, rebuilds all public products in memory, compares their bytes and runs the standard-library tests. `make verify` adds primary search history, both supplementary attempts and an independent rehash of the manifest. `make verify-edition` also checks the current PubMed alias ledger, both landing-page logs, and the December 22 term comparison and fault reports. It makes no network requests. Preserve the historical checks when updating edition-specific targets.
 - The manifest comparison requires a Git checkout. The migration comparison requires both historical commits. The other offline checks work on a copy without Git metadata. An empty status after testing confirms that the checkout was unchanged. Keep the version, command, exit status, failed cases, fix and rerun together.
 - For a proposed change, run the offline checks on a new clone of the proposed commit. Exercise all five offline browser sizes after interface changes. Review exports, the displayed search date, all record dialogs and all screening totals. Preserve this as a manual release gate. A future CI job could invoke the same commands on proposed changes, with no credentials or writes to the reviewed branch. No workflow, scheduled job or automatic promotion is installed.
 
+## Checks for 23 December
+
+The [amended protocol](protocol.md) and [search record](vaccination.md) cover assigned influenza vaccination. Preliminary study records, formal eligibility judgments and accessible datasets have separate denominators. The following checks compare identifiers and public metadata. They cannot establish sensitivity, unique participants, scientific validity or reuse rights.
+
+| Check | Result and interpretation |
+| --- | --- |
+| [Identifier migration](../scripts/audit_frame.py) | The [previous catalog](https://github.com/nickbrazeau/POLIS/tree/406bf3f863dfcdd108560fbd5dbee00c0628411b) has 95 study IDs. The [lookup](../data/review/legacy_ids.csv) preserves all of them. The transition check compares identity fields in 26 tables, including 96 earlier population claims, their people counts and 53 release links. It also reconstructs the [214 reassessments](../data/review/reassessment.csv) from the old triage and new searches. See the [change log](../CHANGELOG.md) for new records and wording changes. |
+| [Search and queue](../catalog/review-progress.md) | All 46 searches agreed in two captures. All 3,289 prior queue keys were retained. There were 501 new search identifiers and 179 more distinct PubMed IDs from [publication tracing](../data/review/vaccine_links.csv). The 3,969 keys each belong to one of 40 batches. Two independent initial readings per key would require 7,938 readings across the team. |
+| [Citation aliases](../data/review/history/2026-12-23.1/pubmed-aliases.csv) | The public NCBI summaries for all 3,125 queued PMIDs yielded 4,661 distinct DOI or PMCID values. None pointed to multiple PMIDs. Check reports without aliases, duplicate versions and shared cohorts separately. |
+| [Sources](../data/review/README.md) | Public comparisons matched saved fields for 250 trial registrations and 234 cited papers, the PubMed notice ledger, 24 repository totals, 11 full-text links and 15 GEO field profiles. The [pinned source metadata](../data/review/hr_vilage.csv), [aggregate comparison](metadata-audit.md) and [four public pilot groups](../data/review/pilot.csv) also matched. These checks are limited to the fields recorded. |
+| [Source versions](../data/review/history/2026-12-23.1/versions.json) and [Crossref updates](../data/review/history/2026-12-23.1/updates.json) | All three upstream revisions matched. Of 234 cited papers, 14 lacked a DOI. Crossref matched 218 directly and returned alternate IDs for two. Follow up the unresolved identifiers and the 11 update links. A failed first check of selected [report passages](../data/review/report_checks.json) returned HTTP 429. A later complete check agreed with the earlier aggregate values. |
+| [Landing pages](../data/review/history/2026-12-23.1/links.csv) | Of 97 checks, 69 responded and 24 redirected. Three refused HEAD requests. The [ICPSR record](https://www.icpsr.umich.edu/web/ICPSR/studies/36365/versions/V1), [JAMA article](https://jamanetwork.com/journals/jama/fullarticle/191957) and [CDC record](https://stacks.cdc.gov/view/cdc/248523) could be identified separately. The Zenodo page timed out, but the [public metadata](https://zenodo.org/api/records/17654451) confirmed the version DOI, open listing and 18 file entries. The log retains the original responses. |
+| [Screening material](../CONTRIBUTING.md#prepare-local-review-material) | The local cache supplied a title and summary for 3,692 records, titles alone for 272 and four manual lookups. FlowRepository FR-FCM-Z2NZ remained unreachable after retry. Missing descriptions require follow-up. Text, private worksheets and person-level files are outside this release. No reviewer decision was supplied. |
+
+The [frozen audit inputs](../data/review/history/2026-12-22.2/audit-frame.json) retain earlier IDs, evidence fields and dates required by the old checks. Their digest is verified offline. The transition command above also extracts those fields from the earlier published Git object. An exported copy of that earlier `catalog/polis.json` can be supplied with `--source`. Replaying the earlier fault reports does not evaluate detection rates for the new vaccine evidence.
+
 ## What changed in the tables
+
+**22 December 2026**
 
 The [row comparison](../data/review/history/2026-12-22.2/curation.csv) covers ten edited curation tables. The [comparison script](../scripts/audit_migration.py) reads Git objects at the [baseline](https://github.com/nickbrazeau/POLIS/tree/7331845d3cd267d16ee17632abd58110eb8cf95c) and [amendment](https://github.com/nickbrazeau/POLIS/tree/b20c3dc3d687be9adf9db8e143cdf90707a3188a). It reports the original and amended CSV record numbers with the header at row 1. It compares shared columns by exact value and lists added or retired columns separately. A reordered list or editorial change can therefore appear as a change. The [correction ledger](../data/review/corrections.csv) records the reasons for substantive decisions.
 
@@ -42,6 +61,8 @@ The 80 original claims, 19 overlaps and nine requests previously lacked permanen
 
 ## External evidence checked
 
+**22 December 2026**
+
 | Source | Observed result | Limits and next action |
 | --- | --- | --- |
 | [Upstream revisions](../data/review/history/2026-12-22.2/versions.json) | Three heads matched the revisions for HR-VILAGE, its duplicate map and the historical workbook. The pinned study metadata had 66 rows. All six selected subsets matched. | Check changed files and consequences before advancing any pin. The head comparison alone does not audit workbook contents. |
@@ -56,6 +77,8 @@ The first Crossref attempt stopped on an identifier mismatch. The retained captu
 
 ## Checking the measurement gaps
 
+**22 December 2026**
+
 The [fault audit](fault-testing.md) exposed missing measurement labels that remained syntactically valid. A later, separate [term check](../scripts/audit_terms.py) reads headings and summaries from 230 PubMed records, 109 registrations and 12 GEO series. Two inputs, the reviewer cache and a new live lookup, gave identical [term observations](../data/review/history/2026-12-22.2/terms.csv) and [worklists](../data/review/history/2026-12-22.2/term-review.csv). All 351 identifiers were accounted for. Summaries were available for 330. No abstracts or copied passages are included.
 
 The script compares a published list of patterns with every available title and summary first. It then associates observations with cited PMIDs, linked trials and linked GEO series. It checks the mapped measurement categories and the two specific subtype labels. Broad and unresolved subtype classifications fall outside the term dictionary.
@@ -67,7 +90,7 @@ The script compares a published list of patterns with every available title and 
 
 ## Operating a future update
 
-The [governance record](ai-and-governance.md) identifies the responsibilities and vacant roles. The following is a proposal pending agreement. The primary search ran on 22 December 2026 from 18:09:25 to 18:10:22 UTC. A second complete capture started at 18:13:06 UTC. This tests short-interval repeatability only. No day-separated run or monthly cycle is claimed.
+The [governance record](ai-and-governance.md) identifies the responsibilities and vacant roles. The following is a proposal pending agreement. The original and amended searches each had short-interval replications. On 23 December the team changed the scope and ran a new search. This provides no estimate of performance on a scheduled update cycle.
 
 | Trigger | Responsible role | Record and action |
 | --- | --- | --- |

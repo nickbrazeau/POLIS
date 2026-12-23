@@ -6,6 +6,8 @@ Reviewed against [edition 2026-12-22.1](https://github.com/nickbrazeau/POLIS/tre
 
 **Proceed with corrections and reviewer preparation. Keep POLIS an evidence map.** The strongest findings in the Claude audit are the empty decision ledger, incomplete public status, ambiguous queries, latent pagination errors and the need for claim-level evidence. The proposed numerical gates cannot certify an exhaustive review, establish study identity or grant reuse rights. The current eligibility rules stay in effect until an amendment is agreed.
 
+**Update on 23 December.** This critique records the earlier decision. The owner subsequently approved [protocol 1.1](protocol.md) to include assigned influenza vaccination with repeated host measurements. The [change record](vaccination.md) describes the reassessment before formal screening. The broader set of leads remains separate.
+
 ## What the evidence actually shows
 
 | Baseline check | Finding and consequence |
@@ -13,7 +15,7 @@ Reviewed against [edition 2026-12-22.1](https://github.com/nickbrazeau/POLIS/tre
 | Rebuild | `make check` reproduced all 10 products and passed 45 tests. Reproduction verifies the transformation. A coherent error in source data can survive it. |
 | Selection | 2,959 database–identifier pairs were pending, with zero votes and zero formal inclusions. Preliminary search, curation and triage happened. The statement that none of the method ran goes too far. |
 | Scope evidence | 27 of 46 documented records use only registry evidence **in the scope field**. All 46 have publication citations elsewhere. A keyword or the absence of that keyword cannot settle an eligibility decision. |
-| Record audit | The three follow-up tables cover 40 records and 238 selected claims. They contain 179 correct, 47 incomplete, 9 unverifiable, 2 unsupported and 1 incorrect judgments. P076, P077 and P096 are outside that set. These are AI assessments of selected claims, with no population accuracy estimate. |
+| Record audit | The three follow-up tables cover 40 records and 238 selected claims. They contain 179 correct, 47 incomplete, 9 unverifiable, 2 unsupported and 1 incorrect judgments. P0076, P0077 and P0096 are outside that set. These are AI assessments of selected claims, with no population accuracy estimate. |
 | Search syntax | Six clauses mix AND and OR in one group. Five alternate groupings affected membership in the audit. The intended grouping is a methodological choice. Keep an explicit record of that choice and of any losses. [PubMed evaluates left to right](https://pubmed.ncbi.nlm.nih.gov/help/). |
 | Pagination | With page size one, ClinicalTrials.gov returned a total on the first page only. A live PRIDE control returned 26 items with 213 reported. A synthetic ArrayExpress response shrinking from four to two was silently accepted. Require stable totals, unique identifiers, progress and a reconciled final count. These failures do not establish that the original 42 captures were truncated. |
 | Fault tests | Recounting the audit log gives 99 single faults and two separate controls. Of 73 data faults, 18 triggered validation, 12 failed tests and 2 crashed with missing keys. The other 41 passed. Report crashes separately from intentional rejection. A changed checksum is a change detector, never evidence of scientific error. |
@@ -48,9 +50,9 @@ The proposed targets of 90% discovery and 95% combined retrieval are local goals
 
 ### Identity, provenance and reuse
 
-A study family, a registry entry, a report and a release may have many-to-many links. Keep existing IDs stable while testing those links. Define denominators by source, population, episode and analysis. **P088 is a counterexample** to a universal enrollment-to-analysis ordering. It reports 38 participants in the influenza subgroup and an analysis of 189 across both respiratory groups. Compare only explicitly nested populations. Apply the same discipline to publication, registration and start dates. The proposed 1930 cutoff has no basis in the current eligibility rules.
+A study family, a registry entry, a report and a release may have many-to-many links. Keep existing IDs stable while testing those links. Define denominators by source, population, episode and analysis. **P0088 is a counterexample** to a universal enrollment-to-analysis ordering. It reports 38 participants in the influenza subgroup and an analysis of 189 across both respiratory groups. Compare only explicitly nested populations. Apply the same discipline to publication, registration and start dates. The proposed 1930 cutoff has no basis in the current eligibility rules.
 
-Run the backbone and external metadata audits in parallel. Candidate fields in titles and descriptions can resolve a metadata gap without proving identity or arm assignment. Repeated person–time pairs can represent distinct measurements. The audit's filename matching takes the first candidate when several are possible. Check cardinality in both directions and preserve unmatched and ambiguous rows. A matching name cannot establish byte identity. A public listing cannot authorize analysis or redistribution. Retain the [public contribution boundary](../CONTRIBUTING.md) and keep requests unsent until authorized.
+Run the source metadata audits in parallel. Candidate fields in titles and descriptions can resolve a metadata gap without proving identity or arm assignment. Repeated person–time pairs can represent distinct measurements. The audit's filename matching takes the first candidate when several are possible. Check cardinality in both directions and preserve unmatched and ambiguous rows. A matching name cannot establish byte identity. A public listing cannot authorize analysis or redistribution. Retain the [public contribution boundary](../CONTRIBUTING.md) and keep requests unsent until authorized.
 
 ## Revised order and closure evidence
 

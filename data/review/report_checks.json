@@ -1,5 +1,5 @@
 {
-  "checked_on": "2026-12-22",
+  "checked_on": "2026-12-23",
   "counts": {
     "C026": 145,
     "C027": 118,
@@ -38,47 +38,47 @@
     141
   ],
   "wording": {
-    "P006": {
+    "P0006": {
       "locator": "PubMed abstract, terminology check",
       "source_id": "PMID25645025"
     },
-    "P014": {
+    "P0014": {
       "locator": "PubMed abstract, terminology check",
       "source_id": "PMID25416753"
     },
-    "P015": {
+    "P0015": {
       "locator": "PubMed abstract, terminology check",
       "source_id": "PMID27094330"
     },
-    "P018": {
+    "P0018": {
       "locator": "ClinicalTrials.gov, armsInterventionsModule, identificationModule",
       "source_id": "NCT04106817"
     },
-    "P019": {
+    "P0019": {
       "locator": "ClinicalTrials.gov, descriptionModule",
       "source_id": "NCT02918006"
     },
-    "P020": {
+    "P0020": {
       "locator": "ClinicalTrials.gov, armsInterventionsModule",
       "source_id": "NCT02071329"
     },
-    "P028": {
+    "P0028": {
       "locator": "PubMed abstract, terminology check",
       "source_id": "PMID30770534"
     },
-    "P035": {
+    "P0035": {
       "locator": "ClinicalTrials.gov, conditionsModule, descriptionModule, identificationModule",
       "source_id": "NCT02525055"
     },
-    "P038": {
+    "P0038": {
       "locator": "PMC7126195, Methods, sec2 paragraph 1",
       "source_id": "PMID29567461"
     },
-    "P052": {
+    "P0052": {
       "locator": "ClinicalTrials.gov, armsInterventionsModule, identificationModule",
       "source_id": "NCT04372719"
     },
-    "P095": {
+    "P0095": {
       "locator": "PubMed abstract, terminology check",
       "source_id": "PMID7399693"
     }

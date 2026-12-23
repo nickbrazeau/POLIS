@@ -109,6 +109,53 @@ def compare_runs(first, replay):
         require(signature(q) == signature(replay['queries'][qid]), f'{qid} replication differs')
 
 
+def verify_vaccine_search(previous):
+    """Replay the scope amendment separately from the original validation experiment."""
+    directory = DATA / 'review'
+    version = '2026-12-23.1'
+    history = HISTORY / version
+    parent_queries, parent_hits = previous
+    changes = read_table(AMENDMENT / ('to-' + version + '.csv'))
+    strategy = read_table(AMENDMENT / ('strategy-to-' + version + '.csv'))
+    edits = indexed(strategy, 'query_id')
+    additions = {'vp1': 'PubMed', 'vp2': 'PubMed', 'vg1': 'GEO DataSets', 'vc1': 'ClinicalTrials.gov'}
+    previous_ids = set(indexed(parent_queries, 'query_id'))
+    require(set(edits) == set(additions) and not previous_ids.intersection(edits),
+            'Unexpected change to the vaccine search')
+    terms = list(parent_queries)
+    for qid, db in additions.items():
+        delta = edits[qid]
+        require(delta['change'] == 'added' and not delta['old_query'] and delta['new_query'],
+                f'{qid} incorrect vaccine strategy')
+        terms.append(dict(query_id=qid, database=db, purpose='vaccine discovery', query=delta['new_query']))
+    after = apply_changes(parent_hits, changes)
+    counts = Counter(q for values in after.values() for q in values)
+    queries = [{**r, 'hits': counts[r['query_id']]} for r in terms]
+    databases = {r['query_id']: r['database'] for r in queries}
+    hits = []
+    for (db, key), qids in sorted(after.items()):
+        require(all(databases.get(qid) == db for qid in qids), 'Wrong database in search history')
+        hits.append(dict(database=db, identifier=key, query_ids=sorted(qids)))
+
+    # On a future update the prior run moves into history. Its queries and hits
+    # can still be reconstructed from the dated changes, independent of the new search.
+    snapshot = json.loads((directory / 'snapshot.json').read_text())
+    if snapshot['version'] == version:
+        require(indexed(queries, 'query_id') == indexed(read_table(directory / 'queries.csv'), 'query_id'),
+                'Vaccine strategies differ from the active edition')
+        require(after == flatten(read_table(directory / 'hits.csv')), 'Vaccine search changes disagree')
+        first_path = directory / 'run.json'
+    else:
+        first_path = history / 'run.json'
+        snapshot = dict(reviewed_utc=version.split('.')[0])
+    first = json.loads(first_path.read_text())
+    replay = json.loads((history / 'replication.json').read_text())
+    for run in (first, replay):
+        validate_run(dict(queries=queries, hits=hits, snapshot=snapshot, search_run=run))
+    compare_runs(first, replay)
+    return queries, after
+
+
 def coverage(queries, hits, items):
     """Measure known-item retrieval only. No eligibility or sensitivity estimate."""
     discovery = {
@@ -131,6 +178,9 @@ def coverage(queries, hits, items):
 
 def main():
     before, after = verify_history()
+    queries, current = verify_vaccine_search(after)
+    print('Reproduced vaccine amendment and replication.', len(queries), 'queries and',
+          len(current), 'identifiers.', file=sys.stderr)
     items = read_table(AMENDMENT / 'development-items.csv')
     output = csv.writer(sys.stdout, lineterminator='\n')
     output.writerow(['strategy', 'publication_era', 'development_pmids', 'discovery', 'all_pubmed'])

@@ -1,6 +1,6 @@
 # How POLIS was produced and who needs to check it
 
-**22 December 2026 · Public evidence map** · [Protocol in effect](protocol.md) · [Selection counts](../catalog/review-progress.md) · [Review of the proposed work](plan-review.md)
+**23 December 2026 · Public evidence map** · [Protocol in effect](protocol.md) · [Selection counts](../catalog/review-progress.md) · [Review of the proposed work](plan-review.md)
 
 Public sources, software and AI assistance were used to prepare the starting catalog. No named person has signed off on the search, eligibility decisions, claim extraction, study identity or reuse permissions in this edition. Repository ownership and authorship of a source paper do not imply endorsement.
 
@@ -11,8 +11,9 @@ Public sources, software and AI assistance were used to prepare the starting cat
 | Starting map, edition 2026-12-22.1 | OpenAI ChatGPT/Codex assisted with finding sources, interpreting reports, linking records, proposing the protocol and writing software and text. Source links, version pins, aggregate checks and tests accompany the map. | The original manual discovery path is incomplete. The record labels are preliminary. |
 | Critical review of the starting map | Anthropic Claude assessed source coverage, selected fields, search behavior and fault tests, and proposed seven work packages. | Its judgments and test thresholds were proposals. They were never independent reviewer decisions. |
 | Amendment, edition 2026-12-22.2 | OpenAI Codex reviewed the proposals against the baseline before editing. It checked source claims, reproduced searches, drafted reviewer materials and changed software and metadata. The [amendment log](../CHANGELOG.md) and [plan assessment](plan-review.md) distinguish observed results from proposed criteria. | A second model or a second run can repeat an error. The work still requires independent human review. |
+| Scope amendment, edition 2026-12-23.1 | The review owner requested one identifier system and added assigned vaccination. OpenAI Codex prepared the migration, updated queries, compared public source records and added draft claims and reviewer tools. | The expanded searches and provisional classifications need independent assessment. No AI output was accepted as a reviewer vote. |
 
-The retained record does not establish all model versions, settings or prompts used for the earlier work. Reproduction here means rebuilding the catalog from the published inputs and auditing the stated checks. It does not guarantee regeneration of a model's judgments. Scripts for retrieval, normalization, linking candidates and checking counts are distinct from eligibility decisions. No AI vote, screening exclusion or appraisal is admissible under protocol 1.0. A record missing from an automated search remains a potential source of selection bias.
+The retained record does not establish all model versions, settings or prompts used for the earlier work. Reproduction here means rebuilding the catalog from the published inputs and auditing the stated checks. It does not guarantee regeneration of a model's judgments. Scripts for retrieval, normalization, linking candidates and checking counts are distinct from eligibility decisions. No AI vote, screening exclusion or appraisal is admissible under protocol 1.1. A record missing from an automated search remains a potential source of selection bias.
 
 ## Vacant roles
 

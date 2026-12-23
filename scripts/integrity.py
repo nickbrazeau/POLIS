@@ -9,19 +9,18 @@ from catalog import indexed, public_url, require
 
 TERMS = {
     'year_basis': 'Duke study listing|Ethics review|Liu Table 1|Protocol|Publication|Registration|Registry start|Repository year|Study year|Undated public listing',
-    'scope_check': 'Await results|Definition review|LAIV only|Other subtype|Outside scope|Registry wording|Resolve identity|Resolve parent|Stopped|Type B decision|Verify cohort|Verify wild type|Wild-type wording',
-    'subtype': 'H10N7|H1N1|H3N2|HRV|Influenza A|Influenza B|LAIV|Mixed|RSV|SARS-CoV-2|Unresolved',
+    'scope_check': 'Await results|Definition review|Verify vaccination|Other subtype|Outside scope|Registry wording|Resolve identity|Resolve parent|Stopped|Type B decision|Verify cohort|Verify wild type|Wild-type wording',
+    'subtype': 'H10N7|H1N1|H3N2|HRV|Influenza A|Influenza B|LAIV|Seasonal vaccine|Mixed|RSV|SARS-CoV-2|Unresolved',
     'specimens': 'Airway|BAL|Blood|Blood-derived|Lymph node|Mixed|Multiple|Nasal|PBMC|Study subset|Throat|Unresolved|Urine|Wearable',
     'modalities': 'Analysis code|Bulk RNA-seq|Cellular immunity|Chromatin|Clinical|Cytokines|Gene expression|Host genetics|Integrated omics|Mass cytometry|Metabolomics|Methylation|Microarray|Microbiome|Proteomics|Repertoire|Serology|Single-cell RNA|Small RNA|Symptoms|Targeted RNA|Targeted metabolites|Targeted proteins|Wearables',
-    'population': 'Analyzed|Challenged|Chromatin subset|Completed challenge|Enrolled|Entered challenge|Entered period|Genetic analysis|Matched multi-omics|Methylation analysis|Per protocol|Prevention|Profiled|Randomized|Recruited|Repeated|Sent for sequencing|Sentinel|Symptomatic|Treatment',
     'link_type': 'Measurement|Participants|Reanalysis|Registration|Study',
     'status': 'ACTIVE_NOT_RECRUITING|COMPLETED|ENROLLING_BY_INVITATION|NOT_YET_RECRUITING|RECRUITING|SUSPENDED|TERMINATED|UNKNOWN|WITHDRAWN',
-    'type': 'Backbone|Bibliography|Ethics summary|Institution|Method|Paper|Preprint|Registry|Repository|Review|Search history|Sponsor report',
+    'type': 'Bibliography|Ethics summary|Institution|Method|Paper|Preprint|Registry|Repository|Review|Search history|Sponsor report',
     'trace_status': 'Located|Unavailable|Pending',
     'basis': 'Observed|Planned',
     'action': 'Hold|Link|Qualify|Queue|Revise|Separate',
     'evidence_type': 'Carried forward|Metadata checked|Report checked',
-    'decision': 'Attenuated exposure|Background synthesis|Check influenza B scope|Check study identity|Check wild-type arm|Linked report|Non-host analysis|Provisional report link',
+    'decision': 'Check assigned vaccine or infection arm|Background synthesis|Check influenza B scope|Check study identity|Check wild-type arm|Linked report|Non-host analysis|Provisional report link',
 }
 VOCAB = {key: set(items.split('|')) for key, items in TERMS.items()}
 
@@ -63,10 +62,15 @@ def trial_dates(trials, end):
 
 
 def populations(d, end, trials):
+    glossary = indexed(d['populations'], 'population')
+    for name, definition in glossary.items():
+        require(definition['category'] and definition['meaning'] and definition['caution'],
+                f'Incomplete population definition for {name}')
     claims = indexed(d['counts'], 'claim_id')
     for key, row in claims.items():
         require(re.fullmatch(r'C\d{3,}', key), 'Invalid claim ID')
-        controlled(row, 'population', 'trace_status', 'basis')
+        require(row['population'] in glossary, f'{key} unknown population')
+        controlled(row, 'trace_status', 'basis')
         located = row['trace_status'] == 'Located'
         require(
             bool(row['locator_source']) == bool(row['locator']) == located,

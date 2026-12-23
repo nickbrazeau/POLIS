@@ -12,6 +12,7 @@ from urllib.error import HTTPError
 from urllib.parse import urldefrag, urlsplit
 from urllib.request import Request, build_opener, HTTPRedirectHandler
 
+from audit_frame import HISTORY, frozen
 from catalog import DATA, indexed, public_url, read_table, require
 
 # Those three services have dedicated batch checks with explicit identifier comparisons.
@@ -101,7 +102,8 @@ def main():
     parser.add_argument('output', type=Path)
     parser.add_argument('--verify', action='store_true', help='Verify an existing log offline')
     args = parser.parse_args()
-    sources = read_table(DATA / 'sources.csv')
+    historical = args.verify and args.output.resolve() == (HISTORY / 'links.csv').resolve()
+    sources = frozen()['sources'] if historical else read_table(DATA / 'sources.csv')
     if not args.verify:
         args.output.parent.mkdir(exist_ok=True, parents=True)
         with args.output.open('x', encoding='utf-8', newline='') as f:

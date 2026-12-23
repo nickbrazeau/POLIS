@@ -1,0 +1,26 @@
+population,category,meaning,caution
+Recruited,Entry,People the source says were recruited into the specified study or group.,"Do not infer how many were contacted, screened, consented, enrolled or ultimately analyzed."
+Enrolled,Entry,"People entered into the study or named arm, as reported by the investigators or registry.",Check the scope and basis. A planned enrollment target is not an observed participant count.
+Assigned,Allocation,People allocated by the study to an intervention or comparison group.,Assignment may be nonrandom or subject to exceptions. Receipt needs separate evidence.
+Randomized,Allocation,"People allocated by a random procedure to study groups, including controls where specified.","Later withdrawals, receipt and analysis can each have different totals."
+Sentinel,Study group,People in a designated preliminary group reported separately in participant flow.,Check whether the registration already includes them before interpreting the main group.
+Prevention,Study group,"People in the specified prevention study, arm or comparison.",Inspect the row for the source population and any shared controls.
+Treatment,Study group,"People in the specified treatment study, arm or comparison.",The count may describe an assigned comparison including controls. It does not by itself verify receipt.
+Entered period,Study flow,People recorded as starting the specified study period.,A participant may enter several periods. Entry does not demonstrate completion.
+Entered challenge,Study flow,People who reached the designated infection-challenge period.,Starting this phase need not establish receipt of the exposure.
+Challenged,Exposure,People reported to have received the controlled infection challenge.,"Receipt does not establish infection, symptoms, complete visits or availability of assays."
+Vaccinated,Exposure,People reported to have received influenza vaccination in the specified group.,Verify protocol assignment and longitudinal outcomes separately. A vaccinated person can also enter an infection challenge.
+Completed challenge,Study flow,People the source reports as completing the defined challenge phase.,Completion need not imply inclusion in every analysis or successful infection.
+Symptomatic,Outcome,People meeting the report’s symptom definition in the specified observation window.,Use the source’s criteria and denominator. Other endpoints may include asymptomatic people.
+Sent for sequencing,Measurement,People whose material was submitted for the named sequencing analysis.,Submission does not establish usable data. One person can contribute many samples.
+Profiled,Measurement,"People represented in a specified assay, public extract or study profile.",This is specific to a source or subset. Verify repeated visits and completeness separately.
+Genetic analysis,Measurement,People in the cited genetic analysis.,Other analyses in the same study may use overlapping or different participants.
+Methylation analysis,Measurement,People contributing to the stated DNA methylation analysis.,Keep the named arm and analytic subset separate from the entire deposit.
+Chromatin subset,Measurement,People in the source-defined subgroup for chromatin measurements.,Validate the group and donor linkage before matching to another assay.
+Serology subset,Measurement,People with the specified antibody measurements in the report.,Verify which outcomes and visits are available for this subset.
+Paired measurements,Measurement,People reported with the named outcome measured at two linked visits in the same individuals.,"Check the visit pair, assay and completeness. A series with two time labels does not establish paired measurements. Repeated refers to a separate study episode."
+Matched multi-omics,Measurement,People the report explicitly matches across two or more assay types.,Matching is specific to the listed assays and visits. Check overlap with the individual assay cohorts.
+Analyzed,Analysis,People included in the particular published analysis after its selection criteria and exclusions.,Name the analysis or endpoint. Other analyses of the same study can have different denominators.
+Evaluable,Analysis,People the source judges assessable under its specified evaluation criteria.,The definition can differ by endpoint and from the per-protocol or safety population.
+Per protocol,Analysis,People meeting the study’s prespecified adherence and analysis rules for the comparison.,Use the report’s definition. Keep distinct from all randomized participants.
+Repeated,Overlap,People reported as returning for a separate study or exposure episode.,This label tracks overlap across episodes. It does not count everyone measured at multiple visits.

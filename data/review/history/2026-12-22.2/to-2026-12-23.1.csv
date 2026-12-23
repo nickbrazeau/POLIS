@@ -1,0 +1,720 @@
+database,identifier,change,old_query_ids,new_query_ids
+ClinicalTrials.gov,NCT00192309,added,,vc1
+ClinicalTrials.gov,NCT00294788,added,,vc1
+ClinicalTrials.gov,NCT00306995,added,,vc1
+ClinicalTrials.gov,NCT00307177,query membership changed,ct5,ct5|vc1
+ClinicalTrials.gov,NCT00307710,added,,vc1
+ClinicalTrials.gov,NCT00318149,added,,vc1
+ClinicalTrials.gov,NCT00319098,added,,vc1
+ClinicalTrials.gov,NCT00328107,added,,vc1
+ClinicalTrials.gov,NCT00336453,added,,vc1
+ClinicalTrials.gov,NCT00374842,added,,vc1
+ClinicalTrials.gov,NCT00385255,added,,vc1
+ClinicalTrials.gov,NCT00385281,added,,vc1
+ClinicalTrials.gov,NCT00430521,added,,vc1
+ClinicalTrials.gov,NCT00453986,added,,vc1
+ClinicalTrials.gov,NCT00492557,added,,vc1
+ClinicalTrials.gov,NCT00506350,added,,vc1
+ClinicalTrials.gov,NCT00529516,added,,vc1
+ClinicalTrials.gov,NCT00532298,added,,vc1
+ClinicalTrials.gov,NCT00538213,added,,vc1
+ClinicalTrials.gov,NCT00538473,added,,vc1
+ClinicalTrials.gov,NCT00540592,added,,vc1
+ClinicalTrials.gov,NCT00616928,added,,vc1
+ClinicalTrials.gov,NCT00617110,added,,vc1
+ClinicalTrials.gov,NCT00620815,added,,vc1
+ClinicalTrials.gov,NCT00633074,added,,vc1
+ClinicalTrials.gov,NCT00652743,added,,vc1
+ClinicalTrials.gov,NCT00714285,added,,vc1
+ClinicalTrials.gov,NCT00719043,added,,vc1
+ClinicalTrials.gov,NCT00742885,added,,vc1
+ClinicalTrials.gov,NCT00753272,added,,vc1
+ClinicalTrials.gov,NCT00760617,added,,vc1
+ClinicalTrials.gov,NCT00765076,added,,vc1
+ClinicalTrials.gov,NCT00771615,added,,vc1
+ClinicalTrials.gov,NCT00772889,added,,vc1
+ClinicalTrials.gov,NCT00938392,added,,vc1
+ClinicalTrials.gov,NCT00968890,added,,vc1
+ClinicalTrials.gov,NCT00971425,added,,vc1
+ClinicalTrials.gov,NCT00972517,added,,vc1
+ClinicalTrials.gov,NCT00980005,added,,vc1
+ClinicalTrials.gov,NCT00985673,added,,vc1
+ClinicalTrials.gov,NCT00992784,added,,vc1
+ClinicalTrials.gov,NCT01012557,added,,vc1
+ClinicalTrials.gov,NCT01035749,added,,vc1
+ClinicalTrials.gov,NCT01059617,added,,vc1
+ClinicalTrials.gov,NCT01072734,query membership changed,ct2|ct4|ct6|ct7,ct2|ct4|ct6|ct7|vc1
+ClinicalTrials.gov,NCT01096056,added,,vc1
+ClinicalTrials.gov,NCT01195779,added,,vc1
+ClinicalTrials.gov,NCT01196026,added,,vc1
+ClinicalTrials.gov,NCT01199861,added,,vc1
+ClinicalTrials.gov,NCT01204671,added,,vc1
+ClinicalTrials.gov,NCT01205581,added,,vc1
+ClinicalTrials.gov,NCT01218308,added,,vc1
+ClinicalTrials.gov,NCT01232868,added,,vc1
+ClinicalTrials.gov,NCT01379937,added,,vc1
+ClinicalTrials.gov,NCT01439360,added,,vc1
+ClinicalTrials.gov,NCT01440387,added,,vc1
+ClinicalTrials.gov,NCT01499914,added,,vc1
+ClinicalTrials.gov,NCT01507779,added,,vc1
+ClinicalTrials.gov,NCT01518478,added,,vc1
+ClinicalTrials.gov,NCT01702454,added,,vc1
+ClinicalTrials.gov,NCT01711736,added,,vc1
+ClinicalTrials.gov,NCT01771367,added,,vc1
+ClinicalTrials.gov,NCT01827462,added,,vc1
+ClinicalTrials.gov,NCT01878812,added,,vc1
+ClinicalTrials.gov,NCT01878825,added,,vc1
+ClinicalTrials.gov,NCT01884519,added,,vc1
+ClinicalTrials.gov,NCT01910519,added,,vc1
+ClinicalTrials.gov,NCT01916759,added,,vc1
+ClinicalTrials.gov,NCT01954251,added,,vc1
+ClinicalTrials.gov,NCT01974895,added,,vc1
+ClinicalTrials.gov,NCT02062281,added,,vc1
+ClinicalTrials.gov,NCT02154061,added,,vc1
+ClinicalTrials.gov,NCT02207413,added,,vc1
+ClinicalTrials.gov,NCT02213432,added,,vc1
+ClinicalTrials.gov,NCT02218697,added,,vc1
+ClinicalTrials.gov,NCT02242643,added,,vc1
+ClinicalTrials.gov,NCT02369341,added,,vc1
+ClinicalTrials.gov,NCT02385123,added,,vc1
+ClinicalTrials.gov,NCT02485639,added,,vc1
+ClinicalTrials.gov,NCT02529904,added,,vc1
+ClinicalTrials.gov,NCT02649192,added,,vc1
+ClinicalTrials.gov,NCT02653495,added,,vc1
+ClinicalTrials.gov,NCT02677493,added,,vc1
+ClinicalTrials.gov,NCT02765126,query membership changed,ct2|ct3|ct4|ct6|ct7,ct2|ct3|ct4|ct6|ct7|vc1
+ClinicalTrials.gov,NCT02962908,added,,vc1
+ClinicalTrials.gov,NCT02972957,added,,vc1
+ClinicalTrials.gov,NCT03160118,query membership changed,ct4|ct6,ct4|ct6|vc1
+ClinicalTrials.gov,NCT03266237,added,,vc1
+ClinicalTrials.gov,NCT03275389,query membership changed,ct11,ct11|vc1
+ClinicalTrials.gov,NCT03293498,added,,vc1
+ClinicalTrials.gov,NCT03300050,query membership changed,ct11,ct11|vc1
+ClinicalTrials.gov,NCT03339713,added,,vc1
+ClinicalTrials.gov,NCT03603509,added,,vc1
+ClinicalTrials.gov,NCT03615482,added,,vc1
+ClinicalTrials.gov,NCT03686514,added,,vc1
+ClinicalTrials.gov,NCT03701061,added,,vc1
+ClinicalTrials.gov,NCT04024228,added,,vc1
+ClinicalTrials.gov,NCT04025580,added,,vc1
+ClinicalTrials.gov,NCT04080245,added,,vc1
+ClinicalTrials.gov,NCT04110366,query membership changed,ct4|ct6,ct4|ct6|vc1
+ClinicalTrials.gov,NCT04498832,added,,vc1
+ClinicalTrials.gov,NCT04537234,added,,vc1
+ClinicalTrials.gov,NCT04622592,added,,vc1
+ClinicalTrials.gov,NCT04697576,added,,vc1
+ClinicalTrials.gov,NCT04789577,added,,vc1
+ClinicalTrials.gov,NCT04841577,added,,vc1
+ClinicalTrials.gov,NCT04901455,added,,vc1
+ClinicalTrials.gov,NCT04961541,added,,vc1
+ClinicalTrials.gov,NCT04969276,added,,vc1
+ClinicalTrials.gov,NCT05031663,added,,vc1
+ClinicalTrials.gov,NCT05045144,added,,vc1
+ClinicalTrials.gov,NCT05047770,added,,vc1
+ClinicalTrials.gov,NCT05082688,added,,vc1
+ClinicalTrials.gov,NCT05108818,added,,vc1
+ClinicalTrials.gov,NCT05144945,added,,vc1
+ClinicalTrials.gov,NCT05154383,added,,vc1
+ClinicalTrials.gov,NCT05317767,added,,vc1
+ClinicalTrials.gov,NCT05397119,added,,vc1
+ClinicalTrials.gov,NCT05457894,added,,vc1
+ClinicalTrials.gov,NCT05518500,added,,vc1
+ClinicalTrials.gov,NCT05519839,added,,vc1
+ClinicalTrials.gov,NCT05526716,added,,vc1
+ClinicalTrials.gov,NCT05553301,added,,vc1
+ClinicalTrials.gov,NCT05559476,added,,vc1
+ClinicalTrials.gov,NCT05568797,added,,vc1
+ClinicalTrials.gov,NCT05624606,added,,vc1
+ClinicalTrials.gov,NCT05648357,added,,vc1
+ClinicalTrials.gov,NCT05650554,added,,vc1
+ClinicalTrials.gov,NCT05739474,added,,vc1
+ClinicalTrials.gov,NCT05829356,added,,vc1
+ClinicalTrials.gov,NCT05869201,added,,vc1
+ClinicalTrials.gov,NCT05909423,added,,vc1
+ClinicalTrials.gov,NCT06118151,added,,vc1
+ClinicalTrials.gov,NCT06125691,added,,vc1
+ClinicalTrials.gov,NCT06291857,added,,vc1
+ClinicalTrials.gov,NCT06294262,added,,vc1
+ClinicalTrials.gov,NCT06336317,query membership changed,ct4|ct6,ct4|ct6|vc1
+ClinicalTrials.gov,NCT06482359,added,,vc1
+ClinicalTrials.gov,NCT06485752,added,,vc1
+ClinicalTrials.gov,NCT06508437,added,,vc1
+ClinicalTrials.gov,NCT06602531,added,,vc1
+ClinicalTrials.gov,NCT06727058,added,,vc1
+ClinicalTrials.gov,NCT06824779,added,,vc1
+ClinicalTrials.gov,NCT06827873,added,,vc1
+ClinicalTrials.gov,NCT07232745,added,,vc1
+ClinicalTrials.gov,NCT07485855,added,,vc1
+ClinicalTrials.gov,NCT07726862,added,,vc1
+ClinicalTrials.gov,NCT07838298,added,,vc1
+ClinicalTrials.gov,NCT07971145,added,,vc1
+GEO DataSets,GSE101589,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE101709,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE101710,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE102012,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE107990,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE109837,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE111166,added,,vg1
+GEO DataSets,GSE112293,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE116500,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE117580,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE119767,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE120717,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE120718,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE124533,query membership changed,geo2,geo2|vg1
+GEO DataSets,GSE124689,query membership changed,geo2,geo2|vg1
+GEO DataSets,GSE124719,query membership changed,geo2,geo2|vg1
+GEO DataSets,GSE127792,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE128224,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE132923,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE133478,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE134227,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE134416,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE14279,added,,vg1
+GEO DataSets,GSE144540,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE148633,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE149327,added,,vg1
+GEO DataSets,GSE151558,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE152563,query membership changed,geo1|geo3,geo1|geo3|vg1
+GEO DataSets,GSE153559,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE155730,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE158459,added,,vg1
+GEO DataSets,GSE159884,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE162281,added,,vg1
+GEO DataSets,GSE163989,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE164649,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE165340,added,,vg1
+GEO DataSets,GSE165903,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE165904,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE165905,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE165906,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE165907,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE166063,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE166180,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE166545,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE167309,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE167823,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE167893,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE175522,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE175523,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE175524,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE175551,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE176447,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE178158,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE178670,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE179487,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE181827,added,,vg1
+GEO DataSets,GSE183721,query membership changed,geo2,geo2|vg1
+GEO DataSets,GSE185657,added,,vg1
+GEO DataSets,GSE186006,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE186888,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE192528,added,,vg1
+GEO DataSets,GSE192864,added,,vg1
+GEO DataSets,GSE194378,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE195793,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE196793,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE199668,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE202262,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE202380,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE202382,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE202383,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE202385,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE202387,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE202388,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE202389,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE202390,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE202392,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE203112,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE20346,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE205964,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE206134,added,,vg1
+GEO DataSets,GSE206265,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE207750,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE211368,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE211560,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE211865,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE211869,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE211875,added,,vg1
+GEO DataSets,GSE215157,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE217770,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE217918,query membership changed,geo1|geo3,geo1|geo3|vg1
+GEO DataSets,GSE222128,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE222474,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE222476,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE222888,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE223316,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE225108,added,,vg1
+GEO DataSets,GSE226071,added,,vg1
+GEO DataSets,GSE226633,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE230494,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE230785,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE231977,added,,vg1
+GEO DataSets,GSE233315,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE235044,added,,vg1
+GEO DataSets,GSE235604,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE260836,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE260941,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE261277,query membership changed,geo1|geo2|geo3,geo1|geo2|geo3|vg1
+GEO DataSets,GSE261278,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE263782,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE267327,added,,vg1
+GEO DataSets,GSE267793,added,,vg1
+GEO DataSets,GSE271520,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE271896,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE274606,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE279824,added,,vg1
+GEO DataSets,GSE281592,added,,vg1
+GEO DataSets,GSE28166,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE283403,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE284495,added,,vg1
+GEO DataSets,GSE286042,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE286979,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE294364,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE294468,added,,vg1
+GEO DataSets,GSE294626,added,,vg1
+GEO DataSets,GSE294726,added,,vg1
+GEO DataSets,GSE29614,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE29615,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE29617,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE29618,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE29619,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE297740,added,,vg1
+GEO DataSets,GSE30059,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE30101,query membership changed,geo2,geo2|vg1
+GEO DataSets,GSE301348,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE303153,added,,vg1
+GEO DataSets,GSE303324,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE305372,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE30550,query membership changed,geo1|geo2|geo3,geo1|geo2|geo3|vg1
+GEO DataSets,GSE306043,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE307315,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE309140,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE309593,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE309595,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE310641,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE310898,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE314199,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE318332,added,,vg1
+GEO DataSets,GSE319406,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE319534,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE319537,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE325987,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE328165,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE33142,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE334417,added,,vg1
+GEO DataSets,GSE336590,query membership changed,geo2,geo2|vg1
+GEO DataSets,GSE338106,query membership changed,geo2,geo2|vg1
+GEO DataSets,GSE33899,added,,vg1
+GEO DataSets,GSE342810,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE346912,added,,vg1
+GEO DataSets,GSE350314,added,,vg1
+GEO DataSets,GSE350335,added,,vg1
+GEO DataSets,GSE350336,added,,vg1
+GEO DataSets,GSE351507,added,,vg1
+GEO DataSets,GSE37571,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE40844,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE41080,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE43184,added,,vg1
+GEO DataSets,GSE43203,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE43446,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE44452,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE44453,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE44455,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE44719,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE44720,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE44721,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE44722,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE45734,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE45735,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE45764,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE47353,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE48018,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE48023,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE48024,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE48762,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE49840,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE52005,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE52428,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE56744,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE58898,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE58943,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE58970,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE59226,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE59635,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE59654,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE59714,added,,vg1
+GEO DataSets,GSE59743,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE60009,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE61517,added,,vg1
+GEO DataSets,GSE61754,query membership changed,geo1|geo2|geo3,geo1|geo2|geo3|vg1
+GEO DataSets,GSE62110,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE64343,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE64346,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE64361,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE64514,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE64655,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE65133,added,,vg1
+GEO DataSets,GSE65136,added,,vg1
+GEO DataSets,GSE65440,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE65442,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE65541,added,,vg1
+GEO DataSets,GSE65575,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE68245,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE73072,query membership changed,geo1|geo2|geo3,geo1|geo2|geo3|vg1
+GEO DataSets,GSE74811,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE74813,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE74815,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE74816,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE74817,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE74975,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE81690,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE81691,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE81692,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE81951,added,,vg1
+GEO DataSets,GSE83215,added,,vg1
+GEO DataSets,GSE83285,added,,vg1
+GEO DataSets,GSE90732,query membership changed,geo1|geo2,geo1|geo2|vg1
+GEO DataSets,GSE93731,added,,vg1
+GEO DataSets,GSE95584,query membership changed,geo1,geo1|vg1
+GEO DataSets,GSE97485,added,,vg1
+GEO DataSets,GSE99006,query membership changed,geo1,geo1|vg1
+PubMed,10612568,query membership changed,pm8,pm8|vp1
+PubMed,10695290,added,,vp1
+PubMed,10698242,added,,vp1
+PubMed,11205093,added,,vp1
+PubMed,11348696,added,,vp2
+PubMed,11535325,added,,vp1
+PubMed,11740317,added,,vp1
+PubMed,11791098,added,,vp1
+PubMed,12922092,added,,vp1
+PubMed,1501307,added,,vp1
+PubMed,15149789,added,,vp1
+PubMed,15364265,query membership changed,pm2|pm8,pm2|pm8|vp2
+PubMed,15478388,added,,vp2
+PubMed,15566726,added,,vp1
+PubMed,15670881,added,,vp1
+PubMed,16007602,added,,vp1
+PubMed,16379171,added,,vp1
+PubMed,16865064,added,,vp1
+PubMed,16883677,added,,vp1
+PubMed,17111459,added,,vp1
+PubMed,17559990,added,,vp1
+PubMed,17707139,added,,vp1
+PubMed,17900763,added,,vp2
+PubMed,18284444,added,,vp1
+PubMed,18442855,added,,vp1
+PubMed,19040034,added,,vp1
+PubMed,19348560,added,,vp2
+PubMed,19369137,added,,vp1
+PubMed,19370636,added,,vp1
+PubMed,19432630,added,,vp2
+PubMed,19628174,added,,vp1
+PubMed,19761837,added,,vp1
+PubMed,20090904,added,,vp2
+PubMed,20100933,added,,vp2
+PubMed,20205258,added,,vp1
+PubMed,20435171,added,,vp2
+PubMed,20508026,added,,vp1
+PubMed,20534862,added,,vp2
+PubMed,20565296,added,,vp1
+PubMed,20643836,added,,vp1
+PubMed,20964738,added,,vp1
+PubMed,21055127,query membership changed,pm3,pm3|vp1
+PubMed,21138535,added,,vp1
+PubMed,21357945,added,,vp2
+PubMed,21425448,added,,vp1
+PubMed,21445287,query membership changed,pm2|pm3,pm2|pm3|vp2
+PubMed,21518617,added,,vp1
+PubMed,21534678,added,,vp1
+PubMed,21556152,added,,vp1
+PubMed,21624411,added,,vp1
+PubMed,21743478,added,,vp2
+PubMed,21788422,added,,vp1
+PubMed,21795458,added,,vp1
+PubMed,22048112,added,,vp1
+PubMed,22171997,added,,vp1
+PubMed,22184099,added,,vp1
+PubMed,22284946,added,,vp2
+PubMed,22425787,added,,vp1
+PubMed,22446638,added,,vp1
+PubMed,22484293,added,,vp1
+PubMed,22691431,query membership changed,pm3,pm3|vp1
+PubMed,22709952,added,,vp1
+PubMed,22796139,added,,vp1
+PubMed,22801094,added,,vp1
+PubMed,22838300,query membership changed,pm3,pm3|vp1
+PubMed,22890718,added,,vp2
+PubMed,22902973,added,,vp2
+PubMed,22931582,added,,vp1
+PubMed,22992045,added,,vp1
+PubMed,22999005,added,,vp1
+PubMed,23002979,added,,vp2
+PubMed,23118984,added,,vp1|vp2
+PubMed,23123020,added,,vp1
+PubMed,23274786,query membership changed,pm1,pm1|vp2
+PubMed,23381315,added,,vp2
+PubMed,23564440,added,,vp2
+PubMed,23591775,added,,vp2
+PubMed,23617891,added,,vp1
+PubMed,23658773,query membership changed,pm1|pm3,pm1|pm3|vp1
+PubMed,23734205,added,,vp2
+PubMed,23845814,added,,vp1
+PubMed,23878721,added,,vp2
+PubMed,23896285,added,,vp1
+PubMed,23900141,added,,vp2
+PubMed,23904194,added,,vp1
+PubMed,2403227,added,,vp1
+PubMed,24084262,added,,vp2
+PubMed,24113604,added,,vp1
+PubMed,24136404,added,,vp2
+PubMed,24366008,added,,vp2
+PubMed,24367114,added,,vp2
+PubMed,24374880,added,,vp1
+PubMed,24395342,added,,vp1
+PubMed,24486351,added,,vp2
+PubMed,24486366,added,,vp1
+PubMed,24851863,added,,vp1
+PubMed,24855405,added,,vp1
+PubMed,25203448,added,,vp2
+PubMed,25376689,added,,vp1
+PubMed,25523718,added,,vp1
+PubMed,25556592,added,,vp1
+PubMed,25596819,added,,vp2
+PubMed,25706537,added,,vp2
+PubMed,25746201,added,,vp2
+PubMed,25835513,added,,vp2
+PubMed,25845134,added,,vp2
+PubMed,25909814,added,,vp2
+PubMed,26082783,added,,vp2
+PubMed,26117150,added,,vp1
+PubMed,26148331,added,,vp2
+PubMed,26148877,added,,vp2
+PubMed,26272602,added,,vp1
+PubMed,26319740,added,,vp1
+PubMed,26492963,added,,vp1
+PubMed,26529074,added,,vp1
+PubMed,26555352,added,,vp1
+PubMed,26595551,added,,vp1
+PubMed,26637961,added,,vp2
+PubMed,26667497,added,,vp2
+PubMed,26682988,added,,vp2
+PubMed,26705931,added,,vp1
+PubMed,26755593,added,,vp2
+PubMed,26775454,added,,vp1
+PubMed,26842838,added,,vp2
+PubMed,26934750,added,,vp1
+PubMed,26987657,added,,vp1
+PubMed,27031986,added,,vp2
+PubMed,27129426,added,,vp1
+PubMed,27229685,added,,vp1
+PubMed,27534615,added,,vp2
+PubMed,27588486,added,,vp2
+PubMed,27820605,query membership changed,pm2,pm2|vp2
+PubMed,28099485,added,,vp2
+PubMed,28130496,added,,vp2
+PubMed,28263288,added,,vp1
+PubMed,28369198,added,,vp1
+PubMed,28484452,added,,vp2
+PubMed,28522338,added,,vp1
+PubMed,28549970,added,,vp2
+PubMed,28583307,added,,vp2
+PubMed,28635557,added,,vp1
+PubMed,28655451,added,,vp1
+PubMed,28860626,added,,vp2
+PubMed,28866292,added,,vp2
+PubMed,28888340,added,,vp2
+PubMed,28899626,added,,vp1
+PubMed,28947346,added,,vp1
+PubMed,28967519,added,,vp2
+PubMed,29132989,added,,vp2
+PubMed,29233428,added,,vp1
+PubMed,29300683,added,,vp1
+PubMed,29335477,added,,vp2
+PubMed,29521144,query membership changed,pm2,pm2|vp2
+PubMed,29678227,added,,vp2
+PubMed,29680198,added,,vp1
+PubMed,30016464,added,,vp1
+PubMed,30202120,added,,vp2
+PubMed,30381488,added,,vp2
+PubMed,30405641,query membership changed,pm6,pm6|vp1|vp2
+PubMed,30457979,added,,vp2
+PubMed,30515427,added,,vp2
+PubMed,30566602,added,,vp2
+PubMed,30738645,added,,vp1
+PubMed,30822457,added,,vp2
+PubMed,30843873,added,,vp2
+PubMed,30873150,added,,vp2
+PubMed,30953061,query membership changed,pm1|pm2|pm3|pm6,pm1|pm2|pm3|pm6|vp2
+PubMed,31004012,added,,vp2
+PubMed,31006770,added,,vp1
+PubMed,31044512,added,,vp2
+PubMed,31050215,added,,vp2
+PubMed,31050747,added,,vp2
+PubMed,31065546,query membership changed,pm1|pm2|pm6,pm1|pm2|pm6|vp2
+PubMed,31116679,added,,vp2
+PubMed,31184255,added,,vp1
+PubMed,31444266,added,,vp1
+PubMed,31604803,added,,vp2
+PubMed,31636302,added,,vp2
+PubMed,31708181,added,,vp2
+PubMed,31753674,added,,vp1
+PubMed,31787983,added,,vp2
+PubMed,31837382,added,,vp1
+PubMed,31879122,added,,vp1
+PubMed,31881877,added,,vp1
+PubMed,32013198,added,,vp2
+PubMed,32014095,added,,vp2
+PubMed,32060136,added,,vp2
+PubMed,32152245,added,,vp2
+PubMed,32229612,added,,vp2
+PubMed,32284272,added,,vp1
+PubMed,32298194,added,,vp2
+PubMed,32325117,added,,vp2
+PubMed,32330555,added,,vp2
+PubMed,32418882,added,,vp1
+PubMed,32565328,added,,vp1
+PubMed,32792250,added,,vp1
+PubMed,328526,added,,vp1
+PubMed,33055462,added,,vp1
+PubMed,33123133,added,,vp2
+PubMed,33159465,added,,vp2
+PubMed,33310880,added,,vp2
+PubMed,33347425,added,,vp2
+PubMed,33443580,added,,vp1
+PubMed,33474785,added,,vp1
+PubMed,33617543,added,,vp2
+PubMed,33669067,added,,vp1
+PubMed,33679716,added,,vp2
+PubMed,33744852,added,,vp2
+PubMed,33868267,added,,vp2
+PubMed,33957854,added,,vp1
+PubMed,34174187,added,,vp2
+PubMed,34197595,added,,vp2
+PubMed,342315,added,,vp1
+PubMed,342632,added,,vp1
+PubMed,34267757,added,,vp1
+PubMed,34343985,added,,vp2
+PubMed,34675324,added,,vp2
+PubMed,34756613,added,,vp1
+PubMed,34787567,added,,vp2
+PubMed,34870443,added,,vp2
+PubMed,35028607,query membership changed,pm1,pm1|vp2
+PubMed,35163772,query membership changed,pm1,pm1|vp2
+PubMed,35335002,added,,vp1
+PubMed,35654904,added,,vp2
+PubMed,35657850,added,,vp1
+PubMed,35668438,added,,vp1
+PubMed,35739193,added,,vp2
+PubMed,35822051,added,,vp2
+PubMed,35996998,added,,vp2
+PubMed,36163452,added,,vp2
+PubMed,36275736,added,,vp2
+PubMed,36286197,added,,vp2
+PubMed,36314798,added,,vp2
+PubMed,36350017,query membership changed,pm1,pm1|vp1
+PubMed,36351385,added,,vp2
+PubMed,36360959,added,,vp1
+PubMed,36366544,added,,vp2
+PubMed,36366577,added,,vp2
+PubMed,36371426,added,,vp2
+PubMed,36496417,added,,vp2
+PubMed,36560767,added,,vp2
+PubMed,36599369,added,,vp2
+PubMed,36650436,added,,vp1
+PubMed,36656789,added,,vp2
+PubMed,36679861,added,,vp1
+PubMed,36680282,query membership changed,pm1|pm2|pm6,pm1|pm2|pm6|vp2
+PubMed,36939421,query membership changed,pm2,pm2|vp2
+PubMed,37002942,added,,vp1
+PubMed,3702503,added,,vp1
+PubMed,37027085,added,,vp1
+PubMed,37063867,added,,vp2
+PubMed,37172969,added,,vp2
+PubMed,37211967,added,,vp1
+PubMed,37246259,added,,vp1
+PubMed,37271819,added,,vp2
+PubMed,37308481,added,,vp2
+PubMed,37367734,added,,vp2
+PubMed,37600811,added,,vp2
+PubMed,37601177,added,,vp1
+PubMed,37665976,added,,vp2
+PubMed,37671994,added,,vp2
+PubMed,38036004,query membership changed,pm1,pm1|vp2
+PubMed,38087714,query membership changed,pm1|pm2,pm1|pm2|vp2
+PubMed,38157776,added,,vp2
+PubMed,38177116,added,,vp1
+PubMed,38181048,added,,vp2
+PubMed,38233289,added,,vp1
+PubMed,38353513,added,,vp2
+PubMed,38354453,added,,vp2
+PubMed,38367393,added,,vp1
+PubMed,38378856,added,,vp2
+PubMed,38384303,added,,vp2
+PubMed,38400120,added,,vp2
+PubMed,38843267,added,,vp1
+PubMed,38982712,added,,vp1
+PubMed,38986872,added,,vp2
+PubMed,39089348,added,,vp2
+PubMed,39181950,added,,vp1
+PubMed,39268057,query membership changed,pm2|pm3,pm2|pm3|vp2
+PubMed,39424894,added,,vp2
+PubMed,39539030,added,,vp1
+PubMed,39576675,added,,vp1
+PubMed,39667375,added,,vp2
+PubMed,39772097,added,,vp1
+PubMed,40036077,added,,vp2
+PubMed,40127573,added,,vp2
+PubMed,40132593,added,,vp2
+PubMed,40332395,added,,vp2
+PubMed,40527502,added,,vp1
+PubMed,40548708,added,,vp2
+PubMed,40654992,added,,vp2
+PubMed,40663396,added,,vp2
+PubMed,40771164,added,,vp1
+PubMed,40812785,added,,vp2
+PubMed,40881708,added,,vp2
+PubMed,40898564,added,,vp1|vp2
+PubMed,40949320,added,,vp1|vp2
+PubMed,40983023,added,,vp2
+PubMed,41188807,added,,vp1
+PubMed,41213006,added,,vp1
+PubMed,41317665,added,,vp2
+PubMed,41526569,added,,vp2
+PubMed,41600928,added,,vp2
+PubMed,41744685,added,,vp2
+PubMed,41771112,added,,vp1
+PubMed,41771913,query membership changed,pm2,pm2|vp2
+PubMed,41819260,added,,vp1
+PubMed,41895293,added,,vp2
+PubMed,41998201,added,,vp2
+PubMed,42004493,added,,vp1
+PubMed,42014403,query membership changed,pm2,pm2|vp2
+PubMed,42099629,added,,vp2
+PubMed,42297975,added,,vp2
+PubMed,42443992,added,,vp1
+PubMed,42486051,added,,vp1
+PubMed,42501716,added,,vp2
+PubMed,42594643,added,,vp1
+PubMed,42630599,added,,vp2
+PubMed,42720319,added,,vp2
+PubMed,42726884,added,,vp2
+PubMed,42731600,added,,vp2
+PubMed,42797563,added,,vp2
+PubMed,42947258,added,,vp2
+PubMed,43078690,added,,vp2
+PubMed,43100875,added,,vp1
+PubMed,43120471,added,,vp1
+PubMed,43140608,added,,vp2
+PubMed,43230087,added,,pm6
+PubMed,6155338,added,,vp1
+PubMed,7410896,added,,vp1
+PubMed,782965,query membership changed,pm3|pm8,pm3|pm8|vp1
+PubMed,7839722,added,,vp1
+PubMed,8212827,added,,vp1
+PubMed,8248895,added,,vp1
+PubMed,8525777,added,,vp1
+PubMed,8566972,added,,vp1
+PubMed,8568310,added,,vp1
+PubMed,8578836,added,,vp1
+PubMed,8862394,query membership changed,pm8,pm8|vp2
+PubMed,9652613,added,,vp1

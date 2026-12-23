@@ -31,654 +31,699 @@ Report,ECHO-13,Identified by,DOI,10.1080/17501911.2024.2375187,ECHO-13,"NCBI PMC
 Report,CHAK,Identified by,PMCID,PMC11735284,CHAK,"NCBI PMC ID Converter, article identifiers"
 Report,CHAK,Identified by,PMID,39541970,CHAK,"NCBI PMC ID Converter, article identifiers"
 Report,CHAK,Identified by,DOI,10.1016/j.immuni.2024.10.002,CHAK,"NCBI PMC ID Converter, article identifiers"
-Record,P001,Cites,Source,DUKE,DUKE,studies.source_ids
-Record,P001,Cites,Report,PMID21901105,PMID21901105,studies.source_ids
-Record,P001,Cites,Report,PMID23326326,PMID23326326,studies.source_ids
-Record,P001,Cites,Report,PMID26801061,PMID26801061,studies.source_ids
-Record,P001,Cites,Report,PMID26506932,PMID26506932,studies.source_ids
-Record,P001,Cites,Source,HR,HR,studies.source_ids
-Record,P001,Cites,Report,PMID19664979,PMID19664979,studies.source_ids
-Record,P001,Cites,Report,LIU,LIU,studies.source_ids
-Record,P001,Cites,Report,PMID30356117,PMID30356117,studies.source_ids
-Record,P001,Cites,Report,PMID28238698,PMID28238698,studies.source_ids
-Record,P001,Cites,Report,PMID22039424,PMID22039424,studies.source_ids
-Record,P001,Cites,Report,PMID26193668,PMID26193668,studies.source_ids
-Record,P001,Cites,Report,PMID24048524,PMID24048524,studies.source_ids
-Record,P001,Cites,Report,PMID24140015,PMID24140015,studies.source_ids
-Record,P001,Cites,Report,PMID24678238,PMID24678238,studies.source_ids
-Record,P001,Cites,Report,PMID20643599,PMID20643599,studies.source_ids
-Record,P001,Cites,Report,PMID20961438,PMID20961438,studies.source_ids
-Record,P001,Cites,Report,PMID21062443,PMID21062443,studies.source_ids
-Record,P001,Cites,Report,PMID23704802,PMID23704802,studies.source_ids
-Record,P001,Cites,Report,PMID29898768,PMID29898768,studies.source_ids
-Record,P001,Cites,Report,PMID34433834,PMID34433834,studies.source_ids
-Record,P001,Cites,Source,GEO-D,GEO-D,studies.source_ids
-Record,P002,Cites,Source,DUKE,DUKE,studies.source_ids
-Record,P002,Cites,Report,PMID23326326,PMID23326326,studies.source_ids
-Record,P002,Cites,Report,PMID26801061,PMID26801061,studies.source_ids
-Record,P002,Cites,Source,HR,HR,studies.source_ids
-Record,P002,Cites,Report,LIU,LIU,studies.source_ids
-Record,P002,Cites,Report,PMID30356117,PMID30356117,studies.source_ids
-Record,P002,Cites,Report,PMID26193668,PMID26193668,studies.source_ids
-Record,P002,Cites,Report,PMID24048524,PMID24048524,studies.source_ids
-Record,P002,Cites,Report,PMID24678238,PMID24678238,studies.source_ids
-Record,P002,Cites,Report,PMID23704802,PMID23704802,studies.source_ids
-Record,P002,Cites,Report,PMID29898768,PMID29898768,studies.source_ids
-Record,P002,Cites,Report,PMID34433834,PMID34433834,studies.source_ids
-Record,P002,Cites,Source,GEO-D,GEO-D,studies.source_ids
-Record,P003,Cites,Source,DUKE,DUKE,studies.source_ids
-Record,P003,Cites,Report,PMID26801061,PMID26801061,studies.source_ids
-Record,P003,Cites,Source,HR,HR,studies.source_ids
-Record,P003,Cites,Report,LIU,LIU,studies.source_ids
-Record,P003,Cites,Report,PMID30356117,PMID30356117,studies.source_ids
-Record,P003,Cites,Report,PMID29898768,PMID29898768,studies.source_ids
-Record,P003,Cites,Report,PMID34433834,PMID34433834,studies.source_ids
-Record,P003,Cites,Source,GEO-D,GEO-D,studies.source_ids
-Record,P004,Cites,Source,DUKE,DUKE,studies.source_ids
-Record,P004,Cites,Report,PMID26933666,PMID26933666,studies.source_ids
-Record,P004,Cites,Report,PMID26801061,PMID26801061,studies.source_ids
-Record,P004,Cites,Source,HR,HR,studies.source_ids
-Record,P004,Cites,Report,LIU,LIU,studies.source_ids
-Record,P004,Cites,Report,PMID30356117,PMID30356117,studies.source_ids
-Record,P004,Cites,Report,PMID28238698,PMID28238698,studies.source_ids
-Record,P004,Cites,Report,PMID30619110,PMID30619110,studies.source_ids
-Record,P004,Cites,Report,PMID29898768,PMID29898768,studies.source_ids
-Record,P004,Cites,Report,PMID34433834,PMID34433834,studies.source_ids
-Record,P004,Cites,Source,GEO-D,GEO-D,studies.source_ids
-Record,P005,Cites,Report,PMID22441650,PMID22441650,studies.source_ids
-Record,P005,Cites,Report,PMID23658773,PMID23658773,studies.source_ids
-Record,P005,Cites,Report,PMID25345603,PMID25345603,studies.source_ids
-Record,P005,Cites,Source,HR,HR,studies.source_ids
-Record,P005,Cites,Report,PMID22531678,PMID22531678,studies.source_ids
-Record,P005,Cites,Report,PMID29898768,PMID29898768,studies.source_ids
-Record,P006,Cites,Report,PMID25645025,PMID25645025,studies.source_ids
-Record,P006,Cites,Report,PMID28595644,PMID28595644,studies.source_ids
-Record,P006,Cites,Report,PMID28567036,PMID28567036,studies.source_ids
-Record,P006,Cites,Source,HR,HR,studies.source_ids
-Record,P006,Cites,Source,GEO-S,GEO-S,studies.source_ids
-Record,P007,Cites,Source,DUKE,DUKE,studies.source_ids
-Record,P007,Cites,Source,HRA-P,HRA-P,studies.source_ids
-Record,P007,Cites,Report,PMID34586364,PMID34586364,studies.source_ids
-Record,P007,Cites,Report,PMID36465279,PMID36465279,studies.source_ids
-Record,P007,Cites,Report,SCHOTT,SCHOTT,studies.source_ids
-Record,P007,Cites,Source,SCH-REF,SCH-REF,studies.source_ids
-Record,P007,Cites,Source,GEO-CELL,GEO-CELL,studies.source_ids
-Record,P008,Cites,Report,PMID35759279,PMID35759279,studies.source_ids
-Record,P008,Cites,Report,PMID42387215,PMID42387215,studies.source_ids
-Record,P008,Cites,Report,PMID40542254,PMID40542254,studies.source_ids
-Record,P010,Cites,Source,DUKE,DUKE,studies.source_ids
-Record,P011,Cites,Report,PMID34256007,PMID34256007,studies.source_ids
-Record,P011,Cites,Report,PMID42387215,PMID42387215,studies.source_ids
-Record,P011,Cites,Source,GEO-A,GEO-A,studies.source_ids
-Record,P011,Cites,Report,PATERSON,PATERSON,studies.source_ids
-Record,P012,Cites,Report,PMID42387215,PMID42387215,studies.source_ids
-Record,P012,Cites,Report,PMID39616162,PMID39616162,studies.source_ids
-Record,P012,Cites,Report,ANALYSIS,ANALYSIS,studies.source_ids
-Record,P012,Cites,Report,R-PAPER,R-PAPER,studies.source_ids
-Record,P012,Cites,Report,PMID42277039,PMID42277039,studies.source_ids
-Record,P012,Cites,Source,EGA-ANC,EGA-ANC,studies.source_ids
-Record,P012,Cites,Source,ZEN-IM,ZEN-IM,studies.source_ids
-Record,P012,Cites,Source,ZEN-CODE,ZEN-CODE,studies.source_ids
-Record,P013,Cites,Report,PMID38729196,PMID38729196,studies.source_ids
-Record,P013,Cites,Report,PMID40966076,PMID40966076,studies.source_ids
-Record,P013,Cites,Report,PMID34768722,PMID34768722,studies.source_ids
-Record,P013,Cites,Source,DRY,DRY,studies.source_ids
-Record,P013,Cites,Report,PMID41593234,PMID41593234,studies.source_ids
-Record,P013,Cites,Report,PMID40964403,PMID40964403,studies.source_ids
-Record,P013,Cites,Report,PMID39225561,PMID39225561,studies.source_ids
-Record,P013,Cites,Report,ECHO-REPORT,ECHO-REPORT,studies.source_ids
-Record,P013,Cites,Source,ECHO-REF,ECHO-REF,studies.source_ids
-Record,P013,Cites,Source,ECHO-DB,ECHO-DB,studies.source_ids
-Record,P013,Cites,Source,ECHO-GEO,ECHO-GEO,studies.source_ids
-Record,P013,Cites,Source,ECHO-BP,ECHO-BP,studies.source_ids
-Record,P013,Cites,Report,ECHO-13,ECHO-13,studies.source_ids
-Record,P013,Cites,Source,GEO-B,GEO-B,studies.source_ids
-Record,P013,Cites,Source,ENA-BAR,ENA-BAR,studies.source_ids
-Record,P014,Cites,Report,PMID25416753,PMID25416753,studies.source_ids
-Record,P014,Cites,Report,PMID31088926,PMID31088926,studies.source_ids
-Record,P014,Cites,Report,PMID30953061,PMID30953061,studies.source_ids
-Record,P014,Cites,Report,PMID34423369,PMID34423369,studies.source_ids
-Record,P014,Cites,Report,PMID39541970,PMID39541970,studies.source_ids
-Record,P014,Cites,Report,CHAK,CHAK,studies.source_ids
-Record,P015,Cites,Report,PMID27094330,PMID27094330,studies.source_ids
-Record,P015,Cites,Report,PMID31088926,PMID31088926,studies.source_ids
-Record,P015,Cites,Report,PMID30953061,PMID30953061,studies.source_ids
-Record,P015,Cites,Report,PMID40768601,PMID40768601,studies.source_ids
-Record,P015,Cites,Report,PMID29362240,PMID29362240,studies.source_ids
-Record,P015,Cites,Report,PMID34423369,PMID34423369,studies.source_ids
-Record,P015,Cites,Report,PMID30055573,PMID30055573,studies.source_ids
-Record,P016,Cites,Report,PMID38193710,PMID38193710,studies.source_ids
-Record,P016,Cites,Report,PMID40768601,PMID40768601,studies.source_ids
-Record,P016,Cites,Report,T-PAPER,T-PAPER,studies.source_ids
-Record,P016,Cites,Source,ADAPT,ADAPT,studies.source_ids
-Record,P016,Cites,Source,GEO-W,GEO-W,studies.source_ids
-Record,P016,Cites,Source,GEO-N,GEO-N,studies.source_ids
-Record,P017,Cites,Report,PMID36702771,PMID36702771,studies.source_ids
-Record,P018,Cites,Report,PMID33044226,PMID33044226,studies.source_ids
-Record,P018,Cites,Report,PMID41939909,PMID41939909,studies.source_ids
-Record,P019,Cites,Report,PMID31978354,PMID31978354,studies.source_ids
-Record,P019,Cites,Report,PMID34784508,PMID34784508,studies.source_ids
-Record,P019,Cites,Report,PMID41939909,PMID41939909,studies.source_ids
-Record,P019,Cites,Report,PMID33632249,PMID33632249,studies.source_ids
-Record,P020,Cites,Report,PMID28595644,PMID28595644,studies.source_ids
-Record,P020,Cites,Report,PMID28567036,PMID28567036,studies.source_ids
-Record,P021,Cites,Report,PMID32658939,PMID32658939,studies.source_ids
-Record,P021,Cites,Report,PMID32542890,PMID32542890,studies.source_ids
-Record,P021,Cites,Report,PMID40509995,PMID40509995,studies.source_ids
-Record,P021,Cites,Source,EMIT,EMIT,studies.source_ids
-Record,P021,Cites,Report,PMID32705798,PMID32705798,studies.source_ids
-Record,P022,Cites,Report,PMID22131338,PMID22131338,studies.source_ids
-Record,P023,Cites,Report,PMID30445563,PMID30445563,studies.source_ids
-Record,P024,Cites,Report,PMID39589151,PMID39589151,studies.source_ids
-Record,P024,Cites,Report,PMID41400368,PMID41400368,studies.source_ids
-Record,P024,Cites,Report,PMID40778160,PMID40778160,studies.source_ids
-Record,P024,Cites,Report,PMID41861822,PMID41861822,studies.source_ids
-Record,P024,Cites,Report,VARGAS,VARGAS,studies.source_ids
-Record,P024,Cites,Report,PMID41055343,PMID41055343,studies.source_ids
-Record,P024,Cites,Report,PMID41282858,PMID41282858,studies.source_ids
-Record,P024,Cites,Source,FG-COL,FG-COL,studies.source_ids
-Record,P024,Cites,Source,EMU-ACCESS,EMU-ACCESS,studies.source_ids
-Record,P025,Cites,Source,TOMIC,TOMIC,studies.source_ids
-Record,P025,Cites,Source,FLUPRINT,FLUPRINT,studies.source_ids
-Record,P026,Cites,Report,PMID25994549,PMID25994549,studies.source_ids
-Record,P026,Cites,Report,PMID26084515,PMID26084515,studies.source_ids
-Record,P027,Cites,Report,PMID32194999,PMID32194999,studies.source_ids
-Record,P027,Cites,Report,PMID34423369,PMID34423369,studies.source_ids
-Record,P028,Cites,Report,PMID30770534,PMID30770534,studies.source_ids
-Record,P029,Cites,Report,PMID33211860,PMID33211860,studies.source_ids
-Record,P029,Cites,Report,PMID34423369,PMID34423369,studies.source_ids
-Record,P030,Cites,Report,PMID28005959,PMID28005959,studies.source_ids
-Record,P031,Cites,Report,PMID19368793,PMID19368793,studies.source_ids
-Record,P032,Cites,Report,PMID29244026,PMID29244026,studies.source_ids
-Record,P033,Cites,Report,PMID25281755,PMID25281755,studies.source_ids
-Record,P034,Cites,Report,PMID28807912,PMID28807912,studies.source_ids
-Record,P034,Cites,Report,PMID28639229,PMID28639229,studies.source_ids
-Record,P034,Cites,Report,PMID27354365,PMID27354365,studies.source_ids
-Record,P035,Cites,Report,PMID26761707,PMID26761707,studies.source_ids
-Record,P035,Cites,Report,PMID27280602,PMID27280602,studies.source_ids
-Record,P036,Cites,Report,PMID32151645,PMID32151645,studies.source_ids
-Record,P037,Cites,Report,PMID30053042,PMID30053042,studies.source_ids
-Record,P037,Cites,Report,PMID29927386,PMID29927386,studies.source_ids
-Record,P038,Cites,Report,PMID29567461,PMID29567461,studies.source_ids
-Record,P039,Cites,Report,PMID39655168,PMID39655168,studies.source_ids
-Record,P040,Cites,Report,PMID40593264,PMID40593264,studies.source_ids
-Record,P041,Cites,Report,PMID41060047,PMID41060047,studies.source_ids
-Record,P041,Cites,Source,HRA-CD,HRA-CD,studies.source_ids
-Record,P042,Cites,Report,PMID43010566,PMID43010566,studies.source_ids
-Record,P043,Cites,Report,PMID34323977,PMID34323977,studies.source_ids
-Record,P044,Cites,Report,PMID41259791,PMID41259791,studies.source_ids
-Record,P045,Cites,Report,PMID22286307,PMID22286307,studies.source_ids
-Record,P046,Cites,Report,PMID24415790,PMID24415790,studies.source_ids
-Record,P048,Cites,Source,HRA-PUR,HRA-PUR,studies.source_ids
-Record,P050,Cites,Source,HRA-CT,HRA-CT,studies.source_ids
-Record,P053,Cites,Source,HRA-P,HRA-P,studies.source_ids
-Record,P053,Cites,Report,PMID34586364,PMID34586364,studies.source_ids
-Record,P053,Cites,Report,PMID36465279,PMID36465279,studies.source_ids
-Record,P055,Cites,Report,DMID20,DMID20,studies.source_ids
-Record,P057,Cites,Source,HRA-CC,HRA-CC,studies.source_ids
-Record,P057,Cites,Report,CC-R,CC-R,studies.source_ids
-Record,P057,Cites,Report,CC-SUB,CC-SUB,studies.source_ids
-Record,P073,Cites,Report,PMID42864130,PMID42864130,studies.source_ids
-Record,P074,Cites,Report,PMID41499634,PMID41499634,studies.source_ids
-Record,P074,Cites,Report,PMID40657316,PMID40657316,studies.source_ids
-Record,P078,Cites,Source,GEO-D,GEO-D,studies.source_ids
-Record,P078,Cites,Source,HR,HR,studies.source_ids
-Record,P078,Cites,Report,PMID26801061,PMID26801061,studies.source_ids
-Record,P079,Cites,Source,GEO-D,GEO-D,studies.source_ids
-Record,P079,Cites,Source,HR,HR,studies.source_ids
-Record,P079,Cites,Report,PMID26801061,PMID26801061,studies.source_ids
-Record,P080,Cites,Source,GEO-D,GEO-D,studies.source_ids
-Record,P080,Cites,Source,HR,HR,studies.source_ids
-Record,P080,Cites,Report,PMID26801061,PMID26801061,studies.source_ids
-Record,P081,Cites,Source,HR,HR,studies.source_ids
-Record,P081,Cites,Report,PMID38898278,PMID38898278,studies.source_ids
-Record,P082,Cites,Source,HRA-CR,HRA-CR,studies.source_ids
-Record,P083,Cites,Report,PMID10517426,PMID10517426,studies.source_ids
-Record,P083,Cites,Report,PMID33732224,PMID33732224,studies.source_ids
-Record,P083,Cites,Report,PMID41666202,PMID41666202,studies.source_ids
-Record,P083,Cites,Report,PMID23669386,PMID23669386,studies.source_ids
-Record,P083,Cites,Report,HAYDEN-A,HAYDEN-A,studies.source_ids
-Record,P084,Cites,Report,PMID11075941,PMID11075941,studies.source_ids
-Record,P084,Cites,Report,PMID33732224,PMID33732224,studies.source_ids
-Record,P084,Cites,Report,PMID41666202,PMID41666202,studies.source_ids
-Record,P084,Cites,Report,PMID23669386,PMID23669386,studies.source_ids
-Record,P084,Cites,Report,HAYDEN-B,HAYDEN-B,studies.source_ids
-Record,P085,Cites,Source,VIV1969,VIV1969,studies.source_ids
-Record,P085,Cites,Source,VIV1970,VIV1970,studies.source_ids
-Record,P085,Cites,Source,VIV1971,VIV1971,studies.source_ids
-Record,P085,Cites,Source,VIV1972,VIV1972,studies.source_ids
-Record,P086,Cites,Source,VIV1973,VIV1973,studies.source_ids
-Record,P087,Cites,Source,VIV5633,VIV5633,studies.source_ids
-Record,P087,Cites,Source,VIV5634,VIV5634,studies.source_ids
-Record,P087,Cites,Report,PMID23669386,PMID23669386,studies.source_ids
-Record,P088,Cites,Report,PMID17101814,PMID17101814,studies.source_ids
-Record,P088,Cites,Report,PMID17055218,PMID17055218,studies.source_ids
-Record,P088,Cites,Source,CMU-PMBC,CMU-PMBC,studies.source_ids
-Record,P088,Cites,Source,CCP-KEY,CCP-KEY,studies.source_ids
-Record,P088,Cites,Source,CCP-USE,CCP-USE,studies.source_ids
-Record,P088,Cites,Source,CCP-ICPSR,CCP-ICPSR,studies.source_ids
-Record,P088,Cites,Source,CCP-SCOPE,CCP-SCOPE,studies.source_ids
-Record,P088,Cites,Source,TX-SUBTYPE,TX-SUBTYPE,studies.source_ids
-Record,P089,Cites,Report,PMID10204970,PMID10204970,studies.source_ids
-Record,P089,Cites,Report,COHEN-FULL,COHEN-FULL,studies.source_ids
-Record,P090,Cites,Report,PMID9729523,PMID9729523,studies.source_ids
-Record,P090,Cites,Report,PMID11770697,PMID11770697,studies.source_ids
-Record,P090,Cites,Report,PMID10359884,PMID10359884,studies.source_ids
-Record,P090,Cites,Report,PMID10353855,PMID10353855,studies.source_ids
-Record,P090,Cites,Report,PMID9119602,PMID9119602,studies.source_ids
-Record,P090,Cites,Report,PMID11686422,PMID11686422,studies.source_ids
-Record,P090,Cites,Report,PMID14533659,PMID14533659,studies.source_ids
-Record,P091,Cites,Report,PMID6602294,PMID6602294,studies.source_ids
-Record,P091,Cites,Report,MCM-TYPE,MCM-TYPE,studies.source_ids
-Record,P092,Cites,Report,PMID231094,PMID231094,studies.source_ids
-Record,P093,Cites,Report,PMID9449698,PMID9449698,studies.source_ids
-Record,P094,Cites,Report,PMID10438343,PMID10438343,studies.source_ids
-Record,P095,Cites,Report,PMID7399693,PMID7399693,studies.source_ids
-Record,P096,Cites,Report,PMID34423369,PMID34423369,studies.source_ids
-Record,P096,Cites,Report,GIURGEA,GIURGEA,studies.source_ids
-Record,P096,Cites,Report,GIURGEA-REF,GIURGEA-REF,studies.source_ids
-Record,P096,Cites,Report,PMID25416753,PMID25416753,studies.source_ids
-Record,P096,Cites,Report,PMID27094330,PMID27094330,studies.source_ids
-Record,P096,Cites,Report,PMID32194999,PMID32194999,studies.source_ids
-Record,P096,Cites,Report,PMID33211860,PMID33211860,studies.source_ids
-Record,P005,Linked,Registration,NCT00993083,NCT00993083,"Identification module, NCT ID"
-Record,P006,Linked,Registration,NCT02014870,NCT02014870,"Identification module, NCT ID"
-Record,P008,Linked,Registration,NCT04204993,NCT04204993,"Identification module, NCT ID"
-Record,P011,Linked,Registration,NCT02755948,NCT02755948,"Identification module, NCT ID"
-Record,P012,Linked,Registration,NCT02755948,NCT02755948,"Identification module, NCT ID"
-Record,P012,Linked,Registration,NCT04204993,NCT04204993,"Identification module, NCT ID"
-Record,P013,Linked,Registration,NCT03883113,NCT03883113,"Identification module, NCT ID"
-Record,P013,Linked,Registration,2018-004015-49,EU-2018-004015-49,Sponsor protocol code and trial number
-Record,P014,Linked,Registration,NCT01646138,NCT01646138,"Identification module, NCT ID"
-Record,P015,Linked,Registration,NCT01971255,NCT01971255,"Identification module, NCT ID"
-Record,P016,Linked,Registration,NCT03845231,NCT03845231,"Identification module, NCT ID"
-Record,P016,Conflict,Registration,NCT01971255,NCT01971255,Walters and Bean registry citation versus earlier study start date and protocol 19-I-0058
-Record,P017,Linked,Registration,NCT04044352,NCT04044352,"Identification module, NCT ID"
-Record,P018,Linked,Registration,NCT04106817,NCT04106817,"Identification module, NCT ID"
-Record,P019,Linked,Registration,NCT02918006,NCT02918006,"Identification module, NCT ID"
-Record,P020,Linked,Registration,NCT02071329,NCT02071329,"Identification module, NCT ID"
-Record,P021,Linked,Registration,NCT01710111,NCT01710111,"Identification module, NCT ID"
-Record,P022,Separate,Registration,NCT01150149,NCT01150149,Registry status and actual enrollment of zero
-Record,P024,Linked,Registration,NCT05332899,NCT05332899,"Identification module, NCT ID"
-Record,P026,Linked,Registration,NCT01226758,NCT01226758,"Identification module, NCT ID"
-Record,P027,Linked,Registration,NCT03180801,NCT03180801,"Identification module, NCT ID"
-Record,P027,Linked,Registration,2016-002134-74,EU-2016-002134-74,Sponsor protocol code and trial number
-Record,P028,Linked,Registration,NCT02594189,NCT02594189,"Identification module, NCT ID"
-Record,P029,Linked,Registration,NCT02371668,NCT02371668,"Identification module, NCT ID"
-Record,P030,Linked,Registration,NCT02522754,NCT02522754,"Identification module, NCT ID"
-Record,P031,Linked,Registration,NCT00349037,NCT00349037,"Identification module, NCT ID"
-Record,P032,Linked,Registration,NCT01561807,NCT01561807,"Identification module, NCT ID"
-Record,P032,Linked,Registration,2011-005929-49,EU-2011-005929-49,Sponsor protocol code and trial number
-Record,P033,Linked,Registration,NCT01719874,NCT01719874,"Identification module, NCT ID"
-Record,P033,Linked,Registration,2012-000854-73,EU-2012-000854-73,Sponsor protocol code and trial number
-Record,P034,Linked,Registration,NCT01980966,NCT01980966,"Identification module, NCT ID"
-Record,P034,Linked,Registration,2013-001983-52,EU-2013-001983-52,Sponsor protocol code and trial number
-Record,P035,Linked,Registration,NCT02525055,NCT02525055,"Identification module, NCT ID"
-Record,P036,Linked,Registration,NCT02468115,NCT02468115,"Identification module, NCT ID"
-Record,P037,Linked,Registration,NCT02588521,NCT02588521,"Identification module, NCT ID"
-Record,P038,Linked,Registration,NCT03220048,NCT03220048,"Identification module, NCT ID"
-Record,P039,Linked,Registration,NCT05255822,NCT05255822,"Identification module, NCT ID"
-Record,P040,Linked,Registration,NCT05507567,NCT05507567,"Identification module, NCT ID"
-Record,P041,Linked,Registration,NCT05523089,NCT05523089,"Identification module, NCT ID"
-Record,P041,Linked,Registration,ISRCTN14841526,ISRCTN14841526,Registry identifier and scientific title
-Record,P042,Linked,Registration,NCT05818124,NCT05818124,"Identification module, NCT ID"
-Record,P043,Linked,Registration,2017-004971-30,M2SR,"EU results, trial identification"
-Record,P043,Separate,Registration,NCT03999554,NCT03999554,Registry design compared with EudraCT 2017-004971-30 results
-Record,P044,Linked,Registration,ISRCTN13789612,ISRCTN13789612,Registry identifier and scientific title
-Record,P047,Linked,Registration,NCT02746211,NCT02746211,"Identification module, NCT ID"
-Record,P048,Linked,Registration,NCT00947687,NCT00947687,"Identification module, NCT ID"
-Record,P049,Linked,Registration,NCT01938352,NCT01938352,"Identification module, NCT ID"
-Record,P050,Linked,Registration,NCT02071914,NCT02071914,"Identification module, NCT ID"
-Record,P050,Linked,Registration,2013-004544-32,EU-2013-004544-32,Sponsor protocol code and trial number
-Record,P051,Linked,Registration,NCT02423577,NCT02423577,"Identification module, NCT ID"
-Record,P052,Linked,Registration,NCT04372719,NCT04372719,"Identification module, NCT ID"
-Record,P053,Linked,Registration,NCT03207152,NCT03207152,"Identification module, NCT ID"
-Record,P054,Linked,Registration,NCT04850898,NCT04850898,"Identification module, NCT ID"
-Record,P055,Linked,Registration,NCT04978454,NCT04978454,"Identification module, NCT ID"
-Record,P056,Linked,Registration,NCT05572450,NCT05572450,"Identification module, NCT ID"
-Record,P057,Linked,Registration,NCT06160531,NCT06160531,"Identification module, NCT ID"
-Record,P058,Linked,Registration,NCT06476275,NCT06476275,"Identification module, NCT ID"
-Record,P059,Linked,Registration,NCT06613737,NCT06613737,"Identification module, NCT ID"
-Record,P060,Linked,Registration,NCT06972810,NCT06972810,"Identification module, NCT ID"
-Record,P061,Linked,Registration,NCT05436444,NCT05436444,"Identification module, NCT ID"
-Record,P062,Linked,Registration,NCT06753474,NCT06753474,"Identification module, NCT ID"
-Record,P063,Linked,Registration,NCT06620185,NCT06620185,"Identification module, NCT ID"
-Record,P064,Linked,Registration,NCT07063849,NCT07063849,"Identification module, NCT ID"
-Record,P065,Linked,Registration,NCT07110532,NCT07110532,"Identification module, NCT ID"
-Record,P066,Linked,Registration,NCT07215858,NCT07215858,"Identification module, NCT ID"
-Record,P067,Linked,Registration,NCT07215871,NCT07215871,"Identification module, NCT ID"
-Record,P067,Related,Registration,NCT05436444,NCT05436444,"Prior registration for repeat cohort, eligibility criteria"
-Record,P068,Linked,Registration,NCT07305207,NCT07305207,"Identification module, NCT ID"
-Record,P069,Linked,Registration,NCT07503405,NCT07503405,"Identification module, NCT ID"
-Record,P070,Linked,Registration,NCT06254820,NCT06254820,"Identification module, NCT ID"
-Record,P071,Linked,Registration,ISRCTN13559330,ISRCTN13559330,Registry identifier and scientific title
-Record,P072,Linked,Registration,ISRCTN52435761,ISRCTN52435761,Registry identifier and scientific title
-Record,P073,Linked,Registration,ISRCTN13284643,ISRCTN13284643,Registry identifier and scientific title
-Record,P074,Linked,Registration,NCT05666245,NCT05666245,"Identification module, NCT ID"
-Record,P075,Linked,Registration,NCT07342556,NCT07342556,"Identification module, NCT ID"
-Record,P076,Linked,Registration,NCT02511002,NCT02511002,"Identification module, NCT ID"
-Record,P077,Linked,Registration,NCT04772170,NCT04772170,"Identification module, NCT ID"
-Record,P082,Linked,Registration,ISRCTN85449588,ISRCTN85449588,Registry identifier and scientific title
-Record,P082,Separate,Registration,2023-505020-57-00,CTIS-2023-505020-57-00,"ISRCTN PDF page 3, HRA title and CTIS short title"
-Record,P001,Expression reanalysis,Report,PMID20961438,PMID20961438,related_reports.interpretation
-Record,P001,Expression methods,Report,PMID21062443,PMID21062443,related_reports.interpretation
-Record,P001,Trajectory analysis,Report,PMID23704802,PMID23704802,related_reports.interpretation
-Record,P002,Trajectory analysis,Report,PMID23704802,PMID23704802,related_reports.interpretation
-Record,P001,Cell composition,Report,PMID29898768,PMID29898768,related_reports.interpretation
-Record,P002,Cell composition,Report,PMID29898768,PMID29898768,related_reports.interpretation
-Record,P003,Cell composition,Report,PMID29898768,PMID29898768,related_reports.interpretation
-Record,P004,Cell composition,Report,PMID29898768,PMID29898768,related_reports.interpretation
-Record,P005,Cell composition,Report,PMID29898768,PMID29898768,related_reports.interpretation
-Record,P001,Expression reanalysis,Report,PMID34433834,PMID34433834,related_reports.interpretation
-Record,P002,Expression reanalysis,Report,PMID34433834,PMID34433834,related_reports.interpretation
-Record,P003,Expression reanalysis,Report,PMID34433834,PMID34433834,related_reports.interpretation
-Record,P004,Expression reanalysis,Report,PMID34433834,PMID34433834,related_reports.interpretation
-Record,P015,Antibody analysis,Report,PMID29362240,PMID29362240,related_reports.interpretation
-Record,P019,Diagnostic comparison,Report,PMID33632249,PMID33632249,related_reports.interpretation
-Record,P021,Clinical comparison,Report,PMID32705798,PMID32705798,related_reports.interpretation
-Record,P026,Cross-trial comparison,Report,PMID26084515,PMID26084515,related_reports.interpretation
-Record,P074,Preprint,Report,PMID40657316,PMID40657316,related_reports.interpretation
-Record,P083,Clinical reanalysis,Report,PMID23669386,PMID23669386,related_reports.interpretation
-Record,P084,Clinical reanalysis,Report,PMID23669386,PMID23669386,related_reports.interpretation
-Record,P087,Clinical reanalysis,Report,PMID23669386,PMID23669386,related_reports.interpretation
-Record,P088,Inflammation and mood,Report,PMID17055218,PMID17055218,related_reports.interpretation
-Record,P014,Cross-trial comparison,Report,PMID34423369,PMID34423369,related_reports.interpretation
-Record,P015,Cross-trial comparison,Report,PMID34423369,PMID34423369,related_reports.interpretation
-Record,P027,Cross-trial comparison,Report,PMID34423369,PMID34423369,related_reports.interpretation
-Record,P029,Cross-trial comparison,Report,PMID34423369,PMID34423369,related_reports.interpretation
-Record,P096,Cross-trial comparison,Report,PMID34423369,PMID34423369,related_reports.interpretation
-Record,P007,Genetic analysis,Report,PMID36465279,PMID36465279,related_reports.interpretation
-Record,P013,Matched multi-omics,Report,PMID39225561,PMID39225561,related_reports.interpretation
-Record,P013,Methylation analysis,Report,PMID41593234,PMID41593234,related_reports.interpretation
-Record,P013,Chromatin preprint,Report,PMID40964403,PMID40964403,related_reports.interpretation
-Record,P014,Antibody analysis,Report,PMID39541970,PMID39541970,related_reports.interpretation
-Record,P011,Describes,Arm,G001,PMID34256007|PATERSON,Figure 1 and manuscript pages 7 and 10
+Record,P0001,Cites,Source,DUKE,DUKE,studies.source_ids
+Record,P0001,Cites,Report,PMID21901105,PMID21901105,studies.source_ids
+Record,P0001,Cites,Report,PMID23326326,PMID23326326,studies.source_ids
+Record,P0001,Cites,Report,PMID26801061,PMID26801061,studies.source_ids
+Record,P0001,Cites,Report,PMID26506932,PMID26506932,studies.source_ids
+Record,P0001,Cites,Source,HR,HR,studies.source_ids
+Record,P0001,Cites,Report,PMID19664979,PMID19664979,studies.source_ids
+Record,P0001,Cites,Report,LIU,LIU,studies.source_ids
+Record,P0001,Cites,Report,PMID30356117,PMID30356117,studies.source_ids
+Record,P0001,Cites,Report,PMID28238698,PMID28238698,studies.source_ids
+Record,P0001,Cites,Report,PMID22039424,PMID22039424,studies.source_ids
+Record,P0001,Cites,Report,PMID26193668,PMID26193668,studies.source_ids
+Record,P0001,Cites,Report,PMID24048524,PMID24048524,studies.source_ids
+Record,P0001,Cites,Report,PMID24140015,PMID24140015,studies.source_ids
+Record,P0001,Cites,Report,PMID24678238,PMID24678238,studies.source_ids
+Record,P0001,Cites,Report,PMID20643599,PMID20643599,studies.source_ids
+Record,P0001,Cites,Report,PMID20961438,PMID20961438,studies.source_ids
+Record,P0001,Cites,Report,PMID21062443,PMID21062443,studies.source_ids
+Record,P0001,Cites,Report,PMID23704802,PMID23704802,studies.source_ids
+Record,P0001,Cites,Report,PMID29898768,PMID29898768,studies.source_ids
+Record,P0001,Cites,Report,PMID34433834,PMID34433834,studies.source_ids
+Record,P0001,Cites,Source,GEO-D,GEO-D,studies.source_ids
+Record,P0002,Cites,Source,DUKE,DUKE,studies.source_ids
+Record,P0002,Cites,Report,PMID23326326,PMID23326326,studies.source_ids
+Record,P0002,Cites,Report,PMID26801061,PMID26801061,studies.source_ids
+Record,P0002,Cites,Source,HR,HR,studies.source_ids
+Record,P0002,Cites,Report,LIU,LIU,studies.source_ids
+Record,P0002,Cites,Report,PMID30356117,PMID30356117,studies.source_ids
+Record,P0002,Cites,Report,PMID26193668,PMID26193668,studies.source_ids
+Record,P0002,Cites,Report,PMID24048524,PMID24048524,studies.source_ids
+Record,P0002,Cites,Report,PMID24678238,PMID24678238,studies.source_ids
+Record,P0002,Cites,Report,PMID23704802,PMID23704802,studies.source_ids
+Record,P0002,Cites,Report,PMID29898768,PMID29898768,studies.source_ids
+Record,P0002,Cites,Report,PMID34433834,PMID34433834,studies.source_ids
+Record,P0002,Cites,Source,GEO-D,GEO-D,studies.source_ids
+Record,P0003,Cites,Source,DUKE,DUKE,studies.source_ids
+Record,P0003,Cites,Report,PMID26801061,PMID26801061,studies.source_ids
+Record,P0003,Cites,Source,HR,HR,studies.source_ids
+Record,P0003,Cites,Report,LIU,LIU,studies.source_ids
+Record,P0003,Cites,Report,PMID30356117,PMID30356117,studies.source_ids
+Record,P0003,Cites,Report,PMID29898768,PMID29898768,studies.source_ids
+Record,P0003,Cites,Report,PMID34433834,PMID34433834,studies.source_ids
+Record,P0003,Cites,Source,GEO-D,GEO-D,studies.source_ids
+Record,P0004,Cites,Source,DUKE,DUKE,studies.source_ids
+Record,P0004,Cites,Report,PMID26933666,PMID26933666,studies.source_ids
+Record,P0004,Cites,Report,PMID26801061,PMID26801061,studies.source_ids
+Record,P0004,Cites,Source,HR,HR,studies.source_ids
+Record,P0004,Cites,Report,LIU,LIU,studies.source_ids
+Record,P0004,Cites,Report,PMID30356117,PMID30356117,studies.source_ids
+Record,P0004,Cites,Report,PMID28238698,PMID28238698,studies.source_ids
+Record,P0004,Cites,Report,PMID30619110,PMID30619110,studies.source_ids
+Record,P0004,Cites,Report,PMID29898768,PMID29898768,studies.source_ids
+Record,P0004,Cites,Report,PMID34433834,PMID34433834,studies.source_ids
+Record,P0004,Cites,Source,GEO-D,GEO-D,studies.source_ids
+Record,P0005,Cites,Report,PMID22441650,PMID22441650,studies.source_ids
+Record,P0005,Cites,Report,PMID23658773,PMID23658773,studies.source_ids
+Record,P0005,Cites,Report,PMID25345603,PMID25345603,studies.source_ids
+Record,P0005,Cites,Source,HR,HR,studies.source_ids
+Record,P0005,Cites,Report,PMID22531678,PMID22531678,studies.source_ids
+Record,P0005,Cites,Report,PMID29898768,PMID29898768,studies.source_ids
+Record,P0006,Cites,Report,PMID25645025,PMID25645025,studies.source_ids
+Record,P0006,Cites,Report,PMID28595644,PMID28595644,studies.source_ids
+Record,P0006,Cites,Report,PMID28567036,PMID28567036,studies.source_ids
+Record,P0006,Cites,Source,HR,HR,studies.source_ids
+Record,P0006,Cites,Source,GEO-S,GEO-S,studies.source_ids
+Record,P0007,Cites,Source,DUKE,DUKE,studies.source_ids
+Record,P0007,Cites,Source,HRA-P,HRA-P,studies.source_ids
+Record,P0007,Cites,Report,PMID34586364,PMID34586364,studies.source_ids
+Record,P0007,Cites,Report,PMID36465279,PMID36465279,studies.source_ids
+Record,P0007,Cites,Report,SCHOTT,SCHOTT,studies.source_ids
+Record,P0007,Cites,Source,SCH-REF,SCH-REF,studies.source_ids
+Record,P0007,Cites,Source,GEO-CELL,GEO-CELL,studies.source_ids
+Record,P0008,Cites,Report,PMID35759279,PMID35759279,studies.source_ids
+Record,P0008,Cites,Report,PMID42387215,PMID42387215,studies.source_ids
+Record,P0008,Cites,Report,PMID40542254,PMID40542254,studies.source_ids
+Record,P0010,Cites,Source,DUKE,DUKE,studies.source_ids
+Record,P0011,Cites,Report,PMID34256007,PMID34256007,studies.source_ids
+Record,P0011,Cites,Report,PMID42387215,PMID42387215,studies.source_ids
+Record,P0011,Cites,Source,GEO-A,GEO-A,studies.source_ids
+Record,P0011,Cites,Report,PATERSON,PATERSON,studies.source_ids
+Record,P0012,Cites,Report,PMID42387215,PMID42387215,studies.source_ids
+Record,P0012,Cites,Report,PMID39616162,PMID39616162,studies.source_ids
+Record,P0012,Cites,Report,ANALYSIS,ANALYSIS,studies.source_ids
+Record,P0012,Cites,Report,R-PAPER,R-PAPER,studies.source_ids
+Record,P0012,Cites,Report,PMID42277039,PMID42277039,studies.source_ids
+Record,P0012,Cites,Source,EGA-ANC,EGA-ANC,studies.source_ids
+Record,P0012,Cites,Source,ZEN-IM,ZEN-IM,studies.source_ids
+Record,P0012,Cites,Source,ZEN-CODE,ZEN-CODE,studies.source_ids
+Record,P0013,Cites,Report,PMID38729196,PMID38729196,studies.source_ids
+Record,P0013,Cites,Report,PMID40966076,PMID40966076,studies.source_ids
+Record,P0013,Cites,Report,PMID34768722,PMID34768722,studies.source_ids
+Record,P0013,Cites,Source,DRY,DRY,studies.source_ids
+Record,P0013,Cites,Report,PMID41593234,PMID41593234,studies.source_ids
+Record,P0013,Cites,Report,PMID40964403,PMID40964403,studies.source_ids
+Record,P0013,Cites,Report,PMID39225561,PMID39225561,studies.source_ids
+Record,P0013,Cites,Report,ECHO-REPORT,ECHO-REPORT,studies.source_ids
+Record,P0013,Cites,Source,ECHO-REF,ECHO-REF,studies.source_ids
+Record,P0013,Cites,Source,ECHO-DB,ECHO-DB,studies.source_ids
+Record,P0013,Cites,Source,ECHO-GEO,ECHO-GEO,studies.source_ids
+Record,P0013,Cites,Source,ECHO-BP,ECHO-BP,studies.source_ids
+Record,P0013,Cites,Report,ECHO-13,ECHO-13,studies.source_ids
+Record,P0013,Cites,Source,GEO-B,GEO-B,studies.source_ids
+Record,P0013,Cites,Source,ENA-BAR,ENA-BAR,studies.source_ids
+Record,P0014,Cites,Report,PMID25416753,PMID25416753,studies.source_ids
+Record,P0014,Cites,Report,PMID31088926,PMID31088926,studies.source_ids
+Record,P0014,Cites,Report,PMID30953061,PMID30953061,studies.source_ids
+Record,P0014,Cites,Report,PMID34423369,PMID34423369,studies.source_ids
+Record,P0014,Cites,Report,PMID39541970,PMID39541970,studies.source_ids
+Record,P0014,Cites,Report,CHAK,CHAK,studies.source_ids
+Record,P0015,Cites,Report,PMID27094330,PMID27094330,studies.source_ids
+Record,P0015,Cites,Report,PMID31088926,PMID31088926,studies.source_ids
+Record,P0015,Cites,Report,PMID30953061,PMID30953061,studies.source_ids
+Record,P0015,Cites,Report,PMID40768601,PMID40768601,studies.source_ids
+Record,P0015,Cites,Report,PMID29362240,PMID29362240,studies.source_ids
+Record,P0015,Cites,Report,PMID34423369,PMID34423369,studies.source_ids
+Record,P0015,Cites,Report,PMID30055573,PMID30055573,studies.source_ids
+Record,P0016,Cites,Report,PMID38193710,PMID38193710,studies.source_ids
+Record,P0016,Cites,Report,PMID40768601,PMID40768601,studies.source_ids
+Record,P0016,Cites,Report,T-PAPER,T-PAPER,studies.source_ids
+Record,P0016,Cites,Source,ADAPT,ADAPT,studies.source_ids
+Record,P0016,Cites,Source,GEO-W,GEO-W,studies.source_ids
+Record,P0016,Cites,Source,GEO-N,GEO-N,studies.source_ids
+Record,P0017,Cites,Report,PMID36702771,PMID36702771,studies.source_ids
+Record,P0018,Cites,Report,PMID33044226,PMID33044226,studies.source_ids
+Record,P0018,Cites,Report,PMID41939909,PMID41939909,studies.source_ids
+Record,P0019,Cites,Report,PMID31978354,PMID31978354,studies.source_ids
+Record,P0019,Cites,Report,PMID34784508,PMID34784508,studies.source_ids
+Record,P0019,Cites,Report,PMID41939909,PMID41939909,studies.source_ids
+Record,P0019,Cites,Report,PMID33632249,PMID33632249,studies.source_ids
+Record,P0020,Cites,Report,PMID28595644,PMID28595644,studies.source_ids
+Record,P0020,Cites,Report,PMID28567036,PMID28567036,studies.source_ids
+Record,P0021,Cites,Report,PMID32658939,PMID32658939,studies.source_ids
+Record,P0021,Cites,Report,PMID32542890,PMID32542890,studies.source_ids
+Record,P0021,Cites,Report,PMID40509995,PMID40509995,studies.source_ids
+Record,P0021,Cites,Source,EMIT,EMIT,studies.source_ids
+Record,P0021,Cites,Report,PMID32705798,PMID32705798,studies.source_ids
+Record,P0022,Cites,Report,PMID22131338,PMID22131338,studies.source_ids
+Record,P0023,Cites,Report,PMID30445563,PMID30445563,studies.source_ids
+Record,P0024,Cites,Report,PMID39589151,PMID39589151,studies.source_ids
+Record,P0024,Cites,Report,PMID41400368,PMID41400368,studies.source_ids
+Record,P0024,Cites,Report,PMID40778160,PMID40778160,studies.source_ids
+Record,P0024,Cites,Report,PMID41861822,PMID41861822,studies.source_ids
+Record,P0024,Cites,Report,VARGAS,VARGAS,studies.source_ids
+Record,P0024,Cites,Report,PMID41055343,PMID41055343,studies.source_ids
+Record,P0024,Cites,Report,PMID41282858,PMID41282858,studies.source_ids
+Record,P0024,Cites,Source,FG-COL,FG-COL,studies.source_ids
+Record,P0024,Cites,Source,EMU-ACCESS,EMU-ACCESS,studies.source_ids
+Record,P0025,Cites,Source,TOMIC,TOMIC,studies.source_ids
+Record,P0025,Cites,Source,FLUPRINT,FLUPRINT,studies.source_ids
+Record,P0026,Cites,Report,PMID25994549,PMID25994549,studies.source_ids
+Record,P0026,Cites,Report,PMID26084515,PMID26084515,studies.source_ids
+Record,P0027,Cites,Report,PMID32194999,PMID32194999,studies.source_ids
+Record,P0027,Cites,Report,PMID34423369,PMID34423369,studies.source_ids
+Record,P0028,Cites,Report,PMID30770534,PMID30770534,studies.source_ids
+Record,P0029,Cites,Report,PMID33211860,PMID33211860,studies.source_ids
+Record,P0029,Cites,Report,PMID34423369,PMID34423369,studies.source_ids
+Record,P0030,Cites,Report,PMID28005959,PMID28005959,studies.source_ids
+Record,P0031,Cites,Report,PMID19368793,PMID19368793,studies.source_ids
+Record,P0032,Cites,Report,PMID29244026,PMID29244026,studies.source_ids
+Record,P0033,Cites,Report,PMID25281755,PMID25281755,studies.source_ids
+Record,P0034,Cites,Report,PMID28807912,PMID28807912,studies.source_ids
+Record,P0034,Cites,Report,PMID28639229,PMID28639229,studies.source_ids
+Record,P0034,Cites,Report,PMID27354365,PMID27354365,studies.source_ids
+Record,P0035,Cites,Report,PMID26761707,PMID26761707,studies.source_ids
+Record,P0035,Cites,Report,PMID27280602,PMID27280602,studies.source_ids
+Record,P0036,Cites,Report,PMID32151645,PMID32151645,studies.source_ids
+Record,P0037,Cites,Report,PMID30053042,PMID30053042,studies.source_ids
+Record,P0037,Cites,Report,PMID29927386,PMID29927386,studies.source_ids
+Record,P0038,Cites,Report,PMID29567461,PMID29567461,studies.source_ids
+Record,P0039,Cites,Report,PMID39655168,PMID39655168,studies.source_ids
+Record,P0040,Cites,Report,PMID40593264,PMID40593264,studies.source_ids
+Record,P0041,Cites,Report,PMID41060047,PMID41060047,studies.source_ids
+Record,P0041,Cites,Source,HRA-CD,HRA-CD,studies.source_ids
+Record,P0042,Cites,Report,PMID43010566,PMID43010566,studies.source_ids
+Record,P0043,Cites,Report,PMID34323977,PMID34323977,studies.source_ids
+Record,P0044,Cites,Report,PMID41259791,PMID41259791,studies.source_ids
+Record,P0045,Cites,Report,PMID22286307,PMID22286307,studies.source_ids
+Record,P0046,Cites,Report,PMID24415790,PMID24415790,studies.source_ids
+Record,P0048,Cites,Source,HRA-PUR,HRA-PUR,studies.source_ids
+Record,P0050,Cites,Source,HRA-CT,HRA-CT,studies.source_ids
+Record,P0053,Cites,Source,HRA-P,HRA-P,studies.source_ids
+Record,P0053,Cites,Report,PMID34586364,PMID34586364,studies.source_ids
+Record,P0053,Cites,Report,PMID36465279,PMID36465279,studies.source_ids
+Record,P0055,Cites,Report,DMID20,DMID20,studies.source_ids
+Record,P0057,Cites,Source,HRA-CC,HRA-CC,studies.source_ids
+Record,P0057,Cites,Report,CC-R,CC-R,studies.source_ids
+Record,P0057,Cites,Report,CC-SUB,CC-SUB,studies.source_ids
+Record,P0073,Cites,Report,PMID42864130,PMID42864130,studies.source_ids
+Record,P0074,Cites,Report,PMID41499634,PMID41499634,studies.source_ids
+Record,P0074,Cites,Report,PMID40657316,PMID40657316,studies.source_ids
+Record,P0078,Cites,Source,GEO-D,GEO-D,studies.source_ids
+Record,P0078,Cites,Source,HR,HR,studies.source_ids
+Record,P0078,Cites,Report,PMID26801061,PMID26801061,studies.source_ids
+Record,P0079,Cites,Source,GEO-D,GEO-D,studies.source_ids
+Record,P0079,Cites,Source,HR,HR,studies.source_ids
+Record,P0079,Cites,Report,PMID26801061,PMID26801061,studies.source_ids
+Record,P0080,Cites,Source,GEO-D,GEO-D,studies.source_ids
+Record,P0080,Cites,Source,HR,HR,studies.source_ids
+Record,P0080,Cites,Report,PMID26801061,PMID26801061,studies.source_ids
+Record,P0081,Cites,Source,HR,HR,studies.source_ids
+Record,P0081,Cites,Report,PMID38898278,PMID38898278,studies.source_ids
+Record,P0082,Cites,Source,HRA-CR,HRA-CR,studies.source_ids
+Record,P0083,Cites,Report,PMID10517426,PMID10517426,studies.source_ids
+Record,P0083,Cites,Report,PMID33732224,PMID33732224,studies.source_ids
+Record,P0083,Cites,Report,PMID41666202,PMID41666202,studies.source_ids
+Record,P0083,Cites,Report,PMID23669386,PMID23669386,studies.source_ids
+Record,P0083,Cites,Report,HAYDEN-A,HAYDEN-A,studies.source_ids
+Record,P0084,Cites,Report,PMID11075941,PMID11075941,studies.source_ids
+Record,P0084,Cites,Report,PMID33732224,PMID33732224,studies.source_ids
+Record,P0084,Cites,Report,PMID41666202,PMID41666202,studies.source_ids
+Record,P0084,Cites,Report,PMID23669386,PMID23669386,studies.source_ids
+Record,P0084,Cites,Report,HAYDEN-B,HAYDEN-B,studies.source_ids
+Record,P0085,Cites,Source,VIV1969,VIV1969,studies.source_ids
+Record,P0085,Cites,Source,VIV1970,VIV1970,studies.source_ids
+Record,P0085,Cites,Source,VIV1971,VIV1971,studies.source_ids
+Record,P0085,Cites,Source,VIV1972,VIV1972,studies.source_ids
+Record,P0086,Cites,Source,VIV1973,VIV1973,studies.source_ids
+Record,P0087,Cites,Source,VIV5633,VIV5633,studies.source_ids
+Record,P0087,Cites,Source,VIV5634,VIV5634,studies.source_ids
+Record,P0087,Cites,Report,PMID23669386,PMID23669386,studies.source_ids
+Record,P0088,Cites,Report,PMID17101814,PMID17101814,studies.source_ids
+Record,P0088,Cites,Report,PMID17055218,PMID17055218,studies.source_ids
+Record,P0088,Cites,Source,CMU-PMBC,CMU-PMBC,studies.source_ids
+Record,P0088,Cites,Source,CCP-KEY,CCP-KEY,studies.source_ids
+Record,P0088,Cites,Source,CCP-USE,CCP-USE,studies.source_ids
+Record,P0088,Cites,Source,CCP-ICPSR,CCP-ICPSR,studies.source_ids
+Record,P0088,Cites,Source,CCP-SCOPE,CCP-SCOPE,studies.source_ids
+Record,P0088,Cites,Source,TX-SUBTYPE,TX-SUBTYPE,studies.source_ids
+Record,P0089,Cites,Report,PMID10204970,PMID10204970,studies.source_ids
+Record,P0089,Cites,Report,COHEN-FULL,COHEN-FULL,studies.source_ids
+Record,P0090,Cites,Report,PMID9729523,PMID9729523,studies.source_ids
+Record,P0090,Cites,Report,PMID11770697,PMID11770697,studies.source_ids
+Record,P0090,Cites,Report,PMID10359884,PMID10359884,studies.source_ids
+Record,P0090,Cites,Report,PMID10353855,PMID10353855,studies.source_ids
+Record,P0090,Cites,Report,PMID9119602,PMID9119602,studies.source_ids
+Record,P0090,Cites,Report,PMID11686422,PMID11686422,studies.source_ids
+Record,P0090,Cites,Report,PMID14533659,PMID14533659,studies.source_ids
+Record,P0091,Cites,Report,PMID6602294,PMID6602294,studies.source_ids
+Record,P0091,Cites,Report,MCM-TYPE,MCM-TYPE,studies.source_ids
+Record,P0092,Cites,Report,PMID231094,PMID231094,studies.source_ids
+Record,P0093,Cites,Report,PMID9449698,PMID9449698,studies.source_ids
+Record,P0094,Cites,Report,PMID10438343,PMID10438343,studies.source_ids
+Record,P0095,Cites,Report,PMID7399693,PMID7399693,studies.source_ids
+Record,P0096,Cites,Report,PMID34423369,PMID34423369,studies.source_ids
+Record,P0096,Cites,Report,GIURGEA,GIURGEA,studies.source_ids
+Record,P0096,Cites,Report,GIURGEA-REF,GIURGEA-REF,studies.source_ids
+Record,P0096,Cites,Report,PMID25416753,PMID25416753,studies.source_ids
+Record,P0096,Cites,Report,PMID27094330,PMID27094330,studies.source_ids
+Record,P0096,Cites,Report,PMID32194999,PMID32194999,studies.source_ids
+Record,P0096,Cites,Report,PMID33211860,PMID33211860,studies.source_ids
+Record,P0097,Cites,Report,PMID24495909,PMID24495909,studies.source_ids
+Record,P0097,Cites,Source,GSE52005,GSE52005,studies.source_ids
+Record,P0098,Cites,Report,PMID26755593,PMID26755593,studies.source_ids
+Record,P0098,Cites,Source,GSE74975,GSE74975,studies.source_ids
+Record,P0099,Cites,Report,PMID38052824,PMID38052824,studies.source_ids
+Record,P0099,Cites,Source,GSE230494,GSE230494,studies.source_ids
+Record,P0100,Cites,Report,PMID36350017,PMID36350017,studies.source_ids
+Record,P0005,Linked,Registration,NCT00993083,NCT00993083,"Identification module, NCT ID"
+Record,P0006,Linked,Registration,NCT02014870,NCT02014870,"Identification module, NCT ID"
+Record,P0008,Linked,Registration,NCT04204993,NCT04204993,"Identification module, NCT ID"
+Record,P0011,Linked,Registration,NCT02755948,NCT02755948,"Identification module, NCT ID"
+Record,P0012,Linked,Registration,NCT02755948,NCT02755948,"Identification module, NCT ID"
+Record,P0012,Linked,Registration,NCT04204993,NCT04204993,"Identification module, NCT ID"
+Record,P0013,Linked,Registration,NCT03883113,NCT03883113,"Identification module, NCT ID"
+Record,P0013,Linked,Registration,2018-004015-49,EU-2018-004015-49,Sponsor protocol code and trial number
+Record,P0014,Linked,Registration,NCT01646138,NCT01646138,"Identification module, NCT ID"
+Record,P0015,Linked,Registration,NCT01971255,NCT01971255,"Identification module, NCT ID"
+Record,P0016,Linked,Registration,NCT03845231,NCT03845231,"Identification module, NCT ID"
+Record,P0016,Conflict,Registration,NCT01971255,NCT01971255,Walters and Bean registry citation versus earlier study start date and protocol 19-I-0058
+Record,P0017,Linked,Registration,NCT04044352,NCT04044352,"Identification module, NCT ID"
+Record,P0018,Linked,Registration,NCT04106817,NCT04106817,"Identification module, NCT ID"
+Record,P0019,Linked,Registration,NCT02918006,NCT02918006,"Identification module, NCT ID"
+Record,P0020,Linked,Registration,NCT02071329,NCT02071329,"Identification module, NCT ID"
+Record,P0021,Linked,Registration,NCT01710111,NCT01710111,"Identification module, NCT ID"
+Record,P0022,Separate,Registration,NCT01150149,NCT01150149,Registry status and actual enrollment of zero
+Record,P0024,Linked,Registration,NCT05332899,NCT05332899,"Identification module, NCT ID"
+Record,P0026,Linked,Registration,NCT01226758,NCT01226758,"Identification module, NCT ID"
+Record,P0027,Linked,Registration,NCT03180801,NCT03180801,"Identification module, NCT ID"
+Record,P0027,Linked,Registration,2016-002134-74,EU-2016-002134-74,Sponsor protocol code and trial number
+Record,P0028,Linked,Registration,NCT02594189,NCT02594189,"Identification module, NCT ID"
+Record,P0029,Linked,Registration,NCT02371668,NCT02371668,"Identification module, NCT ID"
+Record,P0030,Linked,Registration,NCT02522754,NCT02522754,"Identification module, NCT ID"
+Record,P0031,Linked,Registration,NCT00349037,NCT00349037,"Identification module, NCT ID"
+Record,P0032,Linked,Registration,NCT01561807,NCT01561807,"Identification module, NCT ID"
+Record,P0032,Linked,Registration,2011-005929-49,EU-2011-005929-49,Sponsor protocol code and trial number
+Record,P0033,Linked,Registration,NCT01719874,NCT01719874,"Identification module, NCT ID"
+Record,P0033,Linked,Registration,2012-000854-73,EU-2012-000854-73,Sponsor protocol code and trial number
+Record,P0034,Linked,Registration,NCT01980966,NCT01980966,"Identification module, NCT ID"
+Record,P0034,Linked,Registration,2013-001983-52,EU-2013-001983-52,Sponsor protocol code and trial number
+Record,P0035,Linked,Registration,NCT02525055,NCT02525055,"Identification module, NCT ID"
+Record,P0036,Linked,Registration,NCT02468115,NCT02468115,"Identification module, NCT ID"
+Record,P0037,Linked,Registration,NCT02588521,NCT02588521,"Identification module, NCT ID"
+Record,P0038,Linked,Registration,NCT03220048,NCT03220048,"Identification module, NCT ID"
+Record,P0039,Linked,Registration,NCT05255822,NCT05255822,"Identification module, NCT ID"
+Record,P0040,Linked,Registration,NCT05507567,NCT05507567,"Identification module, NCT ID"
+Record,P0041,Linked,Registration,NCT05523089,NCT05523089,"Identification module, NCT ID"
+Record,P0041,Linked,Registration,ISRCTN14841526,ISRCTN14841526,Registry identifier and scientific title
+Record,P0042,Linked,Registration,NCT05818124,NCT05818124,"Identification module, NCT ID"
+Record,P0043,Linked,Registration,2017-004971-30,M2SR,"EU results, trial identification"
+Record,P0043,Separate,Registration,NCT03999554,NCT03999554,Registry design compared with EudraCT 2017-004971-30 results
+Record,P0044,Linked,Registration,ISRCTN13789612,ISRCTN13789612,Registry identifier and scientific title
+Record,P0047,Linked,Registration,NCT02746211,NCT02746211,"Identification module, NCT ID"
+Record,P0048,Linked,Registration,NCT00947687,NCT00947687,"Identification module, NCT ID"
+Record,P0049,Linked,Registration,NCT01938352,NCT01938352,"Identification module, NCT ID"
+Record,P0050,Linked,Registration,NCT02071914,NCT02071914,"Identification module, NCT ID"
+Record,P0050,Linked,Registration,2013-004544-32,EU-2013-004544-32,Sponsor protocol code and trial number
+Record,P0051,Linked,Registration,NCT02423577,NCT02423577,"Identification module, NCT ID"
+Record,P0052,Linked,Registration,NCT04372719,NCT04372719,"Identification module, NCT ID"
+Record,P0053,Linked,Registration,NCT03207152,NCT03207152,"Identification module, NCT ID"
+Record,P0054,Linked,Registration,NCT04850898,NCT04850898,"Identification module, NCT ID"
+Record,P0055,Linked,Registration,NCT04978454,NCT04978454,"Identification module, NCT ID"
+Record,P0056,Linked,Registration,NCT05572450,NCT05572450,"Identification module, NCT ID"
+Record,P0057,Linked,Registration,NCT06160531,NCT06160531,"Identification module, NCT ID"
+Record,P0058,Linked,Registration,NCT06476275,NCT06476275,"Identification module, NCT ID"
+Record,P0059,Linked,Registration,NCT06613737,NCT06613737,"Identification module, NCT ID"
+Record,P0060,Linked,Registration,NCT06972810,NCT06972810,"Identification module, NCT ID"
+Record,P0061,Linked,Registration,NCT05436444,NCT05436444,"Identification module, NCT ID"
+Record,P0062,Linked,Registration,NCT06753474,NCT06753474,"Identification module, NCT ID"
+Record,P0063,Linked,Registration,NCT06620185,NCT06620185,"Identification module, NCT ID"
+Record,P0064,Linked,Registration,NCT07063849,NCT07063849,"Identification module, NCT ID"
+Record,P0065,Linked,Registration,NCT07110532,NCT07110532,"Identification module, NCT ID"
+Record,P0066,Linked,Registration,NCT07215858,NCT07215858,"Identification module, NCT ID"
+Record,P0067,Linked,Registration,NCT07215871,NCT07215871,"Identification module, NCT ID"
+Record,P0067,Related,Registration,NCT05436444,NCT05436444,"Prior registration for repeat cohort, eligibility criteria"
+Record,P0068,Linked,Registration,NCT07305207,NCT07305207,"Identification module, NCT ID"
+Record,P0069,Linked,Registration,NCT07503405,NCT07503405,"Identification module, NCT ID"
+Record,P0070,Linked,Registration,NCT06254820,NCT06254820,"Identification module, NCT ID"
+Record,P0071,Linked,Registration,ISRCTN13559330,ISRCTN13559330,Registry identifier and scientific title
+Record,P0072,Linked,Registration,ISRCTN52435761,ISRCTN52435761,Registry identifier and scientific title
+Record,P0073,Linked,Registration,ISRCTN13284643,ISRCTN13284643,Registry identifier and scientific title
+Record,P0074,Linked,Registration,NCT05666245,NCT05666245,"Identification module, NCT ID"
+Record,P0075,Linked,Registration,NCT07342556,NCT07342556,"Identification module, NCT ID"
+Record,P0076,Linked,Registration,NCT02511002,NCT02511002,"Identification module, NCT ID"
+Record,P0077,Linked,Registration,NCT04772170,NCT04772170,"Identification module, NCT ID"
+Record,P0082,Linked,Registration,ISRCTN85449588,ISRCTN85449588,Registry identifier and scientific title
+Record,P0082,Separate,Registration,2023-505020-57-00,CTIS-2023-505020-57-00,"ISRCTN PDF page 3, HRA title and CTIS short title"
+Record,P0099,Linked,Registration,NCT04110366,NCT04110366,Registry identification and publication registration statement
+Record,P0100,Linked,Registration,NCT03999554,NCT03999554,Registry identification and publication registration statement
+Record,P0001,Expression reanalysis,Report,PMID20961438,PMID20961438,related_reports.interpretation
+Record,P0001,Expression methods,Report,PMID21062443,PMID21062443,related_reports.interpretation
+Record,P0001,Trajectory analysis,Report,PMID23704802,PMID23704802,related_reports.interpretation
+Record,P0002,Trajectory analysis,Report,PMID23704802,PMID23704802,related_reports.interpretation
+Record,P0001,Cell composition,Report,PMID29898768,PMID29898768,related_reports.interpretation
+Record,P0002,Cell composition,Report,PMID29898768,PMID29898768,related_reports.interpretation
+Record,P0003,Cell composition,Report,PMID29898768,PMID29898768,related_reports.interpretation
+Record,P0004,Cell composition,Report,PMID29898768,PMID29898768,related_reports.interpretation
+Record,P0005,Cell composition,Report,PMID29898768,PMID29898768,related_reports.interpretation
+Record,P0001,Expression reanalysis,Report,PMID34433834,PMID34433834,related_reports.interpretation
+Record,P0002,Expression reanalysis,Report,PMID34433834,PMID34433834,related_reports.interpretation
+Record,P0003,Expression reanalysis,Report,PMID34433834,PMID34433834,related_reports.interpretation
+Record,P0004,Expression reanalysis,Report,PMID34433834,PMID34433834,related_reports.interpretation
+Record,P0015,Antibody analysis,Report,PMID29362240,PMID29362240,related_reports.interpretation
+Record,P0019,Diagnostic comparison,Report,PMID33632249,PMID33632249,related_reports.interpretation
+Record,P0021,Clinical comparison,Report,PMID32705798,PMID32705798,related_reports.interpretation
+Record,P0026,Cross-trial comparison,Report,PMID26084515,PMID26084515,related_reports.interpretation
+Record,P0074,Preprint,Report,PMID40657316,PMID40657316,related_reports.interpretation
+Record,P0083,Clinical reanalysis,Report,PMID23669386,PMID23669386,related_reports.interpretation
+Record,P0084,Clinical reanalysis,Report,PMID23669386,PMID23669386,related_reports.interpretation
+Record,P0087,Clinical reanalysis,Report,PMID23669386,PMID23669386,related_reports.interpretation
+Record,P0088,Inflammation and mood,Report,PMID17055218,PMID17055218,related_reports.interpretation
+Record,P0014,Cross-trial comparison,Report,PMID34423369,PMID34423369,related_reports.interpretation
+Record,P0015,Cross-trial comparison,Report,PMID34423369,PMID34423369,related_reports.interpretation
+Record,P0027,Cross-trial comparison,Report,PMID34423369,PMID34423369,related_reports.interpretation
+Record,P0029,Cross-trial comparison,Report,PMID34423369,PMID34423369,related_reports.interpretation
+Record,P0096,Cross-trial comparison,Report,PMID34423369,PMID34423369,related_reports.interpretation
+Record,P0007,Genetic analysis,Report,PMID36465279,PMID36465279,related_reports.interpretation
+Record,P0013,Matched multi-omics,Report,PMID39225561,PMID39225561,related_reports.interpretation
+Record,P0013,Methylation analysis,Report,PMID41593234,PMID41593234,related_reports.interpretation
+Record,P0013,Chromatin preprint,Report,PMID40964403,PMID40964403,related_reports.interpretation
+Record,P0014,Antibody analysis,Report,PMID39541970,PMID39541970,related_reports.interpretation
+Record,P0011,Describes,Arm,G001,PMID34256007|PATERSON,Figure 1 and manuscript pages 7 and 10
 Arm,G001,Population,Claim,C020,PMID34256007|PATERSON,Figure 1 and manuscript pages 7 and 10
 Arm,G001,Population,Claim,C021,PMID34256007|PATERSON,Figure 1 and manuscript pages 7 and 10
-Record,P012,Describes,Combined analysis,G002,PMID42387215,Main and Methods Transcriptional profiling
+Record,P0012,Describes,Combined analysis,G002,PMID42387215,Main and Methods Transcriptional profiling
 Combined analysis,G002,Population,Claim,C022,PMID42387215,Main and Methods Transcriptional profiling
 Combined analysis,G002,Population,Claim,C023,PMID42387215,Main and Methods Transcriptional profiling
 Combined analysis,G002,Population,Claim,C024,PMID42387215,Main and Methods Transcriptional profiling
-Record,P012,Describes,Combined analysis,G003,PMID42277039,Results and Figure 1
+Record,P0012,Describes,Combined analysis,G003,PMID42277039,Results and Figure 1
 Combined analysis,G003,Population,Claim,C025,PMID42277039,Results and Figure 1
-Record,P015,Describes,Analysis,G004,PMID27094330,Figure 1 and Table 1
+Record,P0015,Describes,Analysis,G004,PMID27094330,Figure 1 and Table 1
 Analysis,G004,Population,Claim,C081,PMID27094330,Figure 1 and Table 1
 Analysis,G004,Population,Claim,C082,PMID27094330,Figure 1 and Table 1
 Analysis,G004,Population,Claim,C033,PMID27094330,Figure 1 and Table 1
-Record,P015,Describes,Analysis,G005,PMID30055573,Sample and abstract Results
+Record,P0015,Describes,Analysis,G005,PMID30055573,Sample and abstract Results
 Analysis,G005,Population,Claim,C032,PMID30055573,Sample and abstract Results
 Analysis,G005,Population,Claim,C083,PMID30055573,Sample and abstract Results
-Record,P038,Describes,Arm,G006,NCT03220048,Results participant flow group A
+Record,P0038,Describes,Arm,G006,NCT03220048,Results participant flow group A
 Arm,G006,Population,Claim,C085,NCT03220048,Results participant flow group A
-Record,P038,Describes,Arm,G007,NCT03220048|PMID29567461,Results participant flow group B and report section 3.1
+Record,P0038,Describes,Arm,G007,NCT03220048|PMID29567461,Results participant flow group B and report section 3.1
 Arm,G007,Population,Claim,C086,NCT03220048|PMID29567461,Results participant flow group B and report section 3.1
 Arm,G007,Population,Claim,C055,NCT03220048|PMID29567461,Results participant flow group B and report section 3.1
-Record,P083,Describes,Study,G008,PMID10517426|HAYDEN-A,Abstract Interventions
+Record,P0083,Describes,Study,G008,PMID10517426|HAYDEN-A,Abstract Interventions
 Study,G008,Population,Claim,C092,PMID10517426|HAYDEN-A,Abstract Interventions
-Record,P083,Describes,Study,G009,PMID10517426|HAYDEN-A,Abstract Interventions
+Record,P0083,Describes,Study,G009,PMID10517426|HAYDEN-A,Abstract Interventions
 Study,G009,Population,Claim,C093,PMID10517426|HAYDEN-A,Abstract Interventions
-Record,P084,Describes,Study,G010,PMID11075941|HAYDEN-B,Abstract study A
+Record,P0084,Describes,Study,G010,PMID11075941|HAYDEN-B,Abstract study A
 Study,G010,Population,Claim,C094,PMID11075941|HAYDEN-B,Abstract study A
-Record,P084,Describes,Study,G011,PMID11075941|HAYDEN-B,Abstract study B
+Record,P0084,Describes,Study,G011,PMID11075941|HAYDEN-B,Abstract study B
 Study,G011,Population,Claim,C095,PMID11075941|HAYDEN-B,Abstract study B
-Record,P084,Describes,Study,G012,PMID11075941|HAYDEN-B,Abstract study C
+Record,P0084,Describes,Study,G012,PMID11075941|HAYDEN-B,Abstract study C
 Study,G012,Population,Claim,C096,PMID11075941|HAYDEN-B,Abstract study C
-Record,P088,Describes,Arm,G013,CMU-PMBC|CCP-SCOPE,PMBC description and respiratory exposure row in the comparison table
+Record,P0088,Describes,Arm,G013,CMU-PMBC|CCP-SCOPE,PMBC description and respiratory exposure row in the comparison table
 Arm,G013,Population,Claim,C066,CMU-PMBC|CCP-SCOPE,PMBC description and respiratory exposure row in the comparison table
-Record,P088,Describes,Combined analysis,G014,PMID17055218,Abstract opening description of the study population
+Record,P0088,Describes,Combined analysis,G014,PMID17055218,Abstract opening description of the study population
 Combined analysis,G014,Population,Claim,C067,PMID17055218,Abstract opening description of the study population
-Record,P001,Population,Claim,C001,HR,"study_meta.csv, study_ID GSE73072_H3N2_DEE2, num_subjects at pinned revision"
-Record,P001,Population,Claim,C002,GEO-D,"Series overall design, DEE2 subset"
-Record,P001,Population,Claim,C003,PMID21901105|PMID23326326,"Abstract, H3N2 volunteers"
-Record,P001,Population,Claim,C004,PMID28595644|PMID23326326,"Abstract Methods, first external validation set"
-Record,P002,Population,Claim,C004,PMID28595644|PMID23326326,"Abstract Methods, first external validation set"
-Record,P006,Population,Claim,C004,PMID28595644|PMID23326326,"Abstract Methods, first external validation set"
-Record,P002,Population,Claim,C005,HR,"study_meta.csv, study_ID GSE73072_H1N1_DEE3, num_subjects at pinned revision"
-Record,P002,Population,Claim,C006,GEO-D,"Series overall design, DEE3 subset"
-Record,P002,Population,Claim,C007,PMID23326326,"Results, Healthy Volunteers, H1N1 group"
-Record,P003,Population,Claim,C008,HR,"study_meta.csv, study_ID GSE73072_H1N1_DEE4, num_subjects at pinned revision"
-Record,P003,Population,Claim,C009,GEO-D,"Series overall design, DEE4 subset"
-Record,P004,Population,Claim,C010,HR,"study_meta.csv, study_ID GSE73072_H3N2_DEE5, num_subjects at pinned revision"
-Record,P004,Population,Claim,C011,GEO-D,"Series overall design, DEE5 subset"
-Record,P004,Population,Claim,C012,PMID26933666|DUKE,"Methods, Human Viral Challenges"
-Record,P005,Population,Claim,C013,HR,"study_meta.csv, study_ID GSE61754, num_subjects at pinned revision"
-Record,P005,Population,Claim,C014,PMID22441650,"Abstract Results, two comparison groups of 11"
-Record,P006,Population,Claim,C015,HR,"study_meta.csv, study_ID GSE90732, num_subjects at pinned revision"
-Record,P006,Population,Claim,C016,PMID25645025,"Clinical study, opening paragraph"
-Record,P007,Population,Claim,C017,PMID34586364,"Results, Study Summary, influenza models after preprocessing"
-Record,P053,Population,Claim,C017,PMID34586364,"Results, Study Summary, influenza models after preprocessing"
-Record,P008,Population,Claim,C018,NCT04204993,"Study design, actual enrollment"
-Record,P008,Population,Claim,C019,PMID39616162,"Methods, Human challenge and patient cohorts, H3N2 group"
-Record,P012,Population,Claim,C019,PMID39616162,"Methods, Human challenge and patient cohorts, H3N2 group"
-Record,P011,Population,Claim,C020,PMID34256007|PATERSON,"Accepted manuscript page 7, Results and Figure 1a and b"
-Record,P011,Population,Claim,C021,PMID34256007|PATERSON,"Accepted manuscript page 10, RNA sequencing comparison and Supplementary Figure 3b and c"
+Record,P0097,Describes,Study,G015,PMID24495909,"Methods, study population and Results, antibody response"
+Study,G015,Population,Claim,C097,PMID24495909,"Methods, study population and Results, antibody response"
+Study,G015,Population,Claim,C098,PMID24495909,"Methods, study population and Results, antibody response"
+Study,G015,Population,Claim,C099,PMID24495909,"Methods, study population and Results, antibody response"
+Record,P0098,Describes,Study,G016,PMID26755593,"Figure 1A and caption, recruitment and randomized allocation"
+Study,G016,Population,Claim,C100,PMID26755593,"Figure 1A and caption, recruitment and randomized allocation"
+Record,P0099,Describes,Study,G017,NCT04110366,"Design, actual enrollment"
+Study,G017,Population,Claim,C101,NCT04110366,"Design, actual enrollment"
+Record,P0099,Describes,Arm,G018,PMID38052824,Results on recruitment and Figure 4a–c on antibody measurements
+Arm,G018,Population,Claim,C102,PMID38052824,Results on recruitment and Figure 4a–c on antibody measurements
+Arm,G018,Population,Claim,C107,PMID38052824,Results on recruitment and Figure 4a–c on antibody measurements
+Record,P0100,Describes,Study,G019,NCT03999554|PMID36350017,"Design, enrollment and Results, study population"
+Study,G019,Population,Claim,C103,NCT03999554|PMID36350017,"Design, enrollment and Results, study population"
+Study,G019,Population,Claim,C104,NCT03999554|PMID36350017,"Design, enrollment and Results, study population"
+Study,G019,Population,Claim,C105,NCT03999554|PMID36350017,"Design, enrollment and Results, study population"
+Record,P0092,Describes,Arm,G020,PMID231094,"Abstract, opening comparison"
+Arm,G020,Population,Claim,C072,PMID231094,"Abstract, opening comparison"
+Record,P0092,Describes,Arm,G021,PMID231094,"Abstract, opening comparison"
+Arm,G021,Population,Claim,C106,PMID231094,"Abstract, opening comparison"
+Record,P0001,Population,Claim,C001,HR,"study_meta.csv, study_ID GSE73072_H3N2_DEE2, num_subjects at pinned revision"
+Record,P0001,Population,Claim,C002,GEO-D,"Series overall design, DEE2 subset"
+Record,P0001,Population,Claim,C003,PMID21901105|PMID23326326,"Abstract, H3N2 volunteers"
+Record,P0001,Population,Claim,C004,PMID28595644|PMID23326326,"Abstract Methods, first external validation set"
+Record,P0002,Population,Claim,C004,PMID28595644|PMID23326326,"Abstract Methods, first external validation set"
+Record,P0006,Population,Claim,C004,PMID28595644|PMID23326326,"Abstract Methods, first external validation set"
+Record,P0002,Population,Claim,C005,HR,"study_meta.csv, study_ID GSE73072_H1N1_DEE3, num_subjects at pinned revision"
+Record,P0002,Population,Claim,C006,GEO-D,"Series overall design, DEE3 subset"
+Record,P0002,Population,Claim,C007,PMID23326326,"Results, Healthy Volunteers, H1N1 group"
+Record,P0003,Population,Claim,C008,HR,"study_meta.csv, study_ID GSE73072_H1N1_DEE4, num_subjects at pinned revision"
+Record,P0003,Population,Claim,C009,GEO-D,"Series overall design, DEE4 subset"
+Record,P0004,Population,Claim,C010,HR,"study_meta.csv, study_ID GSE73072_H3N2_DEE5, num_subjects at pinned revision"
+Record,P0004,Population,Claim,C011,GEO-D,"Series overall design, DEE5 subset"
+Record,P0004,Population,Claim,C012,PMID26933666|DUKE,"Methods, Human Viral Challenges"
+Record,P0005,Population,Claim,C013,HR,"study_meta.csv, study_ID GSE61754, num_subjects at pinned revision"
+Record,P0005,Population,Claim,C014,PMID22441650,"Abstract Results, two comparison groups of 11"
+Record,P0006,Population,Claim,C015,HR,"study_meta.csv, study_ID GSE90732, num_subjects at pinned revision"
+Record,P0006,Population,Claim,C016,PMID25645025,"Clinical study, opening paragraph"
+Record,P0007,Population,Claim,C017,PMID34586364,"Results, Study Summary, influenza models after preprocessing"
+Record,P0053,Population,Claim,C017,PMID34586364,"Results, Study Summary, influenza models after preprocessing"
+Record,P0008,Population,Claim,C018,NCT04204993,"Study design, actual enrollment"
+Record,P0008,Population,Claim,C019,PMID39616162,"Methods, Human challenge and patient cohorts, H3N2 group"
+Record,P0012,Population,Claim,C019,PMID39616162,"Methods, Human challenge and patient cohorts, H3N2 group"
+Record,P0011,Population,Claim,C020,PMID34256007|PATERSON,"Accepted manuscript page 7, Results and Figure 1a and b"
+Record,P0011,Population,Claim,C021,PMID34256007|PATERSON,"Accepted manuscript page 10, RNA sequencing comparison and Supplementary Figure 3b and c"
 Claim,C021,Subset of,Claim,C020,PMID34256007|PATERSON,"Accepted manuscript page 10, RNA sequencing comparison and Supplementary Figure 3b and c"
-Record,P012,Population,Claim,C022,PMID42387215,"Main, opening paragraph on influenza participants"
-Record,P012,Population,Claim,C023,PMID42387215,"Methods, Transcriptional profiling, nasal participants"
+Record,P0012,Population,Claim,C022,PMID42387215,"Main, opening paragraph on influenza participants"
+Record,P0012,Population,Claim,C023,PMID42387215,"Methods, Transcriptional profiling, nasal participants"
 Claim,C023,Subset of,Claim,C022,PMID42387215,"Methods, Transcriptional profiling, nasal participants"
-Record,P012,Population,Claim,C024,PMID42387215|PMID39616162,"Methods, Transcriptional profiling, blood participants"
+Record,P0012,Population,Claim,C024,PMID42387215|PMID39616162,"Methods, Transcriptional profiling, blood participants"
 Claim,C024,Subset of,Claim,C022,PMID42387215|PMID39616162,"Methods, Transcriptional profiling, blood participants"
-Record,P012,Population,Claim,C025,PMID42277039,"Results, first paragraph and Figure 1"
-Record,P013,Population,Claim,C026,PMID38729196|NCT03883113,"Abstract Findings, random allocation"
-Record,P013,Population,Claim,C027,PMID38729196,"Abstract Findings, entry into challenge period"
+Record,P0012,Population,Claim,C025,PMID42277039,"Results, first paragraph and Figure 1"
+Record,P0013,Population,Claim,C026,PMID38729196|NCT03883113,"Abstract Findings, random allocation"
+Record,P0013,Population,Claim,C027,PMID38729196,"Abstract Findings, entry into challenge period"
 Claim,C027,Subset of,Claim,C026,PMID38729196,"Abstract Findings, entry into challenge period"
-Record,P013,Population,Claim,C028,GEO-B,"Series overall design, placebo and vaccinated groups, 45 plus 69"
-Record,P014,Population,Claim,C029,PMID25416753|PMID30953061,"Sequential study, Table 1 and preceding text on returnees from the first cohort"
-Record,P014,Population,Claim,C030,PMID31088926,"Abstract, combined expression analysis"
-Record,P015,Population,Claim,C030,PMID31088926,"Abstract, combined expression analysis"
-Record,P014,Population,Claim,C031,PMID30953061,"Abstract Methods, sequential enrollment"
-Record,P015,Population,Claim,C031,PMID30953061,"Abstract Methods, sequential enrollment"
-Record,P015,Population,Claim,C032,PMID30055573,"Methods, Sample, and abstract Results"
-Record,P015,Population,Claim,C033,PMID27094330|NCT01971255,Figure 1 flow diagram and Table 1 title
+Record,P0013,Population,Claim,C028,GEO-B,"Series overall design, placebo and vaccinated groups, 45 plus 69"
+Record,P0014,Population,Claim,C029,PMID25416753|PMID30953061,"Sequential study, Table 1 and preceding text on returnees from the first cohort"
+Record,P0014,Population,Claim,C030,PMID31088926,"Abstract, combined expression analysis"
+Record,P0015,Population,Claim,C030,PMID31088926,"Abstract, combined expression analysis"
+Record,P0014,Population,Claim,C031,PMID30953061,"Abstract Methods, sequential enrollment"
+Record,P0015,Population,Claim,C031,PMID30953061,"Abstract Methods, sequential enrollment"
+Record,P0015,Population,Claim,C032,PMID30055573,"Methods, Sample, and abstract Results"
+Record,P0015,Population,Claim,C033,PMID27094330|NCT01971255,Figure 1 flow diagram and Table 1 title
 Claim,C033,Subset of,Claim,C082,PMID27094330|NCT01971255,Figure 1 flow diagram and Table 1 title
-Record,P016,Population,Claim,C034,PMID38193710|PMID40768601,"Results, Study Population, s2-1 paragraph 1 and Study design, s4-1 paragraph 2"
-Record,P017,Population,Claim,C035,PMID36702771,"Abstract Results, challenged participants"
-Record,P018,Population,Claim,C036,PMID33044226|PMID41939909,"Methods, Mass cytometry and clinical cohorts, Study A"
-Record,P018,Population,Claim,C037,PMID33044226,"Abstract, 35-person cohort"
-Record,P019,Population,Claim,C038,PMID31978354,"Abstract Results, random assignment"
-Record,P019,Population,Claim,C039,PMID31978354,"Abstract Results, eligible participants after randomization"
+Record,P0016,Population,Claim,C034,PMID38193710|PMID40768601,"Results, Study Population, s2-1 paragraph 1 and Study design, s4-1 paragraph 2"
+Record,P0017,Population,Claim,C035,PMID36702771,"Abstract Results, challenged participants"
+Record,P0018,Population,Claim,C036,PMID33044226|PMID41939909,"Methods, Mass cytometry and clinical cohorts, Study A"
+Record,P0018,Population,Claim,C037,PMID33044226,"Abstract, 35-person cohort"
+Record,P0019,Population,Claim,C038,PMID31978354,"Abstract Results, random assignment"
+Record,P0019,Population,Claim,C039,PMID31978354,"Abstract Results, eligible participants after randomization"
 Claim,C039,Subset of,Claim,C038,PMID31978354,"Abstract Results, eligible participants after randomization"
-Record,P019,Population,Claim,C040,PMID41939909,"Methods, Mass cytometry and clinical cohorts, Study B"
-Record,P020,Population,Claim,C041,PMID28595644,"Abstract Methods, second validation set"
-Record,P021,Population,Claim,C042,PMID32658939,"Abstract, donors"
-Record,P022,Population,Claim,C043,PMID22131338,"Abstract Results, donors"
-Record,P023,Population,Claim,C044,PMID30445563,"Abstract Results, challenged group"
-Record,P024,Population,Claim,C045,PMID39589151,"Abstract and Figure 1, study participants"
-Record,P025,Population,Claim,C046,FLUPRINT,"Record description, CHIM validation cohort"
-Record,P026,Population,Claim,C047,PMID25994549,"Abstract, comparison groups of 15 and 13"
-Record,P027,Population,Claim,C048,PMID32194999|NCT03180801,"Results, Demographics and study population"
-Record,P028,Population,Claim,C049,PMID30770534,"Abstract Results, challenged participants"
-Record,P029,Population,Claim,C050,PMID33211860,"Abstract Results, randomized group"
-Record,P030,Population,Claim,C051,PMID28005959,"Results, Study Population, challenge phase completers"
-Record,P032,Population,Claim,C052,PMID29244026,"Abstract Methods, healthy volunteers"
-Record,P034,Population,Claim,C053,PMID28639229|PMID28807912,"Abstract Methods, all subjects"
-Record,P037,Population,Claim,C054,PMID30053042|NCT02588521,"Abstract Results, total participants"
-Record,P038,Population,Claim,C055,PMID29567461,"Results 3.1, Study 2 disposition"
+Record,P0019,Population,Claim,C040,PMID41939909,"Methods, Mass cytometry and clinical cohorts, Study B"
+Record,P0020,Population,Claim,C041,PMID28595644,"Abstract Methods, second validation set"
+Record,P0021,Population,Claim,C042,PMID32658939,"Abstract, donors"
+Record,P0022,Population,Claim,C043,PMID22131338,"Abstract Results, donors"
+Record,P0023,Population,Claim,C044,PMID30445563,"Abstract Results, challenged group"
+Record,P0024,Population,Claim,C045,PMID39589151,"Abstract and Figure 1, study participants"
+Record,P0025,Population,Claim,C046,FLUPRINT,"Record description, CHIM validation cohort"
+Record,P0026,Population,Claim,C047,PMID25994549,"Abstract, comparison groups of 15 and 13"
+Record,P0027,Population,Claim,C048,PMID32194999|NCT03180801,"Results, Demographics and study population"
+Record,P0028,Population,Claim,C049,PMID30770534,"Abstract Results, challenged participants"
+Record,P0029,Population,Claim,C050,PMID33211860,"Abstract Results, randomized group"
+Record,P0030,Population,Claim,C051,PMID28005959,"Results, Study Population, challenge phase completers"
+Record,P0032,Population,Claim,C052,PMID29244026,"Abstract Methods, healthy volunteers"
+Record,P0034,Population,Claim,C053,PMID28639229|PMID28807912,"Abstract Methods, all subjects"
+Record,P0037,Population,Claim,C054,PMID30053042|NCT02588521,"Abstract Results, total participants"
+Record,P0038,Population,Claim,C055,PMID29567461,"Results 3.1, Study 2 disposition"
 Claim,C055,Subset of,Claim,C086,PMID29567461,"Results 3.1, Study 2 disposition"
-Record,P039,Population,Claim,C056,PMID39655168,"Results, influenza challenge study population"
-Record,P039,Population,Claim,C057,PMID39655168,"Figure 1, enrolled to intent-to-treat flow, page 5"
+Record,P0039,Population,Claim,C056,PMID39655168,"Results, influenza challenge study population"
+Record,P0039,Population,Claim,C057,PMID39655168,"Figure 1, enrolled to intent-to-treat flow, page 5"
 Claim,C057,Subset of,Claim,C056,PMID39655168,"Figure 1, enrolled to intent-to-treat flow, page 5"
-Record,P040,Population,Claim,C058,PMID40593264|NCT05507567,"Abstract Results, per-protocol population"
+Record,P0040,Population,Claim,C058,PMID40593264|NCT05507567,"Abstract Results, per-protocol population"
 Claim,C058,Subset of,Claim,C087,PMID40593264|NCT05507567,"Abstract Results, per-protocol population"
-Record,P041,Population,Claim,C059,PMID41060047,"Results, Participant Disposition, Figure 1 and Table 1"
-Record,P041,Population,Claim,C060,PMID41060047,"Results, Participant Disposition, per-protocol set"
+Record,P0041,Population,Claim,C059,PMID41060047,"Results, Participant Disposition, Figure 1 and Table 1"
+Record,P0041,Population,Claim,C060,PMID41060047,"Results, Participant Disposition, per-protocol set"
 Claim,C060,Subset of,Claim,C059,PMID41060047,"Results, Participant Disposition, per-protocol set"
-Record,P042,Population,Claim,C061,PMID43010566,"Results, Participants, parts 1 and 2"
-Record,P043,Population,Claim,C062,PMID34323977,"Results, Vaccine Safety, randomized participants"
-Record,P043,Population,Claim,C063,M2SR|PMID34323977|PMC6810285,"Conference report, Methods, Figures 1 and 2"
+Record,P0042,Population,Claim,C061,PMID43010566,"Results, Participants, parts 1 and 2"
+Record,P0043,Population,Claim,C062,PMID34323977,"Results, Vaccine Safety, randomized participants"
+Record,P0043,Population,Claim,C063,M2SR|PMID34323977|PMC6810285,"Conference report, Methods, Figures 1 and 2"
 Claim,C063,Subset of,Claim,C062,M2SR|PMID34323977|PMC6810285,"Conference report, Methods, Figures 1 and 2"
-Record,P044,Population,Claim,C064,PMID41259791,"Abstract Results, three per-protocol groups of 55, 48 and 52"
-Record,P088,Population,Claim,C065,CMU-PMBC|CCP-SCOPE|PMID17101814,"Five-study comparison, PMBC column, sample size"
-Record,P088,Population,Claim,C066,CMU-PMBC|CCP-SCOPE,"Study description, influenza subgroup"
+Record,P0044,Population,Claim,C064,PMID41259791,"Abstract Results, three per-protocol groups of 55, 48 and 52"
+Record,P0088,Population,Claim,C065,CMU-PMBC|CCP-SCOPE|PMID17101814,"Five-study comparison, PMBC column, sample size"
+Record,P0088,Population,Claim,C066,CMU-PMBC|CCP-SCOPE,"Study description, influenza subgroup"
 Claim,C066,Subset of,Claim,C065,CMU-PMBC|CCP-SCOPE,"Study description, influenza subgroup"
-Record,P088,Population,Claim,C067,PMID17055218,"Abstract, participants exposed to either respiratory virus"
+Record,P0088,Population,Claim,C067,PMID17055218,"Abstract, participants exposed to either respiratory virus"
 Claim,C067,Subset of,Claim,C065,PMID17055218,"Abstract, participants exposed to either respiratory virus"
-Record,P089,Population,Claim,C068,PMID10204970|COHEN-FULL,"Methods, Subjects, page 176"
-Record,P089,Population,Claim,C069,PMID10204970|COHEN-FULL,"Methods, Subjects, page 176"
+Record,P0089,Population,Claim,C068,PMID10204970|COHEN-FULL,"Methods, Subjects, page 176"
+Record,P0089,Population,Claim,C069,PMID10204970|COHEN-FULL,"Methods, Subjects, page 176"
 Claim,C069,Subset of,Claim,C068,PMID10204970|COHEN-FULL,"Methods, Subjects, page 176"
-Record,P090,Population,Claim,C070,PMID10359884,"Abstract Methods, allergy groups of 11 and 14"
-Record,P091,Population,Claim,C071,PMID6602294,"Abstract, volunteer count"
-Record,P092,Population,Claim,C072,PMID231094,"Abstract, challenge group"
-Record,P093,Population,Claim,C073,PMID9449698,"Abstract, serial sample cohort"
-Record,P094,Population,Claim,C074,PMID10438343,"Abstract, serial sample cohort"
-Record,P096,Population,Claim,C075,PMID34423369|GIURGEA,"Abstract Methods, four-study population"
-Record,P007,Population,Claim,C076,PMID36465279|SCHOTT,"Limitations of the study, PROMETHEUS cohort"
-Record,P013,Population,Claim,C077,PMID41593234|ECHO-REPORT,"Results, epigenomic study, influenza placebo subgroup"
-Record,P013,Population,Claim,C078,PMID39225561|ECHO-13,"Methods, Influenza A H3N2, FLU010 subset"
-Record,P013,Population,Claim,C079,ECHO-BP|ECHO-GEO|ECHO-REPORT|ECHO-REF,"BioProject description, group ii"
-Record,P007,Population,Claim,C080,PMID34586364,"Abstract, Design, Setting, and Participants"
-Record,P015,Population,Claim,C081,PMID27094330|NCT01971255,"Figure 1 caption, enrollment"
-Record,P015,Population,Claim,C082,PMID27094330,"Figure 1 caption, challenged groups of 31 and 40"
+Record,P0090,Population,Claim,C070,PMID10359884,"Abstract Methods, allergy groups of 11 and 14"
+Record,P0091,Population,Claim,C071,PMID6602294,"Abstract, volunteer count"
+Record,P0092,Population,Claim,C072,PMID231094,"Abstract, challenge group"
+Record,P0093,Population,Claim,C073,PMID9449698,"Abstract, serial sample cohort"
+Record,P0094,Population,Claim,C074,PMID10438343,"Abstract, serial sample cohort"
+Record,P0096,Population,Claim,C075,PMID34423369|GIURGEA,"Abstract Methods, four-study population"
+Record,P0007,Population,Claim,C076,PMID36465279|SCHOTT,"Limitations of the study, PROMETHEUS cohort"
+Record,P0013,Population,Claim,C077,PMID41593234|ECHO-REPORT,"Results, epigenomic study, influenza placebo subgroup"
+Record,P0013,Population,Claim,C078,PMID39225561|ECHO-13,"Methods, Influenza A H3N2, FLU010 subset"
+Record,P0013,Population,Claim,C079,ECHO-BP|ECHO-GEO|ECHO-REPORT|ECHO-REF,"BioProject description, group ii"
+Record,P0007,Population,Claim,C080,PMID34586364,"Abstract, Design, Setting, and Participants"
+Record,P0015,Population,Claim,C081,PMID27094330|NCT01971255,"Figure 1 caption, enrollment"
+Record,P0015,Population,Claim,C082,PMID27094330,"Figure 1 caption, challenged groups of 31 and 40"
 Claim,C082,Subset of,Claim,C081,PMID27094330,"Figure 1 caption, challenged groups of 31 and 40"
-Record,P015,Population,Claim,C083,PMID30055573,"Abstract Results, symptomatic subgroup"
+Record,P0015,Population,Claim,C083,PMID30055573,"Abstract Results, symptomatic subgroup"
 Claim,C083,Subset of,Claim,C032,PMID30055573,"Abstract Results, symptomatic subgroup"
-Record,P038,Population,Claim,C084,NCT03220048,"Study design, actual enrollment"
-Record,P038,Population,Claim,C085,NCT03220048,"Results, Participant Flow, cohort A started"
+Record,P0038,Population,Claim,C084,NCT03220048,"Study design, actual enrollment"
+Record,P0038,Population,Claim,C085,NCT03220048,"Results, Participant Flow, cohort A started"
 Claim,C085,Subset of,Claim,C084,NCT03220048,"Results, Participant Flow, cohort A started"
-Record,P038,Population,Claim,C086,PMID29567461|NCT03220048,"Results 3.1, Study 2 disposition"
+Record,P0038,Population,Claim,C086,PMID29567461|NCT03220048,"Results 3.1, Study 2 disposition"
 Claim,C086,Subset of,Claim,C084,PMID29567461|NCT03220048,"Results 3.1, Study 2 disposition"
-Record,P040,Population,Claim,C087,PMID40593264|NCT05507567,"Abstract Results, total enrolled"
-Record,P040,Population,Claim,C088,NCT05507567,"Results, Participant Flow, second period started"
+Record,P0040,Population,Claim,C087,PMID40593264|NCT05507567,"Abstract Results, total enrolled"
+Record,P0040,Population,Claim,C088,NCT05507567,"Results, Participant Flow, second period started"
 Claim,C088,Subset of,Claim,C087,NCT05507567,"Results, Participant Flow, second period started"
-Record,P044,Population,Claim,C089,ISRCTN13789612,"Registry, Total final enrolment"
-Record,P073,Population,Claim,C090,ISRCTN13284643,"Registry PDF page 6, Total final enrolment"
-Record,P083,Population,Claim,C091,PMID10517426|HAYDEN-A,Abstract Participants
-Record,P083,Population,Claim,C092,PMID10517426|HAYDEN-A,"Abstract Interventions, three prevention groups"
+Record,P0044,Population,Claim,C089,ISRCTN13789612,"Registry, Total final enrolment"
+Record,P0073,Population,Claim,C090,ISRCTN13284643,"Registry PDF page 6, Total final enrolment"
+Record,P0083,Population,Claim,C091,PMID10517426|HAYDEN-A,Abstract Participants
+Record,P0083,Population,Claim,C092,PMID10517426|HAYDEN-A,"Abstract Interventions, three prevention groups"
 Claim,C092,Subset of,Claim,C091,PMID10517426|HAYDEN-A,"Abstract Interventions, three prevention groups"
-Record,P083,Population,Claim,C093,PMID10517426|HAYDEN-A,"Abstract Interventions, five treatment groups"
+Record,P0083,Population,Claim,C093,PMID10517426|HAYDEN-A,"Abstract Interventions, five treatment groups"
 Claim,C093,Subset of,Claim,C091,PMID10517426|HAYDEN-A,"Abstract Interventions, five treatment groups"
-Record,P084,Population,Claim,C094,PMID11075941|HAYDEN-B,"Abstract, treatment study A"
-Record,P084,Population,Claim,C095,PMID11075941|HAYDEN-B,"Abstract, treatment study B"
-Record,P084,Population,Claim,C096,PMID11075941|HAYDEN-B,"Abstract, prevention study C"
-Record,P001,Dataset,Release,GSE73072,PMID26801061|HR|GEO-D,releases.selection_note
-Record,P002,Dataset,Release,GSE73072,PMID26801061|HR|GEO-D,releases.selection_note
-Record,P003,Dataset,Release,GSE73072,PMID26801061|HR|GEO-D,releases.selection_note
-Record,P004,Dataset,Release,GSE73072,PMID26801061|HR|GEO-D,releases.selection_note
-Record,P005,Dataset,Release,GSE61754,PMID25345603|HR,releases.selection_note
-Record,P006,Dataset,Release,GSE90732,PMID28595644|HR|GEO-S,releases.selection_note
-Record,P001,Overlap,Release,GSE17156,PMID19664979|HROVER,releases.selection_note
-Record,P001,Overlap,Release,GSE30550,PMID21901105|HROVER,releases.selection_note
-Record,P001,Overlap,Release,GSE52428,PMID23326326|HROVER|GEO-5,releases.selection_note
-Record,P002,Overlap,Release,GSE52428,PMID23326326|HROVER|GEO-5,releases.selection_note
-Record,P001,Mirror,Release,HR-VILAGE-3K3M,HR|HRPUB|HRPAPER|HR-DESC,releases.selection_note
-Record,P002,Mirror,Release,HR-VILAGE-3K3M,HR|HRPUB|HRPAPER|HR-DESC,releases.selection_note
-Record,P003,Mirror,Release,HR-VILAGE-3K3M,HR|HRPUB|HRPAPER|HR-DESC,releases.selection_note
-Record,P004,Mirror,Release,HR-VILAGE-3K3M,HR|HRPUB|HRPAPER|HR-DESC,releases.selection_note
-Record,P005,Mirror,Release,HR-VILAGE-3K3M,HR|HRPUB|HRPAPER|HR-DESC,releases.selection_note
-Record,P006,Mirror,Release,HR-VILAGE-3K3M,HR|HRPUB|HRPAPER|HR-DESC,releases.selection_note
-Record,P011,Dataset,Release,GSE175551,PMID34256007|GEO-A,releases.selection_note
-Record,P014,Dataset,Release,GSE118223,PMID31088926|PMID30953061|GEO-H,releases.selection_note
-Record,P015,Dataset,Release,GSE118223,PMID31088926|PMID30953061|GEO-H,releases.selection_note
-Record,P016,Dataset,Release,GSE253685,PMID40768601|GEO-W,releases.selection_note
-Record,P016,Dataset,Release,GSE253686,PMID40768601|GEO-N,releases.selection_note
-Record,P016,Dataset,Release,10.21417/KAW2025STM,PMID40768601|T-PAPER|ADAPT,releases.selection_note
-Record,P013,Dataset,Release,GSE299820,GEO-B|PMID40966076,releases.selection_note
-Record,P013,Dataset,Release,PRJNA1273890,PMID40966076|BAR-ARCHIVE,releases.selection_note
-Record,P013,Dataset,Release,PRJNA1276501,PMID40966076|BAR-ARCHIVE|ECHO-BP,releases.selection_note
-Record,P013,Dataset,Release,PRJNA1300956,PMID40966076|BAR-ARCHIVE,releases.selection_note
-Record,P013,Mirror,Release,PRJNA1276569,GEO-B|ENA-BAR,releases.selection_note
-Record,P013,Index,Release,PRJNA1281646,ENA-BAR,releases.selection_note
-Record,P013,Index,Release,PRJNA934666,BAR-ARCHIVE|ECHO-DB|ECHO-REPORT,releases.selection_note
-Record,P013,Companion,Release,10.5061/dryad.rr4xgxdgt,PMID38729196|DRY,releases.selection_note
-Record,P012,Dataset,Release,E-MTAB-13038,PMID42387215|GEO-IM|ENA-62868,releases.selection_note
-Record,P012,Dataset,Release,EGAD50000000956,PMID42387215|PMID39616162,releases.selection_note
-Record,P008,Hold,Release,E-MTAB-13041,PMID39616162|PMID42387215|ANALYSIS|AE-13041,releases.selection_note
-Record,P012,Hold,Release,E-MTAB-13041,PMID39616162|PMID42387215|ANALYSIS|AE-13041,releases.selection_note
-Record,P012,Derived,Release,10.5281/zenodo.19682965,PMID42387215|ZEN-IM,releases.selection_note
-Record,P012,Code,Release,10.5281/zenodo.19698806,PMID42387215|ZEN-CODE,releases.selection_note
-Record,P012,Ancillary,Release,E-MTAB-15137,PMID42277039|AE-15137,releases.selection_note
-Record,P012,Ancillary,Release,EGAD50000002407,PMID42277039|EGA-ANC,releases.selection_note
-Record,P018,Dataset,Release,FR-FCM-Z2NZ,PMID33044226,releases.selection_note
-Record,P018,Derived,Release,Flu-Day-Prediction,PMID41939909|GITHUB-CY,releases.selection_note
-Record,P019,Derived,Release,Flu-Day-Prediction,PMID41939909|GITHUB-CY,releases.selection_note
-Record,P006,Companion,Release,10.6084/m9.figshare.c.3799267,PMID28595644,releases.selection_note
-Record,P020,Companion,Release,10.6084/m9.figshare.c.3799267,PMID28595644,releases.selection_note
-Record,P021,Companion,Release,10.17639/nott.7051,EMIT|PMID32658939,releases.selection_note
-Record,P023,Hold,Release,PRJNA473457,PMID30445563,releases.selection_note
-Record,P024,Companion,Release,10.6084/m9.figshare.25954900,PMID39589151|PMID41055343,releases.selection_note
-Record,P024,Companion,Release,10.6084/m9.figshare.29527262,PMID41400368|PMID40778160,releases.selection_note
-Record,P025,Dataset,Release,10.5281/zenodo.17654451,FLUPRINT|TOMIC,releases.selection_note
-Record,P083,Companion,Release,10.5061/dryad.77471,PMID33732224|PMID41666202,releases.selection_note
-Record,P084,Companion,Release,10.5061/dryad.77471,PMID33732224|PMID41666202,releases.selection_note
-Record,P083,Companion,Release,10.1371/journal.pone.0342676.s011,PMID41666202,releases.selection_note
-Record,P084,Companion,Release,10.1371/journal.pone.0342676.s011,PMID41666202,releases.selection_note
-Record,P085,Companion,Release,10.25934/00001969,VIV1969,releases.selection_note
-Record,P085,Companion,Release,10.25934/00001970,VIV1970,releases.selection_note
-Record,P085,Companion,Release,10.25934/00001971,VIV1971,releases.selection_note
-Record,P085,Companion,Release,10.25934/00001972,VIV1972,releases.selection_note
-Record,P086,Companion,Release,10.25934/00001973,VIV1973,releases.selection_note
-Record,P087,Companion,Release,10.25934/00005633,VIV5633,releases.selection_note
-Record,P087,Companion,Release,10.25934/00005634,VIV5634,releases.selection_note
-Record,P021,Code,Release,10.13016/dbao-qi2i,PMID32658939,releases.selection_note
-Record,P024,Companion,Release,10.6084/m9.figshare.28204976,PMID41861822|PMID41282858,releases.selection_note
-Record,P088,Dataset,Release,10.3886/ICPSR36365.v1,CMU-PMBC|CCP-ICPSR|CCP-KEY|CCP-USE|CCP-SCOPE,releases.selection_note
-Record,P013,Dataset,Release,phs003204.v1.p1,ECHO-DB|PMID41593234|ECHO-REPORT,releases.selection_note
-Record,P013,Dataset,Release,GSE306525,ECHO-GEO|ECHO-BP|ECHO-REF|PMID40964403|PMID41593234|ECHO-REPORT,releases.selection_note
-Record,P013,Code,Release,10.5281/zenodo.17307293,ECHO-REPORT|ECHO-CODE,releases.selection_note
-Record,P081,Ancillary,Release,EGAD00001012227,PMID38898278,releases.selection_note
-Record,P081,Ancillary,Release,E-MTAB-12993,PMID38898278|AE-12993,releases.selection_note
-Record,P081,Ancillary,Release,COVID19-CellAtlas,PMID38898278,releases.selection_note
-Record,P001,Measurement,Overlap question,O001,HROVER|GEO-D|GEO-5|PMID23326326,"GEO supplementary filenames and aggregate comparison, GSE52428"
-Record,P002,Measurement,Overlap question,O001,HROVER|GEO-D|GEO-5|PMID23326326,"GEO supplementary filenames and aggregate comparison, GSE52428"
-Record,P001,Reanalysis,Overlap question,O002,PMID28595644|GEO-X|GEO-5|PMID23326326,Muller abstract Methods and validation set descriptions
-Record,P002,Reanalysis,Overlap question,O002,PMID28595644|GEO-X|GEO-5|PMID23326326,Muller abstract Methods and validation set descriptions
-Record,P006,Reanalysis,Overlap question,O002,PMID28595644|GEO-X|GEO-5|PMID23326326,Muller abstract Methods and validation set descriptions
-Record,P020,Reanalysis,Overlap question,O002,PMID28595644|GEO-X|GEO-5|PMID23326326,Muller abstract Methods and validation set descriptions
-Record,P008,Registration,Overlap question,O003,PMID34256007|PMID42387215|GEO-IM|NCT02755948|NCT04204993,"ClinicalTrials.gov registration IDs, Papargyris Ethics statement and study design"
-Record,P011,Registration,Overlap question,O003,PMID34256007|PMID42387215|GEO-IM|NCT02755948|NCT04204993,"ClinicalTrials.gov registration IDs, Papargyris Ethics statement and study design"
-Record,P012,Registration,Overlap question,O003,PMID34256007|PMID42387215|GEO-IM|NCT02755948|NCT04204993,"ClinicalTrials.gov registration IDs, Papargyris Ethics statement and study design"
-Record,P014,Participants,Overlap question,O004,PMID30953061,Sequential study abstract Methods and Table 1
-Record,P015,Participants,Overlap question,O004,PMID30953061,Sequential study abstract Methods and Table 1
-Record,P015,Registration,Overlap question,O005,PMID40768601|PMID38193710|NCT01971255|NCT03845231,"Report Methods, cited registration and registry start dates"
-Record,P016,Registration,Overlap question,O005,PMID40768601|PMID38193710|NCT01971255|NCT03845231,"Report Methods, cited registration and registry start dates"
-Record,P018,Reanalysis,Overlap question,O006,PMID41939909|GITHUB-CY,"Mass cytometry and clinical cohorts, studies A and B"
-Record,P019,Reanalysis,Overlap question,O006,PMID41939909|GITHUB-CY,"Mass cytometry and clinical cohorts, studies A and B"
-Record,P021,Participants,Overlap question,O007,PMID32658939|PMID30445563,Donor group definitions in both abstracts
-Record,P023,Participants,Overlap question,O007,PMID32658939|PMID30445563,Donor group definitions in both abstracts
-Record,P001,Participants,Overlap question,O008,PMID22286307|PMID23326326,"Cohort descriptions and Woods report, H3N2 and H1N1 groups"
-Record,P002,Participants,Overlap question,O008,PMID22286307|PMID23326326,"Cohort descriptions and Woods report, H3N2 and H1N1 groups"
-Record,P045,Participants,Overlap question,O008,PMID22286307|PMID23326326,"Cohort descriptions and Woods report, H3N2 and H1N1 groups"
-Record,P007,Study,Overlap question,O009,HRA-P|NCT03207152|PMID34586364|PMID36465279,"HRA full title and REC reference, Schott study ethics, PRESAGE full title"
-Record,P053,Study,Overlap question,O009,HRA-P|NCT03207152|PMID34586364|PMID36465279,"HRA full title and REC reference, Schott study ethics, PRESAGE full title"
-Record,P061,Participants,Overlap question,O010,NCT05436444|NCT07215871,Registry eligibility for the repeat cohort
-Record,P067,Participants,Overlap question,O010,NCT05436444|NCT07215871,Registry eligibility for the repeat cohort
-Record,P083,Reanalysis,Overlap question,O011,PMID33732224|PMID41666202,Study labels in both reanalyses
-Record,P084,Reanalysis,Overlap question,O011,PMID33732224|PMID41666202,Study labels in both reanalyses
-Record,P083,Study,Overlap question,O012,PMID10517426|PMID11075941|VIV5633|VIV5634,"Registry archive titles and publication abstracts, agreement uncertain"
-Record,P084,Study,Overlap question,O012,PMID10517426|PMID11075941|VIV5633|VIV5634,"Registry archive titles and publication abstracts, agreement uncertain"
-Record,P087,Study,Overlap question,O012,PMID10517426|PMID11075941|VIV5633|VIV5634,"Registry archive titles and publication abstracts, agreement uncertain"
-Record,P008,Reanalysis,Overlap question,O013,PMID35759279|PMID40542254|PMID39616162|PMID42387215,Study populations and cited study reports
-Record,P012,Reanalysis,Overlap question,O013,PMID35759279|PMID40542254|PMID39616162|PMID42387215,Study populations and cited study reports
-Record,P001,Measurement,Overlap question,O014,PMID28238698|PMID30619110,"Report abstracts, study group descriptions"
-Record,P004,Measurement,Overlap question,O014,PMID28238698|PMID30619110,"Report abstracts, study group descriptions"
-Record,P001,Reanalysis,Overlap question,O015,PMID30356117|GEO-D,Challenge report and GEO overall design
-Record,P002,Reanalysis,Overlap question,O015,PMID30356117|GEO-D,Challenge report and GEO overall design
-Record,P003,Reanalysis,Overlap question,O015,PMID30356117|GEO-D,Challenge report and GEO overall design
-Record,P004,Reanalysis,Overlap question,O015,PMID30356117|GEO-D,Challenge report and GEO overall design
-Record,P014,Reanalysis,Overlap question,O016,PMID34423369|GIURGEA|GIURGEA-REF|PMID27094330|PMID25416753|PMID32194999|PMID33211860,Giurgea Methods and references to parent trials
-Record,P015,Reanalysis,Overlap question,O016,PMID34423369|GIURGEA|GIURGEA-REF|PMID27094330|PMID25416753|PMID32194999|PMID33211860,Giurgea Methods and references to parent trials
-Record,P027,Reanalysis,Overlap question,O016,PMID34423369|GIURGEA|GIURGEA-REF|PMID27094330|PMID25416753|PMID32194999|PMID33211860,Giurgea Methods and references to parent trials
-Record,P029,Reanalysis,Overlap question,O016,PMID34423369|GIURGEA|GIURGEA-REF|PMID27094330|PMID25416753|PMID32194999|PMID33211860,Giurgea Methods and references to parent trials
-Record,P096,Reanalysis,Overlap question,O016,PMID34423369|GIURGEA|GIURGEA-REF|PMID27094330|PMID25416753|PMID32194999|PMID33211860,Giurgea Methods and references to parent trials
-Record,P088,Study,Overlap question,O017,CMU-PMBC|CCP-SCOPE|PMID10204970|PMID9729523,"CMU five-study table, PMBC and earlier publication dates"
-Record,P089,Study,Overlap question,O017,CMU-PMBC|CCP-SCOPE|PMID10204970|PMID9729523,"CMU five-study table, PMBC and earlier publication dates"
-Record,P090,Study,Overlap question,O017,CMU-PMBC|CCP-SCOPE|PMID10204970|PMID9729523,"CMU five-study table, PMBC and earlier publication dates"
-Record,P093,Study,Overlap question,O018,PMID9449698|PMID10438343|VIV1969|VIV1970,Clinical archive titles and article publication dates
-Record,P094,Study,Overlap question,O018,PMID9449698|PMID10438343|VIV1969|VIV1970,Clinical archive titles and article publication dates
-Record,P085,Study,Overlap question,O018,PMID9449698|PMID10438343|VIV1969|VIV1970,Clinical archive titles and article publication dates
-Record,P001,Reanalysis,Overlap question,O019,PMID29898768|GEO-D|HR,GEO overall design and HR study table at the pinned revision
-Record,P002,Reanalysis,Overlap question,O019,PMID29898768|GEO-D|HR,GEO overall design and HR study table at the pinned revision
-Record,P003,Reanalysis,Overlap question,O019,PMID29898768|GEO-D|HR,GEO overall design and HR study table at the pinned revision
-Record,P004,Reanalysis,Overlap question,O019,PMID29898768|GEO-D|HR,GEO overall design and HR study table at the pinned revision
-Record,P005,Reanalysis,Overlap question,O019,PMID29898768|GEO-D|HR,GEO overall design and HR study table at the pinned revision
-Record,P001,Corresponding author,Access question,Q001,PMID28238698,requests.evidence_note
-Record,P004,Corresponding author,Access question,Q001,PMID28238698,requests.evidence_note
-Record,P001,Corresponding author,Access question,Q002,PMID30619110,requests.evidence_note
-Record,P004,Corresponding author,Access question,Q002,PMID30619110,requests.evidence_note
-Record,P012,Time-limited application,Access question,Q003,PMID42387215|R-PAPER,requests.evidence_note
-Record,P012,Zenodo request,Access question,Q004,ZEN-IM|ZEN-CODE,requests.evidence_note
-Record,P016,Check supplements first,Access question,Q005,PMID40768601|T-PAPER,requests.evidence_note
-Record,P013,Custodian crosswalk,Access question,Q006,DRY|GEO-B|PMID40966076,requests.evidence_note
-Record,P088,Study registration,Access question,Q007,CCP-USE|CCP-KEY|CCP-ICPSR,requests.evidence_note
-Record,P013,dbGaP and cohort custodian,Access question,Q008,ECHO-DB|ECHO-REPORT|ECHO-BP,requests.evidence_note
-Record,P013,Verify release,Access question,Q009,ECHO-13|PMID39225561,requests.evidence_note
+Record,P0084,Population,Claim,C094,PMID11075941|HAYDEN-B,"Abstract, treatment study A"
+Record,P0084,Population,Claim,C095,PMID11075941|HAYDEN-B,"Abstract, treatment study B"
+Record,P0084,Population,Claim,C096,PMID11075941|HAYDEN-B,"Abstract, prevention study C"
+Record,P0097,Population,Claim,C097,PMID24495909,"Methods, study design and enrollment, first paragraph"
+Record,P0097,Population,Claim,C098,PMID24495909,"Methods, composition of the analyzed cohort"
+Claim,C098,Subset of,Claim,C097,PMID24495909,"Methods, composition of the analyzed cohort"
+Record,P0097,Population,Claim,C099,PMID24495909,"Results, antibody responses measured in 34 of 37 children"
+Claim,C099,Subset of,Claim,C098,PMID24495909,"Results, antibody responses measured in 34 of 37 children"
+Record,P0098,Population,Claim,C100,PMID26755593,"Figure 1A and caption, study design and sample prioritization"
+Record,P0099,Population,Claim,C101,NCT04110366,"Design, actual enrollment"
+Record,P0099,Population,Claim,C102,PMID38052824,"Results, opening paragraph on recruitment"
+Record,P0100,Population,Claim,C103,NCT03999554,"Design, actual enrollment"
+Record,P0100,Population,Claim,C104,PMID36350017,"Results, participant disposition and safety set"
+Record,P0100,Population,Claim,C105,PMID36350017,"Results, evaluable set and Supplementary Table 1"
+Claim,C105,Subset of,Claim,C104,PMID36350017,"Results, evaluable set and Supplementary Table 1"
+Record,P0092,Population,Claim,C106,PMID231094,"Abstract, opening comparison of the two groups"
+Record,P0099,Population,Claim,C107,PMID38052824,"Figure 4a–c and caption, antibody measurements at both visits and change within participants"
+Record,P0001,Dataset,Release,GSE73072,PMID26801061|HR|GEO-D,releases.selection_note
+Record,P0002,Dataset,Release,GSE73072,PMID26801061|HR|GEO-D,releases.selection_note
+Record,P0003,Dataset,Release,GSE73072,PMID26801061|HR|GEO-D,releases.selection_note
+Record,P0004,Dataset,Release,GSE73072,PMID26801061|HR|GEO-D,releases.selection_note
+Record,P0005,Dataset,Release,GSE61754,PMID25345603|HR,releases.selection_note
+Record,P0006,Dataset,Release,GSE90732,PMID28595644|HR|GEO-S,releases.selection_note
+Record,P0001,Overlap,Release,GSE17156,PMID19664979|HROVER,releases.selection_note
+Record,P0001,Overlap,Release,GSE30550,PMID21901105|HROVER,releases.selection_note
+Record,P0001,Overlap,Release,GSE52428,PMID23326326|HROVER|GEO-5,releases.selection_note
+Record,P0002,Overlap,Release,GSE52428,PMID23326326|HROVER|GEO-5,releases.selection_note
+Record,P0001,Mirror,Release,HR-VILAGE-3K3M,HR|HRPUB|HRPAPER|HR-DESC,releases.selection_note
+Record,P0002,Mirror,Release,HR-VILAGE-3K3M,HR|HRPUB|HRPAPER|HR-DESC,releases.selection_note
+Record,P0003,Mirror,Release,HR-VILAGE-3K3M,HR|HRPUB|HRPAPER|HR-DESC,releases.selection_note
+Record,P0004,Mirror,Release,HR-VILAGE-3K3M,HR|HRPUB|HRPAPER|HR-DESC,releases.selection_note
+Record,P0005,Mirror,Release,HR-VILAGE-3K3M,HR|HRPUB|HRPAPER|HR-DESC,releases.selection_note
+Record,P0006,Mirror,Release,HR-VILAGE-3K3M,HR|HRPUB|HRPAPER|HR-DESC,releases.selection_note
+Record,P0011,Dataset,Release,GSE175551,PMID34256007|GEO-A,releases.selection_note
+Record,P0014,Dataset,Release,GSE118223,PMID31088926|PMID30953061|GEO-H,releases.selection_note
+Record,P0015,Dataset,Release,GSE118223,PMID31088926|PMID30953061|GEO-H,releases.selection_note
+Record,P0016,Dataset,Release,GSE253685,PMID40768601|GEO-W,releases.selection_note
+Record,P0016,Dataset,Release,GSE253686,PMID40768601|GEO-N,releases.selection_note
+Record,P0016,Dataset,Release,10.21417/KAW2025STM,PMID40768601|T-PAPER|ADAPT,releases.selection_note
+Record,P0013,Dataset,Release,GSE299820,GEO-B|PMID40966076,releases.selection_note
+Record,P0013,Dataset,Release,PRJNA1273890,PMID40966076|BAR-ARCHIVE,releases.selection_note
+Record,P0013,Dataset,Release,PRJNA1276501,PMID40966076|BAR-ARCHIVE|ECHO-BP,releases.selection_note
+Record,P0013,Dataset,Release,PRJNA1300956,PMID40966076|BAR-ARCHIVE,releases.selection_note
+Record,P0013,Mirror,Release,PRJNA1276569,GEO-B|ENA-BAR,releases.selection_note
+Record,P0013,Index,Release,PRJNA1281646,ENA-BAR,releases.selection_note
+Record,P0013,Index,Release,PRJNA934666,BAR-ARCHIVE|ECHO-DB|ECHO-REPORT,releases.selection_note
+Record,P0013,Companion,Release,10.5061/dryad.rr4xgxdgt,PMID38729196|DRY,releases.selection_note
+Record,P0012,Dataset,Release,E-MTAB-13038,PMID42387215|GEO-IM|ENA-62868,releases.selection_note
+Record,P0012,Dataset,Release,EGAD50000000956,PMID42387215|PMID39616162,releases.selection_note
+Record,P0008,Hold,Release,E-MTAB-13041,PMID39616162|PMID42387215|ANALYSIS|AE-13041,releases.selection_note
+Record,P0012,Hold,Release,E-MTAB-13041,PMID39616162|PMID42387215|ANALYSIS|AE-13041,releases.selection_note
+Record,P0012,Derived,Release,10.5281/zenodo.19682965,PMID42387215|ZEN-IM,releases.selection_note
+Record,P0012,Code,Release,10.5281/zenodo.19698806,PMID42387215|ZEN-CODE,releases.selection_note
+Record,P0012,Ancillary,Release,E-MTAB-15137,PMID42277039|AE-15137,releases.selection_note
+Record,P0012,Ancillary,Release,EGAD50000002407,PMID42277039|EGA-ANC,releases.selection_note
+Record,P0018,Dataset,Release,FR-FCM-Z2NZ,PMID33044226,releases.selection_note
+Record,P0018,Derived,Release,Flu-Day-Prediction,PMID41939909|GITHUB-CY,releases.selection_note
+Record,P0019,Derived,Release,Flu-Day-Prediction,PMID41939909|GITHUB-CY,releases.selection_note
+Record,P0006,Companion,Release,10.6084/m9.figshare.c.3799267,PMID28595644,releases.selection_note
+Record,P0020,Companion,Release,10.6084/m9.figshare.c.3799267,PMID28595644,releases.selection_note
+Record,P0021,Companion,Release,10.17639/nott.7051,EMIT|PMID32658939,releases.selection_note
+Record,P0023,Hold,Release,PRJNA473457,PMID30445563,releases.selection_note
+Record,P0024,Companion,Release,10.6084/m9.figshare.25954900,PMID39589151|PMID41055343,releases.selection_note
+Record,P0024,Companion,Release,10.6084/m9.figshare.29527262,PMID41400368|PMID40778160,releases.selection_note
+Record,P0025,Dataset,Release,10.5281/zenodo.17654451,FLUPRINT|TOMIC,releases.selection_note
+Record,P0083,Companion,Release,10.5061/dryad.77471,PMID33732224|PMID41666202,releases.selection_note
+Record,P0084,Companion,Release,10.5061/dryad.77471,PMID33732224|PMID41666202,releases.selection_note
+Record,P0083,Companion,Release,10.1371/journal.pone.0342676.s011,PMID41666202,releases.selection_note
+Record,P0084,Companion,Release,10.1371/journal.pone.0342676.s011,PMID41666202,releases.selection_note
+Record,P0085,Companion,Release,10.25934/00001969,VIV1969,releases.selection_note
+Record,P0085,Companion,Release,10.25934/00001970,VIV1970,releases.selection_note
+Record,P0085,Companion,Release,10.25934/00001971,VIV1971,releases.selection_note
+Record,P0085,Companion,Release,10.25934/00001972,VIV1972,releases.selection_note
+Record,P0086,Companion,Release,10.25934/00001973,VIV1973,releases.selection_note
+Record,P0087,Companion,Release,10.25934/00005633,VIV5633,releases.selection_note
+Record,P0087,Companion,Release,10.25934/00005634,VIV5634,releases.selection_note
+Record,P0021,Code,Release,10.13016/dbao-qi2i,PMID32658939,releases.selection_note
+Record,P0024,Companion,Release,10.6084/m9.figshare.28204976,PMID41861822|PMID41282858,releases.selection_note
+Record,P0088,Dataset,Release,10.3886/ICPSR36365.v1,CMU-PMBC|CCP-ICPSR|CCP-KEY|CCP-USE|CCP-SCOPE,releases.selection_note
+Record,P0013,Dataset,Release,phs003204.v1.p1,ECHO-DB|PMID41593234|ECHO-REPORT,releases.selection_note
+Record,P0013,Dataset,Release,GSE306525,ECHO-GEO|ECHO-BP|ECHO-REF|PMID40964403|PMID41593234|ECHO-REPORT,releases.selection_note
+Record,P0013,Code,Release,10.5281/zenodo.17307293,ECHO-REPORT|ECHO-CODE,releases.selection_note
+Record,P0081,Ancillary,Release,EGAD00001012227,PMID38898278,releases.selection_note
+Record,P0081,Ancillary,Release,E-MTAB-12993,PMID38898278|AE-12993,releases.selection_note
+Record,P0081,Ancillary,Release,COVID19-CellAtlas,PMID38898278,releases.selection_note
+Record,P0097,Dataset,Release,GSE52005,PMID24495909|GSE52005,releases.selection_note
+Record,P0098,Dataset,Release,GSE74975,PMID26755593|GSE74975,releases.selection_note
+Record,P0099,Dataset,Release,GSE230494,PMID38052824|GSE230494,releases.selection_note
+Record,P0001,Measurement,Overlap question,O001,HROVER|GEO-D|GEO-5|PMID23326326,"GEO supplementary filenames and aggregate comparison, GSE52428"
+Record,P0002,Measurement,Overlap question,O001,HROVER|GEO-D|GEO-5|PMID23326326,"GEO supplementary filenames and aggregate comparison, GSE52428"
+Record,P0001,Reanalysis,Overlap question,O002,PMID28595644|GEO-X|GEO-5|PMID23326326,Muller abstract Methods and validation set descriptions
+Record,P0002,Reanalysis,Overlap question,O002,PMID28595644|GEO-X|GEO-5|PMID23326326,Muller abstract Methods and validation set descriptions
+Record,P0006,Reanalysis,Overlap question,O002,PMID28595644|GEO-X|GEO-5|PMID23326326,Muller abstract Methods and validation set descriptions
+Record,P0020,Reanalysis,Overlap question,O002,PMID28595644|GEO-X|GEO-5|PMID23326326,Muller abstract Methods and validation set descriptions
+Record,P0008,Registration,Overlap question,O003,PMID34256007|PMID42387215|GEO-IM|NCT02755948|NCT04204993,"ClinicalTrials.gov registration IDs, Papargyris Ethics statement and study design"
+Record,P0011,Registration,Overlap question,O003,PMID34256007|PMID42387215|GEO-IM|NCT02755948|NCT04204993,"ClinicalTrials.gov registration IDs, Papargyris Ethics statement and study design"
+Record,P0012,Registration,Overlap question,O003,PMID34256007|PMID42387215|GEO-IM|NCT02755948|NCT04204993,"ClinicalTrials.gov registration IDs, Papargyris Ethics statement and study design"
+Record,P0014,Participants,Overlap question,O004,PMID30953061,Sequential study abstract Methods and Table 1
+Record,P0015,Participants,Overlap question,O004,PMID30953061,Sequential study abstract Methods and Table 1
+Record,P0015,Registration,Overlap question,O005,PMID40768601|PMID38193710|NCT01971255|NCT03845231,"Report Methods, cited registration and registry start dates"
+Record,P0016,Registration,Overlap question,O005,PMID40768601|PMID38193710|NCT01971255|NCT03845231,"Report Methods, cited registration and registry start dates"
+Record,P0018,Reanalysis,Overlap question,O006,PMID41939909|GITHUB-CY,"Mass cytometry and clinical cohorts, studies A and B"
+Record,P0019,Reanalysis,Overlap question,O006,PMID41939909|GITHUB-CY,"Mass cytometry and clinical cohorts, studies A and B"
+Record,P0021,Participants,Overlap question,O007,PMID32658939|PMID30445563,Donor group definitions in both abstracts
+Record,P0023,Participants,Overlap question,O007,PMID32658939|PMID30445563,Donor group definitions in both abstracts
+Record,P0001,Participants,Overlap question,O008,PMID22286307|PMID23326326,"Cohort descriptions and Woods report, H3N2 and H1N1 groups"
+Record,P0002,Participants,Overlap question,O008,PMID22286307|PMID23326326,"Cohort descriptions and Woods report, H3N2 and H1N1 groups"
+Record,P0045,Participants,Overlap question,O008,PMID22286307|PMID23326326,"Cohort descriptions and Woods report, H3N2 and H1N1 groups"
+Record,P0007,Study,Overlap question,O009,HRA-P|NCT03207152|PMID34586364|PMID36465279,"HRA full title and REC reference, Schott study ethics, PRESAGE full title"
+Record,P0053,Study,Overlap question,O009,HRA-P|NCT03207152|PMID34586364|PMID36465279,"HRA full title and REC reference, Schott study ethics, PRESAGE full title"
+Record,P0061,Participants,Overlap question,O010,NCT05436444|NCT07215871,Registry eligibility for the repeat cohort
+Record,P0067,Participants,Overlap question,O010,NCT05436444|NCT07215871,Registry eligibility for the repeat cohort
+Record,P0083,Reanalysis,Overlap question,O011,PMID33732224|PMID41666202,Study labels in both reanalyses
+Record,P0084,Reanalysis,Overlap question,O011,PMID33732224|PMID41666202,Study labels in both reanalyses
+Record,P0083,Study,Overlap question,O012,PMID10517426|PMID11075941|VIV5633|VIV5634,"Registry archive titles and publication abstracts, agreement uncertain"
+Record,P0084,Study,Overlap question,O012,PMID10517426|PMID11075941|VIV5633|VIV5634,"Registry archive titles and publication abstracts, agreement uncertain"
+Record,P0087,Study,Overlap question,O012,PMID10517426|PMID11075941|VIV5633|VIV5634,"Registry archive titles and publication abstracts, agreement uncertain"
+Record,P0008,Reanalysis,Overlap question,O013,PMID35759279|PMID40542254|PMID39616162|PMID42387215,Study populations and cited study reports
+Record,P0012,Reanalysis,Overlap question,O013,PMID35759279|PMID40542254|PMID39616162|PMID42387215,Study populations and cited study reports
+Record,P0001,Measurement,Overlap question,O014,PMID28238698|PMID30619110,"Report abstracts, study group descriptions"
+Record,P0004,Measurement,Overlap question,O014,PMID28238698|PMID30619110,"Report abstracts, study group descriptions"
+Record,P0001,Reanalysis,Overlap question,O015,PMID30356117|GEO-D,Challenge report and GEO overall design
+Record,P0002,Reanalysis,Overlap question,O015,PMID30356117|GEO-D,Challenge report and GEO overall design
+Record,P0003,Reanalysis,Overlap question,O015,PMID30356117|GEO-D,Challenge report and GEO overall design
+Record,P0004,Reanalysis,Overlap question,O015,PMID30356117|GEO-D,Challenge report and GEO overall design
+Record,P0014,Reanalysis,Overlap question,O016,PMID34423369|GIURGEA|GIURGEA-REF|PMID27094330|PMID25416753|PMID32194999|PMID33211860,Giurgea Methods and references to parent trials
+Record,P0015,Reanalysis,Overlap question,O016,PMID34423369|GIURGEA|GIURGEA-REF|PMID27094330|PMID25416753|PMID32194999|PMID33211860,Giurgea Methods and references to parent trials
+Record,P0027,Reanalysis,Overlap question,O016,PMID34423369|GIURGEA|GIURGEA-REF|PMID27094330|PMID25416753|PMID32194999|PMID33211860,Giurgea Methods and references to parent trials
+Record,P0029,Reanalysis,Overlap question,O016,PMID34423369|GIURGEA|GIURGEA-REF|PMID27094330|PMID25416753|PMID32194999|PMID33211860,Giurgea Methods and references to parent trials
+Record,P0096,Reanalysis,Overlap question,O016,PMID34423369|GIURGEA|GIURGEA-REF|PMID27094330|PMID25416753|PMID32194999|PMID33211860,Giurgea Methods and references to parent trials
+Record,P0088,Study,Overlap question,O017,CMU-PMBC|CCP-SCOPE|PMID10204970|PMID9729523,"CMU five-study table, PMBC and earlier publication dates"
+Record,P0089,Study,Overlap question,O017,CMU-PMBC|CCP-SCOPE|PMID10204970|PMID9729523,"CMU five-study table, PMBC and earlier publication dates"
+Record,P0090,Study,Overlap question,O017,CMU-PMBC|CCP-SCOPE|PMID10204970|PMID9729523,"CMU five-study table, PMBC and earlier publication dates"
+Record,P0093,Study,Overlap question,O018,PMID9449698|PMID10438343|VIV1969|VIV1970,Clinical archive titles and article publication dates
+Record,P0094,Study,Overlap question,O018,PMID9449698|PMID10438343|VIV1969|VIV1970,Clinical archive titles and article publication dates
+Record,P0085,Study,Overlap question,O018,PMID9449698|PMID10438343|VIV1969|VIV1970,Clinical archive titles and article publication dates
+Record,P0001,Reanalysis,Overlap question,O019,PMID29898768|GEO-D|HR,GEO overall design and HR study table at the pinned revision
+Record,P0002,Reanalysis,Overlap question,O019,PMID29898768|GEO-D|HR,GEO overall design and HR study table at the pinned revision
+Record,P0003,Reanalysis,Overlap question,O019,PMID29898768|GEO-D|HR,GEO overall design and HR study table at the pinned revision
+Record,P0004,Reanalysis,Overlap question,O019,PMID29898768|GEO-D|HR,GEO overall design and HR study table at the pinned revision
+Record,P0005,Reanalysis,Overlap question,O019,PMID29898768|GEO-D|HR,GEO overall design and HR study table at the pinned revision
+Record,P0001,Corresponding author,Access question,Q001,PMID28238698,requests.evidence_note
+Record,P0004,Corresponding author,Access question,Q001,PMID28238698,requests.evidence_note
+Record,P0001,Corresponding author,Access question,Q002,PMID30619110,requests.evidence_note
+Record,P0004,Corresponding author,Access question,Q002,PMID30619110,requests.evidence_note
+Record,P0012,Time-limited application,Access question,Q003,PMID42387215|R-PAPER,requests.evidence_note
+Record,P0012,Zenodo request,Access question,Q004,ZEN-IM|ZEN-CODE,requests.evidence_note
+Record,P0016,Check supplements first,Access question,Q005,PMID40768601|T-PAPER,requests.evidence_note
+Record,P0013,Custodian crosswalk,Access question,Q006,DRY|GEO-B|PMID40966076,requests.evidence_note
+Record,P0088,Study registration,Access question,Q007,CCP-USE|CCP-KEY|CCP-ICPSR,requests.evidence_note
+Record,P0013,dbGaP and cohort custodian,Access question,Q008,ECHO-DB|ECHO-REPORT|ECHO-BP,requests.evidence_note
+Record,P0013,Verify release,Access question,Q009,ECHO-13|PMID39225561,requests.evidence_note

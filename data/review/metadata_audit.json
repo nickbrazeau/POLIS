@@ -1,5 +1,5 @@
 {
-  "backbone_revision": "c68349578b97af04d1102eac5ad9f30f85362c53",
+  "hr_vilage_revision": "c68349578b97af04d1102eac5ad9f30f85362c53",
   "candidates": {
     "GSE118223": {
       "complete_rows": 414,
@@ -94,11 +94,11 @@
   },
   "concordance": {
     "GSE61754": {
-      "ambiguous_backbone_rows": 0,
+      "ambiguous_hr_vilage_rows": 0,
       "ambiguous_geo_rows": 0,
       "ambiguous_keys": 0,
-      "backbone": 88,
-      "backbone_only": 0,
+      "hr_vilage": 88,
+      "hr_vilage_only": 0,
       "distinct_pairs": 88,
       "expected": 88,
       "extra_rows": 0,
@@ -114,11 +114,11 @@
       "time_disagreements": 0
     },
     "GSE73072_H1N1_DEE3": {
-      "ambiguous_backbone_rows": 0,
+      "ambiguous_hr_vilage_rows": 0,
       "ambiguous_geo_rows": 0,
       "ambiguous_keys": 0,
-      "backbone": 477,
-      "backbone_only": 0,
+      "hr_vilage": 477,
+      "hr_vilage_only": 0,
       "distinct_pairs": 477,
       "expected": 477,
       "extra_rows": 0,
@@ -134,11 +134,11 @@
       "time_disagreements": 0
     },
     "GSE73072_H1N1_DEE4": {
-      "ambiguous_backbone_rows": 0,
+      "ambiguous_hr_vilage_rows": 0,
       "ambiguous_geo_rows": 0,
       "ambiguous_keys": 0,
-      "backbone": 386,
-      "backbone_only": 0,
+      "hr_vilage": 386,
+      "hr_vilage_only": 0,
       "distinct_pairs": 386,
       "expected": 386,
       "extra_rows": 0,
@@ -154,11 +154,11 @@
       "time_disagreements": 0
     },
     "GSE73072_H3N2_DEE2": {
-      "ambiguous_backbone_rows": 0,
+      "ambiguous_hr_vilage_rows": 0,
       "ambiguous_geo_rows": 0,
       "ambiguous_keys": 0,
-      "backbone": 355,
-      "backbone_only": 0,
+      "hr_vilage": 355,
+      "hr_vilage_only": 0,
       "distinct_pairs": 355,
       "expected": 355,
       "extra_rows": 0,
@@ -174,11 +174,11 @@
       "time_disagreements": 0
     },
     "GSE73072_H3N2_DEE5": {
-      "ambiguous_backbone_rows": 0,
+      "ambiguous_hr_vilage_rows": 0,
       "ambiguous_geo_rows": 0,
       "ambiguous_keys": 0,
-      "backbone": 482,
-      "backbone_only": 0,
+      "hr_vilage": 482,
+      "hr_vilage_only": 0,
       "distinct_pairs": 482,
       "expected": 482,
       "extra_rows": 0,
@@ -194,11 +194,11 @@
       "time_disagreements": 0
     },
     "GSE90732": {
-      "ambiguous_backbone_rows": 0,
+      "ambiguous_hr_vilage_rows": 0,
       "ambiguous_geo_rows": 0,
       "ambiguous_keys": 0,
-      "backbone": 108,
-      "backbone_only": 0,
+      "hr_vilage": 108,
+      "hr_vilage_only": 0,
       "distinct_pairs": 105,
       "expected": 108,
       "extra_rows": 3,

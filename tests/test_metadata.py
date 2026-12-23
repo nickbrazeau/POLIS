@@ -51,7 +51,7 @@ class PublicMetadata(unittest.TestCase):
         for n, m in [(1, 2), (2, 1), (2, 2)]:
             result = audit.compare([geo] * n, [hr] * m, series)
             self.assertEqual((result['one_to_one'], result['ambiguous_keys']), (0, 1))
-            self.assertEqual((result['ambiguous_geo_rows'], result['ambiguous_backbone_rows']), (n, m))
+            self.assertEqual((result['ambiguous_geo_rows'], result['ambiguous_hr_vilage_rows']), (n, m))
         bad = dict(hr, ID='different', timepoint='24', study_ID='other')
         result = audit.compare([geo], [bad], series)
         for key in ('label', 'time', 'group'):
@@ -60,7 +60,7 @@ class PublicMetadata(unittest.TestCase):
             result = audit.compare([geo], [dict(hr, timepoint=badtime)], series)
             self.assertEqual(result['time_disagreements'], 1)
         extra = audit.compare([], [hr], series)
-        self.assertEqual(extra['backbone_only'], 1)
+        self.assertEqual(extra['hr_vilage_only'], 1)
 
     def test_group_nominal_time_and_multiple_measurements(self):
         group = audit.cohort({'virus': 'H1N1', 'subject': 'H1N1 DEE 4 subject 0'})

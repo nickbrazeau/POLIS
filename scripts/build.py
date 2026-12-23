@@ -13,6 +13,7 @@ from render import (
     detailed_records,
     render_html,
     main_catalog,
+    population_guide,
     collation_index,
     study_index,
     review_progress,
@@ -44,6 +45,8 @@ def checksums(outputs):
         'data/schema.json',
     ]
     for pattern in (
+        'data/*.md',
+        'data/review/*.md',
         'docs/*.md',
         'docs/quality/*.csv',
         'scripts/*.py',
@@ -66,6 +69,7 @@ def products(d):
         'catalog/selection-flow.svg': selection_flow(d),
         'catalog/polis.json': json.dumps(d, ensure_ascii=False, indent=2) + '\n',
         'catalog/study-index.csv': study_index(d),
+        'catalog/populations.md': population_guide(d),
         'catalog/relationships.csv': crosswalk(d),
         'catalog/scope-triage.csv': scope_triage(d),
         'catalog/index.html': render_html(d, svg),

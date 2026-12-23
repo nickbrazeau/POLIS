@@ -1,10 +1,10 @@
 {
-  "version": "2026-12-22.2",
-  "reviewed_utc": "2026-12-22",
-  "title": "POLIS influenza challenge catalog",
-  "scope": "Longitudinal human host response to controlled wild-type influenza challenge",
+  "version": "2026-12-23.1",
+  "reviewed_utc": "2026-12-23",
+  "title": "POLIS influenza challenge and vaccination catalog",
+  "scope": "Longitudinal human host response to controlled influenza infection or trial-assigned influenza vaccination",
   "coverage": "Public evidence map. Independent screening and data collation are pending.",
-  "backbone_revision": "c68349578b97af04d1102eac5ad9f30f85362c53",
+  "hr_vilage_revision": "c68349578b97af04d1102eac5ad9f30f85362c53",
   "hct_revision": "7df469c05b0e73b4232847268c4080260866013c",
-  "protocol_version": "1.0"
+  "protocol_version": "1.1"
 }

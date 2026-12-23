@@ -1,8 +1,9 @@
 """Versioned, single-change experiments. These functions only describe changes to a disposable copy."""
 
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from hashlib import sha256
 import json
+import re
 
 from catalog import require
 
@@ -173,6 +174,22 @@ def data_cases():
         yield case(f'G{i}', table, key, change)
 
 
+def current_case(d, case):
+    """Keep the published experiments reproducible with their original selectors."""
+    if 'legacy_ids' not in d or case.group == 'code':
+        return case
+    aliases = {x['previous_id']: x['polis_id'] for x in d['legacy_ids']}
+
+    def update(value):
+        if isinstance(value, dict):
+            return {k: update(v) for k, v in value.items()}
+        if isinstance(value, str):
+            return re.sub(r'\bP[0-9]{3}\b', lambda m: aliases[m[0]], value)
+        return value
+
+    return replace(case, selector=update(case.selector), change=update(case.change))
+
+
 def sampled_cases(d, seed=SEED):
     """Eight strata with eight distinct targets each. Include plausible semantic errors."""
 
@@ -181,8 +198,8 @@ def sampled_cases(d, seed=SEED):
     if not development:
         # Never score the same target and error class used in development as a fresh result.
         for case in [*data_cases(), *sampled_cases(d, DEVELOPMENT_SEED)]:
-            reserved.add((case.file, case.category, case.selector))
-        reserved.add(('studies', 'modality', 'P016'))  # G1 is in the original mixed metadata class.
+            reserved.add((case.file, case.category, current_case(d, case).selector))
+        reserved.add(('studies', 'modality', 'P0016' if 'legacy_ids' in d else 'P016'))
     pmids = sorted(r['source_id'] for r in d['sources'] if r['source_id'].startswith('PMID'))
     next_paper = dict(zip(pmids, pmids[1:] + pmids[:1]))
 

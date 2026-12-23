@@ -69,7 +69,7 @@ class DatedEvidence(unittest.TestCase):
             if field == 'parts':
                 data[1] += 1
             elif field == 'wording':
-                data['P038']['locator'] = ''
+                data['P0038']['locator'] = ''
             else:
                 data['DEE2']['visits'] += 1
             with self.subTest(group=field), self.assertRaises(ValueError):
@@ -222,7 +222,7 @@ class DatedEvidence(unittest.TestCase):
             ('scope', 'different scope'),
             ('protocol_version', '4.0'),
             ('version', snap['reviewed_utc'] + '.0'),
-            ('backbone_revision', 'main'),
+            ('hr_vilage_revision', 'main'),
         ]:
             with self.subTest(field=field), self.assertRaises(ValueError):
                 validate_edition({**snap, field: replacement}, schema)
@@ -253,7 +253,7 @@ class TextAndIsolation(unittest.TestCase):
             with self.subTest(field=field), self.assertRaises(ValueError):
                 plain_cell(value, field, 'fixture')
         sample = {**D, 'studies': deepcopy(D['studies'])}
-        indexed(sample['studies'], 'polis_id')['P001']['name'] = 'Lab A & B'
+        indexed(sample['studies'], 'polis_id')['P0001']['name'] = 'Lab A & B'
         self.assertIn('Lab A &amp; B', figure.render_figure(sample))
         self.assertIn('Lab A &amp; B', render.matrix_text(sample))
 

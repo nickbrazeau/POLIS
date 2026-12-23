@@ -188,6 +188,35 @@ class Review(unittest.TestCase):
                          len(rows) - len(votes))
         self.assertEqual(flow, BASELINE['review_status'])
 
+    def test_unchanged_batches_and_outstanding_work_by_stage(self):
+        def work():
+            return screening.reconcile(self.d)[1]['workload']
+
+        def sheet(code, stage='screen', role='reviewer', batch='1/2'):
+            return [r['identifier'] for r in screening.worksheet(self.d, code, stage, role, batch=batch)]
+
+        self.assertEqual(sheet('AA'), ['1', '3'])
+        self.assertEqual(sheet('BB', batch='2/2'), ['2'])
+        self.assertEqual(work()['screen'], {'readings': 6, 'disagreements': 0})
+        self.d['decisions'] = [self.vote('AA')]
+        self.assertEqual(sheet('AA'), ['3'])
+        self.assertEqual(sheet('BB'), ['1', '3'])
+        self.assertEqual(work()['screen']['readings'], 5)
+        self.d['decisions'].append(self.vote('BB', 'exclude', reason='nonhuman'))
+        self.assertEqual(work()['screen'], {'readings': 4, 'disagreements': 1})
+        self.assertEqual(sheet('CC', role='adjudicator'), ['1'])
+        self.assertEqual(sheet('CC', role='adjudicator', batch='2/2'), [])
+        self.d['decisions'].append(self.vote('CC', role='adjudicator'))
+        self.assertEqual(sheet('BB'), ['3'])
+        self.assertEqual(sheet('AA', 'full'), ['1'])
+        self.assertEqual(sheet('BB', 'full', batch='2/2'), [])
+        self.assertEqual(work()['screen'], {'readings': 4, 'disagreements': 0})
+        self.assertEqual(work()['full'], {'readings': 2, 'disagreements': 0})
+        self.d['decisions'].append(self.vote('AA', 'include', stage='full'))
+        self.assertEqual(work()['full']['readings'], 1)
+        self.d['decisions'].append(self.vote('BB', 'include', stage='full'))
+        self.assertEqual(work()['full']['readings'], 0)
+
     def test_worksheet_does_not_leak_another_vote(self):
         self.d['decisions'] = [self.vote('AA', 'exclude', reason='nonhuman')]
         rows = list(screening.worksheet(self.d, 'BB'))

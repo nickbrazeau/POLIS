@@ -12,7 +12,7 @@ python3 scripts/build.py --check
 python3 -m unittest discover -s tests
 ```
 
-`make check` runs the last two commands. `make verify` also reconstructs the December amendment, checks both supplementary attempts and rehashes the manifest offline. For the complete December checks use `make verify-edition`. A full clone can also reproduce the [curated table changes](../data/review/history/2026-12-22.2/curation.csv) with `python3 scripts/audit_migration.py --check`. See the [verification record](verification.md) for the results, limitations and release responsibilities. From a staged tree or a fresh clone, use `python3 scripts/verify_manifest.py --tracked` to check the Git file list as well. `--check` performs validation and byte-for-byte comparison without overwriting files. To rebuild after intentional changes use `python3 scripts/build.py`. The [manifest](../catalog/SHA256SUMS) covers public tables, historical captures, schemas, scripts, tests, documentation, templates, license files and generated products other than itself. A changed digest indicates a changed file. It cannot certify the claims or establish who approved the file. On macOS use `shasum -a 256 -c catalog/SHA256SUMS` or on Linux `sha256sum -c catalog/SHA256SUMS`.
+`make check` runs the last two commands. `make verify` also reconstructs the December amendments, checks both supplementary attempts and rehashes the manifest offline. For the complete December checks use `make verify-edition`. A full clone can also reproduce the [curated table changes](../data/review/history/2026-12-22.2/curation.csv) with `python3 scripts/audit_migration.py --check`. Run `python3 scripts/audit_frame.py --check-transition` to verify the 23 December ID mapping, source links, prior triage and retention of earlier records. See the [verification record](verification.md) for the results, limitations and release responsibilities. From a staged tree or a fresh clone, use `python3 scripts/verify_manifest.py --tracked` to check the Git file list as well. `--check` performs validation and byte-for-byte comparison without overwriting files. To rebuild after intentional changes use `python3 scripts/build.py`. The [manifest](../catalog/SHA256SUMS) covers public tables, historical captures, schemas, scripts, tests, documentation, templates, license files and generated products other than itself. A changed digest indicates a changed file. It cannot certify the claims or establish who approved the file. On macOS use `shasum -a 256 -c catalog/SHA256SUMS` or on Linux `sha256sum -c catalog/SHA256SUMS`.
 
 The optional browser test requires Playwright for Python and a local Chrome installation. The initial edition used Playwright 1.61.0. The test opens the local file offline at five viewport sizes, exercises the controls, checks exports and opens every study. For a separate environment with bundled Chromium, use the following commands.
 
@@ -45,7 +45,7 @@ The capture writes `queries.csv`, `hits.csv` and `run.json` after successful sea
 
 ### December grouping amendment
 
-`python3 scripts/audit_search.py` reconstructs the grouped strategy from the archived first edition, verifies its change ledger and compares the two complete captures. The initial grouped capture is [archived alongside its replication](../data/review/history/2026-12-22.2/run.json). Continue to retain complete inputs and differences for later editions.
+`python3 scripts/audit_search.py` reconstructs the grouped strategy from the archived first edition, verifies its change ledger and compares the two complete captures. The initial grouped capture is [archived alongside its replication](../data/review/history/2026-12-22.2/run.json). It also reproduces the [vaccination search](vaccination.md) using the [next change ledger](../data/review/history/2026-12-22.2/to-2026-12-23.1.csv). Before promoting a later edition, preserve the active run in its dated history folder. Retain complete inputs and differences for each change.
 
 The [six edits](../data/review/history/2026-12-22.1/strategy-to-2026-12-22.2.csv) only add parentheses. In pm5 the last qualification applies to the human-volunteer phrase. In pm6 the topic filter applies to the author branch. In ct12 each name has its own qualifier. In dc2 each generic title phrase has its own influenza condition. In dc7 and dc11 the title condition applies only to the last generic description phrase. This is the broader of the two plausible readings. Compare any later change by membership, including lost records.
 
@@ -65,10 +65,13 @@ Search membership alone does not reveal updated enrollment, file coverage or pub
 mkdir -p .work
 python3 scripts/audit_trials.py > .work/trial-changes.csv
 python3 scripts/audit_citations.py > .work/citation-changes.csv
-python3 scripts/audit_backbone.py
+python3 scripts/audit_hr_vilage.py
 python3 scripts/audit_metadata.py --check
 python3 scripts/audit_notices.py --check
 audit=".work/audit-$(date -u +%Y%m%dT%H%M%SZ)"
+mkdir -p "$audit"
+python3 scripts/vaccine_links.py "$audit/vaccine_links.csv"
+python3 scripts/audit_identifiers.py "$audit/pubmed-aliases.csv" --compare data/review/history/2026-12-23.1/pubmed-aliases.csv
 python3 scripts/audit_versions.py "$audit/versions.json"
 python3 scripts/audit_updates.py "$audit/updates.json"
 python3 scripts/audit_resources.py "$audit/totals.csv"
@@ -80,7 +83,9 @@ python3 scripts/audit_pilot.py > .work/pilot.csv && diff -u data/review/pilot.cs
 ```
 
 - Trial and citation audits compare saved public fields and write differences. Exit 0 is agreement, 1 indicates changes and 2 indicates incomplete retrieval. Confirm each difference before editing.
-- The backbone audit compares selected HR-VILAGE rows, times and mixed-exposure exclusions against the pinned revision. Check for subsequent revisions separately and document any upgrade before changing the pin and source URLs.
+- The publication check reads GEO references and registry result and derived citations for all vaccine targets, including sources without a linked report. Compare `vaccine_links.csv` with [the prior capture](../data/review/vaccine_links.csv) by database and identifier, inspecting all fields except the check date. For a proposed query run, pass `--hits` with its saved hits file. Preserve previous links when a source changes, with a dated explanation.
+- The identifier check reads public PubMed summaries. Use `--compare` only for a fixed queue. Inspect every changed or shared alias before judging duplicates. For a new queue, omit `--compare` and preserve the new map with the edition. Run `python3 scripts/audit_identifiers.py PATH --verify` on that map offline, and update the edition-specific target. Exit 1 flags changes or collisions, and exit 2 flags incomplete retrieval or validation.
+- The HR-VILAGE audit compares selected HR-VILAGE rows, times and mixed-exposure exclusions against the pinned revision. Check for subsequent revisions separately and document any upgrade before changing the pin and source URLs.
 - The GEO audit streams public sample characteristics and saves aggregate field counts. To check one accession run `python3 scripts/audit_geo.py GSE90732`. The pilot checks the whole series denominator, four public study groups, source counts and distinct time grids. It allows up to 10⁻⁸ day of rounding in the published decimal grid. Treat a new label, unit or unmatched count as a review item.
 - The versions audit compares the latest available revision with the pinned HR-VILAGE dataset, duplicate map and historical workbook revisions. A changed head calls for source review. The notice checks compare PubMed publication types and links and both directions of Crossref updates. Look up unresolved DOI responses separately. Record the publisher's determination and the affected claims before changing status.
 - The resource audit checks the [article crosswalk](../data/review/report_aliases.csv) and [archive totals](../data/review/resource_totals.csv). The [report audit](../scripts/audit_reports.py) checks selected aggregate counts and wording at specified locations. A publication revision, changed section label or new repository unit can invalidate the check. Review a failed lookup and the source itself before interpreting changes. These live commands can write a proposed result even when returning a difference. Check exit status and preserve each attempt.

@@ -1,96 +1,100 @@
-polis_id,inventory_status,group_ids,scope_prompt,scope_sources,source_types,direct_locator,question,repeated_host_evidence,release_candidates,public_listings,overlap_ids,formal_arm_decision
-P001,Documented,,Verify wild type,LIU|PMID26801061|HR,Backbone|Paper,Review required,Locate direct evidence on the exposure in the observed arm.,Unassessed,GSE73072,GSE73072,O001|O002|O008|O014|O015|O019,Pending
-P002,Documented,,Verify wild type,LIU|PMID26801061|HR,Backbone|Paper,Review required,Locate direct evidence on the exposure in the observed arm.,Unassessed,GSE73072,GSE73072,O001|O002|O008|O015|O019,Pending
-P003,Documented,,Verify wild type,LIU|PMID26801061|HR,Backbone|Paper,Review required,Locate direct evidence on the exposure in the observed arm.,Unassessed,GSE73072,GSE73072,O015|O019,Pending
-P004,Documented,,Verify wild type,LIU|PMID26801061|HR,Backbone|Paper,Review required,Locate direct evidence on the exposure in the observed arm.,Unassessed,GSE73072,GSE73072,O014|O015|O019,Pending
-P005,Documented,,Verify wild type,NCT00993083,Registry,Review required,Locate direct evidence on the exposure in the observed arm.,Unassessed,GSE61754,GSE61754,O019,Pending
-P006,Documented,,Wild-type wording,PMID25645025,Paper,"PubMed abstract, terminology check",Verify the wording in context and identify any mixed or ineligible arms.,Unassessed,GSE90732,GSE90732,O002,Pending
-P007,Documented,,Verify wild type,DUKE|PMID34586364|SCHOTT,Institution|Paper,Review required,Locate direct evidence on the exposure in the observed arm.,Unassessed,,,O009,Pending
-P008,Documented,,Verify wild type,NCT04204993|PMID35759279,Paper|Registry,Review required,Locate direct evidence on the exposure in the observed arm.,Unassessed,,,O003|O013,Pending
-P010,Excluded,,Outside scope,DUKE,Institution,Review required,Keep comparator evidence separate from the influenza analysis.,Unassessed,,,,Pending
-P011,Documented,G001,Verify wild type,NCT02755948,Registry,Review required,Locate direct evidence on the exposure in the observed arm.,Unassessed,GSE175551,GSE175551,O003,Pending
-P012,Combined,G002|G003,Resolve parent,NCT02755948|NCT04204993|PMID42387215|PMID39616162|ANALYSIS|R-PAPER,Paper|Registry,Review required,Which parent studies and measurements were reused?,Unassessed,E-MTAB-13038|EGAD50000000956,E-MTAB-13038,O003|O013,Pending
-P013,Documented,,Verify wild type,NCT03883113,Registry,Review required,Locate direct evidence on the exposure in the observed arm.,Unassessed,GSE299820|PRJNA1273890|PRJNA1276501|PRJNA1300956|phs003204.v1.p1|GSE306525,GSE299820|PRJNA1273890|PRJNA1276501|PRJNA1300956|GSE306525,,Pending
-P014,Documented,,Wild-type wording,PMID25416753,Paper,"PubMed abstract, terminology check",Verify the wording in context and identify any mixed or ineligible arms.,Unassessed,GSE118223,GSE118223,O004|O016,Pending
-P015,Documented,G004|G005,Wild-type wording,PMID27094330,Paper,"PubMed abstract, terminology check",Verify the wording in context and identify any mixed or ineligible arms.,Unassessed,GSE118223,GSE118223,O004|O005|O016,Pending
-P016,Documented,,Verify wild type,NCT03845231,Registry,Review required,Locate direct evidence on the exposure in the observed arm.,Unassessed,GSE253685|GSE253686|10.21417/KAW2025STM,GSE253685|GSE253686,O005,Pending
-P017,Documented,,Definition review,NCT04044352,Registry,Review required,Which exposure definition applies to each observed arm?,Unassessed,,,,Pending
-P018,Documented,,Registry wording,NCT04106817,Registry,"ClinicalTrials.gov, armsInterventionsModule, identificationModule",Compare the planned exposure with a report of the observed study.,Unassessed,FR-FCM-Z2NZ,FR-FCM-Z2NZ,O006,Pending
-P019,Documented,,Registry wording,NCT02918006,Registry,"ClinicalTrials.gov, descriptionModule",Compare the planned exposure with a report of the observed study.,Unassessed,,,O006,Pending
-P020,Documented,,Registry wording,NCT02071329,Registry,"ClinicalTrials.gov, armsInterventionsModule",Compare the planned exposure with a report of the observed study.,Unassessed,,,O002,Pending
-P021,Documented,,Verify wild type,NCT01710111,Registry,Review required,Locate direct evidence on the exposure in the observed arm.,Unassessed,,,O007,Pending
-P022,Documented,,Verify wild type,PMID22131338,Paper,Review required,Locate direct evidence on the exposure in the observed arm.,Unassessed,,,,Pending
-P023,Candidate,,Resolve identity,PMID30445563,Paper,Review required,"Does the evidence establish the same protocol, report or participants?",Unassessed,,,O007,Pending
-P024,Documented,,Verify wild type,NCT05332899,Registry,Review required,Locate direct evidence on the exposure in the observed arm.,Unassessed,,,,Pending
-P025,Candidate,,Resolve identity,TOMIC|FLUPRINT,Institution|Repository,Review required,"Does the evidence establish the same protocol, report or participants?",Unassessed,10.5281/zenodo.17654451,10.5281/zenodo.17654451,,Pending
-P026,Documented,,Verify wild type,NCT01226758,Registry,Review required,Locate direct evidence on the exposure in the observed arm.,Unassessed,,,,Pending
-P027,Documented,,Verify wild type,NCT03180801,Registry,Review required,Locate direct evidence on the exposure in the observed arm.,Unassessed,,,O016,Pending
-P028,Documented,,Wild-type wording,PMID30770534,Paper,"PubMed abstract, terminology check",Verify the wording in context and identify any mixed or ineligible arms.,Unassessed,,,,Pending
-P029,Documented,,Verify wild type,NCT02371668,Registry,Review required,Locate direct evidence on the exposure in the observed arm.,Unassessed,,,O016,Pending
-P030,Documented,,Verify wild type,NCT02522754,Registry,Review required,Locate direct evidence on the exposure in the observed arm.,Unassessed,,,,Pending
-P031,Candidate,,Resolve identity,NCT00349037,Registry,Review required,"Does the evidence establish the same protocol, report or participants?",Unassessed,,,,Pending
-P032,Documented,,Verify wild type,NCT01561807,Registry,Review required,Locate direct evidence on the exposure in the observed arm.,Unassessed,,,,Pending
-P033,Documented,,Verify wild type,NCT01719874,Registry,Review required,Locate direct evidence on the exposure in the observed arm.,Unassessed,,,,Pending
-P034,Documented,,Verify wild type,NCT01980966,Registry,Review required,Locate direct evidence on the exposure in the observed arm.,Unassessed,,,,Pending
-P035,Documented,,Registry wording,NCT02525055,Registry,"ClinicalTrials.gov, conditionsModule, descriptionModule, identificationModule",Compare the planned exposure with a report of the observed study.,Unassessed,,,,Pending
-P036,Documented,,Verify wild type,NCT02468115,Registry,Review required,Locate direct evidence on the exposure in the observed arm.,Unassessed,,,,Pending
-P037,Documented,,Verify wild type,NCT02588521,Registry,Review required,Locate direct evidence on the exposure in the observed arm.,Unassessed,,,,Pending
-P038,Documented,G006|G007,Wild-type wording,PMID29567461,Paper,"PMC7126195, Methods, sec2 paragraph 1",Verify the wording in context and identify any mixed or ineligible arms.,Unassessed,,,,Pending
-P039,Documented,,Verify wild type,NCT05255822,Registry,Review required,Locate direct evidence on the exposure in the observed arm.,Unassessed,,,,Pending
-P040,Documented,,Verify wild type,NCT05507567,Registry,Review required,Locate direct evidence on the exposure in the observed arm.,Unassessed,,,,Pending
-P041,Documented,,Verify wild type,NCT05523089,Registry,Review required,Locate direct evidence on the exposure in the observed arm.,Unassessed,,,,Pending
-P042,Documented,,Verify wild type,NCT05818124,Registry,Review required,Locate direct evidence on the exposure in the observed arm.,Unassessed,,,,Pending
-P043,Documented,,Verify wild type,M2SR,Registry,Review required,Locate direct evidence on the exposure in the observed arm.,Unassessed,,,,Pending
-P044,Documented,,Verify wild type,ISRCTN13789612,Registry,Review required,Locate direct evidence on the exposure in the observed arm.,Unassessed,,,,Pending
-P045,Combined,,Resolve parent,PMID22286307,Paper,Review required,Which parent studies and measurements were reused?,Unassessed,,,O008,Pending
-P046,Candidate,,Resolve identity,PMID24415790,Paper,Review required,"Does the evidence establish the same protocol, report or participants?",Unassessed,,,,Pending
-P047,Candidate,,Verify cohort,NCT02746211,Registry,Review required,"Confirm the study, observed population and contributing report.",Unassessed,,,,Pending
-P048,Candidate,,Verify cohort,NCT00947687,Registry,Review required,"Confirm the study, observed population and contributing report.",Unassessed,,,,Pending
-P049,Candidate,,Verify cohort,NCT01938352,Registry,Review required,"Confirm the study, observed population and contributing report.",Unassessed,,,,Pending
-P050,Candidate,,Verify cohort,NCT02071914,Registry,Review required,"Confirm the study, observed population and contributing report.",Unassessed,,,,Pending
-P051,Candidate,,Verify cohort,NCT02423577,Registry,Review required,"Confirm the study, observed population and contributing report.",Unassessed,,,,Pending
-P052,Candidate,,Registry wording,NCT04372719,Registry,"ClinicalTrials.gov, armsInterventionsModule, identificationModule",Compare the planned exposure with a report of the observed study.,Unassessed,,,,Pending
-P053,Candidate,,Resolve identity,NCT03207152,Registry,Review required,"Does the evidence establish the same protocol, report or participants?",Unassessed,,,O009,Pending
-P054,Candidate,,Verify cohort,NCT04850898,Registry,Review required,"Confirm the study, observed population and contributing report.",Unassessed,,,,Pending
-P055,Candidate,,Definition review,NCT04978454,Registry,Review required,Which exposure definition applies to each observed arm?,Unassessed,,,,Pending
-P056,Candidate,,Verify cohort,NCT05572450,Registry,Review required,"Confirm the study, observed population and contributing report.",Unassessed,,,,Pending
-P057,Candidate,,Verify cohort,NCT06160531,Registry,Review required,"Confirm the study, observed population and contributing report.",Unassessed,,,,Pending
-P058,Candidate,,Definition review,NCT06476275,Registry,Review required,Which exposure definition applies to each observed arm?,Unassessed,,,,Pending
-P059,Candidate,,Verify cohort,NCT06613737,Registry,Review required,"Confirm the study, observed population and contributing report.",Unassessed,,,,Pending
-P060,Candidate,,Definition review,NCT06972810,Registry,Review required,Which exposure definition applies to each observed arm?,Unassessed,,,,Pending
-P061,Watch,,Other subtype,NCT05436444,Registry,Review required,Identify the subtype and preserve the lead for a possible scope amendment.,Unassessed,,,O010,Pending
-P062,Pipeline,,Definition review,NCT06753474,Registry,Review required,Which exposure definition applies to each observed arm?,Unassessed,,,,Pending
-P063,Pipeline,,Await results,NCT06620185,Registry,Review required,Is there evidence of actual observations for an eligible arm?,Unassessed,,,,Pending
-P064,Pipeline,,Definition review,NCT07063849,Registry,ClinicalTrials.gov arms and interventions,Which exposure definition applies to each observed arm?,Unassessed,,,,Pending
-P065,Pipeline,,Definition review,NCT07110532,Registry,ClinicalTrials.gov identification and official title,Which exposure definition applies to each observed arm?,Unassessed,,,,Pending
-P066,Pipeline,,Await results,NCT07215858,Registry,Review required,Is there evidence of actual observations for an eligible arm?,Unassessed,,,,Pending
-P067,Watch,,Other subtype,NCT07215871,Registry,Review required,Identify the subtype and preserve the lead for a possible scope amendment.,Unassessed,,,O010,Pending
-P068,Pipeline,,Definition review,NCT07305207,Registry,ClinicalTrials.gov identification and official title,Which exposure definition applies to each observed arm?,Unassessed,,,,Pending
-P069,Pipeline,,Await results,NCT07503405,Registry,Review required,Is there evidence of actual observations for an eligible arm?,Unassessed,,,,Pending
-P070,Watch,,Type B decision,NCT06254820,Registry,Review required,Retain influenza B for a separate scope decision.,Unassessed,,,,Pending
-P071,Watch,,Type B decision,ISRCTN13559330,Registry,Review required,Retain influenza B for a separate scope decision.,Unassessed,,,,Pending
-P072,Watch,,Stopped,ISRCTN52435761,Registry,Review required,Were there any actual observations before stopping?,Unassessed,,,,Pending
-P073,Watch,,LAIV only,PMID42864130,Paper,Review required,Retain for context. Is there a distinct qualifying study arm?,Unassessed,,,,Pending
-P074,Excluded,,Outside scope,NCT05666245,Registry,Review required,Keep comparator evidence separate from the influenza analysis.,Unassessed,,,,Pending
-P075,Excluded,,Outside scope,NCT07342556,Registry,Review required,Keep comparator evidence separate from the influenza analysis.,Unassessed,,,,Pending
-P076,Combined,,Resolve parent,NCT02511002,Registry,Review required,Which parent studies and measurements were reused?,Unassessed,,,,Pending
-P077,Combined,,Resolve parent,NCT04772170,Registry,Review required,Which parent studies and measurements were reused?,Unassessed,,,,Pending
-P078,Anchor,,Outside scope,GEO-D,Repository,Review required,Keep comparator evidence separate from the influenza analysis.,Unassessed,,,,Pending
-P079,Anchor,,Outside scope,GEO-D,Repository,Review required,Keep comparator evidence separate from the influenza analysis.,Unassessed,,,,Pending
-P080,Anchor,,Outside scope,GEO-D,Repository,Review required,Keep comparator evidence separate from the influenza analysis.,Unassessed,,,,Pending
-P081,Anchor,,Outside scope,HR,Backbone,Review required,Keep comparator evidence separate from the influenza analysis.,Unassessed,,,,Pending
-P082,Pipeline,,Await results,ISRCTN85449588,Registry,Review required,Is there evidence of actual observations for an eligible arm?,Unassessed,,,,Pending
-P083,Documented,G008|G009,Verify wild type,PMID10517426,Paper,Review required,Locate direct evidence on the exposure in the observed arm.,Unassessed,,,O011|O012,Pending
-P084,Watch,G010|G011|G012,Type B decision,PMID11075941,Paper,Review required,Retain influenza B for a separate scope decision.,Unassessed,,,O011|O012,Pending
-P085,Candidate,,Resolve identity,VIV1969,Repository,Review required,"Does the evidence establish the same protocol, report or participants?",Unassessed,,,O018,Pending
-P086,Watch,,Type B decision,VIV1973,Repository,Review required,Retain influenza B for a separate scope decision.,Unassessed,,,,Pending
-P087,Candidate,,Resolve identity,VIV5633,Repository,Review required,"Does the evidence establish the same protocol, report or participants?",Unassessed,,,O012,Pending
-P088,Documented,G013|G014,Verify wild type,CMU-PMBC|PMID17101814,Institution|Paper,Review required,Locate direct evidence on the exposure in the observed arm.,Unassessed,10.3886/ICPSR36365.v1,,O017,Pending
-P089,Documented,,Verify wild type,PMID10204970|COHEN-FULL,Paper,Review required,Locate direct evidence on the exposure in the observed arm.,Unassessed,,,O017,Pending
-P090,Candidate,,Resolve identity,PMID9729523|PMID11770697,Paper,Review required,"Does the evidence establish the same protocol, report or participants?",Unassessed,,,O017,Pending
-P091,Documented,,Verify wild type,PMID6602294,Paper,Review required,Locate direct evidence on the exposure in the observed arm.,Unassessed,,,,Pending
-P092,Documented,,Verify wild type,PMID231094,Paper,Review required,Locate direct evidence on the exposure in the observed arm.,Unassessed,,,,Pending
-P093,Documented,,Verify wild type,PMID9449698,Paper,Review required,Locate direct evidence on the exposure in the observed arm.,Unassessed,,,O018,Pending
-P094,Documented,,Verify wild type,PMID10438343,Paper,Review required,Locate direct evidence on the exposure in the observed arm.,Unassessed,,,O018,Pending
-P095,Documented,,Wild-type wording,PMID7399693,Paper,"PubMed abstract, terminology check",Verify the wording in context and identify any mixed or ineligible arms.,Unassessed,,,,Pending
-P096,Combined,,Resolve parent,GIURGEA|GIURGEA-REF,Paper|Review,Review required,Which parent studies and measurements were reused?,Unassessed,,,O016,Pending
+polis_id,inventory_status,pathway,group_ids,scope_prompt,scope_sources,source_types,direct_locator,question,repeated_host_evidence,release_candidates,public_listings,overlap_ids,formal_arm_decision
+P0001,Documented,Infection challenge,,Verify wild type,LIU|PMID26801061|HR,Paper|Repository,Review required,Locate direct evidence on the exposure in the observed arm.,Unassessed,GSE73072,GSE73072,O001|O002|O008|O014|O015|O019,Pending
+P0002,Documented,Infection challenge,,Verify wild type,LIU|PMID26801061|HR,Paper|Repository,Review required,Locate direct evidence on the exposure in the observed arm.,Unassessed,GSE73072,GSE73072,O001|O002|O008|O015|O019,Pending
+P0003,Documented,Infection challenge,,Verify wild type,LIU|PMID26801061|HR,Paper|Repository,Review required,Locate direct evidence on the exposure in the observed arm.,Unassessed,GSE73072,GSE73072,O015|O019,Pending
+P0004,Documented,Infection challenge,,Verify wild type,LIU|PMID26801061|HR,Paper|Repository,Review required,Locate direct evidence on the exposure in the observed arm.,Unassessed,GSE73072,GSE73072,O014|O015|O019,Pending
+P0005,Documented,Vaccine then infection,,Verify wild type,NCT00993083,Registry,Review required,Locate direct evidence on the exposure in the observed arm.,Unassessed,GSE61754,GSE61754,O019,Pending
+P0006,Documented,Infection challenge,,Wild-type wording,PMID25645025,Paper,"PubMed abstract, terminology check",Verify the wording in context and identify any mixed or ineligible arms.,Unassessed,GSE90732,GSE90732,O002,Pending
+P0007,Documented,Infection challenge,,Verify wild type,DUKE|PMID34586364|SCHOTT,Institution|Paper,Review required,Locate direct evidence on the exposure in the observed arm.,Unassessed,,,O009,Pending
+P0008,Documented,Infection challenge,,Verify wild type,NCT04204993|PMID35759279,Paper|Registry,Review required,Locate direct evidence on the exposure in the observed arm.,Unassessed,,,O003|O013,Pending
+P0010,Excluded,Outside scope,,Outside scope,DUKE,Institution,Review required,Keep comparator evidence separate from the influenza analysis.,Unassessed,,,,Pending
+P0011,Documented,Infection challenge,G001,Verify wild type,NCT02755948,Registry,Review required,Locate direct evidence on the exposure in the observed arm.,Unassessed,GSE175551,GSE175551,O003,Pending
+P0012,Combined,Infection challenge,G002|G003,Resolve parent,NCT02755948|NCT04204993|PMID42387215|PMID39616162|ANALYSIS|R-PAPER,Paper|Registry,Review required,Which parent studies and measurements were reused?,Unassessed,E-MTAB-13038|EGAD50000000956,E-MTAB-13038,O003|O013,Pending
+P0013,Documented,Vaccine then infection,,Verify wild type,NCT03883113,Registry,Review required,Locate direct evidence on the exposure in the observed arm.,Unassessed,GSE299820|PRJNA1273890|PRJNA1276501|PRJNA1300956|phs003204.v1.p1|GSE306525,GSE299820|PRJNA1273890|PRJNA1276501|PRJNA1300956|GSE306525,,Pending
+P0014,Documented,Infection challenge,,Wild-type wording,PMID25416753,Paper,"PubMed abstract, terminology check",Verify the wording in context and identify any mixed or ineligible arms.,Unassessed,GSE118223,GSE118223,O004|O016,Pending
+P0015,Documented,Infection challenge,G004|G005,Wild-type wording,PMID27094330,Paper,"PubMed abstract, terminology check",Verify the wording in context and identify any mixed or ineligible arms.,Unassessed,GSE118223,GSE118223,O004|O005|O016,Pending
+P0016,Documented,Vaccine then infection,,Verify wild type,NCT03845231,Registry,Review required,Locate direct evidence on the exposure in the observed arm.,Unassessed,GSE253685|GSE253686|10.21417/KAW2025STM,GSE253685|GSE253686,O005,Pending
+P0017,Documented,Infection challenge,,Definition review,NCT04044352,Registry,Review required,Which exposure definition applies to each observed arm?,Unassessed,,,,Pending
+P0018,Documented,Infection challenge,,Registry wording,NCT04106817,Registry,"ClinicalTrials.gov, armsInterventionsModule, identificationModule",Compare the planned exposure with a report of the observed study.,Unassessed,FR-FCM-Z2NZ,FR-FCM-Z2NZ,O006,Pending
+P0019,Documented,Vaccine then infection,,Registry wording,NCT02918006,Registry,"ClinicalTrials.gov, descriptionModule",Compare the planned exposure with a report of the observed study.,Unassessed,,,O006,Pending
+P0020,Documented,Vaccine then infection,,Registry wording,NCT02071329,Registry,"ClinicalTrials.gov, armsInterventionsModule",Compare the planned exposure with a report of the observed study.,Unassessed,,,O002,Pending
+P0021,Documented,Check arms,,Verify wild type,NCT01710111,Registry,Review required,Locate direct evidence on the exposure in the observed arm.,Unassessed,,,O007,Pending
+P0022,Documented,Check arms,,Verify wild type,PMID22131338,Paper,Review required,Locate direct evidence on the exposure in the observed arm.,Unassessed,,,,Pending
+P0023,Candidate,Infection challenge,,Resolve identity,PMID30445563,Paper,Review required,"Does the evidence establish the same protocol, report or participants?",Unassessed,,,O007,Pending
+P0024,Documented,Infection challenge,,Verify wild type,NCT05332899,Registry,Review required,Locate direct evidence on the exposure in the observed arm.,Unassessed,,,,Pending
+P0025,Candidate,Check arms,,Resolve identity,TOMIC|FLUPRINT,Institution|Repository,Review required,"Does the evidence establish the same protocol, report or participants?",Unassessed,10.5281/zenodo.17654451,10.5281/zenodo.17654451,,Pending
+P0026,Documented,Vaccine then infection,,Verify wild type,NCT01226758,Registry,Review required,Locate direct evidence on the exposure in the observed arm.,Unassessed,,,,Pending
+P0027,Documented,Vaccine then infection,,Verify wild type,NCT03180801,Registry,Review required,Locate direct evidence on the exposure in the observed arm.,Unassessed,,,O016,Pending
+P0028,Documented,Infection challenge,,Wild-type wording,PMID30770534,Paper,"PubMed abstract, terminology check",Verify the wording in context and identify any mixed or ineligible arms.,Unassessed,,,,Pending
+P0029,Documented,Infection challenge,,Verify wild type,NCT02371668,Registry,Review required,Locate direct evidence on the exposure in the observed arm.,Unassessed,,,O016,Pending
+P0030,Documented,Vaccine then infection,,Verify wild type,NCT02522754,Registry,Review required,Locate direct evidence on the exposure in the observed arm.,Unassessed,,,,Pending
+P0031,Candidate,Vaccine then infection,,Resolve identity,NCT00349037,Registry,Review required,"Does the evidence establish the same protocol, report or participants?",Unassessed,,,,Pending
+P0032,Documented,Infection challenge,,Verify wild type,NCT01561807,Registry,Review required,Locate direct evidence on the exposure in the observed arm.,Unassessed,,,,Pending
+P0033,Documented,Infection challenge,,Verify wild type,NCT01719874,Registry,Review required,Locate direct evidence on the exposure in the observed arm.,Unassessed,,,,Pending
+P0034,Documented,Infection challenge,,Verify wild type,NCT01980966,Registry,Review required,Locate direct evidence on the exposure in the observed arm.,Unassessed,,,,Pending
+P0035,Documented,Infection challenge,,Registry wording,NCT02525055,Registry,"ClinicalTrials.gov, conditionsModule, descriptionModule, identificationModule",Compare the planned exposure with a report of the observed study.,Unassessed,,,,Pending
+P0036,Documented,Infection challenge,,Verify wild type,NCT02468115,Registry,Review required,Locate direct evidence on the exposure in the observed arm.,Unassessed,,,,Pending
+P0037,Documented,Infection challenge,,Verify wild type,NCT02588521,Registry,Review required,Locate direct evidence on the exposure in the observed arm.,Unassessed,,,,Pending
+P0038,Documented,Infection challenge,G006|G007,Wild-type wording,PMID29567461,Paper,"PMC7126195, Methods, sec2 paragraph 1",Verify the wording in context and identify any mixed or ineligible arms.,Unassessed,,,,Pending
+P0039,Documented,Infection challenge,,Verify wild type,NCT05255822,Registry,Review required,Locate direct evidence on the exposure in the observed arm.,Unassessed,,,,Pending
+P0040,Documented,Infection challenge,,Verify wild type,NCT05507567,Registry,Review required,Locate direct evidence on the exposure in the observed arm.,Unassessed,,,,Pending
+P0041,Documented,Infection challenge,,Verify wild type,NCT05523089,Registry,Review required,Locate direct evidence on the exposure in the observed arm.,Unassessed,,,,Pending
+P0042,Documented,Infection challenge,,Verify wild type,NCT05818124,Registry,Review required,Locate direct evidence on the exposure in the observed arm.,Unassessed,,,,Pending
+P0043,Documented,Vaccine then infection,,Verify wild type,M2SR,Registry,Review required,Locate direct evidence on the exposure in the observed arm.,Unassessed,,,,Pending
+P0044,Documented,Vaccine then infection,,Verify wild type,ISRCTN13789612,Registry,Review required,Locate direct evidence on the exposure in the observed arm.,Unassessed,,,,Pending
+P0045,Combined,Infection challenge,,Resolve parent,PMID22286307,Paper,Review required,Which parent studies and measurements were reused?,Unassessed,,,O008,Pending
+P0046,Candidate,Infection challenge,,Resolve identity,PMID24415790,Paper,Review required,"Does the evidence establish the same protocol, report or participants?",Unassessed,,,,Pending
+P0047,Candidate,Infection challenge,,Verify cohort,NCT02746211,Registry,Review required,"Confirm the study, observed population and contributing report.",Unassessed,,,,Pending
+P0048,Candidate,Infection challenge,,Verify cohort,NCT00947687,Registry,Review required,"Confirm the study, observed population and contributing report.",Unassessed,,,,Pending
+P0049,Candidate,Infection challenge,,Verify cohort,NCT01938352,Registry,Review required,"Confirm the study, observed population and contributing report.",Unassessed,,,,Pending
+P0050,Candidate,Infection challenge,,Verify cohort,NCT02071914,Registry,Review required,"Confirm the study, observed population and contributing report.",Unassessed,,,,Pending
+P0051,Candidate,Infection challenge,,Verify cohort,NCT02423577,Registry,Review required,"Confirm the study, observed population and contributing report.",Unassessed,,,,Pending
+P0052,Candidate,Infection challenge,,Registry wording,NCT04372719,Registry,"ClinicalTrials.gov, armsInterventionsModule, identificationModule",Compare the planned exposure with a report of the observed study.,Unassessed,,,,Pending
+P0053,Candidate,Infection challenge,,Resolve identity,NCT03207152,Registry,Review required,"Does the evidence establish the same protocol, report or participants?",Unassessed,,,O009,Pending
+P0054,Candidate,Infection challenge,,Verify cohort,NCT04850898,Registry,Review required,"Confirm the study, observed population and contributing report.",Unassessed,,,,Pending
+P0055,Candidate,Infection challenge,,Definition review,NCT04978454,Registry,Review required,Which exposure definition applies to each observed arm?,Unassessed,,,,Pending
+P0056,Candidate,Infection challenge,,Verify cohort,NCT05572450,Registry,Review required,"Confirm the study, observed population and contributing report.",Unassessed,,,,Pending
+P0057,Candidate,Infection challenge,,Verify cohort,NCT06160531,Registry,Review required,"Confirm the study, observed population and contributing report.",Unassessed,,,,Pending
+P0058,Candidate,Infection challenge,,Definition review,NCT06476275,Registry,Review required,Which exposure definition applies to each observed arm?,Unassessed,,,,Pending
+P0059,Candidate,Infection challenge,,Verify cohort,NCT06613737,Registry,Review required,"Confirm the study, observed population and contributing report.",Unassessed,,,,Pending
+P0060,Candidate,Infection challenge,,Definition review,NCT06972810,Registry,Review required,Which exposure definition applies to each observed arm?,Unassessed,,,,Pending
+P0061,Watch,Infection challenge,,Other subtype,NCT05436444,Registry,Review required,Identify the subtype and preserve the lead for a possible scope amendment.,Unassessed,,,O010,Pending
+P0062,Pipeline,Infection challenge,,Definition review,NCT06753474,Registry,Review required,Which exposure definition applies to each observed arm?,Unassessed,,,,Pending
+P0063,Pipeline,Check arms,,Await results,NCT06620185,Registry,Review required,Is there evidence of actual observations for an eligible arm?,Unassessed,,,,Pending
+P0064,Pipeline,Infection challenge,,Definition review,NCT07063849,Registry,ClinicalTrials.gov arms and interventions,Which exposure definition applies to each observed arm?,Unassessed,,,,Pending
+P0065,Pipeline,Infection challenge,,Definition review,NCT07110532,Registry,ClinicalTrials.gov identification and official title,Which exposure definition applies to each observed arm?,Unassessed,,,,Pending
+P0066,Pipeline,Vaccine then infection,,Await results,NCT07215858,Registry,Review required,Is there evidence of actual observations for an eligible arm?,Unassessed,,,,Pending
+P0067,Watch,Infection challenge,,Other subtype,NCT07215871,Registry,Review required,Identify the subtype and preserve the lead for a possible scope amendment.,Unassessed,,,O010,Pending
+P0068,Pipeline,Infection challenge,,Definition review,NCT07305207,Registry,ClinicalTrials.gov identification and official title,Which exposure definition applies to each observed arm?,Unassessed,,,,Pending
+P0069,Pipeline,Infection challenge,,Await results,NCT07503405,Registry,Review required,Is there evidence of actual observations for an eligible arm?,Unassessed,,,,Pending
+P0070,Watch,Infection challenge,,Type B decision,NCT06254820,Registry,Review required,Retain influenza B for a separate scope decision.,Unassessed,,,,Pending
+P0071,Watch,Vaccine then infection,,Type B decision,ISRCTN13559330,Registry,Review required,Retain influenza B for a separate scope decision.,Unassessed,,,,Pending
+P0072,Watch,Infection challenge,,Stopped,ISRCTN52435761,Registry,Review required,Were there any actual observations before stopping?,Unassessed,,,,Pending
+P0073,Pipeline,Assigned vaccine,,Await results,PMID42864130,Paper,Protocol design and registry study description,Is there evidence of actual observations for an eligible arm?,Unassessed,,,,Pending
+P0074,Excluded,Outside scope,,Outside scope,NCT05666245,Registry,Review required,Keep comparator evidence separate from the influenza analysis.,Unassessed,,,,Pending
+P0075,Excluded,Outside scope,,Outside scope,NCT07342556,Registry,Review required,Keep comparator evidence separate from the influenza analysis.,Unassessed,,,,Pending
+P0076,Combined,Infection challenge,,Resolve parent,NCT02511002,Registry,Review required,Which parent studies and measurements were reused?,Unassessed,,,,Pending
+P0077,Combined,Infection challenge,,Resolve parent,NCT04772170,Registry,Review required,Which parent studies and measurements were reused?,Unassessed,,,,Pending
+P0078,Anchor,Outside scope,,Outside scope,GEO-D,Repository,Review required,Keep comparator evidence separate from the influenza analysis.,Unassessed,,,,Pending
+P0079,Anchor,Outside scope,,Outside scope,GEO-D,Repository,Review required,Keep comparator evidence separate from the influenza analysis.,Unassessed,,,,Pending
+P0080,Anchor,Outside scope,,Outside scope,GEO-D,Repository,Review required,Keep comparator evidence separate from the influenza analysis.,Unassessed,,,,Pending
+P0081,Anchor,Outside scope,,Outside scope,HR,Repository,Review required,Keep comparator evidence separate from the influenza analysis.,Unassessed,,,,Pending
+P0082,Pipeline,Infection challenge,,Await results,ISRCTN85449588,Registry,Review required,Is there evidence of actual observations for an eligible arm?,Unassessed,,,,Pending
+P0083,Documented,Infection challenge,G008|G009,Verify wild type,PMID10517426,Paper,Review required,Locate direct evidence on the exposure in the observed arm.,Unassessed,,,O011|O012,Pending
+P0084,Watch,Infection challenge,G010|G011|G012,Type B decision,PMID11075941,Paper,Review required,Retain influenza B for a separate scope decision.,Unassessed,,,O011|O012,Pending
+P0085,Candidate,Check arms,,Resolve identity,VIV1969,Repository,Review required,"Does the evidence establish the same protocol, report or participants?",Unassessed,,,O018,Pending
+P0086,Watch,Check arms,,Type B decision,VIV1973,Repository,Review required,Retain influenza B for a separate scope decision.,Unassessed,,,,Pending
+P0087,Candidate,Check arms,,Resolve identity,VIV5633,Repository,Review required,"Does the evidence establish the same protocol, report or participants?",Unassessed,,,O012,Pending
+P0088,Documented,Infection challenge,G013|G014,Verify wild type,CMU-PMBC|PMID17101814,Institution|Paper,Review required,Locate direct evidence on the exposure in the observed arm.,Unassessed,10.3886/ICPSR36365.v1,,O017,Pending
+P0089,Documented,Infection challenge,,Verify wild type,PMID10204970|COHEN-FULL,Paper,Review required,Locate direct evidence on the exposure in the observed arm.,Unassessed,,,O017,Pending
+P0090,Candidate,Infection challenge,,Resolve identity,PMID9729523|PMID11770697,Paper,Review required,"Does the evidence establish the same protocol, report or participants?",Unassessed,,,O017,Pending
+P0091,Documented,Infection challenge,,Verify wild type,PMID6602294,Paper,Review required,Locate direct evidence on the exposure in the observed arm.,Unassessed,,,,Pending
+P0092,Documented,Check arms,G020|G021,Verify wild type,PMID231094,Paper,Review required,Locate direct evidence on the exposure in the observed arm.,Unassessed,,,,Pending
+P0093,Documented,Infection challenge,,Verify wild type,PMID9449698,Paper,Review required,Locate direct evidence on the exposure in the observed arm.,Unassessed,,,O018,Pending
+P0094,Documented,Infection challenge,,Verify wild type,PMID10438343,Paper,Review required,Locate direct evidence on the exposure in the observed arm.,Unassessed,,,O018,Pending
+P0095,Documented,Check arms,,Wild-type wording,PMID7399693,Paper,"PubMed abstract, terminology check",Verify the wording in context and identify any mixed or ineligible arms.,Unassessed,,,,Pending
+P0096,Combined,Check arms,,Resolve parent,GIURGEA|GIURGEA-REF,Paper|Review,Review required,Which parent studies and measurements were reused?,Unassessed,,,O016,Pending
+P0097,Documented,Assigned vaccine,G015,Verify vaccination,PMID24495909|GSE52005,Paper|Repository,"Methods, study design and participants. Protocol assigned the two vaccine groups with age and health exceptions.","Was influenza vaccination assigned in the trial, with repeated host responses in the same participants and at least one post-vaccination observation?","Results, antibody responses. The authors compare antibody measurements before and after vaccination in 34 of the 37 children analyzed.",GSE52005,GSE52005,,Pending
+P0098,Documented,Assigned vaccine,G016,Verify vaccination,PMID26755593|GSE74975,Paper|Repository,"Figure 1A and caption, study design and sample prioritization. The 90 children were recruited and randomized across two vaccine groups.","Was influenza vaccination assigned in the trial, with repeated host responses in the same participants and at least one post-vaccination observation?",Figure 3A and the corresponding Results. The authors use paired comparisons of blood gene expression after vaccination with each child’s earlier measurement. The visit schedule varies by group.,GSE74975,GSE74975,,Pending
+P0099,Documented,Assigned vaccine,G017|G018,Verify vaccination,PMID38052824|GSE230494|NCT04110366,Paper|Registry|Repository,"Registry, interventional design and groups. Report, study design and registration. The influenza vaccine was a study intervention.","Was influenza vaccination assigned in the trial, with repeated host responses in the same participants and at least one post-vaccination observation?",Figure 4a–c and caption. The authors compare antibody measurements at two visits in 40 participants. Figure 3 reports different numbers of nasal expression samples at the two visits.,GSE230494,GSE230494,,Pending
+P0100,Documented,Assigned vaccine,G019,Verify vaccination,PMID36350017|NCT03999554,Paper|Registry,"Registry, study design. Report, trial registration and randomized groups. The assigned intervention was vaccine or placebo.","Was influenza vaccination assigned in the trial, with repeated host responses in the same participants and at least one post-vaccination observation?","Registry results, outcomes 3–10. Changes in antibody response were defined against individual baselines. The report distinguishes the evaluable group.",,,,Pending
