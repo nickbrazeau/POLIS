@@ -13,13 +13,13 @@ POLIS maps public evidence on longitudinal human responses to controlled influen
 | --- | --- |
 | Protocol registration | Prospective registration pending. Initial curation preceded the protocol. |
 | Search validation | Known items checked. Independent validation and specialist review pending. |
-| Independent screening | 0 decisions recorded for 3,969 queued records. |
+| Independent screening | 0 decisions recorded for 3,969 queued records. Under a proposed AI first reading a person would read 1,199 records without seeing an AI answer and about 200 more after the audit, or 2,864 in all if the check on the AI exclusions fails. No AI answer counts as a decision. |
 | Full-text extraction | 107 of 107 population claims located. Independent checking pending. |
 | Study and release appraisal | Linkage, bias and permission assessments pending. Current metadata unconfirmed for FR-FCM-Z2NZ. |
 | AI use and accountability | ChatGPT/Codex and Claude assisted. Human roles and sign-off pending. |
 <!-- end review status -->
 
-[AI use and responsibilities](docs/ai-and-governance.md) · [Assessment of the work plan](docs/plan-review.md) · [Protocol v2 draft](docs/protocol-v2-draft.md)
+[AI use and responsibilities](docs/ai-and-governance.md) · [Assessment of the work plan](docs/plan-review.md) · [Protocol v2 draft](docs/protocol-v2-draft.md) · [Proposed AI first reading](docs/ai-screening.md)
 
 [Browse all POLIS IDs](catalog/README.md#study-index) · [See the collation plan](docs/open-data-plan.md) · [Check review progress](catalog/review-progress.md) · [Read the protocol](docs/protocol.md)
 
@@ -52,7 +52,7 @@ Each catalog record uses a single POLIS ID such as `P0001`. The [migration table
 
 **Managed** means the underlying files require controlled access. A public description can be visible before any authorization. Files, indexes and ancillary resources have separate roles. See [access definitions](data/README.md) and check permissions for analysis and redistribution.
 
-**Screening** begins with a brief review of every source record. Only advancing records need full assessment. Each record requires two independent readers at each stage it reaches. Use [batches](data/review/README.md) to divide records among several pairs. The [screening CSV](catalog/screening.csv) is generated from search results, supplementary routes and [reviewer votes](data/review/decisions.csv).
+**Screening** begins with a brief review of every source record. Only advancing records need full assessment. Each record requires two independent readers at each stage it reaches. Use [batches](data/review/README.md) to divide records among several pairs. A [proposed AI first reading](docs/ai-screening.md) would limit the first stage to the records two AI readers cannot settle, plus a blinded check of what they agreed on. It is not in effect. The [screening CSV](catalog/screening.csv) is generated from search results, supplementary routes and [reviewer votes](data/review/decisions.csv).
 
 **Open** includes current and previously reported public listings. Check the date and evidence level in the [access ledger](data/review/access.csv). Access conditions, permission to redistribute, participant linkage and eligibility are separate checks. The [public Woods pilot](data/review/pilot.csv) illustrates this distinction. The four influenza groups in [GSE73072](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE73072) agree in aggregate with the [HR-VILAGE study metadata](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/blob/c68349578b97af04d1102eac5ad9f30f85362c53/study_meta.csv). Other respiratory groups share that accession. Counts alone cannot establish individual identity.
 

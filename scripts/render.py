@@ -123,7 +123,8 @@ def review_steps(d):
         ),
         (
             'Independent screening',
-            f'{fmt(len(d["decisions"]))} decisions recorded for {fmt(flow["records"])} queued records.',
+            f'{fmt(len(d["decisions"]))} decisions recorded for {fmt(flow["records"])} queued records.'
+            + ai_status(d),
         ),
         (
             'Full-text extraction',
@@ -135,6 +136,174 @@ def review_steps(d):
             'ChatGPT/Codex and Claude assisted. Human roles and sign-off pending.',
         ),
     ]
+
+
+def ai_later(run):
+    """Readings that follow the audit whatever its result, to the nearest ten.
+
+    A person reads every record set aside that either reader called no_primary_evidence. The sample
+    already holds its share of them."""
+    results, plan = run['results'], run['audit_plan']
+    frame = results['by_route']['exclude']
+    if not frame:
+        return 0
+    return int(round(results['exclusion_no_primary_evidence'] * (frame - plan['exclusion_sample']) / frame, -1))
+
+
+def ai_status(d):
+    """One sentence for both entry points. An AI reading is preparation until it is audited."""
+    run = d.get('ai_reading')
+    if not run:
+        return ''
+    if run.get('audit'):
+        return ' The AI first reading has been audited. See the review progress.'
+    plan, routes = run['audit_plan'], run['results']['by_route']
+    sheet, readers = plan['worksheet_records'], len(plan['readers'])
+    who = 'a person' if readers == 1 else f'each of {readers} readers'
+    if run.get('sealed'):
+        return (
+            f' Under a proposed AI first reading {who} has read {fmt(sheet)} records without seeing an AI '
+            'answer. The decisions are sealed and not yet counted. No AI answer counts as a decision.'
+        )
+    reads = 'is reading' if plan['worksheets'] else 'would read'
+    later, whole = fmt(ai_later(run)), fmt(sheet + routes['exclude'] - plan['exclusion_sample'])
+    if readers == 1:
+        more = f'and about {later} more after the audit, or {whole} in all if the check on the AI exclusions fails.'
+    else:
+        # The readings after the audit are one person's. After a failed check every reader reads the rest.
+        more = (
+            f'and one of them about {later} more after the audit. Each reads {whole} in all if the check on the '
+            'AI exclusions fails.'
+        )
+    return (
+        f' Under a proposed AI first reading {who} {reads} {fmt(sheet)} records without seeing an AI answer '
+        f'{more} No AI answer counts as a decision.'
+    )
+
+
+def ai_reading(d):
+    """Report an AI first reading by outcome, with the human work that follows from it."""
+    run = d.get('ai_reading')
+    if not run:
+        return []
+    results, plan = run['results'], run['audit_plan']
+    routes = results['by_route']
+    sheet = plan['worksheet_records']
+    readers = len(plan['readers'])
+    folder = f'../data/review/history/{run["edition"]}/ai-screening/'
+    audit = run.get('audit')
+    # Kappa is published with the answer table. Before the audit it would bound a count the record holds back.
+    kappa = f' (κ {run["results_after_audit"]["kappa"]:.2f})' if audit else ''
+    rest = routes['exclude'] - plan['exclusion_sample']
+    leads = (
+        f'about {fmt(ai_later(run))} records set aside that either AI reader called a review, commentary or '
+        'methods paper, for citation leads and links.'
+    )
+    planned = 'one human reader' if readers == 1 else f'{readers} human readers'
+    # Before the audit the section says what will happen. After it, it says what happened.
+    if not audit:
+        standing = (
+            'Protocol 1.1 stays in effect. The proposal takes effect when the owner approves it and the audit is '
+            'complete, and the audit decides whether the AI exclusions stand.'
+        )
+        follows = [
+            f'Full-evidence review by two people. A person also gives a random {fmt(plan["advance_sample"])} a '
+            'first-stage reading as a check.',
+            f'A person reads a random {fmt(plan["exclusion_sample"])} without seeing the AI answer. '
+            'The rest are set aside only if that audit meets the recall criterion.',
+            'A person reads every record.',
+        ]
+        work = (
+            f'Each human reader therefore reads **{fmt(sheet)} records** without seeing an AI answer, in place of '
+            f'{fmt(results["records"])}. After the audit a person also reads {leads} If the criterion is missed, '
+            f'each reader reads {fmt(sheet + rest)} in all. The record plans {planned}.'
+        )
+    else:
+        met = audit['criterion_met']
+        standing = (
+            'The audit is complete and its result is given below. Protocol 1.1 stays in effect until the owner '
+            'adopts the proposal.'
+        )
+        follows = [
+            f'Full-evidence review by two people. A person gave a random {fmt(plan["advance_sample"])} a '
+            'first-stage reading as a check.',
+            f'A person read a random {fmt(plan["exclusion_sample"])} without seeing the AI answer. '
+            + (
+                'The audit met the recall criterion, so the rest can be set aside.'
+                if met
+                else 'The audit missed the recall criterion, so every planned reader reads the rest as well.'
+            ),
+            'A person read every record.',
+        ]
+        work = f'Each human reader read **{fmt(sheet)} records** without seeing an AI answer' + (
+            f', in place of {fmt(results["records"])}. A person also reads {leads}'
+            if met
+            else f'. Because the criterion was missed, each reader reads the other {fmt(rest)} records set aside '
+            f'as well, {fmt(sheet + rest)} of {fmt(results["records"])} in all.'
+        )
+        work += f' The record planned {planned}.'
+    outcomes = [
+        ('Both advance', routes['advance']),
+        ('Both exclude and no safeguard applies', routes['exclude']),
+        ('Disagreement, an unsure answer, no text, or two exclusions held back by a safeguard', routes['human']),
+    ]
+    lines = [
+        '## AI first reading',
+        f'Two AI readers read {fmt(results["read_by_both"])} of {fmt(results["records"])} records on '
+        f'{run["run_date_utc"]} UTC under the [proposed protocol 1.2](../docs/ai-screening.md). '
+        f'The other {fmt(results["not_sent"])} had no retrievable text and go straight to a person. '
+        f'{standing} No AI answer is a reviewer vote. '
+        f'[Instructions](../docs/ai-screening-instructions.md) · [Run record]({folder}run.json)',
+        table(
+            ['Outcome of the two readings', 'Records', 'What follows'],
+            [[name, fmt(count), text] for (name, count), text in zip(outcomes, follows)],
+        ),
+        'A safeguard holds back two exclusions when the record lacks a title or a summary, when its summary is '
+        'shorter than 200 characters, when the catalog already links it to a study, or when a reader excluded it '
+        'for its exposure and the text names vaccination or a controlled infection.',
+        f'{work} The two AI readers agreed on {results["agreement"]:.0%} of records{kappa}. '
+        'Agreement between two AI readers cannot show that either is right.',
+    ]
+    if audit:
+        check = audit['exclusion_audit']
+        links, plain = audit['without_catalog_links'], audit['without_protected_records']
+        # A limit is undefined only when no record could have been advanced at all.
+        share = lambda value: 'undefined' if value is None else f'{value:.1%}'
+        lines.append(
+            f'**Audit.** Every planned reader ({", ".join(audit["reviewers"])}) decided all {fmt(sheet)} selected '
+            f'records. The decisions were sealed on {run["sealed"]["sealed_on"]} and counted on {audit["run_on"]}. '
+            f'Among {fmt(check["read"])} of the {fmt(check["frame"])} records set aside they advanced '
+            f'{fmt(check["false_exclusions"])}. At most {fmt(check["upper_bound_in_frame"])} such records are '
+            f'plausible in the whole group. The lower bound for recall is {share(audit["recall_lower_bound"])} '
+            f'against a criterion of {audit["recall_target"]:.0%}. It is {share(links["recall_lower_bound"])} without '
+            f'the records the catalog already linked to a study, and {share(plain["recall_lower_bound"])} when records '
+            'with incomplete text or a short summary are left out as well. The criterion was '
+            + ('met. ' if audit['criterion_met'] else 'not met, so no AI exclusion stands without a human reading. ')
+            + f'[Answer table]({folder}ledger.csv) · [Human decisions]({folder}readings.csv)'
+        )
+    else:
+        marks, seal = plan['worksheets'], run.get('sealed')
+        if seal:
+            state = (
+                f'**Human reading.** The decisions of {", ".join(seal["reviewers"])} were sealed on '
+                f'{seal["sealed_on"]}. The record holds their digest and nothing has been counted. Publication '
+                'counts the sealed decisions and releases them with the answer table. '
+            )
+        elif marks:
+            written = ', '.join(f'{x["reviewer"]} on {x["written_on"]}' for x in marks)
+            state = (
+                f'**Human reading.** A worksheet was written for {written}. Since the first worksheet the samples, '
+                'the readers and the details held back are fixed. The audit is pending. '
+            )
+        else:
+            state = 'The human reading and the audit are pending. '
+        lines.append(
+            state + 'Until the audit is complete the public record holds no answer for any record, no table of '
+            'answers by reader, of causes or of sources, and nothing that gives the order of the samples. It does '
+            'give each reader\'s reasons for the records set aside. A human reader must not open the local run '
+            'folder.'
+        )
+    return lines
 
 
 def front_page(d, original):
@@ -855,6 +1024,7 @@ def review_progress(d, queue):
         ),
         'Two people independently assess each record at each applicable stage. Different pairs can cover different batches. '
         'These figures exclude future advancements, retrieval work, consensus on unclear evidence and extraction.',
+        *ai_reading(d),
         '## Independent review',
         '![Selection flow by record](selection-flow.svg)',
         f'{fmt(flow["stages"]["screening_resolved"])} records have a resolved initial review. '

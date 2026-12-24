@@ -10,6 +10,8 @@ The [live workload](../../catalog/review-progress.md#what-needs-a-human-reading)
 
 [POLIS protocol 1.1](../../docs/protocol.md#independent-screening) uses two independent people for both stages and a distinct third person to resolve disagreements. The [Cochrane Handbook, chapter 4, section 4.6](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-04) permits a single initial title and abstract screen and calls for independent assessment by two people at final eligibility. Using one initial reader would be a prospective change to POLIS. Define which source types it covers, how uncertain cases advance, how to check for missed studies and when to repeat screening before changing the software or the protocol.
 
+A [proposed amendment](../../docs/ai-screening.md) would change who does the first reading. Two AI readers have read the queue for this edition. Under the proposal each human reader would first read **1,199 records** without seeing an AI answer, in place of 3,969. The 1,199 are the 799 records that the AI readers could not settle or that a safeguard held back, and two random samples that check the answers they agreed on. About 200 further readings follow the audit. If the check on the AI exclusions fails, each reader reads 2,864 in all. The proposal is not in effect. No AI answer is a vote. Every record counts as unreviewed until the review owner adopts the change and the audit is complete.
+
 ### A practical way to share the work
 
 1. **Calibrate first.** Use the [practice instructions](../../CONTRIBUTING.md#prepare-local-review-material) for a separate round of 100 records. Resolve rule ambiguities before formal assessment. Practice decisions do not carry forward.

@@ -173,6 +173,28 @@ def indexed(records, key):
     return mapping
 
 
+def ai_record(folder, version):
+    """The public record of an AI first reading of this edition, or None when there is none.
+
+    The answer table and the decisions are published with the record and never stand without it."""
+    reading = folder / 'review/history' / str(version) / 'ai-screening'
+    path = reading / 'run.json'
+    if path.is_file():
+        try:
+            run = json.loads(path.read_text(encoding='utf-8'))
+        except ValueError:
+            run = None
+        # An emptied record is still a record. Taken for no reading, it would lose its marks without notice.
+        require(
+            isinstance(run, dict) and run,
+            'The public record of the AI reading is empty or malformed. Restore it from the history of the repository',
+        )
+        return run
+    left = sorted(p.name for p in reading.iterdir() if p.name != '.DS_Store') if reading.is_dir() else []
+    require(not left, f'Files of an AI reading stand without its record: {", ".join(left)}')
+    return None
+
+
 def load_data(folder=DATA):
     from screening import read_decisions
 
@@ -183,9 +205,12 @@ def load_data(folder=DATA):
     tables = {
         k: read_table(folder / path, columns=schema['columns'][path]) for k, path in paths.items()
     }
+    snapshot = json.loads((folder / 'review/snapshot.json').read_text(encoding='utf-8'))
     return {
         'decisions': read_decisions(folder / 'review/decisions.csv'),
-        'snapshot': json.loads((folder / 'review/snapshot.json').read_text(encoding='utf-8')),
+        'snapshot': snapshot,
+        # Counts and digests from an AI first reading. Never a source of reviewer votes.
+        'ai_reading': ai_record(folder, snapshot.get('version')),
         'search_run': json.loads((folder / 'review/run.json').read_text(encoding='utf-8')),
         'report_checks': json.loads((folder / 'review/report_checks.json').read_text(encoding='utf-8')),
         'metadata_audit': json.loads(
@@ -565,6 +590,11 @@ def validate(d, *, schema_path=DATA / 'schema.json'):
     from screening import reconcile
 
     _, d['review_status'] = reconcile(d)
+    # An empty record is still a record. It is checked like any other and fails.
+    if d.get('ai_reading') is not None:
+        from ai_screen import validate_run as validate_reading
+
+        validate_reading(d, d['ai_reading'])
 
 
 def validate_run(d, *, historical=False):

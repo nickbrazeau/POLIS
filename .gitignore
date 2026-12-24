@@ -7,6 +7,7 @@ scratch/
 .env.*
 .venv/
 *.log
+*.tmp
 __pycache__/
 *.py[cod]
 .pytest_cache/

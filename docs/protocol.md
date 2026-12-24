@@ -67,7 +67,7 @@ At each update trace references and citing reports for eligible studies and rele
 
 ## Independent screening
 
-[screening.csv](../catalog/screening.csv) shows the status of each source identifier. The [review folder guide](../data/review/README.md) explains the screening workload, batch assignments and decision ledger. The current procedure uses two independent humans at both stages. Any change to initial human screening must be dated and documented before use.
+[screening.csv](../catalog/screening.csv) shows the status of each source identifier. The [review folder guide](../data/review/README.md) explains the screening workload, batch assignments and decision ledger. The current procedure uses two independent humans at both stages. Any change to initial human screening must be dated and documented before use. A [proposed amendment](ai-screening.md) of 23 December 2026 would give the first reading to two AI readers and a blinded human check. It is not in effect.
 
 1. **Freeze a version.** Have a second information specialist or reviewer critique search syntax, filters, coverage gaps and missed known papers. Pilot the eligibility rules on a common, varied set of records. Discuss ambiguous definitions, document amendments and repeat affected decisions.
 2. **Screen independently.** Two distinct reviewers use separate worksheets without prefilled judgments. Assess titles, abstracts, registry summaries or repository descriptions. Use `advance` for any potentially relevant or uncertain record. Only clear exclusions receive `exclude`. Keep a public URL, precise locator, date and reviewer code.

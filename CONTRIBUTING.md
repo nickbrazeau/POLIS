@@ -76,6 +76,10 @@ python3 scripts/screening.py reopen .work/reopened PubMed 27094330 --stage full 
 
 A screen reopening retires dependent full decisions. A full reopening retains valid initial screening. Reconsider any decision that cited an affected duplicate target. Inspect the three files and any related reports. Preserve the approved, sanitized history with the prior edition and document the review in the change log before replacing the active ledger.
 
+### Proposed AI first reading
+
+The [proposal](docs/ai-screening.md#commands) lists the commands that prepare batches for two AI readers, freeze their answers, name the planned human readers, write one blinded worksheet for each, seal the returned decisions and publish the check. Protocol 1.1 stays in force until the owner adopts the proposal and the audit is complete. Commit and push every change before the first worksheet is written. The `worksheet`, `seal` and `publish` commands start only when every file in the repository is committed, apart from the paths `.gitignore` names. The first worksheet marks the run record, and the mark fixes the samples and the readers. Run the build, commit and push after each worksheet, after the seal and after publication. Treat the worksheet like any other first-stage worksheet and keep it under `.work/`. **A reader opens nothing in the run folder.** Its answer table, sample lists, batch keys and summary counts all reveal AI answers. The `worksheet` command writes the sheet without showing any of them, and the `progress` command tells a reader only how many rows are still undecided. Each planned reader decides every row. On this sheet use `duplicate` only for the same evidence item, as the protocol defines it, and only when the record to keep is also on the sheet. Otherwise decide the record on its own text and name the other one in the locator. `seal` then fixes the decisions in the run record and counts nothing. `publish` counts the sealed decisions once and releases them with the answer table. Do not merge such a worksheet into the ledger. The ledger still follows protocol 1.1, as the proposal explains.
+
 ## Check individual claims and release links
 
 ```sh

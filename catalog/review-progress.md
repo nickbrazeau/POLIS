@@ -71,6 +71,22 @@ The queue is a generated view. The [decision ledger](../data/review/decisions.cs
 
 Two people independently assess each record at each applicable stage. Different pairs can cover different batches. These figures exclude future advancements, retrieval work, consensus on unclear evidence and extraction.
 
+## AI first reading
+
+Two AI readers read 3,964 of 3,969 records on 2026-12-24 UTC under the [proposed protocol 1.2](../docs/ai-screening.md). The other 5 had no retrievable text and go straight to a person. Protocol 1.1 stays in effect. The proposal takes effect when the owner approves it and the audit is complete, and the audit decides whether the AI exclusions stand. No AI answer is a reviewer vote. [Instructions](../docs/ai-screening-instructions.md) · [Run record](../data/review/history/2026-12-23.1/ai-screening/run.json)
+
+| Outcome of the two readings | Records | What follows |
+| --- | --- | --- |
+| Both advance | 1,205 | Full-evidence review by two people. A person also gives a random 100 a first-stage reading as a check. |
+| Both exclude and no safeguard applies | 1,965 | A person reads a random 300 without seeing the AI answer. The rest are set aside only if that audit meets the recall criterion. |
+| Disagreement, an unsure answer, no text, or two exclusions held back by a safeguard | 799 | A person reads every record. |
+
+A safeguard holds back two exclusions when the record lacks a title or a summary, when its summary is shorter than 200 characters, when the catalog already links it to a study, or when a reader excluded it for its exposure and the text names vaccination or a controlled infection.
+
+Each human reader therefore reads **1,199 records** without seeing an AI answer, in place of 3,969. After the audit a person also reads about 200 records set aside that either AI reader called a review, commentary or methods paper, for citation leads and links. If the criterion is missed, each reader reads 2,864 in all. The record plans one human reader. The two AI readers agreed on 95% of records. Agreement between two AI readers cannot show that either is right.
+
+The human reading and the audit are pending. Until the audit is complete the public record holds no answer for any record, no table of answers by reader, of causes or of sources, and nothing that gives the order of the samples. It does give each reader's reasons for the records set aside. A human reader must not open the local run folder.
+
 ## Independent review
 
 ![Selection flow by record](selection-flow.svg)
