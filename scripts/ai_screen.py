@@ -1289,14 +1289,20 @@ def committed(root=ROOT):
     Every step a person's reading rests on starts from a committed state, so the history of the
     public record shows the order of events. The check covers the page, the instructions, every
     script and every table the catalog is built from. It compares what each file holds with the last
-    commit and does not rely on the file times git remembers. It reads the local repository only. It
-    sees no path that .gitignore names, compiled Python among them, and cannot see whether a commit
-    was pushed."""
+    commit and does not rely on the file times git remembers. Line endings that .gitattributes tells
+    git to normalise are the exception: a file that differs from the commit only in those counts as
+    committed. The check reads the commit itself and no object put in its place, and a warning from
+    git about the working tree counts as no answer. It reads the local repository only. It sees no
+    path that .gitignore names, compiled Python among them, and cannot see whether a commit was
+    pushed."""
     settings = {k: v for k, v in os.environ.items() if not k.startswith('GIT_')}
 
     def git(*args, index=None):
         names = settings if index is None else dict(settings, GIT_INDEX_FILE=str(index))
-        return subprocess.run(['git', *args], cwd=root, capture_output=True, text=True, env=names)
+        # A replacement ref can put another tree in the place of the one a commit names. None is followed.
+        return subprocess.run(
+            ['git', '--no-replace-objects', *args], cwd=root, capture_output=True, text=True, env=names
+        )
 
     try:
         top = git('rev-parse', '--show-toplevel')
@@ -1319,6 +1325,9 @@ def committed(root=ROOT):
     except OSError:
         return None
     if files.returncode or read.returncode or changed.returncode or staged.returncode not in (0, 1):
+        return None
+    # git warns and goes on when it cannot list a folder, and then reports nothing for the files in it.
+    if changed.stderr.strip():
         return None
     # git does not look at a file it is told to assume unchanged or to skip. Left in place, such a
     # flag would hide the next change from the person who commits it, so the file counts as changed.
@@ -1605,7 +1614,7 @@ def main():
             require(
                 held is not None,
                 'Git could not confirm that the repository is committed. Run this step in a git checkout of '
-                'the repository',
+                'the repository, and clear any warning that git status prints there',
             )
             require(
                 held,

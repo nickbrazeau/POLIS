@@ -177,7 +177,7 @@
    },
    {
     "when_utc": "2026-12-24T19:37:39Z",
-    "change": "The commit check compares what each tracked file holds with the last commit and no longer relies on the file times git remembers. It takes the same folder named in another letter case for the same repository. It does not cover paths that git ignores.",
+    "change": "The commit check compares what each tracked file holds with the last commit, apart from line endings that the repository tells git to normalise, and no longer relies on the file times git remembers. It takes the same folder named in another letter case for the same repository. It does not cover paths that git ignores.",
     "reason": "A file edited to the same length while git was told not to look at it could pass as committed, and the test of that case failed now and then.",
     "timing": "Made after AI agents checked the changes that followed the fourth review. The rule, the answer table and the samples stayed as they were. No worksheet existed."
    },
@@ -195,9 +195,27 @@
    },
    {
     "when_utc": "2026-12-24T19:37:39Z",
-    "change": "The checks on this record were tightened once more. A queue identifier made of letters and digits is refused when its parts stand together or up to three characters apart, whatever stands between them, and reader codes are read like any other text. The reading cannot be dated before its edition. An unreadable record, and unreadable details held back, get the same message as missing ones.",
+    "change": "The checks on this record were tightened once more. A queue identifier made of letters and digits is refused when its parts stand in one line of one text, together or up to three characters apart, and reader codes are read like any other text. The reading cannot be dated before its edition. An unreadable record gets the same message as an emptied one, and unreadable details held back the same message as missing ones.",
     "reason": "An accession written with a space, with other punctuation or as a reader code named its record unnoticed. The day of the reading bounds the worksheet marks and had no bound itself.",
     "timing": "Made after AI agents checked the changes that followed the fourth review. The rule, the answer table and the samples stayed as they were. No worksheet existed."
+   },
+   {
+    "when_utc": "2026-12-24T20:25:45Z",
+    "change": "The commit check reads the commit itself and no object put in its place. It takes a warning from git about a folder it could not list for no answer.",
+    "reason": "A replacement ref could put a staged tree in the place of the tree the commit names, and git reports no file in a folder it cannot list. In both states an uncommitted file passed as committed. Each takes a deliberate act.",
+    "timing": "Made after AI agents checked the corrections once more and after the first commit of this record, acaa5f9, which was pushed at 20:15 UTC on 24 December 2026. The rule, the answer table and the samples stayed as they were. No worksheet existed."
+   },
+   {
+    "when_utc": "2026-12-24T20:25:45Z",
+    "change": "Three sentences in the entries of 19:37:39 were corrected in place. The commit check compares what each tracked file holds apart from line endings that git normalises. An identifier is found when its parts stand in one line of one text, and not whatever stands between them. An unreadable record gets the message of an emptied one, and not that of a missing one. The first commit holds the earlier wording.",
+    "reason": "Each sentence said more than the software does.",
+    "timing": "Made after AI agents checked the corrections once more and after the first commit of this record, acaa5f9, which was pushed at 20:15 UTC on 24 December 2026. The rule, the answer table and the samples stayed as they were. No worksheet existed."
+   },
+   {
+    "when_utc": "2026-12-24T20:25:45Z",
+    "change": "The page states the one case in which a row of the blinded sheet can differ from protocol 1.1. A true duplicate whose kept record is off the sheet carries the decision its own text gives. The reader who makes the readings after the audit is the first code in audit_plan.readers, the order given to the record command, and with two readers that order and the codes are fixed before the calibration round. The page lists the dates the software checks and says that the times in these details are not checked.",
+    "reason": "The page called every row a valid decision under protocol 1.1 and said the dates were checked without naming them. This record holds four lists of readers, and the page did not say which one gives the order.",
+    "timing": "Made after AI agents checked the corrections once more and after the first commit of this record, acaa5f9, which was pushed at 20:15 UTC on 24 December 2026. The rule, the answer table and the samples stayed as they were. No worksheet existed."
    }
   ]
  },

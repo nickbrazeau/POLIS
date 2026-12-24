@@ -1202,6 +1202,10 @@ class PublicRecord(Run):
         prefix, rest = zeros.fullmatch(padded).groups()
         with self.assertRaisesRegex(ValueError, f'names a queue record.*: {padded}$'):
             ai.validate_run(D, dict(self.run, development=dict(note=f'{prefix} {rest}')))
+        # An identifier with punctuation and a number that begins with a zero is found as the queue writes it.
+        mixed = next(k[1] for k in KEYS if re.search('[^A-Za-z0-9]0[0-9]', k[1]) and re.search('[A-Za-z]', k[1]))
+        with self.assertRaisesRegex(ValueError, f'names a queue record.*: {re.escape(mixed)}$'):
+            ai.validate_run(D, dict(self.run, development=dict(note=f'See {mixed}.')))
         # What the check does not see: letters and digits further apart or in separate fields, a number of
         # fewer than six digits without its letters, and a number without both its letters and its zeros.
         for value in (f'{head} and {tail}', f'{head}    {tail}', [head, tail], {head: int(tail)}, tail, int(tail), int(rest)):
@@ -2540,6 +2544,80 @@ class Guard(unittest.TestCase):
             helper.write_text('RULE = 1')
             self.assertIs(held(), True)
         self.assertEqual(found(), before)
+
+    @unittest.skipIf(os.name == 'nt' or not hasattr(os, 'geteuid') or os.geteuid() == 0, 'Needs a folder its owner cannot list')
+    def test_a_folder_git_cannot_list_is_no_answer(self):
+        (self.root / 'page.md').write_text('The rule')
+        self.git('init', '-q')
+        self.git('add', '.')
+        self.git('commit', '-q', '-m', 'First')
+        held = lambda: ai.committed(self.root)
+        self.assertIs(held(), True)
+        closed = self.root / 'scripts'
+        closed.mkdir()
+        (closed / 'helper.py').write_text('RULE = 2')
+        self.assertIs(held(), False)
+        # git warns about a folder it cannot list, reports no file in it and still ends without an error.
+        closed.chmod(0o300)
+        self.addCleanup(closed.chmod, 0o700)
+        quiet = subprocess.run(
+            ['git', 'status', '--porcelain', '--untracked-files=all'], cwd=self.root, capture_output=True, text=True
+        )
+        self.assertEqual((quiet.returncode, quiet.stdout), (0, ''))
+        self.assertIn('scripts', quiet.stderr)
+        # The guard takes the warning for no answer. The file is still there and Python can still load it.
+        self.assertIsNone(held())
+        closed.chmod(0o700)
+        self.assertIs(held(), False)
+
+    def test_the_guard_reads_the_commit_and_no_object_put_in_its_place(self):
+        helper = self.root / 'helper.py'
+        helper.write_text('RULE = 1')
+        self.git('init', '-q')
+        self.git('add', '.')
+        self.git('commit', '-q', '-m', 'First')
+        held = lambda: ai.committed(self.root)
+
+        def ask(*args):
+            return subprocess.run(['git', *args], cwd=self.root, check=True, capture_output=True, text=True).stdout.strip()
+
+        tree = ask('rev-parse', 'HEAD^{tree}')
+        helper.write_text('RULE = 2')
+        self.git('add', '.')
+        self.assertIs(held(), False)
+        # A replacement ref makes git read the staged tree wherever the commit names its own. git status
+        # then reports nothing, while the commit still holds the first rule.
+        self.git('replace', tree, ask('write-tree'))
+        self.assertEqual(ask('status', '--porcelain'), '')
+        self.assertEqual(ask('--no-replace-objects', 'show', 'HEAD:helper.py'), 'RULE = 1')
+        self.assertIs(held(), False)
+        self.git('replace', '-d', tree)
+        self.assertIs(held(), False)
+        self.git('reset', '-q', '--hard')
+        self.assertIs(held(), True)
+
+    def test_line_endings_that_git_normalises_are_the_one_difference_the_guard_passes(self):
+        table, rules = self.root / 'table.csv', self.root / '.gitattributes'
+        table.write_bytes(b'a,b\n1,2\n')
+        rules.write_text('* text=auto eol=lf\n')
+        self.git('init', '-q')
+        self.git('add', '.')
+        self.git('commit', '-q', '-m', 'First')
+        held = lambda: ai.committed(self.root)
+        self.assertIs(held(), True)
+        # The repository tells git to normalise line endings, so git would commit no change for this file.
+        table.write_bytes(b'a,b\r\n1,2\r\n')
+        self.assertIs(held(), True)
+        # Any other difference counts.
+        table.write_bytes(b'a,b\r\n1,3\r\n')
+        self.assertIs(held(), False)
+        # So do line endings once the repository no longer tells git to normalise them.
+        table.write_bytes(b'a,b\n1,2\n')
+        rules.write_text('* -text\n')
+        self.git('commit', '-q', '-am', 'Keep line endings as they are')
+        self.assertIs(held(), True)
+        table.write_bytes(b'a,b\r\n1,2\r\n')
+        self.assertIs(held(), False)
 
     def test_a_repository_with_no_commit_holds_nothing(self):
         self.git('init', '-q')
