@@ -147,6 +147,8 @@ def main():
         parser.error('Use a new output file')
     d = catalog()
     previous = args.compare or DATA / 'review/history' / d['snapshot']['version'] / 'updates.json'
+    if not args.compare and not previous.is_file():
+        previous = DATA / 'review/history' / d['snapshot']['search_version'] / 'updates.json'
     try:
         report = capture(d)
         args.output.parent.mkdir(parents=True, exist_ok=True)

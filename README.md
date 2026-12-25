@@ -6,6 +6,10 @@ POLIS maps public evidence on longitudinal human responses to controlled influen
 
 **Public evidence map** · POLIS is preparing a living systematic review. This repository contains aggregate metadata and review tools. There is no pooled participant dataset.
 
+**[Start with the challenge studies](catalog/shortlist.md)** · [Download the reading list](catalog/shortlist.csv) · [Open the offline catalog](catalog/index.html)
+
+The list holds 13 reports. Nine concern controlled infection, and four concern vaccination that a trial assigned. Start with the Duke, ITS and Oxford reports. Eleven of the 13 have a public sample sheet that shows repeated visits by the same people. The other two still need a confirmed key to people and visits. Check the source and limitations beside each report before drawing conclusions.
+
 <!-- review status -->
 **Last search 2026-12-23 UTC · 99 preliminary catalog records · 0 formal record inclusions · 3,969 pending**
 
@@ -13,19 +17,19 @@ POLIS maps public evidence on longitudinal human responses to controlled influen
 | --- | --- |
 | Protocol registration | Prospective registration pending. Initial curation preceded the protocol. |
 | Search validation | Known items checked. Independent validation and specialist review pending. |
-| Independent screening | 0 decisions recorded for 3,969 queued records. Under a proposed AI first reading a person would read 1,199 records without seeing an AI answer and about 200 more after the audit, or 2,864 in all if the check on the AI exclusions fails. No AI answer counts as a decision. |
+| Independent screening | 0 decisions recorded for 3,969 queued records. 9 controlled infection reports come first, then 4 assigned vaccine reports. AI helped set priorities. Sensitivity is unknown. |
 | Full-text extraction | 107 of 107 population claims located. Independent checking pending. |
 | Study and release appraisal | Linkage, bias and permission assessments pending. Current metadata unconfirmed for FR-FCM-Z2NZ. |
 | AI use and accountability | ChatGPT/Codex and Claude assisted. Human roles and sign-off pending. |
 <!-- end review status -->
 
-[AI use and responsibilities](docs/ai-and-governance.md) · [Assessment of the work plan](docs/plan-review.md) · [Protocol v2 draft](docs/protocol-v2-draft.md) · [Proposed AI first reading](docs/ai-screening.md)
+[AI use and responsibilities](docs/ai-and-governance.md) · [Assessment of the work plan](docs/plan-review.md) · [Protocol v2 draft](docs/protocol-v2-draft.md) · [AI screening and priorities](docs/ai-screening.md)
 
 [Browse all POLIS IDs](catalog/README.md#study-index) · [See the collation plan](docs/open-data-plan.md) · [Check review progress](catalog/review-progress.md) · [Read the protocol](docs/protocol.md)
 
 ## Which studies qualify?
 
-[Protocol 1.1](docs/protocol.md) covers controlled seasonal influenza A infection and trials where the study assigns influenza vaccination. Vaccination can be the only challenge. The same participants must have repeated host measurements. Check that the vaccine group has at least one post-vaccination observation. Separate later controlled infection from vaccination. Exclude observational vaccination, natural experiments and studies relying only on natural exposure. [Examples, searches and limitations](docs/vaccination.md) explain the amendment.
+[Protocol 1.2](docs/protocol.md) covers controlled seasonal influenza A infection and trials where the study assigns influenza vaccination. Vaccination can be the only challenge. The same participants must have repeated host measurements. Check that the vaccine group has at least one post-vaccination observation. Separate later controlled infection from vaccination. Exclude observational vaccination, natural experiments and studies relying only on natural exposure. [Examples, searches and limitations](docs/vaccination.md) explain the amendment.
 
 ## Start here
 
@@ -35,7 +39,7 @@ POLIS maps public evidence on longitudinal human responses to controlled influen
 | See what is available and what still needs checking | [Release ledger](data/releases.csv), [priority worklist](catalog/collation.csv) and [coverage figure](catalog/figure-1.svg) |
 | Understand which participants were counted | [Population definitions and examples](catalog/populations.md), [claims](data/counts.csv) and [machine-readable glossary](data/populations.csv) |
 | Learn what the review folder contains | [Data guide](data/README.md) and [review audit trail](data/review/README.md) |
-| Divide the screening work | [Queue columns and reviewer batches](data/review/README.md) and [current workload](catalog/review-progress.md#what-needs-a-human-reading) |
+| Prepare independent reviews | [Private worksheets and offline forms](CONTRIBUTING.md#screen-a-frozen-edition) and [how votes are counted](data/review/README.md) |
 | Understand the public Woods pilot | [Collation plan](docs/open-data-plan.md), [published protocols](data/review/dee_protocols.csv) and [aggregate checks](data/review/pilot.csv) |
 | Trace links and unresolved eligibility questions | [Relationships](catalog/relationships.csv), [scope worklist](catalog/scope-triage.csv) and [record flow](catalog/selection-flow.svg) |
 | Examine coverage and gaps | [Search validation](docs/search-validation.md), [reporting checklist](docs/search-reporting.md) and [supplementary probes](data/review/history/2026-12-22.2/supplement/run.json) |
@@ -52,7 +56,7 @@ Each catalog record uses a single POLIS ID such as `P0001`. The [migration table
 
 **Managed** means the underlying files require controlled access. A public description can be visible before any authorization. Files, indexes and ancillary resources have separate roles. See [access definitions](data/README.md) and check permissions for analysis and redistribution.
 
-**Screening** begins with a brief review of every source record. Only advancing records need full assessment. Each record requires two independent readers at each stage it reaches. Use [batches](data/review/README.md) to divide records among several pairs. A [proposed AI first reading](docs/ai-screening.md) would limit the first stage to the records two AI readers cannot settle, plus a blinded check of what they agreed on. It is not in effect. The [screening CSV](catalog/screening.csv) is generated from search results, supplementary routes and [reviewer votes](data/review/decisions.csv).
+**Screening** uses [AI readings](docs/ai-screening.md) to prioritize a small number of reports. Two people read the full evidence for each listed report independently. A third person settles any disagreement. The 13 reports need 26 readings and at most 39, within a team limit of 50. The [full queue](catalog/screening.csv) preserves all other leads. Only [reviewer votes](data/review/decisions.csv) change formal status. This targeted approach can miss eligible studies.
 
 **Open** includes current and previously reported public listings. Check the date and evidence level in the [access ledger](data/review/access.csv). Access conditions, permission to redistribute, participant linkage and eligibility are separate checks. The [public Woods pilot](data/review/pilot.csv) illustrates this distinction. The four influenza groups in [GSE73072](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE73072) agree in aggregate with the [HR-VILAGE study metadata](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/blob/c68349578b97af04d1102eac5ad9f30f85362c53/study_meta.csv). Other respiratory groups share that accession. Counts alone cannot establish individual identity.
 

@@ -183,9 +183,9 @@ class Review(unittest.TestCase):
         expected = set(refresh.flatten(BASELINE['hits']))
         self.assertEqual(flow['supplemental'], sum(screening.record_key(r) not in expected for r in rows))
         self.assertEqual(flow['pending'], sum(r['status'] not in ('include', 'exclude') for r in rows))
-        votes = {screening.record_key(r) for r in BASELINE['decisions']}
+        started = {screening.record_key(r) for r in BASELINE['decisions']} | screening.listed_reports(BASELINE)
         self.assertEqual(sum(r['stage'] == 'screen' and r['status'] == 'unreviewed' for r in rows),
-                         len(rows) - len(votes))
+                         len(rows) - len(started))
         self.assertEqual(flow, BASELINE['review_status'])
 
     def test_unchanged_batches_and_outstanding_work_by_stage(self):

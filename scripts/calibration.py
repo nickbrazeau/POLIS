@@ -194,6 +194,8 @@ def main():
             'Use two sheets only for comparison',
         )
         d = catalog()
+        require(not d.get('focus_reading') or args.action != 'prepare',
+                'The historical practice set exceeds this round’s budget. Use screening.py export.')
         cache = read_cache(args.cache, d)
         if args.action == 'prepare':
             result = as_csv(COLUMNS, prepare(d, cache, args.seed))

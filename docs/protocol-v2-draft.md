@@ -2,7 +2,7 @@
 
 **Draft · revised 23 December 2026**
 
-The owner amended the exposure criterion on 23 December. [Protocol 1.1](protocol.md) is in effect. The proposed review procedures below await review, approval and registration of prospective work. The [public review log](../catalog/review-progress.md) starts with a retrospectively assembled evidence map. No person is named by inference. The owner will provide consenting names and roles.
+The owner amended the exposure criterion on 23 December. The [current protocol](protocol.md) retains that exposure rule and adopts a focused reading list. The proposed review procedures below await review, approval and registration of prospective work. The [public review log](../catalog/review-progress.md) starts with a retrospectively assembled evidence map. No person is named by inference. The owner will provide consenting names and roles.
 
 ## Decision record
 
@@ -15,7 +15,7 @@ The question remains which human controlled infection and assigned influenza vac
 | Controlled infection | Apply the existing requirement for documented wild-type seasonal influenza A, initially H1N1 or H3N2, to the observed infection arm. A subtype label alone is insufficient. |
 | Assigned influenza vaccination | Include trial-assigned vaccination with repeated host measures in the same participants and at least one observation after vaccination. This includes eligible live attenuated vaccines. No subsequent controlled infection is required. Evaluate any infection phase separately. Exclude natural experiments, observational vaccination, usual-care vaccination and natural-exposure comparisons. See [the dated amendment](vaccination.md). |
 | Measurement and access | Retain repeated host outcomes allowed by the current protocol. Record molecular availability, source listing, permitted analysis and redistribution independently. No molecular file, fee, source language, calendar cutoff or approval is an eligibility requirement. |
-| People and authority | Two independent people at each required stage, plus a distinct adjudicator for conflicts. AI can prepare metadata and flag inconsistencies. It cannot supply votes, sign a protocol, adjudicate or grant rights. A separate [proposal](ai-screening.md) would let two agreeing AI readings route a record at the first reading, subject to a human check. It awaits a decision. The owner will provide consenting names. Tasks and sign-off remain [open](ai-and-governance.md). |
+| People and authority | Two independent people at each required stage, plus a distinct adjudicator for conflicts. AI can prepare metadata and flag inconsistencies. It cannot supply votes, sign a protocol, adjudicate or grant rights. The owner adopted [AI-assisted prioritization](ai-screening.md) on 24 December. Two agreeing AI readings can send a report to full evidence. People still make every decision about it. The owner will provide consenting names. Tasks and sign-off remain [open](ai-and-governance.md). |
 
 ## Apply the rules to an arm
 

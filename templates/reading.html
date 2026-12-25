@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<title>POLIS · Private review</title>
+<style>
+:root {color-scheme:light; --ink:#18373a; --teal:#07594f; --dim:#486263; --line:#c8d8d3; --wash:#e7f3ee}
+* {box-sizing:border-box}
+[hidden] {display:none!important}
+body {margin:0; background:#f5f7f5; color:var(--ink); font:16px/1.55 system-ui,sans-serif; overflow-wrap:anywhere}
+main {max-width:860px; margin:auto; padding:24px 24px 55px}
+header,nav,footer,.row {display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap}
+header {padding-bottom:18px; border-bottom:1px solid var(--line)}
+header b {font-weight:750; letter-spacing:.14em}
+small,.meta,#storage {font-size:14px; color:var(--dim)}
+h1,h2,p {margin:0 0 14px}
+h1 {font:normal clamp(26px,4vw,37px)/1.2 Georgia,serif; margin-top:22px}
+h2 {font-size:21px; line-height:1.35; margin-top:16px}
+h3 {font-size:16px; margin:18px 0 6px}
+ol {margin:0; padding-left:22px}
+li {margin:5px 0}
+#linkedRecords a {display:inline-block; margin-right:12px}
+a,summary {color:var(--teal); font-weight:620}
+summary,button,select {cursor:pointer}
+details p {font-size:15px; margin:10px 0}
+nav {margin:20px 0 14px; justify-content:start; gap:7px}
+nav button {width:39px; height:39px; padding:0; border-radius:50%; font-variant-numeric:tabular-nums}
+nav .done {background:var(--wash); border-color:var(--teal)}
+nav [aria-current] {box-shadow:0 0 0 2px #163f3d; font-weight:bold}
+button,input,select {font:inherit; color:inherit; background:white; border:1px solid #8ea9a4; padding:9px 13px; border-radius:6px}
+button:hover:not(:disabled) {border-color:var(--teal); background:var(--wash)}
+button:disabled {opacity:.52; cursor:default}
+:focus-visible {outline:3px solid #086eb0; outline-offset:3px}
+article {background:white; padding:25px; border:1px solid var(--line); border-radius:12px}
+#abstract {white-space:pre-line}
+fieldset {margin:20px 0 15px; padding:0; border:0; min-width:0}
+legend,label {display:block; padding:0; margin:12px 0 6px; font-weight:620}
+fieldset .row {justify-content:start; gap:8px}
+fieldset label {border:1px solid var(--line); border-radius:6px; font-weight:500; padding:8px 12px; margin:0; cursor:pointer}
+fieldset label:has(:checked) {background:var(--wash); border-color:var(--teal)}
+input[type=radio] {margin:0 6px 0 0; accent-color:var(--teal)}
+input:not([type=radio]),select {width:100%; min-width:0}
+#why {margin:6px 0; font-size:15px}
+#hint {color:#754305; font-size:14px; min-height:22px; margin:8px 0 16px}
+#download {background:var(--teal); color:white; border-color:var(--teal)}
+#download:hover:not(:disabled) {background:#0b453e}
+footer {margin:19px 0 10px}
+#storage {margin:0}
+@media(max-width:600px) {
+  main {padding:15px 12px 38px}
+  article {padding:15px}
+  footer,#download {width:100%}
+  h2 {font-size:19px}
+}
+</style>
+</head>
+<body>
+<main>
+<header><b>POLIS</b><span class="meta" id="context"></span></header>
+<h1 id="heading">Independent review</h1>
+<p id="guidance"></p>
+<details><summary>Eligibility and evidence</summary>
+<p>Look for repeated host measurements at two or more distinct visits in at least some of the same people. A baseline can count. Repeated assays of one specimen do not establish a second visit.</p>
+<p>Assess controlled seasonal influenza A infection and trial-assigned influenza vaccination separately. Vaccination can qualify on its own with at least one post-vaccine measurement. Exclude routine or self-selected vaccination and natural exposure alone. Do not exclude a record for mixed groups until the full evidence has been checked. Access restrictions alone do not rule out eligibility.</p>
+<p>Use only public evidence locations and brief reasons. Leave out personal information. A related report on the same people is only a duplicate if it represents the same evidence item.</p>
+</details>
+<nav id="records" aria-label="Go to a record"></nav>
+<article>
+<div class="row meta"><span id="index"></span><a target="_blank" rel="noopener noreferrer" id="source">Open record ↗</a></div>
+<h2 id="title" tabindex="-1"></h2>
+<p id="abstract"></p>
+<p class="meta" id="retrieved"></p>
+<p id="linked" hidden>Public records linked to this report <span id="linkedRecords"></span></p>
+<div id="questions" hidden>
+<h3>Settle these four points</h3>
+<ol>
+<li><b>Exposure.</b> People were deliberately given a wild-type seasonal influenza A virus, or the trial assigned an influenza vaccine.</li>
+<li><b>Repeated measurements.</b> A host response was measured in the same people at two or more visits. A vaccine arm needs at least one visit after the vaccine.</li>
+<li><b>Group.</b> The eligible group can be told apart from the others.</li>
+<li><b>Evidence.</b> The report gives original observations, or a link that the study needs.</li>
+</ol>
+</div>
+<fieldset><legend>Decision</legend><div class="row" id="decisions"></div></fieldset>
+<div id="exclusion" hidden>
+<label for="reason">Primary exclusion reason</label>
+<select id="reason"><option value="">Choose one reason</option></select>
+<p id="why"></p>
+<div id="duplicate" hidden>
+<label for="duplicate_database">Retained database</label><input id="duplicate_database" placeholder="PubMed" autocomplete="off">
+<label for="duplicate_identifier">Retained identifier</label><input id="duplicate_identifier" autocomplete="off">
+</div>
+</div>
+<label for="locator">Evidence location and brief rationale</label>
+<input id="locator" autocomplete="off" placeholder="Section and reason">
+<label for="source_url">Public evidence URL</label>
+<input type="url" id="source_url" autocomplete="off">
+<p id="hint" role="status"></p>
+<div class="row"><button id="prev">Previous</button><button id="next">Next</button></div>
+</article>
+<footer><strong id="count" aria-live="polite"></strong><button id="download">Download decisions</button></footer>
+<p id="storage" role="status"></p>
+<small>Private worksheet. Only complete decisions enter the CSV. Check the file after downloading. Nothing is submitted automatically.</small>
+</main>
+<script type="application/json" id="sheet">@@SHEET@@</script>
+<script>
+'use strict';
+const el = id => document.getElementById(id);
+const sheet = JSON.parse(el('sheet').textContent);
+const rows = sheet.rows, first = rows[0];
+const prefix = 'polis-review-' + sheet.digest + '-';
+const initial = first.stage === 'screen';
+const label = code => code.charAt(0).toUpperCase()+code.slice(1).replaceAll('_',' ');
+const fields = ['reason','duplicate_database','duplicate_identifier','source_url','locator'];
+const guidance = initial ?
+  'Read the title and summary. Advance plausible or uncertain records. Exclude only when the evidence clearly rules out eligibility.' :
+  'Read the full report and its supporting records. Choose Unavailable if you could not get the evidence. Choose Unclear if eligibility is still uncertain.';
+el('context').textContent = [first.edition, first.reviewer, label(first.role)].join(' · ');
+el('heading').textContent = (initial?'Initial screening':'Full evidence')+(first.role==='adjudicator'?' · Adjudication':'');
+el('guidance').textContent = guidance;
+el('questions').hidden = initial;
+for (const code of sheet.options) {
+  const box = document.createElement('input'), text = document.createElement('label');
+  box.type='radio'; box.name='decision'; box.value=code;
+  text.append(box,label(code)); el('decisions').append(text);
+}
+for (const code of Object.keys(sheet.reasons)) el('reason').add(new Option(label(code),code));
+let pos=0, stored=true;
+const answers=rows.map((row,i)=>{
+  const blank={source_url:row.source_url,decision:'',reason:'',locator:'',duplicate_database:'',duplicate_identifier:'',decided_on:''};
+  try {
+    const draft=JSON.parse(localStorage.getItem(prefix+i));
+    if (draft && Object.keys(blank).every(k=>typeof draft[k]==='string')) return draft;
+  } catch {stored=false;}
+  return blank;
+});
+const plain = text => Boolean(text) && !/^[=+@-]|[\r\n\0]/.test(text);
+function validLink(value) {
+  try {const u=new URL(value); return u.protocol==='https:' && u.hostname && !u.username && !u.password && !/\s/.test(value);}
+  catch {return false;}
+}
+function problem(a,i) {
+  if (!sheet.options.includes(a.decision)) return 'Choose a decision.';
+  if (a.decision==='exclude' && !Object.hasOwn(sheet.reasons,a.reason)) return 'Select one exclusion reason.';
+  if (a.reason==='duplicate' && (!plain(a.duplicate_database) || !plain(a.duplicate_identifier) ||
+    (a.duplicate_database===rows[i].database && a.duplicate_identifier===rows[i].identifier))) return 'Identify a different retained record.';
+  if (!plain(a.locator)) return 'Give the source location and a brief reason.';
+  if (!validLink(a.source_url)) return 'Use a public HTTPS link without credentials.';
+  if (!/^\d{4}-\d\d-\d\d$/.test(a.decided_on)) return 'Confirm the decision date by editing the entry.';
+  return '';
+}
+const today=()=>{const d=new Date(); return [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-');};
+const buttons=rows.map((r,i)=>{
+  const b=document.createElement('button');
+  b.textContent=i+1;
+  b.addEventListener('click',()=>show(i));
+  el('records').append(b);
+  return b;
+});
+function refresh() {
+  const a=answers[pos];
+  el('exclusion').hidden=a.decision!=='exclude';
+  el('duplicate').hidden=a.reason!=='duplicate';
+  el('why').textContent=sheet.reasons[a.reason] || '';
+  el('hint').textContent=problem(a,pos) || 'Decision ready for download · '+a.decided_on;
+  let total=0;
+  answers.forEach((v,i)=>{
+    const done=!problem(v,i);
+    total+=Number(done);
+    buttons[i].classList.toggle('done',done);
+    buttons[i].setAttribute('aria-label','Record '+(i+1)+(done?', complete':', pending'));
+    if (i===pos) buttons[i].setAttribute('aria-current','step'); else buttons[i].removeAttribute('aria-current');
+  });
+  el('count').textContent=total+' of '+rows.length+' complete';
+  el('download').disabled=!total;
+  el('download').textContent=total===rows.length?'Download decisions':'Download completed decisions';
+  el('storage').textContent=stored?'Drafts stay in this browser when local storage is available. Return only the latest CSV.':
+    'Draft storage is unavailable. Download completed decisions before leaving this page.';
+}
+function show(i,focus=true) {
+  pos=i;
+  const row=rows[i], a=answers[i];
+  el('index').textContent='Record '+(i+1)+' of '+rows.length+' · '+row.database+' '+row.identifier;
+  el('source').href=row.source_url;
+  el('title').textContent=row.title || 'Open the original record';
+  el('abstract').textContent=row.summary || row.text_status;
+  el('retrieved').textContent='Source retrieved '+row.retrieved_utc.slice(0,10)+' UTC';
+  el('linkedRecords').replaceChildren(...sheet.linked[i].map(([name,url])=>{
+    const a=document.createElement('a');
+    a.href=url; a.target='_blank'; a.rel='noopener noreferrer'; a.textContent=name+' ↗';
+    return a;
+  }));
+  el('linked').hidden=!sheet.linked[i].length;
+  for (const button of document.querySelectorAll('input[type=radio]')) button.checked=button.value===a.decision;
+  for (const k of fields) el(k).value=a[k];
+  el('prev').disabled=i===0;
+  el('next').disabled=i===rows.length-1;
+  refresh();
+  if (focus) {el('title').focus({preventScroll:true}); el('records').scrollIntoView({block:'start'});}
+}
+document.querySelector('article').addEventListener('input', event=>{
+  const box=event.target, a=answers[pos];
+  if (box.name==='decision') a.decision=box.value;
+  else if (fields.includes(box.id)) a[box.id]=box.value.trim();
+  else return;
+  if (a.decision!=='exclude') a.reason=el('reason').value='';
+  if (a.reason!=='duplicate') a.duplicate_database=a.duplicate_identifier=el('duplicate_database').value=el('duplicate_identifier').value='';
+  a.decided_on=today();
+  try {localStorage.setItem(prefix+pos,JSON.stringify(a));} catch {stored=false;}
+  refresh();
+});
+el('prev').onclick=()=>show(pos-1);
+el('next').onclick=()=>show(pos+1);
+el('download').onclick=()=>{
+  const cell=value=>'"'+value.replaceAll('"','""')+'"';
+  const lines=[sheet.fields.join(',')];
+  answers.forEach((a,i)=>{
+    if (problem(a,i)) return;
+    const row={...rows[i]};
+    for(const k of [...fields,'decision','decided_on']) row[k]=a[k];
+    lines.push(sheet.fields.map(k=>cell(row[k])).join(','));
+  });
+  const link=document.createElement('a');
+  link.href=URL.createObjectURL(new Blob([lines.join('\n')+'\n'],{type:'text/csv;charset=utf-8'}));
+  link.download='polis-'+first.edition+'-'+first.stage+'-'+first.reviewer+'-'+today()+'.csv';
+  link.click();
+  setTimeout(()=>URL.revokeObjectURL(link.href),2000);
+};
+show(0,false);
+</script>
+</body>
+</html>

@@ -46,6 +46,9 @@ REVIEW = [
     'access',
     'corrections',
     'notices',
+    'sample_sheets',
+    'shortlist',
+    'challenge_leads',
 ]
 MANY = set(
     'study_ids source_ids scope_sources modalities specimens query_ids subtype claim_ids '
@@ -55,7 +58,8 @@ MANY = set(
 INTEGER = set(
     'records people year subjects observations report_year report_people hits enrollment '
     'geo_samples samples person_labels time_labels distinct_pairs extra_pair_rows missing_person '
-    'missing_time missing_study_group carrat_reference priority listed_records'.split()
+    'missing_time missing_study_group carrat_reference priority listed_records '
+    'source_rows unlabelled repeated_labels reference_plus_two missing_arm changing_arm'.split()
 )
 DISPOSITIONS = {
     'Documented': 'Evidence of a human influenza challenge or assigned vaccination study or study family. Eligibility and linkage still require review.',
@@ -206,7 +210,11 @@ def load_data(folder=DATA):
         k: read_table(folder / path, columns=schema['columns'][path]) for k, path in paths.items()
     }
     snapshot = json.loads((folder / 'review/snapshot.json').read_text(encoding='utf-8'))
+    validate_edition(snapshot, schema)
+    history = folder / 'review/history'
+    focused = history / snapshot['focus_version'] / 'focus.json'
     return {
+        'focus_reading': json.loads(focused.read_text(encoding='utf-8')),
         'decisions': read_decisions(folder / 'review/decisions.csv'),
         'snapshot': snapshot,
         # Counts and digests from an AI first reading. Never a source of reviewer votes.
@@ -227,7 +235,7 @@ def load_data(folder=DATA):
 
 
 def validate_edition(snapshot, schema):
-    for field in ('scope', 'protocol_version'):
+    for field in ('scope', 'protocol_version', 'scope_version'):
         require(
             snapshot.get(field) and snapshot[field] == schema.get(field), f'Unreviewed {field} change'
         )
@@ -240,6 +248,10 @@ def validate_edition(snapshot, schema):
         re.fullmatch(re.escape(stamp) + r'\.[1-9][0-9]*', snapshot.get('version', '') or ''),
         'Edition must be the review date and a positive revision number',
     )
+    for field in ('search_version', 'focus_version'):
+        value = snapshot.get(field) or ''
+        require(re.fullmatch(r'[0-9]{4}-[0-9]{2}-[0-9]{2}\.[1-9][0-9]*', value)
+                and date.fromisoformat(value[:10]) <= date.fromisoformat(stamp), f'Invalid {field}')
     for field in ('hr_vilage_revision', 'hct_revision'):
         require(re.fullmatch('[a-f0-9]{40}', snapshot.get(field, '') or ''), f'Unpinned {field}')
 
@@ -313,7 +325,7 @@ def validate(d, *, schema_path=DATA / 'schema.json'):
                 require(row['source_id'] in sources, f'{where} unknown source')
             if 'study_ids' in row:
                 require(
-                    bool(row['study_ids']) or table in ('historical', 'trials'),
+                    bool(row['study_ids']) or table in ('historical', 'trials', 'shortlist'),
                     f'{where} missing study',
                 )
             for pid in row.get('study_ids', [row.get('polis_id')] if 'polis_id' in row else []):
@@ -589,7 +601,16 @@ def validate(d, *, schema_path=DATA / 'schema.json'):
     validate_reports(d)
     from screening import reconcile
 
-    _, d['review_status'] = reconcile(d)
+    queue, d['review_status'] = reconcile(d)
+    from shortlist import reading_list, workload
+    from ai_focus import validate as validate_focus
+    from sample_sheets import validate as validate_sheets
+
+    validate_sheets(d)
+    previous = ai_record(schema_path.parent, scope['search_version'])
+    validate_focus(d, previous)
+    d['reading_list'] = reading_list(d, queue)
+    d['focused_workload'] = workload(d)
     # An empty record is still a record. It is checked like any other and fails.
     if d.get('ai_reading') is not None:
         from ai_screen import validate_run as validate_reading

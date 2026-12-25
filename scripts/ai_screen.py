@@ -636,7 +636,8 @@ def selected(samples):
 def audit_sheet(d, cache, samples, reviewer):
     """One sheet mixing all three groups in key order. It never shows an AI answer."""
     chosen = selected(samples)
-    rows = [r for r in worksheet(d, reviewer) if record_key(r) in chosen]
+    # The audit belongs to a first reading without a reading list, so every sampled record starts at the screen.
+    rows = [r for r in worksheet(dict(d, focus_reading=None), reviewer) if record_key(r) in chosen]
     return list(attach_material(rows, cache))
 
 
@@ -1608,6 +1609,8 @@ def main():
     args = parser.parse_args()
     try:
         d = catalog()
+        require(not d.get('focus_reading') or args.command in ('prepare', 'combine'),
+                'The earlier audit plan has been retired. Use screening.py for the current reading list.')
         folder = private(args.folder)
         if args.command in GUARDED:
             held = committed()

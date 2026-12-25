@@ -1,8 +1,8 @@
 # Living review protocol
 
-**Protocol 1.1 · 23 December 2026**
+**Protocol 1.2 · 25 December 2026**
 
-This [scope amendment](vaccination.md) adds study-assigned influenza vaccination as an eligible exposure. It retains the longitudinal outcome rule and the controlled infection pathway in [protocol 1.0](https://github.com/nickbrazeau/POLIS/blob/406bf3f863dfcdd108560fbd5dbee00c0628411b/docs/protocol.md). It precedes any independent screening decisions. The [v2 process proposal](protocol-v2-draft.md) remains a draft.
+This process amendment adopts AI-assisted prioritization and limits the initial human assignment to a focused set of challenge reports. The [scope amendment of 23 December](vaccination.md) and [protocol 1.1 eligibility rules](https://github.com/nickbrazeau/POLIS/blob/e7ad08036e245a7f2eb7d6172995c02af2c3e1db/docs/protocol.md) continue. The [v2 proposal](protocol-v2-draft.md) remains a draft.
 
 **Review question** Which human studies of controlled influenza infection or trial-assigned influenza vaccination have repeated host-response measurements, which public records describe them, and which measurements can be traced to a reusable, nonduplicated release?
 
@@ -67,13 +67,21 @@ At each update trace references and citing reports for eligible studies and rele
 
 ## Independent screening
 
-[screening.csv](../catalog/screening.csv) shows the status of each source identifier. The [review folder guide](../data/review/README.md) explains the screening workload, batch assignments and decision ledger. The current procedure uses two independent humans at both stages. Any change to initial human screening must be dated and documented before use. A [proposed amendment](ai-screening.md) of 23 December 2026 would give the first reading to two AI readers and a blinded human check. It is not in effect.
+**Prioritize before assigning.** The [two AI readings](ai-screening.md) narrow a large queue to leads for source checking. Inspect the primary report, assignment, public sample metadata and unresolved cohort links. Prioritize controlled infection first. Keep trial-assigned vaccine-only reports separate. AI answers and curation notes never become reviewer votes. Every source remains visible in [screening.csv](../catalog/screening.csv).
 
-1. **Freeze a version.** Have a second information specialist or reviewer critique search syntax, filters, coverage gaps and missed known papers. Pilot the eligibility rules on a common, varied set of records. Discuss ambiguous definitions, document amendments and repeat affected decisions.
-2. **Screen independently.** Two distinct reviewers use separate worksheets without prefilled judgments. Assess titles, abstracts, registry summaries or repository descriptions. Use `advance` for any potentially relevant or uncertain record. Only clear exclusions receive `exclude`. Keep a public URL, precise locator, date and reviewer code.
-3. **Review full evidence.** Independently assess the report, protocol, supplements, linked releases and any corrections. Record `include`, `exclude`, `unavailable` or `unclear`. Unavailable evidence and unresolved eligibility remain pending. Record what was sought and why a decision could not be made.
-4. **Resolve disagreement.** Retain both votes. A third reviewer resolves discordant decisions, reasons or duplicate targets with a documented rationale. Reviewers must be different people. The software checks reviewer codes and chronology but cannot verify identity or independence.
-5. **Report exclusions.** Apply one primary reason from the ordered list below. Record any additional concerns in the locator. Cite specific reasons for potentially eligible reports excluded after full assessment. The [decision ledger](../data/review/decisions.csv) starts with a header only. Preliminary triage is never copied into reviewer votes.
+**Which reports people read.** The [reading list](../catalog/shortlist.md) assigns 13 reports. Nine cover every controlled infection entry in the catalog that lists an open primary dataset. The other four are examples of assigned vaccine trials with repeated sampling. This is a post hoc choice, and it can miss eligible studies. Smaller, managed-access, less completely labeled and non-transcriptomic studies may be underrepresented. Sensitivity is unmeasured. The earlier 0.95 target and large random audit are retired.
+
+**Preference for serial data.** Eleven of the 13 reports have a public sample sheet that names a person and a visit for every selected sample. In each of those series, at least 10 people and at least 80% of all people named have a reference and two later visits. The other two reports describe repeated measurements, but nobody has confirmed a public person and visit key. This preference limits the current assignment only. The two-visit eligibility rule above is unchanged.
+
+**Start at full evidence.** Both AI readers advanced each listed report, so nobody screens its title and summary first. Two people start with the full evidence. A record outside the list has no assignment in this round and stays unreviewed.
+
+**Count all human work.** One assessment by one person at one stage counts as one reading. The team ceiling is 50, including disputes, re-readings and calibration. Thirteen reports need 26 independent readings and at most 13 adjudications, so at most 39. Do not issue the old practice set or assign extra reports without reconciling work already done. The [review folder guide](../data/review/README.md) explains how status is maintained.
+
+1. **Freeze a version.** Keep assignments, code and source versions together. Agree on definitions before voting. Use the first assigned reports to flag ambiguity. Discuss it only after both independent votes are recorded. Document any amendment and count affected re-readings. Independent search critique remains outstanding.
+2. **Review full evidence.** Two distinct reviewers use separate worksheets without prefilled judgments. Each assesses the report, protocol, supplements, linked releases and any corrections. Record `include`, `exclude`, `unavailable` or `unclear` with a public URL, precise locator, date and reviewer code. Unavailable evidence and unresolved eligibility remain pending. Record what was sought and why a decision could not be made.
+3. **Resolve disagreement.** Retain both votes. A third reviewer resolves discordant decisions, reasons or duplicate targets with a documented rationale. Reviewers must be different people. The software checks reviewer codes and chronology but cannot verify identity or independence.
+4. **Report exclusions.** Apply one primary reason from the ordered list below. Record any additional concerns in the locator. Cite specific reasons for potentially eligible reports excluded after full assessment. The [decision ledger](../data/review/decisions.csv) starts with a header only. Preliminary triage is never copied into reviewer votes.
+5. **Plan any later round.** Further records need their own list, evidence checks and reading budget. Only a record that both AI readers advanced can skip the first screen. For any other record, two people first read the title, abstract, registry summary or repository description. They choose `advance` for a relevant or uncertain record and `exclude` for a clear exclusion only.
 
 | Priority | Reason code | Application |
 | --- | --- | --- |

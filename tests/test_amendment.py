@@ -113,8 +113,9 @@ class ReviewQueue(unittest.TestCase):
         self.assertEqual(
             Counter(screening.record_key(r) for b in batches for r in b), Counter(QUEUE.keys())
         )
-        self.assertEqual(flow['workload']['screen']['readings'], 2 * len(QUEUE))
-        self.assertEqual(flow['workload']['full']['readings'], 0)
+        listed = flow['stages']['listed']
+        self.assertEqual(flow['workload']['screen']['readings'], 2 * (len(QUEUE) - listed))
+        self.assertEqual(flow['workload']['full']['readings'], 2 * listed)
         self.assertEqual(screening.batch_rows(list(reversed(rows)), '1/40'), batches[0])
         for bad in ('', '0/40', '1/0', '41/40', '01/40', 'a/2', '2/4000'):
             with self.subTest(batch=bad), self.assertRaises(ValueError):
@@ -142,7 +143,7 @@ class ReviewQueue(unittest.TestCase):
         self.assertTrue(all(('PubMed', pmid) in QUEUE for pmid in linked))
 
     def test_duplicate_report_aliases_are_detectable_but_never_auto_merged(self):
-        path = DATA / 'review/history' / D['snapshot']['version'] / 'pubmed-aliases.csv'
+        path = DATA / 'review/history' / D['snapshot']['search_version'] / 'pubmed-aliases.csv'
         rows = audit_identifiers.read(path)
         aliases = audit_identifiers.validate_aliases(D, rows)
         self.assertEqual(len(rows), 3125)

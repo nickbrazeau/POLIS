@@ -17,9 +17,11 @@ from render import (
     collation_index,
     study_index,
     review_progress,
+    shortlist_page,
     selection_flow,
 )
 from screening import QUEUE, as_csv, reconcile
+from shortlist import FIELDS as SHORTLIST
 from relationships import crosswalk, scope_triage
 
 
@@ -33,7 +35,7 @@ def checksums(outputs):
         'data/review/metadata_audit.json',
         'data/review/report_checks.json',
     ]
-    names += ['templates/' + name for name in ('app.js', 'style.css', 'index.html')]
+    names += ['templates/' + name for name in ('app.js', 'style.css', 'index.html', 'reading.html')]
     names += ['LICENSE.md', 'LICENSES/MIT.txt', 'LICENSES/CC-BY-4.0.txt']
     names += [
         '.gitattributes',
@@ -77,6 +79,8 @@ def products(d):
         'catalog/README.md': main_catalog(d),
         'catalog/collation.csv': collation_index(d),
         'catalog/screening.csv': as_csv(QUEUE, queue),
+        'catalog/shortlist.csv': as_csv(SHORTLIST, d['reading_list']),
+        'catalog/shortlist.md': shortlist_page(d, queue),
         'catalog/review-progress.md': review_progress(d, queue),
     }
     out['catalog/SHA256SUMS'] = checksums(out)

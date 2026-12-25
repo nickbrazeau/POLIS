@@ -314,7 +314,8 @@ class Output(unittest.TestCase):
         cls.files = build.products(DATA)
 
     def test_checked_in_products_are_current(self):
-        self.assertEqual(len(self.files), 15)
+        self.assertEqual(len(self.files), 17)
+        self.assertTrue({'catalog/shortlist.md', 'catalog/shortlist.csv'} <= self.files.keys())
         self.assertFalse(build.write(self.files, check=True))
         self.assertEqual(build.products(catalog()), self.files)
 

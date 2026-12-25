@@ -140,7 +140,7 @@ def verify_vaccine_search(previous):
     # On a future update the prior run moves into history. Its queries and hits
     # can still be reconstructed from the dated changes, independent of the new search.
     snapshot = json.loads((directory / 'snapshot.json').read_text())
-    if snapshot['version'] == version:
+    if snapshot.get('search_version', snapshot['version']) == version:
         require(indexed(queries, 'query_id') == indexed(read_table(directory / 'queries.csv'), 'query_id'),
                 'Vaccine strategies differ from the active edition')
         require(after == flatten(read_table(directory / 'hits.csv')), 'Vaccine search changes disagree')

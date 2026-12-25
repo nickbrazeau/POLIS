@@ -31,6 +31,8 @@ from catalog import DATA, catalog, indexed, plain_cell, read_table, validate_edi
 from integrity import reference_links
 
 D = catalog()
+SEARCH_HISTORY = DATA / 'review/history' / D['snapshot']['search_version']
+SEARCH = dict(D, snapshot=json.loads((SEARCH_HISTORY / 'snapshot.json').read_text()))
 EDITION = date.fromisoformat(D['snapshot']['reviewed_utc'])
 
 
@@ -176,15 +178,15 @@ class DatedEvidence(unittest.TestCase):
             audit_updates.retrieve(sample, lambda *_: {'message': {'total-results': 1, 'items': []}})
         with self.assertRaisesRegex(ValueError, 'Incomplete'):
             audit_updates.relations({'update-to': [{'DOI': '10.1/x'}]})
-        saved = DATA / 'review/history' / D['snapshot']['version'] / 'updates.json'
+        saved = SEARCH_HISTORY / 'updates.json'
         if saved.is_file():
             frozen = json.loads(saved.read_text())
-            audit_updates.validate_saved(D, frozen)
+            audit_updates.validate_saved(SEARCH, frozen)
             incomplete = deepcopy(frozen)
             incomplete['records'].popitem()
             self.assertEqual(len(list(audit_updates.differences(frozen, incomplete))), 1)
             with self.assertRaisesRegex(ValueError, 'frame'):
-                audit_updates.validate_saved(D, incomplete)
+                audit_updates.validate_saved(SEARCH, incomplete)
 
     def test_upstream_revision_drift_is_distinct_from_an_outage(self):
         pins = audit_versions.revisions(D)
@@ -202,13 +204,13 @@ class DatedEvidence(unittest.TestCase):
             {k: v['status'] for k, v in report['sources'].items()},
             {'HR': 'unchanged', 'HCT-DATA': 'incomplete', 'HROVER': 'review revision'},
         )
-        saved = DATA / 'review/history' / D['snapshot']['version'] / 'versions.json'
+        saved = SEARCH_HISTORY / 'versions.json'
         if saved.exists():
             frozen = json.loads(saved.read_text())
-            audit_versions.check_saved(D, frozen)
+            audit_versions.check_saved(SEARCH, frozen)
             frozen['sources']['HR']['latest'] = '1' * 40
             with self.assertRaisesRegex(ValueError, 'revision status'):
-                audit_versions.check_saved(D, frozen)
+                audit_versions.check_saved(SEARCH, frozen)
         changed = {**D, 'sources': deepcopy(D['sources'])}
         indexed(changed['sources'], 'source_id')['HRPUB']['url'] = 'https://example.org/citations'
         with self.assertRaisesRegex(ValueError, 'Inconsistent HR'):

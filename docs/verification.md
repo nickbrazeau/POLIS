@@ -1,6 +1,6 @@
 # Verification and maintenance record
 
-**Edition 2026-12-23.1 · 23 December 2026 UTC** · [Changes](../CHANGELOG.md) · [Reporting gaps](reporting.md) · [Running the checks](update.md)
+**Edition 2026-12-25.1 · 25 December 2026 UTC** · [Changes](../CHANGELOG.md) · [Reporting gaps](reporting.md) · [Running the checks](update.md)
 
 The edition is a proposed amendment to a public evidence map. A clean rebuild establishes that the files agree. It does not verify every factual judgment in them. No scheduled maintenance cycles, formal votes, protocol registration, consented appointments, release DOI or permissions for reuse are claimed.
 
@@ -22,6 +22,19 @@ git status --porcelain
 - The manifest comparison requires a Git checkout. The migration comparison requires both historical commits. The other offline checks work on a copy without Git metadata. An empty status after testing confirms that the checkout was unchanged. Keep the version, command, exit status, failed cases, fix and rerun together.
 - For a proposed change, run the offline checks on a new clone of the proposed commit. Exercise all five offline browser sizes after interface changes. Review exports, the displayed search date, all record dialogs and all screening totals. Preserve this as a manual release gate. A future CI job could invoke the same commands on proposed changes, with no credentials or writes to the reviewed branch. No workflow, scheduled job or automatic promotion is installed.
 
+## Checks for 25 December
+
+The [reading list](../catalog/shortlist.md) uses the unchanged 23 December queue. The archived dates below still describe those checks. No new full search was performed.
+
+| Check | Result and interpretation |
+| --- | --- |
+| [AI answers](../data/review/history/2026-12-25.1/focus.json) | A recount of 1,999 pairs of responses in 160 follow-up batches matches the public totals. The 14 unlinked records in the possible challenge profile group match the [lead table](../data/review/challenge_leads.csv). Both first readers advanced all 13 listed reports. Nine are in the infection group and four in the vaccine group. This compares saved answers. It does not test whether they are right. |
+| [Sample sheets](../data/review/sample_sheets.csv) | All 14 public sheets were fetched again and every saved count matched. A second program, with its own parser and SQL grouping, gave the same nine counts for each sheet. Both use the same fields and patterns, so neither can validate the choice of person label. |
+| Participant key in [GSE175551](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE175551) | The patient number restarts in the seven uninfected and five infected people. Number and infection status match the 12 description codes one to one. Each code has one age and one sex, while four of the seven numbers mix ages. The saved count now uses the description code. |
+| Links for the 13 reports | Live NCBI metadata and the reports support each saved link between a report, its series and its trial. One trial registration, [NCT03300050](https://clinicaltrials.gov/study/NCT03300050), does not cite its [report](https://pubmed.ncbi.nlm.nih.gov/36496417/). The report names both the trial and the series. |
+| Two missing keys | We found no public person and visit key for [GSE299820](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE299820). The related single-cell deposits share 22 person codes and give no visit. FlowRepository did not respond, so FR-FCM-Z2NZ remains unconfirmed. |
+| Reviewer tools | Tests cover separate private forms, partial exports, source text isolation, dates, the team budget and work on the list only. The offline catalog passed at five screen sizes and the form at two. Only human votes change status. No human decision was supplied. |
+
 ## Checks for 23 December
 
 The [amended protocol](protocol.md) and [search record](vaccination.md) cover assigned influenza vaccination. Preliminary study records, formal eligibility judgments and accessible datasets have separate denominators. The following checks compare identifiers and public metadata. They cannot establish sensitivity, unique participants, scientific validity or reuse rights.
@@ -29,7 +42,7 @@ The [amended protocol](protocol.md) and [search record](vaccination.md) cover as
 | Check | Result and interpretation |
 | --- | --- |
 | [Identifier migration](../scripts/audit_frame.py) | The [previous catalog](https://github.com/nickbrazeau/POLIS/tree/406bf3f863dfcdd108560fbd5dbee00c0628411b) has 95 study IDs. The [lookup](../data/review/legacy_ids.csv) preserves all of them. The transition check compares identity fields in 26 tables, including 96 earlier population claims, their people counts and 53 release links. It also reconstructs the [214 reassessments](../data/review/reassessment.csv) from the old triage and new searches. See the [change log](../CHANGELOG.md) for new records and wording changes. |
-| [Search and queue](../catalog/review-progress.md) | All 46 searches agreed in two captures. All 3,289 prior queue keys were retained. There were 501 new search identifiers and 179 more distinct PubMed IDs from [publication tracing](../data/review/vaccine_links.csv). The 3,969 keys each belong to one of 40 batches. Two independent initial readings per key would require 7,938 readings across the team. |
+| [Search and queue](../catalog/review-progress.md) | All 46 searches agreed in two captures. All 3,289 prior queue keys were retained. There were 501 new search identifiers and 179 more distinct PubMed IDs from [publication tracing](../data/review/vaccine_links.csv). The earlier exhaustive plan divided the 3,969 keys across 40 batches. Two independent initial readings per key would require 7,938 readings across the team. |
 | [Citation aliases](../data/review/history/2026-12-23.1/pubmed-aliases.csv) | The public NCBI summaries for all 3,125 queued PMIDs yielded 4,661 distinct DOI or PMCID values. None pointed to multiple PMIDs. Check reports without aliases, duplicate versions and shared cohorts separately. |
 | [Sources](../data/review/README.md) | Public comparisons matched saved fields for 250 trial registrations and 234 cited papers, the PubMed notice ledger, 24 repository totals, 11 full-text links and 15 GEO field profiles. The [pinned source metadata](../data/review/hr_vilage.csv), [aggregate comparison](metadata-audit.md) and [four public pilot groups](../data/review/pilot.csv) also matched. These checks are limited to the fields recorded. |
 | [Source versions](../data/review/history/2026-12-23.1/versions.json) and [Crossref updates](../data/review/history/2026-12-23.1/updates.json) | All three upstream revisions matched. Of 234 cited papers, 14 lacked a DOI. Crossref matched 218 directly and returned alternate IDs for two. Follow up the unresolved identifiers and the 11 update links. A failed first check of selected [report passages](../data/review/report_checks.json) returned HTTP 429. A later complete check agreed with the earlier aggregate values. |

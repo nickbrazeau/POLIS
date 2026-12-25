@@ -29,15 +29,17 @@ import render
 import screening as s
 
 D = catalog()
+# Keep the synthetic timeline fixed, including when a later edition is released.
+D['snapshot'] = dict(D['snapshot'], version='2026-12-25.1', reviewed_utc='2026-12-25')
 EDITION = D['snapshot']['version']
 FRAME = s.candidates(D)
 KEYS = sorted(FRAME)
 ORDER = {k: i for i, k in enumerate(KEYS)}
-DAY = date(2026, 12, 23)
+DAY = date(2026, 12, 25)
 TIME = '2026-12-20T12:30:00+00:00'
 FORTIETH = Fraction(1, 40)
 LONG = ' '.join(['Synthetic summary text'] * 12)
-DETAILS = dict(run_date_utc='2026-12-23', tool='Synthetic', models={'a': 'x', 'b': 'y'})
+DETAILS = dict(run_date_utc='2026-12-25', tool='Synthetic', models={'a': 'x', 'b': 'y'})
 
 
 def cache(keys=KEYS, edit=None):
@@ -92,7 +94,7 @@ def ledger(routes, linked=()):
     return rows
 
 
-def vote(key, code, decision, day='2026-12-23'):
+def vote(key, code, decision, day='2026-12-25'):
     return dict(
         database=key[0],
         identifier=key[1],
@@ -486,7 +488,7 @@ class Bounds(unittest.TestCase):
         """The worked figures in docs/ai-screening.md: 300 of 1,965 records set aside and 100 of 1,205 advanced."""
         frame, pool = 1965, 1205
         # The page works its examples for the reading on record. A new combination means new examples.
-        run = D.get('ai_reading')
+        run = ai_record(ROOT / 'data', D['snapshot']['search_version'])
         if run:
             routes = run['results']['by_route']
             self.assertEqual((routes['exclude'], routes['advance'], routes['human']), (frame, pool, 799))
@@ -576,7 +578,7 @@ class Run(Local):
         self.drawn = len(self.samples['exclusion_sample'])
         self.groups = {name: [tuple(k) for k in self.samples[name]] for name in ai.GROUPS}
 
-    def votes(self, code='R01', missed=(), dropped=(), groups=ai.GROUPS, day='2026-12-23', samples=None):
+    def votes(self, code='R01', missed=(), dropped=(), groups=ai.GROUPS, day='2026-12-25', samples=None):
         """One reader's decisions. `missed` are sampled exclusions advanced, `dropped` sampled advances excluded."""
         result = []
         source = self.groups if samples is None else {name: [tuple(k) for k in samples[name]] for name in ai.GROUPS}
@@ -727,7 +729,7 @@ class Audit(Run):
         clean = self.audit([self.votes()])
         self.assertTrue(clean['complete'] and clean['criterion_met'])
         self.assertNotIn('undecided', clean)
-        self.assertEqual(clean['run_on'], '2026-12-23')
+        self.assertEqual(clean['run_on'], '2026-12-25')
         self.assertEqual(clean['human_route'], dict(read=human, advanced=(human + 2) // 3))
         self.assertEqual(clean['exclusion_audit']['false_exclusions'], 0)
         self.assertEqual(clean['advance_check']['lower_bound_in_frame'], ai.lower_count(900, 100, 100, FORTIETH))
@@ -756,15 +758,15 @@ class Audit(Run):
         self.assertEqual(report['readings_sha256'], sha256(text.encode()).hexdigest())
         again = ai.read_readings(text, FRAME, ai.selected(self.samples), ['R01'], DAY)
         self.assertEqual(again, table)
-        self.assertEqual(ai.audit_report(EDITION, self.rows, self.samples, ['R01'], again, '2026-12-23'), report)
+        self.assertEqual(ai.audit_report(EDITION, self.rows, self.samples, ['R01'], again, '2026-12-25'), report)
         # The published order is fixed, so the same decisions always give the same digest.
         self.assertEqual(ai.readings_text(dict(reversed(list(table.items())))), text)
         self.assertEqual(text.splitlines()[0].split(','), list(s.FIELDS))
         # The sealed decisions are held to the day each worksheet was written, as a returned sheet is.
         chosen = ai.selected(self.samples)
-        self.assertEqual(ai.read_readings(text, FRAME, chosen, ['R01'], DAY, {'R01': '2026-12-23'}), table)
-        with self.assertRaisesRegex(ValueError, 'dated 2026-12-23, before the worksheet was written on 2026-12-24'):
-            ai.read_readings(text, FRAME, chosen, ['R01'], DAY, {'R01': '2026-12-24'})
+        self.assertEqual(ai.read_readings(text, FRAME, chosen, ['R01'], DAY, {'R01': '2026-12-25'}), table)
+        with self.assertRaisesRegex(ValueError, 'dated 2026-12-25, before the worksheet was written on 2026-12-26'):
+            ai.read_readings(text, FRAME, chosen, ['R01'], DAY, {'R01': '2026-12-26'})
         with self.assertRaisesRegex(ValueError, 'No worksheet was written for R01'):
             ai.read_readings(text, FRAME, chosen, ['R01'], DAY, {})
 
@@ -772,7 +774,7 @@ class Audit(Run):
         votes = self.votes()
         with self.assertRaisesRegex(ValueError, 'R02 is not a planned reader'):
             self.audit([votes, self.votes('R02')])
-        with self.assertRaisesRegex(ValueError, 'AI-A is not a planned reader'):
+        with self.assertRaisesRegex(ValueError, 'Invalid reviewer code'):
             self.audit([self.votes('AI-A')])
         for readers in ([], ['R01', 'R01'], ['AI-A'], ['r01']):
             with self.assertRaisesRegex(ValueError, 'Name each planned reader once'):
@@ -791,14 +793,14 @@ class Audit(Run):
 
     def test_a_decision_cannot_be_older_than_the_readers_worksheet(self):
         votes = self.votes()
-        self.assertTrue(self.audit([votes], since={'R01': '2026-12-23'})['complete'])
-        with self.assertRaisesRegex(ValueError, 'dated 2026-12-22, before the worksheet was written on 2026-12-23'):
-            self.audit([self.votes(day='2026-12-22')], since={'R01': '2026-12-23'})
+        self.assertTrue(self.audit([votes], since={'R01': '2026-12-25'})['complete'])
+        with self.assertRaisesRegex(ValueError, 'dated 2026-12-22, before the worksheet was written on 2026-12-25'):
+            self.audit([self.votes(day='2026-12-22')], since={'R01': '2026-12-25'})
         with self.assertRaisesRegex(ValueError, 'No worksheet was written for R01'):
             self.audit([votes], since={})
         # Dates are local days on two computers. A decision dated ahead of the day it is checked names both days.
-        with self.assertRaisesRegex(ValueError, 'dated 2026-12-24, which is after 2026-12-23'):
-            self.audit([self.votes(day='2026-12-24')], since={'R01': '2026-12-23'})
+        with self.assertRaisesRegex(ValueError, 'dated 2026-12-26, which is after 2026-12-25'):
+            self.audit([self.votes(day='2026-12-26')], since={'R01': '2026-12-25'})
 
     def duplicates(self, pairs, code='R01'):
         """One reader's decisions, with some records closed as duplicates of others."""
@@ -894,13 +896,13 @@ class CatalogLinks(Audit):
         self.assertFalse(outside & set(KEYS[:2400]))
 
 
-def marked(run, *reviewers, day='2026-12-23'):
+def marked(run, *reviewers, day='2026-12-25'):
     """A copy of a record as it stands once these readers hold a worksheet."""
     result = change(run, ('audit_plan', 'worksheets'), [dict(reviewer=r, written_on=day) for r in sorted(reviewers)])
     return dict(result, status=ai.status(result))
 
 
-def closed(run, day='2026-12-23', digest='0' * 64):
+def closed(run, day='2026-12-25', digest='0' * 64):
     """A copy of a marked record as it stands once the decisions are sealed."""
     result = dict(run, sealed=dict(readings_sha256=digest, reviewers=sorted(run['audit_plan']['readers']), sealed_on=day))
     return dict(result, status=ai.status(result))
@@ -1062,7 +1064,7 @@ class PublicRecord(Run):
             ai.validate_run(D, run)
             validate(dict(D, ai_reading=run))
             self.assertEqual(run['status'], ai.STATUS[text])
-        mark = lambda code, day='2026-12-23', **more: dict(reviewer=code, written_on=day, **more)
+        mark = lambda code, day='2026-12-25', **more: dict(reviewer=code, written_on=day, **more)
         for sheets in (
             [mark('R03')],
             [mark('R01'), mark('R01')],
@@ -1075,15 +1077,15 @@ class PublicRecord(Run):
             [mark('R01', '1999-01-01')],
             [dict(reviewer='R01')],
             ['R01'],
-            dict(R01='2026-12-23'),
+            dict(R01='2026-12-25'),
         ):
             run = change(two, ('audit_plan', 'worksheets'), sheets)
             with self.assertRaisesRegex(ValueError, 'worksheet mark is malformed|lacks a field'):
                 ai.validate_run(D, dict(run, status=ai.STATUS['reading']))
         # A local day can trail the UTC day of the reading by one, and no further.
-        ai.validate_run(D, marked(two, 'R01', day='2026-12-22'))
+        ai.validate_run(D, marked(two, 'R01', day='2026-12-24'))
         with self.assertRaisesRegex(ValueError, 'dated before the AI reading'):
-            ai.validate_run(D, marked(two, 'R01', day='2026-12-21'))
+            ai.validate_run(D, marked(two, 'R01', day='2026-12-23'))
         # The reading is not older than the edition it read, so the day the marks are held to cannot be moved back.
         reviewed = date.fromisoformat(D['snapshot']['reviewed_utc'][:10])
         ai.validate_run(D, dict(two, run_date_utc=reviewed.isoformat()))
@@ -1351,7 +1353,7 @@ class Steps(Run):
         # The mark is public. It says who holds a sheet and since when, and nothing about the sheet.
         after = self.now()
         self.assertEqual(after, marked(run, 'R01'))
-        self.assertEqual(after['audit_plan']['worksheets'], [dict(reviewer='R01', written_on='2026-12-23')])
+        self.assertEqual(after['audit_plan']['worksheets'], [dict(reviewer='R01', written_on='2026-12-25')])
         self.assertEqual(after['status'], ai.STATUS['reading'])
         ai.validate_run(D, after)
         self.assertEqual(self.names(), ['run.json'])
@@ -1758,14 +1760,14 @@ class Steps(Run):
             self.published()
         early = [self.sheet('early.csv', self.votes(day='2026-12-22'))]
         for step in (ai.progress, ai.seal):
-            with self.assertRaisesRegex(ValueError, 'dated 2026-12-22, before the worksheet was written on 2026-12-23'):
+            with self.assertRaisesRegex(ValueError, 'dated 2026-12-22, before the worksheet was written on 2026-12-25'):
                 step(D, self.folder, early, DAY)
         # A reader whose clock is a day ahead of the one that seals is told both days.
-        ahead = [self.sheet('ahead.csv', self.votes(day='2026-12-24'))]
+        ahead = [self.sheet('ahead.csv', self.votes(day='2026-12-26'))]
         for step in (ai.progress, ai.seal):
-            with self.assertRaisesRegex(ValueError, 'dated 2026-12-24, which is after 2026-12-23'):
+            with self.assertRaisesRegex(ValueError, 'dated 2026-12-26, which is after 2026-12-25'):
                 step(D, self.folder, ahead, DAY)
-        self.assertEqual(ai.progress(D, self.folder, ahead, date(2026, 12, 24)), {'R01': 0})
+        self.assertEqual(ai.progress(D, self.folder, ahead, date(2026, 12, 26)), {'R01': 0})
         # A reader who checks a finished sheet learns that it is finished. Nothing is counted or kept.
         finished = self.returned('finished.csv', missed=range(12), dropped=range(40))
         self.assertEqual(ai.progress(D, self.folder, finished, DAY), {'R01': 0})
@@ -1775,7 +1777,7 @@ class Steps(Run):
         # record still holds no audit, and what it gains is one mark and a new status.
         run = self.sealed(missed=range(12), dropped=range(40))
         text = (self.folder / 'readings.csv').read_text()
-        seal = dict(readings_sha256=sha256(text.encode()).hexdigest(), reviewers=['R01'], sealed_on='2026-12-23')
+        seal = dict(readings_sha256=sha256(text.encode()).hexdigest(), reviewers=['R01'], sealed_on='2026-12-25')
         self.assertEqual(run, dict(before, sealed=seal, status=ai.STATUS['sealed']))
         self.assertEqual((self.now(), self.names()), (run, ['run.json']))
         self.assertIsNone(run['audit'])
@@ -1829,17 +1831,17 @@ class Steps(Run):
         before = self.recorded(details=dict(DETAILS, after_audit=later))
         self.issued()
         sheets = self.returned(missed=range(1), dropped=range(5))
-        sealed = ai.seal(D, self.folder, sheets, date(2026, 12, 24))
+        sealed = ai.seal(D, self.folder, sheets, date(2026, 12, 26))
         self.assertEqual(self.names(), ['run.json'])
-        run = self.published(date(2026, 12, 25))
+        run = self.published(date(2026, 12, 27))
         self.assertEqual(run['status'], ai.STATUS[True])
         self.assertEqual(self.now(), run)
         self.assertEqual(self.names(), ['ledger.csv', 'readings.csv', 'run.json'])
         # The audit is the one the sealed decisions give. It is dated on the day it was counted.
         votes = ai.returned(D, self.samples, sheets, DAY, ['R01'])
-        self.assertEqual(run['audit'], ai.audit_report(EDITION, self.rows, self.samples, ['R01'], votes, '2026-12-25'))
+        self.assertEqual(run['audit'], ai.audit_report(EDITION, self.rows, self.samples, ['R01'], votes, '2026-12-27'))
         self.assertEqual(run['audit']['exclusion_audit']['false_exclusions'], 1)
-        self.assertEqual((run['sealed'], run['audit']['run_on']), (sealed['sealed'], '2026-12-25'))
+        self.assertEqual((run['sealed'], run['audit']['run_on']), (sealed['sealed'], '2026-12-27'))
         self.assertEqual(run['audit']['readings_sha256'], run['sealed']['readings_sha256'])
         self.assertEqual(run['audit_plan'], sealed['audit_plan'])
         self.assertNotIn(json.dumps(self.samples['exclusion_sample'][0]), json.dumps(run['audit']))
@@ -1935,28 +1937,28 @@ class Steps(Run):
         self.issued()
         before = self.now()
         # Earlier than the edition, the day would admit earlier marks. Later than a mark allows, it would undo one.
-        for day, message in [('2020-01-01', 'dated before the edition it read'), ('2026-12-25', 'dated before the AI reading')]:
+        for day, message in [('2020-01-01', 'dated before the edition it read'), ('2026-12-27', 'dated before the AI reading')]:
             with self.assertRaisesRegex(ValueError, message):
                 self.recorded(details=dict(DETAILS, run_date_utc=day))
             self.assertEqual(self.now(), before)
-        self.assertEqual(self.recorded(details=dict(DETAILS, run_date_utc='2026-12-24'))['run_date_utc'], '2026-12-24')
+        self.assertEqual(self.recorded(details=dict(DETAILS, run_date_utc='2026-12-26'))['run_date_utc'], '2026-12-26')
 
     def test_the_reports_follow_the_state_of_the_record(self):
         """The front page and the progress report say where the reading stands and give no count early."""
         page = lambda run: '\n'.join(map(str, render.ai_reading(dict(D, ai_reading=run))))
         line = lambda run: render.ai_status(dict(D, ai_reading=run))
         self.assertEqual((render.ai_reading(dict(D, ai_reading=None)), line(None)), ([], ''))
-        run = self.recorded(details=dict(DETAILS, run_date_utc='2026-12-23'))
+        run = self.recorded(details=dict(DETAILS, run_date_utc='2026-12-25'))
         self.recorded_before = run
         sheet = f'{run["audit_plan"]["worksheet_records"]:,}'
         self.assertIn('The human reading and the audit are pending.', page(run))
         self.assertIn(f'a person would read {sheet} records', line(run))
         self.issued()
         run = self.now()
-        self.assertIn('**Human reading.** A worksheet was written for R01 on 2026-12-23.', page(run))
+        self.assertIn('**Human reading.** A worksheet was written for R01 on 2026-12-25.', page(run))
         self.assertIn(f'a person is reading {sheet} records', line(run))
-        run = ai.seal(D, self.folder, self.returned(missed=range(1), dropped=range(5)), date(2026, 12, 24))
-        self.assertIn('**Human reading.** The decisions of R01 were sealed on 2026-12-24.', page(run))
+        run = ai.seal(D, self.folder, self.returned(missed=range(1), dropped=range(5)), date(2026, 12, 26))
+        self.assertIn('**Human reading.** The decisions of R01 were sealed on 2026-12-26.', page(run))
         self.assertIn('nothing has been counted', page(run))
         self.assertIn(f'a person has read {sheet} records', line(run))
         self.assertIn('sealed and not yet counted', line(run))
@@ -1966,11 +1968,11 @@ class Steps(Run):
             for word in ('κ', 'kappa', '**Audit.**', 'ledger.csv', 'readings.csv', 'The criterion was'):
                 self.assertNotIn(word, text)
             self.assertIn('must not open the local run folder', text)
-        run = self.published(date(2026, 12, 25))
+        run = self.published(date(2026, 12, 27))
         text = page(run)
         self.assertIn(f'(κ {run["results_after_audit"]["kappa"]:.2f})', text)
         self.assertIn('**Audit.** Every planned reader (R01) decided', text)
-        self.assertIn('The decisions were sealed on 2026-12-24 and counted on 2026-12-25.', text)
+        self.assertIn('The decisions were sealed on 2026-12-26 and counted on 2026-12-27.', text)
         self.assertIn('they advanced 1.', text)
         self.assertIn('The criterion was met.', text)
         self.assertIn('ledger.csv', text)
@@ -2103,16 +2105,16 @@ class Steps(Run):
             ai.validate_run(D, self.now())
         (self.public / 'ledger.csv').unlink()
         ai.validate_run(D, self.now())
-        run = self.published(date(2026, 12, 26))
+        run = self.published(date(2026, 12, 28))
         self.assertEqual((run['status'], self.names()), (ai.STATUS[True], ['ledger.csv', 'readings.csv', 'run.json']))
-        self.assertEqual(run['audit']['run_on'], '2026-12-26')
+        self.assertEqual(run['audit']['run_on'], '2026-12-28')
         ai.validate_run(D, run)
 
     def test_the_published_tables_and_audit_are_checked_against_each_other(self):
         self.recorded()
         self.issued()
-        ai.seal(D, self.folder, self.returned(missed=range(1), dropped=range(5)), date(2026, 12, 24))
-        run = self.published(date(2026, 12, 25))
+        ai.seal(D, self.folder, self.returned(missed=range(1), dropped=range(5)), date(2026, 12, 26))
+        run = self.published(date(2026, 12, 27))
         table = (self.public / 'ledger.csv').read_text()
         readings = (self.public / 'readings.csv').read_text()
         audit = run['audit']
@@ -2134,13 +2136,13 @@ class Steps(Run):
             (('audit', 'invented'), 1, differs),
             # The days are the values the tables cannot give. They are held to their order: no decision
             # before its worksheet, no seal before a decision and no count before the seal.
-            (('audit', 'run_on'), '2026-12-23', 'dated before the seal'),
+            (('audit', 'run_on'), '2026-12-25', 'dated before the seal'),
             (('audit', 'run_on'), 'yesterday', 'no valid date'),
-            (('sealed', 'sealed_on'), '2026-12-26', 'dated before the seal'),
+            (('sealed', 'sealed_on'), '2026-12-28', 'dated before the seal'),
             (('sealed', 'sealed_on'), '2026-12-22', 'seal is malformed'),
-            (('audit_plan', 'worksheets'), [dict(reviewer='R01', written_on='2026-12-24')], 'before the worksheet was written on 2026-12-24'),
+            (('audit_plan', 'worksheets'), [dict(reviewer='R01', written_on='2026-12-26')], 'before the worksheet was written on 2026-12-26'),
             (('audit_plan', 'worksheets'), [dict(reviewer='R01', written_on='2026-12-21')], 'dated before the AI reading'),
-            (('audit_plan', 'worksheets'), [dict(reviewer='R01', written_on='2026-12-25')], 'seal is malformed'),
+            (('audit_plan', 'worksheets'), [dict(reviewer='R01', written_on='2026-12-27')], 'seal is malformed'),
             (('audit_plan', 'worksheets'), [], 'seal is malformed'),
             (('audit', 'without_catalog_links', 'recall_lower_bound'), 0.9999, differs),
             (('audit', 'without_catalog_links', 'advance_frame'), 100, differs),
@@ -2192,7 +2194,7 @@ class Steps(Run):
             (readings + extra.split('\n', 1)[1], 'not on the audit worksheet'),
             (readings.replace(',R01,', ',R09,', 1), 'R09 is not a planned reader'),
             (readings.replace(',screen,reviewer,', ',screen,adjudicator,', 1), 'first-stage reviewer decisions'),
-            (readings.replace(',2026-12-23\n', ',2026-12-25\n', 1), 'dated 2026-12-25, which is after 2026-12-24'),
+            (readings.replace(',2026-12-25\n', ',2026-12-27\n', 1), 'dated 2026-12-27, which is after 2026-12-26'),
             (head.replace('decided_on', 'day') + '\n' + body, 'Unexpected header in the published decisions'),
             (head + '\n' + body.replace('\n', ',surplus\n', 1), 'Malformed row in the published decisions'),
         ]
@@ -2231,7 +2233,8 @@ class Commands(Local):
         path = ai.run_path(EDITION)
         data = dict(D, ai_reading=json.loads(path.read_text()) if path.is_file() else None)
         validate(data)
-        return data
+        # Exercise the original audit commands on a synthetic edition before focused review.
+        return dict(data, focus_reading=None)
 
     def committed(self):
         self.asked.append(self.command)
@@ -2713,13 +2716,14 @@ class Repository(unittest.TestCase):
             self.assertIn('`' + reason + '`', text)
         for reason in ('duplicate', 'inseparable_arm'):
             self.assertNotIn(reason, text)
-        run = D.get('ai_reading')
-        folder = ai.run_path(EDITION).parent
+        source_edition = D['snapshot']['search_version']
+        run = ai_record(ROOT / 'data', source_edition)
+        folder = ai.run_path(source_edition).parent
         tables = {'ledger.csv', 'readings.csv'}
         if run is None:
             self.assertFalse(folder.is_dir() and tables & {p.name for p in folder.iterdir()})
             return
-        ai.validate_run(D, run)
+        ai.validate_run(dict(D, snapshot=dict(D['snapshot'], version=source_edition, reviewed_utc=source_edition[:10])), run)
         names = {p.name for p in folder.iterdir() if p.name != '.DS_Store'}
         self.assertEqual(names, {'run.json'} | (tables if run['audit'] else set()))
         self.assertEqual(run['status'], ai.status(run))

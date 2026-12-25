@@ -57,9 +57,9 @@ function paperLink(key) {
 const cites = ids => `<span class="links">${ids.map(cite).join('')}</span>`;
 const links = ids => ids.map(k => `<button class="idlink" data-open="${e(k)}" title="${e(studies[k].name)}">${e(k)}</button>`).join('');
 const tag = name => {
-  const style = ['Documented','Open','Catalogued'].includes(name) ? 'good'
-    : ['Watch','Candidate','Check terms','Request','Hold','Unresolved'].includes(name) ? 'warn'
-    : ['Managed','Combined','Pipeline','Registration','Alias'].includes(name) ? 'cool' : 'soft';
+  const style = ['Documented','Open','Catalogued','Read first'].includes(name) ? 'good'
+    : ['Watch','Candidate','Check terms','Request','Hold','Unresolved','Check linkage','Check labels'].includes(name) ? 'warn'
+    : ['Managed','Combined','Pipeline','Registration','Alias','Assigned vaccine'].includes(name) ? 'cool' : 'soft';
   return `<span class="tag ${style}">${e(name)}</span>`;
 };
 const byStudy = (table, pid) => db[table].filter(r => r.study_ids.includes(pid));
@@ -97,7 +97,37 @@ function match(row, term) {
 const primaryStatus = r => mapped(r.polis_id).length
   ? [...new Set(mapped(r.polis_id).map(x => x.access))]
   : ['No primary release'];
+const currentReports = db.reading_list.filter(r => r.reading_order);
+const challenges = currentReports.filter(r => r.exposure === 'Challenge').length;
+const stages = {screen:'First screen', full:'Full evidence'};
+const strains = r => [...new Set(r.study_ids.flatMap(k => studies[k].subtype))].sort(byText);
 const views = {
+  shortlist: {
+    label:'Shortlist', rows:db.reading_list, noun:'reports', preset:{0:'Current list'},
+    help:`<strong>Coverage</strong> counts the labels with a reference visit and two later visits in one series.
+      People still need to confirm eligibility, overlap and reuse rights. ${external(reviewURL('docs/ai-screening.md'),'How the list was made')}`,
+    placeholder:'Search by study, PMID, trial, series or profile',
+    filters:[
+      filter('All reports', r=>[r.reading_order?'Current list':null,r.track],
+        ['Current list',...new Set(db.reading_list.map(r=>r.track))]),
+      filter('All exposures', r=>r.exposure),
+    ],
+    heads:['Order','Report','Profile','Coverage','What to check'],
+    keys:['reading_order','name','profile',r=>r.person_labels ? r.reference_plus_two/r.person_labels : null,'question'],
+    cells:r=>[
+      (r.reading_order?`<b class="position">${e(r.reading_order)}</b>`:'')+tag(r.track)+sub(r.exposure),
+      `<strong>${e(r.name)}</strong>`+sub(stages[r.stage]+' · '+r.status.replaceAll('_',' '))+
+        external(r.report_url,'PMID '+r.pmid)+'<br>'+(links(r.study_ids)||sub('New lead')),
+      e(r.profile)+(r.study_ids.length?sub(strains(r).join(' · ')):'<br>')+external(r.source_url,r.accession)+
+        (r.trial?'<br>'+external(r.trial_url,r.trial):'')+
+        (r.companion?sub('Separate series')+external(r.companion_url,r.companion):''),
+      (r.person_labels?`<strong>${fmt(r.reference_plus_two)} of ${fmt(r.person_labels)}</strong>`+
+        sub((r.distinct_pairs/r.person_labels).toFixed(1)+' visits each')+
+        sub(fmt(r.distinct_pairs)+' person visits in '+fmt(r.samples)+' rows'):'<span class="muted">—</span>')+
+        sub('Subject key · '+r.label_basis),
+      e(r.question)+sub(r.population_context)+`<details><summary>Evidence</summary>${e(r.locator)}</details>`
+    ],
+  },
   studies: {
     label:'Studies', rows:db.studies, noun:'records',
     help:'<strong>Open a record to see its evidence.</strong> Documented studies still need checks for eligibility and overlapping participants.',
@@ -218,7 +248,7 @@ function linkedStudies(sid) {
     ...db.historical.filter(r=>r.source_id===sid).flatMap(r=>r.study_ids),
   ])].sort();
 }
-let view = 'studies', filtered = [], direction = 1, sortKey = null;
+let view = 'shortlist', filtered = [], direction = 1, sortKey = null;
 const optionsHTML = (opt) => opt.map(v=>`<option value="${e(v)}">${e(v)}</option>`).join('');
 function table(heads, rows, opts={}) {
   const header = heads.map((h,i)=>{
@@ -247,7 +277,7 @@ function filterView(){
       return direction*byText(x,y);
     });
   }
-  el('reset').disabled=!term&&!selected.some(Boolean)&&sortKey===null;
+  el('reset').disabled=!term&&selected.every((value,i)=>value===(v.preset?.[i]||''))&&sortKey===null;
   el('export').disabled=!filtered.length;
   el('counter').innerHTML=`<span role="status" aria-live="polite"><b>${filtered.length}</b> of ${v.rows.length} ${v.noun}</span>`+
     (view==='studies'?'<span>Dataset counts exclude mirrors and companions. Year basis is shown below each year.</span>':'');
@@ -274,7 +304,7 @@ function buildFilters(v) {
 const narrow = matchMedia('(max-width:520px)');
 function setPlaceholder(){
   if(!el('search')) return;
-  const short = {studies:'Study or ID',counts:'Study, group or claim',releases:'Study or accession',sources:'Name or DOI',
+  const short = {shortlist:'Study, ID or profile',studies:'Study or ID',counts:'Study, group or claim',releases:'Study or accession',sources:'Name or DOI',
     collation:'Accession or next step',history:'Author or title',trials:'Trial ID or reason',archive:'DOI or accession'};
   el('search').placeholder = narrow.matches && short[view] ? short[view] : views[view].placeholder;
 }
@@ -362,14 +392,20 @@ function showMethods(){
     <h2>What the review covers</h2>
     <p>${e(db.snapshot.scope)}. The same people must have host measurements at two or more visits, including a post-exposure measurement. A baseline can count. A trial may assign influenza vaccination without any deliberate infection. Treat later controlled infection as a separate episode. Exclude observational vaccination, natural experiments and natural-exposure studies.</p>
     <h3>Exposure pathways</h3>${definitions('pathways')}
-    <p>Review the actual arm. The infection pathway retains the seasonal influenza A restriction. Check trial-assigned seasonal vaccines, including live attenuated or multivalent vaccines, separately. These labels guide screening and do not confirm eligibility.</p>
+    <p>Review the actual arm. The infection pathway retains the seasonal influenza A restriction. Check trial-assigned influenza vaccines separately, including live attenuated or multivalent vaccines. These labels guide screening and do not confirm eligibility.</p>
     <p>${stats.queries} structured searches were supplemented by citation tracing, direct checks of study and repository pages, the published Duke study descriptions and the pinned HR-VILAGE metadata. Database counts below are unique identifiers within each database. Search hits include false positives.</p>
     ${pairs(Object.fromEntries(Object.entries(stats.database_hits).map(([k,v])=>[k,fmt(v)])))}
     <p>The ${db.trials.length} registry hits and ${decisions.length} repository hits have preliminary decisions. PubMed citations in the catalog are selected references. Older or unindexed studies can be missing.</p>
     <p>${external(reviewURL('docs/protocol.md'),'Review protocol')} · ${external(reviewURL('docs/ai-and-governance.md'),'AI and responsibilities')} · ${external(reviewURL('catalog/screening.csv'),'Screening queue')} · ${external(reviewURL('docs/update.md'),'Reproduction guide')}</p>
     <h3>What screening involves</h3>
     <p>${fmt(stats.raw_search_hits)} query matches reduce to ${fmt(stats.distinct_hits)} distinct database identifiers. Other routes add ${fmt(db.review_status.supplemental)}. The ${fmt(db.review_status.records)} records include citations, registrations and repository listings. A study can have several records.</p>
-    <p>Two reviewers independently read a short description first. Only plausible or uncertain records advance to full evidence. ${fmt(db.review_status.workload.screen.readings)} initial readings remain. ${fmt(db.review_status.included)} formal inclusions have been resolved. A third person handles disagreements.</p>
+    <p>AI readings helped prioritize the <button class="linkbutton" data-tab="shortlist">${currentReports.length} shortlisted reports</button>.
+    Both AI readers advanced each one, so people start at full evidence. No AI answer includes or excludes a report. Sensitivity is unknown.
+    Two people read each report independently. A third settles any disagreement.
+    The team has used ${db.focused_workload.spent} of ${db.focused_workload.limit} readings.
+    These reports can need at most ${db.focused_workload.maximum_remaining} more.</p>
+    <p>Screening every other record by hand would take ${fmt(db.review_status.workload.screen.readings)} first readings.
+    Those records stay in the queue without an assignment. Reviewers have formally included ${fmt(db.review_status.included)} records.</p>
     <p>The screening CSV tracks status. The ${external(reviewURL('data/review/README.md'),'review folder guide')} explains the columns, batches and formal decision ledger. Trial and repository notes are preliminary. See the ${external(reviewURL('docs/vaccination.md'),'vaccine screening examples')} and ${external(reviewURL('data/README.md'),'data and access definitions')}.</p>
     <h3>Repository decisions</h3>${pairs(stats.repository_decisions)}
     <p><button class="linkbutton" data-tab="archive">Inspect the decisions</button> · <button class="linkbutton" id="saveQueries">Save the search terms as CSV ↓</button></p>
@@ -399,10 +435,11 @@ function showMethods(){
   el('savePopulations').onclick=()=>writeCSV(db.populations,'populations');
 }
 function changeView(name,preset={}) {
-  if (!Object.hasOwn(views,name)) name='studies';
+  if (!Object.hasOwn(views,name)) name='shortlist';
   view=name;
   filtered=[]; direction=1; sortKey=null;
   const v=views[view];
+  showStats(name);
   for(const btn of el('tabs').querySelectorAll('button')){
     if(btn.dataset.tab===name)btn.setAttribute('aria-current','page');
     else btn.removeAttribute('aria-current');
@@ -413,7 +450,7 @@ function changeView(name,preset={}) {
   el('figure').hidden=name!=='coverage';
   if(v.rows){
     buildFilters(v);
-    for(const [k,value] of Object.entries(preset))el('filter'+k).value=value;
+    for(const [k,value] of Object.entries({...v.preset,...preset}))el('filter'+k).value=value;
     filterView();
   }else if(name==='methods')showMethods();
 }
@@ -448,17 +485,34 @@ el('tabs').innerHTML=Object.entries(views).map(([id,v])=>{
   const label=shortLabels[id]?`<span class="longlabel">${e(v.label)}</span><span class="abbrev">${e(shortLabels[id])}</span>`:e(v.label);
   return `<button data-tab="${id}" aria-label="${e(v.label)}">${label}</button>`;
 }).join('');
-el('stats').innerHTML=[
+const catalogStats=[
   [stats.catalog_records,'catalog records','studies',''],
   [stats.dispositions.Documented,'documented records','studies','documented'],
   [stats.open_datasets.length,'public listings','releases','open']
-].map(([n,label,tab,preset])=>`<button data-tab="${tab}" data-preset="${preset}"><b>${n}</b><span>${label}</span></button>`).join('');
+];
+const shortlistStats=[
+  [challenges,'challenge reports','shortlist','challenge'],
+  [currentReports.length-challenges,'vaccine reports','shortlist','vaccine'],
+  [db.focused_workload.spent,`of ${db.focused_workload.limit} readings used`,'methods','']
+];
+const presets={
+  open:{0:'Dataset',1:'Open'}, documented:{0:'Documented'},
+  challenge:{1:'Challenge'}, vaccine:{1:'Vaccine'}
+};
+function showStats(name) {
+  const group=name==='shortlist'?'shortlist':'catalog';
+  if(el('stats').dataset.group===group)return;
+  el('stats').dataset.group=group;
+  const values=group==='shortlist'?shortlistStats:catalogStats;
+  el('stats').innerHTML=values.map(([n,label,tab,preset])=>
+    `<button data-tab="${tab}" data-preset="${preset}"><b>${n}</b><span>${label}</span></button>`).join('');
+}
+
 document.addEventListener('click',event=>{
   const node=event.target.closest('button');
   if(node?.dataset.open){showStudy(node.dataset.open);return;}
   if(node?.dataset.tab){
-    changeView(node.dataset.tab,node.dataset.preset==='open'?{0:'Dataset',1:'Open'}:
-      node.dataset.preset==='documented'?{0:'Documented'}:{});
+    changeView(node.dataset.tab,presets[node.dataset.preset] || {});
     const active=el('tabs').querySelector('[aria-current]');
     if(active.offsetLeft+active.offsetWidth>el('tabs').scrollLeft+el('tabs').clientWidth||active.offsetLeft<el('tabs').scrollLeft)
       active.scrollIntoView({block:'nearest',inline:'nearest'});
@@ -486,7 +540,7 @@ function openLocation(){
   const fragment=canonical(location.hash.slice(1));
   if(fragment==='main')return;
   if(inspector.open)inspector.close();
-  changeView(Object.hasOwn(views,fragment)?fragment:'studies');
+  changeView(Object.hasOwn(views,fragment)?fragment:Object.hasOwn(studies,fragment)?'studies':'shortlist');
   if(Object.hasOwn(studies,fragment))showStudy(fragment);
 }
 window.addEventListener('hashchange',openLocation);

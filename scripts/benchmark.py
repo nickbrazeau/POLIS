@@ -370,7 +370,7 @@ def main():
         require(args.digest == digest, 'Reference set differs from the external freeze digest')
         d = catalog()
         require(
-            d['snapshot']['protocol_version'] == plan['scope_version'],
+            d['snapshot']['scope_version'] == plan['scope_version'],
             'Scope differs from approved protocol',
         )
         require(

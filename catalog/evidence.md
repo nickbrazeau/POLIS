@@ -429,14 +429,14 @@ No separate population claim recorded.
 **Specimens** Blood, BAL<br>
 **Measurements** Bulk RNA-seq, Cellular immunity
 
-The report distinguishes 42 enrolled and 12 in the paired CD8 analysis. GEO descriptions contain 12 codes while structured fields contain 7 labels. Reconcile the discrepancy before assigning any participant.
+The report distinguishes 42 enrolled and 12 in the paired CD8 analysis. In GEO the patient number restarts in the infected and uninfected groups, so 7 labels cover 12 people. The 12 sample description codes tell them apart.
 
 **Verify wild type** · [NCT02755948](https://clinicaltrials.gov/study/NCT02755948)
 
 | Claim | Population | People | Subset of | Applies to | Definition | Sources | Trace |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | C020 | Enrolled · Observed | 42 | — | P0011 | Influenza arm reported by Paterson. The umbrella registration covers other arms. | [Paterson S (2021)](https://pubmed.ncbi.nlm.nih.gov/34256007/) · [Paterson et al. • accepted manuscript](https://api.repository.cam.ac.uk/server/api/core/bitstreams/3af5e85c-6b01-4d88-a50f-42551857c998/content) | [Paterson et al. • accepted manuscript](https://api.repository.cam.ac.uk/server/api/core/bitstreams/3af5e85c-6b01-4d88-a50f-42551857c998/content) · Accepted manuscript page 7, Results and Figure 1a and b |
-| C021 | Profiled · Observed | 12 | C020 | P0011 | Paired CD8 analysis reported in the paper. Verify the relationship between 7 structured labels and 12 descriptive codes. | [Paterson S (2021)](https://pubmed.ncbi.nlm.nih.gov/34256007/) · [Paterson et al. • accepted manuscript](https://api.repository.cam.ac.uk/server/api/core/bitstreams/3af5e85c-6b01-4d88-a50f-42551857c998/content) | [Paterson et al. • accepted manuscript](https://api.repository.cam.ac.uk/server/api/core/bitstreams/3af5e85c-6b01-4d88-a50f-42551857c998/content) · Accepted manuscript page 10, RNA sequencing comparison and Supplementary Figure 3b and c |
+| C021 | Profiled · Observed | 12 | C020 | P0011 | Paired CD8 analysis reported in the paper. The public series carries 12 sample description codes. | [Paterson S (2021)](https://pubmed.ncbi.nlm.nih.gov/34256007/) · [Paterson et al. • accepted manuscript](https://api.repository.cam.ac.uk/server/api/core/bitstreams/3af5e85c-6b01-4d88-a50f-42551857c998/content) | [Paterson et al. • accepted manuscript](https://api.repository.cam.ac.uk/server/api/core/bitstreams/3af5e85c-6b01-4d88-a50f-42551857c998/content) · Accepted manuscript page 10, RNA sequencing comparison and Supplementary Figure 3b and c |
 
 | Registration | Link | Evidence field |
 | --- | --- | --- |
@@ -448,7 +448,7 @@ The report distinguishes 42 enrolled and 12 in the paired CD8 analysis. GEO desc
 
 | Record | Role and access | Recorded measurement | Selection rule | Analysis / redistribution |
 | --- | --- | --- | --- | --- |
-| [GSE175551](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE175551) | Dataset · Open | Bulk RNA-seq | Seven distinct patient labels span 135 records in the public series. Reconcile the labels with the 12-person paired T-cell analysis before linkage. | Undetermined / Undetermined |
+| [GSE175551](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE175551) | Dataset · Open | Bulk RNA-seq | The patient field has 7 labels because its numbers restart in the infected and uninfected groups. Use the 12 sample description codes. They match the 12-person paired T-cell analysis in number. | Undetermined / Undetermined |
 
 **Shared registration · P0008, P0011, P0012**<br>
 Papargyris combines participants from NCT02755948 and NCT04204993. The former also covers Paterson’s H1N1 arm. Do not merge H1N1 and H3N2 or allocate the combined release from totals. [Paterson S (2021)](https://pubmed.ncbi.nlm.nih.gov/34256007/) · [Papargyris L (2026)](https://pubmed.ncbi.nlm.nih.gov/42387215/) · [BioStudies • E-MTAB-13038 study description](https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-13038) · [NCT02755948](https://clinicaltrials.gov/study/NCT02755948) · [NCT04204993](https://clinicaltrials.gov/study/NCT04204993)

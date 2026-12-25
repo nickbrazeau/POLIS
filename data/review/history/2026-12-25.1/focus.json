@@ -1,0 +1,55 @@
+{
+  "search_version": "2026-12-23.1",
+  "read_on": "2026-12-25",
+  "purpose": "Prioritize human review only. No validation of recall or automatic decisions.",
+  "instructions": "docs/ai-focus-instructions.md",
+  "seed": "POLIS-ai-second-reading-v1",
+  "batch_size": 25,
+  "stances": {
+    "c": "Apply the instructions as written.",
+    "d": "After you finish a record, go back to its text and check that every value is supported there. Change each value that is not."
+  },
+  "models": {
+    "c": "claude-sonnet-5-5",
+    "d": "claude-opus-5-6"
+  },
+  "settings": "Claude Code 2.1.353, medium effort. Separate sessions for every batch.",
+  "started_utc": "2026-12-25T04:15:36.154Z",
+  "finished_utc": "2026-12-25T04:36:03.626Z",
+  "counts": {
+    "first_ledger_sha256": "0c794cfbc46061d99cf95b1716bb2d8e23f102603248b3193efe5497b36d538d",
+    "frame_sha256": "c5d5ce4a62d3aad189c835bf873cdbd5946df842da91b11421f0b2b160d0ef66",
+    "text_sha256": "61d5a60278cdad571d2b7a327fce002021659126399dacb2caac002a424e0f53",
+    "instructions_sha256": "8b1608be6d14e32f39553fa32e841d16a389154ce17373c0ac7088814ce946e8",
+    "stances_sha256": "b9f4b4c1331d2f7710f8d0081558841fac73686ade8fc7cd135785c51efce893",
+    "answers_sha256": "40e2261282f8f22a613deba602571c2ae6c0386b952edde782327262916c78f8",
+    "records": 1999,
+    "batches": {
+      "c": 80,
+      "d": 80
+    },
+    "groups": {
+      "later": 1211,
+      "challenge_other": 352,
+      "unsettled": 50,
+      "vaccine_profile": 277,
+      "challenge_profile": 109
+    },
+    "catalog_links": {
+      "challenge_profile": 95,
+      "challenge_other": 168,
+      "vaccine_profile": 5,
+      "later": 33,
+      "unsettled": 9
+    },
+    "empty_fields": {
+      "virus": 1,
+      "profile_repeated": 5
+    },
+    "agreements": {
+      "pathway": 1910,
+      "profile_repeated": 1915,
+      "participants": 1890
+    }
+  }
+}

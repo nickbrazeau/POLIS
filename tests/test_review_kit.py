@@ -138,6 +138,18 @@ class Materials(LocalTest):
             list(materials.pubmed_items(root)), [('9', 'Some title', 'A · Alpha beta Gamma')]
         )
 
+    def test_pubmed_book_documents_keep_their_pmid_and_prefer_the_chapter_title(self):
+        root = ET.fromstring(
+            '<PubmedArticleSet><PubmedBookArticle><BookDocument><PMID>11</PMID>'
+            '<Book><BookTitle>Research <i>survey</i></BookTitle></Book>'
+            '<Abstract><AbstractText Label="Results">Example</AbstractText></Abstract>'
+            '</BookDocument></PubmedBookArticle><PubmedBookArticle><BookDocument><PMID>12</PMID>'
+            '<Book><BookTitle>Parent title</BookTitle></Book><ArticleTitle>A chapter</ArticleTitle>'
+            '</BookDocument></PubmedBookArticle><PubmedBookArticle/><DeleteCitation/></PubmedArticleSet>'
+        )
+        self.assertEqual(list(materials.pubmed_items(root)),
+                         [('11', 'Research survey', 'Results · Example'), ('12', 'A chapter', '')])
+
     def test_accession_search_filters_series_and_matches_accessions(self):
         with patch(
             'materials.request',
@@ -258,16 +270,20 @@ class FlowAndGroups(unittest.TestCase):
         )
         d = {**D, 'decisions': votes}
         _, flow = s.reconcile(d)
+        # Listed reports start at full evidence, so they join the six records that people advanced here.
+        listed = len(s.listed_reports(D))
+        self.assertFalse(s.listed_reports(D).intersection(keys))
         self.assertEqual(flow['pending'], len(FRAME) - 3)
         self.assertEqual(
             flow['stages'],
             dict(
                 identified=len(FRAME),
-                screening_pending=len(FRAME) - 7,
+                listed=listed,
+                screening_pending=len(FRAME) - 7 - listed,
                 screening_resolved=7,
                 screening_excluded=1,
-                advanced=6,
-                awaiting_first_attempt=1,
+                advanced=6 + listed,
+                awaiting_first_attempt=1 + listed,
                 full_attempt_recorded=5,
                 full_review_pending=1,
                 unavailable=1,

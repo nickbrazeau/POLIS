@@ -127,7 +127,7 @@ def check_transition(previous, current):
 
     require(
         previous['snapshot']['version'] == EDITION
-        and current['snapshot']['version'] == '2026-12-23.1',
+        and current['snapshot']['search_version'] == '2026-12-23.1',
         'Compare the two December editions',
     )
     aliases = {x['previous_id']: x['polis_id'] for x in current['legacy_ids']}

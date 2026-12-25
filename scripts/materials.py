@@ -42,17 +42,24 @@ def xml_text(item):
 
 
 def pubmed_items(root):
-    for citation in root.findall('PubmedArticle/MedlineCitation'):
-        paper = citation.find('Article')
-        if paper is None:
+    for entry in root:
+        if entry.tag == 'PubmedArticle':
+            citation = entry.find('MedlineCitation')
+            paper = entry.find('MedlineCitation/Article')
+        elif entry.tag == 'PubmedBookArticle':
+            citation = paper = entry.find('BookDocument')
+        else:
             continue
+        if paper is None or citation is None:
+            continue
+        title = xml_text(paper.find('ArticleTitle')) or xml_text(paper.find('Book/BookTitle'))
         abstract = []
         for part in paper.findall('Abstract/AbstractText'):
             text = xml_text(part)
             if text:
                 label = part.get('Label')
                 abstract.append((label + ' · ' if label else '') + text)
-        yield citation.findtext('PMID'), xml_text(paper.find('ArticleTitle')), ' '.join(abstract)
+        yield citation.findtext('PMID'), title, ' '.join(abstract)
 
 
 def pubmed(ids):
@@ -371,10 +378,20 @@ def read_cache(path, d):
     return result
 
 
+def carry_forward(path, d):
+    """Reuse an unchanged search. Validate every key and source URL and retain retrieval times."""
+    snapshot = d['snapshot']
+    previous = dict(d, snapshot=dict(snapshot, version=snapshot['search_version']))
+    old = read_cache(path, previous)
+    return [dict(row, edition=snapshot['version']) for row in old.values()]
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('output', type=Path)
-    parser.add_argument(
+    source = parser.add_mutually_exclusive_group()
+    source.add_argument('--from-search', type=Path, help='Reuse the complete source edition cache offline')
+    source.add_argument(
         '--retry', type=Path, help='Keep available text and retry missing records for the same edition'
     )
     args = parser.parse_args()
@@ -382,10 +399,13 @@ def main():
         path = private(args.output)
         require(not path.exists(), 'Choose a new local output file')
         d = catalog()
-        old = read_cache(args.retry, d) if args.retry else {}
-        rows = build_rows(
-            candidates(d), d['snapshot']['version'], datetime.now(timezone.utc).isoformat(), old
-        )
+        if args.from_search:
+            rows = carry_forward(args.from_search, d)
+        else:
+            old = read_cache(args.retry, d) if args.retry else {}
+            rows = build_rows(
+                candidates(d), d['snapshot']['version'], datetime.now(timezone.utc).isoformat(), old
+            )
         path.parent.mkdir(parents=True, exist_ok=True)
         with path.open('x', encoding='utf-8', newline='') as f:
             f.write(as_csv(HEADER, rows))

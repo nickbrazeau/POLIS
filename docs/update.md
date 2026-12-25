@@ -23,6 +23,12 @@ python3 -m venv .venv
 .venv/bin/python tests/browser_check.py --channel chromium
 ```
 
+### Focused editions
+
+The catalog version may advance without a new search. Preserve the archived [source snapshot](../data/review/history/2026-12-23.1/snapshot.json), the [run](../data/review/history/2026-12-23.1/run.json) and the original retrieval times. Use `scripts/materials.py --from-search` only on the unchanged source edition. A separate `focus_version` identifies the [prioritization record](../data/review/history/2026-12-25.1/focus.json). See the [recount procedure](ai-screening.md#reproducing-the-checks).
+
+Run `python3 scripts/sample_sheets.py` for live aggregate comparisons, or pass selected accessions. Check changed totals, new visits, missing group labels and series overlap before revising a preference. Keep all published and retired votes traceable. A new queue needs separate routing and evidence checks before assigning new work. List a report only if both first AI readers advanced it, because a listed report skips the human first screen. Do not copy a previous routing result onto changed keys. Archive the previous prioritization and document changes in the [release history](../CHANGELOG.md).
+
 ## 2. Capture the next search
 
 The proposed schedule is quarterly and event-driven. Start from a passing checkout. Record the prior commit, reason for the run, protocol version, UTC date and responsible reviewer. Run all searches even when looking for changes since a given date. Indexes can add older papers or revise existing records.

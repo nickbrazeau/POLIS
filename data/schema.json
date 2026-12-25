@@ -1,5 +1,6 @@
 {
-  "protocol_version": "1.1",
+  "scope_version": "1.1",
+  "protocol_version": "1.2",
   "scope": "Longitudinal human host response to controlled influenza infection or trial-assigned influenza vaccination",
   "columns": {
     "studies.csv": [
@@ -316,6 +317,47 @@
       "category",
       "meaning",
       "caution"
+    ],
+    "review/sample_sheets.csv": [
+      "accession",
+      "person",
+      "visit",
+      "subset",
+      "reference",
+      "follow_up",
+      "arm_field",
+      "source_rows",
+      "samples",
+      "unlabelled",
+      "person_labels",
+      "distinct_pairs",
+      "repeated_labels",
+      "reference_plus_two",
+      "missing_arm",
+      "changing_arm",
+      "checked_on"
+    ],
+    "review/shortlist.csv": [
+      "track",
+      "exposure",
+      "name",
+      "pmid",
+      "study_ids",
+      "accession",
+      "companion",
+      "profile",
+      "locator",
+      "question",
+      "trial",
+      "claim_ids",
+      "label_basis"
+    ],
+    "review/challenge_leads.csv": [
+      "database",
+      "identifier",
+      "finding",
+      "locator",
+      "assessment"
     ]
   }
 }

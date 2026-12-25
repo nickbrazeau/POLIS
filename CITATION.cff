@@ -4,8 +4,8 @@ title: "POLIS influenza challenge and vaccination catalog"
 message: "Cite the catalog version and commit used. Also cite the original investigators and data repositories."
 authors:
   - name: "POLIS contributors"
-version: "2026-12-23.1"
-date-released: 2026-12-23
+version: "2026-12-25.1"
+date-released: 2026-12-25
 url: "https://github.com/nickbrazeau/POLIS"
 repository-code: "https://github.com/nickbrazeau/POLIS"
 license: CC-BY-4.0

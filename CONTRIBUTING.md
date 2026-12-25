@@ -12,40 +12,38 @@ Do not submit identifiable information, participant or sample-level records, unp
 
 ## Prepare local review material
 
-[Protocol 1.1](docs/protocol.md) remains active. The [v2 draft](docs/protocol-v2-draft.md) records the scope decision and the work that precedes formal screening. The following commands use example codes, never assigned identities. They require Python 3.10 or newer. The first command retrieves public bibliographic metadata over the network. Use a Python installation with a current certificate store.
+Use [protocol 1.2](docs/protocol.md). The [reading list](catalog/shortlist.md) assigns 13 reports. The full search queue preserves the other leads. Keep source text, drafts and working decisions in a private directory. The public repository ignores `.work/`.
 
 ```sh
+umask 077
 python3 scripts/materials.py .work/neutral.csv
-python3 scripts/calibration.py prepare .work/neutral.csv .work/practice.csv
 ```
 
-The first file holds public source identifiers and links, headings or titles, summaries, retrieval time, edition and missing-text reasons. Retrieval errors produce a nonzero exit **after** writing the file. Inspect the status counts. Retry incomplete lookups with `python3 scripts/materials.py .work/retry.csv --retry .work/neutral.csv` and use the final reviewed path for every subsequent command. Partial records need a manual source check. The timestamp identifies the retrieval run, not a publication date. A cached record retains its prior timestamp. The file contents can change upstream. Preserve the exact local copy and its checksum with the review team. Avoid submitting text, credentials, personal identifiers or unreviewed worksheets to GitHub. Keep licensed or sensitive materials outside the checkout under appropriate controls.
-
-Give both reviewers separate copies of the **same** practice file. Neither the comparison nor individual files should be visible to the other reviewer before lock. Enter an assigned public code, a screen decision, any exclusion reason, any duplicate target, a precise locator and decision date for each row. Leave source links and retrieved fields intact. The tool rejects incomplete, changed or repeated records, identical reviewer codes and use of practice files as formal submissions.
-
-```sh
-python3 scripts/calibration.py compare .work/neutral.csv .work/practice-report.json .work/practice-A.csv .work/practice-B.csv
-```
-
-Keep the discrepancy list and reviewer codes local. Report the two strata separately, including undefined estimates. For a new round use the same new `--seed` for preparation and comparison. Document any repeated records. Verify actual independence outside the software.
+This creates a local source cache. Missing text for a record outside the assignment need not delay the current reports. For any assigned record with incomplete text, follow the original source and keep uncertainty explicit. If the search is unchanged, you can instead pass `--from-search PATH` to reuse a complete cache from the recorded search edition. The command checks every identifier and URL before relabeling the edition. It keeps the original retrieval times.
 
 ## Screen a frozen edition
 
-The [screening queue](catalog/screening.csv) shows current progress. The [review guide](data/review/README.md) defines each column, stage and workload. Use the [vaccination rules](docs/vaccination.md) for vaccine and mixed trials. It includes citations, registries, deposits and related records. The review lead should identify two reviewers, allocate distinct public codes and record the commit used. Run the following commands in that same checkout. Replace example codes with the assigned codes.
+Use two distinct, consenting humans. `R01` and `R02` are illustrative codes. Assign each only once per round. Give each reader a separate, unmarked worksheet or offline form. Do not distribute the source cache. The form contains the selected records only.
 
 ```sh
-python3 scripts/screening.py export .work/initial-A.csv --reviewer R01 --material .work/neutral.csv
-python3 scripts/screening.py export .work/initial-B.csv --reviewer R02 --material .work/neutral.csv
+python3 scripts/screening.py export .work/full-A.csv --reviewer R01 --material .work/neutral.csv
+python3 scripts/screening.py export .work/full-B.csv --reviewer R02 --material .work/neutral.csv
+python3 scripts/reading_form.py .work/full-A.csv .work/reader-A.html
+python3 scripts/reading_form.py .work/full-B.csv .work/reader-B.html
 ```
 
-For a shared workload add `--batch 1/40` to **both** commands, then use `2/40` through `40/40` for the other pairs or sessions. Use a new output name for each worksheet. Assign every batch to two distinct people. The exporter uses the full sorted queue, so a later adjudication or a first vote cannot shift other records between batches. Keep the same edition and batch count. Worksheet preparation and prioritization cannot supply a vote.
+Both AI readers advanced every listed report, so people start with the full evidence. Read the report, its supplements and the linked series or trial. Open the HTML locally in a browser. The form links those public records and lists four points to settle. It records the date on edit and requires a source location and rationale. Drafts are private to the browser profile and file when storage is available. Each download includes only completed decisions. Return the latest CSV once, using the assigned code. The merge example below calls the two returned files `returned-A.csv` and `returned-B.csv`. Never publish a private HTML file or a worksheet with abstracts.
+
+A person assessing one record at one stage uses one reading. Each report needs two, and a third if the two people disagree. The 13 reports take 26 readings and at most 39 across the team. Count any other readings, including retired votes, in `other_reads` in [snapshot.json](data/review/snapshot.json). The software cannot count work outside the ledger unless it is recorded. Stop at 50. The original 100-record calibration exercise and large AI audit are outside this round. Resolve ambiguous rules after the first independent decisions.
+
+Optionally split the selected reports between pairs by applying the same `--batch 1/2` to both exports and `--batch 2/2` to the other pair. Do not assign the same record twice to the same reviewer. Without a batch the reading order follows the public list.
 
 Both link-only and augmented exports identify the edition. Use a separate file per reviewer, stage and role. An unversioned decision ledger cannot substitute for a returned worksheet. Store review drafts and proposed imports under `.work/` or in an approved location outside the checkout.
 
 Reviewers work independently until both sets of decisions are locked. Provide each reviewer only their worksheet and the protocol. The worksheets omit existing judgments and study classifications. Public sources and the catalog itself remain accessible, so the tool alone cannot guarantee blinding.
 
-- Preserve `database`, `identifier`, `stage`, `role` and `reviewer`. Codes must be 2–20 uppercase letters, digits, underscores or hyphens and start with a letter.
-- Initial `screen` decisions are `advance` or `exclude`. Full-evidence `full` decisions are `include`, `exclude`, `unclear` or `unavailable`.
+- Preserve `database`, `identifier`, `stage`, `role` and `reviewer`. Use 2–20 uppercase letters, digits, underscores or hyphens, beginning with a letter. Codes starting with `AI` are reserved and cannot vote.
+- Full-evidence `full` decisions are `include`, `exclude`, `unclear` or `unavailable`. Listed reports use only these. Initial `screen` decisions are `advance` or `exclude`. They apply to records outside the list, and nobody is assigned one in this round.
 - For `exclude`, give one `reason` from the [ordered list](docs/protocol.md). For `duplicate`, specify the retained `duplicate_database` and `duplicate_identifier`. Do not chain duplicates.
 - Confirm or update `source_url` to a stable, public HTTPS source. Supply `locator` with the evidence location and a short rationale. Add `decided_on` as YYYY-MM-DD. For unavailable reports record the retrieval attempt. Leave unassessed rows untouched.
 - Keep public fields concise and free of personal identifiers. Use UTF-8 CSV. Preserve numeric identifiers and date precision when using spreadsheet software.
@@ -53,32 +51,30 @@ Reviewers work independently until both sets of decisions are locked. Provide ea
 Stage completed votes locally. The merge reads the current published decision ledger and the new worksheet files. It ignores untouched rows, checks the edition for enriched sheets, strips bibliographic text and validates completed entries. It refuses to overwrite an existing output. Do not paste text into a public locator. Reviewers should use source pointers and concise original explanations.
 
 ```sh
-python3 scripts/screening.py merge .work/initial-reviewed.csv .work/initial-A.csv .work/initial-B.csv
+python3 scripts/screening.py merge .work/reviewed.csv .work/returned-A.csv .work/returned-B.csv
 ```
 
-Check the resulting diff and public content. After review, promote the validated file to [decisions.csv](data/review/decisions.csv), update the snapshot date and version, and rebuild. Use the same edition of the updated ledger when preparing the next stage. Do not merge previously promoted votes a second time.
+Check the resulting diff and public content. After review, promote the validated file to [decisions.csv](data/review/decisions.csv), update the snapshot date and version, and rebuild. Prepare the adjudication sheet from the updated ledger. Do not merge previously promoted votes a second time.
 
 ```sh
-python3 scripts/screening.py export .work/initial-conflicts.csv --reviewer R03 --role adjudicator
-python3 scripts/screening.py export .work/full-A.csv --reviewer R01 --stage full
-python3 scripts/screening.py export .work/full-B.csv --reviewer R02 --stage full
+python3 scripts/screening.py export .work/conflicts.csv --reviewer R03 --role adjudicator
 ```
 
-A third reviewer can adjudicate only conflicts and must be distinct from both original reviewers. Retain original votes and the explanation for the resolution. Full worksheets contain only records advanced through the initial stage. Regenerate them for newly advanced records after adjudication. Repeat the merge and review steps for each stage. Use `--stage full --role adjudicator` for full-evidence disagreements.
+A third reviewer can adjudicate only conflicts and must be distinct from both original reviewers. This sheet lists the disputed reports only. Return it and merge it in the same way. Retain the original votes and the explanation for the resolution.
 
 If new evidence changes an existing judgment, record the reason in [the change log](CHANGELOG.md). Preserve the prior version in Git. Reopen the affected stage in a reviewed change, retire dependent decisions for that record from the active ledger, and obtain new independent decisions. Identify related records or duplicate targets that also require review.
 
 The reopening command stages a proposed active ledger, retired votes and a dated event with a digest of the previous normalized ledger. For example, the following command would work only if that identifier had a full-stage decision.
 
 ```sh
-python3 scripts/screening.py reopen .work/reopened PubMed 27094330 --stage full --reviewer R03 --reason "Newly available correction"
+python3 scripts/screening.py reopen .work/reopened PubMed 26801061 --stage full --reviewer R03 --reason "Newly available correction"
 ```
 
-A screen reopening retires dependent full decisions. A full reopening retains valid initial screening. Reconsider any decision that cited an affected duplicate target. Inspect the three files and any related reports. Preserve the approved, sanitized history with the prior edition and document the review in the change log before replacing the active ledger.
+When promoting a reopening, carry `other_reads_after_reopening` from the event into the new snapshot’s `other_reads`. A screen reopening retires dependent full decisions. A full reopening retains valid initial screening. Reconsider any decision that cited an affected duplicate target. Inspect the three files and any related reports. Preserve the approved, sanitized history with the prior edition and document the review in the change log before replacing the active ledger.
 
-### Proposed AI first reading
+### AI-assisted prioritization
 
-The [proposal](docs/ai-screening.md#commands) lists the commands that prepare batches for two AI readers, freeze their answers, name the planned human readers, write one blinded worksheet for each, seal the returned decisions and publish the check. Protocol 1.1 stays in force until the owner adopts the proposal and the audit is complete. Commit and push every change before the calibration round and the first worksheet. The `worksheet`, `seal` and `publish` commands start only when every file in the repository is committed, apart from the paths `.gitignore` names. The first worksheet marks the run record, and the mark fixes the samples and the readers. Run the build, commit and push after each worksheet, after the seal and after publication. Treat the worksheet like any other first-stage worksheet and keep it under `.work/`. **A reader opens nothing in the run folder.** Its answer table, sample lists, batch keys and summary counts all reveal AI answers. The `worksheet` command writes the sheet without showing any of them, and the `progress` command tells a reader only how many rows are still undecided. Each planned reader decides every row. On this sheet use `duplicate` only for the same evidence item, as the protocol defines it, and only when the record to keep is also on the sheet. Otherwise decide the record on its own text and name the other one in the locator. `seal` then fixes the decisions in the run record and counts nothing. `publish` counts the sealed decisions once and releases them with the answer table. Do not merge such a worksheet into the ledger. The ledger still follows protocol 1.1, as the proposal explains.
+The [method and verification commands](docs/ai-screening.md) explain the two completed readings and the limits of the resulting selection. The historical audit commands cannot issue worksheets for this edition. The CSV merge rejects votes outside the focused assignment. Verify consent, independence and cumulative workload before recording votes.
 
 ## Check individual claims and release links
 

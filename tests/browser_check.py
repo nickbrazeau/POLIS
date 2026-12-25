@@ -2,13 +2,21 @@
 """Optional Playwright test of the local catalog. No server, internet or test data required."""
 
 import argparse
+from collections import Counter
 import csv
+from datetime import date
 import json
 from pathlib import Path
+import sys
+from tempfile import TemporaryDirectory
 import xml.etree.ElementTree as ET
 from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'scripts'))
+import reading_form
+import screening
+
 CATALOG = (ROOT / 'catalog/index.html').as_uri()
 DATA = json.loads((ROOT / 'catalog/polis.json').read_text(encoding='utf-8'))
 METRICS = DATA['metrics']
@@ -25,6 +33,84 @@ def verify_sentinels(page):
     with download.value.path().open(encoding='utf-8-sig', newline='') as handle:
         rows = [row['value'] for row in csv.DictReader(handle)]
     assert rows == ["'" + v for v in cases[:4]] + cases[4:], 'CSV text escaping'
+
+
+def verify_reader(page):
+    """Exercise the private form with synthetic text. No actual votes or local caches are used."""
+    rows = [
+        dict(row, edition=DATA['snapshot']['version'], title='Example </script><b>report</b>',
+             summary='Artificial summary', retrieved_utc='2026-12-24T12:00:00Z', text_status='Available')
+        for row in list(screening.worksheet(DATA, 'QA1'))[:2]
+    ]
+    linked = reading_form.public_records(DATA)
+    with TemporaryDirectory() as tmp:
+        form = Path(tmp) / 'example.html'
+        form.write_text(reading_form.page(rows, linked), encoding='utf-8')
+
+        def choices():
+            return page.locator('input[type=radio]').evaluate_all('els => els.map(el => el.value)')
+
+        def verify_linked(row):
+            shown = page.locator('#linkedRecords a').evaluate_all(
+                'els => els.map(el => [el.textContent, el.getAttribute("href")])'
+            )
+            assert shown == [[name + ' ↗', url] for name, url in linked[screening.record_key(row)]], shown
+
+        page.goto(form.as_uri())
+        assert page.locator('#heading').inner_text() == 'Full evidence'
+        assert page.locator('#title').inner_text() == rows[0]['title']
+        assert not page.locator('#title b').count()
+        assert page.locator('#download').is_disabled()
+        assert page.locator('#questions li:visible').count() == 4
+        assert choices() == list(screening.OPTIONS['full'])
+        assert page.locator('#reason option[value="inseparable_arm"]').count() == 1
+        verify_linked(rows[0])
+        page.locator('input[value="include"]').check()
+        page.locator('#locator').fill('=1+2')
+        assert page.locator('#download').is_disabled()
+        note = 'Abstract, "results" paragraph'
+        page.locator('#locator').fill(note)
+        page.reload()
+        assert page.locator('#locator').input_value() == note
+        assert page.locator('input[value="include"]').is_checked()
+        assert page.locator('#count').inner_text() == '1 of 2 complete'
+
+        def download():
+            with page.expect_download() as event:
+                page.locator('#download').click()
+            path = event.value.path()
+            assert 'Artificial summary' not in path.read_text()
+            votes = screening.read_decisions(path, worksheet=True, edition=rows[0]['edition'])
+            # The browser dates a decision today, which can be later than the edition.
+            screening.reconcile(DATA, votes, as_of=date.today())
+            return votes
+
+        votes = download()
+        assert len(votes) == 1 and votes[0]['locator'] == note
+        page.locator('#next').click()
+        verify_linked(rows[1])
+        page.locator('input[value="exclude"]').check()
+        page.locator('#reason').select_option('duplicate')
+        page.locator('#locator').fill('Synthetic record')
+        assert page.locator('#count').inner_text() == '1 of 2 complete'
+        page.locator('#duplicate_database').fill('PubMed')
+        page.locator('#duplicate_identifier').fill(rows[0]['identifier'])
+        assert page.locator('#count').inner_text() == '2 of 2 complete'
+        assert download()[1]['duplicate_identifier'] == rows[0]['identifier']
+        page.locator('input[value="unclear"]').check()
+        new = download()[1]
+        assert new['reason'] == new['duplicate_database'] == new['duplicate_identifier'] == ''
+        assert page.evaluate('document.body.scrollWidth <= document.body.clientWidth')
+        # A different reviewer or stage must always start with a separate, empty draft.
+        for second in (dict(rows[0], reviewer='QA2'), dict(rows[0], stage='screen')):
+            form.write_text(reading_form.page([second], linked), encoding='utf-8')
+            page.reload()
+            assert page.locator('#download').is_disabled() and not page.locator('#locator').input_value()
+        # A first screen shows the title and summary alone.
+        assert page.locator('#heading').inner_text() == 'Initial screening'
+        assert choices() == list(screening.OPTIONS['screen'])
+        assert not page.locator('#reason option[value="inseparable_arm"]').count()
+        assert page.locator('#questions').is_hidden() and page.locator('#linked').is_hidden()
 
 
 def verify(page, width, deep=False):
@@ -74,6 +160,47 @@ def verify(page, width, deep=False):
     assert 'AI use and accountability' in status.inner_text()
     layout()
     status.locator('summary').click()
+    active = [row for row in DATA['reading_list'] if row['reading_order']]
+    kinds = Counter(row['exposure'] for row in active)
+    tracks = Counter(row['track'] for row in DATA['reading_list'])
+    assert page.locator('#tabs [aria-current]').get_attribute('data-tab') == 'shortlist'
+    assert rows() == len(active) == 13
+    assert page.locator('#reset').is_disabled()
+    assert 'GSE73072' in page.locator('#results tbody tr').first.inner_text()
+    if deep:
+        with save('#export').open(encoding='utf-8-sig', newline='') as handle:
+            selected = list(csv.DictReader(handle))
+        assert [r['pmid'] for r in selected] == [r['pmid'] for r in active]
+    numbers = page.locator('.stats b').all_inner_texts()
+    assert numbers == [str(n) for n in (kinds['Challenge'], kinds['Vaccine'], DATA['focused_workload']['spent'])]
+    page.locator('[data-preset="vaccine"]').click()
+    assert rows() == kinds['Vaccine'] and page.locator('#filter0').input_value() == 'Current list'
+    page.locator('[data-preset="challenge"]').click()
+    assert rows() == kinds['Challenge'] and page.locator('#filter1').input_value() == 'Challenge'
+    page.locator('#filter0').select_option('Check linkage')
+    assert rows() == tracks['Check linkage']
+    layout()
+    page.locator('#filter0').select_option('Check labels')
+    assert rows() == tracks['Check labels'] and '—' in page.locator('#results tbody').inner_text()
+    layout()
+    page.locator('#reset').click()
+    search('NCT01910519')
+    assert rows() == 1 and 'New lead' in page.locator('#results').inner_text()
+    page.locator('#results details summary').click()
+    assert 'Data and Code' in page.locator('#results').inner_text()
+    assert page.locator('#results a[href*="NCT01910519"]').count() == 1
+    page.locator('#reset').click()
+    page.locator('#filter0').select_option('Reserve')
+    assert rows() == tracks['Reserve'] == len(DATA['reading_list']) - len(active)
+    layout()
+    page.locator('#filter0').select_option('')
+    assert rows() == len(DATA['reading_list'])
+    page.locator('#reset').click()
+    assert rows() == len(active)
+    page.locator('#results [data-open="P0002"]').click()
+    assert page.locator('#detail').is_visible()
+    page.keyboard.press('Escape')
+    tab('studies')
     assert rows() == len(DATA['studies'])
     if width > 900:
         page.locator('[data-sort="6"]').click()
@@ -303,14 +430,15 @@ def verify_figure_spacing(page):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
-        '--channel', default='chrome', help='Chrome by default. Use chromium for bundled browser.'
+        '--channel', default='chrome', help='Chrome by default. Use chromium or headless-shell for bundled browsers.'
     )
     parser.add_argument(
         '--sentinels-only', action='store_true', help='Check text handling and export only'
     )
     args = parser.parse_args()
     with sync_playwright() as p:
-        browser = p.chromium.launch(channel=args.channel, headless=True)
+        channel = None if args.channel == 'headless-shell' else args.channel
+        browser = p.chromium.launch(channel=channel, headless=True)
         for w, h in [(1390, 946), (950, 800), (768, 900), (390, 844), (320, 700)]:
             issues = []
             context = browser.new_context(
@@ -327,6 +455,8 @@ def main():
             if w == 1390:
                 verify_sentinels(page)
             if not args.sentinels_only:
+                if w in (1390, 320):
+                    verify_reader(page)
                 if w == 1390:
                     verify_figure_spacing(page)
                 verify(page, w, deep=w == 1390)

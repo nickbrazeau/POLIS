@@ -165,6 +165,10 @@ def outcome(row):
     return row['decision'], row['reason'], row['duplicate_database'], row['duplicate_identifier']
 
 
+def human_code(code):
+    return re.fullmatch('[A-Z][A-Z0-9_-]{1,19}', code) and not code.startswith('AI')
+
+
 def validate_vote(row, records, as_of):
     require(
         set(row) == set(FIELDS)
@@ -178,7 +182,7 @@ def validate_vote(row, records, as_of):
     stage = row['stage']
     require(key in records, f'Unknown identifier {key}. Preserve previous records before updating.')
     require(stage in OPTIONS and row['role'] in ROLES, f'Invalid stage or role for {key}')
-    require(re.fullmatch('[A-Z][A-Z0-9_-]{1,19}', row['reviewer']), f'Invalid reviewer code for {key}')
+    require(human_code(row['reviewer']), f'Invalid reviewer code for {key}')
     decision, reason, db, target = outcome(row)
     require(decision in OPTIONS[stage], f'Invalid {stage} decision for {key}')
     require(
@@ -221,9 +225,20 @@ def consensus(votes, key):
     return ('conflict' if conflict else 'one_review' if reviewers else 'unreviewed', '', '', '')
 
 
+def listed_reports(d):
+    """Reports that two AI readers advanced and this round assigns. Editions without a reading list have none."""
+    if not d.get('focus_reading'):
+        return set()
+    from shortlist import active_keys
+
+    return set(active_keys(d))
+
+
 def reconcile(d, decisions=None, *, as_of=None):
-    """An inclusion always requires resolved screening and full-evidence stages."""
+    """An inclusion always requires resolved full evidence. Only listed reports skip a human first screen."""
     records = candidates(d)
+    listed = listed_reports(d)
+    require(listed <= records.keys(), 'A listed report is missing from the queue')
     grouped = defaultdict(list)
     if as_of is None:
         as_of = date.fromisoformat(d['snapshot']['reviewed_utc'])
@@ -235,14 +250,16 @@ def reconcile(d, decisions=None, *, as_of=None):
     for key, row in records.items():
         screen = grouped[key, 'screen']
         full = grouped[key, 'full']
+        require(not (screen and key in listed), f'{key} is on the reading list and starts at full evidence')
         status = consensus(screen, key)
         stage = 'screen'
-        if status[0] == 'advance':
+        if key in listed or status[0] == 'advance':
             stage = 'full'
             if full:
                 full_attempts += 1
                 require(
-                    min(r['decided_on'] for r in full) >= max(r['decided_on'] for r in screen),
+                    not screen
+                    or min(r['decided_on'] for r in full) >= max(r['decided_on'] for r in screen),
                     f'Full review predates screening for {key}',
                 )
             status = consensus(full, key)
@@ -280,10 +297,12 @@ def reconcile(d, decisions=None, *, as_of=None):
     unavailable = totals['full_unavailable']
     unclear = totals['full_unclear']
     # A full-evidence vote (including unavailable) is the first recorded retrieval attempt.
+    # Listed reports advance without a human first screen, so they never count as resolved by people.
     flow['stages'] = dict(
         identified=n,
+        listed=len(listed),
         screening_pending=n - advanced - screen_excluded,
-        screening_resolved=advanced + screen_excluded,
+        screening_resolved=advanced - len(listed) + screen_excluded,
         screening_excluded=screen_excluded,
         advanced=advanced,
         awaiting_first_attempt=advanced - full_attempts,
@@ -334,11 +353,19 @@ def batch_rows(records, batch):
     return sorted(records, key=record_key)[i - 1::n]
 
 
-def worksheet(d, reviewer, stage='screen', role='reviewer', *, batch=None):
-    require(re.fullmatch('[A-Z][A-Z0-9_-]{1,19}', reviewer), 'Use an uppercase reviewer code')
+def worksheet(d, reviewer, stage=None, role='reviewer', *, batch=None):
+    require(human_code(reviewer), 'Use an uppercase human reviewer code')
+    focused = bool(d.get('focus_reading'))
+    stage = stage or ('full' if focused else 'screen')
     require(stage in OPTIONS and role in ROLES, 'Invalid stage or role')
+    require(stage == 'full' or not focused, 'Listed reports start at full evidence. Use --stage full')
     seen = {record_key(r) for r in d['decisions'] if r['stage'] == stage and r['reviewer'] == reviewer}
     records, _ = reconcile(d)
+    if focused:
+        from shortlist import active_keys, check_budget
+        check_budget(d, d['decisions'])
+        frame = {record_key(r): r for r in records}
+        records = [frame[k] for k in active_keys(d)]
     allowed = ['conflict'] if role == 'adjudicator' else ['unreviewed', 'one_review']
     for r in batch_rows(records, batch):
         if r['stage'] == stage and r['status'] in allowed and record_key(r) not in seen:
@@ -377,7 +404,7 @@ def reopen(d, key, stage, reviewer, reason, as_of):
         stage in OPTIONS and any(record_key(r) == key and r['stage'] == stage for r in votes),
         'No votes for this record and stage',
     )
-    require(re.fullmatch('[A-Z][A-Z0-9_-]{1,19}', reviewer), 'Invalid responsible reviewer code')
+    require(human_code(reviewer), 'Invalid responsible reviewer code')
     require(
         reason.strip() == reason
         and reason
@@ -421,18 +448,20 @@ def reopen(d, key, stage, reviewer, reason, as_of):
         retired_votes=len(retired),
         review_status=flow,
     )
+    if d.get('focus_reading'):
+        event['other_reads_after_reopening'] = d['snapshot']['other_reads'] + len(retired)
     return retained, retired, event
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest='command', required=True)
-    export = commands.add_parser('export', help='Write an independent worksheet')
+    export = commands.add_parser('export', help='Write a focused independent worksheet')
     export.add_argument('output', type=Path)
     export.add_argument('--reviewer', required=True)
-    export.add_argument('--batch', metavar='I/N', help='One of N fixed batches in this edition (e.g. 1/40)')
+    export.add_argument('--batch', metavar='I/N', help='One of N fixed batches of shortlisted reports (e.g. 1/2)')
     export.add_argument('--material', type=Path, help='Local cache prepared by materials.py')
-    export.add_argument('--stage', choices=OPTIONS, default='screen')
+    export.add_argument('--stage', choices=OPTIONS, help='Listed reports start at full, the default here')
     export.add_argument('--role', choices=ROLES, default='reviewer')
     merge = commands.add_parser('merge', help='Validate new worksheets against the current decisions')
     merge.add_argument('output', type=Path)
@@ -490,7 +519,10 @@ def main():
                 for v in read_decisions(path, worksheet=True, edition=d['snapshot']['version'])
             ]
             require(votes, 'No completed decisions were supplied')
+            from shortlist import check_budget
+
             rows = d['decisions'] + votes
+            check_budget(d, rows)
             _, flow = reconcile(d, rows, as_of=date.today())
             print(flow)
         args.output.parent.mkdir(exist_ok=True, parents=True)
