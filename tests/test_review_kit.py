@@ -22,7 +22,7 @@ from relationships import edges, scope_rows
 from render import selection_flow
 import screening as s
 
-D = catalog()
+D = catalog(unread=True)
 EDITION = D['snapshot']['version']
 FRAME = s.candidates(D)
 DAY = date(2026, 12, 22)
@@ -284,6 +284,7 @@ class FlowAndGroups(unittest.TestCase):
                 screening_excluded=1,
                 advanced=6 + listed,
                 awaiting_first_attempt=1 + listed,
+                later=0,
                 full_attempt_recorded=5,
                 full_review_pending=1,
                 unavailable=1,

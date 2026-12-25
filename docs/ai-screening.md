@@ -1,30 +1,26 @@
-# How the first reports were selected
+# How AI agents read titles and summaries, and how the first 13 reports were chosen
 
-**Protocol 1.2 · 25 December 2026** · [Reading list](../catalog/shortlist.md) · [Eligibility](protocol.md#eligibility-for-the-first-synthesis) · [Instructions for reviewers](../CONTRIBUTING.md#screen-a-frozen-edition)
+**Protocol 1.3 · 25 December 2026** · [The 13 reports](../catalog/shortlist.md) · [Eligibility](protocol.md#eligibility-for-the-first-synthesis) · [Answers for every record](../data/review/title_screen.csv)
 
-The review owner adopted AI-assisted first screening and asked for high-quality challenge studies within a team limit of 50 human readings. The list holds 13 reports: every controlled infection entry in the catalog with an open primary dataset, and four examples of assigned vaccine trials. It favors open, clearly described series and can miss valid studies. **Sensitivity and precision are unknown.** No AI answer includes or excludes a report.
+Two pairs of AI agents read the titles and summaries of the queue on 23 and 25 December. At first their answers only set priorities for people. Under [protocol 1.3](protocol.md#independent-screening) they are the first stage of the review. **Nobody has checked them. Sensitivity and precision are unknown.**
 
 ## What happened to the 3,969 records?
 
-The [23 December search and supplementary routes](../catalog/review-progress.md) supplied the identifiers. The prioritization on 25 December used that same queue.
-
-| Step | Records | Interpretation |
+| Step | Records | Result |
 | --- | ---: | --- |
-| First reading | 3,964 | Two models received text for 3,692 records with a title and summary and 272 with a title only. Five records lacked usable text. |
-| Set aside for this pass | 1,965 | Both models suggested exclusion and no routing safeguard applied. No person has checked these records. They stay in the queue as unreviewed. |
-| Second reading | 1,999 | 1,205 provisional advances plus 799 in the original human route, less the five without text. Two models read each record again for exposure, measurement and design. |
-| Possible controlled infection and a host profile | 109 | 95 already had a catalog link. The [remaining 14](../catalog/shortlist.md#challenge-leads-without-an-existing-link) include ten reanalyses. No new qualifying series was established from these leads. |
-| Human assignment | 13 | Nine controlled infection reports from the 109 and four assigned vaccine reports from a separate group of 277. Each assignment is one PMID. |
+| First reading | 3,964 | Two models read 3,692 records with a title and summary and 272 with a title only. Five records had no usable text. |
+| Excluded in the first reading | 1,965 | Both models excluded the record and no safeguard applied. |
+| Second reading | 1,999 | Two models read every other record again for exposure, measurement and design. |
+| Excluded in the second reading | 516 | Both models found no exposure given by a study (493), or both called the record a review (23). |
+| Advanced | 1,488 | 461 on controlled infection, 868 on assigned vaccines, 154 with an unclear exposure and 5 without text. |
 
-All counts above are **source records**. A report, registration, deposit, mirror and reanalysis can concern the same people. The [aggregate results](../catalog/shortlist.md#how-the-ai-readings-informed-selection) account for all five groups from the second reading. The remaining 3,956 queue records have no human assignment in this round. No record has been formally excluded on these counts.
-
-**People start at full evidence.** The adopted rule skips a human first reading when both AI readers advance a record. Both advanced all 13 listed reports. In this round the software applies the rule to those reports only. The other provisional advances wait without an assignment.
+All counts are **source records**. A report, registration, deposit, mirror and reanalysis can concern the same people. Of the 868 vaccine records, 591 mention only conventional outcomes and wait for a later round.
 
 ### First reading
 
 Claude Sonnet 5.5 and Claude Opus 5.5 received the [first instructions](ai-screening-instructions.md), with distinct instructions on how to approach uncertainty. They saw the database and the available bibliographic text. The software withheld search routes, prior judgments and catalog links. It set a record aside only when both proposed exclusion. Missing text, short summaries, known catalog links and exposure terms conflicting with a suggested wrong-exposure exclusion could prevent that routing.
 
-The answers were combined four times as safeguards changed. The [first run record](../data/review/history/2026-12-23.1/ai-screening/run.json) preserves the instructions, model names, timings, routing changes, digests and original audit proposal. The proposal called for 1,199 records per reviewer. Its planned human audit was never run. The [earlier design and its statistical assumptions](https://github.com/nickbrazeau/POLIS/blob/e7ad08036e245a7f2eb7d6172995c02af2c3e1db/docs/ai-screening.md) are retained for provenance. This focused round retires the proposed 0.95 recall target. It cannot test that target.
+The answers were combined four times as safeguards changed. The [first run record](../data/review/history/2026-12-23.1/ai-screening/run.json) preserves the instructions, model names, timings, routing changes, digests and original audit proposal. The proposal called for people to read 1,199 records each. That audit was never run. The [earlier design and its statistical assumptions](https://github.com/nickbrazeau/POLIS/blob/e7ad08036e245a7f2eb7d6172995c02af2c3e1db/docs/ai-screening.md) are retained for provenance. The proposed 0.95 recall target has been retired. Nothing here can test it.
 
 One of the five records without text was [PMID 39869726](https://www.ncbi.nlm.nih.gov/books/NBK611309/), a horizon scan. It arrived as a PubMed book document, which the original journal-article parser skipped. A later check recovered its title and summary. Future retrievals handle that format. We left the historical inputs and counts unchanged.
 
@@ -36,7 +32,7 @@ The [grouping rules](../scripts/ai_focus.py) first defer pairs agreeing on no ex
 
 The models agreed on exposure for 1,910 of 1,999 records. Shared training, common instructions, incomplete text and a single provider allow correlated errors. Agreement does not establish accuracy. Neither model’s estimates of participants or visits supply the sample counts below.
 
-## What made a report a priority?
+## How were the 13 reports chosen?
 
 The list is a **curated selection** from these leads. We set the preferences after inspecting the evidence, so they describe the checks on the chosen reports. They do not rank every eligible report.
 
@@ -45,22 +41,16 @@ The list is a **curated selection** from these leads. We set the preferences aft
 3. **A traceable profile.** Use a documented field, or a pattern in the sample title or description, to identify the person and the visit within one series. Select the relevant group first. Require both labels for every selected row. Do not join people across studies, tissues or accessions. Repeat files and assays of one visit cannot create a follow-up.
 4. **Serial coverage.** Require at least 10 distinct labels with a reference visit and at least two different later visits, representing at least 80% of usable labels in that series. The denominator includes people appearing only once. Reference and later visits use separate lists of source values. A reference value does not guarantee a pre-intervention measurement. Verify its timing against the report.
 5. **Study identity.** Start with the Duke, ITS and Oxford reports, where the groups are clearest. Next come four reports with returning volunteers, mixed protocols, a registration discrepancy or a patient number that restarts in each group. Keep companion series separate. Resolve missing or changing group labels, overlap and the identity of the exposure before collation.
-6. **Missing keys.** Two challenge reports have open data but no confirmed public key to people and visits. We list them without a coverage figure. Both reports describe repeated measurements, and one profiled 114 people, more than any other report on the list. A reader should look for the key.
+6. **Missing keys.** Two challenge reports have open data but no confirmed public key to people and visits. We list them without a coverage figure. Both reports describe repeated measurements, and one profiled 114 people, more than any other report on the list. A later check should look for the key.
 7. **Assigned vaccine.** Four trials follow. They are examples from a much larger group, not a complete set. Two are new leads without a POLIS ID. A nasal vaccine trial stays in reserve, because its expression series has only two visits.
 
-**One open question on vaccines.** The two new leads test an H5N1 vaccine and a chimeric vaccine. The [AI instructions](ai-screening-instructions.md) counted any influenza vaccine. The [eligibility table](protocol.md#eligibility-for-the-first-synthesis) names seasonal, multivalent and live attenuated vaccines and leaves the others open. Both reports stay on the list until the review owner decides. Settle this before anyone reads them.
+**Other influenza vaccines count.** The two new leads test an H5N1 vaccine and a chimeric vaccine. Protocol 1.2 left open whether such vaccines qualify. Protocol 1.3 includes any influenza vaccine that a study gives, labeled by type.
 
 A public sheet makes verification feasible. It cannot establish low risk of bias, complete follow-up, comparability across groups or permission to pool data. The [appraisal domains](protocol.md#extraction-appraisal-and-synthesis) still apply. A study with two visits or restricted data can remain eligible. Labels may identify people imperfectly, and one label can represent an episode instead of a person. Keep raw row counts, person–visit pairs, label counts and enrollment distinct.
 
-## How the 50 readings are counted
-
-One reading is one person assessing one report at one stage. Two people read all 13 reports independently, which takes 26 readings. A third person settles at most one disagreement per report, another 13. The maximum is **39**. Earlier attempts, reopened decisions and any separate calibration readings count against the same ceiling. Keep an explicit count of work outside the active ledger. Do not assign a reserve automatically or start another task that would exceed the ceiling.
-
-Reviewers receive neutral source material without AI answers, priorities, other reviewers’ decisions or selection notes. The private form links the public series and trial for each report. The public list is visible, so prior exposure should be disclosed. The [decision ledger](../data/review/decisions.csv) accepts independent human votes only. One vote never propagates to a linked accession, a similar report or another study arm.
-
 ## Reproducing the checks
 
-A clean clone can rebuild the list, match its citations and verify the budget, group arithmetic and saved counts offline. A live sample check requests public metadata only. It prints aggregate counts and reports drift without rewriting the tables.
+A clean clone can rebuild the list, match its citations, derive every title-stage outcome from the four published answers and verify the saved counts offline. A live sample check requests public metadata only. It prints aggregate counts and reports drift without rewriting the tables.
 
 ```sh
 make verify-edition
@@ -74,4 +64,4 @@ python3 scripts/ai_focus.py .work/reviewer/review-2026-12-23.1/materials.csv \
   .work/ai-screen/run-1/ledger.csv .work/ai-screen/focus-1
 ```
 
-The [sample sheet rules](../data/review/sample_sheets.csv), [report choices](../data/review/shortlist.csv) and [unlinked leads](../data/review/challenge_leads.csv) are editable evidence. The [generated CSV](../catalog/shortlist.csv) joins these choices to review status and public URLs. Keep source abstracts, model answers, participant labels, private forms and working votes outside version control. New model runs may differ.
+The [sample sheet rules](../data/review/sample_sheets.csv), [report choices](../data/review/shortlist.csv) and [unlinked leads](../data/review/challenge_leads.csv) are editable evidence. The [generated CSV](../catalog/shortlist.csv) joins these choices to review status and public URLs. Source abstracts, model notes and participant labels stay outside version control. New model runs may differ.

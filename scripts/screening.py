@@ -12,7 +12,7 @@ from pathlib import Path
 import re
 from urllib.parse import quote
 
-from catalog import catalog, indexed, public_url, require
+from catalog import ROOT, catalog, indexed, public_url, require
 
 LINKS = {
     'PubMed': 'https://pubmed.ncbi.nlm.nih.gov/{}/',
@@ -44,6 +44,7 @@ QUEUE = (
     'url',
     'route',
     'query_ids',
+    'group',
     'stage',
     'status',
     'reason',
@@ -169,7 +170,20 @@ def human_code(code):
     return re.fullmatch('[A-Z][A-Z0-9_-]{1,19}', code) and not code.startswith('AI')
 
 
-def validate_vote(row, records, as_of):
+def validate_reviewers(d):
+    """Name every AI agent by provider, model and instructions. People stay codes unless they consent."""
+    for r in indexed(d.get('reviewers') or [], 'code').values():
+        require(
+            re.fullmatch('AI-[A-Z][0-9]', r['code'])
+            and r['role'] in ROLES
+            and r['stage'] in OPTIONS
+            and all(r[k] for k in ('provider', 'model', 'settings', 'task'))
+            and (ROOT / (r['instructions'] or 'missing')).is_file(),
+            f'Incomplete entry for reviewer {r["code"]}',
+        )
+
+
+def validate_vote(row, records, as_of, agents=()):
     require(
         set(row) == set(FIELDS)
         and all(
@@ -182,7 +196,9 @@ def validate_vote(row, records, as_of):
     stage = row['stage']
     require(key in records, f'Unknown identifier {key}. Preserve previous records before updating.')
     require(stage in OPTIONS and row['role'] in ROLES, f'Invalid stage or role for {key}')
-    require(human_code(row['reviewer']), f'Invalid reviewer code for {key}')
+    require(
+        human_code(row['reviewer']) or row['reviewer'] in agents, f'Invalid reviewer code for {key}'
+    )
     decision, reason, db, target = outcome(row)
     require(decision in OPTIONS[stage], f'Invalid {stage} decision for {key}')
     require(
@@ -238,15 +254,26 @@ def listed_reports(d):
 
 
 def reconcile(d, decisions=None, *, as_of=None):
-    """An inclusion always requires resolved full evidence. Only listed reports skip a human first screen."""
+    """An inclusion always requires resolved full evidence. Two people can overrule the title screen."""
+    from title_screen import LATER, outcomes
+
     records = candidates(d)
-    listed = listed_reports(d)
+    title = outcomes(d)
+    groups = {record_key(r): r['group'] for r in d.get('title_screen') or ()}
+    # Without a title screen only the listed reports, which both AI readers advanced, start at full evidence.
+    listed = set() if title else listed_reports(d)
     require(listed <= records.keys(), 'A listed report is missing from the queue')
+    agents = {r['code']: r for r in d.get('reviewers') or ()}
     grouped = defaultdict(list)
     if as_of is None:
         as_of = date.fromisoformat(d['snapshot']['reviewed_utc'])
     for row in d['decisions'] if decisions is None else decisions:
-        validate_vote(row, records, as_of)
+        validate_vote(row, records, as_of, agents)
+        agent = agents.get(row['reviewer'])
+        require(
+            not agent or (agent['stage'], agent['role']) == (row['stage'], row['role']),
+            f'{row["reviewer"]} voted outside its role for {record_key(row)}',
+        )
         grouped[record_key(row), row['stage']].append(row)
     totals, exclusions, duplicates = Counter(), Counter(), {}
     full_attempts = 0
@@ -254,7 +281,7 @@ def reconcile(d, decisions=None, *, as_of=None):
         screen = grouped[key, 'screen']
         full = grouped[key, 'full']
         require(not (screen and key in listed), f'{key} is on the reading list and starts at full evidence')
-        status = consensus(screen, key)
+        status = title[key] if key in title and not screen else consensus(screen, key)
         stage = 'screen'
         if key in listed or status[0] == 'advance':
             stage = 'full'
@@ -266,10 +293,13 @@ def reconcile(d, decisions=None, *, as_of=None):
                     f'Full review predates screening for {key}',
                 )
             status = consensus(full, key)
+            if status[0] == 'unreviewed' and groups.get(key) == LATER:
+                status = ('later', '', '', '')
         else:
             require(not full, f'Full review without resolved advancement for {key}')
         decision, reason, target_db, target_id = status
         row.update(
+            group=groups.get(key) or '',
             stage=stage,
             status=decision,
             reason=reason,
@@ -299,8 +329,8 @@ def reconcile(d, decisions=None, *, as_of=None):
     full_excluded = totals['full_exclude']
     unavailable = totals['full_unavailable']
     unclear = totals['full_unclear']
+    later = totals['full_later']
     # A full-evidence vote (including unavailable) is the first recorded retrieval attempt.
-    # Listed reports advance without a human first screen, so they never count as resolved by people.
     flow['stages'] = dict(
         identified=n,
         listed=len(listed),
@@ -308,7 +338,8 @@ def reconcile(d, decisions=None, *, as_of=None):
         screening_resolved=advanced - len(listed) + screen_excluded,
         screening_excluded=screen_excluded,
         advanced=advanced,
-        awaiting_first_attempt=advanced - full_attempts,
+        later=later,
+        awaiting_first_attempt=advanced - full_attempts - later,
         full_attempt_recorded=full_attempts,
         full_review_pending=full_attempts - unavailable - unclear - full_excluded - included,
         unavailable=unavailable,
@@ -334,6 +365,7 @@ def reconcile(d, decisions=None, *, as_of=None):
             stages[key]
             for key in (
                 'screening_pending',
+                'later',
                 'awaiting_first_attempt',
                 'full_review_pending',
                 'unavailable',
@@ -356,6 +388,12 @@ def batch_rows(records, batch):
     return sorted(records, key=record_key)[i - 1::n]
 
 
+def open_records(d):
+    """Records at full evidence that still need a vote in this round."""
+    waiting = ('unreviewed', 'one_review', 'conflict')
+    return {record_key(r) for r in reconcile(d)[0] if r['stage'] == 'full' and r['status'] in waiting}
+
+
 def worksheet(d, reviewer, stage=None, role='reviewer', *, batch=None):
     require(human_code(reviewer), 'Use an uppercase human reviewer code')
     focused = bool(d.get('focus_reading'))
@@ -364,9 +402,9 @@ def worksheet(d, reviewer, stage=None, role='reviewer', *, batch=None):
     require(stage == 'full' or not focused, 'Listed reports start at full evidence. Use --stage full')
     seen = {record_key(r) for r in d['decisions'] if r['stage'] == stage and r['reviewer'] == reviewer}
     records, _ = reconcile(d)
-    if focused:
-        from shortlist import active_keys, check_budget
-        check_budget(d, d['decisions'])
+    if focused and not d.get('title_screen'):
+        from shortlist import active_keys
+
         frame = {record_key(r): r for r in records}
         records = [frame[k] for k in active_keys(d)]
     allowed = ['conflict'] if role == 'adjudicator' else ['unreviewed', 'one_review']
@@ -407,7 +445,10 @@ def reopen(d, key, stage, reviewer, reason, as_of):
         stage in OPTIONS and any(record_key(r) == key and r['stage'] == stage for r in votes),
         'No votes for this record and stage',
     )
-    require(human_code(reviewer), 'Invalid responsible reviewer code')
+    require(
+        human_code(reviewer) or reviewer in {r['code'] for r in d.get('reviewers') or ()},
+        'Invalid responsible reviewer code',
+    )
     require(
         reason.strip() == reason
         and reason
@@ -451,8 +492,8 @@ def reopen(d, key, stage, reviewer, reason, as_of):
         retired_votes=len(retired),
         review_status=flow,
     )
-    if d.get('focus_reading'):
-        event['other_reads_after_reopening'] = d['snapshot']['other_reads'] + len(retired)
+    people = sum(bool(human_code(v['reviewer'])) for v in retired)
+    event['other_reads_after_reopening'] = d['snapshot'].get('other_reads', 0) + people
     return retained, retired, event
 
 

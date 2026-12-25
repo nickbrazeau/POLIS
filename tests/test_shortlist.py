@@ -34,6 +34,7 @@ SOURCE = D['snapshot']['search_version']
 RUN = ai_record(DATA, SOURCE)
 QUEUE, _ = s.reconcile(D)
 ACTIVE = sl.active_keys(D)
+TO_READ = [r for r in catalog()['title_screen'] if r['group'] and r['group'] != 'vaccine_other']
 
 
 def edited(table, index, **changes):
@@ -313,7 +314,7 @@ class ReportSelection(unittest.TestCase):
 class HumanReview(unittest.TestCase):
     def test_entire_path_with_a_disagreement_on_every_report(self):
         d = dict(D, decisions=[])
-        self.assertEqual(sl.check_budget(d, []), 39)
+        self.assertEqual(sl.check_budget(d, []), 50)
         for code, outcome, role in [
             ('AA', 'include', 'reviewer'),
             ('BB', 'exclude', 'reviewer'),
@@ -330,56 +331,30 @@ class HumanReview(unittest.TestCase):
             )
             d['decisions'] += [vote(k, code, outcome, role) for k in ACTIVE]
             self.assertFalse(list(s.worksheet(d, code, role=role)))
-            self.assertEqual(sl.check_budget(d, d['decisions']) + len(d['decisions']), 39)
+            self.assertEqual(sl.check_budget(d, d['decisions']) + len(d['decisions']), 50)
             if role == 'reviewer':
                 self.assertFalse(list(s.worksheet(d, code, role='adjudicator')))
         queue, status = s.reconcile(d)
         self.assertEqual((status['included'], status['pending'], len(d['decisions'])), (13, 3956, 39))
         rows = sl.reading_list(d, queue)
         self.assertEqual([r['status'] for r in rows], ['include'] * 13 + ['unreviewed'])
-        done = sl.workload(dict(d, reading_list=rows, review_status=status))
-        self.assertEqual(
-            (done['independent'], done['adjudications'], done['spent'], done['maximum_remaining']),
-            (0, 0, 39, 0),
-        )
         self.assertTrue(all(r['status'] == 'unreviewed' for r in queue if s.record_key(r) not in ACTIVE))
         series = next(r for r in queue if r['identifier'] == 'GSE73072')
         self.assertEqual(series['status'], 'unreviewed')
-
-    def test_part_read_list_reports_what_is_left(self):
-        one, split, agreed = ACTIVE[:3]
-        votes = [vote(one, 'AA'), vote(split, 'AA'), vote(split, 'BB', 'exclude'), vote(agreed, 'AA'), vote(agreed, 'BB')]
-        d = dict(D, decisions=votes, snapshot=dict(D['snapshot'], other_reads=3))
-        queue, status = s.reconcile(d)
-        work = sl.workload(dict(d, reading_list=sl.reading_list(d, queue), review_status=status))
-        # Ten unread reports need two readings each and the first needs one more. Each could still be disputed.
-        self.assertEqual((work['independent'], work['adjudications']), (2 * 10 + 1, 1))
-        self.assertEqual((work['spent'], work['maximum_remaining']), (5 + 3, 3 * 10 + 2 + 1))
 
     def test_public_pages_follow_real_votes_and_these_tests_do_not(self):
         one, split, agreed = ACTIVE[:3]
         votes = [vote(one, 'AA'), vote(split, 'AA'), vote(split, 'BB', 'exclude'), vote(agreed, 'AA'), vote(agreed, 'BB')]
         with patch('screening.read_decisions', return_value=votes):
             published, unread = catalog(), catalog(unread=True)
-        self.assertEqual((unread['decisions'], unread['focused_workload']['spent']), ([], 0))
+        self.assertEqual((unread['decisions'], unread['human_readings']), ([], 0))
         pages = build.products(published)
         used = len(votes) + published['snapshot']['other_reads']
-        self.assertIn(f'| Readings used so far | {used} of 50 |', pages['catalog/review-progress.md'])
-        n = len(QUEUE)
-        for text in (f'5 decisions recorded for {n:,} queued records', f'1 formal record inclusions · {n - 1:,} pending'):
-            self.assertIn(text, pages['README.md'])
+        self.assertIn(f'People have used {used} of the 50 readings', pages['catalog/review-progress.md'])
+        self.assertIn(f'3 of {len(TO_READ)} records read. 1 included', pages['README.md'])
+        self.assertIn(f'People have read {used} records', pages['README.md'])
         listed = list(csv.DictReader(io.StringIO(pages['catalog/shortlist.csv'])))
         self.assertEqual([r['status'] for r in listed[:4]], ['one_review', 'conflict', 'include', 'unreviewed'])
-
-    def test_pages_stop_saying_that_nobody_has_voted_once_people_vote(self):
-        # Both sentences are written by hand. Revise them in the edition that publishes the first votes.
-        voted = bool(s.read_decisions(DATA / 'review/decisions.csv'))
-        for name, sentence in (
-            ('docs/ai-and-governance.md', 'Every role below is still vacant.'),
-            ('docs/reporting.md', 'No human decisions'),
-        ):
-            with self.subTest(name=name):
-                self.assertEqual(sentence in (ROOT / name).read_text(encoding='utf-8'), not voted)
 
     def test_listed_reports_start_at_full_evidence_and_never_count_as_screened_by_people(self):
         d = dict(D, decisions=[])
@@ -405,23 +380,18 @@ class HumanReview(unittest.TestCase):
         self.assertEqual({r['stage'] for r in rows}, {'screen'})
         self.assertEqual(len(list(s.worksheet(earlier, 'AA'))), len(QUEUE))
 
-    def test_no_overbooking_and_retired_decisions_still_count(self):
+    def test_limit_counts_every_human_reading_and_no_agent(self):
         d = dict(D, decisions=[], snapshot=dict(D['snapshot'], other_reads=11))
         self.assertEqual(sl.check_budget(d, []), 39)
-        d['snapshot']['other_reads'] += 1
-        with self.assertRaisesRegex(ValueError, 'budget'):
-            list(s.worksheet(d, 'QA'))
         pair = [vote(ACTIVE[0], code) for code in ('AA', 'BB')]
-        self.assertEqual(sl.check_budget(d, pair), 36)
+        self.assertEqual(sl.check_budget(d, pair), 37)
+        self.assertEqual(sl.check_budget(d, pair + [vote(ACTIVE[1], 'AI-E1')] * 60), 37)
         d['decisions'] = pair
         kept, retired, event = s.reopen(d, ACTIVE[0], 'full', 'CC', 'New evidence', date.fromisoformat(DAY))
         self.assertFalse(kept)
-        self.assertEqual((len(retired), event['other_reads_after_reopening']), (2, 14))
-        with self.assertRaisesRegex(ValueError, 'budget'):
-            sl.check_budget(dict(d, snapshot=dict(d['snapshot'], other_reads=14)), kept)
-        longer = [dict(D['shortlist'][0], pmid=str(n)) for n in range(1, 18)]
-        with self.assertRaisesRegex(ValueError, 'exceeds the team budget'):
-            sl.check_budget(dict(D, shortlist=longer), [])
+        self.assertEqual((len(retired), event['other_reads_after_reopening']), (2, 13))
+        with self.assertRaisesRegex(ValueError, 'at most 50'):
+            sl.check_budget(dict(d, snapshot=dict(d['snapshot'], other_reads=49)), pair)
         for code in ('AI', 'AI01', 'AI-A', 'wrong case'):
             with self.subTest(code=code), self.assertRaises(ValueError):
                 list(s.worksheet(D, code))
@@ -449,7 +419,7 @@ class HumanReview(unittest.TestCase):
             outside.write_text(s.as_csv(s.FIELDS + ('edition',), [row]))
             out = root / 'output.csv'
             for module, args, expected in [
-                (s, ['merge', out, outside], 'outside the focused reading list'),
+                (s, ['merge', out, outside], 'without resolved advancement'),
                 (calibration, ['prepare', outside, out], 'exceeds this round'),
                 (ai_screen, ['worksheet', outside, root, out, '--reviewer', 'AA'], 'has been retired'),
             ]:
@@ -503,12 +473,11 @@ class HumanReview(unittest.TestCase):
             with self.subTest(target=target), self.assertRaisesRegex(ValueError, f'PubMed {target} is not another'):
                 s.reconcile(D, [dict(row, duplicate_identifier=target)])
 
-    def test_every_queue_count_shows_what_the_ai_readings_set_aside(self):
-        count = RUN['results']['by_route']['exclude']
-        self.assertEqual(D['ai_set_aside'], count)
-        for name in ('README.md', 'catalog/review-progress.md', 'catalog/selection-flow.svg', 'catalog/index.html'):
+    def test_every_entry_point_says_that_agents_decided(self):
+        for name in ('README.md', 'catalog/README.md', 'catalog/review-progress.md', 'catalog/selection-flow.svg',
+                     'catalog/shortlist.md', 'catalog/index.html'):
             with self.subTest(name=name):
-                self.assertIn(f'set aside {count:,} records', (ROOT / name).read_text(encoding='utf-8'))
+                self.assertIn('AI agents made the decisions.', (ROOT / name).read_text(encoding='utf-8'))
 
 
 class Forms(unittest.TestCase):
@@ -600,11 +569,11 @@ class Forms(unittest.TestCase):
                 Path(directory) / n for n in ('1.csv', '2.csv', 'sheet.csv', 'form.html', 'short.csv')
             )
             missing.add(pmids[0])
-            self.assertEqual(run(materials, '--listed', first), '')
+            self.assertEqual(run(materials, '--open', first), '')
             self.assertEqual(sorted(asked), sorted(pmids))
             # A retry asks for the missing text alone.
             asked.clear(), missing.clear()
-            self.assertEqual(run(materials, '--listed', cache, '--retry', first), '')
+            self.assertEqual(run(materials, '--open', cache, '--retry', first), '')
             self.assertEqual(asked, pmids[:1])
             with self.assertRaisesRegex(ValueError, 'incomplete'):
                 materials.read_cache(cache, D)

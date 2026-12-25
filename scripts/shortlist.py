@@ -1,14 +1,13 @@
 """Build the focused reading order. A position belongs to one report, never a whole study family."""
 
 from catalog import indexed, require
-from screening import consensus, record_key
+from screening import human_code, record_key
 from sample_sheets import COUNTS
 
 ACTIVE = ('Read first', 'Check linkage', 'Check labels', 'Assigned vaccine')
 TRACKS = (*ACTIVE, 'Reserve')
 INFECTION = ('Infection challenge', 'Vaccine then infection')
-MAX_READS = 50
-PER_REPORT = 2 + 1  # Two independent full-evidence readings and, only on disagreement, one adjudication.
+MAX_READS = 50  # The review owner's limit for people. AI agents do not count.
 FINDINGS = {'Collection', 'Related report', 'Different material', 'Insufficient follow-up', 'Reanalysis'}
 FIELDS = (
     'reading_order',
@@ -51,33 +50,12 @@ def active_keys(d):
 
 
 def check_budget(d, votes):
-    """Count actual work and reserve the most that each open report could still require."""
-    chosen = set(active_keys(d))
-    spent = d['snapshot']['other_reads']
-    require(type(spent) is int and spent >= 0, 'Count reads absent from the current ledger')
-    require(0 < len(chosen) * PER_REPORT <= MAX_READS, 'Reading list exceeds the team budget or is empty')
-    require(all(record_key(v) in chosen for v in votes), 'Decision outside the focused reading list')
-    remaining = 0
-    for key in chosen:
-        held = [v for v in votes if record_key(v) == key]
-        if consensus(held, key)[0] in ('unreviewed', 'one_review', 'conflict'):
-            remaining += PER_REPORT - len(held)
-    require(spent + len(votes) + remaining <= MAX_READS, 'Remaining assignments exceed the team budget')
-    return remaining
-
-
-def workload(d):
-    """Current assignments and worst remaining cost are separate from exhaustive queue totals."""
-    statuses = [r['status'] for r in d['reading_list'] if r['reading_order']]
-    return {
-        'reports': len(statuses),
-        'unassigned': d['review_status']['records'] - len(statuses),
-        'independent': 2 * statuses.count('unreviewed') + statuses.count('one_review'),
-        'adjudications': statuses.count('conflict'),
-        'spent': len(d['decisions']) + d['snapshot']['other_reads'],
-        'maximum_remaining': check_budget(d, d['decisions']),
-        'limit': MAX_READS,
-    }
+    """Readings that people still have within the owner's limit. Retired and practice readings count as well."""
+    other = d['snapshot']['other_reads']
+    require(type(other) is int and other >= 0, 'Count reads absent from the current ledger')
+    left = MAX_READS - other - sum(bool(human_code(v['reviewer'])) for v in votes)
+    require(left >= 0, f'People may read at most {MAX_READS} times in all')
+    return left
 
 
 def check_leads(d, records):

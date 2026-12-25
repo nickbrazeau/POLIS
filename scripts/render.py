@@ -1,6 +1,7 @@
 """Generate the human-facing catalog, evidence appendix and public collation plan."""
 
 from html import escape
+from collections import Counter
 import csv
 import io
 import json
@@ -101,10 +102,10 @@ def matrix_text(d):
 def review_steps(d):
     """Keep the public status and units consistent on the two entry points."""
     flow = d['review_status']
+    stages = flow['stages']
     headline = (
-        f'Last search {d["search_run"]["finished_utc"][:10]} UTC · '
-        f'{fmt(d["metrics"]["catalog_records"])} preliminary catalog records · '
-        f'{fmt(flow["included"])} formal record inclusions · {fmt(flow["pending"])} pending'
+        f'Last search {d["search_run"]["finished_utc"][:10]} UTC · {fmt(flow["records"])} records · '
+        f'{fmt(flow["included"])} included · {fmt(flow["excluded"])} excluded · {fmt(flow["pending"])} open'
     )
     pending_metadata = d['metrics']['open_without_current_metadata']
     caution = (
@@ -113,29 +114,52 @@ def review_steps(d):
         else ''
     )
     return headline, [
+        ('Who decided', who_decided(d)),
         (
-            'Protocol registration',
-            'Prospective registration pending. Initial curation preceded the protocol.',
+            'Titles and summaries',
+            f'{fmt(stages["screening_excluded"])} records excluded, {fmt(stages["advanced"])} advanced, '
+            f'{fmt(stages["screening_pending"])} open.',
         ),
+        ('Full evidence', full_status(d)),
         (
             'Search validation',
             'Known items checked. Independent validation and specialist review pending.',
         ),
         (
-            'Independent screening',
-            f'{fmt(len(d["decisions"]))} decisions recorded for {fmt(flow["records"])} queued records. '
-            f'{set_aside(d)} {focus_status(d)}',
-        ),
-        (
-            'Full-text extraction',
+            'Extraction',
             f'{sum(c["trace_status"] == "Located" for c in d["counts"])} of {len(d["counts"])} population claims located. Independent checking pending.',
         ),
         ('Study and release appraisal', 'Linkage, bias and permission assessments pending.' + caution),
-        (
-            'AI use and accountability',
-            'ChatGPT/Codex and Claude assisted. Human roles and sign-off pending.',
-        ),
+        ('Registration and sign-off', 'No prospective registration. No person has signed off on this edition.'),
     ]
+
+
+def agents_vote(d):
+    codes = {r['code'] for r in d.get('reviewers') or ()}
+    return bool(d.get('title_screen')) or any(v['reviewer'] in codes for v in d['decisions'])
+
+
+def who_decided(d):
+    """Every page that shows a decision carries this sentence."""
+    people = d.get('human_readings', 0)
+    if not agents_vote(d):
+        return 'Nobody has decided on a record yet.' if not d['decisions'] else 'People made the decisions.'
+    checked = f'People have read {fmt(people)} records.' if people else 'No person has checked them.'
+    return f'AI agents made the decisions. {checked}'
+
+
+def full_status(d):
+    s = d['review_status']['stages']
+    parts = [f'{fmt(s["full_attempt_recorded"])} of {fmt(s["advanced"] - s["later"])} records read.']
+    if s['full_attempt_recorded']:
+        parts.append(
+            f'{fmt(s["included"])} included, {fmt(s["full_excluded"])} excluded, {fmt(s["unclear"])} unclear, '
+            f'{fmt(s["unavailable"])} without enough evidence'
+            + (f', {fmt(s["full_review_pending"])} awaiting a further vote.' if s['full_review_pending'] else '.')
+        )
+    if s['later']:
+        parts.append(f'{fmt(s["later"])} vaccine trials with conventional outcomes are not assessed in this round.')
+    return ' '.join(parts)
 
 
 def ai_later(run):
@@ -339,9 +363,14 @@ def review_panel(d):
     )
 
 
+def compact(d):
+    """The catalog without the two long vote tables. They stay in their own CSV files."""
+    return {k: v for k, v in d.items() if k not in ('decisions', 'title_screen')}
+
+
 def render_html(d, figure):
     html = (TEMPLATE / 'index.html').read_text(encoding='utf-8')
-    raw = json.dumps(d, ensure_ascii=False, separators=(',', ':'))
+    raw = json.dumps(compact(d), ensure_ascii=False, separators=(',', ':'))
     # Keep source values inert inside a JSON script block.
     raw = raw.replace('&', r'\u0026').replace('<', r'\u003c').replace('>', r'\u003e')
     for key, value in [
@@ -621,13 +650,13 @@ def main_catalog(d):
         '[Review protocol](../docs/protocol.md) · [Collation plan](../docs/open-data-plan.md) · [Reproduce this edition](../docs/update.md)',
         f'This edition maps **{metrics["catalog_records"]} records** to public evidence. '
         f'**{documented} documented records** describe human influenza challenge or vaccination studies and study families. '
-        'Records can overlap. Final eligibility and a unique participant count remain open.',
+        'Records can overlap. A unique participant count remains open.',
         '[All records in POLIS ID order](#study-index) · [Full evidence by ID](evidence.md) · [Study CSV](study-index.csv) · [Resource CSV](../data/releases.csv) · '
         '[Relationship table](relationships.csv) · [Scope worklist](scope-triage.csv) · '
         '[Interactive catalog for download](index.html) · [JSON](polis.json)',
-        '## First reading',
-        '[Challenge-first reading list](shortlist.md) · [CSV with sources and review status](shortlist.csv)',
-        focus_status(d),
+        '## Where to start',
+        '[13 reports with repeated host data](shortlist.md) · [CSV with sources and decisions](shortlist.csv) · '
+        '[Decision on every record](screening.csv). ' + who_decided(d),
         '## What can be collated first',
         '**Managed** means controlled access. The public record describes restricted files. '
         'A custodian must authorize the proposed use. '
@@ -840,49 +869,43 @@ def main_catalog(d):
     return '\n\n'.join(clauses) + '\n'
 
 
-def set_aside(d):
-    """An AI reading cannot exclude a record. Say how many it set aside wherever the queue is counted."""
-    return (
-        f'The AI readings set aside {fmt(d["ai_set_aside"])} records. No person has checked them, and none is excluded.'
-    )
-
-
 def selection_flow(d):
     """A record-level accounting diagram. Reports and unique studies require separate linkage."""
     s = d['review_status']['stages']
     rows = [
         (
-            'Identified',
+            'Records found',
             'identified',
-            [
-                ('Not assigned or first screen open', 'screening_pending'),
-                ('Excluded at first screen', 'screening_excluded'),
-            ],
+            [('Excluded on title and summary', 'screening_excluded'), ('Not screened', 'screening_pending')],
         ),
-        ('Sent to full evidence', 'advanced', [('No recorded attempt', 'awaiting_first_attempt')]),
         (
-            'Full review attempted',
+            'Advanced to full evidence',
+            'advanced',
+            [('Vaccine trials left for a later round', 'later'), ('Not read yet', 'awaiting_first_attempt')],
+        ),
+        (
+            'Read on full evidence',
             'full_attempt_recorded',
             [
-                ('Awaiting resolution', 'full_review_pending'),
-                ('Report unavailable', 'unavailable'),
+                ('Excluded', 'full_excluded'),
                 ('Eligibility unclear', 'unclear'),
-                ('Excluded at full review', 'full_excluded'),
+                ('Not enough evidence available', 'unavailable'),
+                ('Awaiting a further vote', 'full_review_pending'),
             ],
         ),
         ('Included records', 'included', []),
     ]
     parts = [
-        '<svg xmlns="http://www.w3.org/2000/svg" width="800" height="534" viewBox="0 0 800 534" role="img" aria-labelledby="title desc">',
-        '<title id="title">POLIS screening progress by database record</title>',
-        '<desc id="desc">Each box loses the counts to its right before the next stage. '
-        'Duplicate decisions are counted within exclusions. Every unresolved record remains pending.</desc>',
-        '<rect width="800" height="534" rx="16" fill="#f8faf8"/>',
+        '<svg xmlns="http://www.w3.org/2000/svg" width="800" height="548" viewBox="0 0 800 548" role="img" aria-labelledby="title desc">',
+        '<title id="title">POLIS selection of database records</title>',
+        '<desc id="desc">Each box on the left loses the counts to its right before the next stage. '
+        'Duplicate records are counted within exclusions.</desc>',
+        '<rect width="800" height="548" rx="16" fill="#f8faf8"/>',
         '<g fill="#183847" font-family="system-ui, sans-serif">',
-        '<text x="26" y="36" font-size="21" font-weight="700">Independent selection · records</text>',
+        '<text x="26" y="36" font-size="21" font-weight="700">Selection of records</text>',
         f'<text x="774" y="35" font-size="14" text-anchor="end">{escape(d["snapshot"]["version"])}</text>',
     ]
-    ys = [59, 151, 235, 383]
+    ys = [59, 159, 259, 407]
     for i, (label, field, losses) in enumerate(rows):
         y = ys[i]
         parts.extend(
@@ -896,34 +919,100 @@ def selection_flow(d):
             parts.extend(
                 [
                     f'<path d="M207 {y + 58}V{ys[i + 1] - 6}M202 {ys[i + 1] - 11}l5 5 5-5M390 {y + 29}h30" fill="none" stroke="#526e72" stroke-width="2"/>',
-                    f'<rect x="422" y="{y}" width="351" height="{max(58, 10 + 28 * len(losses))}" rx="8" fill="#f4eee3"/>',
+                    f'<rect x="422" y="{y}" width="351" height="{14 + 28 * len(losses)}" rx="8" fill="#f4eee3"/>',
                 ]
             )
             for j, (reason, key) in enumerate(losses):
-                baseline = y + (35 if len(losses) == 1 else 25 + 28 * j)
+                baseline = y + 26 + 28 * j
                 parts.append(f'<text x="439" y="{baseline}" font-size="15">{reason}</text>')
                 parts.append(
                     f'<text x="755" y="{baseline}" text-anchor="end" font-size="16" font-weight="600">{fmt(s[key])}</text>'
                 )
     notes = [
-        f'{fmt(s["listed"])} records went to full evidence after two AI readings. No person screened them first.',
-        set_aside(d),
-        f'Exclusions include {fmt(s["duplicates_among_exclusions"])} duplicates. Report and cohort linkage remain separate.',
+        who_decided(d),
+        f'Exclusions include {fmt(s["duplicates_among_exclusions"])} duplicate records. A study can have several records.',
     ]
-    parts.extend(f'<text x="26" y="{470 + 22 * i}" font-size="14">{note}</text>' for i, note in enumerate(notes))
+    parts.extend(f'<text x="26" y="{498 + 22 * i}" font-size="14">{note}</text>' for i, note in enumerate(notes))
     return '\n'.join([*parts, '</g></svg>', ''])
+
+
+def screening_results(d):
+    """Results by stage, reason and subject, with the agents that voted. Counts are records, never studies."""
+    from screening import REASONS
+    from title_screen import GROUPS
+
+    flow = d['review_status']
+    n, reasons = flow['by_status'], flow['exclusion_reasons']
+    table_rows = d.get('title_screen') or []
+    votes = Counter(v['reviewer'] for v in d['decisions'])
+    subjects = Counter(r['group'] for r in table_rows if r['group'])
+    states = [
+        ('include', 'Included'),
+        ('exclude', 'Excluded'),
+        ('unclear', 'Eligibility unclear'),
+        ('unavailable', 'Not enough evidence available'),
+        ('conflict', 'Votes differ, third vote open'),
+        ('one_review', 'Second vote open'),
+        ('unreviewed', 'Not read yet'),
+        ('later', 'Not assessed in this round'),
+    ]
+    lines = [
+        '## Selection',
+        '![Selection of records](selection-flow.svg)',
+        who_decided(d) + ' [Rules](../docs/protocol.md#independent-screening) · '
+        '[Result for every record](screening.csv) · [Title and summary answers](../data/review/title_screen.csv) · '
+        '[Votes on full evidence](../data/review/decisions.csv)',
+        full_status(d),
+        table(
+            ['State', 'Titles and summaries', 'Full evidence'],
+            [
+                [label, fmt(n.get('screen_' + key, 0)), fmt(n.get('full_' + key, 0))]
+                for key, label in states
+                if n.get('screen_' + key) or n.get('full_' + key)
+            ],
+        ),
+        'Each record appears once, at its latest stage.',
+        '### Reasons for exclusion',
+        table(
+            ['Reason', 'Titles and summaries', 'Full evidence'],
+            [[r, fmt(reasons.get('screen_' + r, 0)), fmt(reasons.get('full_' + r, 0))] for r in REASONS],
+        ),
+    ]
+    if subjects:
+        lines += [
+            '### What the advanced records are about',
+            table(['Subject on title and summary', 'Records'], [[GROUPS[k], fmt(subjects[k])] for k in GROUPS]),
+        ]
+    if d.get('reviewers'):
+        lines += [
+            '### Reviewers',
+            table(
+                ['Code', 'Task', 'Model', 'Role', 'Votes'],
+                [
+                    [
+                        r['code'],
+                        r['task'],
+                        f'{r["provider"]} {r["model"]}',
+                        r['role'].capitalize(),
+                        fmt(title_votes(table_rows, r['code']) or votes[r['code']]),
+                    ]
+                    for r in d['reviewers']
+                ],
+            ),
+            f'People have used {fmt(d["human_readings"])} of the 50 readings that the review owner allows them.',
+        ]
+    return lines
+
+
+def title_votes(rows, code):
+    field = {'AI-T1': 'decision_1', 'AI-T2': 'decision_2', 'AI-T3': 'exposure_3', 'AI-T4': 'exposure_4'}.get(code)
+    return sum(bool(r[field]) for r in rows) if field else 0
 
 
 def review_progress(d, queue):
     """Keep retrieval counts distinct from screening and later cohort linkage."""
-    from collections import Counter
-    from screening import OPTIONS, REASONS
-
     flow = d['review_status']
     m = d['metrics']
-    selected = d['focused_workload']
-    partial = ('unreviewed', 'one_review', 'conflict')
-    n = flow['by_status']
     dbs = m['database_hits']
     add = Counter(r['database'] for r in queue if not r['query_ids'])
     purposes = Counter(q['purpose'] for q in d['queries'])
@@ -947,10 +1036,9 @@ def review_progress(d, queue):
     known_hits = sum(x['source_id'][4:] in retrieved for x in historical)
     lines = [
         GENERATED + '# Review progress',
-        f'Version {d["snapshot"]["version"]} · [Protocol](../docs/protocol.md) · '
-        '[All records](screening.csv) · [Independent decisions](../data/review/decisions.csv)',
-        '[Current assignment and team workload](#what-needs-a-human-reading) · [Report evidence](shortlist.md)',
-        'This is a work log. Reporting a final study flow requires record deduplication, full-evidence review and cohort linkage.',
+        f'Version {d["snapshot"]["version"]} · [Protocol](../docs/protocol.md) · [Reviewers](../data/review/reviewers.csv)',
+        'All counts here are database records. One study can have a paper, a registration and several deposits.',
+        *screening_results(d),
         '## Retrieval',
         table(
             [
@@ -1026,81 +1114,6 @@ def review_progress(d, queue):
             else 'none'
         )
         + '.',
-        '## What needs a human reading?',
-        '**Current assignment** · [Read the focused list](shortlist.md). ' + focus_status(d),
-        'Both AI readers advanced every listed report, so people start at full evidence. '
-        f'The other {fmt(selected["unassigned"])} records have no human assignment. ' + set_aside(d),
-        table(
-            ['Readings for the listed reports', 'Count'],
-            [
-                ['Independent readings still needed', selected['independent']],
-                ['Disagreements waiting for a third reader', selected['adjudications']],
-                ['Readings used so far', f'{selected["spent"]} of {selected["limit"]}'],
-                ['Most that could still be needed', selected['maximum_remaining']],
-            ],
-        ),
-        'A report left unclear or unavailable stays open. Reading it again is not in these numbers.',
-        '### Full queue for reference',
-        'Reading every record would take the work below. Records outside the list keep their status.',
-        f'The [screening queue](screening.csv) contains **{fmt(flow["records"])} source records**, '
-        f'including {fmt(sum(r["database"] == "PubMed" for r in queue))} PubMed citations. '
-        'Other rows include registries and repositories. A paper, registry and deposit can describe the same study. '
-        'Read the title and summary or source description first. Advance plausible or uncertain records. '
-        'Full evidence is needed only after advancement.',
-        'The queue is a generated view. The [decision ledger](../data/review/decisions.csv) records reviewer votes. '
-        'The [review folder guide](../data/review/README.md) explains each column, missing text and how to split work.',
-        table(
-            ['Stage', 'Independent readings still needed', 'Conflicts awaiting adjudication'],
-            [[label, fmt(flow['workload'][key]['readings']), fmt(flow['workload'][key]['disagreements'])]
-             for key, label in [('screen', 'First screen'), ('full', 'Full evidence for records at that stage')]],
-        ),
-        'Two people independently assess each record at each applicable stage. Different pairs can cover different batches. '
-        'These figures exclude future advancements, retrieval work, consensus on unclear evidence and extraction.',
-        '[AI readings, limits and checks](../docs/ai-screening.md) · [Aggregate results](shortlist.md#how-the-ai-readings-informed-selection)',
-        '## Independent review',
-        '![Selection flow by record](selection-flow.svg)',
-        f'{fmt(flow["stages"]["listed"])} listed reports are at full evidence without a human first screen. '
-        f'People have resolved the first screen for {fmt(flow["stages"]["screening_resolved"])} other records. '
-        f'{fmt(flow["stages"]["full_attempt_recorded"])} have a recorded attempt to obtain full evidence, '
-        f'with {fmt(flow["stages"]["unavailable"])} resolved as unavailable. The first full-stage vote '
-        'documents an attempt. Records without one have no recorded attempt. Duplicate exclusions remain '
-        'in their decision stage. Companion reports and cohort overlap are handled separately.',
-        f'**{fmt(flow["pending"])} pending** · {fmt(flow["included"])} included records · '
-        f'{fmt(flow["excluded"])} excluded records, including confirmed duplicates.',
-        table(
-            ['State', 'First screen', 'Full evidence'],
-            [
-                [
-                    label,
-                    fmt(n.get('screen_' + key, 0))
-                    if key in OPTIONS['screen'] or key in partial
-                    else '—',
-                    fmt(n.get('full_' + key, 0)) if key in OPTIONS['full'] or key in partial else '—',
-                ]
-                for key, label in [
-                    ('unreviewed', 'No independent decision'),
-                    ('one_review', 'One review'),
-                    ('conflict', 'Adjudication needed'),
-                    ('unavailable', 'Evidence unavailable'),
-                    ('unclear', 'Eligibility unclear'),
-                    ('include', 'Included'),
-                    ('exclude', 'Excluded'),
-                ]
-            ],
-        ),
-        f'Each record appears at its latest stage. {fmt(sum(v for k, v in n.items() if k.startswith("full_")))} '
-        'are at full evidence. Unavailable and unclear records stay pending. An em dash indicates an inapplicable state.',
-        '## Reasons for resolved exclusions',
-        table(
-            ['Reason', 'First screen', 'Full evidence'],
-            [
-                [
-                    reason,
-                    *[fmt(flow['exclusion_reasons'].get(stage + '_' + reason, 0)) for stage in OPTIONS],
-                ]
-                for reason in REASONS
-            ],
-        ),
         '## Vaccine search and reassessment',
         f'{len(d["reassessment"])} previous triage exclusions were flagged for a second look. '
         f'The [vaccine follow-up ledger](../data/review/vaccine_links.csv) checks {len(d["vaccine_links"])} registry and GEO records for linked publications. '
@@ -1109,7 +1122,7 @@ def review_progress(d, queue):
         '[Trial evidence](../data/review/vaccine_evidence.csv)',
         '## Preliminary mapping',
         f'{len(d["trials"])} ClinicalTrials.gov records and {len(d["repository_screen"])} archive records have preliminary classifications. '
-        f'The bibliography covers {m["pubmed_citations"]} cited PubMed records. These activities did not constitute independent screening.',
+        f'The bibliography covers {m["pubmed_citations"]} cited PubMed records. These notes came before the review and carry no vote.',
         '[Trial notes](../data/review/trials.csv) · [Archive notes](../data/review/repository_screen.csv) · '
         '[Historical leads](../data/historical.csv) · [Additional sources](../data/review/additional.csv) · '
         '[How to contribute](../CONTRIBUTING.md)',
@@ -1117,29 +1130,33 @@ def review_progress(d, queue):
     return '\n\n'.join(lines) + '\n'
 
 
-def focus_status(d):
-    active = [r for r in d['reading_list'] if r['reading_order']]
-    cases = sum(r['exposure'] == 'Challenge' for r in active)
-    return (f'{cases} controlled infection reports come first, then {len(active) - cases} assigned vaccine reports. '
-            'AI helped set priorities. Sensitivity is unknown.')
-
-
 TRACK_NOTES = {
-    'Read first': 'The study groups are traceable enough for a first check.',
+    'Read first': 'The study groups are traceable enough to start with.',
     'Check linkage': 'The series shows repeated visits. Settle who belongs to which study or group first.',
     'Check labels': 'The data are listed as open, but nobody has confirmed a usable person and visit key. '
     'No coverage is given.',
     'Assigned vaccine': 'The trial assigned the vaccine and gave no deliberate infection. '
     'A new lead has no POLIS ID yet.',
-    'Reserve': 'No reading is assigned in this round.',
+    'Reserve': 'A further example with managed or less complete data.',
+}
+
+
+STATUS = {
+    'include': 'Included',
+    'exclude': 'Excluded',
+    'unclear': 'Eligibility unclear',
+    'unavailable': 'Not enough evidence available',
+    'conflict': 'Votes differ',
+    'one_review': 'Second vote open',
+    'unreviewed': 'Not read yet',
+    'later': 'Not assessed in this round',
 }
 
 
 def shortlist_page(d, queue):
     """A short overview, then the evidence and open question for each report. No totals across series."""
-    from ai_focus import GROUPS
     from screening import record_key
-    from shortlist import MAX_READS, PER_REPORT, TRACKS
+    from shortlist import TRACKS
 
     rows = d['reading_list']
     studies = indexed(d['studies'], 'polis_id')
@@ -1147,7 +1164,6 @@ def shortlist_page(d, queue):
     infection = [row for row in active if row['exposure'] == 'Challenge']
     vaccine = [row for row in active if row['exposure'] == 'Vaccine']
     covered = {pid for row in infection for pid in row['study_ids']}
-    n = len(active)
     counts = d['focus_reading']['counts']
     first = counts['groups']['challenge_profile']
     linked = counts['catalog_links']['challenge_profile']
@@ -1182,11 +1198,13 @@ def shortlist_page(d, queue):
             )
             if row['repeated_labels'] < row['person_labels']:
                 series += f' {fmt(row["repeated_labels"])} labels have at least two visits.'
+        decision = STATUS[row['status']] if row['stage'] == 'full' else 'Not screened'
         return [
             f'<a id="pmid-{row["pmid"]}"></a>\n#### {order}{row["name"]}',
             ' · '.join([*links, row['profile']]),
             '\n'.join(
                 [
+                    f'- **Decision.** {decision}.' + (' By AI agents.' if agents_vote(d) else ''),
                     f'- **Check.** {row["question"]}',
                     f'- **Series.** {series}',
                     f'- **People reported.** {row["population_context"]}.',
@@ -1196,12 +1214,12 @@ def shortlist_page(d, queue):
         ]
 
     lines = [
-        GENERATED + '# Which reports should people read first?',
+        GENERATED + '# Where to start: 13 reports with repeated host data',
         f'**{d["snapshot"]["version"]}** · [Download the list](shortlist.csv) · '
         '[Sample counts](../data/review/sample_sheets.csv) · '
-        '[How the list was made](../docs/ai-screening.md) · [All queued records](screening.csv)',
-        focus_status(d),
-        '**Are you one of the readers?** Finish your own decisions before you read the notes on this page.',
+        '[How the list was made](../docs/ai-screening.md) · [All records](screening.csv)',
+        'These reports come with the best-labeled open series that we know. Nine concern controlled infection and '
+        'four concern vaccination that a trial assigned. ' + who_decided(d),
         '## Controlled influenza infection',
         f'These {len(infection)} reports cover all {len(covered)} controlled infection records in the catalog that '
         'have an open primary dataset.',
@@ -1209,8 +1227,6 @@ def shortlist_page(d, queue):
             ['Order', 'Report', 'Virus', 'Coverage', 'Visits each'],
             overview(infection, lambda row: join(sorted({v for p in row['study_ids'] for v in studies[p]['subtype']}))),
         ),
-        'To qualify, the challenge virus must be wild type. This list does not establish that. It is the first thing a '
-        'reader checks.',
         '## Assigned influenza vaccination',
         f'These {len(vaccine)} reports come from a much larger group. They are examples with a well-labeled series.',
         table(['Order', 'Report', 'Coverage', 'Visits each'], overview(vaccine)),
@@ -1220,13 +1236,7 @@ def shortlist_page(d, queue):
         'Never add these numbers or read them as enrollment.',
         'Every report with a coverage figure has at least 10 labels, and at least 80% of its labels, with that full '
         'set of visits. We set this preference after inspecting the data. It decides neither eligibility nor risk of bias.',
-        '## What the reading takes',
-        f'Two people read the full evidence for each report. A third settles any disagreement. That is {2 * n} readings, '
-        f'or {PER_REPORT * n} if every report is disputed. The team limit is {MAX_READS}. Both AI readers advanced all '
-        f'{n} reports, so nobody screens the titles first.',
-        'A decision applies only to its PMID. It does not settle each study group, shared participants or permission to '
-        'reuse the data. That work comes later and is not in these numbers. A report left unclear or unavailable stays '
-        'open, and another attempt uses spare readings.',
+        'A decision applies only to its PMID. It does not settle shared participants or permission to reuse the data.',
         '## Notes on each report',
         'C numbers refer to [reported population claims](../data/counts.csv). They can describe other groups than '
         'those in the series. A public listing does not grant permission to reuse the data.',
@@ -1239,24 +1249,17 @@ def shortlist_page(d, queue):
                 lines += detail(row)
 
     lines += [
-        '## How the AI readings informed selection',
-        f'After a first reading of the whole queue, two models read {fmt(counts["records"])} records again. '
-        f'They agreed on exposure for {fmt(counts["agreements"]["pathway"])}. They could share the same error. '
-        'The groups below mix papers, datasets and registrations.',
-        table(['Group', 'Records', 'Already linked to the catalog'], [
-            [label, fmt(counts['groups'][key]), fmt(counts['catalog_links'][key])] for key, label in GROUPS.items()
-        ]),
         '## Challenge leads without an existing link',
         f'Of the {first} records with controlled infection and a possible host profile, {linked} already had a catalog '
         f'link. The other {first - linked} are listed below. None established a new verified series. '
-        'These notes are provisional and need human decisions.',
+        'These notes came before the review and carry no vote.',
         table(['Record', 'Finding', 'Where to look', 'Assessment'], [
             [link(r['database'] + ' ' + r['identifier'], records[record_key(r)]['url']),
              r['finding'], r['locator'], r['assessment']] for r in d['challenge_leads']
         ]),
         '## Limits',
         'The list favors public, well-labeled studies. It can miss smaller trials, other assays, controlled-access data '
-        'and poorly indexed reports. Full evidence, participant overlap and permissions still need people. '
+        'and poorly indexed reports. '
         '[Review progress](review-progress.md) · [Protocol](../docs/protocol.md)',
     ]
     return '\n\n'.join(lines) + '\n'

@@ -21,7 +21,7 @@ import build
 import recheck_searches as replay
 from catalog import catalog, indexed, read_table, validate
 from figure import matrix
-from render import render_html
+from render import compact, render_html
 
 DATA = catalog()
 STUDIES = indexed(DATA['studies'], 'polis_id')
@@ -327,8 +327,9 @@ class Output(unittest.TestCase):
 
         headline, steps = review_steps(modified)
         self.assertIn('2026-11-05 UTC', headline)
-        self.assertIn('3 formal record inclusions · 21 pending', headline)
-        self.assertEqual(len(steps), 6)
+        self.assertIn('3 included', headline)
+        self.assertIn('21 open', headline)
+        self.assertEqual(len(steps), 7)
         readme = build.front_page(modified, self.files['README.md'])
         page = render_html(modified, self.files['catalog/figure-1.svg'])
         for value in (readme, page):
@@ -359,7 +360,7 @@ class Output(unittest.TestCase):
             r'<script type="application/json" id="catalog-data">(.*?)</script>', page, re.S
         )[1]
         self.assertEqual(json.loads(literal), json.loads(self.files['catalog/polis.json']))
-        self.assertEqual(json.loads(literal), DATA)
+        self.assertEqual(json.loads(literal), compact(DATA))
         self.assertNotRegex(page, r'<(?:link|script|img)\s+[^>]*(?:src|href)="https?://')
         self.assertNotRegex(page, r'@@[A-Z]+@@')
 

@@ -113,9 +113,9 @@ class ReviewQueue(unittest.TestCase):
         self.assertEqual(
             Counter(screening.record_key(r) for b in batches for r in b), Counter(QUEUE.keys())
         )
-        listed = flow['stages']['listed']
-        self.assertEqual(flow['workload']['screen']['readings'], 2 * (len(QUEUE) - listed))
-        self.assertEqual(flow['workload']['full']['readings'], 2 * listed)
+        stages = flow['stages']
+        self.assertEqual(flow['workload']['screen']['readings'], 2 * stages['screening_pending'])
+        self.assertEqual(flow['workload']['full']['readings'], 2 * stages['awaiting_first_attempt'])
         self.assertEqual(screening.batch_rows(list(reversed(rows)), '1/40'), batches[0])
         for bad in ('', '0/40', '1/0', '41/40', '01/40', 'a/2', '2/4000'):
             with self.subTest(batch=bad), self.assertRaises(ValueError):

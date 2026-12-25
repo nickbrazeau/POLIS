@@ -54,16 +54,15 @@
       }
     }
   },
-  "decisions": [],
   "snapshot": {
-    "version": "2026-12-25.1",
+    "version": "2026-12-25.2",
     "reviewed_utc": "2026-12-25",
     "title": "POLIS influenza challenge and vaccination catalog",
     "scope": "Longitudinal human host response to controlled influenza infection or trial-assigned influenza vaccination",
-    "coverage": "Public evidence map. Independent screening and data collation are pending.",
+    "coverage": "Public evidence map. AI agents are the reviewers. No person has checked their decisions.",
     "hr_vilage_revision": "c68349578b97af04d1102eac5ad9f30f85362c53",
     "hct_revision": "7df469c05b0e73b4232847268c4080260866013c",
-    "protocol_version": "1.2",
+    "protocol_version": "1.3",
     "scope_version": "1.1",
     "search_version": "2026-12-23.1",
     "focus_version": "2026-12-25.1",
@@ -61010,25 +61009,111 @@
       "assessment": "The influenza data point to EGAD50000000956, already recorded under P0012. Reconcile subsets before use."
     }
   ],
+  "reviewers": [
+    {
+      "code": "AI-T1",
+      "task": "First reading of titles and summaries",
+      "provider": "Anthropic",
+      "model": "claude-sonnet-5-5",
+      "settings": "Claude Code 2.1.353, medium effort. New session for every 25 records",
+      "role": "reviewer",
+      "stage": "screen",
+      "instructions": "docs/ai-screening-instructions.md",
+      "first_used": "2026-12-24"
+    },
+    {
+      "code": "AI-T2",
+      "task": "First reading of titles and summaries",
+      "provider": "Anthropic",
+      "model": "claude-opus-5-5",
+      "settings": "Claude Code 2.1.353, medium effort. New session for every 25 records",
+      "role": "reviewer",
+      "stage": "screen",
+      "instructions": "docs/ai-screening-instructions.md",
+      "first_used": "2026-12-24"
+    },
+    {
+      "code": "AI-T3",
+      "task": "Second reading of titles and summaries",
+      "provider": "Anthropic",
+      "model": "claude-sonnet-5-5",
+      "settings": "Claude Code 2.1.353, medium effort. New session for every 25 records",
+      "role": "reviewer",
+      "stage": "screen",
+      "instructions": "docs/ai-focus-instructions.md",
+      "first_used": "2026-12-25"
+    },
+    {
+      "code": "AI-T4",
+      "task": "Second reading of titles and summaries",
+      "provider": "Anthropic",
+      "model": "claude-opus-5-6",
+      "settings": "Claude Code 2.1.353, medium effort. New session for every 25 records",
+      "role": "reviewer",
+      "stage": "screen",
+      "instructions": "docs/ai-focus-instructions.md",
+      "first_used": "2026-12-25"
+    },
+    {
+      "code": "AI-E1",
+      "task": "Full evidence",
+      "provider": "Anthropic",
+      "model": "claude-opus-5-5",
+      "settings": "Claude Code, medium effort. New session for every batch",
+      "role": "reviewer",
+      "stage": "full",
+      "instructions": "docs/agent-review-instructions.md",
+      "first_used": "2026-12-25"
+    },
+    {
+      "code": "AI-E2",
+      "task": "Full evidence",
+      "provider": "OpenAI",
+      "model": "gpt-6.3-astra",
+      "settings": "Codex, medium effort. New session for every group of batches",
+      "role": "reviewer",
+      "stage": "full",
+      "instructions": "docs/agent-review-instructions.md",
+      "first_used": "2026-12-25"
+    },
+    {
+      "code": "AI-E3",
+      "task": "Full evidence",
+      "provider": "Anthropic",
+      "model": "claude-opus-5-6",
+      "settings": "Claude Code, medium effort. New session for every batch",
+      "role": "adjudicator",
+      "stage": "full",
+      "instructions": "docs/agent-review-instructions.md",
+      "first_used": "2026-12-25"
+    }
+  ],
   "review_status": {
     "records": 3969,
     "supplemental": 260,
     "included": 0,
-    "excluded": 0,
-    "pending": 3969,
+    "excluded": 2481,
+    "pending": 1488,
     "by_status": {
-      "full_unreviewed": 13,
-      "screen_unreviewed": 3956
+      "full_later": 591,
+      "full_unreviewed": 897,
+      "screen_exclude": 2481
     },
-    "exclusion_reasons": {},
+    "exclusion_reasons": {
+      "screen_no_primary_evidence": 217,
+      "screen_nonhuman": 1270,
+      "screen_wrong_exposure": 914,
+      "screen_wrong_influenza": 80
+    },
     "stages": {
       "identified": 3969,
-      "listed": 13,
-      "screening_pending": 3956,
-      "screening_resolved": 0,
-      "screening_excluded": 0,
-      "advanced": 13,
-      "awaiting_first_attempt": 13,
+      "listed": 0,
+      "screening_pending": 0,
+      "screening_resolved": 3969,
+      "screening_excluded": 2481,
+      "advanced": 1488,
+      "later": 591,
+      "awaiting_first_attempt": 897,
       "full_attempt_recorded": 0,
       "full_review_pending": 0,
       "unavailable": 0,
@@ -61039,16 +61124,15 @@
     },
     "workload": {
       "screen": {
-        "readings": 7912,
+        "readings": 0,
         "disagreements": 0
       },
       "full": {
-        "readings": 26,
+        "readings": 1794,
         "disagreements": 0
       }
     }
   },
-  "ai_set_aside": 1965,
   "reading_list": [
     {
       "track": "Read first",
@@ -61550,8 +61634,8 @@
       "population_context": "Enrolled 48 (C101), Recruited 40 (C102), Paired measurements 40 (C107)",
       "companion_url": null,
       "trial_url": null,
-      "stage": "screen",
-      "status": "unreviewed",
+      "stage": "full",
+      "status": "later",
       "source_rows": 60,
       "samples": 60,
       "unlabelled": 0,
@@ -61563,15 +61647,7 @@
       "changing_arm": 0
     }
   ],
-  "focused_workload": {
-    "reports": 13,
-    "unassigned": 3956,
-    "independent": 26,
-    "adjudications": 0,
-    "spent": 0,
-    "maximum_remaining": 39,
-    "limit": 50
-  },
+  "human_readings": 0,
   "metrics": {
     "catalog_records": 99,
     "dispositions": {

@@ -1,43 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="534" viewBox="0 0 800 534" role="img" aria-labelledby="title desc">
-<title id="title">POLIS screening progress by database record</title>
-<desc id="desc">Each box loses the counts to its right before the next stage. Duplicate decisions are counted within exclusions. Every unresolved record remains pending.</desc>
-<rect width="800" height="534" rx="16" fill="#f8faf8"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="548" viewBox="0 0 800 548" role="img" aria-labelledby="title desc">
+<title id="title">POLIS selection of database records</title>
+<desc id="desc">Each box on the left loses the counts to its right before the next stage. Duplicate records are counted within exclusions.</desc>
+<rect width="800" height="548" rx="16" fill="#f8faf8"/>
 <g fill="#183847" font-family="system-ui, sans-serif">
-<text x="26" y="36" font-size="21" font-weight="700">Independent selection · records</text>
-<text x="774" y="35" font-size="14" text-anchor="end">2026-12-25.1</text>
+<text x="26" y="36" font-size="21" font-weight="700">Selection of records</text>
+<text x="774" y="35" font-size="14" text-anchor="end">2026-12-25.2</text>
 <rect x="26" y="59" width="363" height="58" rx="9" fill="#e2f0eb" stroke="#93b8ad"/>
-<text x="42" y="94" font-size="16">Identified</text>
+<text x="42" y="94" font-size="16">Records found</text>
 <text x="370" y="95" text-anchor="end" font-size="20" font-weight="700">3,969</text>
-<path d="M207 117V145M202 140l5 5 5-5M390 88h30" fill="none" stroke="#526e72" stroke-width="2"/>
-<rect x="422" y="59" width="351" height="66" rx="8" fill="#f4eee3"/>
-<text x="439" y="84" font-size="15">Not assigned or first screen open</text>
-<text x="755" y="84" text-anchor="end" font-size="16" font-weight="600">3,956</text>
-<text x="439" y="112" font-size="15">Excluded at first screen</text>
-<text x="755" y="112" text-anchor="end" font-size="16" font-weight="600">0</text>
-<rect x="26" y="151" width="363" height="58" rx="9" fill="#e2f0eb" stroke="#93b8ad"/>
-<text x="42" y="186" font-size="16">Sent to full evidence</text>
-<text x="370" y="187" text-anchor="end" font-size="20" font-weight="700">13</text>
-<path d="M207 209V229M202 224l5 5 5-5M390 180h30" fill="none" stroke="#526e72" stroke-width="2"/>
-<rect x="422" y="151" width="351" height="58" rx="8" fill="#f4eee3"/>
-<text x="439" y="186" font-size="15">No recorded attempt</text>
-<text x="755" y="186" text-anchor="end" font-size="16" font-weight="600">13</text>
-<rect x="26" y="235" width="363" height="58" rx="9" fill="#e2f0eb" stroke="#93b8ad"/>
-<text x="42" y="270" font-size="16">Full review attempted</text>
-<text x="370" y="271" text-anchor="end" font-size="20" font-weight="700">0</text>
-<path d="M207 293V377M202 372l5 5 5-5M390 264h30" fill="none" stroke="#526e72" stroke-width="2"/>
-<rect x="422" y="235" width="351" height="122" rx="8" fill="#f4eee3"/>
-<text x="439" y="260" font-size="15">Awaiting resolution</text>
-<text x="755" y="260" text-anchor="end" font-size="16" font-weight="600">0</text>
-<text x="439" y="288" font-size="15">Report unavailable</text>
-<text x="755" y="288" text-anchor="end" font-size="16" font-weight="600">0</text>
-<text x="439" y="316" font-size="15">Eligibility unclear</text>
-<text x="755" y="316" text-anchor="end" font-size="16" font-weight="600">0</text>
-<text x="439" y="344" font-size="15">Excluded at full review</text>
-<text x="755" y="344" text-anchor="end" font-size="16" font-weight="600">0</text>
-<rect x="26" y="383" width="363" height="58" rx="9" fill="#e2f0eb" stroke="#93b8ad"/>
-<text x="42" y="418" font-size="16">Included records</text>
-<text x="370" y="419" text-anchor="end" font-size="20" font-weight="700">0</text>
-<text x="26" y="470" font-size="14">13 records went to full evidence after two AI readings. No person screened them first.</text>
-<text x="26" y="492" font-size="14">The AI readings set aside 1,965 records. No person has checked them, and none is excluded.</text>
-<text x="26" y="514" font-size="14">Exclusions include 0 duplicates. Report and cohort linkage remain separate.</text>
+<path d="M207 117V153M202 148l5 5 5-5M390 88h30" fill="none" stroke="#526e72" stroke-width="2"/>
+<rect x="422" y="59" width="351" height="70" rx="8" fill="#f4eee3"/>
+<text x="439" y="85" font-size="15">Excluded on title and summary</text>
+<text x="755" y="85" text-anchor="end" font-size="16" font-weight="600">2,481</text>
+<text x="439" y="113" font-size="15">Not screened</text>
+<text x="755" y="113" text-anchor="end" font-size="16" font-weight="600">0</text>
+<rect x="26" y="159" width="363" height="58" rx="9" fill="#e2f0eb" stroke="#93b8ad"/>
+<text x="42" y="194" font-size="16">Advanced to full evidence</text>
+<text x="370" y="195" text-anchor="end" font-size="20" font-weight="700">1,488</text>
+<path d="M207 217V253M202 248l5 5 5-5M390 188h30" fill="none" stroke="#526e72" stroke-width="2"/>
+<rect x="422" y="159" width="351" height="70" rx="8" fill="#f4eee3"/>
+<text x="439" y="185" font-size="15">Vaccine trials left for a later round</text>
+<text x="755" y="185" text-anchor="end" font-size="16" font-weight="600">591</text>
+<text x="439" y="213" font-size="15">Not read yet</text>
+<text x="755" y="213" text-anchor="end" font-size="16" font-weight="600">897</text>
+<rect x="26" y="259" width="363" height="58" rx="9" fill="#e2f0eb" stroke="#93b8ad"/>
+<text x="42" y="294" font-size="16">Read on full evidence</text>
+<text x="370" y="295" text-anchor="end" font-size="20" font-weight="700">0</text>
+<path d="M207 317V401M202 396l5 5 5-5M390 288h30" fill="none" stroke="#526e72" stroke-width="2"/>
+<rect x="422" y="259" width="351" height="126" rx="8" fill="#f4eee3"/>
+<text x="439" y="285" font-size="15">Excluded</text>
+<text x="755" y="285" text-anchor="end" font-size="16" font-weight="600">0</text>
+<text x="439" y="313" font-size="15">Eligibility unclear</text>
+<text x="755" y="313" text-anchor="end" font-size="16" font-weight="600">0</text>
+<text x="439" y="341" font-size="15">Not enough evidence available</text>
+<text x="755" y="341" text-anchor="end" font-size="16" font-weight="600">0</text>
+<text x="439" y="369" font-size="15">Awaiting a further vote</text>
+<text x="755" y="369" text-anchor="end" font-size="16" font-weight="600">0</text>
+<rect x="26" y="407" width="363" height="58" rx="9" fill="#e2f0eb" stroke="#93b8ad"/>
+<text x="42" y="442" font-size="16">Included records</text>
+<text x="370" y="443" text-anchor="end" font-size="20" font-weight="700">0</text>
+<text x="26" y="498" font-size="14">AI agents made the decisions. No person has checked them.</text>
+<text x="26" y="520" font-size="14">Exclusions include 0 duplicate records. A study can have several records.</text>
 </g></svg>

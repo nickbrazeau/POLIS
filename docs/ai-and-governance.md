@@ -1,8 +1,8 @@
-# How POLIS was produced and who needs to check it
+# How POLIS was produced and who has checked it
 
 **25 December 2026 · Public evidence map** · [Protocol in effect](protocol.md) · [Selection counts](../catalog/review-progress.md) · [Review of the proposed work](plan-review.md)
 
-Public sources, software and AI assistance were used to prepare the starting catalog. No named person has signed off on the search, eligibility decisions, claim extraction, study identity or reuse permissions in this edition. Repository ownership and authorship of a source paper do not imply endorsement.
+**AI agents searched, screened, extracted and wrote this edition. They also act as its reviewers.** The review owner asked for this on 25 December 2026. No named person has checked or signed off on the search, eligibility decisions, claim extraction, study identity or reuse permissions. Repository ownership and authorship of a source paper do not imply endorsement.
 
 ## Work already done
 
@@ -14,22 +14,23 @@ Public sources, software and AI assistance were used to prepare the starting cat
 | Scope amendment, edition 2026-12-23.1 | The review owner requested one identifier system and added assigned vaccination. OpenAI Codex prepared the migration, updated queries, compared public source records and added draft claims and reviewer tools. | The expanded searches and provisional classifications need independent assessment. No AI output was accepted as a reviewer vote. |
 | First AI reading of the 23 December queue | Claude Code prepared two model readings, revised routing safeguards and retained a [record of the run](../data/review/history/2026-12-23.1/ai-screening/run.json). | The large human audit was proposed and never started. Its numerical recall criterion has been retired. |
 | Focused review, edition 2026-12-25.1 | The owner adopted AI-assisted screening, prioritized high-quality challenge evidence and limited human work to 50 readings. Claude models supplied a [second reading](../data/review/history/2026-12-25.1/focus.json). OpenAI Codex recounted the private answers, checked public metadata and reports, chose the [working preferences](ai-screening.md), prepared a first list of eight reports and tested the software. Claude Code then reviewed that work. It extended the list to 13 reports, applied the adopted rule that such reports start at full evidence, corrected the participant key for one series and repeated the checks. | The choices are retrospective. The AI readers and Claude Code come from the same provider and can share errors. No human sensitivity audit, independent study selection, risk-of-bias appraisal or sign-off has taken place. |
+| AI reviewers, from edition 2026-12-25.2 | The owner decided: “Have agents act as the reviewers.” Claude Code wrote [protocol 1.3](protocol.md), the [instructions](agent-review-instructions.md) and the checking software, and settled which vaccines count. The [reviewer list](../data/review/reviewers.csv) names every agent. The two readings of titles and summaries became the first stage of the review. | The first stage was adopted after its answers were known. The same system wrote the rules, runs the agents and reports the results. No person has checked a decision. |
 
-The retained record does not establish all model versions, settings or prompts used for the earlier work. Reproduction here means rebuilding the catalog from the published inputs and auditing the stated checks. It does not guarantee regeneration of a model's judgments. Scripts for retrieval, normalization, linking candidates and checking counts are distinct from eligibility decisions. Under [protocol 1.2](protocol.md#independent-screening) two agreeing AI readings can send a listed report straight to full evidence. They can also leave a record without an assignment in this round. Such a record stays in the queue as unreviewed. No AI answer counts as a vote, an exclusion or an appraisal. A record missing from an automated search remains a potential source of selection bias.
+The retained record does not establish all model versions, settings or prompts used for the earlier work. Reproduction here means rebuilding the catalog from the published inputs and auditing the stated checks. It does not guarantee regeneration of a model's judgments. Scripts for retrieval, normalization, linking candidates and checking counts are distinct from eligibility decisions. A record missing from an automated search remains a potential source of selection bias.
 
-## Vacant roles
+## Who does what
 
-The repository owner chose the scope, the AI-assisted process and the reading limit. That is not a review lead's approval. Every role below is still vacant.
+The repository owner chose the scope, the AI-assisted process and the AI reviewers. That is not a scientific approval of the results. Agents fill the working roles. Nobody fills the roles that need a person.
 
-| Role | Required action and dated record |
+| Role | Now |
 | --- | --- |
-| Review lead | Approve scope, document interests, agree on updates and authorize a prospective registration with the retrospective work disclosed. |
-| Information specialist | Review the full strategies, translations, platform limits, amendments and evaluation design. Record recommendations and responses. |
-| Two independent reviewers and a separate adjudicator | Calibrate, work separately, keep both assessments, document reasons and resolve conflicts. Record assignments and conflicts privately. |
-| Extractor and independent checker | Verify each material claim at the cited location, resolve discrepancies and appraise each study–release relationship. |
-| Data steward | Establish authority for each use, resolve identity and access questions, and keep any permitted participant data in an approved private environment. |
-| Maintainer and release reviewer | Review search differences, corrections, withdrawals, rights and provenance. Verify a clean build, sign the release record and record any pause. |
+| Two independent reviewers and a third | [AI agents](../data/review/reviewers.csv). Every vote is on record. |
+| Extractor and checker | AI agents. |
+| Maintainer and release check | Claude Code, with tests, checksums and a dated [change log](../CHANGELOG.md). |
+| Review lead | **Vacant.** A person has to approve the scope, declare interests and take responsibility for the conclusions. |
+| Information specialist | **Vacant.** A person has to review the search strategies and their limits. |
+| Data steward | **Vacant.** A person has to settle permissions with custodians and keep any restricted data in an approved environment. |
 
-The team should record acceptance, relevant experience, competing interests, review date and scope of responsibility before assigning a role. Publish names only with permission. A person cannot independently check their own decision. Funding and competing-interest declarations are outstanding.
+Names are published only with permission. Funding and competing-interest declarations are outstanding.
 
 For each new AI-assisted step, record the tool and version if available, date, task, inputs allowed, validation set, human checks, errors and effect on the final product. Keep restricted texts, credentials, personal information and unpublished linkage keys out of prompts and the public repository. Changes affecting decisions require a protocol amendment and prospective validation. Use the [contribution guide](../CONTRIBUTING.md) to report a correction.

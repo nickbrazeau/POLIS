@@ -183,9 +183,8 @@ class Review(unittest.TestCase):
         expected = set(refresh.flatten(BASELINE['hits']))
         self.assertEqual(flow['supplemental'], sum(screening.record_key(r) not in expected for r in rows))
         self.assertEqual(flow['pending'], sum(r['status'] not in ('include', 'exclude') for r in rows))
-        started = {screening.record_key(r) for r in BASELINE['decisions']} | screening.listed_reports(BASELINE)
-        self.assertEqual(sum(r['stage'] == 'screen' and r['status'] == 'unreviewed' for r in rows),
-                         len(rows) - len(started))
+        # AI agents settled every title and summary, so no record waits at that stage.
+        self.assertFalse([r for r in rows if r['stage'] == 'screen' and r['status'] != 'exclude'])
         self.assertEqual(flow, BASELINE['review_status'])
 
     def test_unchanged_batches_and_outstanding_work_by_stage(self):

@@ -1,5 +1,14 @@
 # Release history
 
+## 2026-12-25.2 · AI agents act as the reviewers
+
+- Adopted [protocol 1.3](docs/protocol.md). The review owner decided on 25 December: “Have agents act as the reviewers.” Agents take both reviewer seats and the third seat. [Every agent is listed](data/review/reviewers.csv) with its model and instructions. **No person has checked their decisions.**
+- Any influenza vaccine that a study gives now counts, including H5N1 and chimeric vaccines, labeled by type. Protocol 1.2 had left this open.
+- The two AI readings of titles and summaries became the first stage of the review. Of 3,969 records, 2,481 are excluded and 1,488 advance. The [answers for every record](data/review/title_screen.csv) are public. This rule was adopted after the answers were known.
+- Of the advanced records, 897 go to full evidence in this round: controlled infection, assigned vaccines with a possible repeated host profile, and unclear exposures. Another 591 vaccine records with conventional outcomes wait for a later round.
+- Published the [instructions for full evidence](docs/agent-review-instructions.md) before any agent voted on it. Added software that collects one evidence file per record and finds every quotation again in its source.
+- The limit of 50 readings applies to people only. Nobody has used it.
+
 ## 2026-12-25.1 · Focused review of challenge studies
 
 - Adopted [protocol 1.2](docs/protocol.md). The team limit is 50 human readings. Eligibility still follows the 23 December amendment. The earlier large audit and its recall target are retired. Selection is targeted and sensitivity is unknown.

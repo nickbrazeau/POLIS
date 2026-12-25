@@ -16,7 +16,7 @@ from xml.etree import ElementTree as ET
 
 from catalog import ROOT, catalog, public_url, require
 from recheck_searches import DATACITE, EBI, NCBI, TRIALS, request
-from screening import CONTEXT, as_csv, candidates, listed_reports, record_key
+from screening import CONTEXT, as_csv, candidates, open_records, record_key
 
 HEADER = ('database', 'identifier', 'source_url', *CONTEXT)
 MISSING = 'No public summary returned. Follow the source link.'
@@ -390,7 +390,7 @@ def carry_forward(path, d):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('output', type=Path)
-    parser.add_argument('--listed', action='store_true', help='Keep only the reports on the reading list')
+    parser.add_argument('--open', action='store_true', help='Keep only the records that people can read now')
     source = parser.add_mutually_exclusive_group()
     source.add_argument('--from-search', type=Path, help='Reuse the complete source edition cache offline')
     source.add_argument(
@@ -402,21 +402,21 @@ def main():
         require(not path.exists(), 'Choose a new local output file')
         d = catalog()
         records = candidates(d)
-        if args.listed:
-            listed = listed_reports(d)
-            require(listed, 'This edition has no reading list')
-            records = {k: r for k, r in records.items() if k in listed}
+        if args.open:
+            chosen = open_records(d)
+            require(chosen, 'No record is open. Reopen one first')
+            records = {k: r for k, r in records.items() if k in chosen}
         if args.from_search:
             rows = [r for r in carry_forward(args.from_search, d) if record_key(r) in records]
         else:
-            old = read_cache(args.retry, d, complete=not args.listed) if args.retry else {}
+            old = read_cache(args.retry, d, complete=not args.open) if args.retry else {}
             rows = build_rows(
                 records, d['snapshot']['version'], datetime.now(timezone.utc).isoformat(), old
             )
         path.parent.mkdir(parents=True, exist_ok=True)
         with path.open('x', encoding='utf-8', newline='') as f:
             f.write(as_csv(HEADER, rows))
-        read_cache(path, d, complete=not args.listed)
+        read_cache(path, d, complete=not args.open)
         print(f'{len(rows)} rows. Local text only. {dict(Counter(r["text_status"] for r in rows))}')
         return int(any(r['text_status'].startswith('Lookup incomplete') for r in rows))
     except (ValueError, OSError) as e:

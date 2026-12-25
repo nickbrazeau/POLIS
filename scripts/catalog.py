@@ -49,6 +49,8 @@ REVIEW = [
     'sample_sheets',
     'shortlist',
     'challenge_leads',
+    'reviewers',
+    'title_screen',
 ]
 MANY = set(
     'study_ids source_ids scope_sources modalities specimens query_ids subtype claim_ids '
@@ -599,20 +601,21 @@ def validate(d, *, schema_path=DATA / 'schema.json'):
     revisions(d)
     validate_totals(d)
     validate_reports(d)
-    from screening import reconcile
+    from screening import record_key, reconcile, validate_reviewers
 
+    validate_reviewers(d)
     queue, d['review_status'] = reconcile(d)
-    from shortlist import reading_list, workload
+    from shortlist import MAX_READS, check_budget, reading_list
+    from title_screen import validate as validate_titles
     from ai_focus import validate as validate_focus
     from sample_sheets import validate as validate_sheets
 
     validate_sheets(d)
+    validate_titles(d, [record_key(r) for r in queue])
     previous = ai_record(schema_path.parent, scope['search_version'])
     validate_focus(d, previous)
-    # Both first readers proposed to exclude these and no safeguard applied. A proposal, never a disposition.
-    d['ai_set_aside'] = previous['results']['by_route']['exclude']
     d['reading_list'] = reading_list(d, queue)
-    d['focused_workload'] = workload(d)
+    d['human_readings'] = MAX_READS - check_budget(d, d['decisions'])
     # An empty record is still a record. It is checked like any other and fails.
     if d.get('ai_reading') is not None:
         from ai_screen import validate_run as validate_reading
@@ -703,10 +706,10 @@ def statistics(d):
 
 
 def catalog(folder=DATA, *, unread=False):
-    """Load and validate the tables. A test that brings its own votes starts unread, whatever people have decided."""
+    """Load and validate the tables. A test that brings its own votes starts unread, whatever was decided."""
     data = load_data(folder)
     if unread:
-        data['decisions'] = []
+        data['decisions'], data['title_screen'], data['reviewers'] = [], [], []
         data['snapshot']['other_reads'] = 0
     validate(data, schema_path=folder / 'schema.json')
     data['metrics'] = statistics(data)

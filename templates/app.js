@@ -105,7 +105,7 @@ const views = {
   shortlist: {
     label:'Shortlist', rows:db.reading_list, noun:'reports', preset:{0:'Current list'},
     help:`<strong>Coverage</strong> counts the labels with a reference visit and two later visits in one series.
-      People still need to confirm eligibility, overlap and reuse rights. ${external(reviewURL('docs/ai-screening.md'),'How the list was made')}`,
+      AI agents made the decisions. No person has checked them. ${external(reviewURL('docs/ai-screening.md'),'How the list was made')}`,
     placeholder:'Search by study, PMID, trial, series or profile',
     filters:[
       filter('All reports', r=>[r.reading_order?'Current list':null,r.track],
@@ -399,14 +399,12 @@ function showMethods(){
     <p>${external(reviewURL('docs/protocol.md'),'Review protocol')} · ${external(reviewURL('docs/ai-and-governance.md'),'AI and responsibilities')} · ${external(reviewURL('catalog/screening.csv'),'Screening queue')} · ${external(reviewURL('docs/update.md'),'Reproduction guide')}</p>
     <h3>What screening involves</h3>
     <p>${fmt(stats.raw_search_hits)} query matches reduce to ${fmt(stats.distinct_hits)} distinct database identifiers. Other routes add ${fmt(db.review_status.supplemental)}. The ${fmt(db.review_status.records)} records include citations, registrations and repository listings. A study can have several records.</p>
-    <p>AI readings helped prioritize the <button class="linkbutton" data-tab="shortlist">${currentReports.length} shortlisted reports</button>.
-    Both AI readers advanced each one, so people start at full evidence. No AI answer includes or excludes a report. Sensitivity is unknown.
-    Two people read each report independently. A third settles any disagreement.
-    The team has used ${db.focused_workload.spent} of ${db.focused_workload.limit} readings.
-    These reports can need at most ${db.focused_workload.maximum_remaining} more.</p>
-    <p>Screening every other record by hand would take ${fmt(db.review_status.workload.screen.readings)} first readings.
-    Those records stay in the queue without an assignment. Reviewers have formally included ${fmt(db.review_status.included)} records.</p>
-    <p>The screening CSV tracks status. The ${external(reviewURL('data/review/README.md'),'review folder guide')} explains the columns, batches and formal decision ledger. Trial and repository notes are preliminary. See the ${external(reviewURL('docs/vaccination.md'),'vaccine screening examples')} and ${external(reviewURL('data/README.md'),'data and access definitions')}.</p>
+    <p><strong>AI agents are the reviewers. No person has checked their decisions.</strong>
+    Two agents judged each title and summary. Records that either agent kept went on. Two other agents judge the full evidence separately, and a third settles disagreements.
+    So far ${fmt(db.review_status.stages.screening_excluded)} records were excluded on title and summary, and ${fmt(db.review_status.stages.full_attempt_recorded)} were read on full evidence.
+    ${fmt(db.review_status.included)} are included. ${fmt(db.review_status.stages.later)} vaccine trials with conventional outcomes are not assessed in this round. Sensitivity is unknown.</p>
+    <p>The <button class="linkbutton" data-tab="shortlist">${currentReports.length} shortlisted reports</button> are a starting point. They have the best-labeled open series that we know.</p>
+    <p>The screening CSV gives the decision for every record. The ${external(reviewURL('data/review/README.md'),'review folder guide')} explains the columns and the vote ledger. Trial and repository notes are preliminary. See the ${external(reviewURL('docs/vaccination.md'),'vaccine screening examples')} and ${external(reviewURL('data/README.md'),'data and access definitions')}.</p>
     <h3>Repository decisions</h3>${pairs(stats.repository_decisions)}
     <p><button class="linkbutton" data-tab="archive">Inspect the decisions</button> · <button class="linkbutton" id="saveQueries">Save the search terms as CSV ↓</button></p>
     <p>The historical register contains ${stats.historical_references} citation leads, including ${stats.historical_linked} with a study link. The review also tracks ${stats.related_reports} supplementary report mappings, including reuse of existing study participants.</p>
@@ -493,7 +491,7 @@ const catalogStats=[
 const shortlistStats=[
   [challenges,'challenge reports','shortlist','challenge'],
   [currentReports.length-challenges,'vaccine reports','shortlist','vaccine'],
-  [db.focused_workload.spent,`of ${db.focused_workload.limit} readings used`,'methods','']
+  [db.review_status.included,'records included','methods','']
 ];
 const presets={
   open:{0:'Dataset',1:'Open'}, documented:{0:'Documented'},
