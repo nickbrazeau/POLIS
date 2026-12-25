@@ -126,12 +126,14 @@ class Answers(unittest.TestCase):
         self.assertIn('Unknown', review.problems({**answer(), 'score': 5}, self.passages)[0])
 
     def test_two_readers_get_the_same_records_in_different_batches(self):
-        keys = [f'k{i}' for i in range(20)]
+        keys = {f'k{i}': 10 for i in range(20)}
         one, two = (review.assign(keys, code, 8) for code in ('AI-E1', 'AI-E2'))
         self.assertEqual([len(b) for b in one], [8, 8, 4])
+        self.assertEqual([len(b) for b in review.assign(keys, 'AI-E1', 8, 45)], [4] * 5)
+        self.assertEqual([len(b) for b in review.assign(keys, 'AI-E1', 8, 5)], [1] * 20)
         self.assertEqual(sorted(sum(one, [])), sorted(sum(two, [])))
         self.assertNotEqual([set(b) for b in one], [set(b) for b in two])
-        self.assertEqual(one, review.assign(keys[::-1], 'AI-E1', 8))
+        self.assertEqual(one, review.assign(dict(reversed(keys.items())), 'AI-E1', 8))
 
     def test_a_batch_needs_every_key_once(self):
         with TemporaryDirectory() as folder:

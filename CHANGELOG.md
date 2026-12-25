@@ -1,5 +1,10 @@
 # Release history
 
+## 2026-12-25.3 · Second reviewer replaced before its first vote
+
+- The second reviewer of full evidence is now Anthropic Claude Sonnet 5.6. An OpenAI model was planned for this seat and never started in two attempts. All agents at this stage therefore come from one provider and can share errors. The [reviewer list](data/review/reviewers.csv) and [protocol](docs/protocol.md#independent-screening) say so.
+- Batches for the agents are now balanced by text length. At this point the first reviewer had started reading and the second had not. No vote is published yet.
+
 ## 2026-12-25.2 · AI agents act as the reviewers
 
 - Adopted [protocol 1.3](docs/protocol.md). The review owner decided on 25 December: “Have agents act as the reviewers.” Agents take both reviewer seats and the third seat. [Every agent is listed](data/review/reviewers.csv) with its model and instructions. **No person has checked their decisions.**

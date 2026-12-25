@@ -163,10 +163,16 @@ def check(path, evidence, expected):
     return found
 
 
-def assign(keys, reader, size):
-    """A fixed order for each reader, so that the two never see the same batch."""
-    order = sorted(keys, key=lambda k: digest([SEED, reader, k]))
-    return [order[i : i + size] for i in range(0, len(order), size)]
+def assign(sizes, reader, records=12, characters=120000):
+    """A fixed order for each reader, so that the two never see the same batch. A long file fills a batch sooner."""
+    batches, room = [], 0
+    for key in sorted(sizes, key=lambda k: digest([SEED, reader, k])):
+        if not batches or len(batches[-1]) == records or sizes[key] > room:
+            batches.append([])
+            room = characters
+        batches[-1].append(key)
+        room -= sizes[key]
+    return batches
 
 
 def outcome(row):
@@ -180,7 +186,7 @@ def main():
     plan.add_argument('evidence', type=Path)
     plan.add_argument('folder', type=Path)
     plan.add_argument('--reader', required=True)
-    plan.add_argument('--size', type=int, default=8)
+    plan.add_argument('--records', type=int, default=12, help='Most records in one batch')
     test = commands.add_parser('check', help='Check one answer file against the evidence')
     test.add_argument('evidence', type=Path)
     test.add_argument('batch', type=Path, help='batch-NNN.json. The answer is answer-NNN.json beside it')
@@ -189,7 +195,8 @@ def main():
     if args.command == 'assign':
         folder = private(args.folder) / args.reader
         folder.mkdir(parents=True, exist_ok=False)
-        batches = assign([p.stem for p in evidence.glob('*.txt')], args.reader, args.size)
+        sizes = {p.stem: p.stat().st_size for p in evidence.glob('*.txt')}
+        batches = assign(sizes, args.reader, args.records)
         for number, keys in enumerate(batches, 1):
             (folder / f'batch-{number:03d}.json').write_text(json.dumps(keys, indent=1), encoding='utf-8')
         print(f'{len(batches)} batches for {args.reader}')
