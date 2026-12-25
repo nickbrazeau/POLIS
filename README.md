@@ -4,11 +4,11 @@
 
 POLIS maps public evidence on longitudinal human responses to controlled influenza infection and trial-assigned influenza vaccination. It connects study reports, trial registrations and host-response datasets so a reader can check **which participants were measured, what was released and where two reports might describe the same people**.
 
-**Public evidence map** · POLIS is preparing a living systematic review. This repository contains aggregate metadata and review tools. There is no pooled participant dataset.
+**Public evidence map** · The long-term aim is a living systematic review. This edition is not one. People will read 13 of its 3,969 records, so its study counts are not review results. This repository contains aggregate metadata and review tools. There is no pooled participant dataset.
 
 **[Start with the challenge studies](catalog/shortlist.md)** · [Download the reading list](catalog/shortlist.csv) · [Open the offline catalog](catalog/index.html)
 
-The list holds 13 reports. Nine concern controlled infection, and four concern vaccination that a trial assigned. Start with the Duke, ITS and Oxford reports. Eleven of the 13 have a public sample sheet that shows repeated visits by the same people. The other two still need a confirmed key to people and visits. Check the source and limitations beside each report before drawing conclusions.
+The list holds 13 reports. Nine concern controlled infection, and four concern vaccination that a trial assigned. Start with the Duke, ITS and Oxford reports. Eleven of the 13 have a public sample sheet with repeated visits under the same label. Nobody has confirmed that each label is one person. The other two still need a confirmed key to people and visits. Check the source and limitations beside each report before drawing conclusions.
 
 <!-- review status -->
 **Last search 2026-12-23 UTC · 99 preliminary catalog records · 0 formal record inclusions · 3,969 pending**
@@ -17,7 +17,7 @@ The list holds 13 reports. Nine concern controlled infection, and four concern v
 | --- | --- |
 | Protocol registration | Prospective registration pending. Initial curation preceded the protocol. |
 | Search validation | Known items checked. Independent validation and specialist review pending. |
-| Independent screening | 0 decisions recorded for 3,969 queued records. 9 controlled infection reports come first, then 4 assigned vaccine reports. AI helped set priorities. Sensitivity is unknown. |
+| Independent screening | 0 decisions recorded for 3,969 queued records. The AI readings set aside 1,965 records. No person has checked them, and none is excluded. 9 controlled infection reports come first, then 4 assigned vaccine reports. AI helped set priorities. Sensitivity is unknown. |
 | Full-text extraction | 107 of 107 population claims located. Independent checking pending. |
 | Study and release appraisal | Linkage, bias and permission assessments pending. Current metadata unconfirmed for FR-FCM-Z2NZ. |
 | AI use and accountability | ChatGPT/Codex and Claude assisted. Human roles and sign-off pending. |
@@ -56,7 +56,7 @@ Each catalog record uses a single POLIS ID such as `P0001`. The [migration table
 
 **Managed** means the underlying files require controlled access. A public description can be visible before any authorization. Files, indexes and ancillary resources have separate roles. See [access definitions](data/README.md) and check permissions for analysis and redistribution.
 
-**Screening** uses [AI readings](docs/ai-screening.md) to prioritize a small number of reports. Two people read the full evidence for each listed report independently. A third person settles any disagreement. The 13 reports need 26 readings and at most 39, within a team limit of 50. The [full queue](catalog/screening.csv) preserves all other leads. Only [reviewer votes](data/review/decisions.csv) change formal status. This targeted approach can miss eligible studies.
+**Screening** uses [AI readings](docs/ai-screening.md) to prioritize a small number of reports. Two people read the full evidence for each listed report independently, and a third settles any disagreement. The 13 reports take 26 readings and at most 39, within a team limit of 50. [Review progress](catalog/review-progress.md) shows what has been read, and the [role list](docs/ai-and-governance.md) shows who is still needed. The [full queue](catalog/screening.csv) preserves all other leads. Only [reviewer votes](data/review/decisions.csv) change formal status. This targeted approach can miss eligible studies.
 
 **Open** includes current and previously reported public listings. Check the date and evidence level in the [access ledger](data/review/access.csv). Access conditions, permission to redistribute, participant linkage and eligibility are separate checks. The [public Woods pilot](data/review/pilot.csv) illustrates this distinction. The four influenza groups in [GSE73072](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE73072) agree in aggregate with the [HR-VILAGE study metadata](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/blob/c68349578b97af04d1102eac5ad9f30f85362c53/study_meta.csv). Other respiratory groups share that accession. Counts alone cannot establish individual identity.
 

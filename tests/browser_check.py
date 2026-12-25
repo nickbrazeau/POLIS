@@ -62,12 +62,14 @@ def verify_reader(page):
         assert not page.locator('#title b').count()
         assert page.locator('#download').is_disabled()
         assert page.locator('#questions li:visible').count() == 4
+        assert 'the other reader' in page.locator('#guidance').inner_text()
         assert choices() == list(screening.OPTIONS['full'])
         assert page.locator('#reason option[value="inseparable_arm"]').count() == 1
         verify_linked(rows[0])
         page.locator('input[value="include"]').check()
         page.locator('#locator').fill('=1+2')
         assert page.locator('#download').is_disabled()
+        assert 'letter or number' in page.locator('#hint').inner_text()
         note = 'Abstract, "results" paragraph'
         page.locator('#locator').fill(note)
         page.reload()
@@ -101,6 +103,10 @@ def verify_reader(page):
         new = download()[1]
         assert new['reason'] == new['duplicate_database'] == new['duplicate_identifier'] == ''
         assert page.evaluate('document.body.scrollWidth <= document.body.clientWidth')
+        # The third reader is told about the disagreement, so that advice does not apply.
+        form.write_text(reading_form.page([dict(rows[0], role='adjudicator')], linked), encoding='utf-8')
+        page.reload()
+        assert 'the other reader' not in page.locator('#guidance').inner_text()
         # A different reviewer or stage must always start with a separate, empty draft.
         for second in (dict(rows[0], reviewer='QA2'), dict(rows[0], stage='screen')):
             form.write_text(reading_form.page([second], linked), encoding='utf-8')

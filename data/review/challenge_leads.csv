@@ -1,7 +1,7 @@
 database,identifier,finding,locator,assessment
 DOI,10.12688/f1000research.162267.1,Collection,"Abstract, Methods",Curates existing repositories. Retain as a source of citations and accessions.
 DataCite,10.17863/cam.126036,Related report,"DataCite title, abstract and resource type",Journal article matching the Paterson study in P0011 (PMID 34256007). No separate cohort established.
-GEO DataSets,GSE205796,Different material,GEO summary and repository screen,Cell-line data. The separate human validation in the report belongs with PROMETHEUS.
+GEO DataSets,GSE205796,Different material,GEO summary and repository screen,Cell-line data. The separate human validation in the report belongs with P0007 (PROMETHEUS).
 PubMed,23506672,Reanalysis,"Results and discussion, Evaluation on gene expression data","The challenge example uses GSE30550, already tracked for overlap."
 PubMed,24795717,Insufficient follow-up,"Results, Isolation and identification of the B-cell clone",Clonal pairs from one participant at a single visit do not demonstrate serial profiles.
 PubMed,25015847,Reanalysis,"Materials and methods, Experimental data",The authors reanalyze the earlier Zaas study. No new cohort identified.

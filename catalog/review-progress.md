@@ -64,7 +64,7 @@ Documented records needing other routes for their linked papers include [P0038 Â
 
 **Current assignment** Â· [Read the focused list](shortlist.md). 9 controlled infection reports come first, then 4 assigned vaccine reports. AI helped set priorities. Sensitivity is unknown.
 
-Both AI readers advanced every listed report, so people start at full evidence. The other 3,956 records have no human assignment.
+Both AI readers advanced every listed report, so people start at full evidence. The other 3,956 records have no human assignment. The AI readings set aside 1,965 records. No person has checked them, and none is excluded.
 
 | Readings for the listed reports | Count |
 | --- | --- |
@@ -72,6 +72,8 @@ Both AI readers advanced every listed report, so people start at full evidence. 
 | Disagreements waiting for a third reader | 0 |
 | Readings used so far | 0 of 50 |
 | Most that could still be needed | 39 |
+
+A report left unclear or unavailable stays open. Reading it again is not in these numbers.
 
 ### Full queue for reference
 

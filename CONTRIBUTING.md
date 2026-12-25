@@ -4,7 +4,7 @@ Start with the [review protocol](docs/protocol.md), [data dictionary](docs/data-
 
 ## Propose a correction
 
-Identify the POLIS record, accession or report. Give a public URL and a useful location such as the table, page, figure or repository field. Explain the proposed correction, the unit being counted, any remaining ambiguity and whether it changes eligibility, reuse or overlap. When evidence conflicts, preserve both claims and explain why one is preferred.
+Open an [issue](https://github.com/nickbrazeau/POLIS/issues) or a pull request. Identify the POLIS record, accession or report. Give a public URL and a useful location such as the table, page, figure or repository field. Explain the proposed correction, the unit being counted, any remaining ambiguity and whether it changes eligibility, reuse or overlap. When evidence conflicts, preserve both claims and explain why one is preferred.
 
 For a new lead, start with the study family, sources and stable accession. Record related trial IDs and potential duplicates. Preserve existing POLIS IDs. Add sources to [the directory](data/sources.csv), use [additional routes](data/review/additional.csv) for public leads outside structured searches, and put new resource assignments in [releases.csv](data/releases.csv). Add an [action and acceptance check](data/collation.csv) for every public primary listing.
 
@@ -16,14 +16,14 @@ Use [protocol 1.2](docs/protocol.md). The [reading list](catalog/shortlist.md) a
 
 ```sh
 umask 077
-python3 scripts/materials.py .work/neutral.csv
+python3 scripts/materials.py --listed .work/neutral.csv
 ```
 
-This creates a local source cache. Missing text for a record outside the assignment need not delay the current reports. For any assigned record with incomplete text, follow the original source and keep uncertainty explicit. If the search is unchanged, you can instead pass `--from-search PATH` to reuse a complete cache from the recorded search edition. The command checks every identifier and URL before relabeling the edition. It keeps the original retrieval times.
+This fetches the public title and summary of each listed report into a local file. If any text is missing, run the command again with `--retry .work/neutral.csv` and a new file name, or follow the original source. Keep uncertainty explicit. Without `--listed` the command fetches text for the whole queue, which readers do not need. If the search is unchanged, you can pass `--from-search PATH` to reuse a complete cache from the recorded search edition. The command checks every identifier and URL before relabeling the edition. It keeps the original retrieval times.
 
 ## Screen a frozen edition
 
-Use two distinct, consenting humans. `R01` and `R02` are illustrative codes. Assign each only once per round. Give each reader a separate, unmarked worksheet or offline form. Do not distribute the source cache. The form contains the selected records only.
+Use two distinct, consenting humans. The maintainer invites them, issues their codes and agrees a private way to return the files. `R01` and `R02` are illustrative codes. Assign each only once per round. Give each reader a separate, unmarked worksheet or offline form. Do not distribute the source cache. The form contains the selected records only. It needs a worksheet exported with `--material`.
 
 ```sh
 python3 scripts/screening.py export .work/full-A.csv --reviewer R01 --material .work/neutral.csv
@@ -44,7 +44,7 @@ Reviewers work independently until both sets of decisions are locked. Provide ea
 
 - Preserve `database`, `identifier`, `stage`, `role` and `reviewer`. Use 2–20 uppercase letters, digits, underscores or hyphens, beginning with a letter. Codes starting with `AI` are reserved and cannot vote.
 - Full-evidence `full` decisions are `include`, `exclude`, `unclear` or `unavailable`. Listed reports use only these. Initial `screen` decisions are `advance` or `exclude`. They apply to records outside the list, and nobody is assigned one in this round.
-- For `exclude`, give one `reason` from the [ordered list](docs/protocol.md). For `duplicate`, specify the retained `duplicate_database` and `duplicate_identifier`. Do not chain duplicates.
+- For `exclude`, give one `reason` from the [ordered list](docs/protocol.md). For `duplicate`, specify the retained `duplicate_database` and `duplicate_identifier` as they appear in [screening.csv](catalog/screening.csv). Do not chain duplicates.
 - Confirm or update `source_url` to a stable, public HTTPS source. Supply `locator` with the evidence location and a short rationale. Add `decided_on` as YYYY-MM-DD. For unavailable reports record the retrieval attempt. Leave unassessed rows untouched.
 - Keep public fields concise and free of personal identifiers. Use UTF-8 CSV. Preserve numeric identifiers and date precision when using spreadsheet software.
 
@@ -54,13 +54,15 @@ Stage completed votes locally. The merge reads the current published decision le
 python3 scripts/screening.py merge .work/reviewed.csv .work/returned-A.csv .work/returned-B.csv
 ```
 
-Check the resulting diff and public content. After review, promote the validated file to [decisions.csv](data/review/decisions.csv), update the snapshot date and version, and rebuild. Prepare the adjudication sheet from the updated ledger. Do not merge previously promoted votes a second time.
+Check the resulting diff and public content. Wait until both readers have returned their files before you go on. Publishing one reader's votes would show them to the other, and a new edition number makes every older worksheet and form invalid. After review, promote the validated file to [decisions.csv](data/review/decisions.csv). Set the new version and date in the snapshot and in [CITATION.cff](CITATION.cff), add an entry to [CHANGELOG.md](CHANGELOG.md), and rebuild. The [release steps](docs/update.md#4-review-and-promote) list the remaining checks. Prepare the adjudication sheet from the updated ledger. Do not merge previously promoted votes a second time.
 
 ```sh
 python3 scripts/screening.py export .work/conflicts.csv --reviewer R03 --role adjudicator
 ```
 
-A third reviewer can adjudicate only conflicts and must be distinct from both original reviewers. This sheet lists the disputed reports only. Return it and merge it in the same way. Retain the original votes and the explanation for the resolution.
+A third reviewer can adjudicate only conflicts and must be distinct from both original reviewers. This sheet lists the disputed reports only. The third reader can see in the public ledger how the first two voted. Return the sheet and merge it in the same way. Retain the original votes and the explanation for the resolution.
+
+A report whose outcome is `unclear` or `unavailable` stays pending, and nobody is assigned to it. Look for the missing evidence first. Then reopen the report as described below and have two people read it again. The earlier readings still count toward the 50.
 
 If new evidence changes an existing judgment, record the reason in [the change log](CHANGELOG.md). Preserve the prior version in Git. Reopen the affected stage in a reviewed change, retire dependent decisions for that record from the active ledger, and obtain new independent decisions. Identify related records or duplicate targets that also require review.
 
@@ -70,7 +72,7 @@ The reopening command stages a proposed active ledger, retired votes and a dated
 python3 scripts/screening.py reopen .work/reopened PubMed 26801061 --stage full --reviewer R03 --reason "Newly available correction"
 ```
 
-When promoting a reopening, carry `other_reads_after_reopening` from the event into the new snapshot’s `other_reads`. A screen reopening retires dependent full decisions. A full reopening retains valid initial screening. Reconsider any decision that cited an affected duplicate target. Inspect the three files and any related reports. Preserve the approved, sanitized history with the prior edition and document the review in the change log before replacing the active ledger.
+When promoting a reopening, carry `other_reads_after_reopening` from the event into the new snapshot’s `other_reads`. A screen reopening retires dependent full decisions. A full reopening retains valid initial screening. Reconsider any decision that cited an affected duplicate target. Inspect the three files and any related reports. Check `reopen.json` and `retired.csv` for personal details, then keep both in `data/review/history/EDITION/`, where `EDITION` is the version named in `reopen.json`. Document the review in the change log and replace the active ledger.
 
 ### AI-assisted prioritization
 

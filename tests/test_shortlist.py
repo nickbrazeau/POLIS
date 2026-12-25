@@ -18,6 +18,7 @@ sys.path.insert(0, str(ROOT / 'scripts'))
 
 import ai_focus as focus
 import ai_screen
+import build
 import calibration
 from catalog import DATA, ai_record, catalog, validate_edition
 import materials
@@ -26,7 +27,7 @@ import sample_sheets as sheets
 import screening as s
 import shortlist as sl
 
-D = catalog()
+D = catalog(unread=True)
 DAY = D['snapshot']['reviewed_utc']
 EDITION = D['snapshot']['version']
 SOURCE = D['snapshot']['search_version']
@@ -57,6 +58,14 @@ def vote(key, code, decision='include', role='reviewer', stage='full'):
     if decision == 'exclude':
         row['reason'] = 'no_primary_evidence'
     return row
+
+
+class EditionDay(date):
+    """A clock set to the edition date, which can be ahead of the local date."""
+
+    @classmethod
+    def today(cls):
+        return cls.fromisoformat(DAY)
 
 
 class SampleSheets(unittest.TestCase):
@@ -337,6 +346,41 @@ class HumanReview(unittest.TestCase):
         series = next(r for r in queue if r['identifier'] == 'GSE73072')
         self.assertEqual(series['status'], 'unreviewed')
 
+    def test_part_read_list_reports_what_is_left(self):
+        one, split, agreed = ACTIVE[:3]
+        votes = [vote(one, 'AA'), vote(split, 'AA'), vote(split, 'BB', 'exclude'), vote(agreed, 'AA'), vote(agreed, 'BB')]
+        d = dict(D, decisions=votes, snapshot=dict(D['snapshot'], other_reads=3))
+        queue, status = s.reconcile(d)
+        work = sl.workload(dict(d, reading_list=sl.reading_list(d, queue), review_status=status))
+        # Ten unread reports need two readings each and the first needs one more. Each could still be disputed.
+        self.assertEqual((work['independent'], work['adjudications']), (2 * 10 + 1, 1))
+        self.assertEqual((work['spent'], work['maximum_remaining']), (5 + 3, 3 * 10 + 2 + 1))
+
+    def test_public_pages_follow_real_votes_and_these_tests_do_not(self):
+        one, split, agreed = ACTIVE[:3]
+        votes = [vote(one, 'AA'), vote(split, 'AA'), vote(split, 'BB', 'exclude'), vote(agreed, 'AA'), vote(agreed, 'BB')]
+        with patch('screening.read_decisions', return_value=votes):
+            published, unread = catalog(), catalog(unread=True)
+        self.assertEqual((unread['decisions'], unread['focused_workload']['spent']), ([], 0))
+        pages = build.products(published)
+        used = len(votes) + published['snapshot']['other_reads']
+        self.assertIn(f'| Readings used so far | {used} of 50 |', pages['catalog/review-progress.md'])
+        n = len(QUEUE)
+        for text in (f'5 decisions recorded for {n:,} queued records', f'1 formal record inclusions · {n - 1:,} pending'):
+            self.assertIn(text, pages['README.md'])
+        listed = list(csv.DictReader(io.StringIO(pages['catalog/shortlist.csv'])))
+        self.assertEqual([r['status'] for r in listed[:4]], ['one_review', 'conflict', 'include', 'unreviewed'])
+
+    def test_pages_stop_saying_that_nobody_has_voted_once_people_vote(self):
+        # Both sentences are written by hand. Revise them in the edition that publishes the first votes.
+        voted = bool(s.read_decisions(DATA / 'review/decisions.csv'))
+        for name, sentence in (
+            ('docs/ai-and-governance.md', 'Every role below is still vacant.'),
+            ('docs/reporting.md', 'No human decisions'),
+        ):
+            with self.subTest(name=name):
+                self.assertEqual(sentence in (ROOT / name).read_text(encoding='utf-8'), not voted)
+
     def test_listed_reports_start_at_full_evidence_and_never_count_as_screened_by_people(self):
         d = dict(D, decisions=[])
         rows, flow = s.reconcile(d)
@@ -435,16 +479,36 @@ class HumanReview(unittest.TestCase):
             self.assertEqual({r['stage'] for r in rows}, {'full'})
             rows[0].update(vote(ACTIVE[0], 'QA'))
             returned.write_text(s.as_csv(s.FIELDS + ('edition',), rows))
-            with patch.object(sys, 'argv', ['tool', 'merge', str(output), str(returned)]):
-                with redirect_stdout(io.StringIO()):
+            with (
+                patch.object(sys, 'argv', ['tool', 'merge', str(output), str(returned)]),
+                patch.object(s, 'date', EditionDay),
+            ):
+                with redirect_stdout(io.StringIO()) as shown:
                     s.main()
+                self.assertIn('New decisions: 1. All reports after this merge: included 0, excluded 0', shown.getvalue())
+                self.assertIn(f'readings {2 * len(ACTIVE) - 1}, third readings 0', shown.getvalue())
                 self.assertEqual(s.read_decisions(output), [vote(ACTIVE[0], 'QA')])
                 with (
                     redirect_stdout(io.StringIO()),
-                    redirect_stderr(io.StringIO()),
+                    redirect_stderr(io.StringIO()) as err,
                     self.assertRaises(SystemExit),
                 ):
                     s.main()
+                self.assertIn('Choose a new output file', err.getvalue())
+
+    def test_a_rejected_duplicate_names_the_record_that_is_missing(self):
+        row = dict(vote(ACTIVE[0], 'QA', 'exclude'), reason='duplicate', duplicate_database='PubMed')
+        s.reconcile(D, [dict(row, duplicate_identifier=ACTIVE[1][1])])
+        for target in ('1', ACTIVE[0][1]):
+            with self.subTest(target=target), self.assertRaisesRegex(ValueError, f'PubMed {target} is not another'):
+                s.reconcile(D, [dict(row, duplicate_identifier=target)])
+
+    def test_every_queue_count_shows_what_the_ai_readings_set_aside(self):
+        count = RUN['results']['by_route']['exclude']
+        self.assertEqual(D['ai_set_aside'], count)
+        for name in ('README.md', 'catalog/review-progress.md', 'catalog/selection-flow.svg', 'catalog/index.html'):
+            with self.subTest(name=name):
+                self.assertIn(f'set aside {count:,} records', (ROOT / name).read_text(encoding='utf-8'))
 
 
 class Forms(unittest.TestCase):
@@ -506,6 +570,56 @@ class Forms(unittest.TestCase):
                 path.write_text(s.as_csv(s.FIELDS + s.CONTEXT, changed))
                 with self.subTest(update=update), self.assertRaises(ValueError):
                     reading_form.read_sheet(path, D)
+
+    def test_a_reader_needs_text_for_the_listed_reports_only(self):
+        asked, missing = [], set()
+
+        def source(ids):
+            asked.extend(ids)
+            return [(key, 'Title ' + key, 'Summary') for key in ids if key not in missing]
+
+        def run(module, *args):
+            with (
+                patch.object(sys, 'argv', ['tool', *map(str, args)]),
+                patch.object(module, 'catalog', return_value=D),
+                # No other source may be asked, and nothing here can reach a live service.
+                patch.dict(materials.BATCH, {'PubMed': (60, source)}, clear=True),
+                patch.object(materials, 'single', side_effect=AssertionError('Live lookup')),
+                redirect_stdout(io.StringIO()),
+                redirect_stderr(io.StringIO()) as err,
+            ):
+                try:
+                    module.main()
+                except SystemExit:
+                    return err.getvalue()
+            return ''
+
+        pmids = [key[1] for key in ACTIVE]
+        with TemporaryDirectory() as directory:
+            first, cache, sheet, form, short = (
+                Path(directory) / n for n in ('1.csv', '2.csv', 'sheet.csv', 'form.html', 'short.csv')
+            )
+            missing.add(pmids[0])
+            self.assertEqual(run(materials, '--listed', first), '')
+            self.assertEqual(sorted(asked), sorted(pmids))
+            # A retry asks for the missing text alone.
+            asked.clear(), missing.clear()
+            self.assertEqual(run(materials, '--listed', cache, '--retry', first), '')
+            self.assertEqual(asked, pmids[:1])
+            with self.assertRaisesRegex(ValueError, 'incomplete'):
+                materials.read_cache(cache, D)
+            export = 'export', sheet, '--reviewer', 'QA', '--material', cache
+            self.assertEqual(run(s, *export), '')
+            self.assertEqual(run(reading_form, sheet, form), '')
+            self.assertTrue(all('Title ' + key in form.read_text() for key in pmids))
+            for again in ((s, *export), (reading_form, sheet, form)):
+                self.assertIn('Choose a new output file', run(*again))
+            # Text for a listed report cannot go missing without notice.
+            rows = list(materials.read_cache(cache, D, complete=False).values())
+            short.write_text(s.as_csv(materials.HEADER, [r for r in rows if r['identifier'] != pmids[2]]))
+            sheet.unlink()
+            self.assertIn(f'no text for PubMed {pmids[2]}', run(s, *export[:-1], short))
+            self.assertFalse(sheet.exists())
 
     def test_offline_copy_requires_all_search_keys_and_original_urls(self):
         with TemporaryDirectory() as directory:

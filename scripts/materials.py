@@ -16,7 +16,7 @@ from xml.etree import ElementTree as ET
 
 from catalog import ROOT, catalog, public_url, require
 from recheck_searches import DATACITE, EBI, NCBI, TRIALS, request
-from screening import CONTEXT, as_csv, candidates, record_key
+from screening import CONTEXT, as_csv, candidates, listed_reports, record_key
 
 HEADER = ('database', 'identifier', 'source_url', *CONTEXT)
 MISSING = 'No public summary returned. Follow the source link.'
@@ -336,7 +336,8 @@ def build_rows(records, version, stamp, previous=None):
     return [saved[key] for key in sorted(records)]
 
 
-def read_cache(path, d):
+def read_cache(path, d, *, complete=True):
+    """Most tools need text for the whole queue. A worksheet needs it only for the records it lists."""
     records = candidates(d)
     result = {}
     with private(path).open(encoding='utf-8-sig', newline='') as f:
@@ -374,7 +375,7 @@ def read_cache(path, d):
                 'Unsafe worksheet text',
             )
             result[key] = row
-    require(result.keys() == records.keys(), 'Reviewer material is incomplete')
+    require(not complete or result.keys() == records.keys(), 'Reviewer material is incomplete')
     return result
 
 
@@ -389,6 +390,7 @@ def carry_forward(path, d):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('output', type=Path)
+    parser.add_argument('--listed', action='store_true', help='Keep only the reports on the reading list')
     source = parser.add_mutually_exclusive_group()
     source.add_argument('--from-search', type=Path, help='Reuse the complete source edition cache offline')
     source.add_argument(
@@ -399,17 +401,22 @@ def main():
         path = private(args.output)
         require(not path.exists(), 'Choose a new local output file')
         d = catalog()
+        records = candidates(d)
+        if args.listed:
+            listed = listed_reports(d)
+            require(listed, 'This edition has no reading list')
+            records = {k: r for k, r in records.items() if k in listed}
         if args.from_search:
-            rows = carry_forward(args.from_search, d)
+            rows = [r for r in carry_forward(args.from_search, d) if record_key(r) in records]
         else:
-            old = read_cache(args.retry, d) if args.retry else {}
+            old = read_cache(args.retry, d, complete=not args.listed) if args.retry else {}
             rows = build_rows(
-                candidates(d), d['snapshot']['version'], datetime.now(timezone.utc).isoformat(), old
+                records, d['snapshot']['version'], datetime.now(timezone.utc).isoformat(), old
             )
         path.parent.mkdir(parents=True, exist_ok=True)
         with path.open('x', encoding='utf-8', newline='') as f:
             f.write(as_csv(HEADER, rows))
-        read_cache(path, d)
+        read_cache(path, d, complete=not args.listed)
         print(f'{len(rows)} rows. Local text only. {dict(Counter(r["text_status"] for r in rows))}')
         return int(any(r['text_status'].startswith('Lookup incomplete') for r in rows))
     except (ValueError, OSError) as e:

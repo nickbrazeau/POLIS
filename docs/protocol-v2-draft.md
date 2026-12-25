@@ -1,6 +1,6 @@
 # POLIS protocol v2 for review
 
-**Draft · revised 23 December 2026**
+**Draft · revised 25 December 2026**
 
 The owner amended the exposure criterion on 23 December. The [current protocol](protocol.md) retains that exposure rule and adopts a focused reading list. The proposed review procedures below await review, approval and registration of prospective work. The [public review log](../catalog/review-progress.md) starts with a retrospectively assembled evidence map. No person is named by inference. The owner will provide consenting names and roles.
 

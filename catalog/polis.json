@@ -60650,7 +60650,7 @@
       "companion": null,
       "profile": "Blood microarray",
       "locator": "Liu, Table 1 and GEO overall design, groups 2–5. The pilot matches all four group totals.",
-      "question": "Keep DEE2–5 separate. Verify wild-type status and overlap with earlier releases, especially GSE52428.",
+      "question": "Keep the four groups (DEE2 to DEE5) separate. Verify wild-type status and overlap with earlier releases, especially GSE52428.",
       "trial": null,
       "claim_ids": [
         "C002",
@@ -60848,7 +60848,7 @@
       "companion": null,
       "profile": "Blood microarray",
       "locator": "Methods, H5N1 study participants and Data and Code Availability. The report identifies NCT01910519 and GSE102012.",
-      "question": "Separate this randomized trial from the seasonal study in the same report. Check the one person without full follow-up.",
+      "question": "The owner must first decide whether H5N1 vaccines qualify. Separate this randomized trial from the seasonal study in the same report. Check the one person without full follow-up.",
       "trial": "NCT01910519",
       "claim_ids": [],
       "label_basis": "Field"
@@ -60863,7 +60863,7 @@
       "companion": null,
       "profile": "Blood RNA-seq",
       "locator": "Study design, Figure 1 and Data availability. The report names NCT03300050 and GSE217770.",
-      "question": "Use the three assigned vaccine arms and leave out placebo. Match the profiled people to the randomized groups. The registry does not cite this report.",
+      "question": "The owner must first decide whether chimeric vaccines qualify. Use the three assigned vaccine arms and leave out placebo. Match the profiled people to the randomized groups. The registry does not cite this report.",
       "trial": "NCT03300050",
       "claim_ids": [],
       "label_basis": "Title"
@@ -60930,7 +60930,7 @@
       "identifier": "GSE205796",
       "finding": "Different material",
       "locator": "GEO summary and repository screen",
-      "assessment": "Cell-line data. The separate human validation in the report belongs with PROMETHEUS."
+      "assessment": "Cell-line data. The separate human validation in the report belongs with P0007 (PROMETHEUS)."
     },
     {
       "database": "PubMed",
@@ -61048,6 +61048,7 @@
       }
     }
   },
+  "ai_set_aside": 1965,
   "reading_list": [
     {
       "track": "Read first",
@@ -61064,7 +61065,7 @@
       "companion": null,
       "profile": "Blood microarray",
       "locator": "Liu, Table 1 and GEO overall design, groups 2–5. The pilot matches all four group totals.",
-      "question": "Keep DEE2–5 separate. Verify wild-type status and overlap with earlier releases, especially GSE52428.",
+      "question": "Keep the four groups (DEE2 to DEE5) separate. Verify wild-type status and overlap with earlier releases, especially GSE52428.",
       "trial": null,
       "claim_ids": [
         "C002",
@@ -61432,7 +61433,7 @@
       "companion": null,
       "profile": "Blood microarray",
       "locator": "Methods, H5N1 study participants and Data and Code Availability. The report identifies NCT01910519 and GSE102012.",
-      "question": "Separate this randomized trial from the seasonal study in the same report. Check the one person without full follow-up.",
+      "question": "The owner must first decide whether H5N1 vaccines qualify. Separate this randomized trial from the seasonal study in the same report. Check the one person without full follow-up.",
       "trial": "NCT01910519",
       "claim_ids": [],
       "label_basis": "Field",
@@ -61464,7 +61465,7 @@
       "companion": null,
       "profile": "Blood RNA-seq",
       "locator": "Study design, Figure 1 and Data availability. The report names NCT03300050 and GSE217770.",
-      "question": "Use the three assigned vaccine arms and leave out placebo. Match the profiled people to the randomized groups. The registry does not cite this report.",
+      "question": "The owner must first decide whether chimeric vaccines qualify. Use the three assigned vaccine arms and leave out placebo. Match the profiled people to the randomized groups. The registry does not cite this report.",
       "trial": "NCT03300050",
       "claim_ids": [],
       "label_basis": "Title",

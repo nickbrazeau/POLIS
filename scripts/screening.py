@@ -187,14 +187,17 @@ def validate_vote(row, records, as_of):
     require(decision in OPTIONS[stage], f'Invalid {stage} decision for {key}')
     require(
         (reason in REASONS if decision == 'exclude' else reason == ''),
-        f'Use exactly one reason for exclusion only for {key}',
+        f'An exclusion needs one of the listed reasons and any other decision needs none. Check {key}',
     )
     require(
         stage == 'full' or reason != 'inseparable_arm',
         f'Evaluate arm separability at full review for {key}',
     )
     if reason == 'duplicate':
-        require((db, target) in records and (db, target) != key, f'Invalid duplicate target for {key}')
+        require(
+            (db, target) in records and (db, target) != key,
+            f'Invalid duplicate target for {key}. {db} {target} is not another record in catalog/screening.csv',
+        )
     else:
         require(not db and not target, f'Only duplicates can have a target for {key}')
     require(public_url(row['source_url']), f'Missing public evidence URL for {key}')
@@ -383,7 +386,7 @@ def worksheet(d, reviewer, stage=None, role='reviewer', *, batch=None):
 def attach_material(rows, cache):
     for row in rows:
         key = record_key(row)
-        require(key in cache, 'Missing local reviewer material')
+        require(key in cache, f'The local material has no text for {key[0]} {key[1]}')
         yield {**row, **{k: cache[key][k] for k in CONTEXT}}
 
 
@@ -490,6 +493,7 @@ def main():
                 date.today(),
             )
             folder = private(args.output)
+            require(not folder.exists(), 'Choose a new output folder')
             folder.mkdir(parents=True, exist_ok=False)
             (folder / 'decisions.csv').write_text(as_csv(FIELDS, retained), encoding='utf-8')
             (folder / 'retired.csv').write_text(as_csv(FIELDS, retired), encoding='utf-8')
@@ -501,13 +505,14 @@ def main():
         from materials import private
 
         args.output = private(args.output)
+        require(not args.output.exists(), 'Choose a new output file')
         fields = FIELDS
         if args.command == 'export':
             rows = list(worksheet(d, args.reviewer, args.stage, args.role, batch=args.batch))
             if args.material:
                 from materials import read_cache
 
-                rows = list(attach_material(rows, read_cache(args.material, d)))
+                rows = list(attach_material(rows, read_cache(args.material, d, complete=False)))
                 fields += CONTEXT
             else:
                 fields += ('edition',)
@@ -524,7 +529,13 @@ def main():
             rows = d['decisions'] + votes
             check_budget(d, rows)
             _, flow = reconcile(d, rows, as_of=date.today())
-            print(flow)
+            stages, left = flow['stages'], flow['workload']['full']
+            print(
+                f'New decisions: {len(votes)}. All reports after this merge: included {stages["included"]}, '
+                f'excluded {stages["full_excluded"]}, '
+                f'unclear or unavailable {stages["unclear"] + stages["unavailable"]}. '
+                f'Still needed: first or second readings {left["readings"]}, third readings {left["disagreements"]}.'
+            )
         args.output.parent.mkdir(exist_ok=True, parents=True)
         with args.output.open('x', encoding='utf-8', newline='') as f:
             f.write(as_csv(fields, rows))

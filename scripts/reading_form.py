@@ -13,7 +13,7 @@ from screening import CONTEXT, FIELDS, OPTIONS, REASONS, record_key, worksheet
 
 TEMPLATE = ROOT / 'templates/reading.html'
 LABELS = {
-    'duplicate': 'Same evidence item as another record. Identify the retained record below.',
+    'duplicate': 'Same evidence item as another record in the search queue. Identify the retained record below.',
     'nonhuman': 'No eligible human participants.',
     'wrong_exposure': 'No controlled infection or trial-assigned influenza vaccine.',
     'wrong_influenza': 'Ineligible virus or subtype for this exposure.',
@@ -88,6 +88,7 @@ def main():
         rows = read_sheet(args.worksheet, d)
         output = private(args.output)
         require(output.suffix == '.html', 'Use an HTML output file')
+        require(not output.exists(), 'Choose a new output file')
         html = page(rows, public_records(d))
         output.parent.mkdir(exist_ok=True, parents=True)
         with output.open('x', encoding='utf-8') as file:

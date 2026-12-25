@@ -123,8 +123,8 @@ def review_steps(d):
         ),
         (
             'Independent screening',
-            f'{fmt(len(d["decisions"]))} decisions recorded for {fmt(flow["records"])} queued records.'
-            + ' ' + focus_status(d),
+            f'{fmt(len(d["decisions"]))} decisions recorded for {fmt(flow["records"])} queued records. '
+            f'{set_aside(d)} {focus_status(d)}',
         ),
         (
             'Full-text extraction',
@@ -617,7 +617,7 @@ def main_catalog(d):
     num = lambda key: fmt(releases[key]['records'])
     clauses = [
         GENERATED + '# POLIS · Influenza challenge and vaccination studies',
-        f'**{d["snapshot"]["version"]}** · Public evidence through {d["snapshot"]["reviewed_utc"]} UTC · '
+        f'**{d["snapshot"]["version"]}** · Last search {d["search_run"]["finished_utc"][:10]} UTC · '
         '[Review protocol](../docs/protocol.md) · [Collation plan](../docs/open-data-plan.md) · [Reproduce this edition](../docs/update.md)',
         f'This edition maps **{metrics["catalog_records"]} records** to public evidence. '
         f'**{documented} documented records** describe human influenza challenge or vaccination studies and study families. '
@@ -840,6 +840,13 @@ def main_catalog(d):
     return '\n\n'.join(clauses) + '\n'
 
 
+def set_aside(d):
+    """An AI reading cannot exclude a record. Say how many it set aside wherever the queue is counted."""
+    return (
+        f'The AI readings set aside {fmt(d["ai_set_aside"])} records. No person has checked them, and none is excluded.'
+    )
+
+
 def selection_flow(d):
     """A record-level accounting diagram. Reports and unique studies require separate linkage."""
     s = d['review_status']['stages']
@@ -866,11 +873,11 @@ def selection_flow(d):
         ('Included records', 'included', []),
     ]
     parts = [
-        '<svg xmlns="http://www.w3.org/2000/svg" width="800" height="512" viewBox="0 0 800 512" role="img" aria-labelledby="title desc">',
+        '<svg xmlns="http://www.w3.org/2000/svg" width="800" height="534" viewBox="0 0 800 534" role="img" aria-labelledby="title desc">',
         '<title id="title">POLIS screening progress by database record</title>',
         '<desc id="desc">Each box loses the counts to its right before the next stage. '
         'Duplicate decisions are counted within exclusions. Every unresolved record remains pending.</desc>',
-        '<rect width="800" height="512" rx="16" fill="#f8faf8"/>',
+        '<rect width="800" height="534" rx="16" fill="#f8faf8"/>',
         '<g fill="#183847" font-family="system-ui, sans-serif">',
         '<text x="26" y="36" font-size="21" font-weight="700">Independent selection · records</text>',
         f'<text x="774" y="35" font-size="14" text-anchor="end">{escape(d["snapshot"]["version"])}</text>',
@@ -900,6 +907,7 @@ def selection_flow(d):
                 )
     notes = [
         f'{fmt(s["listed"])} records went to full evidence after two AI readings. No person screened them first.',
+        set_aside(d),
         f'Exclusions include {fmt(s["duplicates_among_exclusions"])} duplicates. Report and cohort linkage remain separate.',
     ]
     parts.extend(f'<text x="26" y="{470 + 22 * i}" font-size="14">{note}</text>' for i, note in enumerate(notes))
@@ -1021,7 +1029,7 @@ def review_progress(d, queue):
         '## What needs a human reading?',
         '**Current assignment** · [Read the focused list](shortlist.md). ' + focus_status(d),
         'Both AI readers advanced every listed report, so people start at full evidence. '
-        f'The other {fmt(selected["unassigned"])} records have no human assignment.',
+        f'The other {fmt(selected["unassigned"])} records have no human assignment. ' + set_aside(d),
         table(
             ['Readings for the listed reports', 'Count'],
             [
@@ -1031,6 +1039,7 @@ def review_progress(d, queue):
                 ['Most that could still be needed', selected['maximum_remaining']],
             ],
         ),
+        'A report left unclear or unavailable stays open. Reading it again is not in these numbers.',
         '### Full queue for reference',
         'Reading every record would take the work below. Records outside the list keep their status.',
         f'The [screening queue](screening.csv) contains **{fmt(flow["records"])} source records**, '
@@ -1192,18 +1201,21 @@ def shortlist_page(d, queue):
         '[Sample counts](../data/review/sample_sheets.csv) · '
         '[How the list was made](../docs/ai-screening.md) · [All queued records](screening.csv)',
         focus_status(d),
+        '**Are you one of the readers?** Finish your own decisions before you read the notes on this page.',
         '## Controlled influenza infection',
-        f'These {len(infection)} reports cover all {len(covered)} challenge entries in the catalog that list an open '
-        'primary dataset.',
+        f'These {len(infection)} reports cover all {len(covered)} controlled infection records in the catalog that '
+        'have an open primary dataset.',
         table(
             ['Order', 'Report', 'Virus', 'Coverage', 'Visits each'],
             overview(infection, lambda row: join(sorted({v for p in row['study_ids'] for v in studies[p]['subtype']}))),
         ),
+        'To qualify, the challenge virus must be wild type. This list does not establish that. It is the first thing a '
+        'reader checks.',
         '## Assigned influenza vaccination',
         f'These {len(vaccine)} reports come from a much larger group. They are examples with a well-labeled series.',
         table(['Order', 'Report', 'Coverage', 'Visits each'], overview(vaccine)),
         '**Coverage** counts the labels with a reference visit and at least two later visits, out of all labels in the '
-        'series. **Visits each** is the average number of different visits per label. A dash means that no usable key '
+        'series, not out of everyone enrolled. **Visits each** is the average number of different visits per label. A dash means that no usable key '
         'has been confirmed. A label can stand for an episode rather than a person, and studies can share people. '
         'Never add these numbers or read them as enrollment.',
         'Every report with a coverage figure has at least 10 labels, and at least 80% of its labels, with that full '
@@ -1211,7 +1223,10 @@ def shortlist_page(d, queue):
         '## What the reading takes',
         f'Two people read the full evidence for each report. A third settles any disagreement. That is {2 * n} readings, '
         f'or {PER_REPORT * n} if every report is disputed. The team limit is {MAX_READS}. Both AI readers advanced all '
-        f'{n} reports, so nobody screens the titles first. A decision applies only to its PMID.',
+        f'{n} reports, so nobody screens the titles first.',
+        'A decision applies only to its PMID. It does not settle each study group, shared participants or permission to '
+        'reuse the data. That work comes later and is not in these numbers. A report left unclear or unavailable stays '
+        'open, and another attempt uses spare readings.',
         '## Notes on each report',
         'C numbers refer to [reported population claims](../data/counts.csv). They can describe other groups than '
         'those in the series. A public listing does not grant permission to reuse the data.',

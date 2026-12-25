@@ -609,6 +609,8 @@ def validate(d, *, schema_path=DATA / 'schema.json'):
     validate_sheets(d)
     previous = ai_record(schema_path.parent, scope['search_version'])
     validate_focus(d, previous)
+    # Both first readers proposed to exclude these and no safeguard applied. A proposal, never a disposition.
+    d['ai_set_aside'] = previous['results']['by_route']['exclude']
     d['reading_list'] = reading_list(d, queue)
     d['focused_workload'] = workload(d)
     # An empty record is still a record. It is checked like any other and fails.
@@ -700,8 +702,12 @@ def statistics(d):
     }
 
 
-def catalog(folder=DATA):
+def catalog(folder=DATA, *, unread=False):
+    """Load and validate the tables. A test that brings its own votes starts unread, whatever people have decided."""
     data = load_data(folder)
+    if unread:
+        data['decisions'] = []
+        data['snapshot']['other_reads'] = 0
     validate(data, schema_path=folder / 'schema.json')
     data['metrics'] = statistics(data)
     return data

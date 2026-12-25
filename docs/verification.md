@@ -6,7 +6,7 @@ The edition is a proposed amendment to a public evidence map. A clean rebuild es
 
 ## Reproduce the evidence
 
-From a clean, full Git clone of this edition run the following commands. Use a Python environment with Playwright for the optional browser check. [Setup instructions](update.md#1-verify-an-existing-edition) give the tested versions.
+From a clean, full Git clone of this edition run the following commands. Use a Python environment with Playwright for the optional browser check. [Setup instructions](update.md#1-verify-an-existing-edition) give the Python and Playwright versions.
 
 ```sh
 git rev-parse HEAD
@@ -33,7 +33,10 @@ The [reading list](../catalog/shortlist.md) uses the unchanged 23 December queue
 | Participant key in [GSE175551](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE175551) | The patient number restarts in the seven uninfected and five infected people. Number and infection status match the 12 description codes one to one. Each code has one age and one sex, while four of the seven numbers mix ages. The saved count now uses the description code. |
 | Links for the 13 reports | Live NCBI metadata and the reports support each saved link between a report, its series and its trial. One trial registration, [NCT03300050](https://clinicaltrials.gov/study/NCT03300050), does not cite its [report](https://pubmed.ncbi.nlm.nih.gov/36496417/). The report names both the trial and the series. |
 | Two missing keys | We found no public person and visit key for [GSE299820](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE299820). The related single-cell deposits share 22 person codes and give no visit. FlowRepository did not respond, so FR-FCM-Z2NZ remains unconfirmed. |
-| Reviewer tools | Tests cover separate private forms, partial exports, source text isolation, dates, the team budget and work on the list only. The offline catalog passed at five screen sizes and the form at two. Only human votes change status. No human decision was supplied. |
+| Reviewer tools | Tests cover separate private forms, partial exports, source text isolation, dates, the team budget and work on the list only. Sixteen rules were removed one at a time in a throwaway copy, and a named test caught each. The offline catalog passed at five screen sizes and the form at two. Only human votes change status. No human decision was supplied. |
+| Later releases | Three releases were rehearsed in a throwaway copy with made-up votes: the first votes, a third reader's decision and a reopened report. A part-read list was tried as well. The documented commands, the build, all tests and `make verify-edition` passed. Earlier attempts had shown that about 30 tests assumed an empty vote table and that the instructions left out two files. Both are fixed. |
+| Python versions | The build check and all 244 tests passed on Python 3.10, 3.11, 3.12, 3.13 and 3.14. |
+| Fresh check by AI | Five AI reviewers who had not seen the reasoning behind this edition each worked in a clean copy without private files. They covered the code, the documents, the public metadata, a reader's first visit and the wording of the methods. They found no wrong participant count and no broken link. They did find overstated or unclear sentences, two outdated dates, one outdated ID range, more preparation than a reader needs, one untested workload figure and one undocumented trap when votes are published early. Three more reviewers then checked those fixes and walked through a round of voting. They found one ambiguous total, two pages that voting would make false and gaps in the release instructions. Each finding was checked before it was fixed. All eight came from the same provider as the AI readers. |
 
 ## Checks for 23 December
 

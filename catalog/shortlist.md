@@ -5,9 +5,11 @@
 
 9 controlled infection reports come first, then 4 assigned vaccine reports. AI helped set priorities. Sensitivity is unknown.
 
+**Are you one of the readers?** Finish your own decisions before you read the notes on this page.
+
 ## Controlled influenza infection
 
-These 9 reports cover all 13 challenge entries in the catalog that list an open primary dataset.
+These 9 reports cover all 13 controlled infection records in the catalog that have an open primary dataset.
 
 | Order | Report | Virus | Coverage | Visits each |
 | --- | --- | --- | --- | --- |
@@ -21,6 +23,8 @@ These 9 reports cover all 13 challenge entries in the catalog that list an open 
 | 8 | [Barinthus · FLU010](#pmid-40966076) | H3N2 | — | — |
 | 9 | [WCCT · Stanford](#pmid-33044226) | H1N1 | — | — |
 
+To qualify, the challenge virus must be wild type. This list does not establish that. It is the first thing a reader checks.
+
 ## Assigned influenza vaccination
 
 These 4 reports come from a much larger group. They are examples with a well-labeled series.
@@ -32,13 +36,15 @@ These 4 reports come from a much larger group. They are examples with a well-lab
 | 12 | [Adult · chimeric vaccine trial](#pmid-36496417) | 44 of 44 | 7.0 |
 | 13 | [Childhood · vaccine comparison](#pmid-24495909) | 33 of 37 | 3.8 |
 
-**Coverage** counts the labels with a reference visit and at least two later visits, out of all labels in the series. **Visits each** is the average number of different visits per label. A dash means that no usable key has been confirmed. A label can stand for an episode rather than a person, and studies can share people. Never add these numbers or read them as enrollment.
+**Coverage** counts the labels with a reference visit and at least two later visits, out of all labels in the series, not out of everyone enrolled. **Visits each** is the average number of different visits per label. A dash means that no usable key has been confirmed. A label can stand for an episode rather than a person, and studies can share people. Never add these numbers or read them as enrollment.
 
 Every report with a coverage figure has at least 10 labels, and at least 80% of its labels, with that full set of visits. We set this preference after inspecting the data. It decides neither eligibility nor risk of bias.
 
 ## What the reading takes
 
-Two people read the full evidence for each report. A third settles any disagreement. That is 26 readings, or 39 if every report is disputed. The team limit is 50. Both AI readers advanced all 13 reports, so nobody screens the titles first. A decision applies only to its PMID.
+Two people read the full evidence for each report. A third settles any disagreement. That is 26 readings, or 39 if every report is disputed. The team limit is 50. Both AI readers advanced all 13 reports, so nobody screens the titles first.
+
+A decision applies only to its PMID. It does not settle each study group, shared participants or permission to reuse the data. That work comes later and is not in these numbers. A report left unclear or unavailable stays open, and another attempt uses spare readings.
 
 ## Notes on each report
 
@@ -53,7 +59,7 @@ The study groups are traceable enough for a first check.
 
 [PMID 26801061](https://pubmed.ncbi.nlm.nih.gov/26801061/) · [P0001](evidence.md#P0001) · [P0002](evidence.md#P0002) · [P0003](evidence.md#P0003) · [P0004](evidence.md#P0004) · [GSE73072](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE73072) · Blood microarray
 
-- **Check.** Keep DEE2–5 separate. Verify wild-type status and overlap with earlier releases, especially GSE52428.
+- **Check.** Keep the four groups (DEE2 to DEE5) separate. Verify wild-type status and overlap with earlier releases, especially GSE52428.
 - **Series.** 81 labels from a sample field. 1,700 person visits in 1,700 rows.
 - **People reported.** Profiled 17 (C002), Profiled 24 (C006), Profiled 19 (C009), Profiled 21 (C011).
 - **Evidence.** Liu, Table 1 and GEO overall design, groups 2–5. The pilot matches all four group totals.
@@ -165,7 +171,7 @@ The trial assigned the vaccine and gave no deliberate infection. A new lead has 
 
 [PMID 34174187](https://pubmed.ncbi.nlm.nih.gov/34174187/) · New lead · [GSE102012](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE102012) · [NCT01910519](https://clinicaltrials.gov/study/NCT01910519) · Blood microarray
 
-- **Check.** Separate this randomized trial from the seasonal study in the same report. Check the one person without full follow-up.
+- **Check.** The owner must first decide whether H5N1 vaccines qualify. Separate this randomized trial from the seasonal study in the same report. Check the one person without full follow-up.
 - **Series.** 50 labels from a sample field. 384 person visits in 384 rows.
 - **People reported.** Registry enrollment 50.
 - **Evidence.** Methods, H5N1 study participants and Data and Code Availability. The report identifies NCT01910519 and GSE102012.
@@ -175,7 +181,7 @@ The trial assigned the vaccine and gave no deliberate infection. A new lead has 
 
 [PMID 36496417](https://pubmed.ncbi.nlm.nih.gov/36496417/) · New lead · [GSE217770](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE217770) · [NCT03300050](https://clinicaltrials.gov/study/NCT03300050) · Blood RNA-seq
 
-- **Check.** Use the three assigned vaccine arms and leave out placebo. Match the profiled people to the randomized groups. The registry does not cite this report.
+- **Check.** The owner must first decide whether chimeric vaccines qualify. Use the three assigned vaccine arms and leave out placebo. Match the profiled people to the randomized groups. The registry does not cite this report.
 - **Series.** 44 labels from a sample title. 308 person visits in 308 rows.
 - **People reported.** Registry enrollment 65.
 - **Evidence.** Study design, Figure 1 and Data availability. The report names NCT03300050 and GSE217770.
@@ -224,7 +230,7 @@ Of the 109 records with controlled infection and a possible host profile, 95 alr
 | --- | --- | --- | --- |
 | [DOI 10.12688/f1000research.162267.1](https://doi.org/10.12688/f1000research.162267.1) | Collection | Abstract, Methods | Curates existing repositories. Retain as a source of citations and accessions. |
 | [DataCite 10.17863/cam.126036](https://doi.org/10.17863/cam.126036) | Related report | DataCite title, abstract and resource type | Journal article matching the Paterson study in P0011 (PMID 34256007). No separate cohort established. |
-| [GEO DataSets GSE205796](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE205796) | Different material | GEO summary and repository screen | Cell-line data. The separate human validation in the report belongs with PROMETHEUS. |
+| [GEO DataSets GSE205796](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE205796) | Different material | GEO summary and repository screen | Cell-line data. The separate human validation in the report belongs with P0007 (PROMETHEUS). |
 | [PubMed 23506672](https://pubmed.ncbi.nlm.nih.gov/23506672/) | Reanalysis | Results and discussion, Evaluation on gene expression data | The challenge example uses GSE30550, already tracked for overlap. |
 | [PubMed 24795717](https://pubmed.ncbi.nlm.nih.gov/24795717/) | Insufficient follow-up | Results, Isolation and identification of the B-cell clone | Clonal pairs from one participant at a single visit do not demonstrate serial profiles. |
 | [PubMed 25015847](https://pubmed.ncbi.nlm.nih.gov/25015847/) | Reanalysis | Materials and methods, Experimental data | The authors reanalyze the earlier Zaas study. No new cohort identified. |

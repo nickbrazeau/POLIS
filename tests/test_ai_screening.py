@@ -28,7 +28,7 @@ import materials
 import render
 import screening as s
 
-D = catalog()
+D = catalog(unread=True)
 # Keep the synthetic timeline fixed, including when a later edition is released.
 D['snapshot'] = dict(D['snapshot'], version='2026-12-25.1', reviewed_utc='2026-12-25')
 EDITION = D['snapshot']['version']

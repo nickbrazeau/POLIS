@@ -64,7 +64,7 @@ footer {margin:19px 0 10px}
 <p id="guidance"></p>
 <details><summary>Eligibility and evidence</summary>
 <p>Look for repeated host measurements at two or more distinct visits in at least some of the same people. A baseline can count. Repeated assays of one specimen do not establish a second visit.</p>
-<p>Assess controlled seasonal influenza A infection and trial-assigned influenza vaccination separately. Vaccination can qualify on its own with at least one post-vaccine measurement. Exclude routine or self-selected vaccination and natural exposure alone. Do not exclude a record for mixed groups until the full evidence has been checked. Access restrictions alone do not rule out eligibility.</p>
+<p>Assess controlled seasonal influenza A infection and trial-assigned influenza vaccination separately. Vaccination can qualify on its own. At least one measurement must follow the infection or the vaccine. Exclude routine or self-selected vaccination and natural exposure alone. Do not exclude a record for mixed groups until the full evidence has been checked. Access restrictions alone do not rule out eligibility.</p>
 <p>Use only public evidence locations and brief reasons. Leave out personal information. A related report on the same people is only a duplicate if it represents the same evidence item.</p>
 </details>
 <nav id="records" aria-label="Go to a record"></nav>
@@ -78,7 +78,7 @@ footer {margin:19px 0 10px}
 <h3>Settle these four points</h3>
 <ol>
 <li><b>Exposure.</b> People were deliberately given a wild-type seasonal influenza A virus, or the trial assigned an influenza vaccine.</li>
-<li><b>Repeated measurements.</b> A host response was measured in the same people at two or more visits. A vaccine arm needs at least one visit after the vaccine.</li>
+<li><b>Repeated measurements.</b> A host response was measured in the same people at two or more visits. At least one visit must follow the infection or the vaccine.</li>
 <li><b>Group.</b> The eligible group can be told apart from the others.</li>
 <li><b>Evidence.</b> The report gives original observations, or a link that the study needs.</li>
 </ol>
@@ -119,7 +119,8 @@ const guidance = initial ?
   'Read the full report and its supporting records. Choose Unavailable if you could not get the evidence. Choose Unclear if eligibility is still uncertain.';
 el('context').textContent = [first.edition, first.reviewer, label(first.role)].join(' · ');
 el('heading').textContent = (initial?'Initial screening':'Full evidence')+(first.role==='adjudicator'?' · Adjudication':'');
-el('guidance').textContent = guidance;
+el('guidance').textContent = guidance + (first.role==='reviewer' ?
+  ' Decide before you open the POLIS catalog or speak to the other reader.' : '');
 el('questions').hidden = initial;
 for (const code of sheet.options) {
   const box = document.createElement('input'), text = document.createElement('label');
@@ -146,7 +147,8 @@ function problem(a,i) {
   if (a.decision==='exclude' && !Object.hasOwn(sheet.reasons,a.reason)) return 'Select one exclusion reason.';
   if (a.reason==='duplicate' && (!plain(a.duplicate_database) || !plain(a.duplicate_identifier) ||
     (a.duplicate_database===rows[i].database && a.duplicate_identifier===rows[i].identifier))) return 'Identify a different retained record.';
-  if (!plain(a.locator)) return 'Give the source location and a brief reason.';
+  if (!a.locator) return 'Give the source location and a brief reason.';
+  if (!plain(a.locator)) return 'Start the source location with a letter or number.';
   if (!validLink(a.source_url)) return 'Use a public HTTPS link without credentials.';
   if (!/^\d{4}-\d\d-\d\d$/.test(a.decided_on)) return 'Confirm the decision date by editing the entry.';
   return '';

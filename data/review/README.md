@@ -8,7 +8,7 @@ No. [Protocol 1.2](../../docs/protocol.md#independent-screening) concentrates hu
 
 ### A practical way to share the work
 
-1. Give two independent people the same 13 records on separate [private worksheets](../../CONTRIBUTING.md#screen-a-frozen-edition). The files contain no other votes, AI responses, order labels or selection rationale.
+1. Give two independent people the same 13 records on separate [private worksheets](../../CONTRIBUTING.md#screen-a-frozen-edition). The files contain no other votes, AI responses, track names or selection notes. Records keep the public reading order.
 2. Read the full evidence independently. Both AI readers advanced these reports, so nobody screens the titles first. Resolve any disagreement through a distinct third reviewer.
 3. Count one reading per record, stage and person. The team has at most 50 readings. These reports take 26, and disagreements can add up to 13. Record any work outside the current ledger in `other_reads`, including re-readings.
 4. Stage decisions privately, check evidence and reviewer independence, then update the [decision ledger](decisions.csv) after review. The [live workload](../../catalog/review-progress.md#what-needs-a-human-reading) separately shows what it would take to review the entire queue.

@@ -19,6 +19,8 @@ The retained record does not establish all model versions, settings or prompts u
 
 ## Vacant roles
 
+The repository owner chose the scope, the AI-assisted process and the reading limit. That is not a review lead's approval. Every role below is still vacant.
+
 | Role | Required action and dated record |
 | --- | --- |
 | Review lead | Approve scope, document interests, agree on updates and authorize a prospective registration with the retrospective work disclosed. |

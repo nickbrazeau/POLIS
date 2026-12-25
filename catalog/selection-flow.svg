@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="512" viewBox="0 0 800 512" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="534" viewBox="0 0 800 534" role="img" aria-labelledby="title desc">
 <title id="title">POLIS screening progress by database record</title>
 <desc id="desc">Each box loses the counts to its right before the next stage. Duplicate decisions are counted within exclusions. Every unresolved record remains pending.</desc>
-<rect width="800" height="512" rx="16" fill="#f8faf8"/>
+<rect width="800" height="534" rx="16" fill="#f8faf8"/>
 <g fill="#183847" font-family="system-ui, sans-serif">
 <text x="26" y="36" font-size="21" font-weight="700">Independent selection · records</text>
 <text x="774" y="35" font-size="14" text-anchor="end">2026-12-25.1</text>
@@ -38,5 +38,6 @@
 <text x="42" y="418" font-size="16">Included records</text>
 <text x="370" y="419" text-anchor="end" font-size="20" font-weight="700">0</text>
 <text x="26" y="470" font-size="14">13 records went to full evidence after two AI readings. No person screened them first.</text>
-<text x="26" y="492" font-size="14">Exclusions include 0 duplicates. Report and cohort linkage remain separate.</text>
+<text x="26" y="492" font-size="14">The AI readings set aside 1,965 records. No person has checked them, and none is excluded.</text>
+<text x="26" y="514" font-size="14">Exclusions include 0 duplicates. Report and cohort linkage remain separate.</text>
 </g></svg>

@@ -1,6 +1,6 @@
 # What the public metadata can establish
 
-**22 December 2026 · aggregate checks repeated 23 December** · [Aggregate results](../data/review/metadata_audit.json) · [Methods and parsers](../scripts/audit_metadata.py) · [Worklist](../data/collation.csv) · [Access evidence](../data/review/access.csv)
+**22 December 2026 · aggregate checks repeated 23 December · one participant key corrected 25 December** · [Aggregate results](../data/review/metadata_audit.json) · [Methods and parsers](../scripts/audit_metadata.py) · [Worklist](../data/collation.csv) · [Access evidence](../data/review/access.csv)
 
 The checks use public catalog metadata. The script reads only metadata endpoints, compares public labels in memory and writes aggregate diagnostics. It keeps no row-level crosswalk. No assay files, controlled data or participant identifiers are distributed. A study label can be reused, a collection can span studies, and two observations can share a time. The results give no authorization for analysis or sharing.
 
