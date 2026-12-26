@@ -9,6 +9,7 @@ from pathlib import Path
 import re
 
 import availability_sources as sources
+import availability_replay
 from benchmark import rows
 from catalog import ROOT, indexed, require
 from materials import private
@@ -424,7 +425,7 @@ def worklist(d, queue, discovery, matches, cases, trials):
     return result
 
 
-def report(work, cases, matches):
+def report(work, cases, matches, repeat):
     base = '../data/review/history/2026-12-26.27/availability'
     counts = Counter(r['original_status'] for r in work)
     studies = Counter(r['database'] for r in work)
@@ -537,7 +538,9 @@ def report(work, cases, matches):
                 f'{len(exact)} records have a single full match, including records which already had an abstract. '
                 f'{len(near)} have a partial candidate with at least four matching fields. One partial candidate had an abstract. No partial candidate was used for a reading. The original citation identifiers remain unchanged.',
                 f'For the first batch see [files]({base}/initial/files.csv), [line references]({base}/initial/lines.csv) and [votes]({base}/initial/readings.csv). '
-                f'For the later batch see [files]({base}/additional/files.csv), [line references]({base}/additional/lines.csv) and [votes]({base}/additional/readings.csv). '
+                f'For the later batch see [files]({base}/additional/files.csv), [line references]({base}/additional/lines.csv) and [votes]({base}/additional/readings.csv).',
+                '## Did the same requests return the same evidence?',
+                availability_replay.findings(repeat),
                 'The [verification guide](../docs/update.md#verify-the-availability-review) distinguishes replay of public decisions from checking locally retained inputs.',
             ]
         )
@@ -548,11 +551,16 @@ def report(work, cases, matches):
 def products(d, queue):
     require(d['snapshot'].get('availability_version') == BASE.parent.name, 'Missing follow-up edition')
     discovery, matches, cases, trials = load_review(d)
+    require(
+        d['snapshot'].get('availability_replay_version') == availability_replay.BASE.parent.name,
+        'Missing repeat edition',
+    )
+    repeat = availability_replay.replay(d, discovery, matches)
     work = worklist(d, queue, discovery, matches, cases, trials)
     return cases, {
         'catalog/unresolved-evidence.csv': as_csv(tuple(work[0]), work),
         'catalog/later-readings.csv': as_csv(tuple(cases[0]), cases),
-        'catalog/availability.md': report(work, cases, matches),
+        'catalog/availability.md': report(work, cases, matches, repeat),
     }
 
 
@@ -560,6 +568,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     mode = parser.add_mutually_exclusive_group(required=True)
     mode.add_argument('--check', action='store_true', help='Check the public register and decisions, offline')
+    mode.add_argument('--repeat-source', type=Path, help='Check the second set of local responses')
     mode.add_argument('--source', type=Path, help='Also compare archived local bibliographic responses')
     mode.add_argument(
         '--repeat', type=Path, help='Repeat the same public requests in a fresh private directory'
@@ -567,6 +576,10 @@ def main():
     args = parser.parse_args()
     d = json.loads((ROOT / 'catalog/polis.json').read_text(encoding='utf-8'))
     records, matches, cases, _ = load_review(d, raw=args.source)
+    comparison = availability_replay.replay(d, records, matches, raw=args.repeat_source)
+    print(
+        f'Checked {comparison["requests"]} repeated requests and {len(comparison["changes"])} differences in ranking.'
+    )
     n = sum(2 + bool(v['differences']) for v in cases)
     print(f'Checked {len(records)} search records, {len(matches)} candidate matches and {n} readings.')
     if args.repeat:
@@ -582,6 +595,8 @@ def main():
         print('Public lookups reproduced the same reduced metadata, candidate ranks and document selection.')
     if args.source:
         print('Compared the original bibliographic captures and reconstructed the reduced fields.')
+    if args.repeat_source:
+        print('Compared the second capture with the archived repeat rankings and original selection.')
 
 
 if __name__ == '__main__':

@@ -55,7 +55,7 @@
     }
   },
   "snapshot": {
-    "version": "2026-12-26.27",
+    "version": "2026-12-26.28",
     "reviewed_utc": "2026-12-26",
     "title": "POLIS influenza challenge and vaccination catalog",
     "scope": "Longitudinal human host response to controlled influenza infection or trial-assigned influenza vaccination",
@@ -80,6 +80,7 @@
     "repetition_version": "2026-12-26.25",
     "workbook_version": "2026-12-26.26",
     "availability_version": "2026-12-26.27",
+    "availability_replay_version": "2026-12-26.28",
     "other_reads": 0
   },
   "ai_reading": null,

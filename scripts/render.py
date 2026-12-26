@@ -782,7 +782,7 @@ def main_catalog(d):
         '[Relationship table](relationships.csv) · [Scope worklist](scope-triage.csv) · '
         '[Interactive catalog for download](index.html) · [JSON](polis.json)',
         '## Where to start',
-        '[Controlled infection selection](controlled-records.csv) · [Phase review and limitations](phase-review.md) · [Local collection](../docs/host-collection.md) · [Source inventory](host-inventory.csv)',
+        '[Executive summary](overview.md) · [Controlled infection selection](controlled-records.csv) · [Phase review and limitations](phase-review.md) · [Local collection](../docs/host-collection.md) · [Source inventory](host-inventory.csv)',
         '[13 reports and their latest checks](shortlist.md) · [CSV with sources and decisions](shortlist.csv) · '
         '[Decision on every record](screening.csv). ' + who_decided(d),
         '[Decisions and agreement](review-findings.md) · [All POLIS IDs](all-records.csv) · [Additional publications](additional-review.md) · '

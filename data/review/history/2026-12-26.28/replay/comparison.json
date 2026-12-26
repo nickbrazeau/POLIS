@@ -1,0 +1,92 @@
+{
+  "changed_files": [
+    "rank-13073616.json",
+    "rank-13516888.json",
+    "rank-13714760.json",
+    "rank-14795034.json",
+    "rank-4453729.json",
+    "rank-5002693.json",
+    "rank-5493220.json"
+  ],
+  "changes": [
+    {
+      "changed_positions": [
+        5
+      ],
+      "maximum_matches": 0,
+      "pmid": "13073616",
+      "substitutions": 1
+    },
+    {
+      "changed_positions": [
+        5
+      ],
+      "maximum_matches": 1,
+      "pmid": "13516888",
+      "substitutions": 1
+    },
+    {
+      "changed_positions": [
+        2,
+        3
+      ],
+      "maximum_matches": 1,
+      "pmid": "13714760",
+      "substitutions": 0
+    },
+    {
+      "changed_positions": [
+        3,
+        4,
+        5
+      ],
+      "maximum_matches": 0,
+      "pmid": "14795034",
+      "substitutions": 0
+    },
+    {
+      "changed_positions": [
+        2,
+        3
+      ],
+      "maximum_matches": 0,
+      "pmid": "4453729",
+      "substitutions": 0
+    },
+    {
+      "changed_positions": [
+        4,
+        5
+      ],
+      "maximum_matches": 0,
+      "pmid": "5002693",
+      "substitutions": 0
+    },
+    {
+      "changed_positions": [
+        5
+      ],
+      "maximum_matches": 1,
+      "pmid": "5493220",
+      "substitutions": 1
+    }
+  ],
+  "discovery_sha256": "920a0ba56531fc80f17d4f3c9d3fc4547684db41411e5467d4bbddac48150dde",
+  "first": "2026-12-26.27",
+  "register_sha256": {
+    "matches.csv": "5c924de0bf234aa8e0c2229518a5aea2a3869597f45820c39f4737f1f6ed0e30",
+    "responses.csv": "3e2f777949ed5e8b69efe16fe82da613f8f8a73819274d0f71f32419708a4021"
+  },
+  "repeated_sha256": {
+    "PMC12247904.1.pdf": "64ed1470ec0a61833c241979852b25bf17893efdb2fdd0829671439565409efe",
+    "PMC2133353.1.pdf": "ee2f9f8ab7a071779f97238c433e56a5f04356365eb81e6b962e681e5ac97b1f",
+    "PMC2138417.1.pdf": "237416922d6556c3920429b58391d3c273da5d9ce396842fe6e4b57c8ed6a82c",
+    "cr-14364347.json": "785f64901a07dc29b202700d9cac23e93a9b12dd8a0ceedd875029bb0fc9d35f",
+    "cr-5278156.json": "53d1e84279816c9625cdced72af2d5e46611af252d3548e68befeefc0edde6d8",
+    "extra-13449324.json": "fe8c02ee1fe82af217cf6dc63cbded324c09a3e15bc324c07c46ea149dfb69a5",
+    "extra-13514080.json": "579cf8367f93618ae02d6e6d97252f218f76525ceab2279aecc9338217aa4f15",
+    "extra-5645216.json": "c4bed381f58e4ad4f38115aaa4d9cff41e7ad8bbab8095c9f285e33e3a5a6a2f",
+    "rank-20272338.json": "935a4f224687912b0c458283d5aad26f838a8f59b80c672121faf0febcc6df26"
+  },
+  "requests": 197
+}

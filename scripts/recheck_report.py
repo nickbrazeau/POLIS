@@ -263,8 +263,10 @@ def findings(checks, rows):
         GENERATED + '# Rechecking disputed eligibility',
         '[All follow-up decisions](rechecks.csv) · [Filtered record fields](retained-records.csv) · [Original assessments](assessments.csv) · [Title check](title-audit.md)',
         'For descriptive summaries use the subsequent [independent confirmation](confirmation.md). '
-        f'**{fmt(len(live))} active records have fields available after this initial check.** '
-        f'They cover {c["infection"]} controlled infection records, {c["vaccine_then_infection"]} vaccination followed by infection and {c["vaccine"]} assigned vaccine alone. '
+        f'**{fmt(len(live))} records have fields after this initial check.** '
+        f'The initial filter preserves records later suspended by a [publication notice](publication-status.md) '
+        f'(currently {sum(r.get("notice_effect") == "suspend" for r in live)}). '
+        f'The initial records cover {c["infection"]} controlled infection records, {c["vaccine_then_infection"]} vaccination followed by infection and {c["vaccine"]} assigned vaccine alone. '
         'The same study can contribute several records. The screen does not establish permission to reuse data or comparability of measurements.',
         '## What changed in the analysis set?',
         f'The [original decisions](screening.csv) included **{fmt(total)}** records. The additional readers disputed '

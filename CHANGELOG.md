@@ -1,5 +1,11 @@
 # Release history
 
+## 2026-12-26.28 · Summarize the evidence and compare the repeat retrieval
+
+- Link the [executive summary](catalog/overview.md) to the current record decisions, trace all six explicit follow-up records with a reproduced denominator and report the [status of the seven work packages](docs/work-packages.md).
+- Preserve the [second retrieval](catalog/availability.md#did-the-same-requests-return-the-same-evidence) and strict comparison failure. Twelve positions changed in seven Crossref searches. No selected source or citation changed. Check each capture separately and preserve the original eligibility votes.
+- Rebuild both components of the [local collection](docs/host-collection.md) and verify the full combined file twice. Only the software, public metadata and aggregate checks are in the repository.
+
 ## 2026-12-26.27 · Trace additional evidence for the unresolved records
 
 - Check alternate identifiers and public text for 251 PubMed and four DOI records. Reconcile three exact preprint links and two DOI aliases. Check 247 ranked or DOI candidates against six citation fields and preserve partial matches separately.

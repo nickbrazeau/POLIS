@@ -6,17 +6,23 @@ This folder is the **audit trail** for the public [study catalog](../studies.csv
 
 AI agents do, under [protocol 1.4](../../docs/protocol.md#independent-screening). **No person has checked their decisions.** [reviewers.csv](reviewers.csv) lists each agent with its provider, model, settings, role and instructions.
 
-1. **Titles and summaries.** Two agents read every record with text. Two agents read the 1,999 that were left a second time. [title_screen.csv](title_screen.csv) holds all four answers and the outcome. A record is excluded only when both agents of one reading rule it out.
+1. **Titles and summaries.** Two agents read every record with text. Two more assessments covered each of the remaining 1,999 records. [title_screen.csv](title_screen.csv) holds all four answers and the outcome. A record is excluded only when both agents of one reading rule it out.
 2. **Full evidence.** Two agents assessed each of the 1,488 remaining records separately. A third agent settled differences. Each eligibility vote is one row in [decisions.csv](decisions.csv).
-3. **Second round.** All 591 records initially tagged as assigned vaccination with conventional outcomes received the [same review](../../docs/review-extension.md) as the first 897. The `later` code describes the historical first round only. After publication of both rounds, a reopened vaccine record reappears in the active worksheet.
+3. **Second round.** All 591 records initially tagged as assigned vaccination with conventional outcomes received the [same review](../../docs/review-extension.md) as the first 897. The `later` code describes the historical first round only. A reopened vaccine record reappears in the active worksheet.
 
-4. **Post hoc eligibility checks.** The [separate archive](history/2026-12-26.9/checks/readings.csv) covers 109 selected records, with two readers and an adjudicator for the seven differences. These additional readers are listed [separately](history/2026-12-26.9/checks/reviewers.csv). Use the [filtered records](../../catalog/retained-records.csv) for descriptive summaries and the [comparison](../../catalog/rechecks.md) to see why the original totals differ.
+4. **Post hoc eligibility checks.** The [separate archive](history/2026-12-26.9/checks/readings.csv) covers 109 selected records, with two readers and an adjudicator for the seven differences. These additional readers are listed [separately](history/2026-12-26.9/checks/reviewers.csv). The [initial filter](../../catalog/retained-records.csv) preserves this earlier stage, including records later suspended. See the [comparison](../../catalog/rechecks.md) for the original totals. Use [confirmed records](../../catalog/confirmed-records.csv) for descriptive summaries and check [publication notices](../../catalog/publication-status.md) before reuse.
 
 5. **Stricter evidence and population checks.** [Confirmation](../../catalog/confirmation.md) and [denominator readings](../../catalog/denominator-checks.md) test the available support for particular statements. A later reading can restrict what the catalog displays. The original decisions remain available for audit.
 
 6. **Additional bibliography.** [Earlier reference pairs](history/2026-12-26.18/reference/readings.csv) and [new pairs and adjudications](history/2026-12-26.21/supplementary/readings.csv) are separate from the main ledger. The [crosswalk](../../catalog/additional-screening.csv) preserves both assessments of any publication with two sources. See [how to read a result](../../docs/additional-records.md#reading-the-decisions).
 
 7. **Controlled infection and sequential evidence.** The [phase report](../../catalog/phase-review.md) and [archived readings](history/2026-12-26.22/phases/readings.csv) distinguish evidence after each event. [Later publication checks](history/2026-12-26.22/publication-check/unlinked.csv) retain notices without a linked PMID.
+
+8. **Within-person evidence.** The [repetition review](../../catalog/repeat-evidence.md) asks a narrower question about the same host measure in the same people. The [ID index](../../catalog/controlled-index.md) groups related records. The [workbook check](../../catalog/symptom-coverage.md) distinguishes two listings from the single source file.
+
+9. **New material for unresolved records.** The [worklist](../../catalog/unresolved-evidence.csv) preserves the earlier status, later evidence and current status. The [response comparison](history/2026-12-26.28/replay/comparison.json) records a change in candidate order during a second retrieval. [New readings](../../catalog/later-readings.csv) can flag a record for further checking without changing an earlier vote.
+
+For an overview of results and limitations, see the [executive summary](../../catalog/overview.md) and [work packages](../../docs/work-packages.md).
 
 A decision applies to one database record. A study can have a paper, a registration and several deposits. People can [check or overturn any decision](../../CONTRIBUTING.md#check-or-overturn-a-decision).
 

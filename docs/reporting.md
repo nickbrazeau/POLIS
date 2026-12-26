@@ -1,6 +1,6 @@
 # What POLIS can report
 
-**Edition 2026-12-26.27 · 26 December 2026** · [Protocol in force](protocol.md) · [Record flow](../catalog/selection-flow.svg) · [Contributors and review status](ai-and-governance.md)
+**Edition 2026-12-26.28 · 26 December 2026** · [Protocol in force](protocol.md) · [Record flow](../catalog/selection-flow.svg) · [Contributors and review status](ai-and-governance.md)
 
 POLIS is a public evidence map. AI agents act as its reviewers, and no person has checked their decisions. Its current outputs describe records and public metadata. The right-hand column below lists the gaps a future review must address. A filled row does not establish compliance. The checklist numbers refer to the cited guidance. The descriptions and judgments are POLIS's own.
 
@@ -31,7 +31,7 @@ The [PRISMA extension for scoping reviews](https://www.prisma-statement.org/scop
 | Item | Evidence now | Missing or outside scope |
 | --- | --- | --- |
 | 1 | The [front page](../README.md) identifies a public evidence map. | Reserve a completed-review title for a completed process. |
-| 2 | The [catalog summary](../catalog/README.md) and [progress report](../catalog/review-progress.md) give counts by unit. | No structured review abstract or final results. |
+| 2 | The [structured summary](../catalog/overview.md) covers the question, eligibility, methods, results, limitations and reuse. The [progress report](../catalog/review-progress.md) gives the flow by stage. | The summary describes this evidence map. A formal review manuscript and independent approval remain open. |
 | 3–4 | The [question and objectives](protocol.md#objectives-and-units) address repeated host measures, public releases and overlapping reports. | Update the rationale at each approved release. |
 | 5 | [Protocol 1.4](protocol.md), [draft v2](protocol-v2-draft.md) and [amendments](../CHANGELOG.md) distinguish initial curation from later work. | No prospective registration. The repository owner chose AI reviewers on 25 December 2026. No review lead has approved the protocol. |
 | 6 | [Eligibility](protocol.md#eligibility-for-the-first-synthesis) includes assigned vaccination, preserves longitudinal observation in the same people and separates broader leads. | The [retrospective practice check](../catalog/title-audit.md) cannot provide prospective calibration or establish decisions by arm. |

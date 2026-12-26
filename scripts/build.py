@@ -25,6 +25,7 @@ import phases
 import repetition
 import symptom_coverage
 import availability
+import overview
 import registry_audit
 import confirmation
 import denominators
@@ -147,6 +148,7 @@ def products(d):
         out.update(host_inventory.products(d))
         out.update(reference_coverage.products(d, queue))
         out.update(supplement)
+        out['catalog/overview.md'] = overview.report(d, out['catalog/reference-recovery.csv'])
     out['catalog/SHA256SUMS'] = checksums(out)
     return out
 

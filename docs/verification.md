@@ -1,10 +1,15 @@
 # Verification and maintenance record
 
-**Edition 2026-12-26.27 · 26 December 2026 UTC** · [Changes](../CHANGELOG.md) · [Reporting gaps](reporting.md) · [Running the checks](update.md)
+**Edition 2026-12-26.28 · 26 December 2026 UTC** · [Changes](../CHANGELOG.md) · [Reporting gaps](reporting.md) · [Running the checks](update.md)
 
 The edition is a proposed amendment to a public evidence map. A clean rebuild establishes that the files agree. It does not verify every factual judgment in them. Only AI agents have voted. There is no prospective registration, human sign-off, release DOI or blanket permission for reuse.
 
 ## Checks added on 26 December
+
+- Independently reconstruct the [executive summary](../catalog/overview.md) from the public records. An AI reviewer checked the three selections, six repeated counts and both sample groups. Correct the guidance on the initial eligibility filter. This earlier table contains a suspended publication that is absent from the current selections. Test for missing or conflicting denominators, suspension, removal of selections and inconsistent source group totals.
+
+- Rebuild both [local data files](host-collection.md) and compare the values and missingness in all 163,420,425 and 46,911,630 cells against the earlier files. The first file adds 384 P0101 links and 301 P0102 links to sample rows. All other sample fields match. Reopen the combined collection and compare all 211,815,807 entries to the sources, first on creation and then using the read-only verifier.
+- Replay both sets of 197 [availability responses](../catalog/availability.md#did-the-same-requests-return-the-same-evidence) from the retained inputs. The live repeat failed an exact candidate comparison. Of 48 title queries, seven changed candidate order or membership. All nine selected responses matched their original digests. An independent AI reviewer reproduced the changes and checked the retained fields against the published registers. The tests distinguish changes in metadata for the same DOI from a change in rank.
 
 - Trace [the unresolved records](../catalog/availability.md) across 197 requests and nine earlier registry checks with numeric results. Verify all 247 candidate positions and match fields, archived digests, 39 readings across two groups and 461 worklist records. A separate AI agent checked the totals and identified missing collision checks across alias sources, ambiguous titles and stale status after withdrawals. Test those cases, a changed document, wrong order, missing passages and a summary statistic used without substantive evidence. The eligibility criteria are unchanged.
 
