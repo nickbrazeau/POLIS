@@ -1,5 +1,10 @@
 # Release history
 
+## 2026-12-26.11 · Distinguish submitted registry results from numeric observations
+
+- Check every [advanced ClinicalTrials.gov record](catalog/trial-results.md) twice against the live study API. Both projections matched for all 232 records. Preserve UTC capture dates, last update, outcome counts, ordinal positions and SHA-256.
+- Flag two records with posted result headings and no numeric measurement values in the returned tables. Keep unavailable measurements separate from an exclusion. No results text or numerical observations are exported.
+
 ## 2026-12-26.10 · Connect sample rows to the evidence for each source
 
 - Add two readings of the eight record fields and six appraisal domains for P0101 and P0102. Resolve the one difference about possible overlap. Preserve the P0101 conflict over measurement type.

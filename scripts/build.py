@@ -15,6 +15,7 @@ import supplement_report
 import title_audit
 import recheck_report
 import host_links
+import registry_audit
 from figure import render_figure
 from render import (
     compact,
@@ -102,6 +103,7 @@ def products(d):
         out.update(title_audit.products(d))
         out.update(recheck_report.products(d))
         out.update(host_links.products(d))
+        out.update(registry_audit.products(d))
     out['catalog/SHA256SUMS'] = checksums(out)
     return out
 

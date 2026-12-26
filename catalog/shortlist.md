@@ -3,7 +3,7 @@
 
 [Connection to expression measurements](host-sources.md) · [Pairing checks](host-appraisals.csv)
 
-**2026-12-26.10** · [Download the list](shortlist.csv) · [Sample counts](../data/review/sample_sheets.csv) · [How the list was made](../docs/ai-screening.md) · [All records](screening.csv)
+**2026-12-26.11** · [Download the list](shortlist.csv) · [Sample counts](../data/review/sample_sheets.csv) · [How the list was made](../docs/ai-screening.md) · [All records](screening.csv)
 
 These reports come with the best-labeled open series that we know. Nine concern controlled infection and four concern vaccination that a trial assigned. AI agents made the decisions. No person has checked them.
 

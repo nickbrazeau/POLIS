@@ -60,6 +60,10 @@ cmp .work/rechecked-eligibility/readings.csv data/review/history/2026-12-26.9/ch
 
 The public digest cannot establish that a quotation was interpreted correctly. Preserve the earlier decisions, evidence and source assignments in any amendment. Keep the conditional analysis separate from the primary selection counts.
 
+### Check the trial results inventory
+
+Run `python3 scripts/registry_audit.py` to compare all 232 archived projections with ClinicalTrials.gov. The command uses ten identifiers per request, rejects missing or extra responses and reports changed records. `--out .work/trial-check.csv` saves a new dated capture with no measurement values. The [offline index](../data/review/history/2026-12-26.11/registries/index.csv) records field counts and digests. Treat later changes as a new comparison and retain the original projection. See the [result rules](../catalog/trial-results.md).
+
 ## 2. Capture the next search
 
 The proposed schedule is quarterly and event-driven. Start from a passing checkout. Record the prior commit, reason for the run, protocol version, UTC date and responsible reviewer. Run all searches even when looking for changes since a given date. Indexes can add older papers or revise existing records.

@@ -41,6 +41,7 @@ The list holds 13 reports. Nine concern controlled infection, and four concern v
 | If you want to… | Open |
 | --- | --- |
 | Examine decisions and extracted fields | [Findings and agreement](catalog/review-findings.md), [all assessments](catalog/assessments.csv) and [unresolved evidence](catalog/follow-up.csv) |
+| Check whether the registry posted outcome values | [ClinicalTrials.gov checks](catalog/trial-results.md) and [all 232 trial records](catalog/trial-results.csv) |
 | Check which references might overlap | [All identifiers](catalog/record-index.csv) and [shared trial or resource identifiers](catalog/shared-identifiers.csv) |
 | Find a study and follow the evidence | [Study index](catalog/study-index.csv) or [evidence by study ID](catalog/evidence.md) |
 | See what is available and what still needs checking | [Release ledger](data/releases.csv), [priority worklist](catalog/collation.csv) and [coverage figure](catalog/figure-1.svg) |

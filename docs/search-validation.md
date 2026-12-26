@@ -1,6 +1,6 @@
 # Search evidence and validation plan
 
-**Current search · 23 December 2026 UTC**
+**Search frame from 23 December 2026 · Last search on 26 December 2026 UTC**
 
 The [vaccination amendment](vaccination.md) added four targeted searches, reran the earlier 42 and followed publication links from registries and GEO. The [current workload](../catalog/review-progress.md) covers 3,969 source keys. The development checks below concern the 22 December infection question. They do not validate vaccine coverage.
 
