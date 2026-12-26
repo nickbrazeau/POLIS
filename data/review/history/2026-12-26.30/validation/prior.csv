@@ -1,0 +1,2169 @@
+family_id,pmid,doi,exposure
+prior-F0748,,10.1038/s41541-026-01601-x,benchmark register / source register
+prior-F0755,,10.1038/s41597-026-08752-5,benchmark register / source register
+prior-F1003,,10.1093/ofid/ofz360.2425,benchmark register / source alias register
+prior-F1295,,10.12688/f1000research.162267.1,benchmark register / source register
+prior-F1035,10204970,10.1097/00006842-199903000-00009,benchmark register / source register
+prior-F0808,10353855,10.1086/314823,benchmark register / source register
+prior-F0621,10359884,10.1016/s0091-6749(99)70177-6,source register
+prior-F1133,10390212,10.1128/aac.43.7.1616,benchmark register / source register
+prior-F0809,10438343,10.1086/314938,benchmark register / source register
+prior-F0398,10517426,10.1001/jama.282.13.1240,benchmark register / source register
+prior-F0354,10580204,10.1016/s0264-410x(99)00334-5,benchmark register / source register
+prior-F0773,1083484,10.1056/nejm197605272942204,benchmark register / source register
+prior-F1027,10890787,10.1097/00005537-199902000-00027,benchmark register / source register
+prior-F0675,10996490,10.1016/s0385-8146(00)00075-4,benchmark register / source register
+prior-F0993,1107299,10.1093/jac/1.suppl_4.87,benchmark register / source register
+prior-F1264,11075941,10.1177/135965350000500305,benchmark register / source register
+prior-F1332,11130213,10.1592/phco.20.19.1417.34865,source register
+prior-F0813,11170976,10.1086/318537,benchmark register / source register
+prior-F1428,1126573,,source register
+prior-F0421,11424113,10.1002/jmv.1045,benchmark register / source register
+prior-F0681,11686422,10.1016/s1081-1206(10)62244-2,source register
+prior-F0682,11770697,10.1016/s1081-1206(10)62263-6,benchmark register / source register
+prior-F0877,1202110,10.1093/infdis/132.6.652,benchmark register / source register
+prior-F1134,1211921,10.1128/aac.8.6.684,benchmark register / source register
+prior-F1432,1221704,,source register
+prior-F1293,12645994,10.1208/ps040422,source register
+prior-F1188,1270590,10.1128/jcm.3.3.223-226.1976,benchmark register
+prior-F1266,12731753,,benchmark register / source register
+prior-F0381,13475045,10.1001/jama.1957.02980290006002,source register
+prior-F1434,14274988,,benchmark register
+prior-F1416,14295514,10.7326/0003-4819-62-6-1307,benchmark register / source register
+prior-F0722,14334358,10.1038/206041a0,benchmark register
+prior-F0683,14533659,10.1016/s1081-1206(10)63529-6,benchmark register / source register
+prior-F0680,14582815,10.1016/s1081-1206(10)61683-3,source register
+prior-F1435,15088780,,source register
+prior-F0523,1522795,10.1016/0882-4010(92)90003-7,source register
+prior-F1189,1551982,10.1128/jcm.30.3.655-662.1992,benchmark register / source register
+prior-F1265,16430195,,benchmark register / source register
+prior-F1148,16558116,10.1128/iai.10.5.996-1002.1974,benchmark register / source register
+prior-F1255,16695243,10.1172/jci101633,benchmark register
+prior-F0527,17055218,10.1016/j.bbi.2006.09.002,benchmark register / source register
+prior-F1044,17101814,10.1097/01.psy.0000245867.92364.3c,benchmark register / source register
+prior-F0839,18230677,10.1093/aje/kwm375,benchmark register / source register
+prior-F0453,1863223,10.1007/bf01314321,benchmark register
+prior-F0840,18974084,10.1093/aje/kwn259,source register
+prior-F0574,19368793,10.1016/j.vaccine.2009.02.061,benchmark register / source register
+prior-F0536,19664979,10.1016/j.chom.2009.07.006,benchmark register / source register
+prior-F1251,2024815,10.1164/ajrccm/143.5_pt_1.1062,benchmark register / source register
+prior-F1073,20643599,10.1109/tbme.2010.2059702,benchmark register / source register
+prior-F1280,20961438,10.1186/1756-0500-3-264,source register
+prior-F1397,21018818,,benchmark register
+prior-F1274,21062443,10.1186/1471-2105-11-552,source register
+prior-F0951,2153185,10.1093/infdis/161.1.22,benchmark register / source register
+prior-F1297,21901105,10.1371/journal.pgen.1002234,benchmark register / source register
+prior-F1302,22039424,10.1371/journal.pone.0025797,source register
+prior-F0977,22131338,10.1093/infdis/jir701,source register
+prior-F0734,22286307,10.1038/nm.2612,benchmark register / source register
+prior-F1386,22311616,10.3851/imp2062,benchmark register
+prior-F0849,22441650,10.1093/cid/cis327,source register
+prior-F0562,22531678,10.1016/j.tmaid.2012.03.008,benchmark register / source register
+prior-F0452,2310304,10.1007/bf01310701,benchmark register / source register
+prior-F0423,231094,10.1002/jmv.1890040102,source register
+prior-F0952,2324538,10.1093/infdis/161.5.869,benchmark register / source register
+prior-F1304,23326326,10.1371/journal.pone.0052198,benchmark register / source register
+prior-F1275,23506672,10.1186/1471-2105-14-99,benchmark register
+prior-F0498,2353803,10.1016/0166-3542(90)90026-4,benchmark register / source register
+prior-F1306,23658773,10.1371/journal.pone.0062778,source register
+prior-F1128,23669386,10.1128/aac.02440-12,source register
+prior-F1290,23704802,10.1198/jasa.2011.ap10611,benchmark register / source register
+prior-F1125,24048524,10.1126/scitranslmed.3006280,benchmark register / source register
+prior-F0553,24140015,10.1016/j.jcv.2013.09.015,benchmark register / source register
+prior-F0980,24415790,10.1093/infdis/jit650,source register
+prior-F0981,24495909,10.1093/infdis/jiu079,benchmark register / source register
+prior-F1072,24678238,10.1109/msp.2011.943009,benchmark register / source register
+prior-F0983,25281755,10.1093/infdis/jiu539,benchmark register / source register
+prior-F0465,25345603,10.1007/s00109-014-1212-8,source register
+prior-F0851,25416753,10.1093/cid/ciu924,source register
+prior-F1242,2559360,10.1159/000118558,source register
+prior-F1285,25645025,10.1186/s12985-015-0240-5,benchmark register / source register
+prior-F0497,2596839,10.1016/0166-3542(89)90067-3,source register
+prior-F1144,25994549,10.1128/cvi.00098-15,source register
+prior-F1144,26084515,10.1128/cvi.00101-15,source register
+prior-F1307,26193668,10.1371/journal.pone.0132259,benchmark register / source register
+prior-F1082,26506932,10.1111/cei.12736,benchmark register / source register
+prior-F0790,26755593,10.1073/pnas.1519690113,benchmark register / source register
+prior-F1308,26761707,10.1371/journal.pone.0145902,benchmark register / source register
+prior-F1281,26801061,10.1186/s12859-016-0889-9,benchmark register / source alias register / source register
+prior-F1000,26933666,10.1093/ofid/ofw007,benchmark register / source register
+prior-F1204,27094330,10.1128/mbio.00417-16,benchmark register / source register
+prior-F0496,2712549,10.1016/0166-3542(89)90018-1,benchmark register / source register
+prior-F0548,27208631,10.1016/j.ijid.2016.05.013,benchmark register
+prior-F1309,27280602,10.1371/journal.pone.0157211,source register
+prior-F0987,27354365,10.1093/infdis/jiw262,source register
+prior-F1198,27707932,10.1128/jvi.01657-16,benchmark register
+prior-F1310,28005959,10.1371/journal.pone.0163089,benchmark register / source register
+prior-F1318,28170438,10.1371/journal.ppat.1006203,benchmark register
+prior-F0542,28238698,10.1016/j.ebiom.2017.02.015,benchmark register / source register
+prior-F1373,28567036,10.3389/fmicb.2017.00900,source register
+prior-F1285,28595644,10.1186/s12967-017-1235-3,source register
+prior-F0482,28639229,10.1007/s40262-017-0564-y,source register
+prior-F0482,28807912,10.1128/aac.01154-17,benchmark register / source register
+prior-F0429,2921600,10.1002/jmv.1890270213,benchmark register / source register
+prior-F1388,29244026,10.3851/imp3212,benchmark register / source register
+prior-F1208,29362240,10.1128/mbio.02284-17,source register
+prior-F0525,29567461,10.1016/j.antiviral.2018.03.005,benchmark register / source register
+prior-F1289,29898768,10.1186/s13073-018-0554-1,source register
+prior-F0989,29927386,10.3851/imp3244,source register
+prior-F0989,30053042,10.1093/infdis/jiy410,source register
+prior-F0851,30055573,10.1186/s12879-018-3220-8,source register
+prior-F0882,300761,10.1093/infdis/135.5.714,benchmark register / source register
+prior-F0740,30356117,10.1038/s41467-018-06735-8,benchmark register / source register
+prior-F0857,30445563,10.1093/cid/ciy821,source register
+prior-F1374,30619110,10.3389/fmicb.2018.02957,benchmark register / source register
+prior-F0532,30726743,10.1016/j.celrep.2019.01.041,source register
+prior-F0860,30770534,10.1093/cid/ciz141,source register
+prior-F0851,30953061,10.1093/cid/ciz281,source register
+prior-F1206,31088926,10.1128/mbio.00760-19,source register
+prior-F0294,31978354,10.1016/s1473-3099(19)30584-5,source register
+prior-F0949,3198936,10.1093/infdis/158.6.1209,benchmark register / source register
+prior-F0526,32151645,10.1016/j.antiviral.2020.104763,source register
+prior-F0744,32194999,10.1038/s41541-020-0174-9,benchmark register / source register
+prior-F1087,32542890,10.1111/ina.12701,source register
+prior-F0753,32601336,10.1038/s41591-020-0937-x,benchmark register
+prior-F1319,32658939,10.1371/journal.ppat.1008704,benchmark register / source register
+prior-F1089,32705798,10.1111/irv.12790,source register
+prior-F1258,33044226,10.1172/jci137265,benchmark register / source register
+prior-F1074,33201806,10.1109/tbme.2020.3038652,benchmark register
+prior-F0841,33211860,10.1093/cid/ciaa1725,source register
+prior-F1199,3336068,10.1128/jvi.62.2.488-495.1988,benchmark register / source register
+prior-F0294,33632249,10.1186/s12985-021-01516-0,source register
+prior-F1375,33732224,10.3389/fmicb.2021.631211,source register
+prior-F1426,342306,,source register
+prior-F1254,34256007,10.1164/rccm.202103-0620oc,benchmark register / source register
+prior-F0969,34323977,10.1093/infdis/jiab374,source register
+prior-F1131,3435099,10.1128/aac.31.10.1470,benchmark register / source register
+prior-F0971,34423369,10.1093/infdis/jiab422,source alias register / source register
+prior-F0757,34433834,10.1038/s41598-021-95293-z,source register
+prior-F1241,3453430,10.1159/000118408,benchmark register
+prior-F0402,34586364,10.1001/jamanetworkopen.2021.28534,benchmark register / source register
+prior-F1378,34768722,10.3390/jcm10215202,source register
+prior-F0537,34784508,10.1016/j.chom.2021.10.009,source register
+prior-F0994,3531141,10.1093/jac/18.1.119,benchmark register / source register
+prior-F0972,35759279,10.1093/infdis/jiac262,source register
+prior-F0947,3598236,10.1093/infdis/156.2.379,benchmark register / source register
+prior-F0843,36219704,10.1093/cid/ciac820,source alias register
+prior-F0973,36350017,10.1093/infdis/jiac433,benchmark register / source register
+prior-F0614,36465279,10.1016/j.xgen.2022.100207,benchmark register / source alias register / source register
+prior-F0758,36585416,10.1038/s41598-022-26081-6,benchmark register
+prior-F0974,36702771,10.1093/infdis/jiad021,source register
+prior-F1174,3700611,10.1128/jcm.23.1.73-76.1986,benchmark register / source register
+prior-F1175,3711273,10.1128/jcm.23.5.852-857.1986,benchmark register / source register
+prior-F1176,3722363,10.1128/jcm.24.1.157-160.1986,benchmark register / source register
+prior-F0741,38052824,10.1038/s41467-023-43842-7,benchmark register / source register
+prior-F0851,38193710,10.1128/mbio.02372-23,source register
+prior-F0534,38729196,10.1016/s2666-5247(24)00024-7,source register
+prior-F0697,38898278,10.1038/s41586-024-07575-x,source register
+prior-F0797,39225561,10.1080/17501911.2024.2375187,source alias register / source register
+prior-F0550,39541970,10.1016/j.immuni.2024.10.002,source alias register / source register
+prior-F1197,39589151,10.1128/jvi.01612-24,source register
+prior-F0742,39616162,10.1038/s41467-024-54764-3,source alias register / source register
+prior-F1273,39655168,10.1183/23120541.00199-2024,source register
+prior-F1314,39666613,10.1371/journal.pone.0311007,benchmark register
+prior-F0696,39722250,10.1016/s2589-7500(24)00219-x,benchmark register
+prior-F1227,3973057,10.1136/jcp.38.3.312,benchmark register / source register
+prior-F0942,3973422,10.1093/infdis/151.4.744,benchmark register / source register
+prior-F0943,4008988,10.1093/infdis/152.1.225,benchmark register
+prior-F1171,4031039,10.1128/jcm.22.2.259-264.1985,benchmark register / source register
+prior-F1087,40509995,10.1111/irv.70129,source register
+prior-F0759,40542254,10.1038/s44298-025-00132-x,source register
+prior-F1172,4056002,10.1128/jcm.22.5.719-725.1985,benchmark register / source register
+prior-F0481,40593264,10.1007/s40121-025-01179-2,source register
+prior-F1067,40657316,10.1101/2025.04.28.25326458,source register
+prior-F1126,40768601,10.1126/scitranslmed.adt1452,source alias register / source register
+prior-F1068,40778160,10.1101/2025.07.23.25332064,source register
+prior-F1069,40964403,10.1101/2025.09.09.675101,source register
+prior-F0534,40966076,10.1016/j.celrep.2025.116312,benchmark register / source register
+prior-F1427,40969331,,benchmark register
+prior-F1086,41034176,10.1111/imm.70047,benchmark register
+prior-F1196,41055343,10.1128/jvi.01354-25,source register
+prior-F0847,41060047,10.1093/cid/ciaf465,source register
+prior-F0632,4112183,10.1016/s0140-6736(72)91220-2,benchmark register / source register
+prior-F0633,4120640,10.1016/s0140-6736(73)90714-9,benchmark register / source register
+prior-F0769,41259791,10.1056/evidoa2500087,source register
+prior-F1070,41282858,10.1101/2025.11.03.25339190,source alias register / source register
+prior-F0975,41400368,10.1093/infdis/jiaf603,source register
+prior-F1320,41499634,10.1371/journal.ppat.1013153,source register
+prior-F0750,41593234,10.1038/s41588-025-02479-6,source register
+prior-F1316,41666202,10.1371/journal.pone.0342676,source register
+prior-F0531,41861822,10.1016/j.cell.2026.02.025,source register
+prior-F1371,41939909,10.3389/fimmu.2026.1787198,source register
+prior-F1156,422239,10.1128/iai.23.2.249-252.1979,benchmark register / source register
+prior-F1157,422240,10.1128/iai.23.2.253-259.1979,benchmark register / source register
+prior-F0743,42277039,10.1038/s41467-026-72363-2,benchmark register / source register
+prior-F0754,42387215,10.1038/s41591-026-04483-7,benchmark register / source alias register / source register
+prior-F1417,4286006,10.7326/0003-4819-64-3-521,benchmark register / source register
+prior-F1226,42864130,10.1136/bmjopen-2026-118632,source register
+prior-F0419,43010566,10.1002/cpt.70551,source register
+prior-F0043,4475057,10.1093/infdis/130.4.380,benchmark register / source register
+prior-F0709,4506997,10.1017/s0022172400063117,benchmark register / source register
+prior-F0699,4509641,10.1017/s0022172400022610,benchmark register / source register
+prior-F0385,4554123,,benchmark register / source register
+prior-F0876,4593871,10.1093/infdis/129.4.411,benchmark register
+prior-F1130,4597726,10.1128/aac.3.4.506,source register
+prior-F1429,4664176,,source register
+prior-F0874,4743545,10.1093/infdis/128.4.488,benchmark register
+prior-F0422,479857,10.1002/jmv.1890030303,benchmark register / source register
+prior-F1234,4802537,10.1136/pgmj.49.569.200,source register
+prior-F0394,4868123,10.1001/jama.203.13.1089,source register
+prior-F0395,4870515,10.1001/jama.203.13.1095,benchmark register / source register
+prior-F1012,4910877,10.1093/oxfordjournals.aje.a121169,benchmark register
+prior-F0384,4915518,,benchmark register / source register
+prior-F1011,4951557,10.1093/oxfordjournals.aje.a120723,benchmark register
+prior-F0868,5000515,10.1093/infdis/124.5.473,benchmark register / source register
+prior-F1159,500204,10.1128/iai.26.1.274-279.1979,benchmark register / source register
+prior-F0772,5027388,10.1056/nejm197206222862502,benchmark register
+prior-F0931,512419,10.1093/infdis/140.4.610,benchmark register
+prior-F0636,52768,10.1016/s0140-6736(75)90720-5,benchmark register
+prior-F1430,5309454,,benchmark register / source register
+prior-F0866,5441118,10.1093/infdis/121.4.419,benchmark register / source register
+prior-F0396,5466966,10.1001/jama.211.7.1157,benchmark register
+prior-F1431,5868,,source register
+prior-F0771,5907488,10.1056/nejm196603102741001,benchmark register / source register
+prior-F1346,5918954,10.3181/00379727-122-31255,benchmark register / source register
+prior-F1135,5920335,10.1128/br.30.3.517-529.1966,benchmark register
+prior-F0836,6094684,10.1089/jir.1984.4.535,benchmark register / source register
+prior-F0641,6143042,10.1016/s0140-6736(84)92222-0,benchmark register / source register
+prior-F0639,6170850,10.1016/s0140-6736(81)91390-8,benchmark register / source register
+prior-F0708,632564,10.1017/s0022172400053596,source register
+prior-F1152,640733,10.1128/iai.19.3.867-874.1978,benchmark register / source register
+prior-F0505,6531960,10.1016/0264-410x(84)90083-5,benchmark register / source register
+prior-F0774,6602294,10.1056/nejm198307073090103,source register
+prior-F1153,669816,10.1128/iai.20.3.640-645.1978,benchmark register
+prior-F1154,669819,10.1128/iai.20.3.671-677.1978,benchmark register / source register
+prior-F0937,6750006,10.1093/infdis/146.4.468,benchmark register / source register
+prior-F0039,6822725,10.1017/s0022172400063907,source register
+prior-F1168,6852910,10.1128/iai.40.3.1044-1051.1983,benchmark register / source register
+prior-F0705,6863910,10.1017/s0022172400028990,source register
+prior-F0932,6965977,10.1093/infdis/141.2.172,source register
+prior-F1164,7085075,10.1128/iai.36.2.645-650.1982,benchmark register / source register
+prior-F0495,7137990,10.1016/0166-3542(82)90016-x,benchmark register / source register
+prior-F1166,7141686,10.1128/iai.38.1.141-146.1982,benchmark register / source register
+prior-F1162,7216417,10.1128/iai.29.2.348-355.1980,benchmark register / source register
+prior-F0460,723791,10.1007/bf02121134,source register
+prior-F1163,7251144,10.1128/iai.32.2.693-697.1981,benchmark register / source register
+prior-F1155,730356,10.1128/iai.22.2.322-327.1978,benchmark register / source register
+prior-F1161,7399693,10.1128/iai.28.3.753-761.1980,source register
+prior-F0454,7425858,10.1007/bf01317329,benchmark register / source register
+prior-F0962,7594675,10.1093/infdis/172.5.1348,benchmark register / source register
+prior-F0878,778306,10.1093/infdis/133.supplement_2.a109,benchmark register / source register
+prior-F0879,778307,10.1093/infdis/133.supplement_2.a114,benchmark register / source register
+prior-F1169,7890365,10.1128/iai.63.4.1153-1157.1995,benchmark register / source register
+prior-F1132,8067760,10.1128/aac.38.5.1178,benchmark register / source register
+prior-F0646,8163832,10.1016/s0163-4453(94)94099-1,benchmark register / source register
+prior-F1193,8195389,10.1128/jcm.32.3.750-754.1994,benchmark register / source register
+prior-F1259,8291861,10.1177/000348949410300111,benchmark register / source register
+prior-F0957,8335984,10.1093/infdis/168.2.455,benchmark register / source register
+prior-F0390,8544269,,benchmark register / source register
+prior-F0443,8635289,10.1006/clin.1996.0082,benchmark register / source register
+prior-F1433,8739859,,benchmark register / source register
+prior-F1250,8810602,10.1164/ajrccm.154.3.8810602,benchmark register / source register
+prior-F0883,894078,10.1093/infdis/136.2.256,benchmark register / source register
+prior-F0648,9119602,10.1016/s0165-5876(96)01429-2,benchmark register / source register
+prior-F1129,921245,10.1128/aac.12.4.498,benchmark register / source register
+prior-F0033,925382,10.1093/infdis/136.6.746,benchmark register / source register
+prior-F0823,9395349,10.1086/514136,benchmark register / source register
+prior-F1257,9449698,10.1172/jci1355,benchmark register / source register
+prior-F0826,9593010,10.1086/515294,benchmark register / source register
+prior-F1324,9726729,10.1378/chest.114.2.452,benchmark register / source register
+prior-F1141,9729523,10.1128/cdli.5.5.604-608.1998,benchmark register / source register
+prior-F1144,,,Prior linked registration 2009-014716-35
+prior-F0316,,,Prior linked registration 2011-001976-21
+prior-F0853,,,Prior linked registration 2011-003243-21
+prior-F0318,,,Prior linked registration 2011-005374-33
+prior-F0292,,,Prior linked registration 2012-002195-14
+prior-F0525,,,Prior linked registration 2012-005579-14
+prior-F0317,,,Prior linked registration 2013-001231-51
+prior-F0333,,,Prior linked registration 2014-000785-21
+prior-F0990,,,Prior linked registration 2014-004068-39
+prior-F1283,,,Prior linked registration 2015-001932-38
+prior-F0989,,,Prior linked registration 2015-002648-15
+prior-F0525,,,Prior linked registration 2015-002895-26
+prior-F0347,,,Prior linked registration 2016-003138-26
+prior-F0609,,,Prior linked registration 2016-004904-74
+prior-F0693,,,Prior linked registration 2021-002535-39
+prior-F0481,,,Prior linked registration 2022-001853-22
+prior-F1113,,,Prior linked registration ACTRN12609000257268
+prior-F1226,,,Prior linked registration ISRCTN13284643
+prior-F0769,,,Prior linked registration ISRCTN13789612
+prior-F0592,,,Prior linked registration ISRCTN33950739
+prior-F1224,,,Prior linked registration ISRCTN89141709
+prior-F0688,,,Prior linked registration ISRCTN92328241
+prior-F0265,,,Prior linked registration NCT00112112
+prior-F0199,,,Prior linked registration NCT00128167
+prior-F0022,,,Prior linked registration NCT00133523
+prior-F0375,,,Prior linked registration NCT00142389
+prior-F0172,,,Prior linked registration NCT00192218
+prior-F0362,,,Prior linked registration NCT00192348
+prior-F0114,,,Prior linked registration NCT00192400
+prior-F0251,,,Prior linked registration NCT00192413
+prior-F0002,,,Prior linked registration NCT00197223
+prior-F0009,,,Prior linked registration NCT00216242
+prior-F0231,,,Prior linked registration NCT00217230
+prior-F0268,,,Prior linked registration NCT00231907
+prior-F0269,,,Prior linked registration NCT00296829
+prior-F0293,,,Prior linked registration NCT00310648
+prior-F0355,,,Prior linked registration NCT00328107
+prior-F0280,,,Prior linked registration NCT00336453
+prior-F0003,,,Prior linked registration NCT00363870
+prior-F0190,,,Prior linked registration NCT00383539
+prior-F0248,,,Prior linked registration NCT00391053
+prior-F0280,,,Prior linked registration NCT00395174
+prior-F1211,,,Prior linked registration NCT00413699
+prior-F1414,,,Prior linked registration NCT00425893
+prior-F0829,,,Prior linked registration NCT00490633
+prior-F0216,,,Prior linked registration NCT00504231
+prior-F0019,,,Prior linked registration NCT00538512
+prior-F0197,,,Prior linked registration NCT00539864
+prior-F0280,,,Prior linked registration NCT00539981
+prior-F0357,,,Prior linked registration NCT00551031
+prior-F0358,,,Prior linked registration NCT00554333
+prior-F0014,,,Prior linked registration NCT00562484
+prior-F0001,,,Prior linked registration NCT00566345
+prior-F0007,,,Prior linked registration NCT00630331
+prior-F0363,,,Prior linked registration NCT00644059
+prior-F0203,,,Prior linked registration NCT00703651
+prior-F0204,,,Prior linked registration NCT00714285
+prior-F0302,,,Prior linked registration NCT00753272
+prior-F0391,,,Prior linked registration NCT00756574
+prior-F0076,,,Prior linked registration NCT00757900
+prior-F0258,,,Prior linked registration NCT00772109
+prior-F0001,,,Prior linked registration NCT00782431
+prior-F0247,,,Prior linked registration NCT00783380
+prior-F0118,,,Prior linked registration NCT00792051
+prior-F1404,,,Prior linked registration NCT00848848
+prior-F0207,,,Prior linked registration NCT00860067
+prior-F0213,,,Prior linked registration NCT00906750
+prior-F0782,,,Prior linked registration NCT00938639
+prior-F0392,,,Prior linked registration NCT00940108
+prior-F0783,,,Prior linked registration NCT00943358
+prior-F0139,,,Prior linked registration NCT00945893
+prior-F0139,,,Prior linked registration NCT00946101
+prior-F0141,,,Prior linked registration NCT00952419
+prior-F0141,,,Prior linked registration NCT00953524
+prior-F0628,,,Prior linked registration NCT00956111
+prior-F0832,,,Prior linked registration NCT00958126
+prior-F0831,,,Prior linked registration NCT00968526
+prior-F0582,,,Prior linked registration NCT00971321
+prior-F0628,,,Prior linked registration NCT00975572
+prior-F1224,,,Prior linked registration NCT00980850
+prior-F0322,,,Prior linked registration NCT00985790
+prior-F1406,,,Prior linked registration NCT00989612
+prior-F0849,,,Prior linked registration NCT00993083
+prior-F0583,,,Prior linked registration NCT01003145
+prior-F0629,,,Prior linked registration NCT01010893
+prior-F1055,,,Prior linked registration NCT01017172
+prior-F0863,,,Prior linked registration NCT01022749
+prior-F0344,,,Prior linked registration NCT01034254
+prior-F1305,,,Prior linked registration NCT01044095
+prior-F0979,,,Prior linked registration NCT01052402
+prior-F0694,,,Prior linked registration NCT01052480
+prior-F0071,,,Prior linked registration NCT01101074
+prior-F0587,,,Prior linked registration NCT01147081
+prior-F0254,,,Prior linked registration NCT01162122
+prior-F0209,,,Prior linked registration NCT01181323
+prior-F0351,,,Prior linked registration NCT01196975
+prior-F0237,,,Prior linked registration NCT01196988
+prior-F0287,,,Prior linked registration NCT01198756
+prior-F0282,,,Prior linked registration NCT01204671
+prior-F0270,,,Prior linked registration NCT01215669
+prior-F0263,,,Prior linked registration NCT01218646
+prior-F1144,,,Prior linked registration NCT01226758
+prior-F1117,,,Prior linked registration NCT01256931
+prior-F0303,,,Prior linked registration NCT01262846
+prior-F0076,,,Prior linked registration NCT01306669
+prior-F0076,,,Prior linked registration NCT01306682
+prior-F0323,,,Prior linked registration NCT01319955
+prior-F0982,,,Prior linked registration NCT01323946
+prior-F0376,,,Prior linked registration NCT01342796
+prior-F0313,,,Prior linked registration NCT01346592
+prior-F1211,,,Prior linked registration NCT01359150
+prior-F0235,,,Prior linked registration NCT01427309
+prior-F0349,,,Prior linked registration NCT01430689
+prior-F1047,,,Prior linked registration NCT01439360
+prior-F0211,,,Prior linked registration NCT01481454
+prior-F0695,,,Prior linked registration NCT01527825
+prior-F0852,,,Prior linked registration NCT01538940
+prior-F0851,,,Prior linked registration NCT01646138
+prior-F0309,,,Prior linked registration NCT01654224
+prior-F0276,,,Prior linked registration NCT01666782
+prior-F1047,,,Prior linked registration NCT01702454
+prior-F1087,,,Prior linked registration NCT01710111
+prior-F0259,,,Prior linked registration NCT01712984
+prior-F0983,,,Prior linked registration NCT01719874
+prior-F0784,,,Prior linked registration NCT01756482
+prior-F0115,,,Prior linked registration NCT01797029
+prior-F0233,,,Prior linked registration NCT01819155
+prior-F0075,,,Prior linked registration NCT01842997
+prior-F0367,,,Prior linked registration NCT01854632
+prior-F0239,,,Prior linked registration NCT01959945
+prior-F0214,,,Prior linked registration NCT01967368
+prior-F0851,,,Prior linked registration NCT01971255
+prior-F0369,,,Prior linked registration NCT01974895
+prior-F0482,,,Prior linked registration NCT01980966
+prior-F0267,,,Prior linked registration NCT01992107
+prior-F1285,,,Prior linked registration NCT02014870
+prior-F0208,,,Prior linked registration NCT02101749
+prior-F0692,,,Prior linked registration NCT02103023
+prior-F1062,,,Prior linked registration NCT02104869
+prior-F0356,,,Prior linked registration NCT02214225
+prior-F0598,,,Prior linked registration NCT02215863
+prior-F0594,,,Prior linked registration NCT02225327
+prior-F0227,,,Prior linked registration NCT02255279
+prior-F0238,,,Prior linked registration NCT02285998
+prior-F0240,,,Prior linked registration NCT02290509
+prior-F0990,,,Prior linked registration NCT02342249
+prior-F0841,,,Prior linked registration NCT02371668
+prior-F0331,,,Prior linked registration NCT02398097
+prior-F0324,,,Prior linked registration NCT02438423
+prior-F0212,,,Prior linked registration NCT02461758
+prior-F0220,,,Prior linked registration NCT02467842
+prior-F0526,,,Prior linked registration NCT02468115
+prior-F1310,,,Prior linked registration NCT02522754
+prior-F1311,,,Prior linked registration NCT02522832
+prior-F1308,,,Prior linked registration NCT02525055
+prior-F0219,,,Prior linked registration NCT02550197
+prior-F0345,,,Prior linked registration NCT02585700
+prior-F0989,,,Prior linked registration NCT02588521
+prior-F0860,,,Prior linked registration NCT02594189
+prior-F0187,,,Prior linked registration NCT02598089
+prior-F0600,,,Prior linked registration NCT02746783
+prior-F1212,,,Prior linked registration NCT02748785
+prior-F1254,,,Prior linked registration NCT02755948
+prior-F0360,,,Prior linked registration NCT02787044
+prior-F0846,,,Prior linked registration NCT02860039
+prior-F0198,,,Prior linked registration NCT02872311
+prior-F0294,,,Prior linked registration NCT02918006
+prior-F0346,,,Prior linked registration NCT02935192
+prior-F0224,,,Prior linked registration NCT02936180
+prior-F0785,,,Prior linked registration NCT02954354
+prior-F1283,,,Prior linked registration NCT02962908
+prior-F0371,,,Prior linked registration NCT02964065
+prior-F0286,,,Prior linked registration NCT03095599
+prior-F0311,,,Prior linked registration NCT03139565
+prior-F0611,,,Prior linked registration NCT03180801
+prior-F0525,,,Prior linked registration NCT03220048
+prior-F0215,,,Prior linked registration NCT03282240
+prior-F0372,,,Prior linked registration NCT03301051
+prior-F0246,,,Prior linked registration NCT03314662
+prior-F0226,,,Prior linked registration NCT03330132
+prior-F0312,,,Prior linked registration NCT03357263
+prior-F0970,,,Prior linked registration NCT03467074
+prior-F0859,,,Prior linked registration NCT03590808
+prior-F0845,,,Prior linked registration NCT03699839
+prior-F0372,,,Prior linked registration NCT03739112
+prior-F0221,,,Prior linked registration NCT03853993
+prior-F0271,,,Prior linked registration NCT03859141
+prior-F0534,,,Prior linked registration NCT03883113
+prior-F0973,,,Prior linked registration NCT03999554
+prior-F0974,,,Prior linked registration NCT04044352
+prior-F0741,,,Prior linked registration NCT04110366
+prior-F0972,,,Prior linked registration NCT04204493
+prior-F0697,,,Prior linked registration NCT04865237
+prior-F1377,,,Prior linked registration NCT05019248
+prior-F1382,,,Prior linked registration NCT05052697
+prior-F0693,,,Prior linked registration NCT05060887
+prior-F1197,,,Prior linked registration NCT05332899
+prior-F0481,,,Prior linked registration NCT05507567
+prior-F0847,,,Prior linked registration NCT05523089
+prior-F0786,,,Prior linked registration NCT05540522
+prior-F0419,,,Prior linked registration NCT05818124
+prior-trial-2011-005929-49,,,Prior linked registration 2011-005929-49
+prior-trial-2012-000854-73,,,Prior linked registration 2012-000854-73
+prior-trial-2013-001983-52,,,Prior linked registration 2013-001983-52
+prior-trial-2013-004544-32,,,Prior linked registration 2013-004544-32
+prior-trial-2016-002134-74,,,Prior linked registration 2016-002134-74
+prior-trial-2017-004971-30,,,Prior linked registration 2017-004971-30
+prior-trial-2018-004015-49,,,Prior linked registration 2018-004015-49
+prior-trial-ISRCTN13559330,,,Prior linked registration ISRCTN13559330
+prior-trial-ISRCTN14841526,,,Prior linked registration ISRCTN14841526
+prior-trial-ISRCTN52435761,,,Prior linked registration ISRCTN52435761
+prior-trial-ISRCTN85449588,,,Prior linked registration ISRCTN85449588
+prior-trial-NCT00349037,,,Prior linked registration NCT00349037
+prior-trial-NCT00947687,,,Prior linked registration NCT00947687
+prior-trial-NCT01150149,,,Prior linked registration NCT01150149
+prior-trial-NCT01561807,,,Prior linked registration NCT01561807
+prior-trial-NCT01938352,,,Prior linked registration NCT01938352
+prior-trial-NCT02071329,,,Prior linked registration NCT02071329
+prior-trial-NCT02071914,,,Prior linked registration NCT02071914
+prior-trial-NCT02415166,,,Prior linked registration NCT02415166
+prior-trial-NCT02423577,,,Prior linked registration NCT02423577
+prior-trial-NCT02511002,,,Prior linked registration NCT02511002
+prior-trial-NCT02746211,,,Prior linked registration NCT02746211
+prior-trial-NCT02765126,,,Prior linked registration NCT02765126
+prior-trial-NCT02950688,,,Prior linked registration NCT02950688
+prior-trial-NCT03207152,,,Prior linked registration NCT03207152
+prior-trial-NCT03845231,,,Prior linked registration NCT03845231
+prior-trial-NCT04106817,,,Prior linked registration NCT04106817
+prior-trial-NCT04204993,,,Prior linked registration NCT04204993
+prior-trial-NCT04372719,,,Prior linked registration NCT04372719
+prior-trial-NCT04772170,,,Prior linked registration NCT04772170
+prior-trial-NCT04850898,,,Prior linked registration NCT04850898
+prior-trial-NCT04978454,,,Prior linked registration NCT04978454
+prior-trial-NCT05255822,,,Prior linked registration NCT05255822
+prior-trial-NCT05436444,,,Prior linked registration NCT05436444
+prior-trial-NCT05572450,,,Prior linked registration NCT05572450
+prior-trial-NCT05666245,,,Prior linked registration NCT05666245
+prior-trial-NCT06160531,,,Prior linked registration NCT06160531
+prior-trial-NCT06254820,,,Prior linked registration NCT06254820
+prior-trial-NCT06476275,,,Prior linked registration NCT06476275
+prior-trial-NCT06613737,,,Prior linked registration NCT06613737
+prior-trial-NCT06620185,,,Prior linked registration NCT06620185
+prior-trial-NCT06753474,,,Prior linked registration NCT06753474
+prior-trial-NCT06972810,,,Prior linked registration NCT06972810
+prior-trial-NCT07063849,,,Prior linked registration NCT07063849
+prior-trial-NCT07110532,,,Prior linked registration NCT07110532
+prior-trial-NCT07215858,,,Prior linked registration NCT07215858
+prior-trial-NCT07215871,,,Prior linked registration NCT07215871
+prior-trial-NCT07305207,,,Prior linked registration NCT07305207
+prior-trial-NCT07342556,,,Prior linked registration NCT07342556
+prior-trial-NCT07503405,,,Prior linked registration NCT07503405
+prior-trial-NCT07814495,,,Prior linked registration NCT07814495
+prior-F1319,32658939,10.1371/journal.ppat.1008704,First external pool E0001
+prior-F0787,15071187,10.1073/pnas.0307506101,First external pool E0002
+prior-F0055,22187020,10.1007/s00228-011-1184-3,First external pool E0003
+prior-F0372,33065035,10.1016/s0140-6736(20)32014-6,First external pool E0004
+prior-F0025,5581219,,First external pool E0005
+prior-F1134,1211921,10.1128/aac.8.6.684,First external pool E0006
+prior-F0167,3300032,,First external pool E0007
+prior-F1298,17298170,10.1371/journal.pmed.0040091,First external pool E0008
+prior-F0851,30055573,10.1186/s12879-018-3220-8,First external pool E0009
+prior-F0133,8160445,,First external pool E0010
+prior-F0202,12601765,10.1002/jmv.10345,First external pool E0011
+prior-F0086,21955086,10.1111/j.1447-0756.2011.01644.x,First external pool E0012
+prior-F0010,3337087,10.1093/oxfordjournals.aje.a114809,First external pool E0013
+prior-F0166,1803767,,First external pool E0014
+prior-F0168,10808574,,First external pool E0015
+prior-F0815,11528576,10.1086/322664,First external pool E0016
+prior-F0257,25523718,10.1111/petr.12419,First external pool E0017
+prior-F0729,15602562,10.1038/nature03063,First external pool E0018
+prior-F0574,19368793,10.1016/j.vaccine.2009.02.061,First external pool E0019
+prior-F0339,17560166,10.1016/j.jcv.2007.04.018,First external pool E0020
+prior-F1285,25645025,10.1186/s12985-015-0240-5,First external pool E0021
+prior-F0736,27820604,10.1038/nm.4223,First external pool E0022
+prior-F0157,1634321,10.1093/ije/21.3.574,First external pool E0023
+prior-F0646,8163832,10.1016/s0163-4453(94)94099-1,First external pool E0024
+prior-F1508,9919375,,First external pool E0025
+prior-F0406,10209811,10.1002/(sici)1097-0258(19990315)18:5<557::aid-sim53>3.0.co;2-f,First external pool E0026
+prior-F1204,27094330,10.1128/mbio.00417-16,First external pool E0027
+prior-F0196,27322354,10.1080/21645515.2016.1182270,First external pool E0028
+prior-F0290,,10.1016/j.jaci.2013.12.278,First external pool E0029
+prior-F0001,22267715,10.1093/cid/cir959,First external pool E0030
+prior-F0107,23381200,10.1136/bmj.f393,First external pool E0031
+prior-F0307,20709000,10.1016/j.vaccine.2010.08.015,First external pool E0032
+prior-F0513,8212827,10.1016/0264-410x(93)90133-i,First external pool E0033
+prior-F1043,16220098,10.1097/01.inf.0000180976.81055.ce,First external pool E0034
+prior-F0955,8440931,10.1093/infdis/167.3.593,First external pool E0035
+prior-F0322,25386965,10.1097/inf.0000000000000463,First external pool E0036
+prior-F0147,2019751,10.1093/infdis/163.5.1023,First external pool E0037
+prior-F0082,20921345,10.1001/archpediatrics.2010.192,First external pool E0038
+prior-F0311,29253089,10.1093/cid/cix1082,First external pool E0039
+prior-F0017,4984268,10.1001/jama.1970.03170100034007,First external pool E0040
+prior-F0648,9119602,10.1016/s0165-5876(96)01429-2,First external pool E0041
+prior-F0365,19561422,10.1097/inf.0b013e31819d6394,First external pool E0042
+prior-F0053,21750072,10.1136/bmj.d3908,First external pool E0043
+prior-F0198,32145994,10.1016/j.vaccine.2020.02.055,First external pool E0044
+prior-F1340,14153655,10.2307/4592142,First external pool E0045
+prior-F0240,28968871,10.1093/infdis/jix478,First external pool E0046
+prior-F0632,4112183,10.1016/s0140-6736(72)91220-2,First external pool E0047
+prior-F0375,18799552,10.1056/nejmoa0708630,First external pool E0048
+prior-F1327,24024871,10.1586/14760584.2013.824709,First external pool E0049
+prior-F0346,32518891,10.1177/2515135520925336,First external pool E0050
+prior-F0400,12966129,10.1001/jama.290.10.1360,First external pool E0051
+prior-F0016,12234038,,First external pool E0052
+prior-F0282,23883186,10.1186/1471-2334-13-343,First external pool E0053
+prior-F1412,1530193,10.7326/0003-4819-117-8-625,First external pool E0054
+prior-F0207,21983154,10.1016/j.vaccine.2011.09.109,First external pool E0055
+prior-F0278,15071282,10.1097/00006454-200404000-00005,First external pool E0056
+prior-F0352,8106775,10.1093/infdis/169.2.402,First external pool E0057
+prior-F0994,3531141,10.1093/jac/18.1.119,First external pool E0058
+prior-F0032,2194380,10.1016/0264-410x(90)90049-r,First external pool E0059
+prior-F1082,26506932,10.1111/cei.12736,First external pool E0060
+prior-F0317,30745147,10.1016/j.vaccine.2019.01.059,First external pool E0061
+prior-F0512,8212820,10.1016/0264-410x(93)90126-i,First external pool E0062
+prior-F1154,669819,10.1128/iai.20.3.671-677.1978,First external pool E0063
+prior-F1137,7496915,10.1128/cdli.1.1.16-20.1994,First external pool E0064
+prior-F0137,9593032,10.1086/517822,First external pool E0065
+prior-F1354,13554486,10.3181/00379727-97-23884,First external pool E0066
+prior-F0537,34784508,10.1016/j.chom.2021.10.009,First external pool E0067
+prior-F0005,4909054,,First external pool E0068
+prior-F0094,23323868,10.1056/nejmoa1207210,First external pool E0069
+prior-F0117,11319482,,First external pool E0070
+prior-F0153,16669132,,First external pool E0071
+prior-F1021,,10.1097/00000441-193708000-00002,First external pool E0072
+prior-F0271,32347785,10.1080/21645515.2020.1721994,First external pool E0073
+prior-F0142,1785181,,First external pool E0074
+prior-F0335,23061976,10.1111/irv.12027,First external pool E0075
+prior-F0232,21906647,10.1016/j.vaccine.2011.08.111,First external pool E0076
+prior-F0149,2975452,,First external pool E0077
+prior-F1182,3654947,10.1128/jcm.25.9.1763-1765.1987,First external pool E0078
+prior-F0250,17006278,10.1097/01.inf.0000237797.14283.cf,First external pool E0079
+prior-F1433,8739859,,First external pool E0080
+prior-F1035,10204970,10.1097/00006842-199903000-00009,First external pool E0081
+prior-F0026,6531951,10.1016/s0264-410x(98)90040-8,First external pool E0082
+prior-F0261,24445833,10.1097/inf.0000000000000254,First external pool E0083
+prior-F0062,16769869,10.1001/archneur.63.6.871,First external pool E0084
+prior-F0633,4120640,10.1016/s0140-6736(73)90714-9,First external pool E0085
+prior-F0482,28807912,10.1128/aac.01154-17,First external pool E0086
+prior-F0213,21949042,10.1093/infdis/jir561,First external pool E0087
+prior-F0216,20377407,10.1086/652144,First external pool E0088
+prior-F0373,10078487,10.1001/jama.281.10.908,First external pool E0089
+prior-F1255,16695243,10.1172/jci101633,First external pool E0090
+prior-F0791,33563754,10.1073/pnas.2021830118,First external pool E0091
+prior-F0634,4124042,10.1016/s0140-6736(73)93062-6,First external pool E0092
+prior-F1207,24496798,10.1128/mbio.01102-13,First external pool E0093
+prior-F0276,26721330,10.1016/j.vaccine.2015.12.037,First external pool E0094
+prior-F0686,11856620,10.1016/s1386-6532(01)00246-3,First external pool E0095
+prior-F0045,7031855,10.3109/inf.1981.13.issue-2.03,First external pool E0096
+prior-F1138,8877126,10.1128/cdli.3.5.507-510.1996,First external pool E0097
+prior-F0734,22286307,10.1038/nm.2612,First external pool E0098
+prior-F0826,9593010,10.1086/515294,First external pool E0099
+prior-F0021,10411194,10.1001/jama.282.2.137,First external pool E0100
+prior-F0061,14985487,10.1056/nejmoa030595,First external pool E0101
+prior-F0057,,10.1182/blood.v118.21.1169.1169,First external pool E0102
+prior-F0236,26555348,10.1016/j.vaccine.2015.10.131,First external pool E0103
+prior-F0795,16200144,10.1080/08998280.2005.11928028,First external pool E0104
+prior-F1232,4802389,10.1136/pgmj.49.569.164,First external pool E0105
+prior-F0374,15189916,10.1378/chest.125.6.2011,First external pool E0106
+prior-F0546,14580873,10.1016/j.exger.2003.07.004,First external pool E0107
+prior-F0255,16104444,10.1177/147323000503300406,First external pool E0108
+prior-F0013,5115671,10.1093/infdis/124.5.481,First external pool E0109
+prior-F0188,23295262,10.4161/hv.23240,First external pool E0110
+prior-F0277,25656094,10.1111/nep.12416,First external pool E0111
+prior-F0139,21060780,10.1371/journal.pone.0013755,First external pool E0112
+prior-F1132,8067760,10.1128/aac.38.5.1178,First external pool E0113
+prior-F1156,422239,10.1128/iai.23.2.249-252.1979,First external pool E0114
+prior-F1217,832074,10.1136/bmj.1.6055.200,First external pool E0115
+prior-F0230,10462245,10.1016/s0264-410x(99)00138-3,First external pool E0116
+prior-F0065,11032163,10.1093/aje/152.7.674,First external pool E0117
+prior-F0214,24957950,10.1016/j.jamda.2014.05.002,First external pool E0118
+prior-F1266,12731753,10.1177/135965359900400302,First external pool E0119
+prior-F0111,3524050,10.1016/0264-410x(86)90049-6,First external pool E0120
+prior-F0059,23966030,10.1136/heartjnl-2013-304320,First external pool E0121
+prior-F0054,23543123,10.1007/s10654-013-9797-8,First external pool E0122
+prior-F0001,22172502,10.1016/j.vaccine.2011.11.114,First external pool E0123
+prior-F0036,9036650,,First external pool E0124
+prior-F0225,20044052,10.1016/j.vaccine.2009.12.041,First external pool E0125
+prior-F1090,14723616,10.1111/j.0300-9475.2004.01382.x,First external pool E0126
+prior-F1102,8120307,10.1111/j.1532-5415.1994.tb01746.x,First external pool E0127
+prior-F0015,11715169,10.1590/s1020-49892001001000003,First external pool E0128
+prior-F0697,37307844,10.1016/s2666-5247(23)00101-5,First external pool E0129
+prior-F1203,16641287,10.1128/jvi.80.10.4962-4970.2006,First external pool E0130
+prior-F0770,15403337,10.1056/nejm195002092420601,First external pool E0131
+prior-F1193,8195389,10.1128/jcm.32.3.750-754.1994,First external pool E0132
+prior-F1409,933946,10.5694/j.1326-5377.1976.tb140824.x,First external pool E0133
+prior-F0194,17383057,10.1016/j.vaccine.2007.02.045,First external pool E0134
+prior-F0520,8585285,10.1016/0264-410x(95)00028-y,First external pool E0135
+prior-F0249,,10.1136/archdischild-2012-302724.1825,First external pool E0136
+prior-F0201,12804845,10.1016/s0264-410x(03)00251-2,First external pool E0137
+prior-F0722,14334358,10.1038/206041a0,First external pool E0138
+prior-F0009,20236548,10.1186/1471-2334-10-71,First external pool E0139
+prior-F0683,14533659,10.1016/s1081-1206(10)63529-6,First external pool E0140
+prior-F0824,9240689,10.1086/514169,First external pool E0141
+prior-F0041,8421165,10.1093/infdis/167.2.305,First external pool E0142
+prior-F0024,831465,10.1093/oxfordjournals.aje.a112355,First external pool E0143
+prior-F0381,13475045,10.1001/jama.1957.02980290006002,First external pool E0144
+prior-F0100,23715672,10.1007/s10654-013-9813-z,First external pool E0145
+prior-F0401,15367555,10.1001/jama.292.11.1333,First external pool E0146
+prior-F0858,30566567,10.1093/cid/ciy866,First external pool E0147
+prior-F1163,7251144,10.1128/iai.32.2.693-697.1981,First external pool E0148
+prior-F0988,29506129,10.1093/infdis/jiy103,First external pool E0149
+prior-F0173,11982870,10.1046/j.1442-200x.2002.01503.x,First external pool E0150
+prior-F1482,604102,,First external pool E0151
+prior-F1424,23878721,10.7554/elife.00299,First external pool E0152
+prior-F0377,12196082,10.1001/archinte.162.16.1842,First external pool E0153
+prior-F0014,27595443,10.1016/j.vaccine.2016.08.038,First external pool E0154
+prior-F0270,23778938,10.4161/hv.25295,First external pool E0155
+prior-F0081,15311370,10.1055/s-2004-831888,First external pool E0156
+prior-F0752,34937933,10.1038/s41590-021-01095-w,First external pool E0157
+prior-F0066,14658040,10.1007/s10072-003-0147-6,First external pool E0158
+prior-F0514,8342318,10.1016/0264-410x(93)90252-s,First external pool E0159
+prior-F1456,19316466,,First external pool E0160
+prior-F0350,10498559,10.7326/0003-4819-131-6-199909210-00006,First external pool E0161
+prior-F0138,342629,10.1093/infdis/136.supplement_3.s571,First external pool E0162
+prior-F0146,2197335,10.1093/infdis/162.2.394,First external pool E0163
+prior-F1174,3700611,10.1128/jcm.23.1.73-76.1986,First external pool E0164
+prior-F0273,22910287,10.1016/j.vaccine.2012.08.014,First external pool E0165
+prior-F0252,21699951,10.1016/j.vaccine.2011.06.010,First external pool E0166
+prior-F0132,12271720,,First external pool E0167
+prior-F0034,10930676,10.1016/s0264-410x(00)00171-7,First external pool E0168
+prior-F1007,4014174,10.1093/oxfordjournals.aje.a114052,First external pool E0169
+prior-F1159,500204,10.1128/iai.26.1.274-279.1979,First external pool E0170
+prior-F0076,,10.1016/j.ijid.2014.03.1308,First external pool E0171
+prior-F0605,33341309,10.1016/j.vaccine.2020.10.075,First external pool E0172
+prior-F0347,30660402,10.1016/j.vaccine.2019.01.007,First external pool E0173
+prior-F1220,8939114,10.1136/bmj.313.7067.1241,First external pool E0174
+prior-F1299,20011590,10.1371/journal.pone.0008072,First external pool E0175
+prior-F0642,7912766,10.1016/s0140-6736(94)92758-8,First external pool E0176
+prior-F1227,3973057,10.1136/jcp.38.3.312,First external pool E0177
+prior-F1257,9449698,10.1172/jci1355,First external pool E0178
+prior-F0638,54631,10.1016/s0140-6736(76)93151-2,First external pool E0179
+prior-F1358,17370541,10.3201/eid1301.061202,First external pool E0180
+prior-F1395,14764717,10.4049/jimmunol.172.4.2453,First external pool E0181
+prior-F0242,19934787,10.1097/inf.0b013e3181b84c34,First external pool E0182
+prior-F0112,12359778,10.1542/peds.110.4.662,First external pool E0183
+prior-F1397,21018818,10.4049/jimmunol.52.2.145,First external pool E0184
+prior-F1357,17283614,10.3201/eid1211.060426,First external pool E0185
+prior-F0323,29100706,10.1016/j.vaccine.2017.10.074,First external pool E0186
+prior-F0118,22423139,10.1093/cid/cis307,First external pool E0187
+prior-F0332,24828092,10.1128/cvi.00615-13,First external pool E0188
+prior-F0995,28961794,10.1093/jac/dkx271,First external pool E0189
+prior-F0289,18930093,10.1016/j.vaccine.2008.09.078,First external pool E0190
+prior-F0069,7097920,10.1001/jama.1982.03330060038030,First external pool E0191
+prior-F0329,28842994,10.1002/jmv.24922,First external pool E0192
+prior-F0287,23847058,10.1093/infdis/jit263,First external pool E0193
+prior-F0189,22832261,10.4161/hv.20347,First external pool E0194
+prior-F0101,23635613,10.1097/aog.0b013e3182831b83,First external pool E0195
+prior-F0208,29157960,10.1016/j.vaccine.2017.10.106,First external pool E0196
+prior-F0044,344835,10.1002/jmv.1890010306,First external pool E0197
+prior-F0226,31828291,10.1093/cid/ciz1034,First external pool E0198
+prior-F0751,30374129,10.1038/s41590-018-0231-y,First external pool E0199
+prior-F1449,15088777,,First external pool E0200
+prior-F0804,19870599,10.1084/jem.65.2.251,First external pool E0201
+prior-F0121,14506120,10.1001/jama.290.12.1608,First external pool E0202
+prior-F0836,6094684,10.1089/jir.1984.4.535,First external pool E0203
+prior-F0647,10714435,10.1016/s0165-2478(99)00171-6,First external pool E0204
+prior-F0079,23262941,10.1097/aog.0b013e318279f56f,First external pool E0205
+prior-F0239,29610401,10.1542/peds.2017-3021,First external pool E0206
+prior-F0691,26026195,10.1016/s1473-3099(15)00068-7,First external pool E0207
+prior-F0301,19564812,10.1097/inf.0b013e3181a487b4,First external pool E0208
+prior-F1192,7814484,10.1128/jcm.32.10.2468-2473.1994,First external pool E0209
+prior-F1250,8810602,10.1164/ajrccm.154.3.8810602,First external pool E0210
+prior-F0882,300761,10.1093/infdis/135.5.714,First external pool E0211
+prior-F0344,25879974,10.1186/s12884-015-0470-y,First external pool E0212
+prior-F0371,32747213,10.1016/j.vaccine.2020.07.019,First external pool E0213
+prior-F0134,8648202,10.1093/infdis/173.6.1313,First external pool E0214
+prior-F0177,16842892,10.1016/j.vaccine.2006.05.034,First external pool E0215
+prior-F0726,394734,10.1038/icb.1979.36,First external pool E0216
+prior-F0949,3198936,10.1093/infdis/158.6.1209,First external pool E0217
+prior-F0652,11348713,10.1016/s0264-410x(01)00060-3,First external pool E0218
+prior-F0007,20868284,10.1086/656578,First external pool E0219
+prior-F0659,9302738,10.1016/s0264-410x(97)00019-4,First external pool E0220
+prior-F0186,11721144,10.1159/000052820,First external pool E0221
+prior-F0370,28870140,10.1080/14760584.2017.1374181,First external pool E0222
+prior-F0644,7491062,10.1016/s0140-6736(95)92085-4,First external pool E0223
+prior-F0043,4475057,10.1093/infdis/130.4.380,First external pool E0224
+prior-F0366,31526225,10.1080/21645515.2019.1667202,First external pool E0225
+prior-F0073,24134219,10.1111/joim.12150,First external pool E0226
+prior-F0509,2815966,10.1016/0264-410x(89)90190-4,First external pool E0227
+prior-F0805,19870653,10.1084/jem.66.2.151,First external pool E0228
+prior-F0112,10657821,10.1016/s0022-3476(00)70097-7,First external pool E0229
+prior-F0338,25212080,10.3855/jidc.4594,First external pool E0230
+prior-F0266,26705931,10.1016/j.bbmt.2015.12.003,First external pool E0231
+prior-F0291,18597900,10.1016/j.vaccine.2008.05.054,First external pool E0232
+prior-F0262,23228813,10.1016/j.vaccine.2012.11.074,First external pool E0233
+prior-F1098,3339228,10.1111/j.1532-5415.1988.tb01802.x,First external pool E0234
+prior-F0143,4281595,,First external pool E0235
+prior-F1202,11711609,10.1128/jvi.75.24.12182-12187.2001,First external pool E0236
+prior-F0119,12271721,,First external pool E0237
+prior-F0676,11772530,10.1016/s0531-5565(01)00210-8,First external pool E0238
+prior-F0258,23499604,10.1016/j.vaccine.2013.03.008,First external pool E0239
+prior-F0306,8356846,10.1016/0264-410x(93)90361-z,First external pool E0240
+prior-F0205,14872180,10.1097/01.inf.0000109392.96411.4f,First external pool E0241
+prior-F0325,10930686,10.1016/s0264-410x(00)00153-5,First external pool E0242
+prior-F0222,31770051,10.1080/21645515.2019.1692559,First external pool E0243
+prior-F0199,17301299,10.1056/nejmoa065368,First external pool E0244
+prior-F0206,22466322,10.1097/inf.0b013e31825687b0,First external pool E0245
+prior-F0937,6750006,10.1093/infdis/146.4.468,First external pool E0246
+prior-F1399,13895286,10.4049/jimmunol.87.4.379,First external pool E0247
+prior-F0103,21655318,10.1371/journal.pmed.1000441,First external pool E0248
+prior-F1249,8832266,10.1159/000213792,First external pool E0249
+prior-F1157,422240,10.1128/iai.23.2.253-259.1979,First external pool E0250
+prior-F0315,19084453,10.1016/j.ijid.2008.08.015,First external pool E0251
+prior-F0878,778306,10.1093/infdis/133.supplement_2.a109,First external pool E0252
+prior-F0154,20855940,10.4161/hv.6.9.12470,First external pool E0253
+prior-F0093,22515877,10.2105/ajph.2011.300606,First external pool E0254
+prior-F0974,36702771,10.1093/infdis/jiad021,First external pool E0255
+prior-F0292,27667332,10.1016/j.vaccine.2016.09.008,First external pool E0256
+prior-F1370,37143658,10.3389/fimmu.2023.1155552,First external pool E0257
+prior-F0931,512419,10.1093/infdis/140.4.610,First external pool E0258
+prior-F0160,21884747,10.1016/j.vaccine.2011.08.068,First external pool E0259
+prior-F1367,36341380,10.3389/fimmu.2022.982887,First external pool E0260
+prior-F0171,14575760,10.1016/s0264-410x(03)00508-5,First external pool E0261
+prior-F0288,26336604,10.1093/jpids/piu098,First external pool E0262
+prior-F0205,28914750,10.1097/inf.0000000000001783,First external pool E0263
+prior-F0050,328526,10.1128/jcm.5.6.584-587.1977,First external pool E0264
+prior-F0324,28666680,10.1016/s0140-6736(17)30575-5,First external pool E0265
+prior-F0076,21148531,10.1093/cid/ciq004,First external pool E0266
+prior-F0893,342621,10.1093/infdis/136.supplement_3.s475,First external pool E0267
+prior-F0489,3811239,10.1016/0042-6822(87)90418-1,First external pool E0268
+prior-F0118,21067351,10.1086/657311,First external pool E0269
+prior-F0345,29239682,10.1080/21645515.2017.1415683,First external pool E0270
+prior-F0122,8568310,10.1093/infdis/173.2.453,First external pool E0271
+prior-F0933,6273473,10.1093/infdis/144.5.433,First external pool E0272
+prior-F0254,25045825,10.1016/j.vaccine.2014.07.013,First external pool E0273
+prior-F0104,22564554,10.1016/j.vaccine.2012.04.081,First external pool E0274
+prior-F0248,19508159,10.1086/599790,First external pool E0275
+prior-F0169,16171903,10.1016/j.vaccine.2005.08.083,First external pool E0276
+prior-F0363,21995388,10.1056/nejmoa1010331,First external pool E0277
+prior-F0181,21658144,10.1111/j.1440-1754.2011.02098.x,First external pool E0278
+prior-F0355,17426277,10.1001/jama.297.14.1577,First external pool E0279
+prior-F0966,8843225,10.1093/infdis/174.4.838,First external pool E0280
+prior-F0983,25281755,10.1093/infdis/jiu539,First external pool E0281
+prior-F0544,26047796,10.1016/j.ejpb.2015.05.023,First external pool E0282
+prior-F0733,12612580,10.1038/ni907,First external pool E0283
+prior-F1368,36159843,10.3389/fimmu.2022.984642,First external pool E0284
+prior-F0732,21743478,10.1038/ni.2067,First external pool E0285
+prior-F0110,24874845,10.1136/bmj.g3361,First external pool E0286
+prior-F0126,8653819,,First external pool E0287
+prior-F0343,32295718,10.1016/j.vaccine.2020.04.002,First external pool E0288
+prior-F0317,30558818,10.1016/j.vaccine.2018.11.074,First external pool E0289
+prior-F0390,8544269,10.1001/jama.1996.03530280047035,First external pool E0290
+prior-F1228,8138769,10.1136/jech.48.1.46,First external pool E0291
+prior-F0241,18003811,10.1128/cvi.00316-07,First external pool E0292
+prior-F0737,15577936,10.1038/nm1141,First external pool E0293
+prior-F0951,2153185,10.1093/infdis/161.1.22,First external pool E0294
+prior-F0269,18652550,10.1086/590434,First external pool E0295
+prior-F1479,5309467,,First external pool E0296
+prior-F0744,32194999,10.1038/s41541-020-0174-9,First external pool E0297
+prior-F0823,9395349,10.1086/514136,First external pool E0298
+prior-F0426,6491643,10.1002/jmv.1890140211,First external pool E0299
+prior-F0148,8169405,10.1093/infdis/169.5.1121,First external pool E0300
+prior-F1413,15767623,10.7326/0003-4819-142-6-200503150-00011,First external pool E0301
+prior-F0304,24249544,10.1002/pbc.24863,First external pool E0302
+prior-F0118,22670050,10.1093/cid/cis518,First external pool E0303
+prior-F0040,342317,,First external pool E0304
+prior-F0657,9004442,10.1016/s0264-410x(96)00058-8,First external pool E0305
+prior-F0219,28933625,10.1080/21645515.2017.1381808,First external pool E0306
+prior-F0260,7966893,10.1001/jama.1994.03520210045030,First external pool E0307
+prior-F0226,32407535,10.1093/infdis/jiaa255,First external pool E0308
+prior-F0965,8648221,10.1093/infdis/173.6.1467,First external pool E0309
+prior-F0654,11803070,10.1016/s0264-410x(01)00440-6,First external pool E0310
+prior-F0361,16804427,10.1097/01.inf.0000220229.51531.47,First external pool E0311
+prior-F0019,19776407,10.1056/nejmoa0808652,First external pool E0312
+prior-F0020,7666874,10.1056/nejm199510053331401,First external pool E0313
+prior-F0404,10459159,10.1002/(sici)1096-9071(199910)59:2<215::aid-jmv15>3.0.co;2-j,First external pool E0314
+prior-F1436,10494965,,First external pool E0315
+prior-F0362,18299305,10.1542/peds.2007-1405,First external pool E0316
+prior-F0106,23378281,10.1093/cid/cit045,First external pool E0317
+prior-F1127,29269430,10.1128/aac.02018-17,First external pool E0318
+prior-F0115,29028980,10.1093/cid/cix674,First external pool E0319
+prior-F0215,31431411,10.1016/j.vaccine.2019.08.016,First external pool E0320
+prior-F0565,16129526,10.1016/j.vaccine.2005.07.088,First external pool E0321
+prior-F1443,13533033,,First external pool E0322
+prior-F1304,23326326,10.1371/journal.pone.0052198,First external pool E0323
+prior-F0790,26755593,10.1073/pnas.1519690113,First external pool E0324
+prior-F0135,9302748,10.1016/s0264-410x(97)00032-7,First external pool E0325
+prior-F1265,16430195,10.1177/135965350501000805,First external pool E0326
+prior-F1171,4031039,10.1128/jcm.22.2.259-264.1985,First external pool E0327
+prior-F0342,12559808,10.1016/s0264-410x(02)00401-2,First external pool E0328
+prior-F0212,31504526,10.1093/ibd/izz164,First external pool E0329
+prior-F0454,7425858,10.1007/bf01317329,First external pool E0330
+prior-F0488,3629978,10.1016/0042-6822(87)90040-7,First external pool E0331
+prior-F0161,21945256,10.1016/j.vaccine.2011.09.037,First external pool E0332
+prior-F0123,14551476,10.1097/01.inf.0000092188.48726.e4,First external pool E0333
+prior-F0096,22901103,10.1111/j.1471-0528.2012.03470.x,First external pool E0334
+prior-F0295,27592696,10.1111/jpc.13313,First external pool E0335
+prior-F0140,2180233,10.1016/0264-410x(90)90178-o,First external pool E0336
+prior-F0112,9580647,10.1056/nejm199805143382002,First external pool E0337
+prior-F0866,5441118,10.1093/infdis/121.4.419,First external pool E0338
+prior-F0256,11599686,10.1023/a:1017919305501,First external pool E0339
+prior-F0303,23277897,10.7326/0003-4819-158-1-201301010-00005,First external pool E0340
+prior-F1189,1551982,10.1128/jcm.30.3.655-662.1992,First external pool E0341
+prior-F0028,4908340,,First external pool E0342
+prior-F0125,8376833,10.1093/infdis/168.4.881,First external pool E0343
+prior-F0341,20116631,10.1016/j.vaccine.2009.05.046,First external pool E0344
+prior-F0820,16323131,10.1086/498980,First external pool E0345
+prior-F0175,21507917,10.1093/cid/cir182,First external pool E0346
+prior-F0672,10590332,10.1016/s0264-410x(99)00372-2,First external pool E0347
+prior-F0771,5907488,10.1056/nejm196603102741001,First external pool E0348
+prior-F0529,24725414,10.1016/j.cell.2014.03.031,First external pool E0349
+prior-F0328,32845782,10.1080/21645515.2020.1794683,First external pool E0350
+prior-F0229,16901593,10.1016/j.vaccine.2006.05.035,First external pool E0351
+prior-F0280,19879222,10.1016/j.vaccine.2009.10.037,First external pool E0352
+prior-F1351,,10.3181/00379727-43-11188p,First external pool E0353
+prior-F0113,396336,10.1093/infdis/140.6.844,First external pool E0354
+prior-F0718,12797543,10.1023/a:1023314029788,First external pool E0355
+prior-F0095,22939717,10.1016/j.ajog.2012.07.007,First external pool E0356
+prior-F0109,21672166,10.1111/j.1750-2659.2011.00266.x,First external pool E0357
+prior-F1148,16558116,10.1128/iai.10.5.996-1002.1974,First external pool E0358
+prior-F0076,28575286,10.1093/cid/cix497,First external pool E0359
+prior-F0368,29783025,10.1016/j.cmi.2018.05.002,First external pool E0360
+prior-F1198,27707932,10.1128/jvi.01657-16,First external pool E0361
+prior-F0334,29461913,10.1080/21645515.2018.1441654,First external pool E0362
+prior-F0780,15525714,10.1056/nejmoa043540,First external pool E0363
+prior-F0348,8346005,10.1097/00006454-199307000-00011,First external pool E0364
+prior-F0200,17692438,10.1016/j.vaccine.2007.06.066,First external pool E0365
+prior-F1366,35784305,10.3389/fimmu.2022.909297,First external pool E0366
+prior-F1396,,10.4049/jimmunol.46.3.163,First external pool E0367
+prior-F0356,28302411,10.1016/j.vaccine.2017.02.066,First external pool E0368
+prior-F0837,15671759,10.1089/vim.2004.17.609,First external pool E0369
+prior-F0327,17054068,10.1086/508493,First external pool E0370
+prior-F1455,17649469,,First external pool E0371
+prior-F0641,6143042,10.1016/s0140-6736(84)92222-0,First external pool E0372
+prior-F0231,19796721,10.1016/j.vaccine.2009.09.092,First external pool E0373
+prior-F0637,46524,10.1016/s0140-6736(75)91291-x,First external pool E0374
+prior-F0476,17082899,10.1007/s10654-006-9071-4,First external pool E0375
+prior-F0274,10979921,10.1086/315820,First external pool E0376
+prior-F0129,17142512,10.1542/peds.2006-0725,First external pool E0377
+prior-F0364,31838217,10.1016/j.ijid.2019.12.010,First external pool E0378
+prior-F0077,21058908,10.1086/657309,First external pool E0379
+prior-F0185,15260460,10.1081/jas-120026084,First external pool E0380
+prior-F0243,20003924,10.1016/j.vaccine.2009.11.055,First external pool E0381
+prior-F0302,23518156,10.1016/s1473-3099(13)70046-x,First external pool E0382
+prior-F0018,7054318,10.1093/infdis/145.1.57,First external pool E0383
+prior-F0822,16991077,10.1086/507309,First external pool E0384
+prior-F0717,27723984,10.1021/acs.jproteome.6b00596,First external pool E0385
+prior-F0184,8091754,,First external pool E0386
+prior-F0354,10580204,10.1016/s0264-410x(99)00334-5,First external pool E0387
+prior-F1169,7890365,10.1128/iai.63.4.1153-1157.1995,First external pool E0388
+prior-F0064,24793951,10.1016/j.vaccine.2014.04.059,First external pool E0389
+prior-F0511,1502842,10.1016/0264-410x(92)90446-q,First external pool E0390
+prior-F0228,18063446,10.1016/j.vaccine.2007.10.051,First external pool E0391
+prior-F0131,1552202,10.1093/infdis/165.4.727,First external pool E0392
+prior-F0144,3354254,10.1016/0264-410x(88)90009-6,First external pool E0393
+prior-F0281,,10.30483/rijm.2018.38,First external pool E0394
+prior-F0675,10996490,10.1016/s0385-8146(00)00075-4,First external pool E0395
+prior-F0877,1202110,10.1093/infdis/132.6.652,First external pool E0396
+prior-F0192,17006279,10.1097/01.inf.0000237829.66310.85,First external pool E0397
+prior-F1164,7085075,10.1128/iai.36.2.645-650.1982,First external pool E0398
+prior-F0690,23174372,10.1016/s1473-3099(12)70292-x,First external pool E0399
+prior-F0321,9893767,10.1016/s0954-6111(98)90346-8,First external pool E0400
+prior-F0773,1083484,10.1056/nejm197605272942204,First external pool E0401
+prior-F0234,23261045,10.1016/j.vaccine.2012.12.013,First external pool E0402
+prior-F0300,29573143,10.1111/irv.12555,First external pool E0403
+prior-F1434,14274988,,First external pool E0404
+prior-F0286,31070986,10.1080/21645515.2019.1613127,First external pool E0405
+prior-F1245,2183079,10.1159/000185883,First external pool E0406
+prior-F0452,2310304,10.1007/bf01310701,First external pool E0407
+prior-F0170,10471182,10.1016/s0264-410x(99)00107-3,First external pool E0408
+prior-F0294,31978354,10.1016/s1473-3099(19)30584-5,First external pool E0409
+prior-F1251,2024815,10.1164/ajrccm/143.5_pt_1.1062,First external pool E0410
+prior-F0023,7769297,10.1093/infdis/171.6.1595,First external pool E0411
+prior-F0275,,10.1016/j.jaci.2012.12.717,First external pool E0412
+prior-F1447,14310573,,First external pool E0413
+prior-F0088,23406444,10.3109/14767058.2013.775419,First external pool E0414
+prior-F1345,14120307,10.3181/00379727-114-28750,First external pool E0415
+prior-F0260,8241913,10.1136/bmj.307.6910.988,First external pool E0416
+prior-F0498,2353803,10.1016/0166-3542(90)90026-4,First external pool E0417
+prior-F0178,12449696,,First external pool E0418
+prior-F0003,19909082,10.1086/648406,First external pool E0419
+prior-F0235,26187260,10.1016/j.vaccine.2015.07.003,First external pool E0420
+prior-F0349,27261067,10.1016/s1473-3099(16)30054-8,First external pool E0421
+prior-F0235,25119609,10.1056/nejmoa1315727,First external pool E0422
+prior-F0607,35210119,10.1016/j.vaccine.2022.02.004,First external pool E0423
+prior-F1259,8291861,10.1177/000348949410300111,First external pool E0424
+prior-F0384,4915518,10.1001/jama.1970.03170350016003,First external pool E0425
+prior-F0057,23100310,10.1182/blood-2012-05-431098,First external pool E0426
+prior-F0238,28636855,10.1056/nejmoa1608862,First external pool E0427
+prior-F0072,24821121,,First external pool E0428
+prior-F0653,11535320,10.1016/s0264-410x(01)00225-0,First external pool E0429
+prior-F0051,23884811,10.1093/brain/awt187,First external pool E0430
+prior-F0331,26431466,10.1080/21645515.2015.1076599,First external pool E0431
+prior-F0136,606774,10.1093/infdis/136.supplement_3.s575,First external pool E0432
+prior-F0042,16303215,10.1016/j.vaccine.2005.09.056,First external pool E0433
+prior-F0296,20003918,10.1016/j.vaccine.2009.11.054,First external pool E0434
+prior-F0094,,10.1097/01.ogx.0000430377.29993.2b,First external pool E0435
+prior-F0145,1803766,,First external pool E0436
+prior-F0097,23300637,10.1371/journal.pone.0052303,First external pool E0437
+prior-F0808,10353855,10.1086/314823,First external pool E0438
+prior-F0293,18289372,10.1186/1742-4933-5-2,First external pool E0439
+prior-F1240,9852378,10.1159/000022052,First external pool E0440
+prior-F0312,31377075,10.1016/j.vaccine.2019.07.076,First external pool E0441
+prior-F0209,29961606,10.1016/j.vaccine.2018.06.036,First external pool E0442
+prior-F0180,16856776,10.1177/10598405050220040601,First external pool E0443
+prior-F0186,15542184,10.1016/j.vaccine.2004.07.008,First external pool E0444
+prior-F0283,10669363,10.1086/315246,First external pool E0445
+prior-F0627,16650650,10.1016/s0140-6736(06)68511-5,First external pool E0446
+prior-F0496,2712549,10.1016/0166-3542(89)90018-1,First external pool E0447
+prior-F0305,9987141,10.1016/s0264-410x(98)00185-6,First external pool E0448
+prior-F0344,28984909,10.1002/ijgo.12341,First external pool E0449
+prior-F0308,9163627,,First external pool E0450
+prior-F0174,15056235,10.1046/j.1442-200x.2004.01852.x,First external pool E0451
+prior-F0962,7594675,10.1093/infdis/172.5.1348,First external pool E0452
+prior-F0204,23688546,10.1186/1471-2334-13-224,First external pool E0453
+prior-F0336,20099444,,First external pool E0454
+prior-F0272,16713661,10.1016/j.vaccine.2006.04.032,First external pool E0455
+prior-F0562,22531678,10.1016/j.tmaid.2012.03.008,First external pool E0456
+prior-F1324,9726729,10.1378/chest.114.2.452,First external pool E0457
+prior-F0164,16651286,10.1542/peds.2005-2234,First external pool E0458
+prior-F0190,20372053,10.4161/hv.6.4.10961,First external pool E0459
+prior-F0376,25037034,10.1097/inf.0000000000000465,First external pool E0460
+prior-F1162,7216417,10.1128/iai.29.2.348-355.1980,First external pool E0461
+prior-F0505,6531960,10.1016/0264-410x(84)90083-5,First external pool E0462
+prior-F0048,10493337,10.1097/00006454-199909000-00007,First external pool E0463
+prior-F0818,15668866,10.1086/427282,First external pool E0464
+prior-F0058,15365133,10.1212/01.wnl.0000138433.61870.82,First external pool E0465
+prior-F0297,23032417,10.1097/qad.0b013e32835ab5b2,First external pool E0466
+prior-F1446,14077956,,First external pool E0467
+prior-F0265,21496468,10.1016/j.vaccine.2011.03.097,First external pool E0468
+prior-F0267,26585940,10.1016/j.ijid.2015.11.004,First external pool E0469
+prior-F0319,11292151,10.1007/bf03351492,First external pool E0470
+prior-F1186,2182673,10.1128/jcm.28.3.596-599.1990,First external pool E0471
+prior-F1199,3336068,10.1128/jvi.62.2.488-495.1988,First external pool E0472
+prior-F0246,31635976,10.1016/j.vaccine.2019.10.021,First external pool E0473
+prior-F0179,7080769,,First external pool E0474
+prior-F0224,38258270,10.1016/s2665-9913(19)30094-3,First external pool E0475
+prior-F0090,24793932,10.1016/j.ejogrb.2014.04.015,First external pool E0476
+prior-F0227,28925801,10.1080/21645515.2017.1373227,First external pool E0477
+prior-F0666,10078611,10.1016/s0264-410x(98)00117-0,First external pool E0478
+prior-F0223,30169267,10.1016/s2352-4642(18)30062-2,First external pool E0479
+prior-F0029,4559743,10.1093/infdis/126.3.242,First external pool E0480
+prior-F0517,7975836,10.1016/0264-410x(94)90039-6,First external pool E0481
+prior-F0309,25525051,10.1093/infdis/jiu622,First external pool E0482
+prior-F0162,21379316,10.1371/journal.pmed.1000388,First external pool E0483
+prior-F0159,22110695,10.1371/journal.pone.0027622,First external pool E0484
+prior-F0809,10438343,10.1086/314938,First external pool E0485
+prior-F0566,16213065,10.1016/j.vaccine.2005.08.105,First external pool E0486
+prior-F0049,12652385,10.1086/368189,First external pool E0487
+prior-F0728,12660783,10.1038/nature01509,First external pool E0488
+prior-F0310,28263288,10.1038/bmt.2017.24,First external pool E0489
+prior-F1155,730356,10.1128/iai.22.2.322-327.1978,First external pool E0490
+prior-F1318,28170438,10.1371/journal.ppat.1006203,First external pool E0491
+prior-F0682,11770697,10.1016/s1081-1206(10)62263-6,First external pool E0492
+prior-F0225,17913310,10.1016/j.vaccine.2007.08.042,First external pool E0493
+prior-F0244,21855592,10.1016/j.vaccine.2011.08.021,First external pool E0494
+prior-F1129,921245,10.1128/aac.12.4.498,First external pool E0495
+prior-F1346,5918954,10.3181/00379727-122-31255,First external pool E0496
+prior-F0318,27565435,10.1080/21645515.2016.1212143,First external pool E0497
+prior-F1408,,10.5694/j.1326-5377.1940.tb79929.x,First external pool E0498
+prior-F0868,5000515,10.1093/infdis/124.5.473,First external pool E0499
+prior-F0731,16642006,10.1038/nature04795,First external pool E0500
+prior-F0083,17146026,10.1001/archpedi.160.12.1277,First external pool E0501
+prior-F0091,7246624,10.1016/0002-9378(81)90267-2,First external pool E0502
+prior-F0684,9831677,10.1016/s1201-9712(98)90096-0,First external pool E0503
+prior-F0399,12517228,10.1001/jama.289.2.179,First external pool E0504
+prior-F0883,894078,10.1093/infdis/136.2.256,First external pool E0505
+prior-F0258,24055306,10.1016/j.vaccine.2013.09.012,First external pool E0506
+prior-F1445,14001910,,First external pool E0507
+prior-F0687,17376383,10.1016/s1473-3099(07)70029-4,First external pool E0508
+prior-F0730,16079797,10.1038/nature04017,First external pool E0509
+prior-F1165,7095844,10.1128/iai.36.3.1102-1108.1982,First external pool E0510
+prior-F1442,13094497,,First external pool E0511
+prior-F0046,7061994,10.1002/jmv.1890090102,First external pool E0512
+prior-F0035,342622,10.1093/infdis/136.supplement_3.s484,First external pool E0513
+prior-F0367,27746224,10.1016/s2214-109x(16)30201-7,First external pool E0514
+prior-F0176,16645502,10.1097/01.inf.0000217370.83948.51,First external pool E0515
+prior-F0942,3973422,10.1093/infdis/151.4.744,First external pool E0516
+prior-F0112,10699339,10.1016/s0264-410x(99)00419-3,First external pool E0517
+prior-F0314,25917680,10.1016/j.vaccine.2015.04.048,First external pool E0518
+prior-F1355,16494722,10.3201/eid1201.051370,First external pool E0519
+prior-F0210,15519712,10.1016/j.vaccine.2004.03.067,First external pool E0520
+prior-F1014,5562719,10.1093/oxfordjournals.aje.a121281,First external pool E0521
+prior-F0130,4935952,,First external pool E0522
+prior-F0284,15471303,,First external pool E0523
+prior-F1123,,10.1126/science.98.2534.87.b,First external pool E0524
+prior-F0855,29020179,10.1093/cid/cix608,First external pool E0525
+prior-F1003,,10.1093/ofid/ofz360.2425,First external pool E0526
+prior-F1484,604105,,First external pool E0527
+prior-F1027,10890787,10.1097/00005537-199902000-00027,First external pool E0528
+prior-F0155,18977968,10.1542/peds.2007-3304,First external pool E0529
+prior-F0108,22914461,10.1097/aog.0b013e318263a278,First external pool E0530
+prior-F0031,2938336,,First external pool E0531
+prior-F0952,2324538,10.1093/infdis/161.5.869,First external pool E0532
+prior-F0210,14656755,10.1164/rccm.200309-1251oc,First external pool E0533
+prior-F1344,13987176,10.3181/00379727-113-28387,First external pool E0534
+prior-F0741,38052824,10.1038/s41467-023-43842-7,First external pool E0535
+prior-F0788,16585506,10.1073/pnas.0601266103,First external pool E0536
+prior-F0601,31362820,10.1016/j.vaccine.2019.06.053,First external pool E0537
+prior-F0264,27129426,10.1016/j.vaccine.2016.04.053,First external pool E0538
+prior-F0012,21219987,10.1016/j.vaccine.2010.12.100,First external pool E0539
+prior-F0047,512351,10.1017/s0022172400026206,First external pool E0540
+prior-F0259,25613721,10.1016/j.vaccine.2015.01.025,First external pool E0541
+prior-F1466,309499,,First external pool E0542
+prior-F0220,28406746,10.1080/21645515.2017.1297351,First external pool E0543
+prior-F0191,19849996,10.1016/j.vaccine.2009.10.033,First external pool E0544
+prior-F0172,17167135,10.1056/nejmoa055414,First external pool E0545
+prior-F0033,925382,10.1093/infdis/136.6.746,First external pool E0546
+prior-F0778,12606750,10.1056/nejm200302273480923,First external pool E0547
+prior-F1133,10390212,10.1128/aac.43.7.1616,First external pool E0548
+prior-F1264,11075941,10.1177/135965350000500305,First external pool E0549
+prior-F1141,9729523,10.1128/cdli.5.5.604-608.1998,First external pool E0550
+prior-F0360,33275134,10.1001/jama.2020.23649,First external pool E0551
+prior-F0746,37045860,10.1038/s41541-023-00654-6,First external pool E0552
+prior-F0661,9364699,10.1016/s0264-410x(97)00087-x,First external pool E0553
+prior-F0080,25331380,10.1111/ppe.12152,First external pool E0554
+prior-F0022,17167134,10.1056/nejmoa061850,First external pool E0555
+prior-F1444,13584694,,First external pool E0556
+prior-F0337,18159300,10.1155/2000/602862,First external pool E0557
+prior-F0105,22782418,10.1001/jama.2012.6131,First external pool E0558
+prior-F0421,11424113,10.1002/jmv.1045,First external pool E0559
+prior-F0458,8777935,10.1007/bf02002729,First external pool E0560
+prior-F0781,15525713,10.1056/nejmoa043555,First external pool E0561
+prior-F1478,5309458,,First external pool E0562
+prior-F0549,26682988,10.1016/j.immuni.2015.11.012,First external pool E0563
+prior-F0193,17011678,10.1016/j.vaccine.2006.08.026,First external pool E0564
+prior-F0056,21652600,10.1093/aje/kwr072,First external pool E0565
+prior-F1317,21589892,10.1371/journal.ppat.1001340,First external pool E0566
+prior-F0089,24016809,10.1016/j.vaccine.2013.08.097,First external pool E0567
+prior-F0449,8982618,10.1007/bf00499457,First external pool E0568
+prior-F0316,24016810,10.1016/j.vaccine.2013.08.069,First external pool E0569
+prior-F0976,21357945,10.1093/infdis/jiq156,First external pool E0570
+prior-F0151,1245939,10.1016/s0022-3476(76)80722-6,First external pool E0571
+prior-F1172,4056002,10.1128/jcm.22.5.719-725.1985,First external pool E0572
+prior-F0313,25223266,10.1016/j.vaccine.2014.08.068,First external pool E0573
+prior-F0326,15293073,10.1007/s15010-004-3204-z,First external pool E0574
+prior-F0253,14505903,10.1016/s0264-410x(03)00456-0,First external pool E0575
+prior-F0518,7839722,10.1016/0264-410x(94)90241-0,First external pool E0576
+prior-F0070,9854114,10.1056/nejm199812173392501,First external pool E0577
+prior-F0102,24582484,10.1016/j.jpeds.2014.01.037,First external pool E0578
+prior-F0374,15612969,10.1111/j.1440-1843.2004.00616.x,First external pool E0579
+prior-F0359,29709447,10.1016/j.vaccine.2018.04.043,First external pool E0580
+prior-F1166,7141686,10.1128/iai.38.1.141-146.1982,First external pool E0581
+prior-F0074,463869,10.1093/oxfordjournals.aje.a112795,First external pool E0582
+prior-F0197,21277410,10.1016/j.vaccine.2011.01.039,First external pool E0583
+prior-F1131,3435099,10.1128/aac.31.10.1470,First external pool E0584
+prior-F0673,10689149,10.1016/s0264-410x(99)00507-1,First external pool E0585
+prior-F0183,15995046,10.1542/peds.2005-0049,First external pool E0586
+prior-F1296,11197587,10.1345/aph.10118,First external pool E0587
+prior-F1334,9431281,10.2105/ajph.87.12.1944,First external pool E0588
+prior-F0981,24495909,10.1093/infdis/jiu079,First external pool E0589
+prior-F0075,24990911,10.1128/cvi.00375-14,First external pool E0590
+prior-F0163,20629771,10.1111/j.1750-2659.2010.00146.x,First external pool E0591
+prior-F0067,21994316,10.1136/bmj.d5956,First external pool E0592
+prior-F1310,28005959,10.1371/journal.pone.0163089,First external pool E0593
+prior-F1119,,10.1126/science.126.3269.358.b,First external pool E0594
+prior-F0333,28968138,10.1080/21645515.2017.1384106,First external pool E0595
+prior-F0727,23591775,10.1038/msb.2013.15,First external pool E0596
+prior-F0340,30396317,10.1080/21645515.2018.1536589,First external pool E0597
+prior-F0006,8277200,10.1093/infdis/169.1.68,First external pool E0598
+prior-F0369,26407273,10.1093/jpids/piv041,First external pool E0599
+prior-F0268,21846636,10.1093/infdis/jir436,First external pool E0600
+prior-F0351,24486352,10.1016/j.vaccine.2014.01.022,First external pool E0601
+prior-F0251,21440036,10.1016/j.vaccine.2011.03.029,First external pool E0602
+prior-F0211,25843270,10.1016/j.vaccine.2015.03.065,First external pool E0603
+prior-F0084,14168242,,First external pool E0604
+prior-F0156,21987710,10.1542/peds.2010-3492,First external pool E0605
+prior-F0187,27567493,10.1016/j.vaccine.2016.08.052,First external pool E0606
+prior-F1339,,10.2307/3001666,First external pool E0607
+prior-F1187,2037667,10.1128/jcm.29.3.498-505.1991,First external pool E0608
+prior-F0063,21763385,10.1016/j.vaccine.2011.06.112,First external pool E0609
+prior-F0060,11297217,10.1023/a:1007658503740,First external pool E0610
+prior-F0299,31796225,10.1016/j.vaccine.2019.11.055,First external pool E0611
+prior-F0085,15846187,10.1016/j.ajog.2004.12.019,First external pool E0612
+prior-F0993,1107299,10.1093/jac/1.suppl_4.87,First external pool E0613
+prior-F0302,24702710,10.1111/irv.12245,First external pool E0614
+prior-F0442,10885616,10.1006/biol.2000.0245,First external pool E0615
+prior-F0141,21219979,10.1016/j.vaccine.2010.12.116,First external pool E0616
+prior-F0195,23406320,10.1111/ajt.12149,First external pool E0617
+prior-F0245,24972949,10.1586/14760584.2014.935768,First external pool E0618
+prior-F0285,26335915,10.1097/tp.0000000000000861,First external pool E0619
+prior-F0052,12707063,10.1001/archneur.60.4.504,First external pool E0620
+prior-F0087,24486369,10.1016/j.vaccine.2014.01.021,First external pool E0621
+prior-F0076,25184864,10.1056/nejmoa1401480,First external pool E0622
+prior-F0011,9269055,10.1016/s0264-410x(97)00003-0,First external pool E0623
+prior-F0167,3515812,,First external pool E0624
+prior-F0443,8635289,10.1006/clin.1996.0082,First external pool E0625
+prior-F0954,8440930,10.1093/infdis/167.3.584,First external pool E0626
+prior-F0344,28522338,10.1016/s1473-3099(17)30252-9,First external pool E0627
+prior-F0008,351351,10.5694/j.1326-5377.1978.tb107862.x,First external pool E0628
+prior-F0218,17545373,10.1542/peds.2006-3176,First external pool E0629
+prior-F0038,5235254,10.1017/s0022172400046027,First external pool E0630
+prior-F0358,20504306,10.1186/1471-2334-10-134,First external pool E0631
+prior-F0530,34352228,10.1016/j.cell.2021.07.023,First external pool E0632
+prior-F0037,1069813,10.1017/s0022172400055686,First external pool E0633
+prior-F0247,19361304,10.1086/598193,First external pool E0634
+prior-F0027,21835220,10.1016/j.vaccine.2011.07.128,First external pool E0635
+prior-F0839,18230677,10.1093/aje/kwm375,First external pool E0636
+prior-F0114,19395948,10.1097/inf.0b013e31819219b8,First external pool E0637
+prior-F0385,4554123,10.1001/jama.1972.03200060061011,First external pool E0638
+prior-F0279,16717175,10.1001/archinte.166.10.1121,First external pool E0639
+prior-F0851,25416753,10.1093/cid/ciu924,First external pool E0640
+prior-F0203,19341446,10.1186/1741-7015-7-13,First external pool E0641
+prior-F1022,,10.1097/00000441-194403000-00003,First external pool E0642
+prior-F0128,17596805,10.1097/inf.0b013e31806166f8,First external pool E0643
+prior-F1124,33033192,10.1126/science.aba9301,First external pool E0644
+prior-F1430,5309454,,First external pool E0645
+prior-F0124,2970743,,First external pool E0646
+prior-F0957,8335984,10.1093/infdis/168.2.455,First external pool E0647
+prior-F0098,22342546,10.1016/j.vaccine.2012.02.008,First external pool E0648
+prior-F1464,2519636,,First external pool E0649
+prior-F0022,18522501,10.1086/589885,First external pool E0650
+prior-F0665,9682398,10.1016/s0264-410x(98)00011-5,First external pool E0651
+prior-F1099,3385111,10.1111/j.1532-5415.1988.tb06152.x,First external pool E0652
+prior-F0320,11791098,10.1097/00006454-200201000-00010,First external pool E0653
+prior-F0495,7137990,10.1016/0166-3542(82)90016-x,First external pool E0654
+prior-F0217,19523908,10.1016/j.vaccine.2009.05.066,First external pool E0655
+prior-F0525,29567461,10.1016/j.antiviral.2018.03.005,First external pool E0656
+prior-F0568,16464520,10.1016/j.vaccine.2006.01.015,First external pool E0657
+prior-F0383,5394875,10.1001/jama.1969.03160340046009,First external pool E0658
+prior-F0030,3123619,10.1007/bf02595754,First external pool E0659
+prior-F0182,15779788,,First external pool E0660
+prior-F1168,6852910,10.1128/iai.40.3.1044-1051.1983,First external pool E0661
+prior-F0353,17012883,10.4161/hv.1.6.2376,First external pool E0662
+prior-F0150,2968738,,First external pool E0663
+prior-F0429,2921600,10.1002/jmv.1890270213,First external pool E0664
+prior-F0120,2330929,10.1001/archpedi.1990.02150290089035,First external pool E0665
+prior-F0357,24120672,10.1016/j.vaccine.2013.09.074,First external pool E0666
+prior-F0947,3598236,10.1093/infdis/156.2.379,First external pool E0667
+prior-F0039,6822725,10.1017/s0022172400063907,First external pool E0668
+prior-F0210,15572533,10.1183/09031936.04.00060504,First external pool E0669
+prior-F1308,26761707,10.1371/journal.pone.0145902,First external pool E0670
+prior-F0071,22885015,10.1016/j.vaccine.2012.07.090,First external pool E0671
+prior-F0165,17137887,10.1016/j.jpeds.2006.06.036,First external pool E0672
+prior-F0263,28700265,10.1080/21645515.2017.1344375,First external pool E0673
+prior-F0879,778307,10.1093/infdis/133.supplement_2.a114,First external pool E0674
+prior-F0602,31362819,10.1016/j.vaccine.2019.06.080,First external pool E0675
+prior-F0813,11170976,10.1086/318537,First external pool E0676
+prior-F1417,4286006,10.7326/0003-4819-64-3-521,First external pool E0677
+prior-F0237,23470848,10.1093/infdis/jit091,First external pool E0678
+prior-F0127,8669146,,First external pool E0679
+prior-F0152,11734734,10.1097/00006454-200108000-00005,First external pool E0680
+prior-F0422,479857,10.1002/jmv.1890030303,First external pool E0681
+prior-F0817,14523774,10.1086/378292,First external pool E0682
+prior-F0398,10517426,10.1001/jama.282.13.1240,First external pool E0683
+prior-F0330,23839537,10.4161/hv.25580,First external pool E0684
+prior-F0092,22947404,10.1016/s1701-2163(16)35336-1,First external pool E0685
+prior-F0838,15033640,10.1093/aje/kwh092,First external pool E0686
+prior-F1176,3722363,10.1128/jcm.24.1.157-160.1986,First external pool E0687
+prior-F0871,4698644,10.1093/infdis/127.5.576,First external pool E0688
+prior-F0099,24016804,10.1016/j.vaccine.2013.08.096,First external pool E0689
+prior-F0004,11015795,10.1001/jama.284.13.1655,First external pool E0690
+prior-F0221,32732142,10.1016/j.vaccine.2020.06.071,First external pool E0691
+prior-F0158,21079528,10.1097/inf.0b013e318201811c,First external pool E0692
+prior-F0078,21492825,10.1016/j.ajog.2011.02.042,First external pool E0693
+prior-F0068,22425787,10.1016/j.vaccine.2012.02.080,First external pool E0694
+prior-F0233,30224199,10.1016/j.vaccine.2018.08.032,First external pool E0695
+prior-F0001,21329971,10.1016/s0140-6736(10)62228-3,First external pool E0696
+prior-F0382,14202823,10.1001/jama.1964.03070220012002,First external pool E0697
+prior-F1175,3711273,10.1128/jcm.23.5.852-857.1986,First external pool E0698
+prior-F0115,27746226,10.1016/s2214-109x(16)30200-5,First external pool E0699
+prior-F0118,24825868,10.1093/cid/ciu356,First external pool E0700
+prior-F0643,7651002,10.1016/s0140-6736(95)91434-x,First external pool E0701
+prior-F0821,16586358,10.1086/503050,First external pool E0702
+prior-F0298,15896757,10.1016/j.healun.2004.03.004,First external pool E0703
+prior-F1391,5768188,10.4049/jimmunol.102.4.1102,First external pool E0704
+prior-F0116,1988512,10.1093/infdis/163.2.300,First external pool E0705
+prior-F1416,14295514,10.7326/0003-4819-62-6-1307,First external pool E0706
+prior-F0002,19149900,10.1186/1471-2334-9-2,First external pool E0707
+prior-F1400,14253523,10.4049/jimmunol.94.1.47,First external pool E0708
+prior-F0925,606791,10.1093/infdis/136.supplement_3.s677,Second external pool M0001
+prior-F1469,342311,,Second external pool M0002
+prior-F1500,7796968,,Second external pool M0003
+prior-F1386,22311616,10.3851/imp2062,Second external pool M0004
+prior-F0663,9682356,10.1016/s0264-410x(97)00275-2,Second external pool M0005
+prior-F0325,10930686,10.1016/s0264-410x(00)00153-5,Second external pool M0006
+prior-F1287,33712043,10.1186/s12969-021-00518-0,Second external pool M0007
+prior-F0801,28277090,10.1080/21645515.2016.1246636,Second external pool M0008
+prior-F0960,7797897,10.1093/infdis/172.1.1,Second external pool M0009
+prior-F0587,21167116,10.1016/j.vaccine.2010.11.092,Second external pool M0010
+prior-F1485,604107,,Second external pool M0011
+prior-F0777,11259722,10.1056/nejm200103223441204,Second external pool M0012
+prior-F1205,23839219,10.1128/mbio.00445-13,Second external pool M0013
+prior-F0998,25734142,10.1093/ofid/ofu072,Second external pool M0014
+prior-F1124,33033192,10.1126/science.aba9301,Second external pool M0015
+prior-F0851,38193710,10.1128/mbio.02372-23,Second external pool M0016
+prior-F0446,7747420,10.1006/viro.1995.1178,Second external pool M0017
+prior-F0789,20421463,10.1073/pnas.0912186107,Second external pool M0018
+prior-F1496,6895694,,Second external pool M0019
+prior-F1114,21651736,10.1111/j.1750-2659.2011.00205.x,Second external pool M0020
+prior-F0589,21199699,10.1016/j.vaccine.2010.12.047,Second external pool M0021
+prior-F0837,15671759,10.1089/vim.2004.17.609,Second external pool M0022
+prior-F0803,7500017,10.1084/jem.182.6.1727,Second external pool M0023
+prior-F0885,342617,10.1093/infdis/136.supplement_3.s429,Second external pool M0024
+prior-F0892,606769,10.1093/infdis/136.supplement_3.s472,Second external pool M0025
+prior-F1389,29545454,10.3899/jrheum.170710,Second external pool M0026
+prior-F0487,82293,10.1016/0042-6822(78)90207-6,Second external pool M0027
+prior-F1326,8692617,10.1542/peds.98.2.196,Second external pool M0028
+prior-F0856,30239624,10.1093/cid/ciy792,Second external pool M0029
+prior-F1486,604115,,Second external pool M0030
+prior-F0447,22836646,10.1007/978-94-007-4549-0_35,Second external pool M0031
+prior-F0938,7142749,10.1093/infdis/146.6.780,Second external pool M0032
+prior-F1481,5309483,,Second external pool M0033
+prior-F0831,20687838,10.1086/655830,Second external pool M0034
+prior-F0567,16288937,10.1016/j.vaccine.2005.10.007,Second external pool M0035
+prior-F0439,20205258,10.1002/pbc.22421,Second external pool M0036
+prior-F1080,38140806,10.1111/apa.17070,Second external pool M0037
+prior-F1254,34256007,10.1164/rccm.202103-0620oc,Second external pool M0038
+prior-F1379,31035712,10.3390/jcm8050590,Second external pool M0039
+prior-F1341,25384624,10.3109/00365521.2014.928902,Second external pool M0040
+prior-F1306,23658773,10.1371/journal.pone.0062778,Second external pool M0041
+prior-F1219,5347182,10.1136/bmj.3.5673.757,Second external pool M0042
+prior-F0260,7966893,10.1001/jama.1994.03520210045030,Second external pool M0043
+prior-F0134,8648202,10.1093/infdis/173.6.1313,Second external pool M0044
+prior-F0311,29253089,10.1093/cid/cix1082,Second external pool M0045
+prior-F0948,3039011,10.1093/infdis/156.3.442,Second external pool M0046
+prior-F0958,8106759,10.1093/infdis/169.2.241,Second external pool M0047
+prior-F0478,21732013,10.1007/s10875-011-9563-1,Second external pool M0048
+prior-F1310,28005959,10.1371/journal.pone.0163089,Second external pool M0049
+prior-F1015,4746025,10.1093/oxfordjournals.aje.a121566,Second external pool M0050
+prior-F1042,,10.1097/00019048-199305000-00003,Second external pool M0051
+prior-F0979,24041789,10.1093/infdis/jit498,Second external pool M0052
+prior-F0660,9302747,10.1016/s0264-410x(97)00031-5,Second external pool M0053
+prior-F1021,,10.1097/00000441-193708000-00002,Second external pool M0054
+prior-F1285,25645025,10.1186/s12985-015-0240-5,Second external pool M0055
+prior-F0694,28522352,10.1016/s2213-2600(17)30174-1,Second external pool M0056
+prior-F1291,31465264,10.1200/jco.19.00354,Second external pool M0057
+prior-F0019,19776407,10.1056/nejmoa0808652,Second external pool M0058
+prior-F1034,11740317,10.1097/00006454-200112000-00006,Second external pool M0059
+prior-F0898,342624,10.1093/infdis/136.supplement_3.s518,Second external pool M0060
+prior-F1058,20962616,10.1097/qad.0b013e3283402bc1,Second external pool M0061
+prior-F1283,28376743,10.1186/s12879-017-2341-9,Second external pool M0062
+prior-F1157,422240,10.1128/iai.23.2.253-259.1979,Second external pool M0063
+prior-F0294,33632249,10.1186/s12985-021-01516-0,Second external pool M0064
+prior-F0946,3722870,10.1093/infdis/154.2.370-a,Second external pool M0065
+prior-F0583,20659517,10.1016/j.vaccine.2010.07.026,Second external pool M0066
+prior-F0702,1068195,10.1017/s002217240002458x,Second external pool M0067
+prior-F0616,7252646,10.1016/s0022-3476(81)80969-9,Second external pool M0068
+prior-F0121,14506120,10.1001/jama.290.12.1608,Second external pool M0069
+prior-F0492,3354203,10.1016/0042-6822(88)90285-1,Second external pool M0070
+prior-F1095,19758368,10.1111/j.1399-0012.2009.01095.x,Second external pool M0071
+prior-F0723,6040602,10.1038/213612a0,Second external pool M0072
+prior-F0709,4506997,10.1017/s0022172400063117,Second external pool M0073
+prior-F0379,,10.1001/jama.1919.02610310005002,Second external pool M0074
+prior-F0677,11557327,10.1016/s0953-6205(01)00149-2,Second external pool M0075
+prior-F0852,26486702,10.1093/cid/civ884,Second external pool M0076
+prior-F0466,20119669,10.1007/s00277-009-0897-1,Second external pool M0077
+prior-F1278,16965629,10.1186/1471-2334-6-138,Second external pool M0078
+prior-F1491,6778485,,Second external pool M0079
+prior-F1450,15144037,,Second external pool M0080
+prior-F0437,16007602,10.1002/pbc.20470,Second external pool M0081
+prior-F1110,14856732,10.1111/j.1699-0463.1951.tb03693.x,Second external pool M0082
+prior-F0953,2010627,10.1093/infdis/163.4.740,Second external pool M0083
+prior-F1029,7715982,10.1097/00006454-199501000-00002,Second external pool M0084
+prior-F0598,27919632,10.1016/j.vaccine.2016.11.047,Second external pool M0085
+prior-F1149,1248876,10.1128/iai.13.1.36-43.1976,Second external pool M0086
+prior-F0467,21181206,10.1007/s00467-010-1729-1,Second external pool M0087
+prior-F0851,30055573,10.1186/s12879-018-3220-8,Second external pool M0088
+prior-F0332,24828092,10.1128/cvi.00615-13,Second external pool M0089
+prior-F0839,18230677,10.1093/aje/kwm375,Second external pool M0090
+prior-F0705,6863910,10.1017/s0022172400028990,Second external pool M0091
+prior-F0585,21055502,10.1016/j.vaccine.2010.10.060,Second external pool M0092
+prior-F1107,19656126,10.1111/j.1600-6143.2009.02787.x,Second external pool M0093
+prior-F0668,10217588,10.1016/s0264-410x(98)00471-x,Second external pool M0094
+prior-F1178,3531226,10.1128/jcm.24.3.336-342.1986,Second external pool M0095
+prior-F0508,2683459,10.1016/0264-410x(89)90150-3,Second external pool M0096
+prior-F0629,20018367,10.1016/s0140-6736(09)62039-0,Second external pool M0097
+prior-F1077,27402204,10.1111/ajt.13960,Second external pool M0098
+prior-F0377,12196082,10.1001/archinte.162.16.1842,Second external pool M0099
+prior-F1390,19474512,10.3960/jslrt.49.9,Second external pool M0100
+prior-F0744,32194999,10.1038/s41541-020-0174-9,Second external pool M0101
+prior-F1209,9135261,10.1136/adc.76.3.215,Second external pool M0102
+prior-F1460,20798667,,Second external pool M0103
+prior-F0548,27208631,10.1016/j.ijid.2016.05.013,Second external pool M0104
+prior-F0533,36857186,10.1016/j.celrep.2023.112167,Second external pool M0105
+prior-F1397,21018818,10.4049/jimmunol.52.2.145,Second external pool M0106
+prior-F1268,18380940,10.1177/147323000803600212,Second external pool M0107
+prior-F0900,342626,10.1093/infdis/136.supplement_3.s533,Second external pool M0108
+prior-F0923,342632,10.1093/infdis/136.supplement_3.s665,Second external pool M0109
+prior-F1502,7848389,,Second external pool M0110
+prior-F1325,12180483,10.1385/mo:19:2:71,Second external pool M0111
+prior-F0586,21078406,10.1016/j.vaccine.2010.10.081,Second external pool M0112
+prior-F0114,19395948,10.1097/inf.0b013e31819219b8,Second external pool M0113
+prior-F0214,24957950,10.1016/j.jamda.2014.05.002,Second external pool M0114
+prior-F0926,342633,10.1093/infdis/136.supplement_3.s683,Second external pool M0115
+prior-F0990,30428049,10.1093/infdis/jiy547,Second external pool M0116
+prior-F1026,9863863,10.1097/00002030-199817000-00002,Second external pool M0117
+prior-F1112,20039974,10.1111/j.1742-1241.2009.02309.x,Second external pool M0118
+prior-F1064,20179666,10.1097/tp.0b013e3181ca56f8,Second external pool M0119
+prior-F1305,23555741,10.1371/journal.pone.0059674,Second external pool M0120
+prior-F0738,11726970,10.1038/nm1201-1306,Second external pool M0121
+prior-F1253,25730467,10.1164/rccm.201412-2256oc,Second external pool M0122
+prior-F1286,28784185,10.1186/s12969-017-0190-0,Second external pool M0123
+prior-F1271,7620162,10.1182/blood.v86.3.1082.1082,Second external pool M0124
+prior-F1135,5920335,10.1128/br.30.3.517-529.1966,Second external pool M0125
+prior-F1321,1914615,10.1378/chest.100.4.977,Second external pool M0126
+prior-F1039,10096534,10.1097/00007890-199903150-00019,Second external pool M0127
+prior-F0630,25640810,10.1016/s0140-6736(14)62449-1,Second external pool M0128
+prior-F0480,20586002,10.1007/s12325-010-0043-4,Second external pool M0129
+prior-F0547,20822923,10.1016/j.healun.2010.07.011,Second external pool M0130
+prior-F1032,9493808,10.1097/00006454-199802000-00009,Second external pool M0131
+prior-F1300,21151563,10.1371/journal.pone.0014270,Second external pool M0132
+prior-F1087,32542890,10.1111/ina.12701,Second external pool M0133
+prior-F0897,342623,10.1093/infdis/136.supplement_3.s507,Second external pool M0134
+prior-F0724,19174786,10.1038/ajg.2008.120,Second external pool M0135
+prior-F1092,973982,10.1111/j.1365-2125.1976.tb00640.x,Second external pool M0136
+prior-F1155,730356,10.1128/iai.22.2.322-327.1978,Second external pool M0137
+prior-F1260,20297744,10.1177/003335491012500206,Second external pool M0138
+prior-F1269,15663020,10.1177/152692480401400410,Second external pool M0139
+prior-F0830,20377412,10.1086/652241,Second external pool M0140
+prior-F0910,606779,10.1093/infdis/136.supplement_3.s601,Second external pool M0141
+prior-F1049,21691245,10.1097/inf.0b013e3182218656,Second external pool M0142
+prior-F0893,342621,10.1093/infdis/136.supplement_3.s475,Second external pool M0143
+prior-F0765,12753540,10.1046/j.1440-1843.2003.00457.x,Second external pool M0144
+prior-F0785,30184455,10.1056/nejmoa1716197,Second external pool M0145
+prior-F1239,8566972,10.1136/sti.71.6.355,Second external pool M0146
+prior-F1498,709474,,Second external pool M0147
+prior-F1403,24855405,10.4137/cmo.s13774,Second external pool M0148
+prior-F1431,5868,,Second external pool M0149
+prior-F1308,26761707,10.1371/journal.pone.0145902,Second external pool M0150
+prior-F0882,300761,10.1093/infdis/135.5.714,Second external pool M0151
+prior-F0721,9148134,10.1037/e548312006-001,Second external pool M0152
+prior-F0719,15114053,10.1023/b:joci.0000025444.24160.d5,Second external pool M0153
+prior-F0354,10580204,10.1016/s0264-410x(99)00334-5,Second external pool M0154
+prior-F0880,59787,10.1093/infdis/134.1.48,Second external pool M0155
+prior-F0435,27569399,10.1002/med.21401,Second external pool M0156
+prior-F0896,606772,10.1093/infdis/136.supplement_3.s500,Second external pool M0157
+prior-F1463,2482767,,Second external pool M0158
+prior-F1459,20737683,,Second external pool M0159
+prior-F0152,11734734,10.1097/00006454-200108000-00005,Second external pool M0160
+prior-F1223,4646846,10.1136/bmj.4.5842.701,Second external pool M0161
+prior-F0294,31978354,10.1016/s1473-3099(19)30584-5,Second external pool M0162
+prior-F1244,1225862,10.1159/000149923,Second external pool M0163
+prior-F1177,3722365,10.1128/jcm.24.1.47-51.1986,Second external pool M0164
+prior-F0350,10498559,10.7326/0003-4819-131-6-199909210-00006,Second external pool M0165
+prior-F0779,20042746,10.1056/nejmc0909988,Second external pool M0166
+prior-F0620,12009628,10.1016/s0041-1345(01)02849-4,Second external pool M0167
+prior-F0576,20003926,10.1016/j.vaccine.2009.11.068,Second external pool M0168
+prior-F0475,32737713,10.1007/s10549-020-05815-y,Second external pool M0169
+prior-F0908,606777,10.1093/infdis/136.supplement_3.s592,Second external pool M0170
+prior-F0455,167681,10.1007/bf01320560,Second external pool M0171
+prior-F0560,38142541,10.1016/j.jns.2023.122852,Second external pool M0172
+prior-F0573,18420314,10.1016/j.vaccine.2008.03.012,Second external pool M0173
+prior-F0810,10669335,10.1086/315260,Second external pool M0174
+prior-F0545,38344741,10.1016/j.ekir.2023.10.031,Second external pool M0175
+prior-F0473,11245323,10.1007/s100960000421,Second external pool M0176
+prior-F0298,15896757,10.1016/j.healun.2004.03.004,Second external pool M0177
+prior-F0321,9893767,10.1016/s0954-6111(98)90346-8,Second external pool M0178
+prior-F0510,1950094,10.1016/0264-410x(91)90184-8,Second external pool M0179
+prior-F0950,2794557,10.1093/infdis/160.4.604,Second external pool M0180
+prior-F0670,10501238,10.1016/s0264-410x(99)00183-8,Second external pool M0181
+prior-F0842,33388741,10.1093/cid/ciaa1927,Second external pool M0182
+prior-F1071,32041763,10.1101/cshperspect.a038463,Second external pool M0183
+prior-F1504,8294168,,Second external pool M0184
+prior-F1170,7240388,10.1128/jcm.13.3.554-560.1981,Second external pool M0185
+prior-F0018,7054318,10.1093/infdis/145.1.57,Second external pool M0186
+prior-F1410,859489,10.5694/j.1326-5377.1977.tb130704.x,Second external pool M0187
+prior-F0989,29927386,10.3851/imp3244,Second external pool M0188
+prior-F1230,34702753,10.1136/jitc-2021-003428,Second external pool M0189
+prior-F1057,20679764,10.1097/qad.0b013e32833cfcb0,Second external pool M0190
+prior-F0504,3802833,10.1016/0197-2456(86)90046-2,Second external pool M0191
+prior-F0792,9391135,10.1073/pnas.94.25.13961,Second external pool M0192
+prior-F0597,27219339,10.1016/j.vaccine.2016.05.021,Second external pool M0193
+prior-F1006,7114034,10.1093/oxfordjournals.aje.a113408,Second external pool M0194
+prior-F0890,606767,10.1093/infdis/136.supplement_3.s460,Second external pool M0195
+prior-F1470,3447535,,Second external pool M0196
+prior-F0494,6159656,10.1016/0163-7258(80)90072-8,Second external pool M0197
+prior-F1376,32485797,10.3390/antib9020020,Second external pool M0198
+prior-F1364,32973775,10.3389/fimmu.2020.01876,Second external pool M0199
+prior-F1019,17114801,10.1093/rheumatology/kel366,Second external pool M0200
+prior-F0860,30770534,10.1093/cid/ciz141,Second external pool M0201
+prior-F0331,26431466,10.1080/21645515.2015.1076599,Second external pool M0202
+prior-F0631,4174153,10.1016/s0140-6736(68)90463-7,Second external pool M0203
+prior-F1061,24911036,10.1097/tp.0000000000000209,Second external pool M0204
+prior-F0714,2361819,10.1017/s0266462300008916,Second external pool M0205
+prior-F0667,9778752,10.1016/s0264-410x(98)00136-4,Second external pool M0206
+prior-F1194,27053553,10.1128/jvi.00285-16,Second external pool M0207
+prior-F0120,2330929,10.1001/archpedi.1990.02150290089035,Second external pool M0208
+prior-F1062,33988337,10.1097/tp.0000000000003702,Second external pool M0209
+prior-F1048,21178654,10.1097/inf.0b013e3182068f33,Second external pool M0210
+prior-F1056,20616698,10.1097/qad.0b013e32833c6d5c,Second external pool M0211
+prior-F0500,1329647,10.1016/0166-3542(92)90032-z,Second external pool M0212
+prior-F0884,564375,10.1093/infdis/136.supplement_3.s425,Second external pool M0213
+prior-F1405,25483667,10.4161/hv.29695,Second external pool M0214
+prior-F1265,16430195,10.1177/135965350501000805,Second external pool M0215
+prior-F1388,29244026,10.3851/imp3212,Second external pool M0216
+prior-F1323,9367461,10.1378/chest.112.5.1221,Second external pool M0217
+prior-F0593,25131737,10.1016/j.vaccine.2014.07.095,Second external pool M0218
+prior-F1091,21118299,10.1111/j.1348-0421.2010.00254.x,Second external pool M0219
+prior-F1063,18645488,10.1097/tp.0b013e3181772a75,Second external pool M0220
+prior-F0846,39279435,10.1093/infdis/jiae454,Second external pool M0221
+prior-F0628,20018364,10.1016/s0140-6736(09)62003-1,Second external pool M0222
+prior-F0007,20868284,10.1086/656578,Second external pool M0223
+prior-F0909,606778,10.1093/infdis/136.supplement_3.s597,Second external pool M0224
+prior-F0997,31385974,10.1093/nop/npx035,Second external pool M0225
+prior-F0901,606773,10.1093/infdis/136.supplement_3.s539,Second external pool M0226
+prior-F0147,2019751,10.1093/infdis/163.5.1023,Second external pool M0227
+prior-F1106,18162092,10.1111/j.1600-6143.2007.02066.x,Second external pool M0228
+prior-F0799,27392026,10.1080/21645515.2016.1201623,Second external pool M0229
+prior-F0944,3905983,10.1093/infdis/152.6.1212,Second external pool M0230
+prior-F1023,7912086,10.1097/00002030-199404000-00008,Second external pool M0231
+prior-F0526,32151645,10.1016/j.antiviral.2020.104763,Second external pool M0232
+prior-F0405,10745238,10.1002/(sici)1096-9071(200005)61:1<85::aid-jmv14>3.0.co;2-h,Second external pool M0233
+prior-F0669,6531953,10.1016/s0264-410x(98)90036-6,Second external pool M0234
+prior-F0915,606784,10.1093/infdis/136.supplement_3.s626,Second external pool M0235
+prior-F1304,23326326,10.1371/journal.pone.0052198,Second external pool M0236
+prior-F0342,12559808,10.1016/s0264-410x(02)00401-2,Second external pool M0237
+prior-F1050,20421772,10.1097/jto.0b013e3181d6b8a1,Second external pool M0238
+prior-F1343,16303886,10.3121/cmr.3.4.214,Second external pool M0239
+prior-F1171,4031039,10.1128/jcm.22.2.259-264.1985,Second external pool M0240
+prior-F0482,28639229,10.1007/s40262-017-0564-y,Second external pool M0241
+prior-F0612,31226666,10.1016/j.virol.2019.06.004,Second external pool M0242
+prior-F0881,856917,10.1093/infdis/135.4.499,Second external pool M0243
+prior-F1151,330394,10.1128/iai.16.3.738-741.1977,Second external pool M0244
+prior-F1276,20210985,10.1186/1471-2288-10-18,Second external pool M0245
+prior-F1144,26084515,10.1128/cvi.00101-15,Second external pool M0246
+prior-F0129,17142512,10.1542/peds.2006-0725,Second external pool M0247
+prior-F0280,28325769,10.1128/mbio.02281-16,Second external pool M0248
+prior-F0309,25525051,10.1093/infdis/jiu622,Second external pool M0249
+prior-F0393,19255113,10.1001/jama.2009.265,Second external pool M0250
+prior-F1191,8463393,10.1128/jcm.31.4.836-838.1993,Second external pool M0251
+prior-F0235,25119609,10.1056/nejmoa1315727,Second external pool M0252
+prior-F1381,39591127,10.3390/vaccines12111224,Second external pool M0253
+prior-F0833,21067352,10.1086/657403,Second external pool M0254
+prior-F0039,6822725,10.1017/s0022172400063907,Second external pool M0255
+prior-F0682,11770697,10.1016/s1081-1206(10)62263-6,Second external pool M0256
+prior-F1331,17293910,10.1590/s1413-86702006000400011,Second external pool M0257
+prior-F1190,1400985,10.1128/jcm.30.9.2230-2234.1992,Second external pool M0258
+prior-F0984,25281756,10.1093/infdis/jiu543,Second external pool M0259
+prior-F0596,26519549,10.1016/j.vaccine.2015.10.088,Second external pool M0260
+prior-F0555,37481070,10.1016/j.jiac.2023.07.008,Second external pool M0261
+prior-F1509,997532,,Second external pool M0262
+prior-F0823,9395349,10.1086/514136,Second external pool M0263
+prior-F0650,7424233,10.1016/s0172-5599(80)80093-9,Second external pool M0264
+prior-F0800,27820665,10.1080/21645515.2016.1246094,Second external pool M0265
+prior-F1132,8067760,10.1128/aac.38.5.1178,Second external pool M0266
+prior-F1104,17049065,10.1111/j.1600-6143.2006.01533.x,Second external pool M0267
+prior-F0413,29388675,10.1002/14651858.cd008983.pub3,Second external pool M0268
+prior-F0989,30053042,10.1093/infdis/jiy410,Second external pool M0269
+prior-F0002,19149900,10.1186/1471-2334-9-2,Second external pool M0270
+prior-F0011,9269055,10.1016/s0264-410x(97)00003-0,Second external pool M0271
+prior-F0436,14752792,10.1002/pbc.10459,Second external pool M0272
+prior-F0588,21185423,10.1016/j.vaccine.2010.12.023,Second external pool M0273
+prior-F0929,606798,10.1093/infdis/136.supplement_3.s731,Second external pool M0274
+prior-F1097,18199173,10.1111/j.1468-1293.2008.00515.x,Second external pool M0275
+prior-F0887,342619,10.1093/infdis/136.supplement_3.s443,Second external pool M0276
+prior-F0978,22090447,10.1093/infdis/jir711,Second external pool M0277
+prior-F1008,,10.1093/oxfordjournals.aje.a119023,Second external pool M0278
+prior-F0422,479857,10.1002/jmv.1890030303,Second external pool M0279
+prior-F0503,8493812,10.1016/0168-1702(93)90088-5,Second external pool M0280
+prior-F1145,20631339,10.1128/cvi.00137-10,Second external pool M0281
+prior-F0834,9643372,10.1089/aid.1998.14.727,Second external pool M0282
+prior-F0482,28807912,10.1128/aac.01154-17,Second external pool M0283
+prior-F1360,21470450,10.3201/eid1704.101353,Second external pool M0284
+prior-F0618,2858114,10.1016/s0033-0620(85)80003-7,Second external pool M0285
+prior-F0243,20003924,10.1016/j.vaccine.2009.11.055,Second external pool M0286
+prior-F0664,9682346,10.1016/s0264-410x(98)00005-x,Second external pool M0287
+prior-F1116,25817044,10.1111/tid.12382,Second external pool M0288
+prior-F0564,30664927,10.1016/j.trim.2019.01.001,Second external pool M0289
+prior-F0615,619076,10.1016/s0022-3476(78)80065-1,Second external pool M0290
+prior-F0846,37800415,10.1093/cid/ciad534,Second external pool M0291
+prior-F1197,39589151,10.1128/jvi.01612-24,Second external pool M0292
+prior-F0410,498034,10.1002/1097-0142(197911)44:5<1629::aid-cncr2820440514>3.0.co;2-7,Second external pool M0293
+prior-F1263,24436455,10.1177/1352458513513970,Second external pool M0294
+prior-F0283,10669363,10.1086/315246,Second external pool M0295
+prior-F1234,4802537,10.1136/pgmj.49.569.200,Second external pool M0296
+prior-F1222,4900146,10.1136/bmj.4.5677.198,Second external pool M0297
+prior-F0138,342629,10.1093/infdis/136.supplement_3.s571,Second external pool M0298
+prior-F0409,761165,10.1002/1097-0142(197901)43:1<25::aid-cncr2820430103>3.0.co;2-q,Second external pool M0299
+prior-F1004,,10.1093/oso/9780192632852.001.0001,Second external pool M0300
+prior-F0408,719604,10.1002/1097-0142(197811)42:5<2244::aid-cncr2820420523>3.0.co;2-7,Second external pool M0301
+prior-F0266,26705931,10.1016/j.bbmt.2015.12.003,Second external pool M0302
+prior-F1468,342308,,Second external pool M0303
+prior-F1490,6753829,,Second external pool M0304
+prior-F0006,8277200,10.1093/infdis/169.1.68,Second external pool M0305
+prior-F1120,5937131,10.1126/science.152.3727.1379,Second external pool M0306
+prior-F0343,32295718,10.1016/j.vaccine.2020.04.002,Second external pool M0307
+prior-F0577,20034605,10.1016/j.vaccine.2009.12.014,Second external pool M0308
+prior-F0710,6736638,10.1017/s0022172400064500,Second external pool M0309
+prior-F0604,32070679,10.1016/j.vaccine.2020.02.024,Second external pool M0310
+prior-F1452,16599048,,Second external pool M0311
+prior-F1384,32824111,10.3390/vaccines8030455,Second external pool M0312
+prior-F0927,606792,10.1093/infdis/136.supplement_3.s686,Second external pool M0313
+prior-F1461,20802416,,Second external pool M0314
+prior-F0835,15929703,10.1089/aid.2005.21.407,Second external pool M0315
+prior-F1407,21285531,10.4161/hv.7.1.13411,Second external pool M0316
+prior-F0756,34857817,10.1038/s41598-021-02644-x,Second external pool M0317
+prior-F0141,20018365,10.1016/s0140-6736(09)62026-2,Second external pool M0318
+prior-F1398,18864082,10.4049/jimmunol.58.4.369,Second external pool M0319
+prior-F1423,6987929,10.7326/0003-4819-92-4-471,Second external pool M0320
+prior-F0939,6726006,10.1093/infdis/149.5.814,Second external pool M0321
+prior-F0692,26559482,10.1016/s1473-3099(15)00354-0,Second external pool M0322
+prior-F0270,23778938,10.4161/hv.25295,Second external pool M0323
+prior-F1393,2005388,10.4049/jimmunol.146.6.1972,Second external pool M0324
+prior-F0320,11791098,10.1097/00006454-200201000-00010,Second external pool M0325
+prior-F1195,20631125,10.1128/jvi.01134-10,Second external pool M0326
+prior-F1454,17304653,,Second external pool M0327
+prior-F0725,752306,10.1038/icb.1978.72,Second external pool M0328
+prior-F0982,24973461,10.1093/infdis/jiu359,Second external pool M0329
+prior-F0234,23261045,10.1016/j.vaccine.2012.12.013,Second external pool M0330
+prior-F0689,21798808,10.1016/s1473-3099(11)70142-6,Second external pool M0331
+prior-F0622,479199,10.1016/s0092-1157(79)80044-x,Second external pool M0332
+prior-F0903,,10.1093/infdis/136.supplement_3.s555,Second external pool M0333
+prior-F1471,3572201,,Second external pool M0334
+prior-F0957,8335984,10.1093/infdis/168.2.455,Second external pool M0335
+prior-F0474,18084712,10.1007/s10165-007-0632-5,Second external pool M0336
+prior-F0528,20950701,10.1016/j.bbmt.2010.10.002,Second external pool M0337
+prior-F0462,45602,10.1007/bf02125496,Second external pool M0338
+prior-F0391,19797474,10.1001/jama.2009.1466,Second external pool M0339
+prior-F0700,4520513,10.1017/s0022172400023019,Second external pool M0340
+prior-F0907,606776,10.1093/infdis/136.supplement_3.s588,Second external pool M0341
+prior-F0905,342630,10.1093/infdis/136.supplement_3.s579,Second external pool M0342
+prior-F0763,8625509,10.1046/j.1365-2249.1996.25732.x,Second external pool M0343
+prior-F0698,5002644,10.1017/s0022172400021847,Second external pool M0344
+prior-F0285,26335915,10.1097/tp.0000000000000861,Second external pool M0345
+prior-F0641,6143042,10.1016/s0140-6736(84)92222-0,Second external pool M0346
+prior-F1103,15476480,10.1111/j.1600-6143.2004.00564.x,Second external pool M0347
+prior-F0968,33340042,10.1093/infdis/jiaa757,Second external pool M0348
+prior-F1363,31065546,10.3389/fcimb.2019.00107,Second external pool M0349
+prior-F1473,418912,,Second external pool M0350
+prior-F0416,26715492,10.1002/cam4.596,Second external pool M0351
+prior-F0041,8421165,10.1093/infdis/167.2.305,Second external pool M0352
+prior-F0128,17596805,10.1097/inf.0b013e31806166f8,Second external pool M0353
+prior-F0212,31504526,10.1093/ibd/izz164,Second external pool M0354
+prior-F0451,4355772,10.1007/bf01270835,Second external pool M0355
+prior-F0941,6088646,10.1093/infdis/150.2.195,Second external pool M0356
+prior-F0541,23835048,10.1016/j.coviro.2013.05.008,Second external pool M0357
+prior-F0202,12601765,10.1002/jmv.10345,Second external pool M0358
+prior-F1140,9455891,10.1128/cdli.5.1.114-117.1998,Second external pool M0359
+prior-F1411,2970238,10.7326/0003-4819-109-5-383,Second external pool M0360
+prior-F0956,8390548,10.1093/infdis/168.1.53,Second external pool M0361
+prior-F0583,20817013,10.1016/j.vaccine.2010.08.073,Second external pool M0362
+prior-F0032,2194380,10.1016/0264-410x(90)90049-r,Second external pool M0363
+prior-F0521,8701596,10.1016/0264-410x(95)00127-m,Second external pool M0364
+prior-F1017,2852117,10.1093/oxfordjournals.epirev.a036024,Second external pool M0365
+prior-F0230,10462245,10.1016/s0264-410x(99)00138-3,Second external pool M0366
+prior-F1201,10438868,10.1128/jvi.73.9.7780-7786.1999,Second external pool M0367
+prior-F0722,14334358,10.1038/206041a0,Second external pool M0368
+prior-F0977,22131338,10.1093/infdis/jir701,Second external pool M0369
+prior-F1422,307356,10.7326/0003-4819-88-6-790,Second external pool M0370
+prior-F0594,25980426,10.1016/j.vaccine.2015.05.003,Second external pool M0371
+prior-F1348,4924975,10.3181/00379727-136-35187,Second external pool M0372
+prior-F0418,39306693,10.1002/cncr.35574,Second external pool M0373
+prior-F0419,41047107,10.1016/j.antiviral.2025.106286,Second external pool M0374
+prior-F0112,9580647,10.1056/nejm199805143382002,Second external pool M0375
+prior-F0491,3354202,10.1016/0042-6822(88)90284-x,Second external pool M0376
+prior-F1087,40509995,10.1111/irv.70129,Second external pool M0377
+prior-F0919,606788,10.1093/infdis/136.supplement_3.s648,Second external pool M0378
+prior-F0917,606786,10.1093/infdis/136.supplement_3.s638,Second external pool M0379
+prior-F0706,5278156,10.1017/s002217240004136x,Second external pool M0380
+prior-F1158,478632,10.1128/iai.25.1.103-109.1979,Second external pool M0381
+prior-F0433,23852684,10.1002/jmv.23630,Second external pool M0382
+prior-F0715,3215290,10.1017/s0950268800029484,Second external pool M0383
+prior-F0626,,10.1016/s0140-6736(05)78144-7,Second external pool M0384
+prior-F0934,7054313,10.1093/infdis/145.1.126,Second external pool M0385
+prior-F1489,6380784,,Second external pool M0386
+prior-F0397,10404908,10.1001/jama.282.1.31,Second external pool M0387
+prior-F1273,39655168,10.1183/23120541.00199-2024,Second external pool M0388
+prior-F1238,785431,10.1136/pgmj.52.608.395,Second external pool M0389
+prior-F1494,6847954,,Second external pool M0390
+prior-F0387,3560380,10.1001/jama.1987.03390150063035,Second external pool M0391
+prior-F0003,19909082,10.1086/648406,Second external pool M0392
+prior-F0537,34784508,10.1016/j.chom.2021.10.009,Second external pool M0393
+prior-F1160,6155338,10.1128/iai.27.3.862-866.1980,Second external pool M0394
+prior-F0216,20377407,10.1086/652144,Second external pool M0395
+prior-F1076,25943587,10.1111/ajt.13285,Second external pool M0396
+prior-F0922,342631,10.1093/infdis/136.supplement_3.s661,Second external pool M0397
+prior-F0584,21034828,10.1016/j.vaccine.2010.10.038,Second external pool M0398
+prior-F1387,23714753,10.3851/imp2629,Second external pool M0399
+prior-F0945,3711685,10.1093/infdis/154.1.121,Second external pool M0400
+prior-F1005,4479059,10.1093/oxfordjournals.aje.a112029,Second external pool M0401
+prior-F1458,203505,,Second external pool M0402
+prior-F0355,17426277,10.1001/jama.297.14.1577,Second external pool M0403
+prior-F1392,4713298,10.4049/jimmunol.111.1.38,Second external pool M0404
+prior-F0407,10578119,10.1002/(sici)1099-1654(199910/12)9:4<237::aid-rmv252>3.0.co;2-g,Second external pool M0405
+prior-F1328,21162618,10.1586/erv.10.143,Second external pool M0406
+prior-F0827,17570112,10.1086/518936,Second external pool M0407
+prior-F1218,4605057,10.1136/bmj.2.5921.701,Second external pool M0408
+prior-F1200,8230444,10.1128/jvi.67.12.7223-7228.1993,Second external pool M0409
+prior-F1075,25121712,10.1111/ajt.13065,Second external pool M0410
+prior-F0952,2324538,10.1093/infdis/161.5.869,Second external pool M0411
+prior-F1256,16695244,10.1172/jci101634,Second external pool M0412
+prior-F0386,342736,10.1001/jama.1978.03280360036014,Second external pool M0413
+prior-F0674,10689150,10.1016/s0264-410x(99)00508-3,Second external pool M0414
+prior-F1373,28567036,10.3389/fmicb.2017.00900,Second external pool M0415
+prior-F1100,2642497,10.1111/j.1532-5415.1989.tb01561.x,Second external pool M0416
+prior-F1380,35891308,10.3390/vaccines10071144,Second external pool M0417
+prior-F0920,564376,10.1093/infdis/136.supplement_3.s652,Second external pool M0418
+prior-F0483,5011014,10.1016/0008-8749(72)90168-2,Second external pool M0419
+prior-F0277,25656094,10.1111/nep.12416,Second external pool M0420
+prior-F0403,8915874,10.1002/(sici)1096-9071(199610)50:2<105::aid-jmv1>3.0.co;2-e,Second external pool M0421
+prior-F1237,785430,10.1136/pgmj.52.608.381,Second external pool M0422
+prior-F1421,666135,10.7326/0003-4819-88-6-786,Second external pool M0423
+prior-F1365,34267757,10.3389/fimmu.2021.690940,Second external pool M0424
+prior-F0695,31911146,10.1016/s2352-3018(19)30322-4,Second external pool M0425
+prior-F0970,34415049,10.1093/infdis/jiab391,Second external pool M0426
+prior-F0021,10411194,10.1001/jama.282.2.137,Second external pool M0427
+prior-F0425,6875521,10.1002/jmv.1890110403,Second external pool M0428
+prior-F1351,,10.3181/00379727-43-11188p,Second external pool M0429
+prior-F1224,20508026,10.1136/bmj.c2649,Second external pool M0430
+prior-F1441,12517044,,Second external pool M0431
+prior-F1322,8697835,10.1378/chest.110.2.367,Second external pool M0432
+prior-F0551,15100679,10.1016/j.jaci.2003.12.584,Second external pool M0433
+prior-F1294,9433953,10.1258/0956462971919264,Second external pool M0434
+prior-F0745,34262052,10.1038/s41541-021-00353-0,Second external pool M0435
+prior-F0188,23295262,10.4161/hv.23240,Second external pool M0436
+prior-F1361,27246259,10.3310/hta20420,Second external pool M0437
+prior-F1418,788581,10.7326/0003-4819-85-4-431,Second external pool M0438
+prior-F0769,41259791,10.1056/evidoa2500087,Second external pool M0439
+prior-F0241,18003811,10.1128/cvi.00316-07,Second external pool M0440
+prior-F0851,30953061,10.1093/cid/ciz281,Second external pool M0441
+prior-F1284,29929556,10.1186/s12931-018-0784-1,Second external pool M0442
+prior-F0951,2153185,10.1093/infdis/161.1.22,Second external pool M0443
+prior-F0688,21168369,10.1016/s1473-3099(10)70296-6,Second external pool M0444
+prior-F0519,8525683,10.1016/0264-410x(95)00016-t,Second external pool M0445
+prior-F0304,24249544,10.1002/pbc.24863,Second external pool M0446
+prior-F1172,4056002,10.1128/jcm.22.5.719-725.1985,Second external pool M0447
+prior-F0793,12745749,10.1080/00365590310008749,Second external pool M0448
+prior-F0774,6602294,10.1056/nejm198307073090103,Second external pool M0449
+prior-F0818,15668866,10.1086/427282,Second external pool M0450
+prior-F0348,8346005,10.1097/00006454-199307000-00011,Second external pool M0451
+prior-F0716,21144091,10.1017/s1462399410001705,Second external pool M0452
+prior-F0819,15809902,10.1086/429298,Second external pool M0453
+prior-F0869,4626544,10.1093/infdis/126.2.170,Second external pool M0454
+prior-F1303,22952661,10.1371/journal.pone.0043303,Second external pool M0455
+prior-F0225,20044052,10.1016/j.vaccine.2009.12.041,Second external pool M0456
+prior-F1082,26506932,10.1111/cei.12736,Second external pool M0457
+prior-F0825,10194075,10.1086/515170,Second external pool M0458
+prior-F0563,30316375,10.1016/j.transproceed.2018.02.186,Second external pool M0459
+prior-F0657,9004442,10.1016/s0264-410x(96)00058-8,Second external pool M0460
+prior-F1150,1262059,10.1128/iai.13.2.417-424.1976,Second external pool M0461
+prior-F0720,12656745,10.1034/j.1600-0609.2003.00028.x,Second external pool M0462
+prior-F1467,3310106,,Second external pool M0463
+prior-F0749,40097766,10.1038/s41564-025-01955-3,Second external pool M0464
+prior-F0656,9041673,10.1016/s0264-410x(96)00057-6,Second external pool M0465
+prior-F1199,3336068,10.1128/jvi.62.2.488-495.1988,Second external pool M0466
+prior-F0613,25892718,10.1016/j.virusres.2015.04.005,Second external pool M0467
+prior-F1213,16014674,10.1136/ard.2005.036434,Second external pool M0468
+prior-F1255,16695243,10.1172/jci101633,Second external pool M0469
+prior-F0525,29567461,10.1016/j.antiviral.2018.03.005,Second external pool M0470
+prior-F0561,33385826,10.1016/j.msard.2020.102698,Second external pool M0471
+prior-F0208,29157960,10.1016/j.vaccine.2017.10.106,Second external pool M0472
+prior-F1081,23617282,10.1111/bcp.12146,Second external pool M0473
+prior-F0992,31550354,10.1093/infdis/jiz471,Second external pool M0474
+prior-F1212,28468794,10.1136/annrheumdis-2017-211128,Second external pool M0475
+prior-F0987,27354365,10.1093/infdis/jiw262,Second external pool M0476
+prior-F0538,19846344,10.1016/j.clim.2009.09.014,Second external pool M0477
+prior-F0427,4078559,10.1002/jmv.1890170405,Second external pool M0478
+prior-F1277,22264216,10.1186/1471-2334-12-12,Second external pool M0479
+prior-F1488,622534,,Second external pool M0480
+prior-F0572,18294741,10.1016/j.vaccine.2008.01.019,Second external pool M0481
+prior-F1054,29424779,10.1097/qad.0000000000001774,Second external pool M0482
+prior-F1040,10706057,10.1097/00007890-200002150-00023,Second external pool M0483
+prior-F0786,41259756,10.1056/nejmoa2416779,Second external pool M0484
+prior-F0264,27129426,10.1016/j.vaccine.2016.04.053,Second external pool M0485
+prior-F0035,342622,10.1093/infdis/136.supplement_3.s484,Second external pool M0486
+prior-F1246,7725854,10.1159/000204095,Second external pool M0487
+prior-F0806,19871167,10.1084/jem.75.1.49,Second external pool M0488
+prior-F1013,4327377,10.1093/oxfordjournals.aje.a121280,Second external pool M0489
+prior-F0811,10720541,10.1086/315323,Second external pool M0490
+prior-F1210,11369567,10.1136/adc.84.6.496,Second external pool M0491
+prior-F0794,28489423,10.1080/03007995.2017.1329140,Second external pool M0492
+prior-F1404,24732325,10.4161/hv.28618,Second external pool M0493
+prior-F0906,606775,10.1093/infdis/136.supplement_3.s584,Second external pool M0494
+prior-F1439,11394576,,Second external pool M0495
+prior-F0776,10648764,10.1056/nejm200001273420402,Second external pool M0496
+prior-F1499,7134227,,Second external pool M0497
+prior-F1121,17794275,10.1126/science.92.2392.405,Second external pool M0498
+prior-F0658,9261942,10.1016/s0264-410x(96)00302-7,Second external pool M0499
+prior-F0904,342628,10.1093/infdis/136.supplement_3.s563,Second external pool M0500
+prior-F1180,3771779,10.1128/jcm.24.5.894-898.1986,Second external pool M0501
+prior-F1288,40281592,10.1186/s12969-025-01099-y,Second external pool M0502
+prior-F1401,4164554,10.4049/jimmunol.98.4.724,Second external pool M0503
+prior-F0507,3314221,10.1016/0264-410x(87)90107-1,Second external pool M0504
+prior-F0461,7029236,10.1007/bf02123797,Second external pool M0505
+prior-F0319,11292151,10.1007/bf03351492,Second external pool M0506
+prior-F0113,396336,10.1093/infdis/140.6.844,Second external pool M0507
+prior-F0623,6995458,10.1016/s0092-1157(80)80045-x,Second external pool M0508
+prior-F0873,4743544,10.1093/infdis/128.4.479,Second external pool M0509
+prior-F0762,27220898,10.1038/srep26478,Second external pool M0510
+prior-F1093,8087657,10.1111/j.1365-2222.1994.tb00934.x,Second external pool M0511
+prior-F0201,12804845,10.1016/s0264-410x(03)00251-2,Second external pool M0512
+prior-F1225,20876641,10.1136/bmj.c4779,Second external pool M0513
+prior-F0924,606790,10.1093/infdis/136.supplement_3.s672,Second external pool M0514
+prior-F0540,26232537,10.1016/j.cmi.2015.07.014,Second external pool M0515
+prior-F0679,15478388,10.1016/s1081-1206(10)61500-1,Second external pool M0516
+prior-F1163,7251144,10.1128/iai.32.2.693-697.1981,Second external pool M0517
+prior-F1506,9745335,,Second external pool M0518
+prior-F0980,24415790,10.1093/infdis/jit650,Second external pool M0519
+prior-F0624,7320021,10.1016/s0092-1157(81)80029-7,Second external pool M0520
+prior-F0868,5000515,10.1093/infdis/124.5.473,Second external pool M0521
+prior-F1476,4994993,,Second external pool M0522
+prior-F1483,604103,,Second external pool M0523
+prior-F0935,7054332,10.1093/infdis/145.2.277,Second external pool M0524
+prior-F1085,29205701,10.1111/ene.13537,Second external pool M0525
+prior-F0891,606768,10.1093/infdis/136.supplement_3.s466,Second external pool M0526
+prior-F1143,11148006,10.1128/cmr.14.1.129-149.2001,Second external pool M0527
+prior-F0798,27153158,10.1080/21645515.2016.1149276,Second external pool M0528
+prior-F0961,7797925,10.1093/infdis/172.1.253,Second external pool M0529
+prior-F1337,,10.2165/00044011-199917060-00004,Second external pool M0530
+prior-F0464,11130181,10.1007/pl00000657,Second external pool M0531
+prior-F0486,664248,10.1016/0042-6822(78)90153-8,Second external pool M0532
+prior-F0305,9987141,10.1016/s0264-410x(98)00185-6,Second external pool M0533
+prior-F1136,4613341,10.1128/br.38.4.356-370.1974,Second external pool M0534
+prior-F0959,8106789,10.1093/infdis/169.2.477,Second external pool M0535
+prior-F1507,9855446,,Second external pool M0536
+prior-F0019,25858957,10.1093/infdis/jiv195,Second external pool M0537
+prior-F1349,5023764,10.3181/00379727-139-35234,Second external pool M0538
+prior-F1480,5309481,,Second external pool M0539
+prior-F1033,11052396,10.1097/00006454-200010001-00002,Second external pool M0540
+prior-F0479,27943117,10.1007/s12185-016-2163-3,Second external pool M0541
+prior-F1419,921082,10.7326/0003-4819-87-5-552,Second external pool M0542
+prior-F0470,25672513,10.1007/s00535-015-1042-7,Second external pool M0543
+prior-F1475,4564685,,Second external pool M0544
+prior-F0649,3909959,10.1016/s0166-3542(85)80040-1,Second external pool M0545
+prior-F1174,3700611,10.1128/jcm.23.1.73-76.1986,Second external pool M0546
+prior-F1214,17881666,10.1136/ard.2007.071878,Second external pool M0547
+prior-F0913,606782,10.1093/infdis/136.supplement_3.s612,Second external pool M0548
+prior-F1487,604137,,Second external pool M0549
+prior-F1142,35862754,10.1128/cmr.00008-21,Second external pool M0550
+prior-F1115,21651740,10.1111/j.1750-2659.2011.00242.x,Second external pool M0551
+prior-F1146,18448618,10.1128/cvi.00397-07,Second external pool M0552
+prior-F0501,1413993,10.1016/0168-1702(92)90098-t,Second external pool M0553
+prior-F1052,26595551,10.1097/mib.0000000000000615,Second external pool M0554
+prior-F0023,7769297,10.1093/infdis/171.6.1595,Second external pool M0555
+prior-F1346,5918954,10.3181/00379727-122-31255,Second external pool M0556
+prior-F0493,7471712,10.1016/0147-9571(80)90061-2,Second external pool M0557
+prior-F0137,9593032,10.1086/517822,Second external pool M0558
+prior-F0556,18848358,10.1016/j.jinf.2008.08.013,Second external pool M0559
+prior-F1020,19692457,10.1093/rheumatology/kep200,Second external pool M0560
+prior-F0450,8580011,10.1007/bf00860934,Second external pool M0561
+prior-F0472,12223983,10.1007/s100670200099,Second external pool M0562
+prior-F1266,12731753,10.1177/135965359900400302,Second external pool M0563
+prior-F1336,10503810,10.2165/00002512-199915030-00001,Second external pool M0564
+prior-F0273,22910287,10.1016/j.vaccine.2012.08.014,Second external pool M0565
+prior-F0921,606789,10.1093/infdis/136.supplement_3.s656,Second external pool M0566
+prior-F0999,25884004,10.1093/ofid/ofu115,Second external pool M0567
+prior-F1362,20971824,10.3324/haematol.2010.032664,Second external pool M0568
+prior-F1315,40966213,10.1371/journal.pone.0332346,Second external pool M0569
+prior-F0390,8544269,10.1001/jama.1996.03530280047035,Second external pool M0570
+prior-F1448,14528534,,Second external pool M0571
+prior-F0687,17376383,10.1016/s1473-3099(07)70029-4,Second external pool M0572
+prior-F1083,30044050,10.1111/cns.13034,Second external pool M0573
+prior-F0784,25140957,10.1056/nejmoa1401184,Second external pool M0574
+prior-F0279,16717175,10.1001/archinte.166.10.1121,Second external pool M0575
+prior-F0608,35227523,10.1016/j.vaccine.2022.02.027,Second external pool M0576
+prior-F1233,4607227,10.1136/pgmj.49.569.175,Second external pool M0577
+prior-F1477,5162006,,Second external pool M0578
+prior-F0148,8169405,10.1093/infdis/169.5.1121,Second external pool M0579
+prior-F0610,37394372,10.1016/j.vaccine.2023.05.055,Second external pool M0580
+prior-F0767,11303290,10.1053/jlts.2001.23010,Second external pool M0581
+prior-F0024,831465,10.1093/oxfordjournals.aje.a112355,Second external pool M0582
+prior-F0761,11781630,10.1038/sj.bmt.1703239,Second external pool M0583
+prior-F1046,26669741,10.1097/coc.0000000000000257,Second external pool M0584
+prior-F0955,8440931,10.1093/infdis/167.3.593,Second external pool M0585
+prior-F0739,31659236,10.1038/s41409-019-0728-5,Second external pool M0586
+prior-F1406,20980795,10.4161/hv.6.11.12851,Second external pool M0587
+prior-F0651,10825608,10.1016/s0264-410x(00)00079-7,Second external pool M0588
+prior-F0858,30566567,10.1093/cid/ciy866,Second external pool M0589
+prior-F0685,,10.1016/s1359-6349(09)70397-0,Second external pool M0590
+prior-F1065,19773292,10.1098/rsif.2009.0302.focus,Second external pool M0591
+prior-F1105,17578505,10.1111/j.1600-6143.2007.01869.x,Second external pool M0592
+prior-F1438,1105681,,Second external pool M0593
+prior-F0783,19745215,10.1056/nejmoa0907650,Second external pool M0594
+prior-F1108,11332945,10.1111/j.1651-2227.2001.tb00455.x,Second external pool M0595
+prior-F1113,21477136,10.1111/j.1750-2659.2011.00198.x,Second external pool M0596
+prior-F0398,10517426,10.1001/jama.282.13.1240,Second external pool M0597
+prior-F1264,11075941,10.1177/135965350000500305,Second external pool M0598
+prior-F0625,,10.1016/s0140-6736(00)78541-2,Second external pool M0599
+prior-F1133,10390212,10.1128/aac.43.7.1616,Second external pool M0600
+prior-F0996,24714522,10.1093/neuonc/nou051,Second external pool M0601
+prior-F0330,23839537,10.4161/hv.25580,Second external pool M0602
+prior-F0832,20874515,10.1086/656601,Second external pool M0603
+prior-F0553,24140015,10.1016/j.jcv.2013.09.015,Second external pool M0604
+prior-F1425,23858402,10.7774/cevr.2013.2.2.115,Second external pool M0605
+prior-F0867,5110741,10.1093/infdis/123.4.446,Second external pool M0606
+prior-F0485,1154653,10.1016/0042-6822(75)90227-5,Second external pool M0607
+prior-F0991,31169293,10.1093/infdis/jiz295,Second external pool M0608
+prior-F0813,11170976,10.1086/318537,Second external pool M0609
+prior-F0552,28209343,10.1016/j.jaci.2016.12.952,Second external pool M0610
+prior-F0844,39219510,10.1093/cid/ciad458,Second external pool M0611
+prior-F1394,8390536,10.4049/jimmunol.150.12.5484,Second external pool M0612
+prior-F0358,20504306,10.1186/1471-2334-10-134,Second external pool M0613
+prior-F1111,3451775,10.1111/j.1742-1241.1987.tb10670.x,Second external pool M0614
+prior-F1038,9846520,10.1097/00007890-199811270-00014,Second external pool M0615
+prior-F0411,7357492,10.1002/1097-0142(19800215)45:4<750::aid-cncr2820450423>3.0.co;2-z,Second external pool M0616
+prior-F0431,16482542,10.1002/jmv.20559,Second external pool M0617
+prior-F1183,3384914,10.1128/jcm.26.5.911-918.1988,Second external pool M0618
+prior-F0022,17167134,10.1056/nejmoa061850,Second external pool M0619
+prior-F0734,22286307,10.1038/nm.2612,Second external pool M0620
+prior-F0875,4203077,10.1093/infdis/128.6.730,Second external pool M0621
+prior-F0415,20039396,10.1002/art.25033,Second external pool M0622
+prior-F1179,3760140,10.1128/jcm.24.3.467-469.1986,Second external pool M0623
+prior-F0850,25048848,10.1093/cid/ciu582,Second external pool M0624
+prior-F1025,9223736,10.1097/00002030-199708000-00010,Second external pool M0625
+prior-F1204,27094330,10.1128/mbio.00417-16,Second external pool M0626
+prior-F1319,32658939,10.1371/journal.ppat.1008704,Second external pool M0627
+prior-F1382,40333267,10.3390/vaccines13040383,Second external pool M0628
+prior-F0580,20600484,10.1016/j.vaccine.2010.06.059,Second external pool M0629
+prior-F0602,31362819,10.1016/j.vaccine.2019.06.080,Second external pool M0630
+prior-F0027,21835220,10.1016/j.vaccine.2011.07.128,Second external pool M0631
+prior-F0895,606771,10.1093/infdis/136.supplement_3.s496,Second external pool M0632
+prior-F0772,5027388,10.1056/nejm197206222862502,Second external pool M0633
+prior-F1279,24860610,10.1186/1742-4933-11-10,Second external pool M0634
+prior-F1024,7818826,10.1097/00002030-199410000-00022,Second external pool M0635
+prior-F0336,20099444,,Second external pool M0636
+prior-F0414,19644961,10.1002/art.24679,Second external pool M0637
+prior-F0886,342618,10.1093/infdis/136.supplement_3.s435,Second external pool M0638
+prior-F0963,8537681,10.1093/infdis/173.1.44,Second external pool M0639
+prior-F0899,342625,10.1093/infdis/136.supplement_3.s526,Second external pool M0640
+prior-F1311,27936016,10.1371/journal.pone.0166113,Second external pool M0641
+prior-F1066,3316486,10.1099/0022-1317-68-11-2729,Second external pool M0642
+prior-F1372,26870031,10.3389/fmicb.2016.00080,Second external pool M0643
+prior-F0569,16466833,10.1016/j.vaccine.2006.01.028,Second external pool M0644
+prior-F0782,19745216,10.1056/nejmoa0907413,Second external pool M0645
+prior-F0590,22342501,10.1016/j.vaccine.2012.02.003,Second external pool M0646
+prior-F0378,6858973,10.1001/archpedi.1983.02140330006003,Second external pool M0647
+prior-F1094,8996778,10.1111/j.1399-0012.1996.tb00744.x,Second external pool M0648
+prior-F0936,7045254,10.1093/infdis/146.1.71,Second external pool M0649
+prior-F1031,8858666,10.1097/00006454-199608000-00003,Second external pool M0650
+prior-F1018,32160295,10.1093/rheumatology/keaa078,Second external pool M0651
+prior-F1453,169640,,Second external pool M0652
+prior-F0225,17913310,10.1016/j.vaccine.2007.08.042,Second external pool M0653
+prior-F0190,20372053,10.4161/hv.6.4.10961,Second external pool M0654
+prior-F1198,27707932,10.1128/jvi.01657-16,Second external pool M0655
+prior-F0575,19931380,10.1016/j.vaccine.2009.10.152,Second external pool M0656
+prior-F1503,7966058,,Second external pool M0657
+prior-F1187,2037667,10.1128/jcm.29.3.498-505.1991,Second external pool M0658
+prior-F1047,30325891,10.1097/inf.0000000000002217,Second external pool M0659
+prior-F0392,20026597,10.1001/jama.2009.1911,Second external pool M0660
+prior-F0652,11348713,10.1016/s0264-410x(01)00060-3,Second external pool M0661
+prior-F1415,20997001,10.7326/0003-4819-25-3-443,Second external pool M0662
+prior-F1053,20485201,10.1097/mph.0b013e3181d869f3,Second external pool M0663
+prior-F0812,10720540,10.1086/315337,Second external pool M0664
+prior-F0816,12447733,10.1086/345722,Second external pool M0665
+prior-F1330,17612772,10.1590/s0074-02762007005000055,Second external pool M0666
+prior-F0009,20236548,10.1186/1471-2334-10-71,Second external pool M0667
+prior-F0276,26721330,10.1016/j.vaccine.2015.12.037,Second external pool M0668
+prior-F1495,6850903,,Second external pool M0669
+prior-F1060,30724789,10.1097/qco.0000000000000532,Second external pool M0670
+prior-F1167,6339408,10.1128/iai.40.1.421-424.1983,Second external pool M0671
+prior-F1118,19465683,10.1126/science.1176225,Second external pool M0672
+prior-F0256,11599686,10.1023/a:1017919305501,Second external pool M0673
+prior-F0735,24056771,10.1038/nm.3350,Second external pool M0674
+prior-F0974,36702771,10.1093/infdis/jiad021,Second external pool M0675
+prior-F0606,34602302,10.1016/j.vaccine.2021.08.010,Second external pool M0676
+prior-F1117,24289658,10.1111/tri.12237,Second external pool M0677
+prior-F0940,6726007,10.1093/infdis/149.5.816,Second external pool M0678
+prior-F1078,33484237,10.1111/ajt.16503,Second external pool M0679
+prior-F0847,41060047,10.1093/cid/ciaf465,Second external pool M0680
+prior-F1312,29742168,10.1371/journal.pone.0196771,Second external pool M0681
+prior-F0468,32144585,10.1007/s00520-020-05384-2,Second external pool M0682
+prior-F1059,18545155,10.1097/qai.0b013e3181632cda,Second external pool M0683
+prior-F0766,35288216,10.1053/j.ajkd.2022.01.425,Second external pool M0684
+prior-F1051,27175678,10.1097/md.0000000000003637,Second external pool M0685
+prior-F0326,15293073,10.1007/s15010-004-3204-z,Second external pool M0686
+prior-F0191,19849996,10.1016/j.vaccine.2009.10.033,Second external pool M0687
+prior-F0693,37517422,10.1016/s1473-3099(23)00351-1,Second external pool M0688
+prior-F0949,3198936,10.1093/infdis/158.6.1209,Second external pool M0689
+prior-F0444,10525444,10.1006/meth.1999.0833,Second external pool M0690
+prior-F0481,40593264,10.1007/s40121-025-01179-2,Second external pool M0691
+prior-F1350,1265060,10.3181/00379727-151-39298,Second external pool M0692
+prior-F0853,28362949,10.1093/cid/ciw855,Second external pool M0693
+prior-F0986,27095420,10.1093/infdis/jiw105,Second external pool M0694
+prior-F1186,2182673,10.1128/jcm.28.3.596-599.1990,Second external pool M0695
+prior-F1016,367490,10.1093/oxfordjournals.bmb.a071545,Second external pool M0696
+prior-F0228,18063446,10.1016/j.vaccine.2007.10.051,Second external pool M0697
+prior-F0713,7288175,10.1017/s0022172400069412,Second external pool M0698
+prior-F0845,37584344,10.1093/cid/ciad477,Second external pool M0699
+prior-F1497,7040211,,Second external pool M0700
+prior-F0773,1083484,10.1056/nejm197605272942204,Second external pool M0701
+prior-F1184,2592535,10.1128/jcm.27.12.2666-2671.1989,Second external pool M0702
+prior-F1462,21133001,,Second external pool M0703
+prior-F0701,1059709,10.1017/s0022172400024499,Second external pool M0704
+prior-F0768,10755398,10.1054/bjoc.1999.1088,Second external pool M0705
+prior-F1041,10868658,10.1097/00007890-200006150-00042,Second external pool M0706
+prior-F0136,606774,10.1093/infdis/136.supplement_3.s575,Second external pool M0707
+prior-F0539,20421178,10.1016/j.clim.2010.03.430,Second external pool M0708
+prior-F0116,1988512,10.1093/infdis/163.2.300,Second external pool M0709
+prior-F1301,21152051,10.1371/journal.pone.0015100,Second external pool M0710
+prior-F1215,17981914,10.1136/ard.2007.077461,Second external pool M0711
+prior-F0417,27997703,10.1002/cncr.30468,Second external pool M0712
+prior-F0704,6863909,10.1017/s0022172400028989,Second external pool M0713
+prior-F1428,1126573,,Second external pool M0714
+prior-F0582,20600478,10.1016/j.vaccine.2010.06.065,Second external pool M0715
+prior-F1383,31847273,10.3390/vaccines7040215,Second external pool M0716
+prior-F0609,35315323,10.1016/j.vaccine.2022.02.088,Second external pool M0717
+prior-F1313,31532789,10.1371/journal.pone.0222178,Second external pool M0718
+prior-F0916,606785,10.1093/infdis/136.supplement_3.s632,Second external pool M0719
+prior-F0420,37383182,10.1002/cti2.1456,Second external pool M0720
+prior-F0864,29538682,10.1093/ibd/izx101,Second external pool M0721
+prior-F0599,29680198,10.1016/j.vaccine.2018.04.017,Second external pool M0722
+prior-F0388,2787416,10.1001/jama.1989.03430060075029,Second external pool M0723
+prior-F0248,19508159,10.1086/599790,Second external pool M0724
+prior-F0457,947849,10.1007/bf01638720,Second external pool M0725
+prior-F0707,270523,10.1017/s0022172400053158,Second external pool M0726
+prior-F0611,38523003,10.1016/j.vaccine.2024.02.087,Second external pool M0727
+prior-F1342,10037036,10.3109/10428199909167399,Second external pool M0728
+prior-F1002,28852675,10.1093/ofid/ofx111,Second external pool M0729
+prior-F1193,8195389,10.1128/jcm.32.3.750-754.1994,Second external pool M0730
+prior-F0619,11267511,10.1016/s0041-1345(00)02679-8,Second external pool M0731
+prior-F1216,17965123,10.1136/ard.2007.077552,Second external pool M0732
+prior-F0870,,10.1093/infdis/127.2.220,Second external pool M0733
+prior-F1176,3722363,10.1128/jcm.24.1.157-160.1986,Second external pool M0734
+prior-F0557,34298035,10.1016/j.jinf.2021.07.010,Second external pool M0735
+prior-F1045,24366008,10.1097/01.tp.0000438024.10375.2d,Second external pool M0736
+prior-F0506,3909681,10.1016/0264-410x(85)90124-0,Second external pool M0737
+prior-F1493,6844323,,Second external pool M0738
+prior-F0771,5907488,10.1056/nejm196603102741001,Second external pool M0739
+prior-F0983,25281755,10.1093/infdis/jiu539,Second external pool M0740
+prior-F0699,4509641,10.1017/s0022172400022610,Second external pool M0741
+prior-F0747,39375384,10.1038/s41541-024-00980-3,Second external pool M0742
+prior-F0471,20140692,10.1007/s10067-010-1373-y,Second external pool M0743
+prior-F1229,34016723,10.1136/jitc-2021-002619,Second external pool M0744
+prior-F0499,2275526,10.1016/0166-3542(90)90048-c,Second external pool M0745
+prior-F0603,31767465,10.1016/j.vaccine.2019.10.081,Second external pool M0746
+prior-F1412,1530193,10.7326/0003-4819-117-8-625,Second external pool M0747
+prior-F1079,35384275,10.1111/ajt.17055,Second external pool M0748
+prior-F0445,8091678,10.1006/viro.1994.1553,Second external pool M0749
+prior-F1248,7737532,10.1159/000213656,Second external pool M0750
+prior-F0718,12797543,10.1023/a:1023314029788,Second external pool M0751
+prior-F1257,9449698,10.1172/jci1355,Second external pool M0752
+prior-F0802,39693194,10.1080/21645515.2024.2354013,Second external pool M0753
+prior-F0872,,10.1093/infdis/128.3.361,Second external pool M0754
+prior-F0001,21329971,10.1016/s0140-6736(10)62228-3,Second external pool M0755
+prior-F0678,10328147,10.1016/s1053-2498(98)00013-8,Second external pool M0756
+prior-F0928,606793,10.1093/infdis/136.supplement_3.s693,Second external pool M0757
+prior-F1208,29362240,10.1128/mbio.02284-17,Second external pool M0758
+prior-F0534,38729196,10.1016/s2666-5247(24)00024-7,Second external pool M0759
+prior-F0967,8940228,10.1093/infdis/174.6.1332,Second external pool M0760
+prior-F0985,25589334,10.1093/infdis/jiv015,Second external pool M0761
+prior-F0711,6389697,10.1017/s0022172400064834,Second external pool M0762
+prior-F0022,18522501,10.1086/589885,Second external pool M0763
+prior-F0434,26267817,10.1002/jmv.24351,Second external pool M0764
+prior-F0412,19370636,10.1002/14651858.cd006484.pub2,Second external pool M0765
+prior-F1088,23279899,10.1111/irv.12045,Second external pool M0766
+prior-F0380,21027918,10.1001/jama.1946.02870210011003,Second external pool M0767
+prior-F0809,10438343,10.1086/314938,Second external pool M0768
+prior-F1221,5697664,10.1136/bmj.4.5629.482,Second external pool M0769
+prior-F1270,19588665,10.1177/152692480901900209,Second external pool M0770
+prior-F1329,23002974,10.1586/erv.12.77,Second external pool M0771
+prior-F0430,2313275,10.1002/jmv.1890300203,Second external pool M0772
+prior-F0522,8852406,10.1016/0264-410x(95)00174-y,Second external pool M0773
+prior-F1292,,10.1200/jco.2009.27.15_suppl.e20575,Second external pool M0774
+prior-F0292,27667332,10.1016/j.vaccine.2016.09.008,Second external pool M0775
+prior-F1236,785428,10.1136/pgmj.52.608.373,Second external pool M0776
+prior-F1369,37033915,10.3389/fimmu.2023.1126034,Second external pool M0777
+prior-F0222,31770051,10.1080/21645515.2019.1692559,Second external pool M0778
+prior-F1030,8852906,10.1097/00006454-199603000-00004,Second external pool M0779
+prior-F0543,16143516,10.1016/j.ejca.2005.07.006,Second external pool M0780
+prior-F0118,21067351,10.1086/657311,Second external pool M0781
+prior-F0814,11237823,10.1086/319277,Second external pool M0782
+prior-F0258,24055306,10.1016/j.vaccine.2013.09.012,Second external pool M0783
+prior-F1036,366766,10.1097/00007611-197901000-00010,Second external pool M0784
+prior-F1173,3700610,10.1128/jcm.23.1.66-72.1986,Second external pool M0785
+prior-F1451,15905732,,Second external pool M0786
+prior-F0849,22441650,10.1093/cid/cis327,Second external pool M0787
+prior-F0592,24930715,10.1016/j.vaccine.2014.03.024,Second external pool M0788
+prior-F0293,18289372,10.1186/1742-4933-5-2,Second external pool M0789
+prior-F0554,29225054,10.1016/j.jhin.2017.12.003,Second external pool M0790
+prior-F1285,28595644,10.1186/s12967-017-1235-3,Second external pool M0791
+prior-F1335,27578993,10.2147/idr.s86460,Second external pool M0792
+prior-F0477,17345151,10.1007/s10875-007-9073-3,Second external pool M0793
+prior-F0026,6531951,10.1016/s0264-410x(98)90040-8,Second external pool M0794
+prior-F0964,8568287,10.1093/infdis/173.2.285,Second external pool M0795
+prior-F0463,6268957,10.1007/bf02125524,Second external pool M0796
+prior-F0490,2974219,10.1016/0042-6822(88)90118-3,Second external pool M0797
+prior-F1211,25795907,10.1136/annrheumdis-2014-207191,Second external pool M0798
+prior-F0863,26351392,10.1093/ecco-jcc/jjv152,Second external pool M0799
+prior-F1235,959116,10.1136/pgmj.52.608.360,Second external pool M0800
+prior-F1359,19193267,10.3201/eid1502.081167,Second external pool M0801
+prior-F1147,21450978,10.1128/cvi.00480-10,Second external pool M0802
+prior-F0828,18230041,10.1086/527391,Second external pool M0803
+prior-F0578,20412877,10.1016/j.vaccine.2010.04.006,Second external pool M0804
+prior-F0432,11745926,10.1002/jmv.2085,Second external pool M0805
+prior-F1139,8877127,10.1128/cdli.3.5.511-516.1996,Second external pool M0806
+prior-F1109,12061369,10.1111/j.1651-2227.2002.tb01676.x,Second external pool M0807
+prior-F0428,3183640,10.1002/jmv.1890260209,Second external pool M0808
+prior-F1505,8431706,,Second external pool M0809
+prior-F1472,3915545,,Second external pool M0810
+prior-F1010,14885161,10.1093/oxfordjournals.aje.a119498,Second external pool M0811
+prior-F0558,34425161,10.1016/j.jinf.2021.08.028,Second external pool M0812
+prior-F0914,606783,10.1093/infdis/136.supplement_3.s616,Second external pool M0813
+prior-F0441,,10.1002/rmv.1980040406,Second external pool M0814
+prior-F0389,8568993,10.1001/jama.1995.03530240072044,Second external pool M0815
+prior-F0381,13475045,10.1001/jama.1957.02980290006002,Second external pool M0816
+prior-F0516,8212834,10.1016/0264-410x(93)90375-8,Second external pool M0817
+prior-F0448,2767230,10.1007/bf00156833,Second external pool M0818
+prior-F1377,37174643,10.3390/cells12091243,Second external pool M0819
+prior-F0918,606787,10.1093/infdis/136.supplement_3.s645,Second external pool M0820
+prior-F1096,21176017,10.1111/j.1399-3046.2010.01433.x,Second external pool M0821
+prior-F0969,34323977,10.1093/infdis/jiab374,Second external pool M0822
+prior-F1437,1092575,,Second external pool M0823
+prior-F0662,9330462,10.1016/s0264-410x(97)00193-x,Second external pool M0824
+prior-F0581,20600483,10.1016/j.vaccine.2010.06.060,Second external pool M0825
+prior-F0888,342620,10.1093/infdis/136.supplement_3.s450,Second external pool M0826
+prior-F0902,342627,10.1093/infdis/136.supplement_3.s546,Second external pool M0827
+prior-F1089,32705798,10.1111/irv.12790,Second external pool M0828
+prior-F0424,7264612,10.1002/jmv.1890070207,Second external pool M0829
+prior-F1492,6780837,,Second external pool M0830
+prior-F0141,21219979,10.1016/j.vaccine.2010.12.116,Second external pool M0831
+prior-F0894,606770,10.1093/infdis/136.supplement_3.s491,Second external pool M0832
+prior-F1474,44117,,Second external pool M0833
+prior-F1162,7216417,10.1128/iai.29.2.348-355.1980,Second external pool M0834
+prior-F1084,34021591,10.1111/eci.13604,Second external pool M0835
+prior-F0862,36777751,10.1093/crocol/otaa082,Second external pool M0836
+prior-F0655,3904259,10.1016/s0264-410x(85)90140-9,Second external pool M0837
+prior-F0257,25523718,10.1111/petr.12419,Second external pool M0838
+prior-F0861,8838186,10.1093/clinids/22.2.295,Second external pool M0839
+prior-F1181,3571460,10.1128/jcm.25.3.559-562.1987,Second external pool M0840
+prior-F1185,2745699,10.1128/jcm.27.5.909-914.1989,Second external pool M0841
+prior-F1122,17742872,10.1126/science.96.2500.499,Second external pool M0842
+prior-F1440,11579723,,Second external pool M0843
+prior-F0865,5928620,10.1093/infdis/116.4.425,Second external pool M0844
+prior-F0010,3337087,10.1093/oxfordjournals.aje.a114809,Second external pool M0845
+prior-F0912,606781,10.1093/infdis/136.supplement_3.s609,Second external pool M0846
+prior-F1385,34451976,10.3390/vaccines9080851,Second external pool M0847
+prior-F0357,24120672,10.1016/j.vaccine.2013.09.074,Second external pool M0848
+prior-F1272,11829104,10.1183/09031936.01.00215201,Second external pool M0849
+prior-F0848,22437237,10.1093/cid/cis238,Second external pool M0850
+prior-F1356,16494723,10.3201/eid1201.051371,Second external pool M0851
+prior-F0703,185291,10.1017/s0022172400024712,Second external pool M0852
+prior-F0524,18611709,10.1016/0924-8579(95)00038-0,Second external pool M0853
+prior-F0515,8342319,10.1016/0264-410x(93)90255-v,Second external pool M0854
+prior-F1231,4803439,10.1136/pgmj.49.569.159,Second external pool M0855
+prior-F0252,21699951,10.1016/j.vaccine.2011.06.010,Second external pool M0856
+prior-F0760,10389999,10.1038/sj.bjc.6690342,Second external pool M0857
+prior-F1357,17283614,10.3201/eid1211.060426,Second external pool M0858
+prior-F1101,1740601,10.1111/j.1532-5415.1992.tb01938.x,Second external pool M0859
+prior-F1009,,10.1093/oxfordjournals.aje.a119025,Second external pool M0860
+prior-F0135,9302748,10.1016/s0264-410x(97)00032-7,Second external pool M0861
+prior-F0671,10590322,10.1016/s0264-410x(99)00332-1,Second external pool M0862
+prior-F0635,51958,10.1016/s0140-6736(75)90670-4,Second external pool M0863
+prior-F0004,11015795,10.1001/jama.284.13.1655,Second external pool M0864
+prior-F0536,19664979,10.1016/j.chom.2009.07.006,Second external pool M0865
+prior-F0796,15223611,10.1080/09511920410001713501,Second external pool M0866
+prior-F1457,19564837,,Second external pool M0867
+prior-F1001,27419180,10.1093/ofid/ofw108,Second external pool M0868
+prior-F0911,606780,10.1093/infdis/136.supplement_3.s604,Second external pool M0869
+prior-F1347,15938241,10.3181/00379727-125-32180,Second external pool M0870
+prior-F1168,6852910,10.1128/iai.40.3.1044-1051.1983,Second external pool M0871
+prior-F0456,8641306,10.1007/bf01586187,Second external pool M0872
+prior-F1430,5309454,,Second external pool M0873
+prior-F1282,26466898,10.1186/s12879-015-1161-z,Second external pool M0874
+prior-F0438,17262793,10.1002/pbc.21106,Second external pool M0875
+prior-F0600,30181045,10.1016/j.vaccine.2018.08.057,Second external pool M0876
+prior-F0574,19368793,10.1016/j.vaccine.2009.02.061,Second external pool M0877
+prior-F1137,7496915,10.1128/cdli.1.1.16-20.1994,Second external pool M0878
+prior-F0764,11576290,10.1046/j.1365-2672.2001.01492.x,Second external pool M0879
+prior-F1353,,10.3181/00379727-55-14478p,Second external pool M0880
+prior-F0215,31431411,10.1016/j.vaccine.2019.08.016,Second external pool M0881
+prior-F1435,15088780,,Second external pool M0882
+prior-F0013,5115671,10.1093/infdis/124.5.481,Second external pool M0883
+prior-F0645,9652613,10.1016/s0140-6736(97)07468-0,Second external pool M0884
+prior-F1261,3325317,10.1177/030006058701500603,Second external pool M0885
+prior-F0642,7912766,10.1016/s0140-6736(94)92758-8,Second external pool M0886
+prior-F0502,8266719,10.1016/0168-1702(93)90014-e,Second external pool M0887
+prior-F1252,20622030,10.1164/rccm.201002-0221oc,Second external pool M0888
+prior-F1037,3532450,10.1097/00007890-198610000-00009,Second external pool M0889
+prior-F0112,10657821,10.1016/s0022-3476(00)70097-7,Second external pool M0890
+prior-F0269,18652550,10.1086/590434,Second external pool M0891
+prior-F0570,16828939,10.1016/j.vaccine.2006.05.036,Second external pool M0892
+prior-F0559,40562238,10.1016/j.jinf.2025.106538,Second external pool M0893
+prior-F1267,15458281,10.1177/147323000403200506,Second external pool M0894
+prior-F0146,2197335,10.1093/infdis/162.2.394,Second external pool M0895
+prior-F1262,26138900,10.1177/0956462415594061,Second external pool M0896
+prior-F0254,25045825,10.1016/j.vaccine.2014.07.013,Second external pool M0897
+prior-F0841,33211860,10.1093/cid/ciaa1725,Second external pool M0898
+prior-F0851,25416753,10.1093/cid/ciu924,Second external pool M0899
+prior-F1247,8091931,10.1159/000204315,Second external pool M0900
+prior-F0807,10722450,10.1086/313696,Second external pool M0901
+prior-F0775,10648763,10.1056/nejm200001273420401,Second external pool M0902
+prior-F1420,205151,10.7326/0003-4819-88-4-463,Second external pool M0903
+prior-F1243,18322360,10.1159/000119742,Second external pool M0904
+prior-F1144,25994549,10.1128/cvi.00098-15,Second external pool M0905
+prior-F1465,3067735,,Second external pool M0906
+prior-F0469,11147146,10.1007/s005200000186,Second external pool M0907
+prior-F0712,7007488,10.1017/s0022172400068698,Second external pool M0908
+prior-F0571,16870313,10.1016/j.vaccine.2006.05.100,Second external pool M0909
+prior-F0012,21219987,10.1016/j.vaccine.2010.12.100,Second external pool M0910
+prior-F1352,,10.3181/00379727-55-14477p,Second external pool M0911
+prior-F1402,26354557,10.4103/1319-2442.164556,Second external pool M0912
+prior-F0535,17544875,10.1016/j.cgh.2007.02.035,Second external pool M0913
+prior-F0595,26431983,10.1016/j.vaccine.2015.09.010,Second external pool M0914
+prior-F0440,24395342,10.1002/pbc.24893,Second external pool M0915
+prior-F0859,31680143,10.1093/cid/ciz1092,Second external pool M0916
+prior-F0139,21060780,10.1371/journal.pone.0013755,Second external pool M0917
+prior-F1333,17334111,10.17226/11980,Second external pool M0918
+prior-F0930,291662,10.1093/infdis/140.3.402,Second external pool M0919
+prior-F0244,21855592,10.1016/j.vaccine.2011.08.021,Second external pool M0920
+prior-F0484,1171555,10.1016/0042-6822(75)90224-x,Second external pool M0921
+prior-F0640,6136709,10.1016/s0140-6736(83)90586-x,Second external pool M0922
+prior-F0854,28199524,10.1093/cid/cix127,Second external pool M0923
+prior-F0347,30660402,10.1016/j.vaccine.2019.01.007,Second external pool M0924
+prior-F0829,20088690,10.1086/650396,Second external pool M0925
+prior-F0579,20433807,10.1016/j.vaccine.2010.04.030,Second external pool M0926
+prior-F1501,782964,,Second external pool M0927
+prior-F0817,14523774,10.1086/378292,Second external pool M0928
+prior-F0591,23107591,10.1016/j.vaccine.2012.10.065,Second external pool M0929
+prior-F0352,8106775,10.1093/infdis/169.2.402,Second external pool M0930
+prior-F0459,8307050,10.1007/bf02098469,Second external pool M0931
+prior-F0617,8523197,10.1016/s0022-3476(95)70037-4,Second external pool M0932
+prior-F0296,20003918,10.1016/j.vaccine.2009.11.054,Second external pool M0933
+prior-F1414,19652172,10.7326/0003-4819-151-7-200910060-00142,Second external pool M0934
+prior-F1055,20559034,10.1097/qad.0b013e3283398da1,Second external pool M0935
+prior-F1338,29491280,10.2169/internalmedicine.0316-17,Second external pool M0936
+prior-F0889,606766,10.1093/infdis/136.supplement_3.s456,Second external pool M0937
+prior-F1028,8177629,10.1097/00006454-199403000-00008,Second external pool M0938
+prior-F0383,,10.1001/jama.210.8.1438,DOI redirect for E0658

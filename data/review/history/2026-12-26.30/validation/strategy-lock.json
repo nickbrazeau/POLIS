@@ -1,0 +1,27 @@
+{
+  "planned_utc": "2026-12-26T19:52:24Z",
+  "budget": {
+    "I": 250,
+    "B": 250,
+    "V": 250,
+    "H": 350
+  },
+  "strategy_sha256": "e60e9fd3ca6a8da859d579c9ec6f3f5306541fccc65068d6a33d13c1611cf807",
+  "inputs": {
+    "docs/citation-test.md": "5e927dc1fd5614926eca01d8e34d2aa145653ed1ca314bd53ae935cc19fcc490",
+    "docs/reference-reading.md": "03e6bddf43b929a98cfd0a47b33159d2bf868508b47d66405d6949ff04a6ae7a",
+    "docs/protocol.md": "caa2cb77a038cf858ea38a9669d0dc4387c0ce8336d1f38214413eaab696ebb5",
+    "data/review/history/2026-12-26.30/validation/plan.json": "a3a6ac8c85a0bcc5ce1f27a98ce65c94b3d35125e86d7c8b579e40aaaed891af",
+    "data/review/history/2026-12-26.30/validation/prior.csv": "6d52a1aab949e18f7d99f18403be30c8623b606dc752b895a96b6c8b8ee47363",
+    "data/review/history/2026-12-26.30/tracing/seeds.csv": "c68db002625c0a5243dec7be12784878fd4e9949ad139d35199854426a598bf1",
+    "data/review/history/2026-12-26.29/validation/freeze.json": "d3153e7e396c6b6a4c246ed929dc22f1836e0b253c4b6545bf1824b39ee0a6a3",
+    "data/review/history/2026-12-26.29/diagnostics/identity.json": "ec01607558b5422d2fcd8716f61f308f236e49e40a74a2725f0e8bafbf46a35d",
+    "data/review/history/2026-12-26.18/reference/freeze.json": "89a4c3f89b8884ddffdbd4bbf59a5acf6162b2be8fe0493bdf32e86dc0767c57",
+    "data/review/history/2026-12-26.1/supplement/occurrences.csv": "0affc9b09893ac08fa7cc05f6f6f001591775ceac9b48e891bb12d117561357b",
+    "data/review/vaccine_links.csv": "640d41b359a5c75bbcedcf9f5d77e5102ffdac4a48e4525257bf6a922ffe173e",
+    "data/review/history/2026-12-26.29/search/queries.csv": "f4fc26c0b251afdc8e4b1446823c2099f472a804d6d0fd77e3d2591d34190cef",
+    "data/review/history/2026-12-26.29/search/hits.csv": "d06874481d2121ebbaacd2dab171ec3ea9df2bcad30c24a0e9bea836d192da86",
+    "data/review/history/2026-12-26.29/search/run.json": "923637ee42bbe1fd5a118116c7022c2e10826d1c66e3f46aa66aa6ace2e48d52",
+    "data/review/history/2026-12-26.29/search/replication.json": "a2f66a054a7de955ac7b4f50360276b032b4a8617ce76684e1d421be2841d0f2"
+  }
+}

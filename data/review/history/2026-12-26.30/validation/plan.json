@@ -1,0 +1,17 @@
+{
+  "scope_version": "1.1",
+  "sampling_frame": "Four masked independent frames. Exclude prior families, rank within frame and era and take the union. See docs/citation-test.md.",
+  "index_cutoff": "2026-12-26",
+  "independence_check": "Independent AI source and eligibility reviewers. Earlier source pools and documented development families excluded before ranking. Assess all seed-linked families separately after locking.",
+  "strategy_reference": "The 48-query capture plus a predeclared single step backward and forward from all nonsuspended positive PubMed hits. See docs/citation-test.md.",
+  "strategy_sha256": "e60e9fd3ca6a8da859d579c9ec6f3f5306541fccc65068d6a33d13c1611cf807",
+  "supplementary_methods": {
+    "second_index": "Europe PMC title and text probes and OpenAlex text probe in 26 December capture",
+    "registry_link": "Listed results and derived PMIDs from 23 December retained trial links",
+    "data_link": "Listed GEO publication PMIDs from 23 December retained data links",
+    "backward": "Earlier backward probes plus every linked reference from the fixed seeds via iCite and Europe PMC.",
+    "forward": "Earlier forward probes plus every linked citing report from the fixed seeds via iCite and Europe PMC.",
+    "preprint": "Europe PMC preprint probe from 26 December capture",
+    "other_prespecified": "Remaining prespecified 26 December supplementary probes with PMID or DOI"
+  }
+}
