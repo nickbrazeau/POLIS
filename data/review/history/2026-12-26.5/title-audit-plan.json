@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-26",
+  "purpose": "Retrospective diagnostic only",
+  "frame": "2026-12-23.1",
+  "records": 3969,
+  "source_commit": "00219ad",
+  "seed": "POLIS-2026-12-22.2-calibration-v1",
+  "practice_id": "7e9c335c07562ca0da443bfd422010fc99808bd2548102045e4338bc4a551d6c",
+  "practice_size": 100,
+  "first_sample": 50,
+  "bootstrap": 2000,
+  "agents": {
+    "AI-S1": {
+      "provider": "OpenAI",
+      "model": "gpt-6.3-astra",
+      "settings": "Codex persistent, separate session",
+      "material_sha256": "5c0e5019bd3b94f0955efc760bbad7150e2d724bd0bc84e7444e33fb61a78548",
+      "index_sha256": "7a9800663450367756ec2728a7c4aa4ff9b77713f78dac630acbcfef332b9503"
+    },
+    "AI-S2": {
+      "provider": "OpenAI",
+      "model": "gpt-6.3-astra",
+      "settings": "Codex persistent, separate session",
+      "material_sha256": "f80cbe8611697d86635162b17c099e183f59fe0f040772b22879b14f9ecb805b",
+      "index_sha256": "874671dbffde50117c6cf8a3b14351a72c52b074c2a431b47cc962936542a4c2"
+    }
+  },
+  "instructions": "docs/title-audit.md",
+  "sha256": "c861b63b0cfcc27ce3fca0ef3162b7eae21e57a9dd3852eeb35a48ecb76281d1"
+}
