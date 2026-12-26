@@ -23,7 +23,7 @@ Of **771 active included records**, the readers agreed on the published fields i
 
 | Exposure | Records | Exposed count | Repeated count | Visits reported | Repeated profile | Open stated | Trial ID | Resource ID |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Controlled infection | 129 | 18 | 13 | 58 | 31 | 19 | 40 | 23 |
+| Controlled infection | 129 | 15 | 12 | 58 | 31 | 19 | 40 | 23 |
 | Vaccination followed by infection | 35 | 0 | 0 | 15 | 6 | 6 | 13 | 7 |
 | Assigned vaccine | 591 | 35 | 19 | 476 | 186 | 139 | 249 | 127 |
 | Facts withheld | 16 | — | — | — | — | — | — | — |

@@ -58,7 +58,14 @@ A possible missed title and an earlier inclusion without usable fields had furth
 
 ## Link to the expression file
 
-The [source comparison](host-sources.md) identified 1,581 sample rows with support for identity, repeated observations, assay provenance and reporting consistency. Also requiring independent support for the same pathway in both report and deposit leaves **417 rows from 2 series**. Of these, 116 are in the controlled infection group and 301 in the vaccination-only group. Requiring support for selection and access as well leaves 0 rows.
+The [source comparison](host-sources.md) identified 1,581 sample rows with support for identity, repeated observations, assay provenance and reporting consistency. Also requiring agreement on the pathway between the report and deposit decisions leaves **417 rows from 2 series**. Of these, 116 are in the controlled infection group and 301 in the vaccination-only group. These decisions share evidence. The deposit reviews include the named paper, and a reader can assess both. Agreement therefore cannot independently confirm the population or the link. Requiring support for selection and access as well leaves 0 rows.
+
+| Series with paired support | Parent record and group | Registration checks | Shared readers cited |
+| --- | --- | --- | --- |
+| E-MTAB-13038 | P0012 ambiguous parent or multiple studies, mixed groups or studies | NCT02755948 set aside (repeats unclear). NCT04204993 supported | AI-Q3 |
+| GSE217770 | P0102 direct identification, assigned vaccine | NCT03300050 set aside (repeats unclear) | AI-Q1 |
+
+A report group can contain more than one trial. The registry can omit the repeat measurements reported in a paper. A positive row count does not resolve those uncertainties. Shared readers are those named in the evidence pointers for both decisions.
 
 | Series | Report | Report check | Deposit check | Before | After | Groups retained |
 | --- | --- | --- | --- | --- | --- | --- |

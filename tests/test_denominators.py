@@ -159,6 +159,58 @@ class PopulationAudit(unittest.TestCase):
             self.assertEqual(r['number_scope'], reason)
             self.assertFalse(r['exposed'] or r['measured'])
 
+    def test_hold_receipt_when_only_a_subset_matches(self):
+        import record_index as ri
+
+        for pmid, claim, repeated in [('10204970', 'C069', ''), ('29362240', 'C033', '65')]:
+            record = self.records['PubMed', pmid]
+            self.assertEqual(record['analysis_claims'], [claim])
+            self.assertEqual((record['received_check'], record['exposed']), ('analysis subset', ''))
+            self.assertEqual(record['measured'], repeated)
+            self.assertIn(claim, record['count_warning'])
+            audit = next(r for r in self.audit if r['identifier'] == pmid)
+            self.assertEqual(audit['analysis_claims'], [claim])
+            self.assertEqual(audit['received'], '65' if repeated else '55')
+            with self.assertRaisesRegex(ValueError, 'cannot add'):
+                bad = dict(audit, received_result=n.RETAINED, released_exposed=audit['received'])
+                n.annotate([dict(record, exposed=audit['received'])], [bad])
+        # A separate explicit report of receipt can have the same count as the analysis.
+        positive = dict(self.records['PubMed', '29362240'], exposed='65')
+        trial = dict(
+            self.d['counts'][0],
+            claim_id='example',
+            study_ids=['P0015'],
+            population='Challenged',
+            people=65,
+            basis='Observed',
+        )
+        ri.count_context(dict(self.d, counts=[*self.d['counts'], trial]), [positive])
+        self.assertEqual(positive['analysis_claims'], [])
+
+    def test_conflicting_registrations_and_shared_report_warnings(self):
+        import record_index as ri
+
+        disputed = self.records['PubMed', '35759279']
+        self.assertEqual(
+            (disputed['registrations'], disputed['linked_registrations']), ('NCT04204493', ['NCT04204993'])
+        )
+        self.assertEqual(disputed['registration_check'], ri.CONFLICT)
+        self.assertEqual(disputed['number_scope'], ri.CONFLICT)
+        self.assertFalse(disputed['exposed'] or disputed['measured'])
+        self.assertEqual(ri.link_status({'A'}, {'B', 'C'}), ri.CONFLICT)
+        self.assertEqual(ri.link_status({'A'}, {'A', 'B'}), 'listed')
+        self.assertEqual(ri.link_status({'A', 'C'}, {'A', 'B'}), 'partial match')
+        self.assertEqual(ri.link_status(set(), {'A'}), 'catalog only')
+        shared = [r for r in self.records.values() if r['exposed'] or r['measured']]
+        self.assertEqual(len(shared), 59)
+        self.assertEqual(sum(r['id_scope'] == 'provisional record' for r in shared), 45)
+        self.assertEqual(sum(bool(r['shared_registrations']) for r in shared), 16)
+        for r in shared:
+            if r['shared_registrations']:
+                self.assertIn('overlap', r['count_warning'])
+            if r['id_scope'] == 'provisional record':
+                self.assertIn('Provisional ID', r['count_warning'])
+
     def test_cited_total_requires_item_evidence(self):
         citations = read(n.BASE / 'lines.csv', c.POINTERS)
         n.verify_numeric_anchors(self.votes, citations)

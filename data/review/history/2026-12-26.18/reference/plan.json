@@ -1,0 +1,17 @@
+{
+  "scope_version": "1.1",
+  "sampling_frame": "Protocol 1.4. See docs/reference-test.md, dated before selection. Up to 100 by source frame and publication era, then combine. No replacement.",
+  "index_cutoff": "2026-12-26",
+  "independence_check": "Separate AI source selectors and two further masked readers. Shared model family and an unblinded coordinator. Exclude development records, prior citations and documented linked families. Unrecognized overlap remains possible.",
+  "strategy_reference": "data/review/queries.csv and data/review/run.json, before panel selection.",
+  "strategy_sha256": "2bf7adcab0c6ba8cbd4c1ea253e86a430270067eb1ebdf2df7ba43cd3a121adf",
+  "supplementary_methods": {
+    "second_index": "Europe PMC title and text probes and OpenAlex text probe in 26 December capture",
+    "registry_link": "Listed results and derived PMIDs from 23 December retained trial links",
+    "data_link": "Listed GEO publication PMIDs from 23 December retained data links",
+    "backward": "Europe PMC cited reference probes from 26 December capture",
+    "forward": "Europe PMC citing report probes from 26 December capture",
+    "preprint": "Europe PMC preprint probe from 26 December capture",
+    "other_prespecified": "Remaining prespecified 26 December supplementary probes with PMID or DOI"
+  }
+}

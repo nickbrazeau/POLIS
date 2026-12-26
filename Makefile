@@ -12,6 +12,7 @@ verify: check
 	$(PYTHON) scripts/verify_manifest.py
 
 verify-edition: verify
+	$(PYTHON) scripts/reference_review.py
 	$(PYTHON) scripts/host_data.py --check
 	$(PYTHON) scripts/host_extension.py --check
 	$(PYTHON) scripts/audit_identifiers.py data/review/history/2026-12-23.1/pubmed-aliases.csv --verify

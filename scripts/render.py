@@ -379,7 +379,7 @@ def evidence_summary(d):
         f"The [source comparison](catalog/host-sources.md) finds {fmt(sum(r['consistent'] for r in technical))} rows "
         "with evidence of agreement between the named paper and deposit. Also requiring "
         "[eligibility support for both](catalog/confirmation.md#link-to-the-expression-file) leaves "
-        f"{fmt(sum(r['confirmed'] for r in linked))} rows in {len(linked)} series. These are sample counts. Reuse conditions remain unresolved.",
+        f"{fmt(sum(r['confirmed'] for r in linked))} rows in {len(linked)} series. The two decisions share evidence. These are sample counts. Reuse conditions remain unresolved.",
     ]) + ('\n\n' + extension_summary(d) if d.get('host_extension') else '') + '\n\n'
 
 
@@ -728,7 +728,7 @@ def main_catalog(d):
         '[Relationship table](relationships.csv) · [Scope worklist](scope-triage.csv) · '
         '[Interactive catalog for download](index.html) · [JSON](polis.json)',
         '## Where to start',
-        '[13 reports with repeated host data](shortlist.md) · [CSV with sources and decisions](shortlist.csv) · '
+        '[13 reports and their latest checks](shortlist.md) · [CSV with sources and decisions](shortlist.csv) · '
         '[Decision on every record](screening.csv). ' + who_decided(d),
         '[Decisions and agreement](review-findings.md) · [All POLIS IDs](record-index.csv) · '
         '[Fields by record](assessments.csv) · [Eligibility rechecks](rechecks.md) · [Unresolved evidence](follow-up.csv)',
@@ -1267,6 +1267,16 @@ def shortlist_page(d, queue):
             for row in group
         ]
 
+    def later(row):
+        if not row['report_check']:
+            return []
+        return [
+            f'- **Later report check** · {row["report_check"]}. Population check · {row["report_group"] or "outside comparison"}.',
+            f'- **Later deposit check** · {row["deposit_check"]}. Population check · {row["deposit_group"] or "outside comparison"}.',
+            f'- **Paired sample rows** · {fmt(row["paired_rows"])}. All six checks · {fmt(row["complete_rows"])}.',
+            *(['- **Context** · ' + '. '.join(row['parent_status'] + row['trial_checks']) + '.'] if row['parent_status'] else []),
+        ]
+
     def detail(row):
         order = f'{row["reading_order"]}. ' if row['reading_order'] else ''
         links = [link('PMID ' + row['pmid'], row['report_url'])]
@@ -1295,6 +1305,7 @@ def shortlist_page(d, queue):
             '\n'.join(
                 [
                     f'- **Decision.** {decision}.' + (' By AI agents.' if agents_vote(d) else ''),
+                    *later(row),
                     f'- **Check.** {row["question"]}',
                     f'- **Series.** {series}',
                     f'- **People reported.** {row["population_context"]}.',
@@ -1304,13 +1315,22 @@ def shortlist_page(d, queue):
         ]
 
     lines = [
-        GENERATED + '# Where to start: 13 reports with repeated host data',
+        GENERATED + '# Which reports and deposits support repeated host observations?',
         '[All source listings](host-inventory.csv) · [First file](host-sources.md) · [Supplement](host-extension.md) · [Pairing checks](host-appraisals.csv)',
         f'**{d["snapshot"]["version"]}** · [Download the list](shortlist.csv) · '
         '[Sample counts](../data/review/sample_sheets.csv) · '
         '[How the list was made](../docs/ai-screening.md) · [All records](screening.csv)',
-        'These reports come with the best-labeled open series that we know. Nine concern controlled infection and '
-        'four concern vaccination that a trial assigned. ' + who_decided(d),
+        'This list prioritizes visit coverage. The original reading order predates the later checks. ' + who_decided(d),
+        *([
+            f'The report check set aside **{sum(r["report_check"] == "set aside" for r in active)} of {len(active)} papers**. '
+            f'**{sum(bool(r["paired_rows"]) for r in active)} series** have any sample rows with [paired support](confirmation.md#link-to-the-expression-file). '
+            'Both checks can use the same paper. The study or registration can remain uncertain. A dash means no sample comparison. '
+            'Zero means there was a comparison and no rows met the specified criteria.',
+            table(['Report', 'Paper check', 'Deposit check', 'Paired rows', 'All six checks'], [
+                [link(r['name'], '#pmid-' + r['pmid']), r['report_check'], r['deposit_check'], fmt(r['paired_rows']),
+                 fmt(r['complete_rows'])] for r in active
+            ]),
+        ] if d.get('host_inventory') else []),
         '## Controlled influenza infection',
         f'These {len(infection)} reports cover all {len(covered)} controlled infection records in the catalog that '
         'have an open primary dataset.',

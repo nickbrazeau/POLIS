@@ -3,14 +3,14 @@
 
 [Reported counts and check results](denominator-checks.csv) · [Supported records](confirmed-records.csv) · [Rules](../docs/denominator-review.md) · [Earlier population claims](population-checks.md)
 
-Of the **358 records** in the [narrower comparison](confirmation.md), **32** have a reproduced count of people with repeated observations. **61** have at least one reproduced population count and **24** have both. These figures count records. The same people may appear in several records.
+Of the **358 records** in the [narrower comparison](confirmation.md), **31** have a reproduced count of people with repeated observations. **59** have at least one reproduced population count and **22** have both. These figures count records. The same people may appear in several records.
 
 | Earlier pathway | Records | With received count | With repeated count | With both counts |
 | --- | --- | --- | --- | --- |
-| Controlled infection | 90 | 18 | 13 | 9 |
+| Controlled infection | 90 | 15 | 12 | 7 |
 | Vaccination then controlled infection | 20 | 0 | 0 | 0 |
 | Assigned vaccination alone | 248 | 35 | 19 | 15 |
-| Overall | 358 | 53 | 32 | 24 |
+| Overall | 358 | 50 | 31 | 22 |
 
 Each count column shows the number of records with the indicated field. Received requires an explicit count of people who received the qualifying intervention. Repeated requires an explicit count in the same group with linked measurements at two or more times. Blank means no number was released. Never substitute enrollment, samples, visits, people with an outcome or the number completing follow-up.
 
@@ -31,10 +31,15 @@ After an independent AI review of the count audit, POLIS limited participant cou
 
 The deposit records retain their original readings in this audit. A study total cannot establish who appears in the deposited measurements. For instance, GSE74975 and GSE230494 have different [study units](../data/counts.csv) and [sample label totals](../data/review/sample_sheets.csv). Never substitute one for the other. PMID 28595644 has two study links and distinct trial and profiling totals. See the [scope record](../docs/count-scope.md).
 
+Of the 59 records with at least one released count, 45 have a provisional ID for one record and 16 cite a registration shared with other included records. The two groups can overlap. Check `id_scope`, `shared_registrations` and `count_warning` before comparing numbers. One connected trial can have several report-specific populations.
+
+POLIS also withholds receipt totals that coincide with an analysis subset without matching exposure evidence in the typed claims. A disjoint registration prevents release of both counts. [See the source checks](../docs/count-scope.md#checks-against-earlier-claims).
+
 ## What happened to the earlier counts?
 
 | Outcome | Received | Repeated |
 | --- | --- | --- |
+| Analysis subset | 2 | 0 |
 | Count unclear | 108 | 95 |
 | Deposit coverage unverified | 9 | 2 |
 | Different count | 8 | 3 |
@@ -44,7 +49,8 @@ The deposit records retain their original readings in this audit. A study total 
 | Multiple study IDs | 2 | 2 |
 | New lead | 1 | 3 |
 | No earlier count | 138 | 190 |
-| Reproduced | 53 | 32 |
+| Registration conflict | 1 | 1 |
+| Reproduced | 50 | 31 |
 
 A value requires the same pathway and exact reproduction of the earlier number. A new lead is a number offered for an initially empty field. It remains outside the export. The group-specific checks for P0092 and P0101 take precedence over agreement on a mixed total. A lack of support in the selected text does not demonstrate that a reported value was wrong.
 

@@ -47,6 +47,7 @@ OUT = (
     'repeated_result',
     'released_exposed',
     'released_measured',
+    *ri.CONTEXT,
 )
 PRIMARY = 'supported records'
 FURTHER = 'additional controlled infection'
@@ -84,6 +85,8 @@ def number_scope(record, group_result):
         return MULTIPLE
     if len(split(record['registrations'])) > 1:
         return REGISTRATIONS
+    if record.get('registration_check') == ri.CONFLICT:
+        return ri.CONFLICT
     if record['database'] not in ('PubMed', 'ClinicalTrials.gov'):
         return DEPOSIT
     return REPORT
@@ -236,6 +239,8 @@ def field_decision(original, answer, field, stage):
         return 'different count', ''
     if scope != REPORT:
         return scope, ''
+    if field == 'exposed' and original.get('analysis_claims'):
+        return 'analysis subset', ''
     return RETAINED, old
 
 
@@ -314,6 +319,7 @@ def reconcile(d, items, votes, registry, history=None, *, pointers=None):
                 second=' '.join(second[f] for f in QUESTIONS),
                 differences=differences,
                 adjudicated=fields,
+                **{name: current.get(name, [] if name in ('linked_registrations', 'shared_registrations', 'analysis_claims') else '') for name in ri.CONTEXT},
                 **values,
             )
         )
@@ -360,7 +366,9 @@ def annotate(rows, audit):
                     and row['pathway'] == c.EXPOSURES.get(check['group'])
                     and check['study_ids'] == row['study_ids']
                     and check['group_check'] == SAME
-                    and check['number_scope'] == number_scope(row, SAME) == REPORT,
+                    and check['number_scope'] == number_scope(row, SAME) == REPORT
+                    and (field != 'exposed' or not row['analysis_claims'])
+                    and subset(row, ri.CONTEXT) == subset(check, ri.CONTEXT),
                     'Population audit cannot add a value or use a different group',
                 )
             else:
@@ -376,6 +384,7 @@ def findings(rows):
     changed = sum(bool(r['differences']) for r in rows)
     with_counts = sum(bool(r['released_exposed'] or r['released_measured']) for r in primary)
     both = sum(bool(r['released_exposed'] and r['released_measured']) for r in primary)
+    numeric = [r for r in primary if r['released_exposed'] or r['released_measured']]
     results = {f: Counter(r[f + '_result'] for r in primary) for f in ('received', 'repeated')}
     groups = {
         'infection': 'Controlled infection',
@@ -442,6 +451,13 @@ def findings(rows):
         'measurements. For instance, GSE74975 and GSE230494 have different [study units](../data/counts.csv) and '
         '[sample label totals](../data/review/sample_sheets.csv). Never substitute one for the other. '
         'PMID 28595644 has two study links and distinct trial and profiling totals. See the [scope record](../docs/count-scope.md).',
+        f'Of the {len(numeric)} records with at least one released count, '
+        f'{sum(r["id_scope"]=="provisional record" for r in numeric)} have a provisional ID for one record and '
+        f'{sum(bool(r["shared_registrations"]) for r in numeric)} cite a registration shared with other included records. '
+        'The two groups can overlap. Check `id_scope`, `shared_registrations` and `count_warning` before comparing numbers. '
+        'One connected trial can have several report-specific populations.',
+        'POLIS also withholds receipt totals that coincide with an analysis subset without matching exposure evidence in the '
+        'typed claims. A disjoint registration prevents release of both counts. [See the source checks](../docs/count-scope.md#checks-against-earlier-claims).',
         '## What happened to the earlier counts?',
         table(
             ['Outcome', 'Received', 'Repeated'],

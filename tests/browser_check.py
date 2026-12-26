@@ -174,10 +174,23 @@ def verify(page, width, deep=False):
     assert rows() == len(active) == 13
     assert page.locator('#reset').is_disabled()
     assert 'GSE73072' in page.locator('#results tbody tr').first.inner_text()
+    assert 'Paper · set aside' in page.locator('#results tbody tr').first.inner_text()
+    page.locator('#filter2').select_option('set aside')
+    assert rows() == sum(r['report_check']=='set aside' for r in active)
+    page.locator('#reset').click()
+    page.locator('#filter3').select_option('Paired support')
+    assert rows() == sum(bool(r['paired_rows']) for r in active) == 2
+    assert '116 paired rows' in page.locator('#results').inner_text()
+    page.locator('#results details summary').first.click()
+    assert 'mixed groups or studies' in page.locator('#results').inner_text()
+    layout()
+    page.locator('#reset').click()
     if deep:
         with save('#export').open(encoding='utf-8-sig', newline='') as handle:
             selected = list(csv.DictReader(handle))
         assert [r['pmid'] for r in selected] == [r['pmid'] for r in active]
+        with (ROOT/'catalog/shortlist.csv').open(encoding='utf-8',newline='') as fh:
+            assert selected==[r for r in csv.DictReader(fh) if r['reading_order']]
     numbers = page.locator('.stats b').all_inner_texts()
     live = sum(r['active']=='yes' and r['outcome']=='include' for r in DATA['assessments'])
     assert numbers == [str(n) for n in (kinds['Challenge'], kinds['Vaccine'], live)]
@@ -266,6 +279,9 @@ def verify(page, width, deep=False):
     assert int(page.locator('#counter b').inner_text()) == len(diffs)
     assert 'Later check · different pathway' in page.locator('#results').inner_text()
     page.locator('#filter9').select_option('same pathway')
+    page.locator('#filter10').select_option('registration conflict')
+    assert rows()==1 and 'Reported registration differs' in page.locator('#results').inner_text()
+    layout()
     page.locator('#filter10').select_option('deposit coverage unverified')
     deposits = [r for r in supported if r['number_scope'] == 'deposit coverage unverified']
     assert int(page.locator('#counter b').inner_text()) == len(deposits)

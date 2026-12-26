@@ -32,6 +32,10 @@ Eight further Codex sessions, AI-Q1 through AI-Q8, gave two readings to each of 
 
 AI-N1 and AI-N2 each assessed 418 [population records](denominator-review.md) without the earlier numbers or one another’s responses. AI-N3 resolved 41 cases after reading the evidence. The [count audit](../catalog/denominator-checks.md) distinguishes agreement on a group from agreement on an actual denominator. All three sessions used OpenAI Codex. An additional Codex reviewer checked the published outputs at `5596980`. The [resulting release restriction](count-scope.md) separates agreement on numbers from the scope of the underlying group. It changes no votes.
 
+**Further checks on 26 December.** An independent OpenAI Codex review at `e14ca5a` found two analysis subsets, a registration conflict, evidence shared between reports and deposits and a shortlist that obscured later findings. The [scope notes](count-scope.md#checks-against-earlier-claims) and [updated list](../catalog/shortlist.md) preserve the distinctions. No earlier vote changed.
+
+**External bibliography.** Two separate OpenAI Codex agents selected public sources A and B. AI-L1 and AI-L2 read 492 masked files in different orders. AI-L3 adjudicated 52 differences after seeing the same evidence and anonymous opinions. All five used gpt-6.3-astra. The coordinator reconciled identifiers, created the numbered materials, recorded the [lock](../data/review/history/2026-12-26.18/reference/freeze.json) and did not vote. A separate AI audit reviewed the sample and exclusions before scoring. See the [criteria](reference-reading.md), [selection, concentration and limitations](reference-sources.md) and [all votes](../data/review/history/2026-12-26.18/reference/readings.csv). No eligible comparison record received human review.
+
 ## Who does what
 
 The repository owner chose the scope, the AI-assisted process and the AI reviewers. That is not a scientific approval of the results. Agents fill the working roles. Nobody fills the roles that need a person.

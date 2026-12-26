@@ -1,5 +1,11 @@
 # Release history
 
+## 2026-12-26.18 · Show the later evidence on the shortlist and lock the reference panel
+
+- After a further independent review, [withhold two subset counts and two fields in a report with conflicting registry IDs](docs/count-scope.md#checks-against-earlier-claims). Of 358 supported records, 50 retain a receipt count, 31 a repeated-measurement count and 22 both. Show provisional IDs and shared registrations.
+- Place [later checks and paired sample counts](catalog/shortlist.md) alongside the original shortlist and add browser filters. Report the evidence and reviewers shared between the deposit and publication, parent-study uncertainty and registration checks.
+- Lock the [external bibliography](docs/reference-sources.md) before comparing it to the search. Two source selectors found 889 entries. Two other agents read the 492 selected publications and a third resolved 52 differences. The 73 eligible reports outside previous work include one controlled infection report. The sample falls short of the overall and early-era goals.
+
 ## 2026-12-26.17 · Compare the sources in one place
 
 - Combine the original source inventory, supplement, primary public listing plan and supported repository records into [one table](catalog/host-inventory.csv) with 38 entries. Show measured rows separately from paired support, open listings and reuse decisions.

@@ -159,6 +159,7 @@ function traceReview(r){
     ${note.map(n=>sub(n)).join('')}${sub(r.sources)}${sub(r.locator)}
     ${r.citation_only_ids.length?sub('Citation only · '+r.citation_only_ids.join(', ')):''}
     ${r.report_only_refs.length?sub('Report references outside study mapping · '+r.report_only_refs.join(', ')):''}
+    ${r.linked_registrations?.length?sub('Catalog registrations · '+r.linked_registrations.join(', ')):''}
     ${r.cites_publications.length?sub('Cites these publications')+r.cites_publications.map(p=>external('https://pubmed.ncbi.nlm.nih.gov/'+p+'/','PMID '+p)).join(' · '):''}
     ${r.cited_by_sources.length?sub('Cited by · '+r.cited_by_sources.join(', '))+external('publication-links.csv','Citation ledger'):''}
     ${r.received_check?sub('Population scope · '+r.number_scope)+sub('Received · '+r.received_check)+sub('Repeated · '+r.repeated_check)+external('denominator-checks.md','How counts were checked'):''}
@@ -179,6 +180,7 @@ function extraction(r){
   return (r.confirmed_fields==='yes'?'<b>Supported in the stricter check</b><br>':'')+
     e(paths[r.pathway])+(r.confirmed_fields==='yes'?sub('Later check · '+r.group_check):'')+
     sub(plain(r.measures))+sub(counts.join(' · '))+(r.count_note?sub(r.count_note):'')+
+    (r.count_warning&&(r.exposed||r.measured||r.analysis_claims.length||r.registration_check==='registration conflict')?sub(r.count_warning):'')+
     `<details><summary>Reported fields</summary>${sub(plain(r.specimens))}${sub(plain(r.assignment))}${sub(data.join(' · '))}
     ${r.profile_repeated?sub('Repeated profile · '+plain(r.profile_repeated)):''}
     ${sub('Extraction · '+r.extraction)}</details>`;
@@ -216,7 +218,7 @@ const hostPair = r => {
   return '<strong>'+fmt(r.confirmed)+' rows</strong>'+sub(r.comparison)+
     (r.confirmed_groups.length?links(r.confirmed_groups):'')+
     '<details><summary>Comparison</summary>'+sub(fmt(r.consistent)+' before checking both records')+
-    sub(fmt(r.complete)+' with support across all six domains')+'</details>';
+    sub(fmt(r.complete)+' with support across all six domains')+qualification(r)+'</details>';
 };
 function hostTotal(rows) {
   const total=(subset,field)=>fmt(subset.reduce((sum,r)=>sum+(r[field]||0),0));
@@ -229,36 +231,49 @@ function hostTotal(rows) {
     card('Vaccine supplement',total(extra,'retained'),'separate sample rows')+
     card('No local rows',fmt(rows.filter(r=>!r.retained).length),'source listings')+'</div>';
 }
+const pairResult = r => r.paired_rows==null?'No sample comparison':
+  r.paired_rows?'Paired support':'No paired support';
+const qualification = r =>
+  (r.shared_material?sub('The deposit review also used this report.'):'')+
+  (r.parent_status?.length?sub(r.parent_status.join(' · ')):'')+
+  (r.trial_checks?.length?sub(r.trial_checks.join(' · ')):'');
 const views = {
   shortlist: {
     label:'Shortlist', rows:db.reading_list, noun:'reports', preset:{0:'Current list'},
-    help:`<strong>Coverage</strong> counts the labels with a reference visit and two later visits in one series.
+    help:`<strong>The original order reflects visit coverage.</strong> Use the later paper and deposit checks to choose what to read.
+      Paired support counts sample rows, including repeat visits. The two checks can share a source.
+      ${external('confirmation.md','Compare eligibility evidence')}
       AI agents made the decisions. No person has checked them. ${external(reviewURL('docs/ai-screening.md'),'How the list was made')} · ${external('host-sources.md','Source checks for the expression file')} · <button class="linkbutton" data-tab="files">Compare host data</button>`,
     placeholder:'Search by study, PMID, trial, series or profile',
     filters:[
       filter('All reports', r=>[r.reading_order?'Current list':null,r.track],
         ['Current list',...new Set(db.reading_list.map(r=>r.track))]),
       filter('All exposures', r=>r.exposure),
+      filter('Paper check',r=>r.report_check),filter('Sample comparison',pairResult),
     ],
     heads:['Order','Report','Profile','Coverage','What to check'],
     keys:['reading_order','name','profile',r=>r.person_labels ? r.reference_plus_two/r.person_labels : null,'question'],
     cells:r=>[
       (r.reading_order?`<b class="position">${e(r.reading_order)}</b>`:'')+tag(r.track)+sub(r.exposure),
-      `<strong>${e(r.name)}</strong>`+sub(stages[r.stage]+' · '+r.status.replaceAll('_',' '))+
+      `<strong>${e(r.name)}</strong>`+sub('Original · '+r.status.replaceAll('_',' '))+
+        (r.report_check?tag('Paper · '+r.report_check)+sub(r.report_group):'')+
         external(r.report_url,'PMID '+r.pmid)+'<br>'+(links(r.study_ids)||sub('New lead')),
       e(r.profile)+(r.study_ids.length?sub(strains(r).join(' · ')):'<br>')+external(r.source_url,r.accession)+
+        (r.deposit_check?sub('Deposit · '+r.deposit_check)+sub(r.deposit_group):'')+
         (r.trial?'<br>'+external(r.trial_url,r.trial):'')+
         (r.companion?sub('Separate series')+external(r.companion_url,r.companion)+sub('Possible groups')+links(r.companion_ids):''),
       (r.person_labels?`<strong>${fmt(r.reference_plus_two)} of ${fmt(r.person_labels)}</strong>`+
         sub((r.distinct_pairs/r.person_labels).toFixed(1)+' visits each')+
         sub(fmt(r.distinct_pairs)+' person visits in '+fmt(r.samples)+' rows'):'<span class="muted">—</span>')+
-        sub('Subject key · '+r.label_basis),
-      e(r.question)+sub(r.population_context)+`<details><summary>Evidence</summary>${e(r.locator)}</details>`
+        sub('Subject key · '+r.label_basis)+
+        (r.paired_rows==null?sub('No sample comparison'):
+          '<strong>'+fmt(r.paired_rows)+' paired rows</strong>'+sub(fmt(r.complete_rows)+' across all six checks')),
+      e(r.question)+sub(r.population_context)+`<details><summary>Evidence</summary>${e(r.locator)}${qualification(r)}</details>`
     ],
   },
   files: {
     label:'Host data', rows:hostSources, noun:'source listings',
-    help:`<strong>Compare sources across two separate local files.</strong> Row counts include repeated observations. Paired support requires a consistent link and eligibility support in both the named paper and the deposit. It applies only to the first file. A citation alone cannot establish shared participants or permission.
+    help:`<strong>Compare sources across two separate local files.</strong> Row counts include repeated observations. Paired support requires a consistent link and eligibility support in both the named paper and the deposit. These decisions share evidence. It applies only to the first file. A citation alone cannot establish shared participants or permission.
       ${external('host-sources.md','First file')} · ${external('host-extension.md','Vaccine supplement')} · ${external('host-inventory.csv','All listings')}
       <div id="file-totals"></div>`,
     placeholder:'Find a series, POLIS ID, report or reason for exclusion',

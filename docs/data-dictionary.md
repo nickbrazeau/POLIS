@@ -115,7 +115,9 @@ Use `database` with `identifier` as the key. A report and its repository entry e
 | `citation_only_ids`, `report_only_refs` | Earlier registration links marked separate, conflicting or related, and references kept at report level outside the proposed group. These identifiers remain visible without creating new group memberships. |
 | `count_note` | Reason for withholding combined counts in a paper that covers different exposures or trials. Use the underlying group-specific evidence where available. |
 | `group_check` | Whether the later population reading identifies the same exposure as the earlier comparison. The four disagreements on a definite pathway appear in the [count audit](../catalog/denominator-checks.md). |
-| `number_scope` | [Population scope](count-scope.md) for reporting a participant count. A single report or registration link passes the scope restriction. Each number must also have its own support. |
+| `number_scope` | [Population scope](count-scope.md) for reporting a participant count. Each number must also have its own support. |
+| `id_scope`, `linked_registrations`, `registration_check`, `shared_registrations` | Distinguish a provisional record from a linked group. Compare a report’s trial IDs to the curated links and flag other included records sharing a registration. A disjoint comparison withholds both population counts. |
+| `analysis_claims`, `count_warning` | Matching analysis-only claim IDs and population scope warnings. A matching analysis count without a matching receipt claim withholds the report-level receipt field. See [the comparison](count-scope.md#checks-against-earlier-claims). |
 | `received_check`, `repeated_check` | [Check of explicitly reported counts](../catalog/denominator-checks.md) against a second set of readings. Only `reproduced` can release a number. The assessment archive retains original opinions. An empty status means the record was outside the additional check. |
 | `cites_publications`, `cited_by_sources` | Direction of [publication links](../catalog/publication-links.csv) from the GEO and registry files. A citation does not grant a study ID or verify participant overlap. |
 
@@ -136,6 +138,10 @@ In [trial results](../catalog/trial-results.csv), `has_results` is the registry 
 [Links for these series](../catalog/host-extension-links.csv) give the basis and direction of each comparison. `citation` identifies a captured GEO reference. `accession_in_report` is yes for a match in the retained report fields, `no retained match` for fields with no such match, `not assessed` for unavailable extractions and blank for another type of source. `shared_accessions` and `shared_registrations` record intersections of earlier retained fields. `title_match` identifies a bibliographic lead alone. `target_check` and `group_check` report the target record’s review status. No sample assignment follows from these links.
 
 ## Combined source inventory
+
+[Later checks on the shortlist](../catalog/shortlist.csv) retain `stage` and `status` from the original review. `report_check` and `deposit_check` are the subsequent eligibility results. `report_group` and `deposit_group` compare exposure groups on the separate population reading. `paired_rows` counts sample rows with source agreement and eligibility support on both sides. `complete_rows` also requires all six source checks. Zero means that a comparison was performed and no rows qualified. An empty field means there is no comparison.
+
+[Host confirmation](../catalog/host-confirmation.csv) and the inventory identify shared evidence in `shared_material`, readers cited on both sides in `common_readers`, the parent and arm assessments in `parent_status` and separate registry results in `trial_checks`. A report used to interpret the deposit is a common information source.
 
 [Host data](../catalog/host-inventory.csv) takes the union of the 16 first comparison sources, nine supplementary series, 18 primary public worklist entries and 26 supported repository records. The inventories overlap. The resulting 38 rows use the accession as the key after checking that its review record is unique.
 

@@ -16,12 +16,18 @@ from vaccine_links import CITATIONS
 
 CITATION = (*review.KEY, 'short_title', 'journal', 'published', 'doi', 'pmcid', 'captured_utc')
 MAPPING = (*review.KEY, 'study_ids', 'relationship', 'locator')
+CONTEXT = (
+    'id_scope', 'linked_registrations', 'registration_check', 'shared_registrations',
+    'analysis_claims', 'count_warning',
+)
+CONFLICT = 'registration conflict'
 OUT = (
     *review.RESULT, *CITATION[2:-1], 'study_ids', 'relationship', 'locator', 'related_ids',
     'archived_extraction', 'eligibility_check', 'retained_fields',
     'confirmation', 'confirmation_reasons', 'confirmed_fields',
     'citation_only_ids', 'report_only_refs', 'count_note', 'cites_publications', 'cited_by_sources',
     'received_check', 'repeated_check', 'group_check', 'number_scope',
+    *CONTEXT,
 )
 INDEX = (
     'polis_id',
@@ -248,6 +254,70 @@ def attach_citations(d, rows):
         r['cited_by_sources'] = sorted(incoming[k])
 
 
+def registration_ids(row):
+    ids = set(review.split(row['registrations']))
+    if row['database'] in ('ClinicalTrials.gov', 'EudraCT', 'CTIS', 'ISRCTN'):
+        ids.add(row['identifier'])
+    return ids
+
+
+def count_context(d, rows):
+    """Report links and typed populations qualify the meaning of a reproduced number."""
+    curated = defaultdict(set)
+    for r in d['registrations']:
+        if r['relationship'] == 'Linked':
+            curated[r['polis_id']].add(r['identifier'])
+    for r in d['shortlist']:
+        if r['pmid'] in FOCUS and r['trial']:
+            curated[FOCUS[r['pmid']]].add(r['trial'])
+    links = defaultdict(set)
+    for r in rows:
+        if r['active'] == 'yes' and r['outcome'] == 'include':
+            for token in registration_ids(r):
+                links[token].add(record_key(r))
+    claims = defaultdict(list)
+    for r in d['counts']:
+        if r['basis'] == 'Observed' and len(r['study_ids']) == 1:
+            claims[r['study_ids'][0]].append(r)
+    for r in rows:
+        ids = r['study_ids']
+        reported = registration_ids(r)
+        linked = set().union(*(curated[i] for i in ids))
+        shared = sorted(t for t in reported if links[t] - {record_key(r)})
+        flag = link_status(reported, linked)
+        provisional = r['relationship'] == ADDED
+        r['id_scope'] = ('provisional record' if provisional else 'multiple links' if len(ids)>1 else
+                         'report group' if r['relationship']==FOCUSED else 'catalog link' if ids else 'unlinked')
+        r['linked_registrations'] = sorted(linked)
+        r['registration_check'] = flag
+        r['shared_registrations'] = shared
+        r['analysis_claims'] = []
+        if len(ids) == 1 and r.get('exposed'):
+            same = [x for x in claims[ids[0]] if str(x['people']) == r['exposed']]
+            kind = 'Vaccinated' if r['pathway']=='vaccine' else 'Challenged'
+            if not any(x['population'] == kind for x in same):
+                r['analysis_claims'] = sorted(x['claim_id'] for x in same if x['population']=='Analyzed')
+        notes = []
+        if flag == CONFLICT:
+            notes.append('Reported registration differs from the linked register. Counts withheld.')
+        if r['analysis_claims']:
+            notes.append('Receipt withheld. The same number describes an analysis subset in '
+                         + ', '.join(r['analysis_claims']) + '.')
+        if provisional:
+            notes.append('Provisional ID for this record only.')
+        if shared:
+            notes.append('Other included records cite ' + ', '.join(shared) + '. Check for overlap.')
+        r['count_warning'] = ' '.join(notes)
+
+
+def link_status(reported, linked):
+    if not reported or not linked:
+        return 'reported only' if reported else 'catalog only' if linked else 'no registration'
+    if not reported & linked:
+        return CONFLICT
+    return 'listed' if reported <= linked else 'partial match'
+
+
 def released(d, rows, folder=review.FOLDER):
     """Historical link membership stays explicit. Only active evidence supports current connections."""
     keys = {record_key(r) for r in rows}
@@ -275,6 +345,7 @@ def released(d, rows, folder=review.FOLDER):
                 other.update(candidates[item])
         r['related_ids'] = sorted(other - set(r['study_ids']))
     attach_citations(d, result)
+    count_context(d, result)
     return result
 
 

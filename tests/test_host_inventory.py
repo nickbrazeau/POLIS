@@ -17,6 +17,36 @@ class HostInventory(unittest.TestCase):
         cls.rows = cls.d['host_inventory']
         cls.sources = indexed(cls.rows, 'accession')
 
+    def test_shortlist_records_later_findings_and_uses_correct_paper(self):
+        import shortlist
+
+        rows = [r for r in self.d['reading_list'] if r['reading_order']]
+        self.assertEqual(sum(r['report_check'] == 'set aside' for r in rows), 6)
+        self.assertEqual(sum(r['paired_rows'] is None for r in rows), 2)
+        self.assertEqual(sum(r['paired_rows'] == 0 for r in rows), 9)
+        self.assertEqual([r['paired_rows'] for r in rows if r['paired_rows']], [116, 301])
+        self.assertTrue(all(r['complete_rows'] in (None, 0) for r in rows))
+        for r in rows:
+            self.assertEqual(set(r), set(shortlist.FIELDS))
+            s = self.sources[r['accession']]
+            self.assertEqual(r['deposit_check'], s['record_check'])
+            self.assertEqual(r['deposit_group'], s['group_check'])
+            self.assertEqual(r['paired_rows'], s['confirmed'])
+        stale = [dict(r, named_report='10') if r['accession'] == 'GSE73072' else r for r in self.rows]
+        with self.assertRaisesRegex(ValueError, 'different report'):
+            shortlist.with_findings(dict(self.d, host_inventory=stale))
+
+    def test_shared_evidence_is_explicit(self):
+        for acc, reviewer, trial in [
+            ('E-MTAB-13038', 'AI-Q3', 'NCT02755948'),
+            ('GSE217770', 'AI-Q1', 'NCT03300050'),
+        ]:
+            row = self.sources[acc]
+            self.assertEqual(row['common_readers'], [reviewer])
+            self.assertEqual(row['shared_material'], 'linked report in deposit review')
+            self.assertIn(trial + ' set aside (repeats unclear)', row['trial_checks'])
+        self.assertIn('mixed groups or studies', ' '.join(self.sources['E-MTAB-13038']['parent_status']))
+
     def test_complete_union_with_no_duplicate_resources(self):
         self.assertEqual(len(self.sources), 38)
         old = {r['accession'] for r in self.d['host_sources']}

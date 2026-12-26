@@ -1,0 +1,297 @@
+family_id,pmid,doi,exposure
+F0518,,10.1038/s41541-026-01601-x,benchmark register / source register
+F0524,,10.1038/s41597-026-08752-5,benchmark register / source register
+F0616,,10.1093/ofid/ofz360.2425,benchmark register / source alias register
+F0729,,10.12688/f1000research.162267.1,benchmark register / source register
+F0624,10204970,10.1097/00006842-199903000-00009,benchmark register / source register
+F0545,10353855,10.1086/314823,benchmark register / source register
+F0455,10359884,10.1016/s0091-6749(99)70177-6,source register
+F0653,10390212,10.1128/aac.43.7.1616,benchmark register / source register
+F0546,10438343,10.1086/314938,benchmark register / source register
+F0387,10517426,10.1001/jama.282.13.1240,benchmark register / source register
+F0354,10580204,10.1016/s0264-410x(99)00334-5,benchmark register / source register
+F0532,1083484,10.1056/nejm197605272942204,benchmark register / source register
+F0623,10890787,10.1097/00005537-199902000-00027,benchmark register / source register
+F0481,10996490,10.1016/s0385-8146(00)00075-4,benchmark register / source register
+F0612,1107299,10.1093/jac/1.suppl_4.87,benchmark register / source register
+F0717,11075941,10.1177/135965350000500305,benchmark register / source register
+F0749,11130213,10.1592/phco.20.19.1417.34865,source register
+F0547,11170976,10.1086/318537,benchmark register / source register
+F0787,1126573,,source register
+F0395,11424113,10.1002/jmv.1045,benchmark register / source register
+F0484,11686422,10.1016/s1081-1206(10)62244-2,source register
+F0485,11770697,10.1016/s1081-1206(10)62263-6,benchmark register / source register
+F0576,1202110,10.1093/infdis/132.6.652,benchmark register / source register
+F0654,1211921,10.1128/aac.8.6.684,benchmark register / source register
+F0791,1221704,,source register
+F0728,12645994,10.1208/ps040422,source register
+F0684,1270590,10.1128/jcm.3.3.223-226.1976,benchmark register
+F0719,12731753,,benchmark register / source register
+F0378,13475045,10.1001/jama.1957.02980290006002,source register
+F0793,14274988,,benchmark register
+F0782,14295514,10.7326/0003-4819-62-6-1307,benchmark register / source register
+F0500,14334358,10.1038/206041a0,benchmark register
+F0486,14533659,10.1016/s1081-1206(10)63529-6,benchmark register / source register
+F0483,14582815,10.1016/s1081-1206(10)61683-3,source register
+F0794,15088780,,source register
+F0427,1522795,10.1016/0882-4010(92)90003-7,source register
+F0685,1551982,10.1128/jcm.30.3.655-662.1992,benchmark register / source register
+F0718,16430195,,benchmark register / source register
+F0660,16558116,10.1128/iai.10.5.996-1002.1974,benchmark register / source register
+F0713,16695243,10.1172/jci101633,benchmark register
+F0430,17055218,10.1016/j.bbi.2006.09.002,benchmark register / source register
+F0626,17101814,10.1097/01.psy.0000245867.92364.3c,benchmark register / source register
+F0560,18230677,10.1093/aje/kwm375,benchmark register / source register
+F0404,1863223,10.1007/bf01314321,benchmark register
+F0561,18974084,10.1093/aje/kwn259,source register
+F0449,19368793,10.1016/j.vaccine.2009.02.061,benchmark register / source register
+F0436,19664979,10.1016/j.chom.2009.07.006,benchmark register / source register
+F0711,2024815,10.1164/ajrccm/143.5_pt_1.1062,benchmark register / source register
+F0632,20643599,10.1109/tbme.2010.2059702,benchmark register / source register
+F0723,20961438,10.1186/1756-0500-3-264,source register
+F0775,21018818,,benchmark register
+F0721,21062443,10.1186/1471-2105-11-552,source register
+F0590,2153185,10.1093/infdis/161.1.22,benchmark register / source register
+F0731,21901105,10.1371/journal.pgen.1002234,benchmark register / source register
+F0734,22039424,10.1371/journal.pone.0025797,source register
+F0605,22131338,10.1093/infdis/jir701,source register
+F0509,22286307,10.1038/nm.2612,benchmark register / source register
+F0770,22311616,10.3851/imp2062,benchmark register
+F0565,22441650,10.1093/cid/cis327,source register
+F0445,22531678,10.1016/j.tmaid.2012.03.008,benchmark register / source register
+F0403,2310304,10.1007/bf01310701,benchmark register / source register
+F0397,231094,10.1002/jmv.1890040102,source register
+F0591,2324538,10.1093/infdis/161.5.869,benchmark register / source register
+F0735,23326326,10.1371/journal.pone.0052198,benchmark register / source register
+F0722,23506672,10.1186/1471-2105-14-99,benchmark register
+F0417,2353803,10.1016/0166-3542(90)90026-4,benchmark register / source register
+F0736,23658773,10.1371/journal.pone.0062778,source register
+F0648,23669386,10.1128/aac.02440-12,source register
+F0727,23704802,10.1198/jasa.2011.ap10611,benchmark register / source register
+F0645,24048524,10.1126/scitranslmed.3006280,benchmark register / source register
+F0444,24140015,10.1016/j.jcv.2013.09.015,benchmark register / source register
+F0606,24415790,10.1093/infdis/jit650,source register
+F0607,24495909,10.1093/infdis/jiu079,benchmark register / source register
+F0631,24678238,10.1109/msp.2011.943009,benchmark register / source register
+F0608,25281755,10.1093/infdis/jiu539,benchmark register / source register
+F0408,25345603,10.1007/s00109-014-1212-8,source register
+F0566,25416753,10.1093/cid/ciu924,source register
+F0707,2559360,10.1159/000118558,source register
+F0725,25645025,10.1186/s12985-015-0240-5,benchmark register / source register
+F0416,2596839,10.1016/0166-3542(89)90067-3,source register
+F0659,25994549,10.1128/cvi.00098-15,source register
+F0659,26084515,10.1128/cvi.00101-15,source register
+F0737,26193668,10.1371/journal.pone.0132259,benchmark register / source register
+F0634,26506932,10.1111/cei.12736,benchmark register / source register
+F0539,26755593,10.1073/pnas.1519690113,benchmark register / source register
+F0738,26761707,10.1371/journal.pone.0145902,benchmark register / source register
+F0724,26801061,10.1186/s12859-016-0889-9,benchmark register / source alias register / source register
+F0615,26933666,10.1093/ofid/ofw007,benchmark register / source register
+F0694,27094330,10.1128/mbio.00417-16,benchmark register / source register
+F0415,2712549,10.1016/0166-3542(89)90018-1,benchmark register / source register
+F0441,27208631,10.1016/j.ijid.2016.05.013,benchmark register
+F0739,27280602,10.1371/journal.pone.0157211,source register
+F0609,27354365,10.1093/infdis/jiw262,source register
+F0690,27707932,10.1128/jvi.01657-16,benchmark register
+F0740,28005959,10.1371/journal.pone.0163089,benchmark register / source register
+F0744,28170438,10.1371/journal.ppat.1006203,benchmark register
+F0438,28238698,10.1016/j.ebiom.2017.02.015,benchmark register / source register
+F0766,28567036,10.3389/fmicb.2017.00900,source register
+F0725,28595644,10.1186/s12967-017-1235-3,source register
+F0411,28639229,10.1007/s40262-017-0564-y,source register
+F0411,28807912,10.1128/aac.01154-17,benchmark register / source register
+F0399,2921600,10.1002/jmv.1890270213,benchmark register / source register
+F0771,29244026,10.3851/imp3212,benchmark register / source register
+F0697,29362240,10.1128/mbio.02284-17,source register
+F0428,29567461,10.1016/j.antiviral.2018.03.005,benchmark register / source register
+F0726,29898768,10.1186/s13073-018-0554-1,source register
+F0611,29927386,10.3851/imp3244,source register
+F0611,30053042,10.1093/infdis/jiy410,source register
+F0566,30055573,10.1186/s12879-018-3220-8,source register
+F0579,300761,10.1093/infdis/135.5.714,benchmark register / source register
+F0512,30356117,10.1038/s41467-018-06735-8,benchmark register / source register
+F0568,30445563,10.1093/cid/ciy821,source register
+F0767,30619110,10.3389/fmicb.2018.02957,benchmark register / source register
+F0434,30726743,10.1016/j.celrep.2019.01.041,source register
+F0570,30770534,10.1093/cid/ciz141,source register
+F0566,30953061,10.1093/cid/ciz281,source register
+F0695,31088926,10.1128/mbio.00760-19,source register
+F0294,31978354,10.1016/s1473-3099(19)30584-5,source register
+F0589,3198936,10.1093/infdis/158.6.1209,benchmark register / source register
+F0429,32151645,10.1016/j.antiviral.2020.104763,source register
+F0516,32194999,10.1038/s41541-020-0174-9,benchmark register / source register
+F0636,32542890,10.1111/ina.12701,source register
+F0522,32601336,10.1038/s41591-020-0937-x,benchmark register
+F0745,32658939,10.1371/journal.ppat.1008704,benchmark register / source register
+F0637,32705798,10.1111/irv.12790,source register
+F0715,33044226,10.1172/jci137265,benchmark register / source register
+F0633,33201806,10.1109/tbme.2020.3038652,benchmark register
+F0562,33211860,10.1093/cid/ciaa1725,source register
+F0691,3336068,10.1128/jvi.62.2.488-495.1988,benchmark register / source register
+F0294,33632249,10.1186/s12985-021-01516-0,source register
+F0768,33732224,10.3389/fmicb.2021.631211,source register
+F0785,342306,,source register
+F0712,34256007,10.1164/rccm.202103-0620oc,benchmark register / source register
+F0598,34323977,10.1093/infdis/jiab374,source register
+F0651,3435099,10.1128/aac.31.10.1470,benchmark register / source register
+F0599,34423369,10.1093/infdis/jiab422,source alias register / source register
+F0525,34433834,10.1038/s41598-021-95293-z,source register
+F0706,3453430,10.1159/000118408,benchmark register
+F0391,34586364,10.1001/jamanetworkopen.2021.28534,benchmark register / source register
+F0769,34768722,10.3390/jcm10215202,source register
+F0437,34784508,10.1016/j.chom.2021.10.009,source register
+F0613,3531141,10.1093/jac/18.1.119,benchmark register / source register
+F0600,35759279,10.1093/infdis/jiac262,source register
+F0588,3598236,10.1093/infdis/156.2.379,benchmark register / source register
+F0563,36219704,10.1093/cid/ciac820,source alias register
+F0601,36350017,10.1093/infdis/jiac433,benchmark register / source register
+F0454,36465279,10.1016/j.xgen.2022.100207,benchmark register / source alias register / source register
+F0526,36585416,10.1038/s41598-022-26081-6,benchmark register
+F0602,36702771,10.1093/infdis/jiad021,source register
+F0678,3700611,10.1128/jcm.23.1.73-76.1986,benchmark register / source register
+F0679,3711273,10.1128/jcm.23.5.852-857.1986,benchmark register / source register
+F0680,3722363,10.1128/jcm.24.1.157-160.1986,benchmark register / source register
+F0513,38052824,10.1038/s41467-023-43842-7,benchmark register / source register
+F0566,38193710,10.1128/mbio.02372-23,source register
+F0435,38729196,10.1016/s2666-5247(24)00024-7,source register
+F0493,38898278,10.1038/s41586-024-07575-x,source register
+F0542,39225561,10.1080/17501911.2024.2375187,source alias register / source register
+F0443,39541970,10.1016/j.immuni.2024.10.002,source alias register / source register
+F0689,39589151,10.1128/jvi.01612-24,source register
+F0514,39616162,10.1038/s41467-024-54764-3,source alias register / source register
+F0720,39655168,10.1183/23120541.00199-2024,source register
+F0741,39666613,10.1371/journal.pone.0311007,benchmark register
+F0492,39722250,10.1016/s2589-7500(24)00219-x,benchmark register
+F0701,3973057,10.1136/jcp.38.3.312,benchmark register / source register
+F0586,3973422,10.1093/infdis/151.4.744,benchmark register / source register
+F0587,4008988,10.1093/infdis/152.1.225,benchmark register
+F0676,4031039,10.1128/jcm.22.2.259-264.1985,benchmark register / source register
+F0636,40509995,10.1111/irv.70129,source register
+F0527,40542254,10.1038/s44298-025-00132-x,source register
+F0677,4056002,10.1128/jcm.22.5.719-725.1985,benchmark register / source register
+F0410,40593264,10.1007/s40121-025-01179-2,source register
+F0627,40657316,10.1101/2025.04.28.25326458,source register
+F0646,40768601,10.1126/scitranslmed.adt1452,source alias register / source register
+F0628,40778160,10.1101/2025.07.23.25332064,source register
+F0629,40964403,10.1101/2025.09.09.675101,source register
+F0435,40966076,10.1016/j.celrep.2025.116312,benchmark register / source register
+F0786,40969331,,benchmark register
+F0635,41034176,10.1111/imm.70047,benchmark register
+F0688,41055343,10.1128/jvi.01354-25,source register
+F0564,41060047,10.1093/cid/ciaf465,source register
+F0457,4112183,10.1016/s0140-6736(72)91220-2,benchmark register / source register
+F0458,4120640,10.1016/s0140-6736(73)90714-9,benchmark register / source register
+F0528,41259791,10.1056/evidoa2500087,source register
+F0630,41282858,10.1101/2025.11.03.25339190,source alias register / source register
+F0603,41400368,10.1093/infdis/jiaf603,source register
+F0746,41499634,10.1371/journal.ppat.1013153,source register
+F0519,41593234,10.1038/s41588-025-02479-6,source register
+F0742,41666202,10.1371/journal.pone.0342676,source register
+F0433,41861822,10.1016/j.cell.2026.02.025,source register
+F0765,41939909,10.3389/fimmu.2026.1787198,source register
+F0665,422239,10.1128/iai.23.2.249-252.1979,benchmark register / source register
+F0666,422240,10.1128/iai.23.2.253-259.1979,benchmark register / source register
+F0515,42277039,10.1038/s41467-026-72363-2,benchmark register / source register
+F0523,42387215,10.1038/s41591-026-04483-7,benchmark register / source alias register / source register
+F0783,4286006,10.7326/0003-4819-64-3-521,benchmark register / source register
+F0700,42864130,10.1136/bmjopen-2026-118632,source register
+F0394,43010566,10.1002/cpt.70551,source register
+F0043,4475057,10.1093/infdis/130.4.380,benchmark register / source register
+F0497,4506997,10.1017/s0022172400063117,benchmark register / source register
+F0494,4509641,10.1017/s0022172400022610,benchmark register / source register
+F0382,4554123,,benchmark register / source register
+F0575,4593871,10.1093/infdis/129.4.411,benchmark register
+F0650,4597726,10.1128/aac.3.4.506,source register
+F0788,4664176,,source register
+F0574,4743545,10.1093/infdis/128.4.488,benchmark register
+F0396,479857,10.1002/jmv.1890030303,benchmark register / source register
+F0704,4802537,10.1136/pgmj.49.569.200,source register
+F0384,4868123,10.1001/jama.203.13.1089,source register
+F0385,4870515,10.1001/jama.203.13.1095,benchmark register / source register
+F0619,4910877,10.1093/oxfordjournals.aje.a121169,benchmark register
+F0381,4915518,,benchmark register / source register
+F0618,4951557,10.1093/oxfordjournals.aje.a120723,benchmark register
+F0572,5000515,10.1093/infdis/124.5.473,benchmark register / source register
+F0667,500204,10.1128/iai.26.1.274-279.1979,benchmark register / source register
+F0531,5027388,10.1056/nejm197206222862502,benchmark register
+F0582,512419,10.1093/infdis/140.4.610,benchmark register
+F0460,52768,10.1016/s0140-6736(75)90720-5,benchmark register
+F0789,5309454,,benchmark register / source register
+F0571,5441118,10.1093/infdis/121.4.419,benchmark register / source register
+F0386,5466966,10.1001/jama.211.7.1157,benchmark register
+F0790,5868,,source register
+F0530,5907488,10.1056/nejm196603102741001,benchmark register / source register
+F0755,5918954,10.3181/00379727-122-31255,benchmark register / source register
+F0655,5920335,10.1128/br.30.3.517-529.1966,benchmark register
+F0557,6094684,10.1089/jir.1984.4.535,benchmark register / source register
+F0464,6143042,10.1016/s0140-6736(84)92222-0,benchmark register / source register
+F0463,6170850,10.1016/s0140-6736(81)91390-8,benchmark register / source register
+F0496,632564,10.1017/s0022172400053596,source register
+F0661,640733,10.1128/iai.19.3.867-874.1978,benchmark register / source register
+F0418,6531960,10.1016/0264-410x(84)90083-5,benchmark register / source register
+F0533,6602294,10.1056/nejm198307073090103,source register
+F0662,669816,10.1128/iai.20.3.640-645.1978,benchmark register
+F0663,669819,10.1128/iai.20.3.671-677.1978,benchmark register / source register
+F0585,6750006,10.1093/infdis/146.4.468,benchmark register / source register
+F0039,6822725,10.1017/s0022172400063907,source register
+F0674,6852910,10.1128/iai.40.3.1044-1051.1983,benchmark register / source register
+F0495,6863910,10.1017/s0022172400028990,source register
+F0583,6965977,10.1093/infdis/141.2.172,source register
+F0671,7085075,10.1128/iai.36.2.645-650.1982,benchmark register / source register
+F0414,7137990,10.1016/0166-3542(82)90016-x,benchmark register / source register
+F0673,7141686,10.1128/iai.38.1.141-146.1982,benchmark register / source register
+F0669,7216417,10.1128/iai.29.2.348-355.1980,benchmark register / source register
+F0407,723791,10.1007/bf02121134,source register
+F0670,7251144,10.1128/iai.32.2.693-697.1981,benchmark register / source register
+F0664,730356,10.1128/iai.22.2.322-327.1978,benchmark register / source register
+F0668,7399693,10.1128/iai.28.3.753-761.1980,source register
+F0405,7425858,10.1007/bf01317329,benchmark register / source register
+F0595,7594675,10.1093/infdis/172.5.1348,benchmark register / source register
+F0577,778306,10.1093/infdis/133.supplement_2.a109,benchmark register / source register
+F0578,778307,10.1093/infdis/133.supplement_2.a114,benchmark register / source register
+F0675,7890365,10.1128/iai.63.4.1153-1157.1995,benchmark register / source register
+F0652,8067760,10.1128/aac.38.5.1178,benchmark register / source register
+F0468,8163832,10.1016/s0163-4453(94)94099-1,benchmark register / source register
+F0687,8195389,10.1128/jcm.32.3.750-754.1994,benchmark register / source register
+F0716,8291861,10.1177/000348949410300111,benchmark register / source register
+F0594,8335984,10.1093/infdis/168.2.455,benchmark register / source register
+F0383,8544269,,benchmark register / source register
+F0401,8635289,10.1006/clin.1996.0082,benchmark register / source register
+F0792,8739859,,benchmark register / source register
+F0710,8810602,10.1164/ajrccm.154.3.8810602,benchmark register / source register
+F0580,894078,10.1093/infdis/136.2.256,benchmark register / source register
+F0470,9119602,10.1016/s0165-5876(96)01429-2,benchmark register / source register
+F0649,921245,10.1128/aac.12.4.498,benchmark register / source register
+F0033,925382,10.1093/infdis/136.6.746,benchmark register / source register
+F0554,9395349,10.1086/514136,benchmark register / source register
+F0714,9449698,10.1172/jci1355,benchmark register / source register
+F0556,9593010,10.1086/515294,benchmark register / source register
+F0747,9726729,10.1378/chest.114.2.452,benchmark register / source register
+F0658,9729523,10.1128/cdli.5.5.604-608.1998,benchmark register / source register
+F0700,,,Prior linked registration ISRCTN13284643
+F0528,,,Prior linked registration ISRCTN13789612
+F0565,,,Prior linked registration NCT00993083
+F0659,,,Prior linked registration NCT01226758
+F0566,,,Prior linked registration NCT01646138
+F0636,,,Prior linked registration NCT01710111
+F0608,,,Prior linked registration NCT01719874
+F0566,,,Prior linked registration NCT01971255
+F0411,,,Prior linked registration NCT01980966
+F0725,,,Prior linked registration NCT02014870
+F0562,,,Prior linked registration NCT02371668
+F0429,,,Prior linked registration NCT02468115
+F0740,,,Prior linked registration NCT02522754
+F0738,,,Prior linked registration NCT02525055
+F0611,,,Prior linked registration NCT02588521
+F0570,,,Prior linked registration NCT02594189
+F0712,,,Prior linked registration NCT02755948
+F0294,,,Prior linked registration NCT02918006
+F0428,,,Prior linked registration NCT03220048
+F0435,,,Prior linked registration NCT03883113
+F0601,,,Prior linked registration NCT03999554
+F0602,,,Prior linked registration NCT04044352
+F0513,,,Prior linked registration NCT04110366
+F0689,,,Prior linked registration NCT05332899
+F0410,,,Prior linked registration NCT05507567
+F0564,,,Prior linked registration NCT05523089
+F0394,,,Prior linked registration NCT05818124

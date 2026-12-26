@@ -8,7 +8,7 @@ POLIS maps public evidence on longitudinal human responses to controlled influen
 
 **[Start with the supported records](catalog/confirmation.md)** · [Challenge studies with public data](catalog/shortlist.md) · [Full review findings](catalog/review-findings.md) · [All screening decisions](catalog/screening.csv) · [Compare source coverage](catalog/host-inventory.csv) · [Open the offline catalog](catalog/index.html)
 
-The public data list holds 13 reports. Nine concern controlled infection, and four concern vaccination that a trial assigned. The list is broader than the records meeting all three additional criteria. Eleven of the 13 have a public sample sheet with repeated visits under the same label. Nobody has confirmed that each label is one person. The other two still need a confirmed key to people and visits.
+The public data list holds 13 reports. Nine concern controlled infection, and four concern assigned vaccination. The [later checks](catalog/shortlist.md) set aside six reports. Two series have any sample rows supported by both the report and the deposit decisions. Eleven of the 13 have a public sample sheet with repeated visits under the same label. Nobody has confirmed that each label is one person. The other two still need a confirmed key to people and visits.
 
 <!-- review status -->
 **Last search 2026-12-26 UTC · 3,969 records · 771 included · 2,737 excluded · 461 open**
@@ -25,9 +25,9 @@ The public data list holds 13 reports. Nine concern controlled infection, and fo
 
 **[The 358 supported records](catalog/confirmed-records.csv)** include 90 on controlled infection, 20 on vaccination followed by controlled infection and 248 on assigned vaccination alone. Two additional AI readings and an adjudicator checked study assignment, repeated observations and direct evidence. A [later population check](catalog/denominator-checks.md) found the same pathway in 302 records. Use the `group_check` column to identify discordant or mixed groups.
 
-**[Check the population counts](docs/count-scope.md) before using a number.** Of the supported records, 53 have a retained count of people who received the intervention, 32 have a count of people measured repeatedly and 24 have both. Blank fields indicate unresolved evidence or scope. Several records can describe the same people.
+**[Check the population counts](docs/count-scope.md) before using a number.** Of the supported records, 50 have a retained count of people who received the intervention, 31 have a count of people measured repeatedly and 22 have both. Blank fields indicate unresolved evidence or scope. Several records can describe the same people.
 
-**Local host data** · [Reproduce the first collation](docs/host-data-protocol.md) of 4,275 sample rows in 13 series. The [source comparison](catalog/host-sources.md) finds 1,581 rows with evidence of agreement between the named paper and deposit. Also requiring [eligibility support for both](catalog/confirmation.md#link-to-the-expression-file) leaves 417 rows in 2 series. These are sample counts. Reuse conditions remain unresolved.
+**Local host data** · [Reproduce the first collation](docs/host-data-protocol.md) of 4,275 sample rows in 13 series. The [source comparison](catalog/host-sources.md) finds 1,581 rows with evidence of agreement between the named paper and deposit. Also requiring [eligibility support for both](catalog/confirmation.md#link-to-the-expression-file) leaves 417 rows in 2 series. The two decisions share evidence. These are sample counts. Reuse conditions remain unresolved.
 
 **[Additional vaccine series](catalog/host-extension.md)** · The separate local file contains 1,266 rows from 6 further series. Study-level linkage remains unverified. The [source checks](catalog/host-extension-links.csv) separate title matches and shared identifiers from actual citations.
 

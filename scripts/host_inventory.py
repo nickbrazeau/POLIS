@@ -48,6 +48,10 @@ COLUMNS = (
     'confirmed',
     'confirmed_groups',
     'complete',
+    'shared_material',
+    'common_readers',
+    'parent_status',
+    'trial_checks',
     'plan_status',
     'note',
 )
@@ -170,6 +174,10 @@ def build(d, base=host.FROZEN):
             confirmed=paired.get('confirmed') if kept else None,
             confirmed_groups=paired.get('groups', []),
             complete=paired.get('complete') if kept else None,
+            shared_material=paired.get('shared_material',''),
+            common_readers=paired.get('common_readers',[]),
+            parent_status=paired.get('parent_status',[]),
+            trial_checks=paired.get('trial_checks',[]),
             plan_status=task.get('status', ''),
             note=note,
         )

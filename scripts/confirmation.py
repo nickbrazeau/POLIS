@@ -9,6 +9,7 @@ import re
 import agent_review as a
 from catalog import DATA, ROOT, indexed, require
 import recheck_report as prior
+import record_index as ri
 import registry_audit as trials
 from render import GENERATED, fmt, table
 from review_results import KEY, read, split, subset
@@ -344,6 +345,10 @@ HOST = (
     'confirmed',
     'groups',
     'complete',
+    'shared_material',
+    'common_readers',
+    'parent_status',
+    'trial_checks',
 )
 LOCAL = ('sample_key', 'accession', 'confirmed', 'complete')
 
@@ -369,8 +374,34 @@ def annotate(rows, checks):
     return result
 
 
+def paired_context(d, row, report, deposit, lookup, readings):
+    """Describe dependencies in the report and deposit comparison."""
+    def cited_readers(item):
+        check = readings.get(s.record_key(item), {})
+        text = ' '.join(check.get(k + '_support', '') for k in QUESTIONS)
+        return set(re.findall(r'AI-Q[0-9]+', text))
+
+    common = sorted(cited_readers(report) & cited_readers(deposit))
+    shared = row['technical_status'] in ('linked', 'held') and s.record_key(deposit) in readings
+    parents = []
+    for pid in row['study_ids']:
+        fields = {f['field']: f['conclusion'] for f in d['field_checks'] + d['host_fields']
+                  if f['polis_id']==pid and f['kind']=='record'}
+        labels = [fields[k] for k in ('report_identity', 'arm_and_scope') if k in fields]
+        parents.append(pid + ' ' + (', '.join(labels) if labels else 'report group only'))
+    trials = []
+    for trial in sorted(set(ri.registration_ids(report)) | set(ri.registration_ids(deposit))):
+        registration = lookup.get(('ClinicalTrials.gov',trial),{})
+        status = registration.get('confirmation') or 'outside comparison'
+        reasons = ', '.join(registration.get('confirmation_reasons', []))
+        trials.append(trial+' '+status+(' ('+reasons+')' if reasons else ''))
+    return dict(shared_material='linked report in deposit review' if shared else '',
+                common_readers=common, parent_status=parents, trial_checks=trials)
+
+
 def source_checks(d):
     """Keep diagnostic deposits outside the principal comparison even if supported."""
+    readings = {s.record_key(r): r for r in d['confirmation']}
     lookup = {s.record_key(r): r for r in d['assessments']}
     rows = []
     for r in d['host_sources']:
@@ -400,6 +431,7 @@ def source_checks(d):
                 confirmed=r['consistent'] if both else 0,
                 groups=r['consistent_groups'] if both else [],
                 complete=r['complete'] if both else 0,
+                **paired_context(d, r, report, source, lookup, readings),
             )
         )
     return rows
@@ -516,9 +548,18 @@ def findings(rows, hosts):
         'Even a favorable result in this table cannot change a decision, supply missing extracted fields or promote a diagnostic case into the comparison.',
         '## Link to the expression file',
         f'The [source comparison](host-sources.md) identified {samples("consistent")} sample rows with support for identity, repeated observations, assay provenance and reporting consistency. '
-        f'Also requiring independent support for the same pathway in both report and deposit leaves **{samples("confirmed")} rows from {sources} series**. '
+        f'Also requiring agreement on the pathway between the report and deposit decisions leaves **{samples("confirmed")} rows from {sources} series**. '
         f'Of these, {samples("confirmed", "Challenge")} are in the controlled infection group and {samples("confirmed", "Vaccine")} in the vaccination-only group. '
+        'These decisions share evidence. The deposit reviews include the named paper, and a reader can assess both. '
+        'Agreement therefore cannot independently confirm the population or the link. '
         f'Requiring support for selection and access as well leaves {samples("complete")} rows.',
+        table(
+            ['Series with paired support', 'Parent record and group', 'Registration checks', 'Shared readers cited'],
+            [[h['accession'], '. '.join(h['parent_status']), '. '.join(h['trial_checks']) or 'No linked trial',
+              ', '.join(h['common_readers']) or 'None identified'] for h in active if h['confirmed']],
+        ),
+        'A report group can contain more than one trial. The registry can omit the repeat measurements reported in a paper. '
+        'A positive row count does not resolve those uncertainties. Shared readers are those named in the evidence pointers for both decisions.',
         table(
             ['Series', 'Report', 'Report check', 'Deposit check', 'Before', 'After', 'Groups retained'],
             [
@@ -544,8 +585,6 @@ def findings(rows, hosts):
 def products(d):
     if 'confirmation' not in d:
         return {}
-    import record_index as ri
-
     checks = d['confirmation']
     records = d['assessments']
     hosts = d['host_confirmation']

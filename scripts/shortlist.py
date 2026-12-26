@@ -9,6 +9,8 @@ TRACKS = (*ACTIVE, 'Reserve')
 INFECTION = ('Infection challenge', 'Vaccine then infection')
 MAX_READS = 50  # The review owner's limit for people. AI agents do not count.
 FINDINGS = {'Collection', 'Related report', 'Different material', 'Insufficient follow-up', 'Reanalysis'}
+LATER = ('report_check', 'deposit_check', 'report_group', 'deposit_group', 'paired_rows', 'complete_rows',
+         'shared_material', 'parent_status', 'trial_checks')
 FIELDS = (
     'reading_order',
     'track',
@@ -33,6 +35,7 @@ FIELDS = (
     'trial_url',
     'stage',
     'status',
+    *LATER,
 )
 
 
@@ -268,9 +271,33 @@ def reading_list(d, queue):
                 trial_url=records['ClinicalTrials.gov', trial]['url'] if trial else None,
                 stage=report['stage'],
                 status=report['status'],
+                **dict.fromkeys(LATER),
                 **{k: sheet[k] if sheet else None for k in COUNTS},
             )
         )
     require(set(sheets) <= used, 'Orphan sample sheet')
     check_open_datasets(d, assigned)
     return rows
+
+
+def with_findings(d):
+    """Carry the current report and deposit decisions alongside the original reading order."""
+    papers = {r['identifier']:r for r in d['assessments'] if r['database']=='PubMed'}
+    series = indexed(d['host_inventory'], 'accession')
+    enriched = []
+    for row in d['reading_list']:
+        paper, source = papers[row['pmid']], series[row['accession']]
+        require(source['named_report']==row['pmid'], 'Shortlist deposit comparison belongs to a different report')
+        check=paper['confirmation'] or paper['eligibility_check'] or paper['outcome']
+        if paper['active']!='yes':
+            check='earlier decision withdrawn'
+        elif check=='supported' and paper['confirmed_fields']!='yes':
+            check='diagnostic only'
+        enriched.append(dict(
+            row, report_check=check, deposit_check=source['record_check'],
+            report_group=paper['group_check'], deposit_group=source['group_check'],
+            paired_rows=source['confirmed'], complete_rows=source['complete'],
+            shared_material=source['shared_material'], parent_status=source['parent_status'],
+            trial_checks=source['trial_checks'],
+        ))
+    return enriched

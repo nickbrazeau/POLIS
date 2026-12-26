@@ -789,4 +789,6 @@ def catalog(folder=DATA, *, unread=False):
                 data['extension_coverage'] = coverage
                 import host_inventory
                 data['host_inventory'] = host_inventory.build(data, folder / host_inventory.host.FROZEN.relative_to(DATA))
+                import shortlist
+                data['reading_list'] = shortlist.with_findings(data)
     return data
