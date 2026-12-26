@@ -3,7 +3,7 @@
 
 [All source listings](host-inventory.csv) · [First file](host-sources.md) · [Supplement](host-extension.md) · [Pairing checks](host-appraisals.csv)
 
-**2026-12-26.19** · [Download the list](shortlist.csv) · [Sample counts](../data/review/sample_sheets.csv) · [How the list was made](../docs/ai-screening.md) · [All records](screening.csv)
+**2026-12-26.20** · [Download the list](shortlist.csv) · [Sample counts](../data/review/sample_sheets.csv) · [How the list was made](../docs/ai-screening.md) · [All records](screening.csv)
 
 This list prioritizes visit coverage. The original reading order predates the later checks. AI agents made the decisions. No person has checked them.
 
@@ -191,7 +191,7 @@ The data are listed as open, but nobody has confirmed a usable person and visit 
 - **Context** · P0013 direct identification, vaccine then infection. NCT03883113 supported.
 - **Check.** Find a person and visit key for the 755 samples. Check the open clinical workbooks at 10.5061/dryad.rr4xgxdgt. The open single-cell deposits share 22 person codes but give no visit.
 - **Series.** No labels counted. Subject key missing.
-- **People reported.** Randomized 145 (C026), Entered challenge 118 (C027), Profiled 114 (C028).
+- **People reported.** Randomized 145 (C026), Entered challenge 118 (C027), Profiled 114 (C028) · The indexed correction has no abstract. Treat C026 and C027 as provisional until the effect of the correction is established.
 - **Evidence.** GEO overall design reports 114 profiled people. Sample records list only tissue and treatment.
 
 <a id="pmid-33044226"></a>

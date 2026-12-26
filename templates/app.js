@@ -55,6 +55,9 @@ const claims = db.counts.map(row => ({
   check:claimChecks[row.claim_id]?.finding || 'unchecked',
   check_source:claimChecks[row.claim_id]?.source_url || '',
   check_note:claimChecks[row.claim_id]?.interpretation || '',
+  notice_pmid:claimChecks[row.claim_id]?.notice_pmid || '',
+  notice_effect:claimChecks[row.claim_id]?.notice_effect || '',
+  notice_action:claimChecks[row.claim_id]?.notice_action || '',
   meaning:populations[row.population].meaning, caution:populations[row.population].caution
 }));
 const list = value => (Array.isArray(value) ? value : [value]).filter(x => x != null && x !== '');
@@ -165,6 +168,19 @@ function traceReview(r){
     ${r.received_check?sub('Population scope · '+r.number_scope)+sub('Received · '+r.received_check)+sub('Repeated · '+r.repeated_check)+external('denominator-checks.md','How counts were checked'):''}
     ${r.article_id?external('https://pmc.ncbi.nlm.nih.gov/articles/'+r.article_id+'/',r.article_id):''}
     ${r.doi?external('https://doi.org/'+r.doi,'DOI '+r.doi):''}</details>`;
+}
+function publicationNotice(r){
+  if(!r.publication_check || ['no listed flag','outside PubMed check'].includes(r.publication_check))return '';
+  const action = r.publication_check==='suspended' ? 'Suspend reuse' : plain(r.publication_check);
+  return '<div class="publication-alert"><strong>'+e(action)+'</strong>'+
+    sub(r.notice_action || r.publication_reasons.join(' · '))+
+    r.notice_pmids.map(id=>external('https://pubmed.ncbi.nlm.nih.gov/'+id+'/','PMID '+id)).join(' · ')+
+    external('publication-status.md','Notice history')+'</div>';
+}
+function populationNotice(r) {
+  if(!r.notice_pmid)return '';
+  return '<div class="publication-alert"><strong>'+e(r.notice_effect==='unresolved'?'Provisional count':'Correction reviewed')+'</strong>'+
+    sub(r.notice_action)+external('https://pubmed.ncbi.nlm.nih.gov/'+r.notice_pmid+'/','Notice '+r.notice_pmid)+'</div>';
 }
 function extraction(r){
   if(r.active!=='yes')return sub('Earlier assessment superseded. Check the current queue.');
@@ -295,18 +311,18 @@ const views = {
   },
   review: {
     label:'Full review', rows:assessed, noun:'records', pageSize:50,
-    help:`<strong>One row per advanced record.</strong> AI agents used the best available evidence, sometimes a title or abstract. Reports can describe the same people. CSV export includes all filtered pages. ${external('screening.csv','Current decisions')} include any replacements. ${external('review-findings.md','Methods and findings')} · ${external('rechecks.md','Eligibility checks')} · ${external('retained-records.csv',fmt(retained)+' earlier extractions')} · ${external('confirmation.md','Stricter evidence rules')} · ${external('confirmed-records.csv',fmt(confirmed)+' supported records')}. Filter to Supported records, then choose “same pathway” to require agreement in the later population check. Other rows preserve earlier decisions. ${external('denominator-checks.md','How participant counts were checked')}`,
+    help:`<strong>One row per advanced record.</strong> AI agents used the best available evidence, sometimes a title or abstract. Reports can describe the same people. CSV export includes all filtered pages. ${external('screening.csv','Current decisions')} include any replacements. ${external('review-findings.md','Methods and findings')} · ${external('rechecks.md','Eligibility checks')} · ${external('retained-records.csv',fmt(retained)+' earlier extractions')} · ${external('confirmation.md','Stricter evidence rules')} · ${external('confirmed-records.csv',fmt(confirmed)+' supported records')}. Filter to Supported records, then choose “same pathway” to require agreement in the later population check. Other rows preserve earlier decisions. ${external('denominator-checks.md','How participant counts were checked')} · ${external('publication-status.md','Publication notices')}`,
     placeholder:'Search by POLIS ID, trial, PMID, title, journal or measurement',
     filters:[filter('All decisions',outcomeName), filter('All exposures',r=>paths[r.pathway]),
       filter('All source types',r=>r.database),filter('All evidence levels',r=>r.level),
       filter('All review rounds',r=>'Round '+r.round),filter('All field statuses',uncertainty),
       filter('All follow-up results',checkLabel),filter('All records',fieldSet),
       filter('All confirmation results',evidenceSet),filter('Later population check',r=>r.group_check),
-      filter('All count scopes',r=>r.number_scope)],
+      filter('All count scopes',r=>r.number_scope),filter('All publication checks',r=>r.publication_check)],
     heads:['Source','Title or resource','Review decision','Eligibility and fields','POLIS IDs'],
     keys:['identifier','short_title',outcomeName,'pathway','study_ids'],
     cells:r=>[citationLabel(r)+sub('Round '+r.round),e(r.short_title || 'Title unavailable')+sub(r.level)+traceReview(r),
-      tag(outcomeName(r))+sub(r.agreement)+(r.eligibility_check?sub('Recheck · '+r.eligibility_check):''),extraction(r),links(r.study_ids)+linkCaution(r)+
+      tag(outcomeName(r))+sub(r.agreement)+(r.eligibility_check?sub('Recheck · '+r.eligibility_check):''),publicationNotice(r)+extraction(r),links(r.study_ids)+linkCaution(r)+
       (r.related_ids.length?' <details><summary>Shared IDs</summary>'+sub('Check overlap')+links(r.related_ids)+'</details>':'') || '—']
   },
   studies: {
@@ -353,7 +369,7 @@ const views = {
     keys:['claim_id','study_ids','population','people','definition','locator_source'],
     cells:r=>[e(r.claim_id)+(r.parent_claim?sub('Subset of '+r.parent_claim):''),links(r.study_ids),
       `<details><summary>${e(r.population)}</summary>${e(r.meaning)}${sub(r.caution)}</details>`,
-      `<strong>${fmt(r.people)}</strong>${sub(r.basis)}${sub(r.check)}`,e(r.definition)+sub(r.check_note),
+      `<strong>${fmt(r.people)}</strong>${sub(r.basis)}${sub(r.check)}`,e(r.definition)+sub(r.check_note)+populationNotice(r),
       (r.locator_source?cite(r.locator_source)+sub(r.locator):cites(r.source_ids))+sub(r.trace_status)],
   },
   releases: {
@@ -590,7 +606,7 @@ function showStudy(pid){
   })+'<p class="help">Day values are rounded here for display. The downloadable metadata preserves source precision.</p>';
   content+='<h3>Population evidence</h3>';
   if (counts.length) content+='<p class="help">These groups can overlap. Read each definition before comparing counts.</p>'+notes(counts,x=>
-    `<span class="metric">${fmt(x.people)}</span> <b>${e(x.population)}</b> ${x.study_ids.length>1?links(x.study_ids):''}<p>${e(x.definition)}</p>
+    `<span class="metric">${fmt(x.people)}</span> <b>${e(x.population)}</b> ${x.study_ids.length>1?links(x.study_ids):''}<p>${e(x.definition)}</p>${populationNotice(x)}
     <details><summary>How to read this label</summary>${e(populations[x.population].meaning)} ${e(populations[x.population].caution)}</details>
     <p class="help">${e(x.claim_id)}${x.parent_claim?' · Subset of '+e(x.parent_claim):''} · ${e(x.basis)} · ${e(x.check)} · ${e(x.trace_status)}${x.locator?' · '+cite(x.locator_source)+' · '+e(x.locator):''}</p>${cites(x.source_ids)}`);
   else content+='<p class="muted">No separately verified population claim recorded.</p>';

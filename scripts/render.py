@@ -388,6 +388,8 @@ def evidence_summary(d):
         f"Of the supported records, {fmt(received)} have a retained count of people who received the intervention, "
         f"{fmt(repeated)} have a count of people measured repeatedly and {fmt(both)} have both. "
         "Blank fields indicate unresolved evidence or scope. Several records can describe the same people.",
+        "**[Check publication notices](catalog/publication-status.md).** The original readings remain visible when a publication is suspended from reuse. "
+        "Two historical FLU010 counts are provisional pending verification of a correction.",
         "**Local host data** · [Reproduce the first collation](docs/host-data-protocol.md) of "
         f"{fmt(sum(r['retained'] for r in technical))} sample rows in {len(technical)} series. "
         f"The [source comparison](catalog/host-sources.md) finds {fmt(sum(r['consistent'] for r in technical))} rows "
@@ -511,6 +513,7 @@ def population_guide(d):
         'Inspect `source_ids`, `locator_source`, `locator` and `checked_on` for provenance. '
         'Use the [AI source checks](population-checks.md) for the result and any disputed value. Exclude C041 from confirmed denominators.',
         '## How to interpret overlapping counts',
+        'Check [publication notices](publication-status.md) before reuse. FLU010 counts C026 and C027 are provisional while the effect of a correction is unresolved.',
         'In [P0015](evidence.md#P0015) the primary paper documents a nested flow. '
         'The diary analysis has its own claim even where the numbers agree.',
         example('C081', 'C082', 'C033', 'C032', 'C083'),
@@ -647,6 +650,8 @@ def detailed_records(d):
                     for n in notices
                 )
             )
+        if k == 'P0013':
+            out.append('**Provisional counts C026 and C027.** The [correction](https://pubmed.ncbi.nlm.nih.gov/39855249/) requires further review. See [publication notices](publication-status.md).')
         trials = related(d, 'trials', k)
         if trials:
             out.append(
@@ -825,7 +830,7 @@ def main_catalog(d):
         '## Reading the evidence',
         '### FLU010 · Barinthus / SGS',
         f'Evans reports **{count("P0013", "Randomized", "PMID38729196")} randomized** and '
-        f'**{count("P0013", "Entered challenge", "PMID38729196")} entering the challenge period**. '
+        f'**{count("P0013", "Entered challenge", "PMID38729196")} entering the challenge period**. Both counts are [provisional pending review of a correction](publication-status.md). '
         f'The design for {resource("GSE299820")} lists **{count("P0013", "Profiled", "GEO-B")} bulk contributors** '
         f'(45 placebo, 69 vaccinated) and **{num("GSE299820")} samples**. '
         + cite('PMID38729196 PMID40966076 GEO-B'),

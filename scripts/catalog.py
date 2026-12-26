@@ -791,4 +791,11 @@ def catalog(folder=DATA, *, unread=False):
                 data['host_inventory'] = host_inventory.build(data, folder / host_inventory.host.FROZEN.relative_to(DATA))
                 import shortlist
                 data['reading_list'] = shortlist.with_findings(data)
+                import publication_status as notices
+
+                documents = folder / notices.ROOT.relative_to(DATA)
+                version = data['snapshot'].get('publication_status_version')
+                if documents.is_dir() or version:
+                    require(version == notices.ROOT.name and documents.is_dir(), 'Missing publication status')
+                    notices.attach(data, documents)
     return data

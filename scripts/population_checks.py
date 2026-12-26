@@ -10,6 +10,7 @@ import re
 from catalog import DATA, indexed, public_url, require
 from review_results import read, split
 from screening import as_csv
+from publication_status import CLAIM
 
 BASE = DATA / 'review/history/2026-12-26.4/populations'
 CHECKED = ('claim_id', 'sha256')
@@ -294,4 +295,4 @@ def products(d):
     rows = d.get('population_checks')
     if rows is None:
         rows = reconcile(d)
-    return {'catalog/population-checks.csv': as_csv(OUTPUT, rows), 'catalog/population-checks.md': page(rows)}
+    return {'catalog/population-checks.csv': as_csv((*OUTPUT, *CLAIM), rows), 'catalog/population-checks.md': page(rows)}

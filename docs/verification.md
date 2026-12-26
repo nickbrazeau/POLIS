@@ -1,10 +1,13 @@
 # Verification and maintenance record
 
-**Edition 2026-12-26.19 · 26 December 2026 UTC** · [Changes](../CHANGELOG.md) · [Reporting gaps](reporting.md) · [Running the checks](update.md)
+**Edition 2026-12-26.20 · 26 December 2026 UTC** · [Changes](../CHANGELOG.md) · [Reporting gaps](reporting.md) · [Running the checks](update.md)
 
 The edition is a proposed amendment to a public evidence map. A clean rebuild establishes that the files agree. It does not verify every factual judgment in them. Only AI agents have voted. There is no prospective registration, human sign-off, release DOI or blanket permission for reuse.
 
 ## Checks added on 26 December
+
+- Verify all 10,149 new file descriptions and both initial reading orders in 23 batches against the [combined bibliography](../catalog/additional-sources.md). Local replays of 248 PubMed responses and 34 separate external responses reproduced the numbered evidence, citation hashes and notice links. [Run the checks](additional-records.md#verification-and-further-updates).
+- Check all 13,602 distinct PMIDs for publication status. The [action register](../catalog/publication-status.md) suspends 14 publications. Of these, three had initial exclusions and one an earlier inclusion in the main review. None entered the stringent set. Inspect the [original inclusion assessments](../data/review/history/2026-12-26.20/publication-status/impact.csv) for unresolved effects.
 
 - Recalculate the [external comparison](../catalog/reference-coverage.md) from the locked readings, development exclusions, primary searches and 3,925 additional publication events. Compare both runs of the [revised searches](../catalog/reference-recovery.md) by exact PMID, route, translation and date. Preserve the earlier result when checking known misses.
 

@@ -1,5 +1,11 @@
 # Release history
 
+## 2026-12-26.20 · Reconcile additional publications and check retractions, corrections and versions
+
+- Identify [11,409 publications](catalog/additional-sources.md) across the two follow-up searches and earlier bibliographies. Preserve 917 main matches, 343 earlier external pairs and 10,149 new assignments. Reproduce both the original 492 files and all new masked files from local source responses.
+- Check [13,602 distinct PMIDs](catalog/publication-status.md). Suspend 13 retracted publications and one additional report with an expression of concern. Preserve the earlier votes. No suspended record appears among the 358 supported records.
+- Add [notice findings](data/review/history/2026-12-26.20/publication-status/impact.csv) and filters to the catalog and exports. Retain historical FLU010 values C026 and C027 as provisional while the effect of a correction is unresolved. The notice affecting C045 concerns an affiliation.
+
 ## 2026-12-26.19 · Report the frozen comparison and preserve the follow-up searches separately
 
 - The original [combined search](catalog/reference-coverage.md) located 7 of 73 eligible comparison reports. All seven were screened and included. No era reached the proposed target. There is no indexed controlled infection report in this comparison.

@@ -1,6 +1,6 @@
 # What POLIS can report
 
-**Edition 2026-12-26.19 · 26 December 2026** · [Protocol in force](protocol.md) · [Record flow](../catalog/selection-flow.svg) · [Contributors and review status](ai-and-governance.md)
+**Edition 2026-12-26.20 · 26 December 2026** · [Protocol in force](protocol.md) · [Record flow](../catalog/selection-flow.svg) · [Contributors and review status](ai-and-governance.md)
 
 POLIS is a public evidence map. AI agents act as its reviewers, and no person has checked their decisions. Its current outputs describe records and public metadata. The right-hand column below lists the gaps a future review must address. A filled row does not establish compliance. The checklist numbers refer to the cited guidance. The descriptions and judgments are POLIS's own.
 
@@ -9,6 +9,8 @@ A [post hoc eligibility check](../catalog/rechecks.md) addresses 109 records sel
 The [subsequent comparison](../catalog/confirmation.md) checks study assignment, repeated observations and direct evidence across the earlier filtered set. It also shows the effect of each restriction on the linked human expression samples. Both checks are retrospective. They leave the full screening flow intact.
 
 The [record-level population audit](../catalog/denominator-checks.md) checks both numbers separately. Only reproduced counts in the narrower comparison appear in the main assessment exports. Distinct people across records remain unknown. The [additional scope check](count-scope.md) withholds combined totals and numbers whose applicability to a deposit is unresolved. A [separate technical supplement](host-extension.md) checks nine other public vaccine records and preserves their original study addresses.
+
+The [additional bibliography](../catalog/additional-sources.md) contains 11,409 publications after matching between sources. Keep earlier full-stage decisions separate from bibliographic excerpt readings. The [expanded publication check](../catalog/publication-status.md) flags retractions and corrections. P0348 is suspended. The impact of three corrections affecting original inclusions remains unresolved.
 
 The [external bibliography](reference-sources.md) is a separate retrospective test. Its 492 selected references and 73 eligible reports outside prior material stay separate from the main screening counts. Selection was independent of the search results. The coordinator had already worked on the map. There is no controlled infection report in its indexed denominator. The original search found [7 of 73](../catalog/reference-coverage.md) eligible external reports. The [subsequent searches](../catalog/reference-recovery.md) recovered 65 of the missed 66 by PMID after the team saw the result. The latter comparison cannot establish sensitivity.
 

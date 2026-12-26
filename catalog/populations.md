@@ -13,6 +13,8 @@ Read `definition` and `study_ids` before using `people`. Use `claim_id` for join
 
 ## How to interpret overlapping counts
 
+Check [publication notices](publication-status.md) before reuse. FLU010 counts C026 and C027 are provisional while the effect of a correction is unresolved.
+
 In [P0015](evidence.md#P0015) the primary paper documents a nested flow. The diary analysis has its own claim even where the numbers agree.
 
 | Claim | Population | People | Subset of | Scope in this report |

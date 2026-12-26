@@ -11,6 +11,7 @@ from audit_citations import live
 from catalog import DATA, catalog, indexed, require
 from materials import private, read_cache
 import review_results as review
+from publication_status import FIELDS as PUBLICATION
 from screening import as_csv, candidates, record_key
 from vaccine_links import CITATIONS
 
@@ -28,6 +29,7 @@ OUT = (
     'citation_only_ids', 'report_only_refs', 'count_note', 'cites_publications', 'cited_by_sources',
     'received_check', 'repeated_check', 'group_check', 'number_scope',
     *CONTEXT,
+    *PUBLICATION,
 )
 INDEX = (
     'polis_id',

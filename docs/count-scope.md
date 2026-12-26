@@ -1,5 +1,7 @@
 # When a participant count can appear in the catalog
 
+**Publication update.** C026 and C027 preserve reported FLU010 counts. Treat them as provisional pending verification of [the correction](https://pubmed.ncbi.nlm.nih.gov/39855249/). The [notice register](../catalog/publication-status.md) records the distinction between a supported original reading and the effect of a later correction. For C045 the [notice](https://pmc.ncbi.nlm.nih.gov/articles/PMC12645972/) concerns affiliation.
+
 **Post hoc export rule · 26 December 2026** · [Original reading instructions](denominator-review.md) · [Record-level audit](../catalog/denominator-checks.md) · [Earlier typed claims](../catalog/population-checks.md)
 
 An independent AI reviewer examined the first export of the population audit at `5596980`. The reviewer found that agreement on a number and a pathway can hide a difference in which people the number describes. The first restriction affects the presentation of those votes. It leaves every reading, eligibility decision and unresolved comparison in the archive.

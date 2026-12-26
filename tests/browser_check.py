@@ -247,6 +247,12 @@ def verify(page, width, deep=False):
     assert rows() == sum(r['extraction'] in ('withheld', 'inconsistent') for r in included)
     page.locator('#reset').click()
     assert int(page.locator('#counter b').inner_text()) == len(DATA['assessments'])
+    page.locator('#filter11').select_option('suspended')
+    assert rows() == sum(r['publication_check'] == 'suspended' for r in DATA['assessments'])
+    assert 'Suspend reuse' in page.locator('#results').inner_text()
+    assert '22685513' in page.locator('#results').inner_text()
+    layout()
+    page.locator('#reset').click()
     page.locator('#filter6').select_option('disputed inclusion')
     assert rows() == 2 and 'Disputed inclusion' in page.locator('#results').inner_text()
     assert 'Reported fields' not in page.locator('#results').inner_text()
@@ -545,6 +551,16 @@ def verify(page, width, deep=False):
         assert len(exported) == 1 and exported[0]['claim_id'] == 'C082'
         assert exported[0]['people'] == '71' and exported[0]['meaning']
         assert exported[0]['check'] == 'supported initially' and exported[0]['check_source']
+    page.locator('#reset').click()
+    search('C026')
+    assert 'Provisional count' in page.locator('#results').inner_text()
+    assert '39855249' in page.locator('#results').inner_text()
+    if deep:
+        with save('#export').open(encoding='utf-8-sig', newline='') as handle:
+            exported = list(csv.DictReader(handle))
+        assert {r['notice_effect'] for r in exported} == {'unresolved'}
+        assert {r['notice_pmid'] for r in exported} == {'39855249'}
+    layout()
     page.locator('#reset').click()
     page.locator('#filter5').select_option('unresolved')
     assert rows() == 1 and 'C041' in page.locator('#results').inner_text()

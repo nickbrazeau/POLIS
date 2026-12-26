@@ -100,6 +100,8 @@ The [search code](../scripts/recheck_searches.py) uses public metadata interface
 
 For a live recheck of the 26 December Europe PMC title and abstract route, use `python3 scripts/supplement_report.py`. The command reads all pages, verifies each retained text digest and compares the extra indexing, title and registration evidence with the saved check. A missing or changed source stops the comparison. Preserve the existing snapshot and examine the difference before drawing conclusions. The offline build replays both triage codes without sending a query.
 
+Use the [additional bibliography checks](additional-records.md#verification-and-further-updates) for the exact request batches, archived evidence and indexed notices. Run them separately from the initial source verification. Inspect publication corrections, expressions of concern and withdrawals in all changed records before releasing any affected claims.
+
 ## 3. Check source metadata independently
 
 Search membership alone does not reveal updated enrollment, file coverage or publication details. Run these checks separately from the offline build. Preserve the audit date and output for review. Do not redirect a live result into a reviewed source file.

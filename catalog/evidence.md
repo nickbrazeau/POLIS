@@ -569,6 +569,8 @@ The 145 randomized, 118 entering challenge and 114 bulk contributors differ. Wan
 
 **PubMed updates to review** · [Evans TG (2024)](https://pubmed.ncbi.nlm.nih.gov/38729196/) ErratumIn [39855249](https://pubmed.ncbi.nlm.nih.gov/39855249/) · [Wang W (2026)](https://pubmed.ncbi.nlm.nih.gov/41593234/) UpdateOf [37425926](https://pubmed.ncbi.nlm.nih.gov/37425926/)
 
+**Provisional counts C026 and C027.** The [correction](https://pubmed.ncbi.nlm.nih.gov/39855249/) requires further review. See [publication notices](publication-status.md).
+
 | Registry | Status | Enrollment | Results posted | Last update |
 | --- | --- | --- | --- | --- |
 | [NCT03883113](https://clinicaltrials.gov/study/NCT03883113) | Completed | 145 · actual | Yes | 2021-03-18 |

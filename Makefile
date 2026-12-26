@@ -14,6 +14,7 @@ verify: check
 verify-edition: verify
 	$(PYTHON) scripts/reference_review.py
 	$(PYTHON) scripts/reference_coverage.py
+	$(PYTHON) scripts/supplementary_records.py
 	$(PYTHON) scripts/supplementary_search.py data/review/history/2026-12-26.19/supplemental/repeat --verify --compare data/review/history/2026-12-26.19/supplemental/first
 	$(PYTHON) scripts/host_data.py --check
 	$(PYTHON) scripts/host_extension.py --check
