@@ -114,6 +114,8 @@ Use `database` with `identifier` as the key. A report and its repository entry e
 | `study_ids`, `relationship`, `locator`, `related_ids` | Direct catalog or provisional assignments, basis, supporting location and other IDs sharing a stated registration or deposit. A common identifier alone does not settle overlap. |
 | `citation_only_ids`, `report_only_refs` | Earlier registration links marked separate, conflicting or related, and references kept at report level outside the proposed group. These identifiers remain visible without creating new group memberships. |
 | `count_note` | Reason for withholding combined counts in a paper that covers different exposures or trials. Use the underlying group-specific evidence where available. |
+| `group_check` | Whether the later population reading identifies the same exposure as the earlier comparison. The four disagreements on a definite pathway appear in the [count audit](../catalog/denominator-checks.md). |
+| `number_scope` | [Population scope](count-scope.md) for reporting a participant count. A single report or registration link passes the scope restriction. Each number must also have its own support. |
 | `received_check`, `repeated_check` | [Check of explicitly reported counts](../catalog/denominator-checks.md) against a second set of readings. Only `reproduced` can release a number. The assessment archive retains original opinions. An empty status means the record was outside the additional check. |
 | `cites_publications`, `cited_by_sources` | Direction of [publication links](../catalog/publication-links.csv) from the GEO and registry files. A citation does not grant a study ID or verify participant overlap. |
 

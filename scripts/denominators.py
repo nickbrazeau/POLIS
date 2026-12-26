@@ -33,6 +33,8 @@ OUT = (
     'study_ids',
     'selection',
     'pathway',
+    'group_check',
+    'number_scope',
     'first',
     'second',
     'differences',
@@ -51,6 +53,58 @@ FURTHER = 'additional controlled infection'
 DIAG = 'other diagnostic'
 COPIED = {'exposed': 'received', 'measured': 'repeated'}
 RETAINED = 'reproduced'
+SAME = 'same pathway'
+DIFFERENT = 'different pathway'
+MULTIPLE = 'multiple study IDs'
+REGISTRATIONS = 'multiple registration IDs'
+DEPOSIT = 'deposit coverage unverified'
+REPORT = 'single report or registration link'
+OUTSIDE = 'outside comparison'
+
+
+def group_check(pathway, group):
+    if group in ('M', 'U', 'O'):
+        return {'M': 'mixed population', 'U': 'unclear population', 'O': 'outside design'}[group]
+    return SAME if c.EXPOSURES[group] == pathway else DIFFERENT
+
+
+def number_scope(record, group_result):
+    """Limit the current export. Preserve all earlier admissions and numeric answers for replay."""
+    if record.get('active') != 'yes':
+        return 'earlier decision withdrawn'
+    if record.get('count_note') and record['identifier'] in ri.MIXED:
+        return 'mixed study totals'
+    if record.get('confirmed_fields') != 'yes':
+        return OUTSIDE
+    if group_result != SAME:
+        return group_result
+    if not record['study_ids']:
+        return 'no study ID'
+    if len(record['study_ids']) != 1:
+        return MULTIPLE
+    if len(split(record['registrations'])) > 1:
+        return REGISTRATIONS
+    if record['database'] not in ('PubMed', 'ClinicalTrials.gov'):
+        return DEPOSIT
+    return REPORT
+
+
+def verify_numeric_anchors(votes, pointers):
+    """Every total needs an item-level citation. Releasing it also requires more than a title."""
+    direct = defaultdict(set)
+    for row in pointers:
+        if row['origin'] != 'item' or row['pointer'] == 'sheet' or row['section'] == 'Label audit':
+            continue
+        if row['section'] == 'Title' and row['database'] in ('PubMed', 'ClinicalTrials.gov'):
+            continue
+        direct[s.record_key(row)].add(row['line'])
+    for vote in votes:
+        for question in COPIED.values():
+            if vote[question] not in ('', 'U'):
+                require(
+                    direct[s.record_key(vote)].intersection(split(vote[question + '_lines'])),
+                    'Numeric claim needs an item-level citation',
+                )
 
 
 def frame(d, history=None):
@@ -166,13 +220,12 @@ def validate(row, fields, item, first):
 def field_decision(original, answer, field, stage):
     """A count can only survive when earlier released for this same group and now reproduced."""
     old = original.get(field, '')
-    if original.get('active') == 'no':
-        return 'earlier decision withdrawn', ''
-    if original.get('count_note') and original['identifier'] in ri.MIXED:
-        return 'mixed study totals', ''
+    scope = answer['number_scope']
+    if scope in ('mixed study totals', 'earlier decision withdrawn'):
+        return scope, ''
     if stage != PRIMARY or original.get('confirmed_fields') != 'yes':
-        return 'outside comparison', ''
-    if c.EXPOSURES.get(answer['group']) != original['pathway']:
+        return OUTSIDE, ''
+    if answer['group_check'] != SAME:
         return ('group differs or unclear' if old else 'no earlier count'), ''
     new = answer[COPIED[field]]
     if not old:
@@ -181,11 +234,19 @@ def field_decision(original, answer, field, stage):
         return 'count unclear', ''
     if new != old:
         return 'different count', ''
+    if scope != REPORT:
+        return scope, ''
     return RETAINED, old
 
 
-def reconcile(d, items, votes, registry, history=None):
+def reconcile(d, items, votes, registry, history=None, *, pointers=None):
     scope = frame(d, history)
+    if pointers is None:
+        pointers = read(
+            (history or BASE.parent.parent) / BASE.parent.name / BASE.name / 'lines.csv', c.POINTERS
+        )
+    votes = list(votes)
+    verify_numeric_anchors(votes, pointers)
     require(items.keys() == scope.keys(), 'Incorrect count evidence coverage')
     expected = assignments(scope)
     by_key = defaultdict(list)
@@ -193,13 +254,15 @@ def reconcile(d, items, votes, registry, history=None):
         by_key[s.record_key(row)].append(row)
     require(by_key.keys() == scope.keys(), 'Missing or extra count readings')
     original = {s.record_key(r): r for r in d['assessments']}
-    if 'denominators' in d:
+    pathways = {k: r['pathway'] for k, r in original.items()}
+    if 'denominators' in d or any(r['active'] != 'yes' for r in original.values()):
         # A second replay starts with the unfiltered readings, including counts now withheld.
         folder = (history or BASE.parent.parent) / review.EDITION / review.FOLDER.name
         _, initial = review.reconcile(d, d['assessment_files'], read(folder / 'readings.csv', review.ENTRY))
         for record in initial:
             key = s.record_key(record)
             existing = original[key]
+            pathways[key] = record['pathway']
             if existing['active'] == 'yes' and not existing['count_note']:
                 original[key] = {**existing, **subset(record, COPIED)}
     refs = {s.record_key(r): r for r in d['confirmation']}
@@ -235,6 +298,9 @@ def reconcile(d, items, votes, registry, history=None):
             values[f + '_support'] = ' / '.join(r['reviewer'] + ' ' + r[f + '_lines'] for r in use)
         check_answer(values)
         current = original.get(k, {})
+        pathway = pathways.get(k, '')
+        values['group_check'] = group_check(pathway, values['group']) if scope[k] == PRIMARY else OUTSIDE
+        values['number_scope'] = number_scope(current, values['group_check']) if current else OUTSIDE
         for field, name in COPIED.items():
             values[name + '_result'], values['released_' + field] = field_decision(
                 current, values, field, scope[k]
@@ -243,7 +309,7 @@ def reconcile(d, items, votes, registry, history=None):
             dict(
                 **subset(refs[k], (*KEY, 'url', 'study_ids')),
                 selection=scope[k],
-                pathway=current.get('pathway', ''),
+                pathway=pathway,
                 first=' '.join(first[f] for f in QUESTIONS),
                 second=' '.join(second[f] for f in QUESTIONS),
                 differences=differences,
@@ -270,7 +336,7 @@ def published(d, folder=BASE, history=None):
     positions = read(folder / 'lines.csv', c.POINTERS)
     items = c.evidence(d, records, positions, earlier, registry, selected=selection(d, history))
     votes = read(folder / 'readings.csv', HEADER)
-    return reconcile(d, items, votes, registry, history)
+    return reconcile(d, items, votes, registry, history, pointers=positions)
 
 
 def annotate(rows, audit):
@@ -279,6 +345,8 @@ def annotate(rows, audit):
     for row in rows:
         check = checks.get(s.record_key(row), {})
         updated = dict(row)
+        for key in ('group_check', 'number_scope'):
+            updated[key] = check.get(key, '')
         for field, name in COPIED.items():
             status = check.get(name + '_result', '')
             updated[name + '_check'] = status
@@ -289,7 +357,10 @@ def annotate(rows, audit):
                     and row[field] == value == check[name]
                     and row['confirmed_fields'] == 'yes'
                     and row['active'] == 'yes'
-                    and row['pathway'] == c.EXPOSURES.get(check['group']),
+                    and row['pathway'] == c.EXPOSURES.get(check['group'])
+                    and check['study_ids'] == row['study_ids']
+                    and check['group_check'] == SAME
+                    and check['number_scope'] == number_scope(row, SAME) == REPORT,
                     'Population audit cannot add a value or use a different group',
                 )
             else:
@@ -321,6 +392,9 @@ def findings(rows):
             sum(bool(r['released_exposed'] and r['released_measured']) for r in subset),
         ]
 
+    require(all(r['pathway'] in groups for r in primary), 'Missing earlier pathway in the comparison')
+    groups_checked = Counter(r['group_check'] for r in primary)
+    difference = [r for r in primary if r['group_check'] == DIFFERENT]
     base = '../data/review/history/2026-12-26.14/denominators'
     lines = [
         GENERATED + '# How many records state the number of people measured repeatedly?',
@@ -344,11 +418,35 @@ def findings(rows):
         'who received the qualifying intervention. Repeated requires an explicit count in the same group with linked measurements '
         'at two or more times. Blank means no number was released. Never substitute enrollment, samples, visits, people with an outcome '
         'or the number completing follow-up.',
+        '## Did the later reading support the same group?',
+        f'Of {len(primary)} previously supported records, {groups_checked[SAME]} describe the same pathway in the later reading, '
+        f'{groups_checked["mixed population"]} combine groups, {groups_checked["unclear population"]} leave the population unclear '
+        f'and {len(difference)} indicate another pathway. These judgments use excerpts selected to check counts. '
+        'They identify ambiguity even when no count was previously available. The original eligibility decision stays in the record.',
+        table(
+            ['Record with a different pathway', 'Earlier pathway', 'Later reading'],
+            [
+                [
+                    f'[{r["database"]} {r["identifier"]}]({r["url"]})',
+                    groups[r['pathway']],
+                    groups[c.EXPOSURES[r['group']]],
+                ]
+                for r in difference
+            ],
+        ),
+        '## How scope limits the current export',
+        'After an independent AI review of the count audit, POLIS limited participant counts to reports and trial registrations '
+        'with one linked POLIS ID, at most one retained registration and the same pathway. A second identifier can refer to '
+        'the same trial. POLIS withholds the count until the identifiers are reconciled. A single ID can be provisional.',
+        'The deposit records retain their original readings in this audit. A study total cannot establish who appears in the deposited '
+        'measurements. For instance, GSE74975 and GSE230494 have different [study units](../data/counts.csv) and '
+        '[sample label totals](../data/review/sample_sheets.csv). Never substitute one for the other. '
+        'PMID 28595644 has two study links and distinct trial and profiling totals. See the [scope record](../docs/count-scope.md).',
         '## What happened to the earlier counts?',
         table(
             ['Outcome', 'Received', 'Repeated'],
             [
-                [reason.capitalize(), results['received'][reason], results['repeated'][reason]]
+                [reason[:1].upper() + reason[1:], results['received'][reason], results['repeated'][reason]]
                 for reason in sorted(set(results['received']) | set(results['repeated']))
             ],
         ),
@@ -365,14 +463,30 @@ def findings(rows):
         f'A third session read {changed} cases with differences. When the group differed, all three fields were reconsidered. '
         'When only the numbers differed, agreed answers remained fixed.',
         table(
-            ['Independent question', 'Matching answers', 'Differences'],
             [
-                [label, len(rows) - by_field[q], by_field[q]]
-                for q, label in [
-                    ('group', 'Exposure and group'),
-                    ('received', 'Number who received'),
-                    ('repeated', 'Number repeatedly measured'),
+                'Independent question',
+                'Matching answers',
+                'Both unclear (U)',
+                'Matching numbers',
+                'Differences',
+            ],
+            [
+                [
+                    label,
+                    len(rows) - by_field[q],
+                    sum(r['first'].split()[i] == r['second'].split()[i] == 'U' for r in rows),
+                    '—'
+                    if not i
+                    else sum(r['first'].split()[i] == r['second'].split()[i] != 'U' for r in rows),
+                    by_field[q],
                 ]
+                for i, (q, label) in enumerate(
+                    [
+                        ('group', 'Exposure and group'),
+                        ('received', 'Number who received'),
+                        ('repeated', 'Number repeatedly measured'),
+                    ]
+                )
             ],
         ),
         'Agreement includes shared uncertainty. The readers used the same model and selected evidence. '

@@ -261,6 +261,21 @@ def verify(page, width, deep=False):
         assert [(r['database'], r['identifier']) for r in downloaded] == [
             (r['database'], r['identifier']) for r in archived
         ]
+    page.locator('#filter9').select_option('different pathway')
+    diffs = [r for r in supported if r['group_check'] == 'different pathway']
+    assert int(page.locator('#counter b').inner_text()) == len(diffs)
+    assert 'Later check · different pathway' in page.locator('#results').inner_text()
+    page.locator('#filter9').select_option('same pathway')
+    page.locator('#filter10').select_option('deposit coverage unverified')
+    deposits = [r for r in supported if r['number_scope'] == 'deposit coverage unverified']
+    assert int(page.locator('#counter b').inner_text()) == len(deposits)
+    if deep:
+        with save('#export').open(encoding='utf-8-sig', newline='') as handle:
+            scoped = list(csv.DictReader(handle))
+        assert len(scoped) == len(deposits)
+        assert all(r['group_check'] == 'same pathway' and not (r['exposed'] or r['measured']) for r in scoped)
+    page.locator('#filter10').select_option(index=0)
+    page.locator('#filter9').select_option(index=0)
     page.locator('#filter8').select_option('Set aside after confirmation')
     assert int(page.locator('#counter b').inner_text()) == len(kept) - len(supported)
     assert 'Set aside after confirmation' in page.locator('#results').inner_text()

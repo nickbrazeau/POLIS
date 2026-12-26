@@ -351,6 +351,38 @@ def ai_reading(d):
     return lines
 
 
+def evidence_summary(d):
+    """Recompute decision-sensitive totals from the current assessment and source records."""
+    if not d.get('denominators'):
+        return ''
+    supported = [r for r in d['assessments'] if r['confirmed_fields'] == 'yes']
+    paths = Counter(r['pathway'] for r in supported)
+    same = sum(r['group_check'] == 'same pathway' for r in supported)
+    received = sum(bool(r['exposed']) for r in supported)
+    repeated = sum(bool(r['measured']) for r in supported)
+    both = sum(bool(r['exposed'] and r['measured']) for r in supported)
+    technical = [r for r in d['host_sources'] if r['retained']]
+    linked = [r for r in d['host_confirmation'] if r['confirmed']]
+    return '\n\n'.join([
+        f"**[The {fmt(len(supported))} supported records](catalog/confirmed-records.csv)** include "
+        f"{fmt(paths['infection'])} on controlled infection, {fmt(paths['vaccine_then_infection'])} on vaccination "
+        f"followed by controlled infection and {fmt(paths['vaccine'])} on assigned vaccination alone. "
+        "Two additional AI readings and an adjudicator checked study assignment, repeated observations and direct evidence. "
+        f"A [later population check](catalog/denominator-checks.md) found the same pathway in {fmt(same)} records. "
+        "Use the `group_check` column to identify discordant or mixed groups.",
+        "**[Check the population counts](docs/count-scope.md) before using a number.** "
+        f"Of the supported records, {fmt(received)} have a retained count of people who received the intervention, "
+        f"{fmt(repeated)} have a count of people measured repeatedly and {fmt(both)} have both. "
+        "Blank fields indicate unresolved evidence or scope. Several records can describe the same people.",
+        "**Local host data** · [Reproduce the first collation](docs/host-data-protocol.md) of "
+        f"{fmt(sum(r['retained'] for r in technical))} sample rows in {len(technical)} series. "
+        f"The [source comparison](catalog/host-sources.md) finds {fmt(sum(r['consistent'] for r in technical))} rows "
+        "with evidence of agreement between the named paper and deposit. Also requiring "
+        "[eligibility support for both](catalog/confirmation.md#link-to-the-expression-file) leaves "
+        f"{fmt(sum(r['confirmed'] for r in linked))} rows in {len(linked)} series. These are sample counts. Reuse conditions remain unresolved.",
+    ]) + '\n\n'
+
+
 def front_page(d, original):
     first, last = '<!-- review status -->', '<!-- end review status -->'
     if (
@@ -367,7 +399,8 @@ def front_page(d, original):
         + headline
         + '**\n\n'
         + table(['Review step', 'Current evidence'], rows)
-        + '\n'
+        + '\n\n'
+        + evidence_summary(d)
         + last
         + original.split(last)[1]
     )

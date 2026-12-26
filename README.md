@@ -22,17 +22,18 @@ The public data list holds 13 reports. Nine concern controlled infection, and fo
 | Extraction | Two AI agents checked 107 population claims. 94 supported initially, 9 supported on follow-up, 3 reclassified, 1 unresolved. |
 | Study and release appraisal | Two AI agents assessed six domains for 71 pairings. 29 have identity support. 4 have conflicting reports. Permissions require separate review. Current metadata unconfirmed for FR-FCM-Z2NZ. |
 | Registration and sign-off | No prospective registration. No person has signed off on this edition. |
+
+**[The 358 supported records](catalog/confirmed-records.csv)** include 90 on controlled infection, 20 on vaccination followed by controlled infection and 248 on assigned vaccination alone. Two additional AI readings and an adjudicator checked study assignment, repeated observations and direct evidence. A [later population check](catalog/denominator-checks.md) found the same pathway in 302 records. Use the `group_check` column to identify discordant or mixed groups.
+
+**[Check the population counts](docs/count-scope.md) before using a number.** Of the supported records, 53 have a retained count of people who received the intervention, 32 have a count of people measured repeatedly and 24 have both. Blank fields indicate unresolved evidence or scope. Several records can describe the same people.
+
+**Local host data** · [Reproduce the first collation](docs/host-data-protocol.md) of 4,275 sample rows in 13 series. The [source comparison](catalog/host-sources.md) finds 1,581 rows with evidence of agreement between the named paper and deposit. Also requiring [eligibility support for both](catalog/confirmation.md#link-to-the-expression-file) leaves 417 rows in 2 series. These are sample counts. Reuse conditions remain unresolved.
+
 <!-- end review status -->
-
-**For descriptive summaries, use the [358 supported records](catalog/confirmed-records.csv).** Two further AI readings per record and a separate adjudicator checked study assignment, repeated observations and direct evidence. The [comparison](catalog/confirmation.md) retains 90 controlled infection records, 20 vaccination followed by controlled infection and 248 vaccination alone. Several records can describe one study. The [earlier filtered set](catalog/rechecks.md) and the full vote ledger remain available.
-
-**[Check the population counts](catalog/denominator-checks.md) before using a number.** Of the 358 records, 36 reproduce a count of people measured repeatedly and 66 reproduce a count of people who received the assigned intervention. Only 27 reproduce both. A blank means the check could not establish the number.
 
 [AI use and responsibilities](docs/ai-and-governance.md) · [Assessment of the work plan](docs/plan-review.md) · [Protocol v2 draft](docs/protocol-v2-draft.md) · [AI screening and priorities](docs/ai-screening.md)
 
 [Browse all POLIS IDs](catalog/record-index.csv) · [See the collation plan](docs/open-data-plan.md) · [Check review progress](catalog/review-progress.md) · [Read the protocol](docs/protocol.md)
-
-**Local host data** · [Reproduce the checked collation](docs/host-data-protocol.md) of 4,275 sample rows across 13 public series. The [source comparison](catalog/host-sources.md) finds 1,581 rows with direct support for consistency between the named paper and deposit. Requiring [support in both report and deposit](catalog/confirmation.md#link-to-the-expression-file) leaves 417 rows in two series. These are sample counts, and reuse conditions are unresolved. See the [technical checks](data/review/history/2026-12-26.3/host/series.csv) for missing matches, repeat visits and feature loss. The public repository contains only the code and aggregate results for this companion.
 
 ## Which studies qualify?
 

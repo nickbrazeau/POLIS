@@ -30,7 +30,7 @@ The retained record does not establish all model versions, settings or prompts u
 
 Eight further Codex sessions, AI-Q1 through AI-Q8, gave two readings to each of 760 bounded files. AI-Q9 read 80 files with differences before reviewing anonymous answers. The [additional confirmation](../catalog/confirmation.md) covers all 754 earlier retained records and six diagnostic cases. The [register](../data/review/history/2026-12-26.12/confirmation/reviewers.csv) identifies each session's block. Shared models, prior selection and limited passages constrain this check.
 
-AI-N1 and AI-N2 each assessed 418 [population records](denominator-review.md) without the earlier numbers or one another’s responses. AI-N3 resolved 41 cases after reading the evidence. The [count audit](../catalog/denominator-checks.md) distinguishes agreement on a group from agreement on an actual denominator. All three sessions used OpenAI Codex.
+AI-N1 and AI-N2 each assessed 418 [population records](denominator-review.md) without the earlier numbers or one another’s responses. AI-N3 resolved 41 cases after reading the evidence. The [count audit](../catalog/denominator-checks.md) distinguishes agreement on a group from agreement on an actual denominator. All three sessions used OpenAI Codex. An additional Codex reviewer checked the published outputs at `5596980`. The [resulting release restriction](count-scope.md) separates agreement on numbers from the scope of the underlying group. It changes no votes.
 
 ## Who does what
 

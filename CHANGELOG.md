@@ -1,5 +1,11 @@
 # Release history
 
+## 2026-12-26.15 · Withhold counts with unresolved population scope
+
+- An independent AI review of the [count audit](catalog/denominator-checks.md) found that the same number can describe different groups. Withhold 14 additional records with ambiguous study or registration links or unresolved deposit coverage. The [export rule](docs/count-scope.md) retains 53 records with a received count, 32 with a repeated count and 24 with both.
+- Expose the later group check for all 358 previously supported records. Four readings indicate another pathway, 35 indicate mixed groups and 17 leave the group unclear. Preserve the original votes and the historical pathway when records reopen.
+- Check direct evidence references, require the audit version, compute current front-page totals and test the new filters and exports.
+
 ## 2026-12-26.14 · Check both population counts against independent readings
 
 - Record [two new answers per record](catalog/denominator-checks.md) for all 358 supported records and 60 additional cases. A separate agent resolved 41 differences involving 24 group disagreements. Keep the 877 readings and 6,148 evidence references.

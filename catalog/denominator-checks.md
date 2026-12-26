@@ -3,28 +3,48 @@
 
 [Reported counts and check results](denominator-checks.csv) · [Supported records](confirmed-records.csv) · [Rules](../docs/denominator-review.md) · [Earlier population claims](population-checks.md)
 
-Of the **358 records** in the [narrower comparison](confirmation.md), **36** have a reproduced count of people with repeated observations. **75** have at least one reproduced population count and **27** have both. These figures count records. The same people may appear in several records.
+Of the **358 records** in the [narrower comparison](confirmation.md), **32** have a reproduced count of people with repeated observations. **61** have at least one reproduced population count and **24** have both. These figures count records. The same people may appear in several records.
 
 | Earlier pathway | Records | With received count | With repeated count | With both counts |
 | --- | --- | --- | --- | --- |
-| Controlled infection | 90 | 24 | 16 | 11 |
+| Controlled infection | 90 | 18 | 13 | 9 |
 | Vaccination then controlled infection | 20 | 0 | 0 | 0 |
-| Assigned vaccination alone | 248 | 42 | 20 | 16 |
-| Overall | 358 | 66 | 36 | 27 |
+| Assigned vaccination alone | 248 | 35 | 19 | 15 |
+| Overall | 358 | 53 | 32 | 24 |
 
 Each count column shows the number of records with the indicated field. Received requires an explicit count of people who received the qualifying intervention. Repeated requires an explicit count in the same group with linked measurements at two or more times. Blank means no number was released. Never substitute enrollment, samples, visits, people with an outcome or the number completing follow-up.
+
+## Did the later reading support the same group?
+
+Of 358 previously supported records, 302 describe the same pathway in the later reading, 35 combine groups, 17 leave the population unclear and 4 indicate another pathway. These judgments use excerpts selected to check counts. They identify ambiguity even when no count was previously available. The original eligibility decision stays in the record.
+
+| Record with a different pathway | Earlier pathway | Later reading |
+| --- | --- | --- |
+| [GEO DataSets GSE61754](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE61754) | Vaccination then controlled infection | Controlled infection |
+| [PubMed 270523](https://pubmed.ncbi.nlm.nih.gov/270523/) | Assigned vaccination alone | Vaccination then controlled infection |
+| [PubMed 4802537](https://pubmed.ncbi.nlm.nih.gov/4802537/) | Assigned vaccination alone | Vaccination then controlled infection |
+| [PubMed 6863910](https://pubmed.ncbi.nlm.nih.gov/6863910/) | Assigned vaccination alone | Vaccination then controlled infection |
+
+## How scope limits the current export
+
+After an independent AI review of the count audit, POLIS limited participant counts to reports and trial registrations with one linked POLIS ID, at most one retained registration and the same pathway. A second identifier can refer to the same trial. POLIS withholds the count until the identifiers are reconciled. A single ID can be provisional.
+
+The deposit records retain their original readings in this audit. A study total cannot establish who appears in the deposited measurements. For instance, GSE74975 and GSE230494 have different [study units](../data/counts.csv) and [sample label totals](../data/review/sample_sheets.csv). Never substitute one for the other. PMID 28595644 has two study links and distinct trial and profiling totals. See the [scope record](../docs/count-scope.md).
 
 ## What happened to the earlier counts?
 
 | Outcome | Received | Repeated |
 | --- | --- | --- |
 | Count unclear | 108 | 95 |
+| Deposit coverage unverified | 9 | 2 |
 | Different count | 8 | 3 |
 | Group differs or unclear | 35 | 29 |
 | Mixed study totals | 2 | 2 |
+| Multiple registration IDs | 2 | 0 |
+| Multiple study IDs | 2 | 2 |
 | New lead | 1 | 3 |
 | No earlier count | 138 | 190 |
-| Reproduced | 66 | 36 |
+| Reproduced | 53 | 32 |
 
 A value requires the same pathway and exact reproduction of the earlier number. A new lead is a number offered for an initially empty field. It remains outside the export. The group-specific checks for P0092 and P0101 take precedence over agreement on a mixed total. A lack of support in the selected text does not demonstrate that a reported value was wrong.
 
@@ -34,11 +54,11 @@ The earlier readings remain in the [structured archive](../data/review/history/2
 
 Two separate AI sessions read 418 files in different orders. These include all 358 supported records, 54 additional controlled infection or sequential records from the earlier filter and six diagnostic cases. A third session read 41 cases with differences. When the group differed, all three fields were reconsidered. When only the numbers differed, agreed answers remained fixed.
 
-| Independent question | Matching answers | Differences |
-| --- | --- | --- |
-| Exposure and group | 394 | 24 |
-| Number who received | 401 | 17 |
-| Number repeatedly measured | 411 | 7 |
+| Independent question | Matching answers | Both unclear (U) | Matching numbers | Differences |
+| --- | --- | --- | --- | --- |
+| Exposure and group | 394 | 34 | — | 24 |
+| Number who received | 401 | 327 | 74 | 17 |
+| Number repeatedly measured | 411 | 370 | 41 | 7 |
 
 Agreement includes shared uncertainty. The readers used the same model and selected evidence. These readings can share errors. They were conducted after the eligibility review, without human checking. The two additional sets stay separate. Their counts do not affect the eligibility flow or add records to the comparison.
 

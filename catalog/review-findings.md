@@ -23,9 +23,9 @@ Of **771 active included records**, the readers agreed on the published fields i
 
 | Exposure | Records | Exposed count | Repeated count | Visits reported | Repeated profile | Open stated | Trial ID | Resource ID |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Controlled infection | 129 | 24 | 16 | 58 | 31 | 19 | 40 | 23 |
+| Controlled infection | 129 | 18 | 13 | 58 | 31 | 19 | 40 | 23 |
 | Vaccination followed by infection | 35 | 0 | 0 | 15 | 6 | 6 | 13 | 7 |
-| Assigned vaccine | 591 | 42 | 20 | 476 | 186 | 139 | 249 | 127 |
+| Assigned vaccine | 591 | 35 | 19 | 476 | 186 | 139 | 249 | 127 |
 | Facts withheld | 16 | — | — | — | — | — | — | — |
 
 Every number in this table counts records. Only independently reproduced population counts are visible here. “Repeated count” means that the retained record gives a denominator for the people measured repeatedly. “Repeated profile” requires an explicit finding for a multi-feature host assay. “Open stated” is the reviewer reading of the available material. It is separate from the [access ledger](../data/review/access.csv) and confers no reuse rights.

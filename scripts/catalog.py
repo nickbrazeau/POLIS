@@ -768,12 +768,13 @@ def catalog(folder=DATA, *, unread=False):
                 data['confirmation'] = confirmation.published(data, records)
                 data['assessments'] = confirmation.annotate(data['assessments'], data['confirmation'])
                 data['host_confirmation'] = confirmation.source_checks(data)
-            if data['snapshot'].get('denominator_version'):
-                import denominators
+            import denominators
 
-                require(data['snapshot']['denominator_version'] == denominators.BASE.parent.name
+            archive = folder / denominators.BASE.relative_to(DATA)
+            version = data['snapshot'].get('denominator_version')
+            if archive.is_dir() or version or data.get('confirmation'):
+                require(version == denominators.BASE.parent.name and archive.is_dir()
                         and data.get('confirmation'), 'Missing population audit evidence')
-                archive = folder / denominators.BASE.relative_to(DATA)
                 data['denominators'] = denominators.published(data, archive)
                 data['assessments'] = denominators.annotate(data['assessments'], data['denominators'])
     return data
