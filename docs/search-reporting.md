@@ -4,6 +4,12 @@
 
 The [search results and methods](search-validation.md) separate production searches, supplementary feasibility work and a prospective independent test. This record follows the [PRISMA-S items](https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/). The completed retrospective searches have had no independent specialist review. A later review cannot be presented as prospective peer review of those searches.
 
+## Supplementary title and abstract review
+
+Two AI readers assessed all 138 records in the Europe PMC `ep-title` search without an exact identifier match in the original frame. Both marked eight as possible and six as uncertain. One further record had an uncertain and an unlikely reading. [The comparison](../catalog/supplement-leads.md) retains all 15 flags. Two titles coincide with queued articles. One abstract specifies a registration already in the frame. Five MED records carry the PubMed Animals heading without the Humans heading. Each is a cue to check a source. This work cannot establish uniqueness, eligibility or completeness.
+
+The [occurrence log](../data/review/history/2026-12-26.1/supplement/occurrences.csv) captures the search. Europe PMC core metadata supplied source, title, year, type and abstract where available. The [triage archive](../data/review/history/2026-12-26.7/supplement/readings.csv) gives the resulting file digests and both outcomes. AI-R1 and AI-R2 used the same metadata in separate sessions. They considered each lead as possible, uncertain or unlikely, recorded a coded basis and gave no formal vote. The coordinator retained any positive or uncertain reading and checked the [additional metadata](../data/review/history/2026-12-26.7/supplement/checks.csv) on 26 December. Repeating the [core query and MeSH checks](../scripts/supplement_report.py) live on the same day reproduced 138 input digests and all 15 sets of secondary checks.
+
 ## PRISMA-S coverage
 
 | Item | Evidence and gaps |

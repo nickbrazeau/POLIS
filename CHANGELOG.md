@@ -1,5 +1,10 @@
 # Release history
 
+## 2026-12-26.7 · Check Europe PMC records outside the search frame
+
+- Publish [two independent AI readings](catalog/supplement-leads.csv) per unmatched title and abstract and retain every possible or uncertain lead.
+- Compare the 15 flags with existing titles, a trial number and PubMed subject headings. The [separate report](catalog/supplement-leads.md) makes no changes to the formal frame or votes. A live recheck reproduced the original material digests and metadata comparisons.
+
 ## 2026-12-26.6 · Complete both rounds of the record review
 
 - Reconcile two AI readings for each of 1,488 advanced records, including all 591 deferred vaccine records. A third agent examined differences in eligibility and extraction. See [decisions and agreement](catalog/review-findings.md), [unresolved evidence](catalog/follow-up.csv) and [public reading history](data/review/history/2026-12-26.6/assessments/readings.csv).

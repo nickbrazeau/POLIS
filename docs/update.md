@@ -74,6 +74,8 @@ See the [coverage analysis](search-validation.md) for the separate supplementary
 
 The [search code](../scripts/recheck_searches.py) uses public metadata interfaces. ESearch requests up to 5,000 IDs per query. A failed count reconciliation, duplicate identifier, missing accession, unexpected NCBI warning or ambiguous Boolean group stops acceptance. ClinicalTrials.gov supplies the total on its first page. PRIDE can send short pages and supplies a `total_records` header for list responses. Compare every reported denominator with the initial one. [DataCite cursor paging](https://support.datacite.org/docs/pagination) uses creation order. Honor the next cursor only on the original endpoint with the original query. For a larger future search, document and test nonoverlapping date or field partitions and reconcile their union before adoption. Inspect service and indexing changes, and respect request limits. A zero-hit query remains visible. A service error is never a valid zero.
 
+For a live recheck of the 26 December Europe PMC title and abstract route, use `python3 scripts/supplement_report.py`. The command reads all pages, verifies each retained text digest and compares the extra indexing, title and registration evidence with the saved check. A missing or changed source stops the comparison. Preserve the existing snapshot and examine the difference before drawing conclusions. The offline build replays both triage codes without sending a query.
+
 ## 3. Check source metadata independently
 
 Search membership alone does not reveal updated enrollment, file coverage or publication details. Run these checks separately from the offline build. Preserve the audit date and output for review. Do not redirect a live result into a reviewed source file.
