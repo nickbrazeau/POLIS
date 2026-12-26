@@ -80,6 +80,7 @@ def changes(state, folder, live=False, fetch=request):
     logs = {x['url']: x for x in source['receipts'].values()}
     links = group(source['links'], ('relationship', 'other_pmid'))
     tags = group(source['claims'], ('classification',))
+    unlinked = group(source['unlinked'], ('relationship', 'position', 'source_sha256'))
     files = {x['pmid']: x for x in state['files'].values() if x['pmid'] in state['records']}
     pointers = defaultdict(list)
     for x in state['lines']:
@@ -97,7 +98,16 @@ def changes(state, folder, live=False, fetch=request):
             prior = source['dates'][key]
             if any(dates[field] != prior[field] for field in ('year', 'basis', 'indexed_on')):
                 delta.append('bibliographic dates')
-            if sorted((x['relationship'], x['other_pmid']) for x in related) != sorted(links[key]):
+            positional = sorted(
+                (x['relationship'], x['position'], x['source_sha256']) for x in related if not x['other_pmid']
+            )
+            if positional != sorted(unlinked[key]):
+                delta.append('notices without identifiers')
+            if record['registration_mentions'] != source['mentions'].get(key, []):
+                delta.append('publication registry mentions')
+            if sorted((x['relationship'], x['other_pmid']) for x in related if x['other_pmid']) != sorted(
+                links[key]
+            ):
                 delta.append('publication links')
             if sorted((x['classification'],) for x in categories) != sorted(tags[key]):
                 delta.append('publication types')

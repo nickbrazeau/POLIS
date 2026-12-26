@@ -373,7 +373,16 @@ def evidence_summary(d):
     technical = [r for r in d['host_sources'] if r['retained']]
     linked = [r for r in d['host_confirmation'] if r['confirmed']]
     located, total = comparison_totals()
+    phase = [r for r in d.get('phase_review', ()) if r['conservative']=='yes']
+    established = [r for r in phase if r['study_link']=='catalog link']
+    addresses = {key for r in established for key in r['study_ids']}
     return '\n\n'.join([
+        *([f"**[Controlled infection](catalog/phase-review.md)** · {fmt(len(phase))} records meet the conservative "
+           f"criteria for repeated observations after controlled infection. Of these, {fmt(len(established))} "
+           f"link to {fmt(len(addresses))} existing POLIS IDs and {fmt(len(phase)-len(established))} have provisional record IDs. "
+           f"Excluding every address with several linked registrations leaves "
+           f"{fmt(sum(r['exclude_multi_registration']=='yes' for r in phase))} records. "
+           "Several can describe the same participants."] if phase else []),
         f"**[Search coverage is limited](catalog/reference-coverage.md).** The original search and its supplementary routes found "
         f"{located} of {total} eligible reports in a retrospective comparison. All indexed examples concerned vaccination. "
         "The comparison cannot establish coverage for controlled infection. "

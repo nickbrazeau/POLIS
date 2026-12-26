@@ -155,6 +155,16 @@ In [trial results](../catalog/trial-results.csv), `has_results` is the registry 
 - `Paired support` means that at least one sample row passes the [source checks](host-source-check.md) through consistency plus the [additional eligibility comparison](confirmation.md) in both records. `confirmed_groups` lists only those records with such rows. `complete` also requires support on selection and access provenance. No sample comparison is indicated by empty comparison counts, distinct from a test yielding zero.
 - `listed_access` describes the listing. `access_evidence` identifies the kind of supporting check. `analysis` and `redistribution` are separate rights decisions. Neither can be inferred from a positive sample count.
 
+## Controlled infection and sequential evidence
+
+[All phase readings by record](../catalog/phase-review.csv) and the [conservative subset](../catalog/controlled-records.csv) have the same columns. See the [plan](challenge-phases.md) and [four-code guide](phase-reading.md).
+
+- `case_id` joins the [assignment](../data/review/history/2026-12-26.22/phases/files.csv) and [votes](../data/review/history/2026-12-26.22/phases/readings.csv). `triggers` reports every selection reason. `evidence` indicates which file was read. `same_text_as` names files with the same selected material by SHA-256. A hash cannot establish shared participants.
+- `first`, `second` and `adjudication` concatenate the four answers in the order design, after vaccination, after infection and direct contribution. `differences` identifies the disputed fields. Settled answers are in `design`, `vaccine`, `infection` and `contribution`. The two support fields additionally require affirmative direct contribution.
+- `registration_ids` lists earlier record-level identifiers. `linked_registrations` comes from catalog links. `publication_registries`, `possible_links` and `reported_separately` retain mentions, potential overlaps and separate trial references. `conflicting_ids` lists disputed registration attributions removed before the assessment. An explicit single match can resolve one of several registrations on an address.
+- `conservative` applies to the main phase evidence. `first_barrier` records the first failed check in order. `all_barriers` retains every reason. `exclude_multi_registration` is a later sensitivity analysis. A `yes` means the record passes the conservative criteria and its address has at most one linked registration. Zero linked registrations can meet this rule.
+- `additional_support` is assessed only for publications outside the main ledger. `bibliography_agreement` requires the same controlled or sequential design in the final bibliographic decision and support after infection. Both can use the same text. `received_count_available` and `repeat_count_available` indicate earlier retained record-level numbers. They do not indicate which period a count describes.
+
 ## Additional bibliography and publication updates
 
 The [combined publications](../catalog/additional-sources.csv) join two new query lists to the independently assembled external bibliography by exact publication identifiers. The [field guide](additional-records.md) explains query routes, reference keys, material classes, dates and masked assignments. A U number identifies a reading file. It is separate from a POLIS evidence address.

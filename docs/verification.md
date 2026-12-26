@@ -1,10 +1,13 @@
 # Verification and maintenance record
 
-**Edition 2026-12-26.21 · 26 December 2026 UTC** · [Changes](../CHANGELOG.md) · [Reporting gaps](reporting.md) · [Running the checks](update.md)
+**Edition 2026-12-26.22 · 26 December 2026 UTC** · [Changes](../CHANGELOG.md) · [Reporting gaps](reporting.md) · [Running the checks](update.md)
 
 The edition is a proposed amendment to a public evidence map. A clean rebuild establishes that the files agree. It does not verify every factual judgment in them. Only AI agents have voted. There is no prospective registration, human sign-off, release DOI or blanket permission for reuse.
 
 ## Checks added on 26 December
+
+- Verify the [phase review](../catalog/phase-review.md) from 377 individual readings. Check coverage of the original files and every bibliographic trigger, citation origin, registration ambiguity, contribution, chronological order and adjudication. A second implementation check reproduced the 55-record result and identified an earlier conflicting registration removed from the main extraction. The [full table](../catalog/phase-review.csv) preserves it. Both records affected by the remaining conflicts were already withheld.
+- Recheck the original PubMed captures when a synthetic notice test identified omissions. Compare all 110 references without a linked identifier by type, index position, reference and note digest. Compare [positive registry mentions](../data/review/history/2026-12-26.22/publication-check/registries.csv) in all 13,602 records. Test malformed identifiers, two corrections on a paper and registration formats. Verify ordered preservation of addresses across intermediate updates.
 
 - Reconstruct [publication decisions](../catalog/additional-review.md) and check every reader code, position, time, answer, citation, adjudication and assigned address. Tests cover changed guidance, an out-of-range line, an adjudicator altering agreed eligibility, multiple notices, reciprocal version links, publication-type-only citations, reserved addresses, overlap in both directions and conflicting earlier decisions. Verify the two downloadable lists and provisional ID details in the offline catalog.
 

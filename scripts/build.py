@@ -20,6 +20,7 @@ import host_inventory
 import reference_coverage
 import supplementary_records
 import supplementary_review
+import phases
 import registry_audit
 import confirmation
 import denominators
@@ -92,6 +93,11 @@ def products(d):
         readings, batches = supplementary_review.published(d, state)
         supplement.update(supplementary_review.products(d, readings, batches))
         d = {**d, **supplementary_review.display(readings)}
+        if d['snapshot'].get('phase_version') != phases.BASE.parent.name:
+            raise ValueError('Missing phase review archive version')
+        phase_rows, phase_votes = phases.published(d, state, readings)
+        supplement.update(phases.products(phase_rows, phase_votes))
+        d['phase_review'] = phase_rows
     out = {
         'README.md': front_page(d, (ROOT / 'README.md').read_text(encoding='utf-8')),
         'catalog/figure-1.svg': svg,

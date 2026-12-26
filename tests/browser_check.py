@@ -394,6 +394,35 @@ def verify(page, width, deep=False):
     page.locator('#results [data-open="P0001"]').first.click()
     assert 'Pro00006750' in page.locator('#detailBody').text_content()
     page.locator('#close').click()
+    tab('phases')
+    phases = DATA['phase_review']
+    supported = [r for r in phases if r['conservative']=='yes']
+    assert int(page.locator('#counter b').inner_text()) == len(supported)
+    page.locator('#results details summary').first.click()
+    assert 'Publication ·' in page.locator('#results').inner_text()
+    layout()
+    if deep:
+        with save('#export').open(encoding='utf-8-sig',newline='') as handle:
+            download = list(csv.DictReader(handle))
+        with (ROOT/'catalog/controlled-records.csv').open(encoding='utf-8',newline='') as handle:
+            assert download==list(csv.DictReader(handle))
+    page.locator('#filter8').select_option('Retained after multi-ID check')
+    assert int(page.locator('#counter b').inner_text()) == 51
+    page.locator('#reset').click()
+    page.locator('#filter9').select_option('Count available')
+    assert int(page.locator('#counter b').inner_text()) == 11
+    page.locator('#reset').click()
+    page.locator('[data-preset="priorLinks"]').click()
+    assert int(page.locator('#counter b').inner_text()) == sum(r['study_link']=='catalog link' for r in supported)
+    page.locator('[data-preset="allPhases"]').click()
+    assert int(page.locator('#counter b').inner_text()) == len(phases)
+    search('35759279')
+    assert rows() == 1 and 'Main record set aside' in page.locator('#results').inner_text()
+    page.locator('#results details summary').first.click()
+    assert 'registration conflict' in page.locator('#results').inner_text()
+    layout()
+    page.locator('#reset').click()
+    assert int(page.locator('#counter b').inner_text()) == len(supported)
     tab('additional')
     newly = DATA['additional_publications']
     comparisons = DATA['additional_comparison']

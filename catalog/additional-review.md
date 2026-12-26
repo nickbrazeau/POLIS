@@ -5,9 +5,9 @@
 
 **473 additional publications have bibliographic evidence of eligibility after publication holds.** They have provisional report addresses. Evidence from a selected abstract does not establish the quality of a whole study, the number of participants or a usable data release. Do not combine these counts with the [stricter main set](confirmation.md).
 
-The [additional identification routes](additional-sources.md) produced 11,409 unique publications and journal versions. Of these, 917 already had main decisions, including 344 earlier title or summary screens and 573 full-stage reviews. The remaining 10,492 comprise 343 prior external reading pairs and 10,149 new pairs. Each paper enters only one group.
+The [additional identification routes](additional-sources.md) produced 11,409 unique publications and journal versions. Of these, 917 were already in the main ledger, including 344 earlier title or summary screens and 573 full-stage reviews. Earlier evidence was unavailable for 78. The remaining 10,492 comprise 343 prior external reading pairs and 10,149 new pairs. Each paper enters only one group.
 
-The bibliographic readings found 474 eligible, 6,112 excluded and 3,906 unclear reports outside the main ledger. The publication check withheld 1 of the eligible reports. For the new addresses the publication check found 4 correction flags, 2 version flags and 1 outside its coverage. Review the [flagged records](additional-alerts.csv) before using them. The absence of a flag cannot establish validity.
+The bibliographic readings found 474 eligible, 6,112 excluded and 3,906 unclear reports outside the main ledger. The publication check withheld 1 of the eligible reports. For the new addresses the publication check found 10 correction flags, 2 version flags and 1 outside its coverage. Review the [flagged records](additional-alerts.csv) before using them. The absence of a flag cannot establish validity.
 
 ## Evidence outside the original ledger
 
@@ -36,10 +36,16 @@ The 9,946 new PubMed files outside the reference bibliography included 8,093 abs
 
 ## Publication holds and corrections
 
-One AI reviewer checked the [notice evidence](../data/review/history/2026-12-26.21/supplementary/impact.csv) for eligible reports outside the main ledger. The codes record the eligibility readings before any publication hold. A correction may change interpretation without changing assignment or follow-up.
+One AI reviewer checked the [notice evidence](../data/review/history/2026-12-26.21/supplementary/impact.csv) and [notices without linked PMIDs](../data/review/history/2026-12-26.22/publication-check/additional-effects.csv) for eligible reports outside the main ledger. The codes record the eligibility readings before any publication hold. A correction may change interpretation without changing assignment or follow-up.
 
 | Publication | POLIS ID | Notice | Scope | Action |
 | --- | --- | --- | --- | --- |
+| [15071282](https://pubmed.ncbi.nlm.nih.gov/15071282/) | P1106 | [Indexed status](https://doi.org/10.1097/00006454-200406000-00004) | unresolved | The index lists a correction. Its effect on assignment, observations or interpretation is unresolved. |
+| [15534165](https://pubmed.ncbi.nlm.nih.gov/15534165/) | P1209 | [Indexed status](https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/1171950) | administrative | The correction adds a missing financial disclosure. Review it before assessing conflicts of interest. |
+| [16104444](https://pubmed.ncbi.nlm.nih.gov/16104444/) | P0860 | [Indexed status](https://pubmed.ncbi.nlm.nih.gov/16104444/) | unresolved | The index lists a correction. Its effect on assignment, observations or interpretation is unresolved. |
+| [18625625](https://pubmed.ncbi.nlm.nih.gov/18625625/) | P1067 | [Indexed status](https://doi.org/10.1136/ard.2008.092924corr1) | unresolved | The index lists a correction. Its effect on assignment, observations or interpretation is unresolved. |
+| [18799552](https://pubmed.ncbi.nlm.nih.gov/18799552/) | P0965 | [Indexed status](https://www.nejm.org/doi/full/10.1056/NEJMx090004) | administrative | The journal corrected author initials in the byline and affiliations. |
+| [21672004](https://pubmed.ncbi.nlm.nih.gov/21672004/) | P1115 | [Indexed status](https://doi.org/10.1111/j.1464-5491.2011.03435.x) | unresolved | The index lists a correction. Its effect on assignment, observations or interpretation is unresolved. |
 | [26053679](https://pubmed.ncbi.nlm.nih.gov/26053679/) | P0971 | [26107633](https://pmc.ncbi.nlm.nih.gov/articles/PMC4481337/) | administrative | Funding information changed. The notice does not revise the assignment or follow-up. |
 | [27129425](https://pubmed.ncbi.nlm.nih.gov/27129425/) | P0845 | [27543455](https://pmc.ncbi.nlm.nih.gov/articles/PMC5022400/) | analysis | The authors supplied an additional statistical analysis. Consult the reanalysis before interpreting estimates. |
 | [35342923](https://pubmed.ncbi.nlm.nih.gov/35342923/) | P1121 | [35896656](https://publications.aap.org/pediatrics/article-pdf/150/2/e2022058263/1560822/peds_2022058263.pdf) | editorial | The notice title is unrelated. The text and indexed link identify this report. The correction clarifies vaccine descriptions and retains random assignment. |
@@ -114,6 +120,6 @@ For 4 records the external reading was eligible and the main decision was someth
 
 ## Interpreting the new addresses
 
-148 additional reports cite at least one trial identifier. 26 have a candidate link to another address through a shared trial reference. These signals can connect unrelated subgroups. They cannot establish independent cohorts or common participants. Missing references can conceal shared enrollment.
+155 additional reports cite at least one trial identifier. 26 have a candidate link to another address through a shared trial reference. The [PMID crosswalk](../data/review/history/2026-12-26.22/publication-check/registries.csv) includes possible registry identifiers in titles, abstracts or indexed data links. These signals can connect unrelated subgroups. They cannot establish independent cohorts or common participants. Missing references can conceal shared enrollment.
 
 Keep the [original study index](record-index.csv), [assignment history](additional-sources.md), [publication notices](publication-status.md) and [screening history](review-progress.md) with this supplement. The added findings do not change the earlier flow or the host files.

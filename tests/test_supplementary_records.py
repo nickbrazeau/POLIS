@@ -90,7 +90,7 @@ class AdditionalBibliography(unittest.TestCase):
         self.assertEqual(len({v['url'] for v in info['receipts'].values()}), 248)
         self.assertEqual(
             Counter(info['status'].values()),
-            {'suspended': 14, 'notice': 32, 'check version': 210, 'check correction': 149},
+            {'suspended': 14, 'notice': 33, 'check version': 224, 'check correction': 231},
         )
         self.assertEqual(sum('Retracted Publication' in tags for tags in info['labels'].values()), 13)
         self.assertTrue(
@@ -111,9 +111,18 @@ class AdditionalBibliography(unittest.TestCase):
         self.assertEqual(rows['C045']['notice_effect'], 'administrative')
         self.assertEqual(rows['C014']['notice_effect'], 'analysis')
         self.assertFalse(rows['C028']['notice_action'])
-        flags = indexed(self.d['publication_effects'], 'pmid')
-        self.assertEqual(len(flags), 15)
-        self.assertEqual(sum(x['effect'] == 'unresolved' for x in flags.values()), 3)
+        self.assertEqual(len(self.d['publication_effects']), 20)
+        flags = status.strongest(self.d['publication_effects'])
+        self.assertEqual(len(flags), 19)
+        self.assertEqual(sum(x['effect'] == 'unresolved' for x in flags.values()), 6)
+        self.assertEqual(flags['15149789']['effect'], 'unresolved')
+        self.assertEqual(flags['23591775']['effect'], 'analysis')
+        self.assertIn('replacement table', flags['23591775']['action'])
+        self.assertIn('visit', flags['23591775']['action'])
+        self.assertEqual(len(self.data['integrity']['unlinked']), 110)
+        self.assertEqual(len({r['pmid'] for r in self.data['integrity']['unlinked']}), 100)
+        self.assertEqual(len(self.data['integrity']['mentions']), 1229)
+        self.assertEqual(len(self.data['integrity']['status']), 502)
         self.assertEqual(flags['21151563']['effect'], 'suspend')
         first = next(x for x in self.d['reading_list'] if x['pmid'] == '40966076')
         self.assertIn('provisional', first['population_context'])
@@ -152,6 +161,42 @@ class SourceEvidence(unittest.TestCase):
                 replay.obtain(dest, row, True, lambda x: self.raw)
             with self.assertRaisesRegex(ValueError, 'cached response'):
                 replay.obtain(dest, {**row, 'response_sha256': 'f' * 64})
+
+    def test_index_only_notices_are_preserved_by_position(self):
+        url = status.request_url(['57'])
+        for label in (
+            'RetractionIn',
+            'PartialRetractionIn',
+            'ExpressionOfConcernIn',
+            'ErratumIn',
+            'UpdateOf',
+        ):
+            citations = ''.join(
+                f'<CommentsCorrections RefType="{label}"><RefSource>Journal {n}</RefSource></CommentsCorrections>'
+                for n in (1, 2)
+            )
+            body = self.raw.replace(
+                b'<CommentsCorrectionsList>', b'<CommentsCorrectionsList>' + citations.encode()
+            )
+            _, _, related, _ = status.parse(body, url)['57']
+            self.assertEqual(len(related), 3)
+            self.assertEqual([r['position'] for r in related[:2]], ['1', '2'])
+            self.assertEqual([r['relationship'] for r in related[:2]], [label, label])
+            self.assertNotEqual(related[0]['source_sha256'], related[1]['source_sha256'])
+            self.assertEqual(related[-1]['other_pmid'], '13')
+            self.assertEqual(status.notice_pairs({'57'}, [], {'57': {label}}, related[:2]), {})
+        for invalid in ('-1', 'a3', '0', '03', '57'):
+            with self.assertRaisesRegex(ValueError, 'linked notice'):
+                status.parse(self.raw.replace(b'13', invalid.encode()), url)
+
+    def test_registry_mentions_include_european_identifiers(self):
+        url = status.request_url(['57'])
+        extra = self.raw.replace(b'Study follow-up', b'NCT12345678 2018-004015-49 2025-100025-00-23')
+        paper = status.parse(extra, url)['57'][0]
+        self.assertEqual(paper['registry'], ['NCT12345678'])
+        self.assertEqual(
+            paper['registration_mentions'], ['2018-004015-49', '2025-100025-00-23', 'NCT12345678']
+        )
 
     def test_no_redirection_or_skipping(self):
         for numbers in [[], ['0'], ['7', '7'], ['-12'], ['7/8']]:

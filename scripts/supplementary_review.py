@@ -276,9 +276,22 @@ def register(folder=BASE):
     previous = b.rows(original, ADDRESSES)
     if folder == BASE:
         return previous
-    saved = b.rows(folder / 'addresses.csv', ADDRESSES)
-    require(saved[: len(previous)] == previous, 'Changed previous supplementary addresses')
-    return saved
+
+    def version(directory):
+        date, n = directory.parent.name.rsplit('.', 1)
+        return date, int(n)
+
+    editions = [
+        file.parent
+        for file in folder.parent.parent.glob('*/supplementary/addresses.csv')
+        if version(BASE) < version(file.parent) <= version(folder)
+    ]
+    require(folder in editions, 'Missing later supplementary edition')
+    for directory in sorted(editions, key=version):
+        saved = b.rows(directory / 'addresses.csv', ADDRESSES)
+        require(saved[: len(previous)] == previous, 'Changed previous supplementary addresses')
+        previous = saved
+    return previous
 
 
 def allocate(d, rows, existing=None):
@@ -423,6 +436,8 @@ def combine(d, state, answers, folder=BASE, existing=None):
             versions[r['other_pmid']].add(r['pmid'])
         if r['relationship'].endswith(('Of', 'For')):
             links[r['other_pmid']].add('incoming ' + r['relationship'] + ' ' + r['pmid'])
+    for r in info['unlinked']:
+        links[r['pmid']].add(r['relationship'] + ' at position ' + r['position'] + ' without a linked PMID')
     for r in info['claims']:
         links[r['pmid']].add(r['classification'])
     rows = []
@@ -453,6 +468,7 @@ def combine(d, state, answers, folder=BASE, existing=None):
         mentions = set(
             sources.tokens(earlier.get('registries', ''))
             + sources.tokens(state['records'].get(key, {}).get('registries', ''))
+            + info['mentions'].get(item['pmid'], [])
         )
         extracted = set(sources.tokens(actual.get('registrations', '')))
         require(bool(prior) == (item['category'] == 'main'), 'Incorrect primary decision provenance')
@@ -547,7 +563,14 @@ def annotate_notices(rows, state, folder):
         r['pmid'] for r in rows if r['decision'] == 'eligible' and r['category'] != 'main' and r['pmid']
     }
     info = state['integrity']
-    notices = sources.status.load_effects(folder, selected, info['links'], info['labels'])
+    notices = sources.status.load_effects(
+        folder,
+        selected,
+        info['links'],
+        info['labels'],
+        info['unlinked'],
+        supplement=sources.status.EXPANDED / 'additional-effects.csv',
+    )
     annotations = sources.status.strongest(notices)
     require(
         set(annotations)
@@ -695,7 +718,7 @@ def report(rows, totals):
         f'**{len(added):,} additional publications have bibliographic evidence of eligibility after publication holds.** '
         'They have provisional report addresses. Evidence from a selected abstract does not establish the quality of a whole study, the number of participants or a usable data release. Do not combine these counts with the [stricter main set](confirmation.md).',
         f'The [additional identification routes](additional-sources.md) produced {len(rows):,} unique publications and journal versions. '
-        f'Of these, {len(prior):,} already had main decisions, including {stage["screen"]:,} earlier title or summary screens and {stage["full"]:,} full-stage reviews. '
+        f'Of these, {len(prior):,} were already in the main ledger, including {stage["screen"]:,} earlier title or summary screens and {stage["full"]:,} full-stage reviews. Earlier evidence was unavailable for {sum(r["main_status"] == "unavailable" for r in prior):,}. '
         f'The remaining {len(decisions):,} comprise {len(panel):,} prior external reading pairs and {len(paired):,} new pairs. Each paper enters only one group.',
         f'The bibliographic readings found {len(positive):,} eligible, {excluded:,} excluded and {uncertain:,} unclear reports outside the main ledger. '
         f'The publication check withheld {len(positive) - len(added):,} of the eligible reports. '
@@ -714,7 +737,7 @@ def report(rows, totals):
         f'For another {coverage["no sentence selected"]:,}, the selector retained no abstract sentence. '
         'An unclear reading can reflect this loss of information.',
         '## Publication holds and corrections',
-        f'One AI reviewer checked the [notice evidence]({folder}/impact.csv) for eligible reports outside the main ledger. The codes record the eligibility readings before any publication hold. A correction may change interpretation without changing assignment or follow-up.',
+        f'One AI reviewer checked the [notice evidence]({folder}/impact.csv) and [notices without linked PMIDs](../data/review/history/2026-12-26.22/publication-check/additional-effects.csv) for eligible reports outside the main ledger. The codes record the eligibility readings before any publication hold. A correction may change interpretation without changing assignment or follow-up.',
         table(
             ['Publication', 'POLIS ID', 'Notice', 'Scope', 'Action'],
             [
@@ -788,7 +811,7 @@ def report(rows, totals):
         '## Interpreting the new addresses',
         f'{sum(bool(r["registries"]) for r in added)} additional reports cite at least one trial identifier. '
         f'{sum(bool(r["possible_links"]) for r in added)} have a candidate link to another address through a shared trial reference. '
-        'These signals can connect unrelated subgroups. They cannot establish independent cohorts or common participants. Missing references can conceal shared enrollment.',
+        'The [PMID crosswalk](../data/review/history/2026-12-26.22/publication-check/registries.csv) includes possible registry identifiers in titles, abstracts or indexed data links. These signals can connect unrelated subgroups. They cannot establish independent cohorts or common participants. Missing references can conceal shared enrollment.',
         'Keep the [original study index](record-index.csv), [assignment history](additional-sources.md), [publication notices](publication-status.md) and [screening history](review-progress.md) with this supplement. The added findings do not change the earlier flow or the host files.',
     ]
     return '\n\n'.join(content) + '\n'

@@ -1,0 +1,18 @@
+{
+  "guidance": {
+    "docs/phase-reading.md": "b3d7aeba9e287340c197bb952541159082bd94f581e8760f89ee6bd35a4fc017",
+    "docs/challenge-phases.md": "192c30914fec2a77b6fa987f9fb7e9b2838a6af1720048a34a64e74c2b5bbd37"
+  },
+  "plan_utc": "2026-12-26T06:14:06Z",
+  "assigned_utc": "2026-12-26T06:58:20Z",
+  "files_sha256": "ce632738b864bd9bde66950f738d8782e52406e9724b84ac4349471f37467bdf",
+  "files": 178,
+  "orders": {
+    "H1": "a4ae06c75fb220bd661729cec02ddcc807774dd6d68db402cc4043dcc96a849c",
+    "H2": "57df952b486a6dbc1f8c54e66fb0f2b472f1ddd4c9a5e186f33784113223e0f1"
+  },
+  "supplementary_sha256": "6dc1afb9bbaf86bb221c544d6a100929672032c0f1475068d5e7d60b4874323d",
+  "frozen_utc": "2026-12-26T07:03:54Z",
+  "readings": 377,
+  "readings_sha256": "304f27a0f34c8d00cec4883303e0d59919be078d97f2f405ac8885d8dff1c5b7"
+}

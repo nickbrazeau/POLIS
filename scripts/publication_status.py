@@ -12,11 +12,15 @@ import benchmark as b
 from catalog import DATA, indexed, require
 from recheck_searches import NCBI
 import reference_review as ref
-from reference_sources import pubmed_record
+from reference_sources import digest as reference_digest, pubmed_record, REGISTRY
 from render import GENERATED, table
 from screening import as_csv
 
 ROOT = DATA / 'review/history/2026-12-26.20'
+EXPANDED = DATA / 'review/history/2026-12-26.22/publication-check'
+INLINE = ('pmid', 'relationship', 'position', 'source_sha256', 'response_sha256')
+MENTIONS = ('pmid', 'registries', 'response_sha256')
+EUROPEAN = re.compile(r'\b(?:19|20)[0-9]{2}-[0-9]{6}-[0-9]{2}(?:-[0-9]{2})?\b')
 RECEIPTS = ('captured_utc', 'response_sha256', 'items', 'url')
 RELATIONS = ('pmid', 'relationship', 'other_pmid', 'locator', 'response_sha256')
 CATEGORIES = ('pmid', 'classification', 'locator', 'response_sha256')
@@ -97,10 +101,27 @@ def selected_digest(r):
 def notices(entry, record, digest):
     pmid = record['pmid']
     related = []
-    for r in entry.findall(OBSERVED + '/CommentsCorrections'):
+    for i, r in enumerate(entry.findall(OBSERVED + '/CommentsCorrections'), 1):
         kind = r.get('RefType', '')
         other = r.findtext('PMID', '')
-        if kind in METHODS and other and other.isdecimal():
+        if kind not in METHODS:
+            continue
+        if not other:
+            # PubMed can give the journal reference with no identifier. Keep its location and
+            # a fingerprint, including any editorial note, without reproducing the source text.
+            texts = [(r.findtext(key, '') or '').strip() for key in ('RefSource', 'Note')]
+            related.append(
+                dict(
+                    pmid=pmid,
+                    relationship=kind,
+                    other_pmid='',
+                    position=str(i),
+                    source_sha256=reference_digest(texts),
+                    response_sha256=digest,
+                )
+            )
+        else:
+            require(re.fullmatch('[1-9][0-9]*', other) and other != pmid, 'Invalid linked notice PMID')
             related.append(
                 dict(pmid=pmid, relationship=kind, other_pmid=other, locator=OBSERVED, response_sha256=digest)
             )
@@ -135,6 +156,13 @@ def parse(raw, url):
     for entry in ET.fromstring(raw):
         require(entry.tag in ('PubmedArticle', 'PubmedBookArticle'), 'Unexpected PubMed material')
         rec = pubmed_record(entry)
+        # Supplement earlier registry mentions. Leave the locked selection digest untouched.
+        path = 'MedlineCitation/Article' if entry.tag == 'PubmedArticle' else 'BookDocument'
+        accession_path = path + '/DataBankList/DataBank/AccessionNumberList/AccessionNumber'
+        text = ' '.join(
+            [rec['title'], rec['abstract'], *[n.text or '' for n in entry.findall(accession_path)]]
+        )
+        rec['registration_mentions'] = sorted(set(rec['registry']) | set(EUROPEAN.findall(text)))
         key = rec['pmid']
         require(key in expected and key not in seen, 'Unrequested or repeated PMID')
         links, tags = notices(entry, rec, digest)
@@ -188,6 +216,50 @@ def ensure_receipts(rows, expected, latest, earliest=None):
     return receipts
 
 
+def expanded_records(folder=EXPANDED, receipts=None):
+    lock = json.loads((folder / 'verification.json').read_text(encoding='utf-8'))
+    require(
+        ref.read_time(lock['verified_utc']).date() == CUTOFF
+        and lock['files']
+        == {
+            n: sha256((folder / n).read_bytes()).hexdigest()
+            for n in ('unlinked.csv', 'registries.csv', 'main-effects.csv', 'additional-effects.csv')
+        },
+        'Changed supplemental publication check',
+    )
+    unlinked = b.rows(folder / 'unlinked.csv', INLINE)
+    mentions = indexed(b.rows(folder / 'registries.csv', MENTIONS), 'pmid')
+    seen = set()
+    for r in unlinked:
+        key = (r['pmid'], r['position'])
+        require(
+            re.fullmatch('[1-9][0-9]*', r['position'])
+            and r['relationship'] in METHODS
+            and ref.sha(r['source_sha256'])
+            and key not in seen,
+            'Invalid or repeated notice without PMID',
+        )
+        seen.add(key)
+    extracted = {}
+    for k, r in mentions.items():
+        values = r['registries'].split('|')
+        require(
+            values == sorted(set(values))
+            and all(REGISTRY.fullmatch(x) or EUROPEAN.fullmatch(x) for x in values),
+            'Invalid registration mention',
+        )
+        extracted[k] = values
+    if receipts is not None:
+        for r in [*unlinked, *mentions.values()]:
+            require(
+                r['pmid'] in receipts
+                and r['response_sha256'] == receipts[r['pmid']]['response_sha256']
+                and ref.read_time(receipts[r['pmid']]['captured_utc']) <= ref.read_time(lock['verified_utc']),
+                'Supplemental publication check does not match the original request',
+            )
+    return unlinked, extracted
+
+
 def verify(captures, previous, folder=ROOT / 'publication-status', current=ROOT / 'reading-list'):
     log = json.loads((folder / 'capture.json').read_text(encoding='utf-8'))
     clock = ref.read_time(log['checked_utc'])
@@ -225,6 +297,7 @@ def verify(captures, previous, folder=ROOT / 'publication-status', current=ROOT 
             'Invalid bibliographic year or index date',
         )
     claims = b.rows(folder / 'classifications.csv', CATEGORIES)
+    unlinked, mentions = expanded_records(receipts=receipts)
     links = []
     notes = defaultdict(set)
     seen = set()
@@ -259,6 +332,8 @@ def verify(captures, previous, folder=ROOT / 'publication-status', current=ROOT 
             'Invalid publication classification',
         )
         notes[k].add(kind)
+    for x in unlinked:
+        notes[x['pmid']].add(x['relationship'])
     # A notice can be indexed before its reciprocal link appears on the original.
     for x in links:
         if x['other_pmid'] in receipts and x['relationship'].endswith(('Of', 'For')):
@@ -266,7 +341,14 @@ def verify(captures, previous, folder=ROOT / 'publication-status', current=ROOT 
             if field in METHODS:
                 notes[x['other_pmid']].add(field)
     return dict(
-        receipts=receipts, dates=years, links=links, claims=claims, labels=dict(notes), status=group(notes)
+        receipts=receipts,
+        dates=years,
+        links=links,
+        unlinked=unlinked,
+        mentions=mentions,
+        claims=claims,
+        labels=dict(notes),
+        status=group(notes),
     )
 
 
@@ -282,6 +364,7 @@ PUBLIC = (
     'status',
     'reasons',
     'recorded_links',
+    'unlinked_notices',
     'incoming_notices',
     'publication_types',
     'response_sha256',
@@ -294,11 +377,14 @@ def flags(d, queue, info, panel, search):
     refs = {v['pmid']: k for k, v in panel['articles'].items() if v['pmid']}
     reasons = defaultdict(list)
     incoming = defaultdict(list)
+    unlinked = defaultdict(list)
     classes = defaultdict(list)
     for note in info['links']:
         reasons[note['pmid']].append(note['relationship'] + ' ' + note['other_pmid'])
         if note['relationship'].endswith(('Of', 'For')):
             incoming[note['other_pmid']].append(note['relationship'] + ' ' + note['pmid'])
+    for row in info['unlinked']:
+        unlinked[row['pmid']].append(row['relationship'] + ' at position ' + row['position'])
     for row in info['claims']:
         classes[row['pmid']].append(row['classification'])
     rows = []
@@ -318,6 +404,7 @@ def flags(d, queue, info, panel, search):
                 status=label,
                 reasons=sorted(info['labels'][key]),
                 recorded_links=sorted(reasons[key]),
+                unlinked_notices=unlinked[key],
                 incoming_notices=sorted(incoming[key]),
                 publication_types=sorted(classes[key]),
                 response_sha256=info['receipts'][key]['response_sha256'],
@@ -366,6 +453,8 @@ def products(d, queue, state):
         if r['status'] == 'suspended' or (r['main_status'] == 'include' and r['status'] == 'check correction')
     ]
     base = '../data/review/history/2026-12-26.20'
+    audit = '../data/review/history/2026-12-26.22/publication-check'
+    inline = info['unlinked']
     message = [
         GENERATED + '# Publication notices and versions',
         '[All flagged records](publication-status.csv) · [Main screening history](screening.csv) · [Further reading list](additional-sources.md)',
@@ -376,6 +465,10 @@ def products(d, queue, state):
         ),
         f'**Suspend {tally["suspended"]} records from reuse** because of retraction or an expression of concern. {old} were in the main ledger. None is in the [stricter set](confirmation.md) or the eligible [external comparison](reference-coverage.md). Keep all earlier screening decisions visible. An expression of concern warrants review and is distinct from a retraction.',
         'Each record has one action. Suspension takes precedence, followed by a notice record itself, a correction and finally an update or republication. An update can be a distinct issue with the same DOI. The [full export](publication-status.csv) retains individual flags and notice identifiers. A correction alone does not establish which claims changed.',
+        f'The first extraction required an identifier on a related record. A separate check of the same source responses recovered '
+        f'[{len(inline)} references without a linked PMID]({audit}/unlinked.csv) on {len({r["pmid"] for r in inline})} publications. '
+        'They include multiple corrections on one report. The retraction identified this way already had a publication-type warning. '
+        'No initial reading or eligibility decision was changed.',
         '## Suspended records and corrections to original inclusions',
         table(
             ['PubMed', 'Reported reason', 'Main decision', 'Later check', 'Address'],
@@ -392,7 +485,7 @@ def products(d, queue, state):
         ),
         *impact_report(d),
         '## Scope of the check',
-        f'Read the publication’s own indexed classifications and correction relationships, including explicit links from notices to originals. The check covers {len(info["links"]):,} directional links and {len(info["claims"]):,} publication type flags. A missing link is not an assurance of validity. Some notices appear only on a journal website or in another index. A later change requires a new dated check and a review of affected claims.',
+        f'Read the publication’s own indexed classifications and correction relationships, including explicit links from notices to originals. The check covers {len(info["links"]):,} directional links, {len(inline)} references without linked PMIDs and {len(info["claims"]):,} publication type flags. A missing link is not an assurance of validity. Some notices appear only on a journal website or in another index. A later change requires a new dated check and a review of affected claims.',
         f'[Earlier requests]({base}/publication-status/previous-responses.csv) · [Additional requests]({base}/reading-list/responses.csv) · [Earlier links]({base}/publication-status/previous-relations.csv) · [Additional links]({base}/reading-list/relations.csv) · [Classifications]({base}/publication-status/classifications.csv) · [Years and indexing]({base}/publication-status/dates.csv)',
     ]
     return {
@@ -418,7 +511,7 @@ FIELDS = ('publication_check', 'publication_reasons', 'notice_pmids', 'notice_ef
 CLAIM = ('notice_pmid', 'notice_effect', 'notice_action')
 
 
-def notice_pairs(articles, links, labels):
+def notice_pairs(articles, links, labels, unlinked=()):
     """Allow any number of distinct notices on one paper, including an incoming link only."""
     pairs = {}
     for row in links:
@@ -429,14 +522,29 @@ def notice_pairs(articles, links, labels):
         if left in articles and kind in SUSPEND | CORRECTED:
             key = (left, right)
             pairs[key] = pairs.get(key, False) or kind in SUSPEND
+    located = {
+        (r['pmid'], r['relationship'] in SUSPEND)
+        for r in unlinked
+        if r['relationship'] in SUSPEND | CORRECTED
+    }
     # An indexed publication type can require a hold even without a linked notice.
     for key in articles:
         flag = status(labels.get(key, set()))
         if flag in ('check correction', 'suspended'):
             hold = flag == 'suspended'
-            if not any(k == key and decision == hold for (k, _), decision in pairs.items()):
+            if (key, hold) not in located and not any(
+                k == key and decision == hold for (k, _), decision in pairs.items()
+            ):
                 pairs[key, ''] = hold
     return pairs
+
+
+def notice_name(r):
+    if r['notice_pmid']:
+        return 'PMID ' + r['notice_pmid']
+    if r.get('position'):
+        return 'Notice ' + r['position']
+    return 'Indexed status'
 
 
 def strongest(rows):
@@ -452,30 +560,50 @@ def strongest(rows):
         if len(checks) > 1:
             primary = dict(
                 primary,
-                action=' '.join(
-                    ('PMID ' + r['notice_pmid'] if r['notice_pmid'] else 'Indexed status')
-                    + ' · '
-                    + r['action']
-                    for r in checks
-                ),
+                action=' '.join(notice_name(r) + ' · ' + r['action'] for r in checks),
             )
         result[article] = primary
     return result
 
 
-def load_effects(folder, articles, links, labels):
+def load_effects(folder, articles, links, labels, unlinked=(), *, supplement=None):
     """The historical decisions stay available even when a notice prevents use."""
     from catalog import public_url
 
     rows = b.rows(folder / 'impact.csv', IMPACT)
-    expected = notice_pairs(articles, links, labels)
+    expected = notice_pairs(articles, links, labels, unlinked)
     keys = {(r['pmid'], r['notice_pmid']) for r in rows}
     require(
         len(rows) == len(keys) and keys == expected.keys(),
         'Unreviewed or repeated inclusion notice',
     )
+    # Unlike a linked PMID, a bibliographic locator is unique only within the original record.
+    positions = {
+        (x['pmid'], x['position']): x
+        for x in unlinked
+        if x['pmid'] in articles and x['relationship'] in SUSPEND | CORRECTED
+    }
+    extra = b.rows(supplement, (IMPACT[0], 'position', *IMPACT[2:])) if supplement else []
+    keys = {(r['pmid'], r['position']) for r in extra}
+    require(
+        len(extra) == len(keys) and keys == positions.keys(),
+        'Missing or duplicate unlinked notice assessment',
+    )
+    for r in extra:
+        original = positions[r['pmid'], r['position']]
+        if r['evidence'] == 'PubMed metadata':
+            require(
+                original['response_sha256'] == r['response_sha256']
+                and r['pmid'] in identifiers(r['response_url']),
+                'Unlinked notice source differs',
+            )
+        r['notice_pmid'] = ''
+        rows.append(r)
     for r in rows:
-        hold = expected[r['pmid'], r['notice_pmid']]
+        if r.get('position'):
+            hold = positions[r['pmid'], r['position']]['relationship'] in SUSPEND
+        else:
+            hold = expected[r['pmid'], r['notice_pmid']]
         kind = r['effect']
         evidence = r['evidence']
         require(
@@ -530,7 +658,13 @@ def attach(d, root):
                 related[x['other_pmid']].add(k)
     for x in b.rows(folder / 'classifications.csv', CATEGORIES):
         labels[x['pmid']].add(x['classification'])
-    assessments = load_effects(folder, articles, links, labels)
+    expanded = root.parent / EXPANDED.parent.name / EXPANDED.name
+    unlinked, _ = expanded_records(expanded)
+    for x in unlinked:
+        labels[x['pmid']].add(x['relationship'])
+    assessments = load_effects(
+        folder, articles, links, labels, unlinked, supplement=expanded / 'main-effects.csv'
+    )
     effects = strongest(assessments)
     for row in d['assessments']:
         pmid = row['identifier'] if row['database'] == 'PubMed' else ''
@@ -577,7 +711,7 @@ def impact_report(d):
         [
             [
                 f'[{r["pmid"]}](https://pubmed.ncbi.nlm.nih.gov/{r["pmid"]}/)',
-                f'[{r["notice_pmid"] or "Indexed status"}]({r["url"]})',
+                f'[{notice_name(r)}]({r["url"]})',
                 r['evidence'],
                 r['effect'],
                 r['action'],
@@ -587,7 +721,11 @@ def impact_report(d):
     )
     return [
         '## What changed in earlier inclusions',
-        f'One AI reviewer checked {len(rows)} corrections and expressions of concern affecting original inclusions. The [notice assessments](../data/review/history/2026-12-26.20/publication-status/impact.csv) include locators and the source of each judgment. Where only a notice index was available, the impact remains unresolved. Version updates require separate checking.',
+        f'One AI reviewer checked {len(rows)} notices on {len({r["pmid"] for r in rows})} original inclusions. '
+        'The [linked assessments](../data/review/history/2026-12-26.20/publication-status/impact.csv) and '
+        '[additional assessments](../data/review/history/2026-12-26.22/publication-check/main-effects.csv) include locators. '
+        'A notice number identifies its position within the original record when there is no linked PMID. '
+        f'The effect of {sum(r["effect"] == "unresolved" for r in rows)} notices is unresolved. Version updates require separate checking.',
         'C026 and C027 keep the group sizes originally reported for FLU010. Treat both as provisional. The public citation for the correction lacks the text needed to rule out a change to these claims. C028 comes from a separate source. The notice for C045 addresses affiliation only.',
         listing,
     ]

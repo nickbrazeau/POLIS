@@ -102,7 +102,7 @@ class Supplement(unittest.TestCase):
     def test_all_main_effects_and_individual_suspensions_survive(self):
         prior = sr.sources.status.strongest(self.d['publication_effects'])
         overlapping = set(prior) & set(self.lookup)
-        self.assertEqual(len(overlapping), 11)
+        self.assertEqual(len(overlapping), 15)
         for k in overlapping:
             row = self.lookup[k]
             self.assertEqual(
@@ -157,6 +157,23 @@ class Supplement(unittest.TestCase):
         self.assertEqual(self.lookup['27129425']['notice_effect'], 'analysis')
         self.assertEqual(self.lookup['35342923']['notice_effect'], 'editorial')
         self.assertEqual(self.lookup['38823176']['notice_effect'], 'suspend')
+        self.assertEqual(self.lookup['15534165']['notice_effect'], 'administrative')
+        self.assertEqual(self.lookup['21672004']['notice_effect'], 'unresolved')
+        self.assertEqual(self.lookup['23591775']['notice_effect'], 'analysis')
+        self.assertIn('visit', self.lookup['23591775']['notice_action'])
+        self.assertIn('replacement table', self.lookup['23591775']['notice_action'])
+        self.assertIn(
+            'ErratumIn at position 2 without a linked PMID', self.lookup['23591775']['related_notices']
+        )
+        self.assertEqual(sum(r['notice_effect'] == 'unresolved' for r in self.eligible), 4)
+        self.assertEqual(
+            sum(
+                bool(r['publication_registries'])
+                for r in self.rows
+                if r['category'] == 'main' and not r['reference']
+            ),
+            131,
+        )
         self.assertEqual(self.lookup['38798684']['other_versions'], ['39041887'])
         self.assertEqual(self.lookup['39041887']['other_versions'], ['38798684'])
         rows = [dict(r) for r in self.rows]
@@ -200,6 +217,27 @@ class Supplement(unittest.TestCase):
         self.assertTrue(all(r['registries'] for r in self.eligible if r['possible_links']))
         self.assertEqual(len(sr.display(self.rows)['additional_comparison']), 149)
         self.assertEqual(len(sr.display(self.rows)['additional_publications']), len(self.eligible))
+
+    def test_directory_must_preserve_intermediate_edition_too(self):
+        base = sr.register()
+        one = dict(polis_id='P1217', pmid='91', doi='', file_id='V1')
+        two = dict(polis_id='P1218', pmid='92', doi='', file_id='V2')
+        with TemporaryDirectory() as temp:
+            prior = Path(temp) / '2027-01-01.9/supplementary'
+            latest = Path(temp) / '2027-01-01.10/supplementary'
+
+            def write(dest, tail):
+                dest.mkdir(parents=True, exist_ok=True)
+                (dest / 'addresses.csv').write_text(
+                    sr.screening.as_csv(sr.ADDRESSES, base + tail), encoding='utf8'
+                )
+
+            write(prior, [one])
+            write(latest, [one, two])
+            self.assertEqual(sr.register(latest), base + [one, two])
+            write(latest, [dict(two, polis_id='P1217')])
+            with self.assertRaisesRegex(ValueError, 'previous supplementary'):
+                sr.register(latest)
 
     def test_retired_addresses_stay_reserved_and_new_addresses_append(self):
         earlier = sorted(self.eligible, key=lambda r: r['polis_id'])[:2]

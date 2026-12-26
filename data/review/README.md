@@ -16,6 +16,8 @@ AI agents do, under [protocol 1.4](../../docs/protocol.md#independent-screening)
 
 6. **Additional bibliography.** [Earlier reference pairs](history/2026-12-26.18/reference/readings.csv) and [new pairs and adjudications](history/2026-12-26.21/supplementary/readings.csv) are separate from the main ledger. The [crosswalk](../../catalog/additional-screening.csv) preserves both assessments of any publication with two sources. See [how to read a result](../../docs/additional-records.md#reading-the-decisions).
 
+7. **Controlled infection and sequential evidence.** The [phase report](../../catalog/phase-review.md) and [archived readings](history/2026-12-26.22/phases/readings.csv) distinguish evidence after each event. [Later publication checks](history/2026-12-26.22/publication-check/unlinked.csv) retain notices without a linked PMID.
+
 A decision applies to one database record. A study can have a paper, a registration and several deposits. People can [check or overturn any decision](../../CONTRIBUTING.md#check-or-overturn-a-decision).
 
 ## Reading the evidence behind a decision

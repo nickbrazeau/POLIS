@@ -1,5 +1,11 @@
 # Release history
 
+## 2026-12-26.22 · Check controlled infection evidence by period and recover unlinked notices
+
+- Two AI reviewers assessed [178 records](catalog/phase-review.md) and a third settled 21 differences. Of 110 earlier supported infection or sequential records, 78 also passed the population check and 55 passed all conservative checks. Of those, 40 link to 25 existing catalog addresses. Separately, excluding all addresses with multiple registrations leaves 51 records.
+- Preserve [all four judgments and citations](data/review/history/2026-12-26.22/phases/readings.csv), identical extracts, missing evidence and disputed study links. Of 20 earlier sequential records, six support follow-up in both periods, 11 in the infection period alone and three in neither. The conservative set retains three with both periods supported.
+- Correct an omission in the [publication check](catalog/publication-status.md). Include 110 index references lacking a linked PMID. The number of flagged records rises from 405 to 502 and all 14 suspensions remain. Assess 11 further corrections and preserve the original decisions. Restore citation-level registry mentions for earlier papers and check European registration numbers separately.
+
 ## 2026-12-26.21 · Complete the additional bibliography and retain the original decisions
 
 - Reconcile [20,925 new readings](catalog/additional-review.md) on 10,149 publications, including 627 adjudications. Retain the 343 earlier external pairs outside the main ledger. Of 474 eligible publications across those two groups, one was retracted. The 473 [provisional addresses](catalog/additional-inclusions.csv) comprise 471 vaccine reports and two controlled infection reports.

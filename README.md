@@ -6,7 +6,9 @@ POLIS maps public evidence on longitudinal human responses to controlled influen
 
 **Public evidence map** · AI agents searched, screened and wrote this edition, and they also act as its reviewers. **No person has checked their decisions.** This repository contains aggregate metadata and review tools. Participant-level values remain outside the repository.
 
-**[Start with the supported records](catalog/confirmation.md)** · [Challenge studies with public data](catalog/shortlist.md) · [Search gaps](catalog/reference-coverage.md) · [Additional literature](catalog/additional-review.md) · [Publication notices](catalog/publication-status.md) · [Full review findings](catalog/review-findings.md) · [All screening decisions](catalog/screening.csv) · [Compare source coverage](catalog/host-inventory.csv) · [Open the offline catalog](catalog/index.html)
+**[Controlled infection evidence](catalog/phase-review.md)** · [All supported records](catalog/confirmation.md) · [Challenge studies with public data](catalog/shortlist.md) · [Search gaps](catalog/reference-coverage.md) · [Additional literature](catalog/additional-review.md) · [Publication notices](catalog/publication-status.md) · [Full review findings](catalog/review-findings.md) · [All screening decisions](catalog/screening.csv) · [Compare source coverage](catalog/host-inventory.csv) · [Open the offline catalog](catalog/index.html)
+
+For controlled infection, start with [the conservative selection](catalog/controlled-records.csv). Each row is a publication, registration or repository record. The [complete assessment](catalog/phase-review.csv) includes earlier disagreements and reasons for setting records aside.
 
 The public data list holds 13 reports. Nine concern controlled infection, and four concern assigned vaccination. The [later checks](catalog/shortlist.md) set aside six reports. Two series have any sample rows supported by both the report and the deposit decisions. Eleven of the 13 have a public sample sheet with repeated visits under the same label. Nobody has confirmed that each label is one person. The other two still need a confirmed key to people and visits.
 
@@ -22,6 +24,8 @@ The public data list holds 13 reports. Nine concern controlled infection, and fo
 | Extraction | Two AI agents checked 107 population claims. 94 supported initially, 9 supported on follow-up, 3 reclassified, 1 unresolved. |
 | Study and release appraisal | Two AI agents assessed six domains for 71 pairings. 29 have identity support. 4 have conflicting reports. Permissions require separate review. Current metadata unconfirmed for FR-FCM-Z2NZ. |
 | Registration and sign-off | No prospective registration. No person has signed off on this edition. |
+
+**[Controlled infection](catalog/phase-review.md)** · 55 records meet the conservative criteria for repeated observations after controlled infection. Of these, 40 link to 25 existing POLIS IDs and 15 have provisional record IDs. Excluding every address with several linked registrations leaves 51 records. Several can describe the same participants.
 
 **[Search coverage is limited](catalog/reference-coverage.md).** The original search and its supplementary routes found 7 of 73 eligible reports in a retrospective comparison. All indexed examples concerned vaccination. The comparison cannot establish coverage for controlled infection. The [follow-up search](catalog/reference-recovery.md) used the known gaps to revise the terms.
 

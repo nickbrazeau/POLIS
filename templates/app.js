@@ -7,6 +7,18 @@ const studies = index(db.studies, 'polis_id');
 const recordsByID = index(db.record_index || [],'polis_id');
 const newReports = db.additional_publications || [];
 const comparedReports = db.additional_comparison || [];
+const phaseRows = db.phase_review || [];
+const phasesByRecord = new Map(phaseRows.map(r=>[r.database+'|'+r.identifier,r]));
+const phaseFor = (database,identifier) => phasesByRecord.get(database+'|'+identifier);
+const selectedPhases = phaseRows.filter(r=>r.conservative==='yes');
+const phaseGroup = r => r.conservative==='yes'?'Conservative set':
+  r.conservative==='no'?'Main record set aside':r.main_status?'Earlier comparison only':'Outside main review';
+const phaseDesign = {I:'Controlled infection',B:'Vaccination then infection',V:'Assigned vaccination',O:'Outside scope',U:'Unresolved'};
+const phaseObserved = {Y:'Observed',N:'Ruled out',U:'Unclear',X:'Not established by design'};
+const phaseContribution = {D:'Direct contribution',P:'No new contribution',U:'Unclear contribution'};
+const phaseText = r => r.conservative==='yes'?'Conservative infection set':
+  r.conservative==='no'?r.first_barrier:r.infection_support==='yes'?'Separate phase support':'No direct phase support';
+
 const noComparison = comparedReports.filter(r=>r.comparison==='not comparable').length;
 const reportsByID = index(newReports,'polis_id');
 const needsReview = r => r.category==='main' && r.decision==='eligible' && r.main_status!=='include';
@@ -293,12 +305,39 @@ function showReport(r) {
   inspector.scrollTop=0;
   el('close').focus({preventScroll:true});
 }
+const evidencePhase = (database,identifier) => {
+  const row = phaseFor(database,identifier);
+  return row ? sub('Phase review · '+phaseText(row)) : '';
+};
+const phaseLabel = (row,key) => row[key+'_support']==='yes'?tag('Supported'):e(phaseObserved[row[key]]);
+const phaseEarlier = r => (r.main_status?sub('Earlier decision · '+r.main_status):'')+
+  (r.population_check?sub('Population · '+r.population_check):'')+
+  (r.bibliography?sub('Bibliographic code · '+r.bibliography):'');
+const phaseLevel = r => r.study_link==='catalog link'?'Existing catalog link':
+  r.study_link==='provisional record'?'Individual provisional record':r.study_link;
+const phaseChecks = r => '<details><summary>Readings and checks</summary>'+
+  sub(r.case_id+' · '+r.first+' / '+r.second+(r.adjudication?' → '+r.adjudication:''))+
+  (r.differences.length?sub('Differed · '+r.differences.join(', ')):'')+
+  (r.same_text_as.length?sub('Same excerpt as '+r.same_text_as.join(', ')):'')+
+  (r.repeat_count_available?sub('Number measured repeatedly available · '+r.repeat_count_available):'')+
+  (r.received_count_available?sub('Number who received intervention available · '+r.received_count_available):'')+
+  (r.all_barriers.length?sub('Reasons · '+r.all_barriers.join(' · ')):'')+
+  sub('Publication · '+r.publication_check)+(r.notice_action?sub(r.notice_action):'')+
+  (r.registration_check?sub('Registration · '+r.registration_check):'')+
+  (r.registration_ids.length?sub('Reported · '+r.registration_ids.join(', ')):'')+
+  (r.linked_registrations.length?sub('Catalog registrations · '+r.linked_registrations.join(', ')):'')+
+  (r.conflicting_ids.length?sub('Disputed ID · '+r.conflicting_ids.join(', ')):'')+
+  (r.publication_registries.length?sub('Index mentions · '+r.publication_registries.join(', ')):'')+
+  (r.possible_links.length?sub('Possible overlap only')+links(r.possible_links):'')+
+  (r.reported_separately.length?sub('Separate · '+r.reported_separately.join(', ')):'')+
+  (r.shared_registrations.length?sub('Possible overlap · '+r.shared_registrations.join(', ')):'')+
+  '</details>';
 const views = {
   shortlist: {
     label:'Shortlist', rows:db.reading_list, noun:'reports', preset:{0:'Current list'},
     help:`<strong>The original order reflects visit coverage.</strong> Use the later paper and deposit checks to choose what to read.
       Paired support counts sample rows, including repeat visits. The two checks can share a source.
-      ${external('confirmation.md','Compare eligibility evidence')}
+      <button class="linkbutton" data-tab="phases">Review controlled infection evidence</button> · ${external('confirmation.md','Compare eligibility evidence')}
       AI agents made the decisions. No person has checked them. ${external(reviewURL('docs/ai-screening.md'),'How the list was made')} · ${external('host-sources.md','Source checks for the expression file')} · <button class="linkbutton" data-tab="files">Compare host data</button>`,
     placeholder:'Search by study, PMID, trial, series or profile',
     filters:[
@@ -327,6 +366,30 @@ const views = {
       e(r.question)+sub(r.population_context)+`<details><summary>Evidence</summary>${e(r.locator)}${qualification(r)}</details>`
     ],
   },
+  phases: {
+    label:'Infection evidence', rows:phaseRows, noun:'records', pageSize:50,
+    preset:{0:'Conservative set'},
+    help:`<strong>Which records show repeated observations after controlled infection?</strong> The initial view requires agreement on the population and design, direct evidence in the infection period and no unresolved publication or registration conflict. Some IDs identify only one report. Multiple reports may describe the same study. Check both periods separately. Use the registration filter to set aside records with more than one linked registration number.
+      ${external('phase-review.md','Methods and exclusions')} · ${external('phase-review.csv','Every assessment')} · ${external(reviewURL('docs/phase-reading.md'),'Four-code key')} · ${external(reviewURL('data/review/history/2026-12-26.22/phases/readings.csv'),'All readings')}`,
+    placeholder:'Find a POLIS ID, trial, PMID, phase file or reason',
+    filters:[filter('All records',phaseGroup),filter('All link types',phaseLevel),
+      filter('All designs',r=>phaseDesign[r.design]),filter('All source types',r=>r.database),
+      filter('Vaccination period',r=>phaseObserved[r.vaccine]),filter('Infection period',r=>phaseObserved[r.infection]),
+      filter('Evidence level',r=>r.level),filter('Reasons for holding',r=>r.all_barriers),
+      filter('Registration sensitivity',r=>r.exclude_multi_registration==='yes'?'Retained after multi-ID check':
+         r.exclude_multi_registration==='no'?'Outside stricter set':'Not assessed'),
+      filter('Count of people measured repeatedly',r=>r.repeat_count_available==='yes'?'Count available':
+         r.repeat_count_available==='no'?'No retained count':'Not assessed')],
+    heads:['Record','Assignment','Vaccination period','Infection period','Evidence decision'],
+    keys:['identifier',r=>phaseDesign[r.design],'vaccine_support','infection_support',phaseGroup],
+    cells:r=>[
+      external(r.url,r.identifier)+sub(r.database+' · '+r.level)+links(r.study_ids)+sub(phaseLevel(r)),
+      e(phaseDesign[r.design])+sub(phaseContribution[r.contribution])+phaseEarlier(r),
+      phaseLabel(r,'vaccine'),phaseLabel(r,'infection'),
+      tag(phaseGroup(r))+(r.first_barrier?sub(r.first_barrier):'')+
+        (r.publication_check!=='no listed flag'?sub('Publication · '+r.publication_check):'')+
+        (r.shared_registrations.length?sub('Check shared registration'):'')+phaseChecks(r)]
+  },
   files: {
     label:'Host data', rows:hostSources, noun:'source listings',
     help:`<strong>Compare sources across two separate local files.</strong> Row counts include repeated observations. Paired support requires a consistent link and eligibility support in both the named paper and the deposit. These decisions share evidence. It applies only to the first file. A citation alone cannot establish shared participants or permission.
@@ -342,7 +405,7 @@ const views = {
       keyLink(r)+sub(r.database+' · '+r.role)+links(r.study_ids),
       (r.retained?tag(r.local_file):'')+sourceCounts(r),
       hostPair(r)+hostEvidence(r),
-      tag(r.record_check)+sub(paths[r.record_pathway] || 'No retained pathway')+
+      tag(r.record_check)+sub(paths[r.record_pathway] || 'No retained pathway')+evidencePhase(r.database,r.accession)+
         (r.group_check?sub('Later check · '+r.group_check):''),
       tag(r.listed_access)+sub(r.access_evidence)+(r.note?sub(r.note):'')+
         '<details><summary>Reuse</summary>'+sub('Analysis · '+r.analysis)+sub('Redistribution · '+r.redistribution)+
@@ -362,7 +425,7 @@ const views = {
     heads:['Source','Title or resource','Review decision','Eligibility and fields','POLIS IDs'],
     keys:['identifier','short_title',outcomeName,'pathway','study_ids'],
     cells:r=>[citationLabel(r)+sub('Round '+r.round),e(r.short_title || 'Title unavailable')+sub(r.level)+traceReview(r),
-      tag(outcomeName(r))+sub(r.agreement)+(r.eligibility_check?sub('Recheck · '+r.eligibility_check):''),publicationNotice(r)+extraction(r),links(r.study_ids)+linkCaution(r)+
+      tag(outcomeName(r))+sub(r.agreement)+evidencePhase(r.database,r.identifier)+(r.eligibility_check?sub('Recheck · '+r.eligibility_check):''),publicationNotice(r)+extraction(r),links(r.study_ids)+linkCaution(r)+
       (r.related_ids.length?' <details><summary>Shared IDs</summary>'+sub('Check overlap')+links(r.related_ids)+'</details>':'') || '—']
   },
   additional: {
@@ -383,7 +446,7 @@ const views = {
       tag(r.decision)+' '+e(r.pathway)+sub(reportSource(r)+' · '+r.file_id)+sub(r.material==='abstract'?'Selected abstract text':r.material)+
         '<details><summary>Readings</summary>'+e(r.basis)+reportVotes(r)+
         sub('Assignment / repeat observation lines for eligible readings')+'</details>',
-      reportCheck(r),reportOverlap(r)]
+      reportCheck(r)+evidencePhase(r.database || (r.pmid?'PubMed':'DOI'),r.identifier || r.pmid || r.doi),reportOverlap(r)]
   },
   studies: {
     label:'Studies', rows:db.studies, noun:'records',
@@ -596,7 +659,7 @@ const narrow = matchMedia('(max-width:520px)');
 function setPlaceholder(){
   if(!el('search')) return;
   const short = {shortlist:'Study, ID or profile',studies:'Study or ID',counts:'Study, group or claim',releases:'Study or accession',sources:'Name or DOI',
-    files:'Series, ID or report',additional:'ID, DOI or trial',review:'ID, trial, title or assay',appraisals:'Study, ID or judgment',collation:'Accession or next step',history:'Author or title',trials:'Trial ID or reason',archive:'DOI or accession'};
+    phases:'ID, trial or report',files:'Series, ID or report',additional:'ID, DOI or trial',review:'ID, trial, title or assay',appraisals:'Study, ID or judgment',collation:'Accession or next step',history:'Author or title',trials:'Trial ID or reason',archive:'DOI or accession'};
   el('search').placeholder = narrow.matches && short[view] ? short[view] : views[view].placeholder;
 }
 narrow.addEventListener('change',setPlaceholder);
@@ -725,6 +788,7 @@ function showMethods(){
     ${fmt(db.review_status.stages.screening_excluded)} records were excluded on title and summary, and ${fmt(db.review_status.stages.full_attempt_recorded)} were read on full evidence.
     ${fmt(db.review_status.included)} are included. ${fmt(db.review_status.stages.unclear)} are unclear and ${fmt(db.review_status.stages.unavailable)} lack enough evidence. Sensitivity is unknown.</p>
     <p><button class="linkbutton" data-tab="review">Browse the full review</button> · ${external('review-findings.md','Evidence and agreement')} · ${external('all-records.csv','Index of all POLIS IDs')} · ${external('rechecks.md','Eligibility rechecks')}</p>
+    <p>The <button class="linkbutton" data-tab="phases">infection evidence review</button> checks actual repeated observations separately after vaccination and after controlled infection. ${fmt(selectedPhases.length)} records meet the conservative infection criteria. ${external('phase-review.md','Review the reasons and limits')}</p>
     <p>The original search found 7 of 73 eligible reports in an external comparison. Its sensitivity for the wider literature is unknown. The separate <button class="linkbutton" data-tab="additional">bibliographic screen</button> identified ${fmt(newReports.length)} additional reports after publication holds. ${external('reference-coverage.md','Retrieval test')} · ${external('additional-review.md','Additional findings')}</p>
     <p>The <button class="linkbutton" data-tab="shortlist">${currentReports.length} shortlisted reports</button> are a starting point. They have the best-labeled open series that we know.</p>
     <p>The screening CSV gives the decision for every record. The ${external(reviewURL('data/review/README.md'),'review folder guide')} explains the columns and the vote ledger. Trial and repository notes are preliminary. See the ${external(reviewURL('docs/vaccination.md'),'vaccine screening examples')} and ${external(reviewURL('data/README.md'),'data and access definitions')}.</p>
@@ -827,17 +891,23 @@ const additionalStats=[
   [comparedReports.length,'earlier overlaps','additional','compared'],
   [comparedReports.filter(needsReview).length,'for recheck','additional','recheck']
 ];
+const phaseStats=[
+  [selectedPhases.length,'conservative records','phases','conservative'],
+  [selectedPhases.filter(r=>r.study_link==='catalog link').length,'with catalog links','phases','priorLinks'],
+  [phaseRows.length,'all files checked','phases','allPhases']
+];
 const presets={
+  conservative:{0:'Conservative set'},priorLinks:{0:'Conservative set',1:'Existing catalog link'},allPhases:{0:''},
   added:{0:'Additional reports'},compared:{0:'Earlier overlaps'},recheck:{0:'Earlier overlaps',5:'Recheck'},
   firstFile:{0:'First file'},extraFile:{0:'Vaccine supplement'},noFile:{0:'No local rows'},
   included:{0:'Included'}, open:{0:'Dataset',1:'Open'}, documented:{0:'Documented'},
   challenge:{1:'Challenge'}, vaccine:{1:'Vaccine'}
 };
 function showStats(name) {
-  const group=['shortlist','files','additional'].includes(name)?name:'catalog';
+  const group=['shortlist','files','additional','phases'].includes(name)?name:'catalog';
   if(el('stats').dataset.group===group)return;
   el('stats').dataset.group=group;
-  const values=group==='shortlist'?shortlistStats:group==='files'?fileStats:group==='additional'?additionalStats:catalogStats;
+  const values=group==='shortlist'?shortlistStats:group==='files'?fileStats:group==='additional'?additionalStats:group==='phases'?phaseStats:catalogStats;
   el('stats').innerHTML=values.map(([n,label,tab,preset])=>
     `<button data-tab="${tab}" data-preset="${preset}"><b>${n}</b><span>${label}</span></button>`).join('');
 }

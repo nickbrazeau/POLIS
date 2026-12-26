@@ -797,5 +797,8 @@ def catalog(folder=DATA, *, unread=False):
                 version = data['snapshot'].get('publication_status_version')
                 if documents.is_dir() or version:
                     require(version == notices.ROOT.name and documents.is_dir(), 'Missing publication status')
+                    require(data['snapshot'].get('publication_check_version') == notices.EXPANDED.parent.name
+                            and (folder / notices.EXPANDED.relative_to(DATA)).is_dir(),
+                            'Missing supplemental publication check')
                     notices.attach(data, documents)
     return data
