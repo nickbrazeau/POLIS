@@ -30,7 +30,7 @@ The list holds 13 reports. Nine concern controlled infection, and four concern v
 
 ## Which studies qualify?
 
-[Protocol 1.3](docs/protocol.md) covers controlled seasonal influenza A infection and trials where the study assigns influenza vaccination of any kind. Vaccination can be the only challenge. The same participants must have repeated host measurements. Check that the vaccine group has at least one post-vaccination observation. Separate later controlled infection from vaccination. Exclude observational vaccination, natural experiments and studies relying only on natural exposure. [Examples, searches and limitations](docs/vaccination.md) explain the amendment.
+[Protocol 1.4](docs/protocol.md) covers controlled seasonal influenza A infection and trials where the study assigns influenza vaccination of any kind. Vaccination can be the only challenge. The same participants must have repeated host measurements. Check that the vaccine group has at least one post-vaccination observation. Separate later controlled infection from vaccination. Exclude observational vaccination, natural experiments and studies relying only on natural exposure. [Examples, searches and limitations](docs/vaccination.md) explain the amendment.
 
 ## Start here
 

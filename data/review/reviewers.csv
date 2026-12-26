@@ -5,4 +5,7 @@ AI-T3,Second reading of titles and summaries,Anthropic,claude-sonnet-5-5,"Claude
 AI-T4,Second reading of titles and summaries,Anthropic,claude-opus-5-6,"Claude Code 2.1.353, medium effort. New session for every 25 records",reviewer,screen,docs/ai-focus-instructions.md,2026-12-25
 AI-E1,Full evidence,Anthropic,claude-opus-5-5,"Claude Code 2.1.353, medium effort. New session for every batch",reviewer,full,docs/agent-review-instructions.md,2026-12-25
 AI-E2,Full evidence,Anthropic,claude-sonnet-5-6,"Claude Code 2.1.353, medium effort. New session for every batch",reviewer,full,docs/agent-review-instructions.md,2026-12-25
-AI-E3,Full evidence,Anthropic,claude-opus-5-6,"Claude Code 2.1.353, medium effort. New session for every batch",adjudicator,full,docs/agent-review-instructions.md,2026-12-25
+AI-E3,Original adjudicator (unused),Anthropic,claude-opus-5-6,"Claude Code 2.1.353, medium effort. New session for every batch",adjudicator,full,docs/agent-review-instructions.md,
+AI-R1,Full evidence seat 1 continuation,OpenAI,gpt-6.3-astra,"Codex, persistent effort. Isolated by review role across batches",reviewer,full,docs/review-continuation.md,2026-12-26
+AI-R2,Full evidence seat 2 continuation,OpenAI,gpt-6.3-astra,"Codex, persistent effort. Isolated by review role across batches",reviewer,full,docs/review-continuation.md,2026-12-26
+AI-J1,Eligibility and fact adjudication,OpenAI,gpt-6.3-astra,"Codex, persistent effort. Isolated by review role across batches",adjudicator,full,docs/review-continuation.md,2026-12-26

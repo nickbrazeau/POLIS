@@ -14,6 +14,7 @@ import unicodedata
 
 from catalog import ROOT, require
 from materials import private
+from screening import FIELDS as VOTE
 from screening import REASONS
 
 INSTRUCTIONS = ROOT / 'docs/agent-review-instructions.md'
@@ -45,10 +46,24 @@ PROFILES = (
 MEASURES = (*PROFILES, 'antibody', 'cytokines', 'cells', 'clinical', 'other_host')
 SPECIMENS = tuple('blood serum_or_plasma cells nasal lower_airway tissue urine stool none other'.split())
 NUMBERS = ('exposed', 'measured', 'visits')
-WORDS = {'strain': 12, 'times': 16, 'parent': 20, 'why': 45}
+WORDS = {'strain': 12, 'times': 16, 'parent': 20, 'why': 40}
 LISTS = ('measures', 'specimens', 'registrations', 'accessions', 'evidence')
 TEXTS = ('key', 'duplicate_of', *WORDS)
 FIELDS = {*CHOICES, *NUMBERS, *LISTS, *TEXTS}
+READERS, THIRD = (('AI-E1', 'AI-R1'), ('AI-E2', 'AI-R2')), 'AI-J1'
+# The public tables rest on these facts. A third agent settles them when the two readers of an included record differ.
+FACTS = (
+    'pathway',
+    'virus',
+    'vaccine',
+    'assignment',
+    'exposed',
+    'measured',
+    'visits',
+    'profile_repeated',
+    'data_access',
+)
+NAMED = ('measures', 'specimens', 'registrations', 'accessions')
 
 
 def digest(value):
@@ -114,7 +129,8 @@ def problems(row, passages):
         out.append('measured is larger than exposed')
     if row['visits'] == 1 and row['repeated'] == 'yes':
         out.append('A repeated response needs at least two visits')
-    need = {'include': 2, 'exclude': 1}.get(decision, 0)
+    short = len(passages) == 2 and len(passages['title'][1].split()) < 4
+    need = 2 if decision == 'include' else 0 if short and decision == 'unavailable' else 1
     if len(row['evidence']) < need or len(row['evidence']) > 4:
         out.append(f'Give {max(need, 1)} to 4 quotations')
     for item in row['evidence']:
@@ -122,13 +138,11 @@ def problems(row, passages):
             out.append('Each quotation needs passage and quote')
             continue
         name, quote = str(item['passage']), str(item['quote'])
-        if name == 'web':
-            continue
         if name not in passages:
             out.append(f'No passage {name}')
-        elif not 4 <= len(quote.split()) <= 30:
+        elif not 4 <= len(quote.split()) <= 25 or not plain(quote):
             out.append(f'Quote 4 to 25 words from {name}')
-        elif plain(quote) not in plain(' '.join(passages[name])):
+        elif f' {plain(quote)} ' not in f' {plain(passages[name][1])} ':
             where = [k for k, v in passages.items() if plain(quote) in plain(v[1])]
             out.append(f'Not found in {name}: {quote!r}' + (f'. It stands in {where[0]}' if where else ''))
     source = plain(' '.join(v[1] for v in passages.values()))
@@ -177,6 +191,78 @@ def assign(sizes, reader, records=12, characters=120000):
 
 def outcome(row):
     return row['decision'], row['reason'], plain(row['duplicate_of'])
+
+
+def same(a, b):
+    """Order, case and typography do not count as a difference."""
+    if isinstance(a, list):
+        return {plain(str(x)) for x in a} == {plain(str(x)) for x in b}
+    return plain(str(a)) == plain(str(b))
+
+
+def differing(a, b):
+    return [f for f in (*FACTS, 'wild_type', *NAMED) if not same(a[f], b[f])]
+
+
+def open_points(a, b):
+    """What a third agent has to settle. Facts matter only for a record that both include."""
+    if outcome(a) != outcome(b):
+        return ['decision']
+    return differing(a, b) if a['decision'] == 'include' else []
+
+
+def case(key, a, b):
+    """Both answers without names. Their order follows from their content, so it reveals no reader."""
+    return dict(key=key, settle=open_points(a, b), answers=sorted((a, b), key=lambda r: digest([SEED, 'case', r])))
+
+
+def copy_of(text, queue):
+    """The queue record that an answer names as the retained copy, or nothing."""
+    words = {w.strip('.,;:()').casefold() for w in text.split()}
+    found = [k for k in queue if k[1].casefold() in words]
+    named = [k for k in found if k[0].casefold() in text.casefold()]
+    matches = named or found
+    return matches[0] if len(matches) == 1 else None
+
+
+def section(name, passage):
+    """Public pointer to a passage: its heading and number. Never its text."""
+    name = ' '.join(re.sub(r'<[^>]*>|[\[\]()|]', ' ', name).split()).lstrip('=+-@ ')
+    if len(name) > 70:
+        name = name[:70].rsplit(' ', 1)[0] + ' …'
+    return f'{name} ({passage})' if re.fullmatch(r'P\d+', passage) else name
+
+
+def locator(row, passages, level):
+    parts = [
+        section(passages[e['passage']][0], e['passage'])
+        for e in row['evidence']
+    ]
+    return '; '.join(dict.fromkeys(parts)) or f'Whole file, {level}'
+
+
+def ballot(row, code, role, record, passages, written, queue):
+    """One public vote. It carries no quotation."""
+    other = copy_of(row['duplicate_of'], queue) if row['reason'] == 'duplicate' else None
+    require(row['reason'] != 'duplicate' or other, f'{row["key"]} names a copy outside the queue: {row["duplicate_of"]}')
+    return dict(
+        zip(
+            VOTE,
+            (
+                record['database'],
+                record['identifier'],
+                'full',
+                role,
+                code,
+                row['decision'],
+                row['reason'],
+                *(other or ('', '')),
+                queue[record_key(record)]['url'],
+                locator(row, passages, record['basis']),
+                written.date().isoformat(),
+            ),
+        )
+    )
 
 
 def main():

@@ -1,5 +1,10 @@
 # Release history
 
+## 2026-12-26.1 · Resume the interrupted AI review
+
+- Record [protocol 1.4](docs/protocol.md) and the [handoff rules](docs/review-continuation.md) before replacement readings. Keep the same scope, evidence files and decision rules. The original run stopped with 1,116 submitted answers. An attempted or invalid submission cannot count as an eligibility decision.
+- Identify every reviewer by provider, model and role. No human votes, specialist approval or reuse clearance are implied.
+
 ## 2026-12-25.3 · Second reviewer replaced before its first vote
 
 - The second reviewer of full evidence is now Anthropic Claude Sonnet 5.6. An OpenAI model was planned for this seat and never started in two attempts. All agents at this stage therefore come from one provider and can share errors. The [reviewer list](data/review/reviewers.csv) and [protocol](docs/protocol.md#independent-screening) say so.

@@ -119,11 +119,32 @@ class Answers(unittest.TestCase):
             (dict(evidence=quote('P1', 'adults were infected with an H3N2')), 'Not found in P1'),
             (dict(evidence=quote('P3', 'adults were inoculated with an H3N2')), 'It stands in P1'),
             (dict(why='Samples were drawn on day −1, day 2 and day 28 from every one.'), 'your own words'),
-            (dict(why='word ' * 46), 'longer than 45 words'),
+            (dict(why='word ' * 41), 'longer than 40 words'),
         ]:
             with self.subTest(changes=changes):
                 self.assertIn(expected, ' '.join(review.problems(answer(**changes), self.passages)))
         self.assertIn('Unknown', review.problems({**answer(), 'score': 5}, self.passages)[0])
+
+    def test_quotes_are_local_and_match_whole_words_in_the_body(self):
+        for name, phrase in [('web', 'A quote from some page'), ('P1', 'Abstract Twelve invented adults'),
+                             ('P1', 'welve invented adults were'), ('P1', 'a ' * 26), ('P1', '! . , ?')]:
+            row = answer()
+            row['evidence'][0] = dict(passage=name, quote=phrase)
+            with self.subTest(phrase=phrase):
+                self.assertTrue(review.problems(row, self.passages))
+
+    def test_no_text_cannot_be_promoted_to_an_inclusion(self):
+        evidence = {'title': ('Title', 'Unavailable'), 'header': ('Header', 'No source text available')}
+        self.assertFalse(review.problems(answer(evidence=[], decision='unavailable'), evidence))
+        self.assertTrue(review.problems(answer(evidence=[]), evidence))
+        self.assertTrue(review.problems(answer(evidence=[], decision='unclear'), self.passages))
+
+    def test_fact_disagreements_and_anonymous_cases(self):
+        a, b = answer(), answer(measures=['cytometry'], accessions=['ABC'])
+        self.assertEqual(review.open_points(a, b), ['measures', 'accessions'])
+        self.assertEqual(review.case(a['key'], a, b), review.case(a['key'], b, a))
+        self.assertEqual(review.open_points(a, answer(decision='unclear')), ['decision'])
+        self.assertEqual(review.open_points(a, a), [])
 
     def test_two_readers_get_the_same_records_in_different_batches(self):
         keys = {f'k{i}': 10 for i in range(20)}

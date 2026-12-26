@@ -5,7 +5,7 @@
 <rect x="0.00" y="0" width="1512.00" height="1510" fill="#fdfdf9" rx="0"/>
 <rect x="46.00" y="35" width="39.00" height="5" fill="#067867" rx="0"/>
 <text x="98.00" y="43" font-size="15" class="mono bold" text-anchor="start" >POLIS    /    FIGURE  01</text>
-<text x="1466.00" y="43" font-size="14" class="mono faint" text-anchor="end" >2026-12-25   •   STUDY METADATA</text>
+<text x="1466.00" y="43" font-size="14" class="mono faint" text-anchor="end" >2026-12-26   •   STUDY METADATA</text>
 <text x="46.00" y="103" font-size="47" class="serif" text-anchor="start" >Host measurements and data access</text>
 <text x="47.00" y="140" font-size="19" class="faint" text-anchor="start" >Each row is a catalog record. Symbols indicate evidence for an assay and the best identified route to its data.</text>
 <g transform="translate(56.0 181)" fill="#057668">

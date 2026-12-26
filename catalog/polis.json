@@ -55,14 +55,14 @@
     }
   },
   "snapshot": {
-    "version": "2026-12-25.3",
-    "reviewed_utc": "2026-12-25",
+    "version": "2026-12-26.1",
+    "reviewed_utc": "2026-12-26",
     "title": "POLIS influenza challenge and vaccination catalog",
     "scope": "Longitudinal human host response to controlled influenza infection or trial-assigned influenza vaccination",
     "coverage": "Public evidence map. AI agents are the reviewers. No person has checked their decisions.",
     "hr_vilage_revision": "c68349578b97af04d1102eac5ad9f30f85362c53",
     "hct_revision": "7df469c05b0e73b4232847268c4080260866013c",
-    "protocol_version": "1.3",
+    "protocol_version": "1.4",
     "scope_version": "1.1",
     "search_version": "2026-12-23.1",
     "focus_version": "2026-12-25.1",
@@ -61078,14 +61078,47 @@
     },
     {
       "code": "AI-E3",
-      "task": "Full evidence",
+      "task": "Original adjudicator (unused)",
       "provider": "Anthropic",
       "model": "claude-opus-5-6",
       "settings": "Claude Code 2.1.353, medium effort. New session for every batch",
       "role": "adjudicator",
       "stage": "full",
       "instructions": "docs/agent-review-instructions.md",
-      "first_used": "2026-12-25"
+      "first_used": null
+    },
+    {
+      "code": "AI-R1",
+      "task": "Full evidence seat 1 continuation",
+      "provider": "OpenAI",
+      "model": "gpt-6.3-astra",
+      "settings": "Codex, persistent effort. Isolated by review role across batches",
+      "role": "reviewer",
+      "stage": "full",
+      "instructions": "docs/review-continuation.md",
+      "first_used": "2026-12-26"
+    },
+    {
+      "code": "AI-R2",
+      "task": "Full evidence seat 2 continuation",
+      "provider": "OpenAI",
+      "model": "gpt-6.3-astra",
+      "settings": "Codex, persistent effort. Isolated by review role across batches",
+      "role": "reviewer",
+      "stage": "full",
+      "instructions": "docs/review-continuation.md",
+      "first_used": "2026-12-26"
+    },
+    {
+      "code": "AI-J1",
+      "task": "Eligibility and fact adjudication",
+      "provider": "OpenAI",
+      "model": "gpt-6.3-astra",
+      "settings": "Codex, persistent effort. Isolated by review role across batches",
+      "role": "adjudicator",
+      "stage": "full",
+      "instructions": "docs/review-continuation.md",
+      "first_used": "2026-12-26"
     }
   ],
   "review_status": {

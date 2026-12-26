@@ -1,8 +1,8 @@
 # How AI agents read titles and summaries, and how the first 13 reports were chosen
 
-**Protocol 1.3 · 25 December 2026** · [The 13 reports](../catalog/shortlist.md) · [Eligibility](protocol.md#eligibility-for-the-first-synthesis) · [Answers for every record](../data/review/title_screen.csv)
+**Protocol 1.4 · 26 December 2026** · [The 13 reports](../catalog/shortlist.md) · [Eligibility](protocol.md#eligibility-for-the-first-synthesis) · [Answers for every record](../data/review/title_screen.csv)
 
-Two pairs of AI agents read the titles and summaries of the queue on 23 and 25 December. At first their answers only set priorities for people. Under [protocol 1.3](protocol.md#independent-screening) they are the first stage of the review. **Nobody has checked them. Sensitivity and precision are unknown.**
+Two pairs of AI agents read the titles and summaries of the queue on 23 and 25 December. At first their answers only set priorities for people. Under [protocol 1.4](protocol.md#independent-screening) they are the first stage of the review. **Nobody has checked them. Sensitivity and precision are unknown.**
 
 ## What happened to the 3,969 records?
 
@@ -44,7 +44,7 @@ The list is a **curated selection** from these leads. We set the preferences aft
 6. **Missing keys.** Two challenge reports have open data but no confirmed public key to people and visits. We list them without a coverage figure. Both reports describe repeated measurements, and one profiled 114 people, more than any other report on the list. A later check should look for the key.
 7. **Assigned vaccine.** Four trials follow. They are examples from a much larger group, not a complete set. Two are new leads without a POLIS ID. A nasal vaccine trial stays in reserve, because its expression series has only two visits.
 
-**Other influenza vaccines count.** The two new leads test an H5N1 vaccine and a chimeric vaccine. Protocol 1.2 left open whether such vaccines qualify. Protocol 1.3 includes any influenza vaccine that a study gives, labeled by type.
+**Other influenza vaccines count.** The two new leads test an H5N1 vaccine and a chimeric vaccine. Protocol 1.2 left open whether such vaccines qualify. Protocol 1.4 includes any influenza vaccine that a study gives, labeled by type.
 
 A public sheet makes verification feasible. It cannot establish low risk of bias, complete follow-up, comparability across groups or permission to pool data. The [appraisal domains](protocol.md#extraction-appraisal-and-synthesis) still apply. A study with two visits or restricted data can remain eligible. Labels may identify people imperfectly, and one label can represent an episode instead of a person. Keep raw row counts, person–visit pairs, label counts and enrollment distinct.
 

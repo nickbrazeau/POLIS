@@ -4,7 +4,7 @@ This folder is the **audit trail** for the public [study catalog](../studies.csv
 
 ## Who reads the records?
 
-AI agents do, under [protocol 1.3](../../docs/protocol.md#independent-screening). **No person has checked their decisions.** [reviewers.csv](reviewers.csv) lists each agent with its provider, model, settings, role and instructions.
+AI agents do, under [protocol 1.4](../../docs/protocol.md#independent-screening). **No person has checked their decisions.** [reviewers.csv](reviewers.csv) lists each agent with its provider, model, settings, role and instructions.
 
 1. **Titles and summaries.** Two agents read every record with text. Two agents read the 1,999 that were left a second time. [title_screen.csv](title_screen.csv) holds all four answers and the outcome. A record is excluded only when both agents of one reading rule it out.
 2. **Full evidence.** Two agents judge each remaining record separately, and a third settles disagreements. Each vote is one row in [decisions.csv](decisions.csv).
