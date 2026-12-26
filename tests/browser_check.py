@@ -372,6 +372,58 @@ def verify(page, width, deep=False):
     page.locator('#results [data-open="P0001"]').first.click()
     assert 'Pro00006750' in page.locator('#detailBody').text_content()
     page.locator('#close').click()
+    tab('files')
+    inventory = DATA['host_inventory']
+    def totals():
+        return page.locator('#file-totals strong').all_inner_texts()
+    assert rows() == len(inventory)
+    assert totals() == ['4,275','417','1,266','19']
+    assert page.locator('#results .inner').filter(has_text='undefined').count()==0
+    if deep:
+        with save('#export').open(encoding='utf-8-sig', newline='') as handle:
+            result=list(csv.DictReader(handle))
+        with (ROOT/'catalog/host-inventory.csv').open(encoding='utf-8',newline='') as handle:
+            assert result==list(csv.DictReader(handle))
+    page.locator('#filter1').select_option('Paired support')
+    assert rows()==2 and totals()==['420','417','0','0']
+    page.locator('#filter2').select_option('Controlled infection')
+    assert rows()==1 and totals()==['119','116','0','0']
+    assert 'E-MTAB-13038' in page.locator('#results').inner_text()
+    page.locator('#results [data-open="P0012"]').first.click()
+    assert page.locator('#detail').is_visible()
+    page.keyboard.press('Escape')
+    page.locator('[data-preset="extraFile"]').click()
+    assert rows()==6 and totals()==['0','0','1,266','0']
+    search('P0201')
+    assert rows()==1
+    page.locator('#results summary').filter(has_text='Source links').click()
+    assert '30374129' in page.locator('#results').inner_text()
+    assert 'unresolved inclusion' in page.locator('#results').inner_text()
+    layout()
+    page.locator('[data-preset="noFile"]').click()
+    assert rows()==19 and totals()==['0','0','0','19']
+    search('FR-FCM-Z2NZ')
+    assert rows()==1 and 'unconfirmed' in page.locator('#results').inner_text()
+    search('GSE274606')
+    page.locator('#results summary').filter(has_text='Source links').click()
+    assert 'matching title' in page.locator('#results').inner_text()
+    page.locator('#reset').click()
+    assert rows()==len(inventory)
+    page.locator('[data-preset="firstFile"]').click()
+    assert rows()==13
+    if width>900:
+        page.locator('#results [data-sort="1"]').click()
+        page.locator('#results [data-sort="1"]').click()
+        assert page.locator('#sort-order').input_value()=='1:-1'
+    else:
+        page.get_by_role('combobox',name='Sort results',exact=True).select_option('1:-1')
+    assert 'GSE73072' in page.locator('#results tbody tr').first.inner_text()
+    if deep:
+        with save('#export').open(encoding='utf-8-sig',newline='') as handle:
+            result=list(csv.DictReader(handle))
+        assert len(result)==13 and result[0]['accession']=='GSE73072'
+        assert sum(int(r['retained']) for r in result)==4275
+    layout()
     tab('collation')
     assert rows() == len(DATA['collation'])
     page.locator('#filter0').select_option('1')

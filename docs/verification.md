@@ -1,11 +1,12 @@
 # Verification and maintenance record
 
-**Edition 2026-12-26.16 · 26 December 2026 UTC** · [Changes](../CHANGELOG.md) · [Reporting gaps](reporting.md) · [Running the checks](update.md)
+**Edition 2026-12-26.17 · 26 December 2026 UTC** · [Changes](../CHANGELOG.md) · [Reporting gaps](reporting.md) · [Running the checks](update.md)
 
 The edition is a proposed amendment to a public evidence map. A clean rebuild establishes that the files agree. It does not verify every factual judgment in them. Only AI agents have voted. There is no prospective registration, human sign-off, release DOI or blanket permission for reuse.
 
 ## Checks added on 26 December
 
+- Reconcile [38 distinct source listings](../catalog/host-inventory.csv) with the source tables, both private builds and the supported deposits. The browser check compares the complete export with the CSV, filters to paired support, verifies separate totals, opens source and study details and sorts both tables and mobile cards.
 - Verify the [additional host file](host-extension.md) against the original record selection, the first gene lookup, the public aggregate identities and the local input digests. A separate AI reviewer reconciled the totals and identified invalid visits and impossible aggregate combinations in synthetic tests. The revised checks reject these cases. The local build reopens all 46,911,630 cells, including missing entries.
 - A further AI review at `5596980` identified ambiguous report and deposit populations. Check [scope holds](count-scope.md), item-level citations, pathway subtotals after withdrawal, a missing audit version and the live totals in the overview. Verify both new browser filters against the CSV.
 - Rebuild the [count audit](../catalog/denominator-checks.md) from numbered references, two readings in different orders and an anonymous third reading of differences. Test the separation of people, enrollment and samples, the blocking of mixed totals, and withdrawal when an earlier decision is reopened. Repeating the private collector for the previous confirmation produced identical files.

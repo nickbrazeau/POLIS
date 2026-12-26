@@ -190,11 +190,50 @@ function reportCard(r) {
     <div>${extraction(r)}</div>${linkCaution(r)}${traceReview(r)}
     ${r.related_ids.length?'<p>Shared identifiers · confirm overlap</p>'+links(r.related_ids):''}</div>`;
 }
+const hostSources = db.host_inventory || [];
+const hostEvidence = r => {
+  const links = (db.extension_links || []).filter(x=>x.accession===r.accession);
+  const citations = links.map(x=>{
+    const evidence = [x.citation==='yes'?'GEO citation':'', x.title_match,
+      x.accession_in_report==='yes'?'accession in report':'',...x.shared_accessions,...x.shared_registrations].filter(Boolean);
+    return '<div class="trace">'+external(x.target_url,x.target_type+' '+x.target_id)+
+      sub(evidence.join(' · '))+sub('Target · '+x.target_check)+'</div>';
+  });
+  if(r.named_report)citations.unshift(external(r.report_url,'Named report · PMID '+r.named_report)+
+    sub('Report · '+(r.report_check || 'outside comparison'))+
+    (r.report_pathway?sub('Report pathway · '+paths[r.report_pathway]):''));
+  return citations.length?'<details><summary>Source links</summary>'+citations.join('')+'</details>':'';
+};
+const sourceCounts = r => {
+  if(!r.retained)return tag('No local rows')+sub(r.technical_status);
+  return '<strong>'+fmt(r.retained)+' rows</strong>'+sub(fmt(r.labels)+' local labels')+
+    sub(fmt(r.strict_samples)+' rows with visit coverage')+
+    '<details><summary>File details</summary>'+sub(fmt(r.sheet_rows)+' listed samples')+
+    sub(fmt(r.strict_labels)+' qualifying labels')+sub(fmt(r.genes)+' gene IDs')+sub(r.assay_units)+'</details>';
+};
+const hostPair = r => {
+  if(r.confirmed==null)return sub(r.comparison);
+  return '<strong>'+fmt(r.confirmed)+' rows</strong>'+sub(r.comparison)+
+    (r.confirmed_groups.length?links(r.confirmed_groups):'')+
+    '<details><summary>Comparison</summary>'+sub(fmt(r.consistent)+' before checking both records')+
+    sub(fmt(r.complete)+' with support across all six domains')+'</details>';
+};
+function hostTotal(rows) {
+  const total=(subset,field)=>fmt(subset.reduce((sum,r)=>sum+(r[field]||0),0));
+  const original=rows.filter(r=>r.local_file==='First file');
+  const extra=rows.filter(r=>r.local_file==='Vaccine supplement');
+  const card=(label,n,text)=>'<div><span>'+e(label)+'</span><strong>'+n+'</strong><small>'+e(text)+'</small></div>';
+  return '<div class="file-totals" aria-live="polite">'+
+    card('First file',total(original,'retained'),'sample rows')+
+    card('With paired support',total(original,'confirmed'),'within the first file')+
+    card('Vaccine supplement',total(extra,'retained'),'separate sample rows')+
+    card('No local rows',fmt(rows.filter(r=>!r.retained).length),'source listings')+'</div>';
+}
 const views = {
   shortlist: {
     label:'Shortlist', rows:db.reading_list, noun:'reports', preset:{0:'Current list'},
     help:`<strong>Coverage</strong> counts the labels with a reference visit and two later visits in one series.
-      AI agents made the decisions. No person has checked them. ${external(reviewURL('docs/ai-screening.md'),'How the list was made')} · ${external('host-sources.md','Source checks for the expression file')}`,
+      AI agents made the decisions. No person has checked them. ${external(reviewURL('docs/ai-screening.md'),'How the list was made')} · ${external('host-sources.md','Source checks for the expression file')} · <button class="linkbutton" data-tab="files">Compare host data</button>`,
     placeholder:'Search by study, PMID, trial, series or profile',
     filters:[
       filter('All reports', r=>[r.reading_order?'Current list':null,r.track],
@@ -216,6 +255,28 @@ const views = {
         sub('Subject key · '+r.label_basis),
       e(r.question)+sub(r.population_context)+`<details><summary>Evidence</summary>${e(r.locator)}</details>`
     ],
+  },
+  files: {
+    label:'Host data', rows:hostSources, noun:'source listings',
+    help:`<strong>Compare sources across two separate local files.</strong> Row counts include repeated observations. Paired support requires a consistent link and eligibility support in both the named paper and the deposit. It applies only to the first file. A citation alone cannot establish shared participants or permission.
+      ${external('host-sources.md','First file')} · ${external('host-extension.md','Vaccine supplement')} · ${external('host-inventory.csv','All listings')}
+      <div id="file-totals"></div>`,
+    placeholder:'Find a series, POLIS ID, report or reason for exclusion',
+    filters:[filter('All file groups',r=>r.local_file),filter('All comparisons',r=>r.comparison),
+      filter('Deposit pathway',r=>paths[r.record_pathway]||'No retained pathway'),
+      filter('Deposit review',r=>r.record_check),filter('Listed access',r=>r.listed_access)],
+    heads:['Source','File coverage','Paired support','Deposit review','Access and limits'],
+    keys:['accession','retained','confirmed','record_check','listed_access'],
+    cells:r=>[
+      keyLink(r)+sub(r.database+' · '+r.role)+links(r.study_ids),
+      (r.retained?tag(r.local_file):'')+sourceCounts(r),
+      hostPair(r)+hostEvidence(r),
+      tag(r.record_check)+sub(paths[r.record_pathway] || 'No retained pathway')+
+        (r.group_check?sub('Later check · '+r.group_check):''),
+      tag(r.listed_access)+sub(r.access_evidence)+(r.note?sub(r.note):'')+
+        '<details><summary>Reuse</summary>'+sub('Analysis · '+r.analysis)+sub('Redistribution · '+r.redistribution)+
+        (r.terms_url?external(r.terms_url,'Source terms'):'')+'</details>'
+    ]
   },
   review: {
     label:'Full review', rows:assessed, noun:'records', pageSize:50,
@@ -384,6 +445,7 @@ function filterView(keepPage=false){
   if(keepPage!==true)pageStart=0;
   const v=views[view];
   const term=el('search').value;
+  if(el('sort-order'))el('sort-order').value=sortKey===null?'':sortKey+':'+direction;
   const selected=v.filters.map((_,i)=>el('filter'+i).value);
   filtered=v.rows.filter(r=>(!term||match(r,term))&&v.filters.every((f,i)=>!selected[i]||list(f.get(r)).includes(selected[i])));
   if (sortKey!==null) {
@@ -398,6 +460,7 @@ function filterView(keepPage=false){
   el('export').disabled=!filtered.length;
   el('counter').innerHTML=`<span role="status" aria-live="polite"><b>${filtered.length}</b> of ${v.rows.length} ${v.noun}</span>`+
     (view==='studies'?'<span>Dataset counts exclude mirrors and companions. Year basis is shown below each year.</span>':'');
+  if(view==='files')el('file-totals').innerHTML=hostTotal(filtered);
   const visible=v.pageSize?filtered.slice(pageStart,pageStart+v.pageSize):filtered;
   if(v.pageSize && filtered.length>v.pageSize) {
     el('counter').innerHTML+=`<span class="paging"><button id="earlier" ${pageStart?'':'disabled'} aria-label="Previous page">←</button>
@@ -419,14 +482,22 @@ function buildFilters(v) {
     const opts=f.options || [...new Set(v.rows.flatMap(r=>list(f.get(r))))].sort(byText);
     return `<label><span class="sr">${e(f.label)}</span><select id="filter${i}"><option value="">${e(f.label)}</option>${optionsHTML(opts)}</select></label>`;
   }).join('');
+  const sorting=v.heads.map((h,i)=>`<option value="${i}:1">${e(h)} · ascending</option><option value="${i}:-1">${e(h)} · descending</option>`).join('');
   el('tools').innerHTML=`<div class="searchbar"><label class="search">
     <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke-width="1.8" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="m12.75 12.75 5.4 5.4"/></svg>
     <span class="sr">${e(v.placeholder)}</span><input type="search" id="search" placeholder="${e(v.placeholder)}"></label>
     <button class="quiet" id="export" title="Export the current filtered table">Save CSV ↓</button></div>
-    <div class="filterbar">${filters}<button id="reset">Reset</button></div>`;
+    <div class="filterbar">${filters}<button id="reset">Reset</button></div>
+    <label class="sort-menu"><span class="sr">Sort results</span>
+      <select id="sort-order" aria-label="Sort results"><option value="">Sort by · default order</option>${sorting}</select></label>`;
   setPlaceholder();
   el('search').addEventListener('input',filterView);
-  for(const f of el('tools').querySelectorAll('select')) f.addEventListener('change',filterView);
+  for(const f of el('tools').querySelectorAll('.filterbar select')) f.addEventListener('change',filterView);
+  el('sort-order').addEventListener('change',event=>{
+    const ordered=event.target.value;
+    [sortKey,direction]=ordered?ordered.split(':').map(Number):[null,1];
+    filterView();
+  });
   el('reset').onclick=()=>{changeView(view); el('search').focus();};
   el('export').onclick=exportCSV;
 }
@@ -434,7 +505,7 @@ const narrow = matchMedia('(max-width:520px)');
 function setPlaceholder(){
   if(!el('search')) return;
   const short = {shortlist:'Study, ID or profile',studies:'Study or ID',counts:'Study, group or claim',releases:'Study or accession',sources:'Name or DOI',
-    review:'ID, trial, title or assay',appraisals:'Study, ID or judgment',collation:'Accession or next step',history:'Author or title',trials:'Trial ID or reason',archive:'DOI or accession'};
+    files:'Series, ID or report',review:'ID, trial, title or assay',appraisals:'Study, ID or judgment',collation:'Accession or next step',history:'Author or title',trials:'Trial ID or reason',archive:'DOI or accession'};
   el('search').placeholder = narrow.matches && short[view] ? short[view] : views[view].placeholder;
 }
 narrow.addEventListener('change',setPlaceholder);
@@ -654,15 +725,20 @@ const shortlistStats=[
   [currentReports.length-challenges,'vaccine reports','shortlist','vaccine'],
   [activeInclusions,'active AI inclusions','review','included']
 ];
+const fileStats=['First file','Vaccine supplement','No local rows'].map((label,i)=>[
+  hostSources.filter(r=>r.local_file===label).length,['first file sources','supplement sources','without rows'][i],
+  'files',['firstFile','extraFile','noFile'][i]
+]);
 const presets={
+  firstFile:{0:'First file'},extraFile:{0:'Vaccine supplement'},noFile:{0:'No local rows'},
   included:{0:'Included'}, open:{0:'Dataset',1:'Open'}, documented:{0:'Documented'},
   challenge:{1:'Challenge'}, vaccine:{1:'Vaccine'}
 };
 function showStats(name) {
-  const group=name==='shortlist'?'shortlist':'catalog';
+  const group=['shortlist','files'].includes(name)?name:'catalog';
   if(el('stats').dataset.group===group)return;
   el('stats').dataset.group=group;
-  const values=group==='shortlist'?shortlistStats:catalogStats;
+  const values=group==='shortlist'?shortlistStats:group==='files'?fileStats:catalogStats;
   el('stats').innerHTML=values.map(([n,label,tab,preset])=>
     `<button data-tab="${tab}" data-preset="${preset}"><b>${n}</b><span>${label}</span></button>`).join('');
 }

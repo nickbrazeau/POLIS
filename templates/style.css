@@ -59,6 +59,8 @@ main:focus {outline:none}
 .search {position:relative; flex:1}
 .search svg {position:absolute; left:13px; top:13px; stroke:var(--dim)}
 .filterbar>label {max-width:260px; min-width:0; flex:1}
+.sort-menu {display:none}
+.sort-menu select {width:100%; min-width:0}
 .filterbar select {width:100%}
 .sr {position:absolute; width:1px; height:1px; padding:0; overflow:hidden; clip-path:inset(50%); white-space:nowrap}
 #reset {padding:9px 5px; color:var(--teal); font-size:14px; font-weight:600}
@@ -70,6 +72,19 @@ main:focus {outline:none}
 #counter:has(.paging) {flex-wrap:wrap; justify-content:space-between}
 .evidence-trace a {display:block; overflow-wrap:anywhere}
 .inner,.note {overflow-wrap:anywhere}
+.file-totals {display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); background:#edf4f1; border:1px solid var(--line); border-radius:12px; margin:18px 0 0; color:var(--teal)}
+.file-totals div {display:grid; align-content:start; gap:3px; padding:14px 18px}
+.file-totals div+div {border-left:1px solid var(--line)}
+.file-totals span {font-size:13px; font-weight:600}
+.file-totals strong {font-size:27px; font-variant-numeric:tabular-nums; line-height:1.2}
+.file-totals small {font-size:12px; color:var(--dim)}
+@media (max-width:700px) {
+  .file-totals {grid-template-columns:1fr 1fr}
+  .file-totals div {padding:10px}
+  .file-totals div:nth-child(3) {border-left:0}
+  .file-totals div:nth-child(n+3) {border-top:1px solid var(--line)}
+  .file-totals strong {font-size:22px}
+}
 #counter:empty {display:none}
 #counter b {color:var(--ink)}
 .tablebox {border:1px solid var(--line); border-radius:12px; overflow:hidden; background:#fff}
@@ -206,6 +221,7 @@ footer span:first-child {font-family:var(--mono)}
   .tablebox {background:none; border:none; border-radius:0}
   table,tbody,tr,td {display:block; width:100%!important; min-width:0!important}
   thead {display:none}
+  .sort-menu {display:block; width:100%; min-width:0}
   tr {background:white; border-radius:10px; margin:0 0 11px; padding:12px 15px; border:1px solid var(--line)}
   td,td:first-child,td:last-child {display:grid; grid-template-columns:106px minmax(0,1fr); border:none; gap:8px; padding:5px 0; font-size:14px}
   td:before {content:attr(data-label); font-size:11px; color:var(--dim); font-weight:600; padding-top:3px; text-transform:uppercase; letter-spacing:.5px}
@@ -248,7 +264,6 @@ footer span:first-child {font-family:var(--mono)}
   #counter .paging button {min-width:42px; min-height:40px}
   #reset {padding:6px 4px}
   .filterbar:has(#filter5) #reset {grid-column:2; justify-self:end}
-  .filterbar:has(#filter5) {margin-bottom:-41px}
   #counter:has(+ #results) {min-height:34px; width:max-content;max-width:74%}
   td,td:first-child,td:last-child {grid-template-columns:83px minmax(0,1fr)}
   td:before {font-size:10px; overflow-wrap:normal}

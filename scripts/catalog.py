@@ -787,4 +787,6 @@ def catalog(folder=DATA, *, unread=False):
                 extra, coverage = host_extension.check_published(extension)
                 data['host_extension'], data['extension_links'] = host_extension.links(data, extra)
                 data['extension_coverage'] = coverage
+                import host_inventory
+                data['host_inventory'] = host_inventory.build(data, folder / host_inventory.host.FROZEN.relative_to(DATA))
     return data

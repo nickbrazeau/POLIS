@@ -6,7 +6,7 @@ POLIS maps public evidence on longitudinal human responses to controlled influen
 
 **Public evidence map** · AI agents searched, screened and wrote this edition, and they also act as its reviewers. **No person has checked their decisions.** This repository contains aggregate metadata and review tools. Participant-level values remain outside the repository.
 
-**[Start with the supported records](catalog/confirmation.md)** · [Challenge studies with public data](catalog/shortlist.md) · [Full review findings](catalog/review-findings.md) · [All screening decisions](catalog/screening.csv) · [Open the offline catalog](catalog/index.html)
+**[Start with the supported records](catalog/confirmation.md)** · [Challenge studies with public data](catalog/shortlist.md) · [Full review findings](catalog/review-findings.md) · [All screening decisions](catalog/screening.csv) · [Compare source coverage](catalog/host-inventory.csv) · [Open the offline catalog](catalog/index.html)
 
 The public data list holds 13 reports. Nine concern controlled infection, and four concern vaccination that a trial assigned. The list is broader than the records meeting all three additional criteria. Eleven of the 13 have a public sample sheet with repeated visits under the same label. Nobody has confirmed that each label is one person. The other two still need a confirmed key to people and visits.
 

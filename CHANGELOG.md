@@ -1,5 +1,11 @@
 # Release history
 
+## 2026-12-26.17 · Compare the sources in one place
+
+- Combine the original source inventory, supplement, primary public listing plan and supported repository records into [one table](catalog/host-inventory.csv) with 38 entries. Show measured rows separately from paired support, open listings and reuse decisions.
+- Add **Host data** to the [offline catalog](catalog/index.html#files) with filters, live totals for the separate files and a CSV export. Make sorting available on small screens across the catalog.
+- Record the [plan for the external bibliography check](docs/reference-test.md) before assembling reference lists. The existing searches, decisions and counts stay unchanged.
+
 ## 2026-12-26.16 · Check additional vaccine releases and document the limits of their links
 
 - Audit all nine supported vaccine GEO records outside the first source inventory. Keep [1,266 rows from six series](catalog/host-extension.md) in a separate private file. The public manifest covers 14 inputs. Withhold three series and 13 other rows without a repeat.

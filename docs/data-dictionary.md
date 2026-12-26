@@ -135,6 +135,16 @@ In [trial results](../catalog/trial-results.csv), `has_results` is the registry 
 
 [Links for these series](../catalog/host-extension-links.csv) give the basis and direction of each comparison. `citation` identifies a captured GEO reference. `accession_in_report` is yes for a match in the retained report fields, `no retained match` for fields with no such match, `not assessed` for unavailable extractions and blank for another type of source. `shared_accessions` and `shared_registrations` record intersections of earlier retained fields. `title_match` identifies a bibliographic lead alone. `target_check` and `group_check` report the target record’s review status. No sample assignment follows from these links.
 
+## Combined source inventory
+
+[Host data](../catalog/host-inventory.csv) takes the union of the 16 first comparison sources, nine supplementary series, 18 primary public worklist entries and 26 supported repository records. The inventories overlap. The resulting 38 rows use the accession as the key after checking that its review record is unique.
+
+- `inventory` gives the technical comparison in which a source was considered. `local_file` identifies where retained sample rows exist. `No local rows` includes holds, sources with no sample key and other listings outside the technical comparisons. A blank sample or gene count means the check was unavailable. `retained` counts contributions to these local files and is zero for any other source.
+- `strict_samples` counts all rows belonging to a qualifying local label under that file’s visit rules. `strict_labels` counts the qualifying labels. The first file and the supplement are separate. A sample, a local label and a person are different units.
+- `named_report` identifies the paper selected for the original formal pairing. `cited_pmids` contains bibliographic leads. `record_check` and `record_pathway` describe the deposit record. `diagnostic only` means additional evidence was considered outside the primary comparison. `report_check` and `report_pathway` describe the named report separately.
+- `Paired support` means that at least one sample row passes the [source checks](host-source-check.md) through consistency plus the [additional eligibility comparison](confirmation.md) in both records. `confirmed_groups` lists only those records with such rows. `complete` also requires support on selection and access provenance. No sample comparison is indicated by empty comparison counts, distinct from a test yielding zero.
+- `listed_access` describes the listing. `access_evidence` identifies the kind of supporting check. `analysis` and `redistribution` are separate rights decisions. Neither can be inferred from a positive sample count.
+
 ## Local reviewer files
 
 `materials.py` joins on the exact database and identifier, recording edition and public source URL. `title`, `summary`, `text_status` and `retrieved_utc` are local context. Augmented worksheets drop that context before staging a vote. The [practice](../scripts/calibration.py) file has a separate schema, `practice_only` mark and digest of the selected edition, seed and local material. The [field checks](../scripts/assessment.py) use a task key with the edition, record IDs, entity, field, question context and source hint. Read the [reviewer guide](../CONTRIBUTING.md) before preparing or comparing files.

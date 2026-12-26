@@ -4,6 +4,8 @@ The first deliverable was **a reproducible manifest for the four influenza subse
 
 [Prioritized worklist](../catalog/collation.csv) · [Full release ledger](../data/releases.csv) · [Study evidence](../catalog/evidence.md) · [Screening progress](../catalog/review-progress.md)
 
+[Compare all 38 source listings](../catalog/host-inventory.csv) or open **Host data** in the [offline catalog](../catalog/index.html#files). The view includes original and supplementary sources, the primary open worklist and supported repository records. It shows which sources have no rows in either local file and why.
+
 ## Local expression file on 26 December
 
 The [host matrix protocol](host-data-protocol.md) and [source comparison](../catalog/host-sources.md) report which parts of the first work order now have reproducible sample matches. The [per-series counts](../catalog/host-sources.csv) distinguish technical coverage from evidence supporting interpretation. The comparison keeps conflicting and unavailable sources visible. No restricted files, individual keys, expression values or contact details are distributed.

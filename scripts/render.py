@@ -767,7 +767,7 @@ def main_catalog(d):
         '[Publication updates](../data/review/notices.csv) · [Release permissions](../data/review/access.csv) · '
         '[Aggregate metadata checks](../data/review/metadata_audit.json)',
         '## Public host measurements',
-        '[What links to the local file](host-sources.md) · [Series counts](host-sources.csv) · [Evidence by pairing](host-appraisals.csv)',
+        '[Combined source inventory](host-inventory.csv) · [First file](host-sources.md) · [Supplement](host-extension.md) · [Evidence by pairing](host-appraisals.csv)',
         '![Study-level host measurement coverage and access routes](figure-1.svg)',
         'The matrix shows selected measurements. Clinical-only and other unplotted records remain in the index. [Text and sources](evidence.md)',
         '## Source cross-checks',
@@ -1305,7 +1305,7 @@ def shortlist_page(d, queue):
 
     lines = [
         GENERATED + '# Where to start: 13 reports with repeated host data',
-        '[Connection to expression measurements](host-sources.md) · [Pairing checks](host-appraisals.csv)',
+        '[All source listings](host-inventory.csv) · [First file](host-sources.md) · [Supplement](host-extension.md) · [Pairing checks](host-appraisals.csv)',
         f'**{d["snapshot"]["version"]}** · [Download the list](shortlist.csv) · '
         '[Sample counts](../data/review/sample_sheets.csv) · '
         '[How the list was made](../docs/ai-screening.md) · [All records](screening.csv)',
