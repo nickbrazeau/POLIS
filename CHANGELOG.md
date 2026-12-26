@@ -1,5 +1,10 @@
 # Release history
 
+## 2026-12-26.3 · Local host data and public source audit
+
+- Verify the [public series](docs/host-data-protocol.md) against 14 sample sheets. Thirteen have reliable matches for a subset of their samples. The local AnnData file passed a full read-back check of 4,275 rows and 38,227 gene columns.
+- Separate observed gene coverage from mapped but entirely empty features. Withhold an unlinked deposit and one inconsistent seven-visit label. Keep the input digests and sample flow public. Keep individual rows, source labels and measurements local.
+
 ## 2026-12-26.2 · Search repeat and second-round plan
 
 - The [repeat](data/review/run.json) matched all 46 strategies and 3,709 database identifiers. Preserve the original 23 December search, the unsuccessful certificate check, the successful comparison and a new [supplementary capture](data/review/history/2026-12-26.1/supplement/run.json).

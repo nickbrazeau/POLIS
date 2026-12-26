@@ -19,3 +19,43 @@ Treat the [NCBI molecular data policy](https://www.ncbi.nlm.nih.gov/home/about/p
 5. Deliver a common sample index and gene axis with readable source-specific values. Report dimensions, shared feature coverage, exclusions and unresolved cases. Never add the label denominators to report distinct people. Do not fit a pooled model, infer cross-study comparability or substitute another study’s measurements. A sensitivity subset is a technical filter and cannot establish permission, attribution or biological comparability.
 
 The [release ledger](../data/releases.csv) and [overlap register](../data/overlaps.csv) remain the starting points for assessment of other modalities and controlled resources.
+
+## Result of the first build
+
+The [23 source files](../data/review/history/2026-12-26.3/host/files.csv) were collected on 25 December 2026 and checked on 26 December. Each entry gives an HTTPS source, byte length and SHA-256. The [series audit](../data/review/history/2026-12-26.3/host/series.csv) partitions 5,717 submitted rows. The [sample-sheet rules](../data/review/sample_sheets.csv) select 4,468. The remaining 1,249 are outside the selected subsets. In order, the technical checks remove 153 rows without reliable links, two empty columns, 16 rows with missing or inconsistent groups and 22 rows without repeat visits in the same specimen and fraction.
+
+**4,275 sample rows from 13 series** passed. They represent 4,162 combinations of series, local label and visit. Thirteen rows are additional replicates within a specimen and visit. Separate fractions also share visits. The stricter reference-plus-two filter retains 4,101 rows. It rejects any label with a replicate in that specimen, even if the other visits are complete. A label count in the CSV applies only to its source. No cross-series participant count is available.
+
+- The [E-MTAB-13041 deposit](https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-13041) lists 146 columns and 146 samples. No column matches a source, extract or assay name. The deposit lists no separate correspondence file. All 146 remain unlinked.
+- [GSE217770](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE217770) uses leading zeros inconsistently. After normalizing the numeric label, one visit in the sample sheet has no exact column and one column has no matching visit. Both involve the same label. All seven visits of that label are held out.
+- [GSE61754](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE61754) has two entirely missing columns. [GSE253685](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE253685) has missing groups, and [GSE253686](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE253686) has inconsistent groups. No value was imputed.
+- The shared series [GSE118223](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE118223) has two candidate parents. The private field `catalog_links` preserves both. A per-sample parent is unresolved. [GSE175551](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE175551) requires a repeated label within the same compartment and cell fraction. [GSE230494](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE230494) has only two nominal visits.
+
+### What the gene axis means
+
+The local matrix has [38,227 genes](../data/review/history/2026-12-26.3/host/coverage.json). Of these, 6,928 have at least one observed value in every linked series. That does not imply complete measurements in every sample. The number of mapped source features precedes array-probe collapse. The 28 mapped gene rows with no observed values in their series are excluded from measured coverage. The audit reports other missing entries inside each series separately from unmeasured genes.
+
+The annotation lookup uses human NCBI Gene IDs. [GPL14604](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL14604) uses the Entrez Gene custom definition. Three other arrays use the platform's unique Gene ID annotation. For Ensembl IDs, ignore a numeric version suffix only, require a unique NCBI cross-reference, and omit every row if more than one input row maps to the same gene. A symbol is display metadata. The gene lookup at the live source can change. A checksum failure requires a new, documented build or the exact archived input.
+
+## Reproduce locally
+
+The main catalog build has no scientific Python dependency. Its offline check validates the inventory, sample accounting and gene histogram. The optional build used Python 3.13.5 and [these package versions](../requirements-host.txt). The original inputs total about 611 MB. Allow several GB for memory, scratch space and outputs. Check the source terms for the proposed use before downloading.
+
+```sh
+python3 scripts/host_data.py --check
+python3.13 -m venv .work/host-env
+.work/host-env/bin/python -m pip install -r requirements-host.txt
+.work/host-env/bin/python -m unittest discover -s tests -p 'test_host_data.py'
+.work/host-env/bin/python scripts/host_data.py --fetch --raw .work/host-inputs --out .work/host-build
+```
+
+Omit `--fetch` to use already verified files offline. The destination must be new. [The builder](../scripts/host_data.py) verifies every file before parsing, then reopens the written AnnData file and checks all sample keys, columns, values, missing entries, gene names and source masks. The local checksum list is for the exact build. HDF5 byte layout can vary between environments.
+
+| Local output | Interpretation |
+| --- | --- |
+| POLIS-host.h5ad | Samples by human Gene ID. X contains native values after any within-sample probe median. Missing and unmeasured entries are NaN. The measured matrix in varm distinguishes genes with observations in each source. |
+| samples.csv | Observation metadata including series, report PMID, candidate links, pathway, coded label, specimen, visit, nominal hours, reference, replicate and stricter-subset flags. Group codes are local to a series. Baseline alone has no inferred hour. |
+| source_map.csv | Sensitive correspondence between these local keys, source samples and value columns. Keep it with the private build. |
+| files.csv, series.csv, coverage.json | The same provenance and aggregate checks available in the public repository. |
+
+Use the [report and source index](../catalog/shortlist.csv) for citations and unresolved overlap. Subset by source, assignment and specimen before interpretation. An observed host measurement carries no inference of individual clinical status or of a common effect across assays.

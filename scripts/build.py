@@ -46,6 +46,7 @@ def checksums(outputs):
         'CITATION.cff',
         'CONTRIBUTING.md',
         'Makefile',
+        'requirements-host.txt',
         'data/schema.json',
     ]
     for pattern in (
