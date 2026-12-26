@@ -13,13 +13,13 @@ P0012,catalog entry,Imperial H3N2 combined analysis,evidence.md#P0012,15,9,4,0,2
 P0013,catalog entry,FLU010 · Barinthus / SGS,evidence.md#P0013,18,7,8,1,2,current
 P0014,catalog entry,NIH H1N1 initial cohort,evidence.md#P0014,7,3,2,1,1,current
 P0015,catalog entry,NIH antibody correlates,evidence.md#P0015,10,6,1,1,2,current
-P0016,catalog entry,NIH mucosal immunity · Walters,evidence.md#P0016,9,3,3,1,2,current
+P0016,catalog entry,NIH mucosal immunity · Walters,evidence.md#P0016,8,2,3,1,2,current
 P0017,catalog entry,NIH multicenter H1N1,evidence.md#P0017,2,2,0,0,0,current
 P0018,catalog entry,WCCT · Stanford,evidence.md#P0018,5,2,1,1,1,current
 P0019,catalog entry,VXA-CHAL-201,evidence.md#P0019,6,2,2,0,2,current
 P0020,catalog entry,FP-01.1,evidence.md#P0020,29,2,5,2,20,current
 P0021,catalog entry,EMIT · Nottingham,evidence.md#P0021,7,2,1,1,3,current
-P0022,catalog entry,EMIT pilot,evidence.md#P0022,2,0,0,1,1,current
+P0022,catalog entry,EMIT pilot,evidence.md#P0022,1,0,0,1,0,current
 P0023,catalog entry,Oropharyngeal microbiome,evidence.md#P0023,2,1,0,0,1,current
 P0024,catalog entry,Emory H3N2,evidence.md#P0024,16,6,4,1,5,current
 P0025,catalog entry,FluPRINT · adult validation,evidence.md#P0025,3,1,0,0,2,current
@@ -40,7 +40,7 @@ P0039,catalog entry,INNA-051,evidence.md#P0039,2,1,1,0,0,current
 P0040,catalog entry,Neumifil · HEX17,evidence.md#P0040,2,1,1,0,0,current
 P0041,catalog entry,CD388,evidence.md#P0041,4,1,3,0,0,current
 P0042,catalog entry,Molnupiravir,evidence.md#P0042,2,2,0,0,0,current
-P0043,catalog entry,M2SR vaccine · challenge,evidence.md#P0043,4,2,1,1,0,current
+P0043,catalog entry,M2SR vaccine · challenge,evidence.md#P0043,3,1,1,1,0,current
 P0044,catalog entry,modRNA vaccine · influenza A,evidence.md#P0044,2,1,1,0,0,current
 P0045,catalog entry,Wilkinson · CD4 analysis,evidence.md#P0045,1,1,0,0,0,current
 P0046,catalog entry,Huang · B-cell analysis,evidence.md#P0046,1,1,0,0,0,current
@@ -64,7 +64,7 @@ P0063,catalog entry,GERMINATE,evidence.md#P0063,1,0,1,0,0,current
 P0064,catalog entry,SLU-25-001 pilot,evidence.md#P0064,1,0,1,0,0,current
 P0065,catalog entry,DMID 23-0011,evidence.md#P0065,1,0,1,0,0,current
 P0066,catalog entry,BPL-1357,evidence.md#P0066,1,0,1,0,0,current
-P0067,catalog entry,NIH · repeat cohort,evidence.md#P0067,2,0,0,0,2,current
+P0067,catalog entry,NIH · repeat cohort,evidence.md#P0067,1,0,0,0,1,current
 P0068,catalog entry,Dalhousie · CI2403,evidence.md#P0068,1,0,1,0,0,current
 P0069,catalog entry,TRX-100,evidence.md#P0069,1,0,1,0,0,current
 P0070,catalog entry,hVIVO influenza B,evidence.md#P0070,1,0,0,0,1,current
@@ -79,7 +79,7 @@ P0078,catalog entry,Rhinovirus · Duke,evidence.md#P0078,1,1,0,0,0,current
 P0079,catalog entry,Rhinovirus · UVA,evidence.md#P0079,1,1,0,0,0,current
 P0080,catalog entry,RSV · DEE1,evidence.md#P0080,1,1,0,0,0,current
 P0081,catalog entry,Lindeboom · SARS-CoV-2,evidence.md#P0081,1,0,0,0,1,current
-P0082,catalog entry,CR9114 · F21-CLD-203,evidence.md#P0082,3,0,2,1,0,current
+P0082,catalog entry,CR9114 · F21-CLD-203,evidence.md#P0082,2,0,2,0,0,current
 P0083,catalog entry,Oseltamivir · influenza A,evidence.md#P0083,5,1,0,1,3,current
 P0084,catalog entry,Oseltamivir · influenza B,evidence.md#P0084,5,0,0,1,4,current
 P0085,catalog entry,Vivli · historical influenza A,evidence.md#P0085,4,0,0,4,0,current

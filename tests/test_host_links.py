@@ -22,7 +22,7 @@ class HostEvidence(unittest.TestCase):
         cls.by_id = {r['accession']: r for r in cls.sources}
 
     def test_all_planned_groups_and_both_new_appraisals(self):
-        self.assertEqual(len(self.pairs), 20)
+        self.assertEqual(len(self.pairs), 21)
         self.assertEqual(len(self.sources), 16)
         self.assertEqual(len(self.d['host_fields']), 28)
         self.assertEqual(sum(bool(x['adjudicator']) for x in self.d['host_fields']), 1)
@@ -43,9 +43,9 @@ class HostEvidence(unittest.TestCase):
 
     def test_series_counts_are_cumulative_and_separate_from_eligibility(self):
         self.assertEqual(
-            [sum(r[k] for r in self.sources) for k in links.STEPS], [4275, 4101, 3002, 2916, 1671, 0]
+            [sum(r[k] for r in self.sources) for k in links.STEPS], [4275, 4101, 3002, 2916, 1581, 0]
         )
-        self.assertEqual([sum(r[k] > 0 for r in self.sources) for k in links.STEPS], [13, 12, 8, 7, 6, 0])
+        self.assertEqual([sum(r[k] > 0 for r in self.sources) for k in links.STEPS], [13, 12, 8, 7, 5, 0])
         self.assertEqual(self.by_id['E-MTAB-13041']['retained'], 0)
         self.assertEqual(self.by_id['E-MTAB-13041']['deposit_decision'], 'include')
         self.assertTrue(
@@ -61,6 +61,24 @@ class HostEvidence(unittest.TestCase):
         self.assertFalse(links.label_counts('GSE118223', ['P0014', 'P0015'], {'strict_samples': 50}, []))
         with self.assertRaises(ValueError):
             links.label_counts('GSE73072', ['P0001'], {'strict_samples': 1, 'retained': 1}, self.d['pilot'])
+
+    def test_appraisal_names_exact_sources_and_keeps_both_companion_candidates(self):
+        companion = self.by_id['E-MTAB-13041']
+        self.assertEqual(companion['study_ids'], ['P0008', 'P0012'])
+        self.assertEqual({p['polis_id'] for p in self.pairs if p['accession'] == 'E-MTAB-13041'},
+                         set(companion['study_ids']))
+        self.assertEqual(self.by_id['E-MTAB-13038']['study_ids'], ['P0012'])
+        other = next(p for p in self.pairs if p['accession'] == 'GSE90732')
+        self.assertEqual(other['reporting_consistency'], 'supported')
+        self.assertEqual(other['named_pair'], 'no')
+        self.assertFalse(links.allowed(other, 'consistent'))
+        self.assertEqual(self.by_id['GSE90732']['attributed'], 90)
+        self.assertEqual(self.by_id['GSE90732']['consistent'], 0)
+        with self.assertRaisesRegex(ValueError, 'comparison sources'):
+            links.allowed({**other, 'named_pair': 'yes'}, 'consistent')
+        for r in self.pairs:
+            if links.allowed(r, 'consistent'):
+                self.assertTrue({r['accession'], 'PMID' + r['report_pmid']} <= set(r['consistency_sources']))
 
     def test_active_record_and_deposit_are_both_necessary(self):
         for key in ('GSE217770', '36496417'):

@@ -11,7 +11,8 @@ from audit_citations import live
 from catalog import DATA, catalog, indexed, require
 from materials import private, read_cache
 import review_results as review
-from screening import as_csv, record_key
+from screening import as_csv, candidates, record_key
+from vaccine_links import CITATIONS
 
 CITATION = (*review.KEY, 'short_title', 'journal', 'published', 'doi', 'pmcid', 'captured_utc')
 MAPPING = (*review.KEY, 'study_ids', 'relationship', 'locator')
@@ -19,6 +20,7 @@ OUT = (
     *review.RESULT, *CITATION[2:-1], 'study_ids', 'relationship', 'locator', 'related_ids',
     'archived_extraction', 'eligibility_check', 'retained_fields',
     'confirmation', 'confirmation_reasons', 'confirmed_fields',
+    'citation_only_ids', 'report_only_refs', 'count_note', 'cites_publications', 'cited_by_sources',
 )
 INDEX = (
     'polis_id',
@@ -38,6 +40,13 @@ LINKED = 'existing catalog link'
 FOCUSED = 'shortlist source group'
 ADDED = 'individual record'
 NONE = 'no direct link'
+CITATION_ONLY = 'citation only'
+EDGES = ('database', 'identifier', 'url', 'relation', 'pmid', 'report_url', 'source_ids', 'report_ids', 'checked_on')
+# These totals cover several study groups and cannot supply a single-pathway or single-trial count.
+MIXED = {
+    '231094': 'P0092 has two groups. C072 and C106 describe different exposures. No common denominator.',
+    '34174187': 'The paper combines two trials. Its totals cannot be attributed to the P0101 group.',
+}
 
 
 def citation_rows(d, cache, fetch=live):
@@ -172,6 +181,72 @@ def assignments(d, rows):
         )
 
 
+def apply_boundaries(row, restricted, focus):
+    """Separate counterevidence, report-only identifiers and totals covering different groups."""
+    key = record_key(row)
+    cited = review.split(row['study_ids'])
+    excluded = sorted(pid for pid in cited if (key, pid) in restricted)
+    row['study_ids'] = [pid for pid in cited if pid not in excluded]
+    row['citation_only_ids'] = excluded
+    if excluded and not row['study_ids']:
+        require(row['outcome'] != 'include', 'Included reference needs its own stable record address')
+        row['relationship'] = CITATION_ONLY
+    row['count_note'] = ''
+    row['report_only_refs'] = []
+    row['cites_publications'] = []
+    row['cited_by_sources'] = []
+    if row['active'] != 'yes' or row['outcome'] != 'include':
+        return
+    db, identifier = key
+    if db == 'PubMed' and identifier in MIXED:
+        row['exposed'] = row['measured'] = ''
+        row['count_note'] = MIXED[identifier]
+    # Keep references to other trials in a multi-trial paper at report level. Also avoid
+    # propagating a contested attribution via another paper citing that registration.
+    for field in ('registrations', 'accessions'):
+        used = []
+        for token in review.split(row[field]):
+            disputed = any(token == target[1] and pid in row['study_ids'] for target, pid in restricted)
+            additional = db == 'PubMed' and identifier in focus and token not in focus[identifier]
+            if disputed or additional:
+                row['report_only_refs'].append(token)
+            else:
+                used.append(token)
+        row[field] = '|'.join(used)
+
+
+def publication_links(d, rows):
+    """The linked publication is a directed bibliographic reference, never a shared-study vote."""
+    by_key = {record_key(r): r for r in rows}
+    queue = candidates(d)
+    edges = []
+    for r in d['vaccine_links']:
+        key = record_key(r)
+        for field, label in CITATIONS.items():
+            for pmid in r[field]:
+                paper = ('PubMed', pmid)
+                require(key in queue and paper in queue, 'Publication link outside source frame')
+                left, right = by_key.get(key, {}), by_key.get(paper, {})
+                edges.append(dict(database=key[0], identifier=key[1], url=queue[key]['url'],
+                                  relation=label, pmid=pmid, report_url=queue[paper]['url'],
+                                  source_ids=left.get('study_ids', []), report_ids=right.get('study_ids', []),
+                                  checked_on=r['checked_on']))
+    return edges
+
+
+def attach_citations(d, rows):
+    by_key = {record_key(r): r for r in rows}
+    outgoing, incoming = defaultdict(set), defaultdict(set)
+    for edge in publication_links(d, rows):
+        key = record_key(edge)
+        paper = ('PubMed', edge['pmid'])
+        outgoing[key].add(edge['pmid'])
+        incoming[paper].add(key[1])
+    for k, r in by_key.items():
+        r['cites_publications'] = sorted(outgoing[k])
+        r['cited_by_sources'] = sorted(incoming[k])
+
+
 def released(d, rows, folder=review.FOLDER):
     """Historical link membership stays explicit. Only active evidence supports current connections."""
     keys = {record_key(r) for r in rows}
@@ -179,12 +254,15 @@ def released(d, rows, folder=review.FOLDER):
     mapping = review.read(folder / 'records.csv', MAPPING)
     require(mapping == list(assignments(d, rows)), 'Record links differ from the frozen assignments')
     links = {record_key(r): r for r in mapping}
+    restricted = {(record_key(r), r['polis_id']) for r in d['registrations']
+                  if r['relationship'] in ('Separate', 'Conflict', 'Related')}
+    focus = {r['pmid']: {r['trial'], r['accession']} for r in d['shortlist'] if r['pmid'] in FOCUS}
     candidates = defaultdict(set)
     result = []
     for row in rows:
         k = record_key(row)
         r = {**row, **review.subset(refs[k], CITATION[2:-1]), **review.subset(links[k], MAPPING[2:])}
-        r['study_ids'] = review.split(r['study_ids'])
+        apply_boundaries(r, restricted, focus)
         if r['active'] == 'yes' and r['outcome'] == 'include':
             for item in tokens(r):
                 candidates[item].update(r['study_ids'])
@@ -195,6 +273,7 @@ def released(d, rows, folder=review.FOLDER):
             for item in tokens(r):
                 other.update(candidates[item])
         r['related_ids'] = sorted(other - set(r['study_ids']))
+    attach_citations(d, result)
     return result
 
 

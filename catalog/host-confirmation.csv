@@ -1,10 +1,10 @@
 accession,report_pmid,source_group,study_ids,report_check,deposit_check,report_primary,deposit_primary,both,consistent,confirmed,groups,complete
 GSE73072,26801061,Challenge,P0001|P0002|P0003|P0004,set aside,supported,no,yes,no,832,0,,0
-GSE90732,28595644,Challenge,P0006,supported,supported,yes,yes,yes,90,90,P0006,0
+GSE90732,28595644,Challenge,P0006,supported,supported,yes,yes,yes,0,0,,0
 GSE61754,25345603,Challenge,P0005,set aside,supported,no,yes,no,0,0,,0
 GSE118223,31088926,Challenge,P0014|P0015,supported,supported,yes,no,no,0,0,,0
 E-MTAB-13038,42387215,Challenge,P0012,supported,supported,yes,yes,yes,116,116,P0012,0
-E-MTAB-13041,42387215,Challenge,P0012,supported,supported,yes,yes,yes,0,0,,0
+E-MTAB-13041,42387215,Challenge,P0008|P0012,supported,supported,yes,yes,yes,0,0,,0
 GSE253685,40768601,Challenge,P0016,set aside,set aside,no,no,no,0,0,,0
 GSE253686,40768601,Challenge,P0016,set aside,set aside,no,no,no,0,0,,0
 GSE175551,34256007,Challenge,P0011,supported,supported,yes,no,no,0,0,,0

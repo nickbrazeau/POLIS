@@ -91,6 +91,43 @@ class PublicRecordReview(unittest.TestCase):
         self.assertIn('registration conflict', registration['locator'])
         self.assertIn('P0016', registration['locator'])
 
+    def test_citations_do_not_propagate_conflicts_or_report_level_totals(self):
+        reviewed = {s.record_key(r): r for r in self.rows}
+        for r in self.data['registrations']:
+            k = s.record_key(r)
+            if r['relationship'] == 'Linked' or k not in reviewed:
+                continue
+            row = reviewed[k]
+            self.assertIn(r['polis_id'], row['citation_only_ids'])
+            self.assertNotIn(r['polis_id'], row['study_ids'] + row['related_ids'])
+        self.assertEqual(reviewed['ClinicalTrials.gov','NCT03999554']['study_ids'], ['P0100'])
+        self.assertEqual(reviewed['ClinicalTrials.gov','NCT01971255']['study_ids'], ['P0015'])
+        self.assertNotIn('P0043', reviewed['PubMed','36350017']['related_ids'])
+        for pmid in ('231094', '34174187'):
+            paper = reviewed['PubMed', pmid]
+            self.assertTrue(paper['count_note'])
+            self.assertFalse(paper['exposed'] or paper['measured'])
+            self.assertEqual(paper['outcome'], 'include')
+        multi = reviewed['PubMed','34174187']
+        self.assertEqual(multi['registrations'], 'NCT01910519')
+        self.assertEqual(multi['accessions'], 'GSE102012')
+        self.assertIn('NCT02154061', multi['report_only_refs'])
+        self.assertNotIn('P0101', reviewed['ClinicalTrials.gov','NCT02154061']['related_ids'])
+
+    def test_directional_publication_links_do_not_imply_shared_participants(self):
+        edges = ri.publication_links(self.data, self.rows)
+        self.assertEqual(len(edges), 306)
+        keys = {(r['database'], r['identifier'], r['relation'], r['pmid']) for r in edges}
+        self.assertEqual(len(keys), len(edges))
+        reviewed = {s.record_key(r):r for r in self.rows}
+        report = reviewed['PubMed','31491384']
+        for accession in ('GSE120717', 'GSE120718'):
+            self.assertIn(('GEO DataSets', accession, 'GEO citation', '31491384'), keys)
+            deposit = reviewed['GEO DataSets', accession]
+            self.assertIn('31491384', deposit['cites_publications'])
+            self.assertIn(accession, report['cited_by_sources'])
+            self.assertFalse(set(report['study_ids']) & set(deposit['related_ids']+deposit['study_ids']))
+
     def test_shortlist_references_are_explicit_and_not_transitive(self):
         original = {r['pmid']: r for r in self.data['shortlist']}
         linked = {r['pmid']: r for r in self.data['reading_list']}

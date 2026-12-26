@@ -1,5 +1,12 @@
 # Release history
 
+## 2026-12-26.13 · Correct attribution and verify the basis of each comparison
+
+- Separate five nonmembership registration references from study counts. Mark references outside a paper’s selected group, and withhold mixed totals for P0092 and the P0101 paper. Preserve the underlying structured readings. Add [306 publication links](catalog/publication-links.csv) as citations with direction.
+- Keep both candidates for E-MTAB-13041. The host appraisal export now has 21 pairings. A positive comparison based on the deposit and a companion collection cannot demonstrate consistency with the specified report. Requiring both pointers leaves 1,581 sample rows before the additional eligibility comparison and 417 afterward. No expression value changes.
+- Respond to the [independent AI search review](docs/search-peer-check.md). Bind future evaluations to the query definitions and UTC date. Guard against known historical and vaccine examples entering a benchmark.
+- Define the [independent population check](docs/denominator-review.md) before readings of the revised files. Keep the earlier comparison and additional cases distinct.
+
 ## 2026-12-26.12 · Check the evidence for assignment, repeat measurements and direct observations
 
 - Apply the [rules fixed before these readings](docs/confirmation.md) to 754 records and six additional cases. Replay 1,520 readings and 80 adjudications of 83 differences. Preserve the earlier screening decisions and all diagnostic cases separately.

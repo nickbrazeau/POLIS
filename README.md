@@ -30,7 +30,7 @@ The public data list holds 13 reports. Nine concern controlled infection, and fo
 
 [Browse all POLIS IDs](catalog/record-index.csv) · [See the collation plan](docs/open-data-plan.md) · [Check review progress](catalog/review-progress.md) · [Read the protocol](docs/protocol.md)
 
-**Local host data** · [Reproduce the checked collation](docs/host-data-protocol.md) of 4,275 sample rows across 13 public series. The [source comparison](catalog/host-sources.md) finds 1,671 rows with consistent evidence. Requiring [support in both report and deposit](catalog/confirmation.md#link-to-the-expression-file) leaves 507 rows in three series. These are sample counts, and reuse conditions are unresolved. See the [technical checks](data/review/history/2026-12-26.3/host/series.csv) for missing matches, repeat visits and feature loss. The public repository contains only the code and aggregate results for this companion.
+**Local host data** · [Reproduce the checked collation](docs/host-data-protocol.md) of 4,275 sample rows across 13 public series. The [source comparison](catalog/host-sources.md) finds 1,581 rows with direct support for consistency between the named paper and deposit. Requiring [support in both report and deposit](catalog/confirmation.md#link-to-the-expression-file) leaves 417 rows in two series. These are sample counts, and reuse conditions are unresolved. See the [technical checks](data/review/history/2026-12-26.3/host/series.csv) for missing matches, repeat visits and feature loss. The public repository contains only the code and aggregate results for this companion.
 
 ## Which studies qualify?
 
@@ -43,7 +43,7 @@ The public data list holds 13 reports. Nine concern controlled infection, and fo
 | Check study assignment and repeated observations | [Criteria and results](catalog/confirmation.md), [all codes and reasons](catalog/confirmation.csv) and [the narrower export](catalog/confirmed-records.csv) |
 | Examine decisions and extracted fields | [Findings and agreement](catalog/review-findings.md), [all assessments](catalog/assessments.csv) and [unresolved evidence](catalog/follow-up.csv) |
 | Check whether the registry posted outcome values | [ClinicalTrials.gov checks](catalog/trial-results.md) and [all 232 trial records](catalog/trial-results.csv) |
-| Check which references might overlap | [All identifiers](catalog/record-index.csv) and [shared trial or resource identifiers](catalog/shared-identifiers.csv) |
+| Check which references might overlap | [All identifiers](catalog/record-index.csv) and [shared trial or resource identifiers](catalog/shared-identifiers.csv) and [explicit publication citations](catalog/publication-links.csv) |
 | Find a study and follow the evidence | [Study index](catalog/study-index.csv) or [evidence by study ID](catalog/evidence.md) |
 | See what is available and what still needs checking | [Release ledger](data/releases.csv), [priority worklist](catalog/collation.csv) and [coverage figure](catalog/figure-1.svg) |
 | Check coverage, selection, assay details and access | [Study and release appraisals](catalog/appraisals.md), [pairings](catalog/appraisals.csv) and [record and group checks](catalog/field-checks.csv) |

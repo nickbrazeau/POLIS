@@ -270,6 +270,16 @@ def findings(d):
         'The [relationship table](relationships.csv) retains the original manual mappings. Check the locator in each assessment. '
         'For example, NCT01971255 has a link to P0015 and a conflicting attribution to P0016. '
         'PMC6810285 has a provisional link to P0043. Neither conflict nor provisional status confirms common participants.',
+        'A registration marked separate, conflicting or related stays in the locator and citation history. '
+        'It cannot add an affirmative study link or pass that link to a paper. NCT03999554 belongs with P0100. '
+        'Its separate reference in P0043 is preserved as counterevidence. The [publication links](publication-links.csv) '
+        'list explicit deposit and registry citations in their original direction. These edges never merge study IDs.',
+        'Two papers need special care with denominators. [PMID 231094](https://pubmed.ncbi.nlm.nih.gov/231094/) '
+        'describes 31 people in one group and 22 in another. C072 and C106 retain these distinct claims. '
+        'The [P0101 report](https://pubmed.ncbi.nlm.nih.gov/34174187/) covers two trials. '
+        'Current assessment tables suppress the two combined totals and keep additional P0101 paper references '
+        'outside the trial group. The underlying source readings remain in the archive. '
+        'Other counts in the assessment table are report-level and may reflect different groups. Never sum them across papers.',
         '## Reproduce the decisions',
         f'Start with the [file index]({dir_link}/files.csv), [all readings]({dir_link}/readings.csv), '
         f'[citation metadata]({dir_link}/citations.csv) and [ID assignments]({dir_link}/records.csv). '
@@ -289,5 +299,6 @@ def products(d):
         'catalog/record-index.csv': as_csv(ri.INDEX, d['record_index']),
         'catalog/follow-up.csv': as_csv(NEXT, follow_up(rows)),
         'catalog/shared-identifiers.csv': as_csv(RELATIONS, connected(rows)),
+        'catalog/publication-links.csv': as_csv(ri.EDGES, ri.publication_links(d, rows)),
         'catalog/review-findings.md': findings(d),
     }

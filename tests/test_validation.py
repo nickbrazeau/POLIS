@@ -106,6 +106,29 @@ class Benchmark(unittest.TestCase):
             with self.assertRaises(ValueError):
                 b.confirmed([record(1), invalid], TRAIN, DAY)
 
+    def test_historical_and_vaccine_examples_and_alternate_identifiers_are_exposed(self):
+        known = b.development_identifiers()
+        historical = {r['source_id'][4:] for r in D['historical'] if
+                      (r['carrat_reference'] or r['hct_rows']) and r['source_id'].startswith('PMID')}
+        self.assertEqual(len(historical), 102)
+        for pmid in historical | {'24495909', '26755593', '38052824', '36350017'}:
+            self.assertIn(('pmid', pmid), known)
+        self.assertIn(('doi', '10.1093/ofid/ofz360.2425'), known)
+        panel = [record(1, pmid='24495909'), record(2, family_id='F1'), record(3)]
+        kept, why = b.confirmed(panel, TRAIN, DAY)
+        self.assertEqual([r['report_id'] for r in kept], ['R3'])
+        self.assertEqual(set(why), {'R1', 'R2'})
+
+    def test_bound_strategy_ignores_counts_but_rejects_design_changes(self):
+        original = D['queries']
+        plan = {'strategy_sha256': b.strategy_hash(original)}
+        b.check_strategy(plan, [{**q, 'hits': 0} for q in reversed(original)])
+        for name in ('purpose', 'query', 'query_id', 'database'):
+            with self.subTest(field=name), self.assertRaisesRegex(ValueError, 'Strategy'):
+                b.check_strategy(plan, [{**original[0], name: 'revised'}, *original[1:]])
+        with self.assertRaisesRegex(ValueError, 'Repeated'):
+            b.strategy_hash([*original, original[0]])
+
     def test_vaccine_search_hits_count_once_and_unknown_routes_fail(self):
         primary = [r for r in D['hits'] if r['database'] == 'PubMed']
         only = [r for r in primary if set(r['query_ids']) <= {'vp1', 'vp2'}]

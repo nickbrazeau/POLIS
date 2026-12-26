@@ -539,7 +539,11 @@ def selection_tables(data=None):
         for acc in (row['accession'], row['companion']):
             if acc:
                 require(acc not in studies and row['study_ids'], f'Missing or ambiguous source group for {acc}')
-                studies[acc] = row
+                if acc == row['companion']:
+                    require(row['companion_ids'], 'Missing companion attribution')
+                    studies[acc] = {**row, 'study_ids': row['companion_ids']}
+                else:
+                    studies[acc] = row
     require(set(rules) == set(SPECS) <= set(studies), 'Sample-sheet coverage changed')
     return rules, studies
 

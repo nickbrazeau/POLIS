@@ -4,7 +4,7 @@
 import argparse
 from collections import Counter
 import csv
-from datetime import date
+from datetime import date, datetime, timezone
 from functools import lru_cache
 from hashlib import sha256
 import json
@@ -13,7 +13,7 @@ from pathlib import Path
 import re
 
 from audit_search import AMENDMENT
-from catalog import catalog, public_url, read_table, require
+from catalog import DATA, catalog, public_url, read_table, require
 from materials import private
 from screening import as_csv
 from supplement import REFERENCES
@@ -84,9 +84,8 @@ def identifiers(r):
     return {(k, r[k]) for k in ('pmid', 'doi') if r[k]}
 
 
-def confirmed(panel, exposed, as_of):
-    """Exclude prior development reports and every family linked to them before scoring."""
-    require(panel and exposed, 'Provide the panel and a development family register')
+def development_identifiers():
+    """Guard known examples independently of the outcomes of the scored search."""
     blocked = {('pmid', r['pmid']) for r in read_table(AMENDMENT / 'development-items.csv')}
     aliases = read_table(AMENDMENT / 'development-aliases.csv')
     require(
@@ -95,6 +94,25 @@ def confirmed(panel, exposed, as_of):
     )
     blocked.update(('doi', r['doi']) for r in aliases if r['doi'])
     blocked.update(('doi', doi) for doi in REFERENCES)
+    # The 103 historical references differ from the original set of 103 development items.
+    known = {r['source_id'] for r in read_table(DATA / 'historical.csv')
+             if r['carrat_reference'] or r['hct_rows']}
+    known.update(k for r in read_table(DATA / 'review/vaccine_evidence.csv')
+                 for k in r['source_ids'] if k.startswith(('PMID', 'PMC')))
+    blocked.update(('pmid', ref[4:]) for ref in known if ref.startswith('PMID'))
+    for r in read_table(DATA / 'review/report_aliases.csv'):
+        if r['source_id'] in known:
+            blocked.update((name, r[name].lower()) for name in ('pmid', 'doi') if r[name])
+    for r in read_table(DATA / 'review/history/2026-12-23.1/pubmed-aliases.csv'):
+        if ('pmid', r['pmid']) in blocked and r['doi']:
+            blocked.update(('doi', doi.lower()) for doi in r['doi'].split('|'))
+    return blocked
+
+
+def confirmed(panel, exposed, as_of):
+    """Exclude prior development reports and every family linked to them before scoring."""
+    require(panel and exposed, 'Provide the panel and a development family register')
+    blocked = development_identifiers()
     families = set()
     for row in exposed:
         require(row['family_id'] and row['exposure'], 'Document every exposed family')
@@ -294,11 +312,25 @@ def evaluate(d, eligible, events, methods, as_of):
 
 def fingerprint(folder):
     hashes = {name: sha256((folder / name).read_bytes()).hexdigest() for name in INPUTS}
-    hashes['development-aliases.csv'] = sha256(
-        (AMENDMENT / 'development-aliases.csv').read_bytes()
-    ).hexdigest()
-    hashes['development-dois'] = sorted(REFERENCES)
+    hashes['development_identifiers'] = sorted(development_identifiers())
     return sha256(json.dumps(hashes, sort_keys=True).encode()).hexdigest()
+
+
+def strategy_hash(queries):
+    """Bind the search definitions, independently of row order and observed hit counts."""
+    keys = ('database', 'query_id', 'purpose', 'query')
+    definitions = sorted(tuple(q[k] for k in keys) for q in queries)
+    require(definitions and len({q[1] for q in definitions}) == len(definitions), 'Repeated query ID')
+    return sha256(json.dumps(definitions, ensure_ascii=False, separators=(',', ':')).encode()).hexdigest()
+
+
+def check_strategy(plan, queries):
+    require(plan.get('strategy_sha256') == strategy_hash(queries),
+            'Strategy differs from the plan. Review and freeze the revised search separately.')
+
+
+def utc_today():
+    return datetime.now(timezone.utc).date()
 
 
 def check_plan(folder):
@@ -313,8 +345,9 @@ def check_plan(folder):
         require(isinstance(plan.get(key), str) and plan[key].strip(), f'Complete {key} before freezing')
     cutoff = date.fromisoformat(plan['index_cutoff'])
     require(
-        cutoff.isoformat() == plan['index_cutoff'] and cutoff <= date.today(), 'Invalid index cutoff'
+        cutoff.isoformat() == plan['index_cutoff'] and cutoff <= utc_today(), 'Invalid index cutoff'
     )
+    check_strategy(plan, read_table(DATA / 'review/queries.csv'))
     methods = plan.get('supplementary_methods')
     require(
         isinstance(methods, dict)
@@ -323,7 +356,7 @@ def check_plan(folder):
         'Declare every supplementary method and its evidence prospectively',
     )
     eligible, excluded = confirmed(
-        rows(folder / 'panel.csv', PANEL), rows(folder / 'development.csv', DEVELOPMENT), date.today()
+        rows(folder / 'panel.csv', PANEL), rows(folder / 'development.csv', DEVELOPMENT), utc_today()
     )
     return plan, eligible, excluded
 
@@ -342,6 +375,7 @@ def prepare(folder):
         index_cutoff='',
         independence_check='',
         strategy_reference='',
+        strategy_sha256=strategy_hash(read_table(DATA / 'review/queries.csv')),
         supplementary_methods={},
     )
     (folder / 'plan.json').write_text(json.dumps(plan, indent=2) + '\n', encoding='utf-8')
@@ -369,6 +403,7 @@ def main():
             return
         require(args.digest == digest, 'Reference set differs from the external freeze digest')
         d = catalog()
+        check_strategy(plan, d['queries'])
         require(
             d['snapshot']['scope_version'] == plan['scope_version'],
             'Scope differs from approved protocol',
@@ -388,6 +423,7 @@ def main():
         results.update(
             edition=d['snapshot']['version'],
             reference_digest=digest,
+            strategy_sha256=plan['strategy_sha256'],
             excluded=excluded,
             event_digest=sha256((folder / 'events.csv').read_bytes()).hexdigest(),
             search_digest=sha256(json.dumps(d['search_run'], sort_keys=True).encode()).hexdigest(),

@@ -2,7 +2,7 @@
 
 **26 December 2026 · Public evidence map**
 
-The [search results and methods](search-validation.md) separate production searches, supplementary feasibility work and a prospective independent test. This record follows the [PRISMA-S items](https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/). The completed retrospective searches have had no independent specialist review. A later review cannot be presented as prospective peer review of those searches.
+The [search results and methods](search-validation.md) separate production searches, supplementary feasibility work and a prospective independent test. This record follows the [PRISMA-S items](https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/). An [independent AI session](search-peer-check.md) examined the completed searches. No human specialist has reviewed them. A later review cannot be presented as prospective peer review of those searches.
 
 ## Supplementary title and abstract review
 
@@ -27,7 +27,7 @@ The [occurrence log](../data/review/history/2026-12-26.1/supplement/occurrences.
 | 11. Reuse of earlier strategies | Prior reviews supplied leads and historical comparisons. The record does not establish reuse of a complete published strategy. Cite any borrowed clauses and adaptations in future revisions. |
 | 12. Updating | [Vaccine amendment](../data/review/history/2026-12-22.2/to-2026-12-23.1.csv) and [replication](../data/review/history/2026-12-23.1/replication.json). Earlier checks include the [Versioning and rerun procedure](update.md), [membership changes](../data/review/history/2026-12-22.1/to-2026-12-22.2.csv) and [second capture](../data/review/history/2026-12-22.2/replication.json). The [26 December repeat](search-validation.md#repeat-on-26-december) matched all 46 queries from 23 December. No long-term maintenance history is available. |
 | 13. Dates | UTC start and finish are retained by strategy in the [primary](../data/review/run.json) and [supplementary](../data/review/history/2026-12-26.1/supplement/run.json) captures. The public status uses the primary search date. |
-| 14. Peer review | Independent review pending. The checks below are internal observations. Obtain and answer a specialist assessment before running a new definitive search. |
+| 14. Peer review | The [retrospective AI review and response](search-peer-check.md) are available. The checks below are internal observations. Obtain and answer a specialist assessment before running a new definitive search. |
 | 15. Source totals | [Search and queue counts](../catalog/review-progress.md) include 5,107 query matches, 3,709 database keys and 260 additional identifiers. The 22 and 26 December [feasibility probes](search-validation.md) remain separate. Counts of unique eligible reports require adjudication. |
 | 16. Duplicate handling | [Code](../scripts/screening.py) combines exact database identifiers, preserving routes. [Alias checks](../scripts/audit_identifiers.py) flag possible overlaps. The [current mapping](../data/review/history/2026-12-23.1/pubmed-aliases.csv) covers all 3,125 queued PMIDs. A duplicate exclusion needs a retained record. Report versions, different reports of a cohort and reused measurements require separate manual decisions. |
 

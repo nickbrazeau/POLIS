@@ -50,7 +50,7 @@ SOURCES = (
     'terms_url',
     'note',
 )
-PAIR = (*audit.PAIR_OUT, 'report_pmid', 'report_url', 'assessment_edition')
+PAIR = (*audit.PAIR_OUT, 'report_pmid', 'report_url', 'assessment_edition', 'consistency_sources', 'named_pair')
 LOCAL = ('sample_key', 'accession', 'strict_samples', 'eligible', *LINKS)
 
 
@@ -125,11 +125,15 @@ def source_pairs(d, extra):
             added[v['polis_id'], v['entity']][v['field']] = v
     require(not old.keys() & added.keys(), 'Duplicate appraisal of existing link')
     rows = []
+    consistency = {
+        (v['polis_id'], v['entity']): split(v['sources']) for v in [*d['field_checks'], *extra]
+        if v['kind'] == 'link' and v['field'] == 'reporting_consistency'
+    }
     for q in d['reading_list']:
         for acc, url in [(q['accession'], q['source_url']), (q['companion'], q['companion_url'])]:
             if not acc:
                 continue
-            for pid in q['study_ids']:
+            for pid in q['companion_ids'] if acc == q['companion'] else q['study_ids']:
                 key = (pid, acc)
                 if key in added:
                     fields = added[key]
@@ -156,6 +160,8 @@ def source_pairs(d, extra):
                         'report_pmid': q['pmid'],
                         'report_url': q['report_url'],
                         'assessment_edition': edition,
+                        'consistency_sources': consistency[key],
+                        'named_pair': 'yes' if {acc, 'PMID' + q['pmid']} <= set(consistency[key]) else 'no',
                     }
                 )
     require(len(rows) == len({(r['polis_id'], r['accession']) for r in rows}), 'Duplicated source group')
@@ -164,6 +170,12 @@ def source_pairs(d, extra):
 
 def allowed(row, stage):
     domains = {'attributed': BASIS, 'consistent': (*BASIS, 'reporting_consistency'), 'complete': DOMAINS}
+    if stage in ('consistent', 'complete'):
+        # Support from a companion archive alone cannot establish what the named report says.
+        has_pair = {row['accession'], 'PMID' + row['report_pmid']} <= set(row['consistency_sources'])
+        require(row['named_pair'] == ('yes' if has_pair else 'no'), 'Inconsistent comparison sources')
+        if not has_pair:
+            return False
     return all(row[k] == 'supported' for k in domains[stage])
 
 
@@ -377,6 +389,10 @@ def findings(sources, pairs, fields):
         'The [Duke subset counts](../data/review/pilot.csv) split GSE73072 by the recorded group label. '
         'Only P0001 and P0002 have support for reporting consistency in the original checks. GSE118223 has two proposed parents and no per-sample assignment to either one. '
         'The source table counts every sample at most once per step. Do not multiply the sample counts by the number of candidate parents.',
+        'The consistency step requires source references to both the listed paper and the deposit. '
+        'For GSE90732 the original positive judgment cites the deposit and a companion collection. '
+        'Those sources do not directly compare the named paper with the deposit. Its 90 rows leave the comparison at this step. '
+        'E-MTAB-13041 lists both P0008 and P0012 as candidates. Neither is assigned by sample.',
         'For GSE118223, GSE253685, GSE253686 and GSE175551, the associated paper was eligible but the separate deposit reading was unclear. '
         'GSE61754 has uncertain identity in the study pairing. GSE230494 has only two visits. A missing match or a stricter filter does not make a study ineligible.',
         '## Two later groups',

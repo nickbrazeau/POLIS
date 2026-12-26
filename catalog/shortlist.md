@@ -3,7 +3,7 @@
 
 [Connection to expression measurements](host-sources.md) · [Pairing checks](host-appraisals.csv)
 
-**2026-12-26.12** · [Download the list](shortlist.csv) · [Sample counts](../data/review/sample_sheets.csv) · [How the list was made](../docs/ai-screening.md) · [All records](screening.csv)
+**2026-12-26.13** · [Download the list](shortlist.csv) · [Sample counts](../data/review/sample_sheets.csv) · [How the list was made](../docs/ai-screening.md) · [All records](screening.csv)
 
 These reports come with the best-labeled open series that we know. Nine concern controlled infection and four concern vaccination that a trial assigned. AI agents made the decisions. No person has checked them.
 
@@ -99,7 +99,7 @@ The series shows repeated visits. Settle who belongs to which study or group fir
 <a id="pmid-42387215"></a>
 #### 5. Imperial · combined studies
 
-[PMID 42387215](https://pubmed.ncbi.nlm.nih.gov/42387215/) · [P0012](evidence.md#P0012) · [E-MTAB-13038](https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-13038) · Keep separate [E-MTAB-13041](https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-13041) · Nasal RNA-seq
+[PMID 42387215](https://pubmed.ncbi.nlm.nih.gov/42387215/) · [P0012](evidence.md#P0012) · [E-MTAB-13038](https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-13038) · Keep separate [E-MTAB-13041](https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-13041) (possible groups P0008, P0012) · Nasal RNA-seq
 
 - **Decision.** Included. By AI agents.
 - **Check.** Reconcile 18 labels with 21 sent for nasal sequencing and 27 challenged. Confirm each study group. Keep the blood series separate.
@@ -110,7 +110,7 @@ The series shows repeated visits. Settle who belongs to which study or group fir
 <a id="pmid-40768601"></a>
 #### 6. NIH · mucosal immunity
 
-[PMID 40768601](https://pubmed.ncbi.nlm.nih.gov/40768601/) · [P0016](evidence.md#P0016) · [GSE253685](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE253685) · Keep separate [GSE253686](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE253686) · Blood cell microarray
+[PMID 40768601](https://pubmed.ncbi.nlm.nih.gov/40768601/) · [P0016](evidence.md#P0016) · [GSE253685](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE253685) · Keep separate [GSE253686](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE253686) (possible groups P0016) · Blood cell microarray
 
 - **Decision.** Included. By AI agents.
 - **Check.** Resolve the registry discrepancy and four missing blood group labels. Three nasal codes change groups. Do not pair tissues.

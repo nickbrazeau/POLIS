@@ -58,12 +58,11 @@ A possible missed title and an earlier inclusion without usable fields had furth
 
 ## Link to the expression file
 
-The [source comparison](host-sources.md) identified 1,671 sample rows with support for identity, repeated observations, assay provenance and reporting consistency. Also requiring independent support for the same pathway in both report and deposit leaves **507 rows from 3 series**. Of these, 206 are in the controlled infection group and 301 in the vaccination-only group. Requiring support for selection and access as well leaves 0 rows.
+The [source comparison](host-sources.md) identified 1,581 sample rows with support for identity, repeated observations, assay provenance and reporting consistency. Also requiring independent support for the same pathway in both report and deposit leaves **417 rows from 2 series**. Of these, 116 are in the controlled infection group and 301 in the vaccination-only group. Requiring support for selection and access as well leaves 0 rows.
 
 | Series | Report | Report check | Deposit check | Before | After | Groups retained |
 | --- | --- | --- | --- | --- | --- | --- |
 | GSE73072 | 26801061 | set aside | supported | 832 | 0 | — |
-| GSE90732 | 28595644 | supported | supported | 90 | 90 | P0006 |
 | E-MTAB-13038 | 42387215 | supported | supported | 116 | 116 | P0012 |
 | GSE74975 | 26755593 | set aside | supported | 201 | 0 | — |
 | GSE217770 | 36496417 | supported | supported | 301 | 301 | P0102 |

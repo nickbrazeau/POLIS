@@ -275,6 +275,14 @@ def verify(page, width, deep=False):
     page.locator('#results .evidence-trace summary').click()
     detail = page.locator('#results .evidence-trace').inner_text()
     assert 'AI-' in detail and 'undefined' not in detail and 'DOI' in detail
+    search('231094')
+    assert 'P0092 has two groups' in page.locator('#results').inner_text()
+    assert 'Exposed 53' not in page.locator('#results').inner_text()
+    search('31491384')
+    record = page.locator('#results tbody tr').filter(has_text='PubMed 31491384').first
+    record.locator('.evidence-trace summary').click()
+    for deposit in ('GSE120717', 'GSE120718'):
+        assert deposit in record.locator('.evidence-trace').inner_text()
     layout()
     tab('review')
     page.locator('#filter0').select_option('Unclear')

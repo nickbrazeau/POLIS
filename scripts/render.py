@@ -1237,7 +1237,8 @@ def shortlist_page(d, queue):
         if row['trial']:
             links.append(link(row['trial'], row['trial_url']))
         if row['companion']:
-            links.append('Keep separate ' + link(row['companion'], row['companion_url']))
+            links.append('Keep separate ' + link(row['companion'], row['companion_url'])
+                         + ' (possible groups ' + ', '.join(row['companion_ids']) + ')')
         series = 'No labels counted. Subject key ' + row['label_basis'].lower() + '.'
         if row['person_labels']:
             series = (

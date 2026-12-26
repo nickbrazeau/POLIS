@@ -157,6 +157,10 @@ function traceReview(r){
   if(r.adjudication)note.push('Third reading · '+r.adjudication+' · '+plain(r.settle));
   return `<details class="evidence-trace"><summary>Readings and sources</summary>
     ${note.map(n=>sub(n)).join('')}${sub(r.sources)}${sub(r.locator)}
+    ${r.citation_only_ids.length?sub('Citation only · '+r.citation_only_ids.join(', ')):''}
+    ${r.report_only_refs.length?sub('Report references outside study mapping · '+r.report_only_refs.join(', ')):''}
+    ${r.cites_publications.length?sub('Cites these publications')+r.cites_publications.map(p=>external('https://pubmed.ncbi.nlm.nih.gov/'+p+'/','PMID '+p)).join(' · '):''}
+    ${r.cited_by_sources.length?sub('Cited by · '+r.cited_by_sources.join(', '))+external('publication-links.csv','Citation ledger'):''}
     ${r.article_id?external('https://pmc.ncbi.nlm.nih.gov/articles/'+r.article_id+'/',r.article_id):''}
     ${r.doi?external('https://doi.org/'+r.doi,'DOI '+r.doi):''}</details>`;
 }
@@ -172,7 +176,7 @@ function extraction(r){
   const counts=[r.exposed?'Exposed '+r.exposed:'',r.measured?'Repeated measurements '+r.measured:'',r.visits?r.visits+' visits':''].filter(Boolean);
   const data=[plain(r.data_access),plain(r.registrations),plain(r.accessions)].filter(Boolean);
   return (r.confirmed_fields==='yes'?'<b>Supported in the stricter check</b><br>':'')+
-    e(paths[r.pathway])+sub(plain(r.measures))+sub(counts.join(' · '))+
+    e(paths[r.pathway])+sub(plain(r.measures))+sub(counts.join(' · '))+(r.count_note?sub(r.count_note):'')+
     `<details><summary>Reported fields</summary>${sub(plain(r.specimens))}${sub(plain(r.assignment))}${sub(data.join(' · '))}
     ${r.profile_repeated?sub('Repeated profile · '+plain(r.profile_repeated)):''}
     ${sub('Extraction · '+r.extraction)}</details>`;
@@ -203,7 +207,7 @@ const views = {
         external(r.report_url,'PMID '+r.pmid)+'<br>'+(links(r.study_ids)||sub('New lead')),
       e(r.profile)+(r.study_ids.length?sub(strains(r).join(' · ')):'<br>')+external(r.source_url,r.accession)+
         (r.trial?'<br>'+external(r.trial_url,r.trial):'')+
-        (r.companion?sub('Separate series')+external(r.companion_url,r.companion):''),
+        (r.companion?sub('Separate series')+external(r.companion_url,r.companion)+sub('Possible groups')+links(r.companion_ids):''),
       (r.person_labels?`<strong>${fmt(r.reference_plus_two)} of ${fmt(r.person_labels)}</strong>`+
         sub((r.distinct_pairs/r.person_labels).toFixed(1)+' visits each')+
         sub(fmt(r.distinct_pairs)+' person visits in '+fmt(r.samples)+' rows'):'<span class="muted">—</span>')+

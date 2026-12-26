@@ -23,9 +23,9 @@ Of **771 active included records**, the readers agreed on the published fields i
 
 | Exposure | Records | Exposed count | Repeated count | Visits reported | Repeated profile | Open stated | Trial ID | Resource ID |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Controlled infection | 129 | 92 | 68 | 58 | 31 | 19 | 40 | 23 |
-| Vaccination followed by infection | 35 | 21 | 16 | 15 | 6 | 6 | 15 | 7 |
-| Assigned vaccine | 591 | 361 | 253 | 476 | 186 | 139 | 249 | 127 |
+| Controlled infection | 129 | 91 | 67 | 58 | 31 | 19 | 40 | 23 |
+| Vaccination followed by infection | 35 | 21 | 16 | 15 | 6 | 6 | 13 | 7 |
+| Assigned vaccine | 591 | 360 | 252 | 476 | 186 | 139 | 249 | 127 |
 | Facts withheld | 16 | — | — | — | — | — | — | — |
 
 Every number in this table counts records. “Repeated count” means the record gives a denominator for the people measured repeatedly. “Repeated profile” requires an explicit finding for a multi-feature host assay. “Open stated” is the reviewer reading of the available material. It is separate from the [access ledger](../data/review/access.csv) and confers no reuse rights.
@@ -86,6 +86,10 @@ The [record index](record-index.csv) preserves the 99 initial catalog entries. I
 **P0102** links [PMID 36496417](https://www.nature.com/articles/s41541-022-00583-w) to [NCT03300050](https://clinicaltrials.gov/study/NCT03300050) and [GSE217770](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE217770).
 
 The [direct identifier comparisons](shared-identifiers.csv) retain records that state the same trial registration or deposit identifier. Look for an explicit arm, episode and participant crosswalk before combining them. The [relationship table](relationships.csv) retains the original manual mappings. Check the locator in each assessment. For example, NCT01971255 has a link to P0015 and a conflicting attribution to P0016. PMC6810285 has a provisional link to P0043. Neither conflict nor provisional status confirms common participants.
+
+A registration marked separate, conflicting or related stays in the locator and citation history. It cannot add an affirmative study link or pass that link to a paper. NCT03999554 belongs with P0100. Its separate reference in P0043 is preserved as counterevidence. The [publication links](publication-links.csv) list explicit deposit and registry citations in their original direction. These edges never merge study IDs.
+
+Two papers need special care with denominators. [PMID 231094](https://pubmed.ncbi.nlm.nih.gov/231094/) describes 31 people in one group and 22 in another. C072 and C106 retain these distinct claims. The [P0101 report](https://pubmed.ncbi.nlm.nih.gov/34174187/) covers two trials. Current assessment tables suppress the two combined totals and keep additional P0101 paper references outside the trial group. The underlying source readings remain in the archive. Other counts in the assessment table are report-level and may reflect different groups. Never sum them across papers.
 
 ## Reproduce the decisions
 

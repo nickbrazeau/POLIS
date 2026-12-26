@@ -3,7 +3,7 @@
 
 [Further confirmation of both sources](confirmation.md) · [Source counts](host-sources.csv) · [Evidence for each pairing](host-appraisals.csv) · [Additional fields](host-fields.csv) · [Rules](../docs/host-source-check.md) · [Reproduce the file](../docs/host-data-protocol.md)
 
-Of **4,275 sample rows** in the local file, **1,671 from 6 series** meet the stricter visit rule and have supporting evidence for identity, repeated measurements, assay provenance and reporting consistency. These are sample rows. Multiple samples can come from one person or several cell fractions. No count of distinct participants follows from this table.
+Of **4,275 sample rows** in the local file, **1,581 from 5 series** meet the stricter visit rule and have supporting evidence for identity, repeated measurements, assay provenance and reporting consistency. These are sample rows. Multiple samples can come from one person or several cell fractions. No count of distinct participants follows from this table.
 
 AI agents reviewed the evidence. No human has verified the judgments. The restrictions are a post hoc comparison. The infection column includes studies in which vaccination preceded controlled infection. Vaccine-only means that vaccination itself was the assigned intervention.
 
@@ -13,7 +13,7 @@ AI agents reviewed the evidence. No human has verified the judgments. The restri
 | Reference and two later visits, without label conflicts or replicates | 3,091 | 8 | 1,010 | 4 | 4,101 | 12 |
 | Also eligible report and deposit with retained fields | 1,992 | 4 | 1,010 | 4 | 3,002 | 8 |
 | Also one group per sample and support for identity, repeated measures and assay | 1,906 | 3 | 1,010 | 4 | 2,916 | 7 |
-| Also support for agreement between sources | 1,038 | 3 | 633 | 3 | 1,671 | 6 |
+| Also support for agreement between sources | 948 | 2 | 633 | 3 | 1,581 | 5 |
 | Also support for selection and access provenance | 0 | 0 | 0 | 0 | 0 | 0 |
 
 Each row adds one restriction. Series counts include only sources contributing at least one sample at that step. Uncertain selection or terms can prevent a conclusion even when an assay is well documented. Technical inclusion, an open listing and an affirmative access appraisal cannot grant permission to analyze or redistribute data.
@@ -23,7 +23,7 @@ Each row adds one restriction. Series counts include only sources contributing a
 | Source | Report | Deposit decision | File | Strict | Both eligible | Group supported | Consistent | Groups in last column |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [GSE73072](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE73072) | [26801061](https://pubmed.ncbi.nlm.nih.gov/26801061/) | include | 1,700 | 1,700 | 1,700 | 1,700 | 832 | P0001, P0002 |
-| [GSE90732](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE90732) | [28595644](https://pubmed.ncbi.nlm.nih.gov/28595644/) | include | 108 | 90 | 90 | 90 | 90 | P0006 |
+| [GSE90732](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE90732) | [28595644](https://pubmed.ncbi.nlm.nih.gov/28595644/) | include | 108 | 90 | 90 | 90 | 0 | — |
 | [GSE61754](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE61754) | [25345603](https://pubmed.ncbi.nlm.nih.gov/25345603/) | include | 86 | 86 | 86 | 0 | 0 | — |
 | [GSE118223](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE118223) | [31088926](https://pubmed.ncbi.nlm.nih.gov/31088926/) | unclear | 414 | 376 | 0 | 0 | 0 | — |
 | [E-MTAB-13038](https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-13038) | [42387215](https://pubmed.ncbi.nlm.nih.gov/42387215/) | include | 119 | 116 | 116 | 116 | 116 | P0012 |
@@ -40,6 +40,8 @@ Each row adds one restriction. Series counts include only sources contributing a
 | [GSE230494](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE230494) | [38052824](https://pubmed.ncbi.nlm.nih.gov/38052824/) | include | 42 | 0 | 0 | 0 | 0 | — |
 
 The [Duke subset counts](../data/review/pilot.csv) split GSE73072 by the recorded group label. Only P0001 and P0002 have support for reporting consistency in the original checks. GSE118223 has two proposed parents and no per-sample assignment to either one. The source table counts every sample at most once per step. Do not multiply the sample counts by the number of candidate parents.
+
+The consistency step requires source references to both the listed paper and the deposit. For GSE90732 the original positive judgment cites the deposit and a companion collection. Those sources do not directly compare the named paper with the deposit. Its 90 rows leave the comparison at this step. E-MTAB-13041 lists both P0008 and P0012 as candidates. Neither is assigned by sample.
 
 For GSE118223, GSE253685, GSE253686 and GSE175551, the associated paper was eligible but the separate deposit reading was unclear. GSE61754 has uncertain identity in the study pairing. GSE230494 has only two visits. A missing match or a stricter filter does not make a study ineligible.
 
