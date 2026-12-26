@@ -15,6 +15,8 @@ The table preserves the historical decisions. **0** have since changed or been r
 
 ## Which evidence should I start with?
 
+Use the [filtered fields](retained-records.csv) for descriptive summaries. The [additional eligibility check](rechecks.md) sets aside disputed and unresolved inclusions and keeps every previously withheld extraction out. The tables on this page describe the earlier review so that the original votes and their consequences remain visible.
+
 The [challenge-first list](shortlist.md) connects reports to sample sheets and access routes. Check the [pairing assessments](appraisals.md) before attributing a series to a particular group. For the local expression matrix, consult the [technical checks](../docs/host-data-protocol.md). No person-level data or expression values are distributed here.
 
 Of **771 active included records**, the readers agreed on the published fields in 306. A third reviewer contributed to 449 extractions. **16** have no released extraction because the third opinion raised a concern or the combined fields could not be reconciled. A fact check alone cannot undo two matching eligibility votes. The [follow-up table](follow-up.csv) identifies these exceptions.

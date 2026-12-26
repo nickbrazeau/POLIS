@@ -15,7 +15,10 @@ from screening import as_csv, record_key
 
 CITATION = (*review.KEY, 'short_title', 'journal', 'published', 'doi', 'pmcid', 'captured_utc')
 MAPPING = (*review.KEY, 'study_ids', 'relationship', 'locator')
-OUT = (*review.RESULT, *CITATION[2:-1], 'study_ids', 'relationship', 'locator', 'related_ids')
+OUT = (
+    *review.RESULT, *CITATION[2:-1], 'study_ids', 'relationship', 'locator', 'related_ids',
+    'archived_extraction', 'eligibility_check', 'retained_fields',
+)
 INDEX = (
     'polis_id',
     'type',

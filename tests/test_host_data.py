@@ -39,6 +39,17 @@ def observations(values, excluded=()):
 
 
 class HostMetadata(unittest.TestCase):
+    def test_source_groups_include_later_assignments_and_preserve_multiple_parents(self):
+        _, studies = h.selection_tables()
+        self.assertEqual(studies['GSE102012']['study_ids'], ['P0101'])
+        self.assertEqual(studies['GSE217770']['study_ids'], ['P0102'])
+        self.assertEqual(studies['GSE118223']['study_ids'], ['P0014', 'P0015'])
+        self.assertIs(studies['GSE253685'], studies['GSE253686'])
+        rows = list({r['pmid']: r for r in studies.values()}.values())
+        for bad in [rows + [rows[0]], [{**r, 'study_ids': []} for r in rows]]:
+            with self.assertRaises(ValueError):
+                h.selection_tables({'reading_list': bad})
+
     def test_nominal_units(self):
         for label in ('Baseline', 'Pre-challenge'):
             self.assertIsNone(h.nominal_hours(label))

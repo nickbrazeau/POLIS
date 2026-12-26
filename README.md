@@ -17,12 +17,14 @@ The list holds 13 reports. Nine concern controlled infection, and four concern v
 | --- | --- |
 | Who decided | AI agents made the decisions. No person has checked them. |
 | Titles and summaries | 2,481 records excluded, 1,488 advanced, 0 open. |
-| Full evidence | 1,488 of 1,488 records read. 771 included, 256 excluded, 223 unclear, 238 without enough evidence. |
+| Full evidence | 1,488 of 1,488 records read. 771 included, 256 excluded, 223 unclear, 238 without enough evidence. The separate eligibility check leaves 754 records with usable fields. |
 | Search validation | Known items checked. Independent validation and specialist review pending. |
 | Extraction | Two AI agents checked 107 population claims. 94 supported initially, 9 supported on follow-up, 3 reclassified, 1 unresolved. |
 | Study and release appraisal | Two AI agents assessed six domains for 71 pairings. 29 have identity support. 4 have conflicting reports. Permissions require separate review. Current metadata unconfirmed for FR-FCM-Z2NZ. |
 | Registration and sign-off | No prospective registration. No person has signed off on this edition. |
 <!-- end review status -->
+
+**For descriptive summaries, use the [filtered records](catalog/retained-records.csv).** The [eligibility recheck](catalog/rechecks.md) set aside two disputed and 14 unresolved inclusions. One further record has no reliable extraction. A possible missed vaccine report remains separate. The headline counts preserve the original vote ledger.
 
 [AI use and responsibilities](docs/ai-and-governance.md) · [Assessment of the work plan](docs/plan-review.md) · [Protocol v2 draft](docs/protocol-v2-draft.md) · [AI screening and priorities](docs/ai-screening.md)
 

@@ -172,6 +172,9 @@ def full_status(d):
             f'{fmt(s["unavailable"])} without enough evidence'
             + (f', {fmt(s["full_review_pending"])} awaiting a further vote.' if s['full_review_pending'] else '.')
         )
+    if d.get('rechecks'):
+        retained = sum(r['retained_fields'] == 'yes' for r in d['assessments'])
+        parts.append(f'The separate eligibility check leaves {fmt(retained)} records with usable fields.')
     if s['later']:
         parts.append(f'{fmt(s["later"])} vaccine trials with conventional outcomes are not assessed in this round.')
     return ' '.join(parts)
@@ -684,7 +687,7 @@ def main_catalog(d):
         '[13 reports with repeated host data](shortlist.md) · [CSV with sources and decisions](shortlist.csv) · '
         '[Decision on every record](screening.csv). ' + who_decided(d),
         '[Decisions and agreement](review-findings.md) · [All POLIS IDs](record-index.csv) · '
-        '[Fields by record](assessments.csv) · [Unresolved evidence](follow-up.csv)',
+        '[Fields by record](assessments.csv) · [Eligibility rechecks](rechecks.md) · [Unresolved evidence](follow-up.csv)',
         '## What can be collated first',
         '**Managed** means controlled access. The public record describes restricted files. '
         'A custodian must authorize the proposed use. '
@@ -1011,7 +1014,7 @@ def screening_results(d):
             '### Full-evidence findings',
             '[Decisions and agreement](review-findings.md) · [All assessed records](assessments.csv) · '
             '[Unresolved records and withheld fields](follow-up.csv) · [Evidence record index](record-index.csv) · '
-            '[Separate Europe PMC leads](supplement-leads.md) · [Independent title check](title-audit.md)',
+            '[Separate Europe PMC leads](supplement-leads.md) · [Independent title check](title-audit.md) · [Eligibility rechecks](rechecks.md)',
             'The vote counts below refer to eligibility. The [structured readings](../data/review/history/2026-12-26.6/assessments/readings.csv) '
             'also preserve third opinions on facts alone. A record may be open because of missing evidence even after all votes were cast.',
         ]

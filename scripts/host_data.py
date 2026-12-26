@@ -20,7 +20,7 @@ import tempfile
 import time
 from urllib.request import Request, urlopen
 
-from catalog import DATA, indexed, read_table, require
+from catalog import DATA, catalog, indexed, read_table, require
 from materials import private
 import sample_sheets as sheets
 from screening import as_csv
@@ -529,11 +529,17 @@ def read_release(root, acc):
         return samples, matrix(f, implicit_id=(acc == 'GSE217770'))
 
 
-def selection_tables():
+def selection_tables(data=None):
+    # Use the same reviewed source groups as the public list, including links assigned after intake.
+    if data is None:
+        data = catalog()
     rules = indexed(read_table(DATA / 'review/sample_sheets.csv'), 'accession')
-    studies = {
-        x: r for r in read_table(DATA / 'review/shortlist.csv') for x in (r['accession'], r['companion']) if x
-    }
+    studies = {}
+    for row in data['reading_list']:
+        for acc in (row['accession'], row['companion']):
+            if acc:
+                require(acc not in studies and row['study_ids'], f'Missing or ambiguous source group for {acc}')
+                studies[acc] = row
     require(set(rules) == set(SPECS) <= set(studies), 'Sample-sheet coverage changed')
     return rules, studies
 
@@ -796,7 +802,11 @@ def assemble(raw, output):
             'source labels and must stay private. The samples.csv table mirrors the matrix observation index. '
             'Read docs/host-data-protocol.md before interpretation. '
             'Different source scales and possibly overlapping cohorts preclude naive pooling. '
-            'A label cannot identify an individual across data sources.\n',
+            'A label cannot identify an individual across data sources.\n\n'
+            'The catalog_links field uses the public reading list, including P0101 for GSE102012 and P0102 '
+            'for GSE217770. A pipe separates possible parents of a shared source. These reference links do '
+            'not confirm study identity or indicate permission to pool. Refer to the source-specific audit '
+            'and the current record decisions before choosing series.\n',
             encoding='utf-8',
         )
         checks = ''.join(f'{digest(p)}  {p.name}\n' for p in sorted(working.iterdir()))

@@ -22,6 +22,8 @@
 
 **Title audit on 26 December.** AI-S1 and AI-S2 used separate OpenAI Codex sessions with the [archived assignments](../data/review/history/2026-12-26.5/title-audit-plan.json). Both completed all 3,969. The [findings](../catalog/title-audit.md) include the original practice sample. These readings check a retrospective screen and confer no eligibility votes.
 
+**Eligibility checks on 26 December.** AI-F1 and AI-F2 each read 109 masked files in separate OpenAI Codex sessions. AI-F3 adjudicated all seven differences using the same material and anonymous opinions. The [agent register](../data/review/history/2026-12-26.9/checks/reviewers.csv) lists the roles and model. The [post hoc analysis](../catalog/rechecks.md) is a check on the original judgments. Shared evidence and the same model can produce shared errors. No one has independently certified the results.
+
 The retained record does not establish all model versions, settings or prompts used for the earlier work. Reproduction here means rebuilding the catalog from the published inputs and auditing the stated checks. It does not guarantee regeneration of a model's judgments. Scripts for retrieval, normalization, linking candidates and checking counts are distinct from eligibility decisions. A record missing from an automated search remains a potential source of selection bias.
 
 ## Who does what

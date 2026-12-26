@@ -1,10 +1,13 @@
 # Verification and maintenance record
 
-**Edition 2026-12-26.8 · 26 December 2026 UTC** · [Changes](../CHANGELOG.md) · [Reporting gaps](reporting.md) · [Running the checks](update.md)
+**Edition 2026-12-26.9 · 26 December 2026 UTC** · [Changes](../CHANGELOG.md) · [Reporting gaps](reporting.md) · [Running the checks](update.md)
 
 The edition is a proposed amendment to a public evidence map. A clean rebuild establishes that the files agree. It does not verify every factual judgment in them. Only AI agents have voted. There is no prospective registration, human sign-off, release DOI or blanket permission for reuse.
 
 ## Checks added on 26 December
+
+- Replay both follow-up assignments, all seven differences and the [filtered export](../catalog/retained-records.csv). Reject out-of-range passages, extra readings and mismatched digests. The [private collector](../scripts/collect_rechecks.py) also matches supporting text and anonymized opinions. All five offline browser sizes passed the new filters and export checks.
+- Verify the two new links in the host file and compare all 163,420,425 cells, including missing values, against the prior local build. The source correspondence, measurements, labels, genes and gene coverage are identical. Only the catalog link field on 685 sample rows changed.
 
 - Rerun the [searches](../data/review/run.json), compare identifier sets, and preserve supplementary occurrences. [Historical coverage](../catalog/historical-coverage.md) describes the sources used during search design.
 - Replay two full-evidence readings per advanced record and every required third reading from the [structured archive](../data/review/history/2026-12-26.6/assessments/readings.csv). Check active decisions against eligible roles, source keys, dates, locators and eligibility consensus. Reject altered votes, duplicate chains, missing citations and stale assignments. An active vote change withdraws the original extraction. Reopened records in either round reappear in reviewer worksheets. See [results and limitations](../catalog/review-findings.md).

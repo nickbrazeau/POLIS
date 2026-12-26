@@ -48,6 +48,18 @@ The [audit program](../scripts/title_audit.py) checks the frozen instructions, s
 python3 scripts/title_audit.py .work/reviewer/review-2026-12-23.1/materials.csv .work/continuation/title .work/rechecked-titles.csv
 ```
 
+### Audit follow-up readings
+
+The [public replay](../scripts/recheck_report.py) uses the frozen source groups, eligibility checks and additional title readings. It checks the two assignment orders, vote dates and digests, passage numbers, all required adjudications and the conditions for releasing fields. Use the [private collector](../scripts/collect_rechecks.py) for an additional check against the saved cache, source retrievals, selected text and anonymous adjudication cases. It requires the original material and a new private destination.
+
+```sh
+python3 scripts/collect_rechecks.py .work/reviewer/review-2026-12-23.1/materials.csv .work/continuation/follow .work/rechecked-eligibility
+cmp .work/rechecked-eligibility/files.csv data/review/history/2026-12-26.9/checks/files.csv
+cmp .work/rechecked-eligibility/readings.csv data/review/history/2026-12-26.9/checks/readings.csv
+```
+
+The public digest cannot establish that a quotation was interpreted correctly. Preserve the earlier decisions, evidence and source assignments in any amendment. Keep the conditional analysis separate from the primary selection counts.
+
 ## 2. Capture the next search
 
 The proposed schedule is quarterly and event-driven. Start from a passing checkout. Record the prior commit, reason for the run, protocol version, UTC date and responsible reviewer. Run all searches even when looking for changes since a given date. Indexes can add older papers or revise existing records.

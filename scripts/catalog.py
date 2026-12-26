@@ -734,6 +734,16 @@ def catalog(folder=DATA, *, unread=False):
             assessments, data['assessment_files'] = review_results.published(data, archive)
             data['assessments'] = record_index.released(data, assessments, archive)
             data['record_index'] = record_index.inventory(data, data['assessments'])
+            if data['snapshot'].get('recheck_version'):
+                import recheck_report as checks
+                import title_audit
+
+                require(data['snapshot']['recheck_version'] == checks.BASE.parent.name,
+                        'Eligibility check archive changed')
+                checks_folder = folder / checks.BASE.relative_to(DATA)
+                titles_folder = folder / title_audit.BASE.relative_to(DATA)
+                data['rechecks'] = checks.published(data, checks_folder, titles_folder)
+                data['assessments'] = checks.annotate(data['assessments'], data['rechecks'])
             # The original sheet and release imports predate these source groups. Preserve both as entered.
             for paper in data['reading_list']:
                 if paper['pmid'] in record_index.FOCUS:

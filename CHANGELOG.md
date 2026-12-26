@@ -1,5 +1,11 @@
 # Release history
 
+## 2026-12-26.9 · Recheck eligibility and separate the fields used in descriptive summaries
+
+- Publish [225 additional readings](data/review/history/2026-12-26.9/checks/readings.csv) of 85 title exclusions and 24 inclusions. Show all seven adjudications. The [follow-up analysis](catalog/rechecks.md) reports one possible miss, two disputed inclusions and 14 unresolved inclusions.
+- Keep the original 771 eligibility decisions visible. The [filtered export](catalog/retained-records.csv) retains 754 records with released fields. The browser can filter and export the same set. A favorable eligibility check cannot restore disputed facts.
+- Correct the two missing source group links in the private host matrix. Verify the original and rebuilt measurements, sample order and other annotations independently.
+
 ## 2026-12-26.8 · Replay two new readings of every title and summary
 
 - Publish the [paired check](catalog/title-audit.md) of the 3,969-record frame. Preserve all original formal decisions. Keep the two practice samples separate and report undefined bootstrap estimates.

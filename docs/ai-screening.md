@@ -36,6 +36,8 @@ The models agreed on exposure for 1,910 of 1,999 records. Shared training, commo
 
 Two separate Codex agents re-read all 3,969 original title files with the [new instructions](title-audit.md). The first 100 reproduced the frozen practice materials with 50 randomly selected and 50 enriched cases. Neither reader saw the previous decisions. [Agreement and differences](../catalog/title-audit.md) are reported separately by sample. These AI judgments have no human reference standard. The [flag list](../catalog/title-flags.csv) includes seven plausible and 78 uncertain cases among the original exclusions. Nine records that both new readers would have excluded were included in the full-evidence review. These signals cannot change the formal votes on their own.
 
+The [separate follow-up](../catalog/rechecks.md) covers all 85 flagged exclusions as well as the union of nine reverse disagreements and 16 withheld extractions. The [results](../catalog/rechecks.csv) keep the original and subsequent assessments side by side. Only eligible active records with released fields and no contrary or unresolved follow-up enter the [filtered table](../catalog/retained-records.csv).
+
 ## How were the 13 reports chosen?
 
 The list is a **curated selection** from these leads. We set the preferences after inspecting the evidence, so they describe the checks on the chosen reports. They do not rank every eligible report.

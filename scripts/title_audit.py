@@ -280,7 +280,7 @@ def findings(rows, summary):
         ),
         f'The check flagged **{signals["possible"]} previously excluded records** as plausible and '
         f'**{signals["uncertainty only"]} more** through uncertainty alone. '
-        'The [follow-up plan](../docs/follow-title.md) covers both groups. An audit signal is not an eligibility decision. '
+        'The [follow-up plan](../docs/follow-title.md) covers both groups. Read the [separate eligibility findings](rechecks.md) before using these signals. '
         'All original advances received two separate full-evidence readings regardless of the new title signals.',
         '## How the new signals compare with the archived review',
         table(

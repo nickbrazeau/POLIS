@@ -10,7 +10,7 @@ Two separate AI agents read the same frozen material for all 3,969 records. Neit
 | Excluded | 2,481 | 7 | 78 | 2,396 |
 | Advanced | 1,488 | 1,269 | 133 | 86 |
 
-The check flagged **7 previously excluded records** as plausible and **78 more** through uncertainty alone. The [follow-up plan](../docs/follow-title.md) covers both groups. An audit signal is not an eligibility decision. All original advances received two separate full-evidence readings regardless of the new title signals.
+The check flagged **7 previously excluded records** as plausible and **78 more** through uncertainty alone. The [follow-up plan](../docs/follow-title.md) covers both groups. Read the [separate eligibility findings](rechecks.md) before using these signals. All original advances received two separate full-evidence readings regardless of the new title signals.
 
 ## How the new signals compare with the archived review
 

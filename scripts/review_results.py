@@ -333,6 +333,7 @@ def current_rows(rows, original, active):
     results = []
     for row in rows:
         key = screen.record_key(row)
+        row = {**row, 'archived_extraction': row['extraction']}
         if live[key] != old[key]:
             row = {**row, 'active': 'no', 'extraction': 'superseded', **empty_facts()}
         results.append(row)

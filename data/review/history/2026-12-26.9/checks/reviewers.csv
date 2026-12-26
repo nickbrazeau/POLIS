@@ -1,0 +1,4 @@
+code,provider,model,role,stage,instructions,additional,first_used
+AI-F1,OpenAI,gpt-6.3-astra,reviewer,eligibility check,docs/follow-title.md,docs/record-recheck.md,2026-12-26
+AI-F2,OpenAI,gpt-6.3-astra,reviewer,eligibility check,docs/follow-title.md,docs/record-recheck.md,2026-12-26
+AI-F3,OpenAI,gpt-6.3-astra,adjudicator,eligibility check,docs/follow-title.md,docs/record-recheck.md,2026-12-26

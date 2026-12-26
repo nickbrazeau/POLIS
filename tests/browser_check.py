@@ -234,6 +234,21 @@ def verify(page, width, deep=False):
     assert rows() == sum(r['extraction'] in ('withheld', 'inconsistent') for r in included)
     page.locator('#reset').click()
     assert int(page.locator('#counter b').inner_text()) == len(DATA['assessments'])
+    page.locator('#filter6').select_option('disputed inclusion')
+    assert rows() == 2 and 'Disputed inclusion' in page.locator('#results').inner_text()
+    assert 'Reported fields' not in page.locator('#results').inner_text()
+    layout()
+    page.locator('#reset').click()
+    page.locator('#filter7').select_option('Retained fields')
+    kept = [r for r in included if r['retained_fields'] == 'yes']
+    assert int(page.locator('#counter b').inner_text()) == len(kept)
+    if deep:
+        with save('#export').open(encoding='utf-8-sig', newline='') as handle:
+            exported = list(csv.DictReader(handle))
+        assert [(r['database'], r['identifier']) for r in exported] == [
+            (r['database'], r['identifier']) for r in kept
+        ]
+    page.locator('#reset').click()
     page.locator('#later').click()
     page.locator('#filter2').select_option('PubMed')
     assert '1–50' in page.locator('.paging').inner_text()

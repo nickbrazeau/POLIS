@@ -6,6 +6,9 @@ const index = (rows, key) => Object.fromEntries(rows.map(r => [r[key], r]));
 const studies = index(db.studies, 'polis_id');
 const recordsByID = index(db.record_index || [],'polis_id');
 const assessed = db.assessments || [];
+const retained = assessed.filter(r=>r.retained_fields==='yes').length;
+const checkLabel = r => r.eligibility_check || 'No additional check';
+const fieldSet = r => r.retained_fields==='yes'?'Retained fields':'Outside filtered set';
 const activeInclusions = assessed.filter(r=>r.active==='yes' && r.outcome==='include').length;
 const reviewerNote = db.human_readings?
   `AI agents reviewed the records. People contributed ${db.human_readings} reading(s).`:
@@ -156,8 +159,10 @@ function traceReview(r){
 }
 function extraction(r){
   if(r.active!=='yes')return sub('Earlier assessment superseded. Check the current queue.');
+  if(r.eligibility_check==='disputed inclusion')return '<b>Disputed inclusion</b>'+sub('Set aside after another reading. Do not use its fields.')+external('rechecks.md','Review the disagreement');
+  if(r.eligibility_check==='unresolved inclusion')return '<b>Facts withheld</b>'+sub('The additional reading could not confirm eligibility.');
   if(r.outcome!=='include')return e(plain(r.reason) || (r.outcome==='unclear'?'Eligibility needs clarification':'More source material needed'))+(r.duplicate_identifier?sub('Same item as '+r.duplicate_database+' '+r.duplicate_identifier):'');
-  if(['withheld','inconsistent'].includes(r.extraction))return '<b>Facts withheld</b>'+sub('Verify the third opinion before use.');
+  if(['withheld','inconsistent'].includes(r.extraction))return '<b>Facts withheld</b>'+sub('The eligibility check cannot restore missing fields.');
   const counts=[r.exposed?'Exposed '+r.exposed:'',r.measured?'Repeated measurements '+r.measured:'',r.visits?r.visits+' visits':''].filter(Boolean);
   const data=[plain(r.data_access),plain(r.registrations),plain(r.accessions)].filter(Boolean);
   return e(paths[r.pathway])+sub(plain(r.measures))+sub(counts.join(' · '))+
@@ -201,15 +206,16 @@ const views = {
   },
   review: {
     label:'Full review', rows:assessed, noun:'records', pageSize:50,
-    help:`<strong>One row per advanced record.</strong> AI agents used the best available evidence, sometimes a title or abstract. Reports can describe the same people. CSV export includes all filtered pages. ${external('screening.csv','Current decisions')} include any replacements. ${external('review-findings.md','Methods and findings')}`,
+    help:`<strong>One row per advanced record.</strong> AI agents used the best available evidence, sometimes a title or abstract. Reports can describe the same people. CSV export includes all filtered pages. ${external('screening.csv','Current decisions')} include any replacements. ${external('review-findings.md','Methods and findings')} · ${external('rechecks.md','Eligibility checks')} · ${external('retained-records.csv',fmt(retained)+' records with retained fields')}`,
     placeholder:'Search by POLIS ID, trial, PMID, title, journal or measurement',
     filters:[filter('All decisions',outcomeName), filter('All exposures',r=>paths[r.pathway]),
       filter('All source types',r=>r.database),filter('All evidence levels',r=>r.level),
-      filter('All review rounds',r=>'Round '+r.round),filter('All field statuses',uncertainty)],
+      filter('All review rounds',r=>'Round '+r.round),filter('All field statuses',uncertainty),
+      filter('All follow-up results',checkLabel),filter('All records',fieldSet)],
     heads:['Source','Title or resource','Review decision','Eligibility and fields','POLIS IDs'],
     keys:['identifier','short_title',outcomeName,'pathway','study_ids'],
     cells:r=>[citationLabel(r)+sub('Round '+r.round),e(r.short_title || 'Title unavailable')+sub(r.level)+traceReview(r),
-      tag(outcomeName(r))+sub(r.agreement),extraction(r),links(r.study_ids)+linkCaution(r)+
+      tag(outcomeName(r))+sub(r.agreement)+(r.eligibility_check?sub('Recheck · '+r.eligibility_check):''),extraction(r),links(r.study_ids)+linkCaution(r)+
       (r.related_ids.length?' <details><summary>Shared IDs</summary>'+sub('Check overlap')+links(r.related_ids)+'</details>':'') || '—']
   },
   studies: {
@@ -540,7 +546,7 @@ function showMethods(){
     Two readers assessed available titles and summaries. Records retained after screening received two full-evidence readings and a third opinion on differences. A full-evidence reading can rely on partial text.
     ${fmt(db.review_status.stages.screening_excluded)} records were excluded on title and summary, and ${fmt(db.review_status.stages.full_attempt_recorded)} were read on full evidence.
     ${fmt(db.review_status.included)} are included. ${fmt(db.review_status.stages.unclear)} are unclear and ${fmt(db.review_status.stages.unavailable)} lack enough evidence. Sensitivity is unknown.</p>
-    <p><button class="linkbutton" data-tab="review">Browse the full review</button> · ${external('review-findings.md','Evidence and agreement')} · ${external('record-index.csv','Index of all POLIS IDs')}</p>
+    <p><button class="linkbutton" data-tab="review">Browse the full review</button> · ${external('review-findings.md','Evidence and agreement')} · ${external('record-index.csv','Index of all POLIS IDs')} · ${external('rechecks.md','Eligibility rechecks')}</p>
     <p>The <button class="linkbutton" data-tab="shortlist">${currentReports.length} shortlisted reports</button> are a starting point. They have the best-labeled open series that we know.</p>
     <p>The screening CSV gives the decision for every record. The ${external(reviewURL('data/review/README.md'),'review folder guide')} explains the columns and the vote ledger. Trial and repository notes are preliminary. See the ${external(reviewURL('docs/vaccination.md'),'vaccine screening examples')} and ${external(reviewURL('data/README.md'),'data and access definitions')}.</p>
     <h3>Repository decisions</h3>${pairs(stats.repository_decisions)}

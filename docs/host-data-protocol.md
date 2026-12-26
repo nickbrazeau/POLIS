@@ -31,6 +31,10 @@ The [23 source files](../data/review/history/2026-12-26.3/host/files.csv) were c
 - [GSE61754](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE61754) has two entirely missing columns. [GSE253685](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE253685) has missing groups, and [GSE253686](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE253686) has inconsistent groups. No value was imputed.
 - The shared series [GSE118223](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE118223) has two candidate parents. The private field `catalog_links` preserves both. A per-sample parent is unresolved. [GSE175551](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE175551) requires a repeated label within the same compartment and cell fraction. [GSE230494](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE230494) has only two nominal visits.
 
+### Corrected report links
+
+The first local build used the original shortlist, which lacked the later catalog groups for two vaccine reports. The builder now takes its links from the [reviewed reading list](../catalog/shortlist.csv). The rebuilt file adds P0101 to 384 rows in GSE102012 and P0102 to 301 in GSE217770. A separate cell-by-cell comparison found identical values, missingness, gene and sample order, source correspondence and remaining annotations. Neither group code links a person across releases.
+
 ### What the gene axis means
 
 The local matrix has [38,227 genes](../data/review/history/2026-12-26.3/host/coverage.json). Of these, 6,928 have at least one observed value in every linked series. That does not imply complete measurements in every sample. The number of mapped source features precedes array-probe collapse. The 28 mapped gene rows with no observed values in their series are excluded from measured coverage. The audit reports other missing entries inside each series separately from unmeasured genes.
