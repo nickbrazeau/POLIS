@@ -15,7 +15,7 @@ The table preserves the historical decisions. **0** have since changed or been r
 
 ## Which evidence should I start with?
 
-Use the [narrower comparison](confirmation.md) for descriptive summaries. The [earlier eligibility check](rechecks.md) sets aside disputed and unresolved inclusions and keeps every previously withheld extraction out. The tables on this page describe the earlier review so that the original votes and their consequences remain visible.
+Use the [narrower comparison](confirmation.md) for descriptive summaries and check the [people counted](denominator-checks.md). The [earlier eligibility check](rechecks.md) sets aside disputed and unresolved inclusions and keeps every previously withheld extraction out. The tables on this page describe the earlier review so that the original votes and their consequences remain visible.
 
 The [challenge-first list](shortlist.md) connects reports to sample sheets and access routes. Check the [pairing assessments](appraisals.md) before attributing a series to a particular group. For the local expression matrix, consult the [technical checks](../docs/host-data-protocol.md). No person-level data or expression values are distributed here.
 
@@ -23,12 +23,12 @@ Of **771 active included records**, the readers agreed on the published fields i
 
 | Exposure | Records | Exposed count | Repeated count | Visits reported | Repeated profile | Open stated | Trial ID | Resource ID |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Controlled infection | 129 | 91 | 67 | 58 | 31 | 19 | 40 | 23 |
-| Vaccination followed by infection | 35 | 21 | 16 | 15 | 6 | 6 | 13 | 7 |
-| Assigned vaccine | 591 | 360 | 252 | 476 | 186 | 139 | 249 | 127 |
+| Controlled infection | 129 | 24 | 16 | 58 | 31 | 19 | 40 | 23 |
+| Vaccination followed by infection | 35 | 0 | 0 | 15 | 6 | 6 | 13 | 7 |
+| Assigned vaccine | 591 | 42 | 20 | 476 | 186 | 139 | 249 | 127 |
 | Facts withheld | 16 | — | — | — | — | — | — | — |
 
-Every number in this table counts records. “Repeated count” means the record gives a denominator for the people measured repeatedly. “Repeated profile” requires an explicit finding for a multi-feature host assay. “Open stated” is the reviewer reading of the available material. It is separate from the [access ledger](../data/review/access.csv) and confers no reuse rights.
+Every number in this table counts records. Only independently reproduced population counts are visible here. “Repeated count” means that the retained record gives a denominator for the people measured repeatedly. “Repeated profile” requires an explicit finding for a multi-feature host assay. “Open stated” is the reviewer reading of the available material. It is separate from the [access ledger](../data/review/access.csv) and confers no reuse rights.
 
 ## What did reviewers have to read?
 

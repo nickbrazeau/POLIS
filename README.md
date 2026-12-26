@@ -26,6 +26,8 @@ The public data list holds 13 reports. Nine concern controlled infection, and fo
 
 **For descriptive summaries, use the [358 supported records](catalog/confirmed-records.csv).** Two further AI readings per record and a separate adjudicator checked study assignment, repeated observations and direct evidence. The [comparison](catalog/confirmation.md) retains 90 controlled infection records, 20 vaccination followed by controlled infection and 248 vaccination alone. Several records can describe one study. The [earlier filtered set](catalog/rechecks.md) and the full vote ledger remain available.
 
+**[Check the population counts](catalog/denominator-checks.md) before using a number.** Of the 358 records, 36 reproduce a count of people measured repeatedly and 66 reproduce a count of people who received the assigned intervention. Only 27 reproduce both. A blank means the check could not establish the number.
+
 [AI use and responsibilities](docs/ai-and-governance.md) · [Assessment of the work plan](docs/plan-review.md) · [Protocol v2 draft](docs/protocol-v2-draft.md) · [AI screening and priorities](docs/ai-screening.md)
 
 [Browse all POLIS IDs](catalog/record-index.csv) · [See the collation plan](docs/open-data-plan.md) · [Check review progress](catalog/review-progress.md) · [Read the protocol](docs/protocol.md)
@@ -40,6 +42,7 @@ The public data list holds 13 reports. Nine concern controlled infection, and fo
 
 | If you want to… | Open |
 | --- | --- |
+| Distinguish recorded enrollment from people measured repeatedly | [Who was counted](catalog/denominator-checks.md), [individual audit results](catalog/denominator-checks.csv) and [study-level definitions](catalog/populations.md) |
 | Check study assignment and repeated observations | [Criteria and results](catalog/confirmation.md), [all codes and reasons](catalog/confirmation.csv) and [the narrower export](catalog/confirmed-records.csv) |
 | Examine decisions and extracted fields | [Findings and agreement](catalog/review-findings.md), [all assessments](catalog/assessments.csv) and [unresolved evidence](catalog/follow-up.csv) |
 | Check whether the registry posted outcome values | [ClinicalTrials.gov checks](catalog/trial-results.md) and [all 232 trial records](catalog/trial-results.csv) |

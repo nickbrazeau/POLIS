@@ -136,8 +136,8 @@ def register(folder):
     return plan
 
 
-def evidence(d, files, pointers, raw_checks, registry):
-    selected = selection(d)
+def evidence(d, files, pointers, raw_checks, registry, selected=None):
+    selected = selection(d) if selected is None else selected
     historical = {s.record_key(r): r for r in d['assessment_files']}
     extra = {s.record_key(r): r for r in raw_checks}
     links = {
@@ -463,7 +463,8 @@ def findings(rows, hosts):
     active = [h for h in hosts if h['consistent']]
     content = [
         GENERATED + '# Which records support all three eligibility criteria?',
-        '[Use the narrower comparison](confirmed-records.csv) · [Check every decision](confirmation.csv) · '
+        '[Use the narrower comparison](confirmed-records.csv) · [Check participant counts](denominator-checks.md) · '
+        '[Check every decision](confirmation.csv) · '
         '[Review the rules](../docs/confirmation.md) · [Return to the original findings](review-findings.md)',
         f'**{len(supported)} of {len(main)} records** support the same exposure pathway as in the [earlier filtered review](rechecks.md), repeated host observations in the same people and a direct contribution. '
         'The first two rows below cover controlled infection. Each count refers to source records. A paper, a deposit and a trial registration can describe the same people.',

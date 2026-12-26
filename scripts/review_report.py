@@ -164,7 +164,8 @@ def findings(d):
         'Use the [active queue](screening.csv) for current decisions. Unclear means the eligibility evidence was ambiguous. '
         'Insufficient evidence means the available material could not settle the question. Both remain open, even when their readings are complete.',
         '## Which evidence should I start with?',
-        'Use the [narrower comparison](confirmation.md) for descriptive summaries. The [earlier eligibility check](rechecks.md) '
+        'Use the [narrower comparison](confirmation.md) for descriptive summaries and check the [people counted](denominator-checks.md). '
+        'The [earlier eligibility check](rechecks.md) '
         'sets aside disputed and unresolved inclusions and keeps every previously withheld extraction out. '
         'The tables on this page describe the earlier review so that the original votes and their consequences remain visible.',
         'The [challenge-first list](shortlist.md) connects reports to sample sheets and access routes. '
@@ -189,7 +190,8 @@ def findings(d):
             ],
             list(field_summary(included)),
         ),
-        'Every number in this table counts records. “Repeated count” means the record gives a denominator for the people measured repeatedly. '
+        'Every number in this table counts records. Only independently reproduced population counts are visible here. '
+        '“Repeated count” means that the retained record gives a denominator for the people measured repeatedly. '
         '“Repeated profile” requires an explicit finding for a multi-feature host assay. “Open stated” is the reviewer reading of the available material. '
         'It is separate from the [access ledger](../data/review/access.csv) and confers no reuse rights.',
         '## What did reviewers have to read?',

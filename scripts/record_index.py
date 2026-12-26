@@ -21,6 +21,7 @@ OUT = (
     'archived_extraction', 'eligibility_check', 'retained_fields',
     'confirmation', 'confirmation_reasons', 'confirmed_fields',
     'citation_only_ids', 'report_only_refs', 'count_note', 'cites_publications', 'cited_by_sources',
+    'received_check', 'repeated_check',
 )
 INDEX = (
     'polis_id',

@@ -1,5 +1,11 @@
 # Release history
 
+## 2026-12-26.14 · Check both population counts against independent readings
+
+- Record [two new answers per record](catalog/denominator-checks.md) for all 358 supported records and 60 additional cases. A separate agent resolved 41 differences involving 24 group disagreements. Keep the 877 readings and 6,148 evidence references.
+- An exact match for the same exposure is required to display an earlier count. This retains 66 records with a received count and 36 with a repeated count, including 27 with both. Do not combine overlapping reports. The earlier archive, record eligibility and diagnostic status stay unchanged.
+- Check publication and withdrawal of counts with tests of group assignment, inconsistent numbers, invalid references, duplicate votes, reopening and agreement locks.
+
 ## 2026-12-26.13 · Correct attribution and verify the basis of each comparison
 
 - Separate five nonmembership registration references from study counts. Mark references outside a paper’s selected group, and withhold mixed totals for P0092 and the P0101 paper. Preserve the underlying structured readings. Add [306 publication links](catalog/publication-links.csv) as citations with direction.

@@ -161,6 +161,7 @@ function traceReview(r){
     ${r.report_only_refs.length?sub('Report references outside study mapping · '+r.report_only_refs.join(', ')):''}
     ${r.cites_publications.length?sub('Cites these publications')+r.cites_publications.map(p=>external('https://pubmed.ncbi.nlm.nih.gov/'+p+'/','PMID '+p)).join(' · '):''}
     ${r.cited_by_sources.length?sub('Cited by · '+r.cited_by_sources.join(', '))+external('publication-links.csv','Citation ledger'):''}
+    ${r.received_check?sub('Received · '+r.received_check)+sub('Repeated · '+r.repeated_check)+external('denominator-checks.md','How counts were checked'):''}
     ${r.article_id?external('https://pmc.ncbi.nlm.nih.gov/articles/'+r.article_id+'/',r.article_id):''}
     ${r.doi?external('https://doi.org/'+r.doi,'DOI '+r.doi):''}</details>`;
 }
@@ -173,7 +174,7 @@ function extraction(r){
   if(r.confirmation==='set aside')return '<b>Set aside after confirmation</b>'+
     sub(r.confirmation_reasons.join(' · '))+external('confirmation.md','See the evidence rules')+
     sub('Earlier readings remain in the archive.');
-  const counts=[r.exposed?'Exposed '+r.exposed:'',r.measured?'Repeated measurements '+r.measured:'',r.visits?r.visits+' visits':''].filter(Boolean);
+  const counts=[r.exposed?'Received '+r.exposed:'',r.measured?'People measured repeatedly '+r.measured:'',r.visits?r.visits+' visits':''].filter(Boolean);
   const data=[plain(r.data_access),plain(r.registrations),plain(r.accessions)].filter(Boolean);
   return (r.confirmed_fields==='yes'?'<b>Supported in the stricter check</b><br>':'')+
     e(paths[r.pathway])+sub(plain(r.measures))+sub(counts.join(' · '))+(r.count_note?sub(r.count_note):'')+
@@ -217,7 +218,7 @@ const views = {
   },
   review: {
     label:'Full review', rows:assessed, noun:'records', pageSize:50,
-    help:`<strong>One row per advanced record.</strong> AI agents used the best available evidence, sometimes a title or abstract. Reports can describe the same people. CSV export includes all filtered pages. ${external('screening.csv','Current decisions')} include any replacements. ${external('review-findings.md','Methods and findings')} · ${external('rechecks.md','Eligibility checks')} · ${external('retained-records.csv',fmt(retained)+' earlier extractions')} · ${external('confirmation.md','Stricter evidence rules')} · ${external('confirmed-records.csv',fmt(confirmed)+' supported records')}. For descriptive use, filter to Supported records. Other CSV rows preserve earlier decisions.`,
+    help:`<strong>One row per advanced record.</strong> AI agents used the best available evidence, sometimes a title or abstract. Reports can describe the same people. CSV export includes all filtered pages. ${external('screening.csv','Current decisions')} include any replacements. ${external('review-findings.md','Methods and findings')} · ${external('rechecks.md','Eligibility checks')} · ${external('retained-records.csv',fmt(retained)+' earlier extractions')} · ${external('confirmation.md','Stricter evidence rules')} · ${external('confirmed-records.csv',fmt(confirmed)+' supported records')}. For descriptive use, filter to Supported records. Other CSV rows preserve earlier decisions. ${external('denominator-checks.md','How participant counts were checked')}`,
     placeholder:'Search by POLIS ID, trial, PMID, title, journal or measurement',
     filters:[filter('All decisions',outcomeName), filter('All exposures',r=>paths[r.pathway]),
       filter('All source types',r=>r.database),filter('All evidence levels',r=>r.level),

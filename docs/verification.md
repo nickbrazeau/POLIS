@@ -1,11 +1,12 @@
 # Verification and maintenance record
 
-**Edition 2026-12-26.13 · 26 December 2026 UTC** · [Changes](../CHANGELOG.md) · [Reporting gaps](reporting.md) · [Running the checks](update.md)
+**Edition 2026-12-26.14 · 26 December 2026 UTC** · [Changes](../CHANGELOG.md) · [Reporting gaps](reporting.md) · [Running the checks](update.md)
 
 The edition is a proposed amendment to a public evidence map. A clean rebuild establishes that the files agree. It does not verify every factual judgment in them. Only AI agents have voted. There is no prospective registration, human sign-off, release DOI or blanket permission for reuse.
 
 ## Checks added on 26 December
 
+- Rebuild the [count audit](../catalog/denominator-checks.md) from numbered references, two readings in different orders and an anonymous third reading of differences. Test the separation of people, enrollment and samples, the blocking of mixed totals, and withdrawal when an earlier decision is reopened. Repeating the private collector for the previous confirmation produced identical files.
 - A separate AI provenance review at `f4ac2b0` found mixed denominators, report-only references, a partial companion mapping, citations missing from record navigation and a comparison that relied on a companion collection. The [changes](../CHANGELOG.md) and tests retain the original evidence and correct the current tables. The [search review](search-peer-check.md) records the separate search evaluation.
 - Replay both readings of 760 records and 80 anonymous adjudications for the [additional confirmation](../catalog/confirmation.md). Check all 8,426 line references against the source inventories and all 1,048 results-table annotations against the registry projection. The [private collector](../scripts/collect_confirmation.py) verifies every assigned position, file digest and anonymous comparison. The [public replay](../scripts/confirmation.py) rejects unassigned votes, changes to agreed codes and mismatched sources.
 - Replay both follow-up assignments, all seven differences and the [filtered export](../catalog/retained-records.csv). Reject out-of-range passages, extra readings and mismatched digests. The [private collector](../scripts/collect_rechecks.py) also matches supporting text and anonymized opinions. All five offline browser sizes passed the new filters and export checks.

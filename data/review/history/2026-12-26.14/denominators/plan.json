@@ -1,0 +1,11 @@
+{
+  "protocol": "docs/denominator-review.md",
+  "sha256": "28c15bfb7f6b606abc1f1f97b9fc128fc1627a7c7cd314290b7eaab0b0332011",
+  "primary": 358,
+  "diagnostic": 60,
+  "per_block": 418,
+  "inputs": {
+    "packets.csv": "4f8773e111b57f3179b548be781f5597e430e603c361c9e8c1c226e12888506f",
+    "lines.csv": "74cba5a8d85c27c49f7998e8ab1aa80fd5d33598437bf4266393da618c5de315"
+  }
+}

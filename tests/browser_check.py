@@ -277,7 +277,9 @@ def verify(page, width, deep=False):
     assert 'AI-' in detail and 'undefined' not in detail and 'DOI' in detail
     search('231094')
     assert 'P0092 has two groups' in page.locator('#results').inner_text()
-    assert 'Exposed 53' not in page.locator('#results').inner_text()
+    assert 'Received 53' not in page.locator('#results').inner_text()
+    page.locator('#results tbody tr').filter(has_text='PubMed 231094').first.locator('.evidence-trace summary').click()
+    assert 'mixed study totals' in page.locator('#results').inner_text()
     search('31491384')
     record = page.locator('#results tbody tr').filter(has_text='PubMed 31491384').first
     record.locator('.evidence-trace summary').click()

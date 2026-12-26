@@ -17,6 +17,7 @@ import recheck_report
 import host_links
 import registry_audit
 import confirmation
+import denominators
 from figure import render_figure
 from render import (
     compact,
@@ -106,6 +107,7 @@ def products(d):
         out.update(host_links.products(d))
         out.update(registry_audit.products(d))
         out.update(confirmation.products(d))
+        out.update(denominators.products(d))
     out['catalog/SHA256SUMS'] = checksums(out)
     return out
 

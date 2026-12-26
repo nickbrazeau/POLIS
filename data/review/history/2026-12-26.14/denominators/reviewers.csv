@@ -1,0 +1,4 @@
+code,provider,model,seat,block,instructions,first_used
+AI-N1,OpenAI,gpt-6.3-astra,1,1,docs/denominator-review.md,2026-12-26
+AI-N2,OpenAI,gpt-6.3-astra,2,1,docs/denominator-review.md,2026-12-26
+AI-N3,OpenAI,gpt-6.3-astra,adjudication,,docs/denominator-review.md,2026-12-26
