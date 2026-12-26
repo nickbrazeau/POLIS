@@ -757,16 +757,18 @@ def validate_audit(rows, stats, rules):
     )
 
 
-def check_published():
-    manifest()
-    qc = read_csv(FROZEN / 'series.csv', QC)
-    stats = json.loads((FROZEN / 'coverage.json').read_text(encoding='utf-8'))
-    rules, _ = selection_tables()
+def check_published(data=None, folder=FROZEN):
+    manifest(folder)
+    qc = read_csv(folder / 'series.csv', QC)
+    stats = json.loads((folder / 'coverage.json').read_text(encoding='utf-8'))
+    rules, _ = selection_tables(data)
     validate_audit(qc, stats, rules)
     return qc, stats
 
 
 def assemble(raw, output):
+    import host_links
+
     require(not output.exists(), 'Output already exists. Select a new private directory.')
     for row in manifest():
         check_source(raw / row['directory'] / row['file'], row)
@@ -796,6 +798,13 @@ def assemble(raw, output):
         write_matrix(path, obs, frames, human, genes)
         verify_matrix(path, obs, frames, human, genes)
         shutil.copyfile(FROZEN / 'files.csv', working / 'files.csv')
+        current = catalog()
+        selection = host_links.sample_flags(obs, current['host_sources'])
+        (working / 'selection.csv').write_text(as_csv(host_links.LOCAL, selection), encoding='utf-8')
+        for key, value in host_links.products(current).items():
+            if key.endswith('.csv'):
+                (working / Path(key).name).write_text(value, encoding='utf-8')
+        (working / 'edition.txt').write_text(current['snapshot']['version'] + '\n', encoding='utf-8')
         (working / 'README.md').write_text(
             '# POLIS host measurements\n\nPrivate local build. Do not publish individual rows or keys. '
             'Review upstream conditions for each use. The source_map.csv file links sample keys to original '
@@ -806,7 +815,14 @@ def assemble(raw, output):
             'The catalog_links field uses the public reading list, including P0101 for GSE102012 and P0102 '
             'for GSE217770. A pipe separates possible parents of a shared source. These reference links do '
             'not confirm study identity or indicate permission to pool. Refer to the source-specific audit '
-            'and the current record decisions before choosing series.\n',
+            'and the current record decisions before choosing series.\n\n'
+            'Join selection.csv to the matrix by sample_key. The cumulative flags are strict_samples '
+            '(the visit rule), eligible (both sources retained in the original filtered review), attributed '
+            '(confirmed assignment to a single group and support for identity, visits and assay), consistent '
+            '(also agreement across sources), and complete (also selection and access provenance). These are '
+            'post hoc limits on interpreting the file. None grants permission to reuse or share it. '
+            'See host-sources.csv, host-appraisals.csv and host-fields.csv for counts and the individual '
+            'domain findings. The build version is in edition.txt. Read docs/host-source-check.md for scope.\n',
             encoding='utf-8',
         )
         checks = ''.join(f'{digest(p)}  {p.name}\n' for p in sorted(working.iterdir()))

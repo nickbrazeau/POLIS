@@ -164,10 +164,11 @@ def validate(v, profiles, points, as_of):
         require(len(lines) >= 2, f'{pid} conflict requires both locations')
 
 
-def adjudicate(key, votes, points):
+def adjudicate(key, votes, points, readers=('AI-A1', 'AI-A2', 'AI-A3')):
     """Keep both locators on agreement. A third reading resolves only a differing code."""
-    require(votes.keys() >= {'AI-A1', 'AI-A2'}, f'{key} missing appraisal reader')
-    first, second, judge = votes['AI-A1'], votes['AI-A2'], votes.get('AI-A3')
+    left, right, arbiter = readers
+    require({left, right} <= votes.keys() <= set(readers), f'{key} missing or unknown appraisal reader')
+    first, second, judge = votes[left], votes[right], votes.get(arbiter)
     different = first['code'] != second['code']
     require(different == bool(judge), f'{key} invalid adjudication group')
     if judge:

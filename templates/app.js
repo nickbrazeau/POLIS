@@ -181,7 +181,7 @@ const views = {
   shortlist: {
     label:'Shortlist', rows:db.reading_list, noun:'reports', preset:{0:'Current list'},
     help:`<strong>Coverage</strong> counts the labels with a reference visit and two later visits in one series.
-      AI agents made the decisions. No person has checked them. ${external(reviewURL('docs/ai-screening.md'),'How the list was made')}`,
+      AI agents made the decisions. No person has checked them. ${external(reviewURL('docs/ai-screening.md'),'How the list was made')} · ${external('host-sources.md','Source checks for the expression file')}`,
     placeholder:'Search by study, PMID, trial, series or profile',
     filters:[
       filter('All reports', r=>[r.reading_order?'Current list':null,r.track],

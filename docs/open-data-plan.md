@@ -4,6 +4,10 @@ The first deliverable was **a reproducible manifest for the four influenza subse
 
 [Prioritized worklist](../catalog/collation.csv) · [Full release ledger](../data/releases.csv) · [Study evidence](../catalog/evidence.md) · [Screening progress](../catalog/review-progress.md)
 
+## Local expression file on 26 December
+
+The [host matrix protocol](host-data-protocol.md) and [source comparison](../catalog/host-sources.md) report which parts of the first work order now have reproducible sample matches. The [per-series counts](../catalog/host-sources.csv) distinguish technical coverage from evidence supporting interpretation. The comparison keeps conflicting and unavailable sources visible. No restricted files, individual keys, expression values or contact details are distributed.
+
 ## Decisions for this edition
 
 - Use public Woods evidence from the [Duke study directory](https://medicine.duke.edu/divisions/infectious-diseases/research/institutes-and-labs/center-infectious-disease-diagnostics-1), [Liu et al., Table 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC4722633/#Tab1), trial registrations, publications and public repository records. Keep protocol numbers and publication names traceable to those sources.

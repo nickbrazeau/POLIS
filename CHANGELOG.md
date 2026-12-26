@@ -1,5 +1,11 @@
 # Release history
 
+## 2026-12-26.10 · Connect sample rows to the evidence for each source
+
+- Add two readings of the eight record fields and six appraisal domains for P0101 and P0102. Resolve the one difference about possible overlap. Preserve the P0101 conflict over measurement type.
+- Publish the [source comparison](catalog/host-sources.md) for 16 accessions and 20 proposed pairings. Keep all six judgments separate. The local build adds private sample-level filters and verifies each against the public totals.
+- Define the [independent confirmation procedure](docs/confirmation.md) for all 754 records with retained fields and six additional cases before the confirmation readings.
+
 ## 2026-12-26.9 · Recheck eligibility and separate the fields used in descriptive summaries
 
 - Publish [225 additional readings](data/review/history/2026-12-26.9/checks/readings.csv) of 85 title exclusions and 24 inclusions. Show all seven adjudications. The [follow-up analysis](catalog/rechecks.md) reports one possible miss, two disputed inclusions and 14 unresolved inclusions.

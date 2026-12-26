@@ -749,4 +749,14 @@ def catalog(folder=DATA, *, unread=False):
                 if paper['pmid'] in record_index.FOCUS:
                     require(not paper['study_ids'], 'Shortlist now has two sources for one paper link')
                     paper['study_ids'] = [record_index.FOCUS[paper['pmid']]]
+            if data['snapshot'].get('host_links_version'):
+                import host_links
+
+                require(data['snapshot']['host_links_version'] == host_links.BASE.parent.name
+                        and data.get('rechecks'), 'Missing host source checks')
+                links = folder / host_links.BASE.relative_to(DATA)
+                raw = folder / host_links.host.FROZEN.relative_to(DATA)
+                data['host_fields'], data['host_appraisals'], data['host_sources'] = host_links.published(
+                    data, links, raw
+                )
     return data

@@ -59,6 +59,8 @@ Omit `--fetch` to use already verified files offline. The destination must be ne
 | --- | --- |
 | POLIS-host.h5ad | Samples by human Gene ID. X contains native values after any within-sample probe median. Missing and unmeasured entries are NaN. The measured matrix in varm distinguishes genes with observations in each source. |
 | samples.csv | Observation metadata including series, report PMID, candidate links, pathway, coded label, specimen, visit, nominal hours, reference, replicate and stricter-subset flags. Group codes are local to a series. Baseline alone has no inferred hour. |
+| selection.csv | Private flags keyed by `sample_key`. See the [source comparison](../catalog/host-sources.md) for cumulative definitions. |
+| host-sources.csv, host-appraisals.csv, host-fields.csv, edition.txt | Public evidence tables and the edition of this local build. |
 | source_map.csv | Sensitive correspondence between these local keys, source samples and value columns. Keep it with the private build. |
 | files.csv, series.csv, coverage.json | The same provenance and aggregate checks available in the public repository. |
 

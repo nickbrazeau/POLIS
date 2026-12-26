@@ -24,6 +24,8 @@
 
 **Eligibility checks on 26 December.** AI-F1 and AI-F2 each read 109 masked files in separate OpenAI Codex sessions. AI-F3 adjudicated all seven differences using the same material and anonymous opinions. The [agent register](../data/review/history/2026-12-26.9/checks/reviewers.csv) lists the roles and model. The [post hoc analysis](../catalog/rechecks.md) is a check on the original judgments. Shared evidence and the same model can produce shared errors. No one has independently certified the results.
 
+**Later source groups.** AI-B1 and AI-B2 checked the two later vaccine report groups in separate sessions. AI-B3 resolved their difference about participant overlap. See their [register](../data/review/history/2026-12-26.10/host-links/reviewers.csv), [coded findings](../catalog/host-fields.csv) and [sample-level criteria](host-source-check.md). The source comparison is retrospective. It does not establish permission for data use.
+
 The retained record does not establish all model versions, settings or prompts used for the earlier work. Reproduction here means rebuilding the catalog from the published inputs and auditing the stated checks. It does not guarantee regeneration of a model's judgments. Scripts for retrieval, normalization, linking candidates and checking counts are distinct from eligibility decisions. A record missing from an automated search remains a potential source of selection bias.
 
 ## Who does what

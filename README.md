@@ -30,7 +30,7 @@ The list holds 13 reports. Nine concern controlled infection, and four concern v
 
 [Browse all POLIS IDs](catalog/record-index.csv) · [See the collation plan](docs/open-data-plan.md) · [Check review progress](catalog/review-progress.md) · [Read the protocol](docs/protocol.md)
 
-**Local host data** · [Reproduce the checked collation](docs/host-data-protocol.md) of 4,275 sample rows across 13 public series. See the [checks by series](data/review/history/2026-12-26.3/host/series.csv) for missing matches, repeat visits and feature loss. The public repository contains only the code and aggregate results for this companion.
+**Local host data** · [Reproduce the checked collation](docs/host-data-protocol.md) of 4,275 sample rows across 13 public series. The [source comparison](catalog/host-sources.md) shows which sample rows have consistent evidence across sources. See the [technical checks](data/review/history/2026-12-26.3/host/series.csv) for missing matches, repeat visits and feature loss. The public repository contains only the code and aggregate results for this companion.
 
 ## Which studies qualify?
 

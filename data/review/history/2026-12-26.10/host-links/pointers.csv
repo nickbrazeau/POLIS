@@ -1,0 +1,97 @@
+polis_id,line,source_key,url,section
+P0101,L1,PMID34174187,https://pubmed.ncbi.nlm.nih.gov/34174187/,Title
+P0101,L2,PMID34174187,https://pubmed.ncbi.nlm.nih.gov/34174187/,Metadata
+P0101,L3,PMID34174187,https://pubmed.ncbi.nlm.nih.gov/34174187/,Identifier mentions
+P0101,L4,PMID34174187,https://pmc.ncbi.nlm.nih.gov/articles/PMC8316438/,P5
+P0101,L5,PMID34174187,https://pmc.ncbi.nlm.nih.gov/articles/PMC8316438/,P21
+P0101,L6,PMID34174187,https://pmc.ncbi.nlm.nih.gov/articles/PMC8316438/,P25
+P0101,L7,PMID34174187,https://pmc.ncbi.nlm.nih.gov/articles/PMC8316438/,P39
+P0101,L8,PMID34174187,https://pmc.ncbi.nlm.nih.gov/articles/PMC8316438/,P39
+P0101,L9,PMID34174187,https://pmc.ncbi.nlm.nih.gov/articles/PMC8316438/,P68
+P0101,L10,PMID34174187,https://pmc.ncbi.nlm.nih.gov/articles/PMC8316438/,P72
+P0101,L11,PMID34174187,https://pmc.ncbi.nlm.nih.gov/articles/PMC8316438/,P4
+P0101,L12,PMID34174187,https://pmc.ncbi.nlm.nih.gov/articles/PMC8316438/,P14
+P0101,L13,PMID34174187,https://pmc.ncbi.nlm.nih.gov/articles/PMC8316438/,P26
+P0101,L14,PMID34174187,https://pmc.ncbi.nlm.nih.gov/articles/PMC8316438/,P39
+P0101,L15,PMID34174187,https://pmc.ncbi.nlm.nih.gov/articles/PMC8316438/,P40
+P0101,L16,PMID34174187,https://pmc.ncbi.nlm.nih.gov/articles/PMC8316438/,P41
+P0101,L17,PMID34174187,https://pmc.ncbi.nlm.nih.gov/articles/PMC8316438/,P47
+P0101,L18,PMID34174187,https://pmc.ncbi.nlm.nih.gov/articles/PMC8316438/,P64
+P0101,L19,PMID34174187,https://pmc.ncbi.nlm.nih.gov/articles/PMC8316438/,P64
+P0101,L20,PMID34174187,https://pmc.ncbi.nlm.nih.gov/articles/PMC8316438/,P68
+P0101,L21,PMID34174187,https://pmc.ncbi.nlm.nih.gov/articles/PMC8316438/,P69
+P0101,L22,PMID34174187,https://pmc.ncbi.nlm.nih.gov/articles/PMC8316438/,P74
+P0101,L23,PMID34174187,https://pmc.ncbi.nlm.nih.gov/articles/PMC8316438/,P77
+P0101,L24,PMID34174187,https://pmc.ncbi.nlm.nih.gov/articles/PMC8316438/,P83
+P0101,L25,PMID34174187,https://pmc.ncbi.nlm.nih.gov/articles/PMC8316438/,P88
+P0101,L26,PMID34174187,https://pmc.ncbi.nlm.nih.gov/articles/PMC8316438/,P88
+P0101,L27,PMID34174187,https://pmc.ncbi.nlm.nih.gov/articles/PMC8316438/,P91
+P0101,L28,PMID34174187,https://pmc.ncbi.nlm.nih.gov/articles/PMC8316438/,P92
+P0101,L29,NCT01910519,https://clinicaltrials.gov/study/NCT01910519,Title
+P0101,L30,NCT01910519,https://clinicaltrials.gov/study/NCT01910519,Metadata
+P0101,L31,NCT01910519,https://clinicaltrials.gov/study/NCT01910519,Metadata
+P0101,L32,NCT01910519,https://clinicaltrials.gov/study/NCT01910519,Metadata
+P0101,L33,NCT01910519,https://clinicaltrials.gov/study/NCT01910519,Trial registration
+P0101,L34,NCT01910519,https://clinicaltrials.gov/study/NCT01910519,Registry
+P0101,L35,NCT01910519,https://clinicaltrials.gov/study/NCT01910519,P7
+P0101,L36,NCT01910519,https://clinicaltrials.gov/study/NCT01910519,P8
+P0101,L37,NCT01910519,https://clinicaltrials.gov/study/NCT01910519,P9
+P0101,L38,NCT01910519,https://clinicaltrials.gov/study/NCT01910519,P10
+P0101,L39,NCT01910519,https://clinicaltrials.gov/study/NCT01910519,P11
+P0101,L40,NCT01910519,https://clinicaltrials.gov/study/NCT01910519,P12
+P0101,L41,NCT01910519,https://clinicaltrials.gov/study/NCT01910519,P13
+P0101,L42,GSE102012,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE102012,Title
+P0101,L43,GSE102012,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE102012,Sample sheet
+P0101,L44,GSE102012,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE102012,Local matrix audit
+P0101,L45,GSE102012,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE102012,Summary
+P0101,L46,GSE102012,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE102012,Summary
+P0101,L47,GSE102012,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE102012,Series record
+P0101,L48,GSE102012,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE102012,Series record
+P0101,L49,GSE102012,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE102012,Series record
+P0101,L50,GSE102012,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE102012,Series record
+P0102,L1,PMID36496417,https://pubmed.ncbi.nlm.nih.gov/36496417/,Title
+P0102,L2,PMID36496417,https://pubmed.ncbi.nlm.nih.gov/36496417/,Identifier mentions
+P0102,L3,PMID36496417,https://pubmed.ncbi.nlm.nih.gov/36496417/,Summary
+P0102,L4,PMID36496417,https://pmc.ncbi.nlm.nih.gov/articles/PMC9741632/,P3
+P0102,L5,PMID36496417,https://pmc.ncbi.nlm.nih.gov/articles/PMC9741632/,P4
+P0102,L6,PMID36496417,https://pmc.ncbi.nlm.nih.gov/articles/PMC9741632/,P5
+P0102,L7,PMID36496417,https://pmc.ncbi.nlm.nih.gov/articles/PMC9741632/,P22
+P0102,L8,PMID36496417,https://pmc.ncbi.nlm.nih.gov/articles/PMC9741632/,P36
+P0102,L9,PMID36496417,https://pmc.ncbi.nlm.nih.gov/articles/PMC9741632/,P38
+P0102,L10,PMID36496417,https://pmc.ncbi.nlm.nih.gov/articles/PMC9741632/,P7
+P0102,L11,PMID36496417,https://pmc.ncbi.nlm.nih.gov/articles/PMC9741632/,P13
+P0102,L12,PMID36496417,https://pmc.ncbi.nlm.nih.gov/articles/PMC9741632/,P23
+P0102,L13,PMID36496417,https://pmc.ncbi.nlm.nih.gov/articles/PMC9741632/,P26
+P0102,L14,PMID36496417,https://pmc.ncbi.nlm.nih.gov/articles/PMC9741632/,P26
+P0102,L15,PMID36496417,https://pmc.ncbi.nlm.nih.gov/articles/PMC9741632/,P27
+P0102,L16,PMID36496417,https://pmc.ncbi.nlm.nih.gov/articles/PMC9741632/,P28
+P0102,L17,PMID36496417,https://pmc.ncbi.nlm.nih.gov/articles/PMC9741632/,P31
+P0102,L18,PMID36496417,https://pmc.ncbi.nlm.nih.gov/articles/PMC9741632/,P35
+P0102,L19,PMID36496417,https://pmc.ncbi.nlm.nih.gov/articles/PMC9741632/,P38
+P0102,L20,NCT03300050,https://clinicaltrials.gov/study/NCT03300050,Title
+P0102,L21,NCT03300050,https://clinicaltrials.gov/study/NCT03300050,Metadata
+P0102,L22,NCT03300050,https://clinicaltrials.gov/study/NCT03300050,Metadata
+P0102,L23,NCT03300050,https://clinicaltrials.gov/study/NCT03300050,Metadata
+P0102,L24,NCT03300050,https://clinicaltrials.gov/study/NCT03300050,Trial registration
+P0102,L25,NCT03300050,https://clinicaltrials.gov/study/NCT03300050,Registry
+P0102,L26,NCT03300050,https://clinicaltrials.gov/study/NCT03300050,P2
+P0102,L27,NCT03300050,https://clinicaltrials.gov/study/NCT03300050,P14
+P0102,L28,NCT03300050,https://clinicaltrials.gov/study/NCT03300050,P15
+P0102,L29,NCT03300050,https://clinicaltrials.gov/study/NCT03300050,P16
+P0102,L30,NCT03300050,https://clinicaltrials.gov/study/NCT03300050,P18
+P0102,L31,NCT03300050,https://clinicaltrials.gov/study/NCT03300050,P20
+P0102,L32,NCT03300050,https://clinicaltrials.gov/study/NCT03300050,P56
+P0102,L33,GSE217770,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE217770,Title
+P0102,L34,GSE217770,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE217770,Sample sheet
+P0102,L35,GSE217770,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE217770,Local matrix audit
+P0102,L36,GSE217770,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE217770,Summary
+P0102,L37,GSE217770,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE217770,Summary
+P0102,L38,GSE217770,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE217770,Summary
+P0102,L39,GSE217770,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE217770,Summary
+P0102,L40,GSE217770,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE217770,Summary
+P0102,L41,GSE217770,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE217770,Summary
+P0102,L42,GSE217770,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE217770,P2
+P0102,L43,GSE217770,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE217770,Series record
+P0102,L44,GSE217770,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE217770,Series record
+P0102,L45,GSE217770,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE217770,Series record
+P0102,L46,GSE217770,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE217770,Series record
