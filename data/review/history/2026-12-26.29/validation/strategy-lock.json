@@ -1,0 +1,14 @@
+{
+  "planned_utc": "2026-12-26T14:37:59Z",
+  "strategy_sha256": "e60e9fd3ca6a8da859d579c9ec6f3f5306541fccc65068d6a33d13c1611cf807",
+  "inputs": {
+    "docs/expanded-test.md": "4267cfa764c12f89834e9722612f52589ba6a6ee4edc0d57403fbd1b4d7d32b5",
+    "docs/reference-reading.md": "03e6bddf43b929a98cfd0a47b33159d2bf868508b47d66405d6949ff04a6ae7a",
+    "data/review/history/2026-12-26.29/validation/plan.json": "f3b221b4dd7effc94dedd66c39d7febe0ee1ce9f08bebca7f6bd7d26dd4bc220",
+    "data/review/history/2026-12-26.18/reference/freeze.json": "89a4c3f89b8884ddffdbd4bbf59a5acf6162b2be8fe0493bdf32e86dc0767c57",
+    "data/review/history/2026-12-26.18/reference/sources.csv": "16798144d7994a9fed3d6271625caa70cb8cfb820957f32d8048c9b20941172e",
+    "data/review/queries.csv": "88c4ae933e197aed192825796054ca920db82ce11252669ced5fa2973ac30ee7",
+    "data/review/history/2026-12-26.1/supplement/occurrences.csv": "0affc9b09893ac08fa7cc05f6f6f001591775ceac9b48e891bb12d117561357b",
+    "data/review/vaccine_links.csv": "640d41b359a5c75bbcedcf9f5d77e5102ffdac4a48e4525257bf6a922ffe173e"
+  }
+}

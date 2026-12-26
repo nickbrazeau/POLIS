@@ -1,0 +1,17 @@
+{
+  "scope_version": "1.1",
+  "sampling_frame": "Three new independent source frames. Exclude development families first, then select up to 220 per frame and era. See docs/expanded-test.md.",
+  "index_cutoff": "2026-12-26",
+  "independence_check": "Masked AI source selection and separate duplicate reading with adjudication. The coordinator knows the prior review. Exclude the entire earlier external pool and linked development families. Unknown family links can remain.",
+  "strategy_reference": "48 query definitions in the expanded search capture. See docs/expanded-test.md.",
+  "strategy_sha256": "e60e9fd3ca6a8da859d579c9ec6f3f5306541fccc65068d6a33d13c1611cf807",
+  "supplementary_methods": {
+    "second_index": "Europe PMC title and text probes and OpenAlex text probe in 26 December capture",
+    "registry_link": "Listed results and derived PMIDs from 23 December retained trial links",
+    "data_link": "Listed GEO publication PMIDs from 23 December retained data links",
+    "backward": "Europe PMC cited reference probes from 26 December capture",
+    "forward": "Europe PMC citing report probes from 26 December capture",
+    "preprint": "Europe PMC preprint probe from 26 December capture",
+    "other_prespecified": "Remaining prespecified 26 December supplementary probes with PMID or DOI"
+  }
+}
