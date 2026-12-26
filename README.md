@@ -6,19 +6,19 @@ POLIS maps public evidence on longitudinal human responses to controlled influen
 
 **Public evidence map** · AI agents searched, screened and wrote this edition, and they also act as its reviewers. **No person has checked their decisions.** This repository contains aggregate metadata and review tools. Participant-level values remain outside the repository.
 
-**[Executive summary](catalog/overview.md)** · [Evidence by POLIS ID](catalog/controlled-index.md) · [Offline catalog](catalog/index.html) · [Search gaps](catalog/reference-coverage.md) · [Local collection](docs/host-collection.md) · [Work packages](docs/work-packages.md)
+**[Executive summary](catalog/overview.md)** · [Evidence by POLIS ID](catalog/controlled-index.md) · [Offline catalog](catalog/index.html) · [Search benchmark](catalog/expanded-benchmark.md) · [Local collection](docs/host-collection.md) · [Work packages](docs/work-packages.md)
 
 For controlled infection, start with [records showing the same measure in the same people](catalog/explicit-repeats.csv). Use the [wider selection](catalog/controlled-records.csv) to check evidence for a specific period. For assigned vaccination and all other pathways, see the [full comparison](catalog/confirmation.md).
 
 <!-- review status -->
-**Last search 2026-12-26 UTC · 3,969 records · 771 included · 2,737 excluded · 461 unresolved**
+**Last search 2026-12-26 UTC · Main review · 3,969 records · 771 included · 2,737 excluded · 461 unresolved**
 
 | Review step | Current evidence |
 | --- | --- |
 | Who decided | AI agents made the decisions. No person has checked them. |
 | Titles and summaries | 2,481 records excluded, 1,488 advanced, 0 open. |
 | Best available evidence | 1,488 of 1,488 records read. 771 included, 256 excluded, 223 unclear, 238 without enough evidence. Of 1,488 archived files, 12 supplied article text, 334 excerpts, 489 abstracts, 121 titles only and 1 no text. The others were repository, registry or web records. The initial eligibility recheck retained fields for 754 records. The stricter comparison supports 358 of them. |
-| Search validation | The original search located 7/73 external reports, mostly vaccine studies. No prospective validation or specialist review. |
+| Search validation | The expanded routes found 100/112 fresh reports (89.3%). The original routes found 18/112. The combined target is 95%. |
 | Extraction | Two AI agents checked 107 population claims. 94 supported initially, 9 supported on follow-up, 3 reclassified, 1 unresolved. |
 | Study and release appraisal | Two AI agents assessed six domains for 71 pairings. 29 have identity support. 4 have conflicting reports. Permissions require separate review. Current metadata unconfirmed for FR-FCM-Z2NZ. |
 | Registration and sign-off | No prospective registration. No person has signed off on this edition. |
@@ -27,7 +27,7 @@ For controlled infection, start with [records showing the same measure in the sa
 
 **[Explicit within-person follow-up](catalog/repeat-evidence.md)** · 24 of the 55 selected records document the same measure in at least some of the same people in a retrospective AI check. Both initial readers supported 19 of these. Among the 24, 6 also have a retained count of people assessed repeatedly. [Find related records by POLIS ID](catalog/controlled-index.md).
 
-**[Search coverage is limited](catalog/reference-coverage.md).** The original search and its supplementary routes found 7 of 73 eligible reports in a retrospective comparison. All indexed examples concerned vaccination. The comparison cannot establish coverage for controlled infection. The [follow-up search](catalog/reference-recovery.md) used the known gaps to revise the terms.
+**[New search benchmark](catalog/expanded-benchmark.md)** · Both wider vaccination searches are now routine. The original routes found [7 of 73 known reports](catalog/reference-coverage.md). The expanded routes found 72 of 73 after revision. Only the fresh panel tests the revision. It includes just three controlled infection reports and one sequential report. All [remaining misses](catalog/benchmark-misses.csv) concern assigned vaccination. The [screening follow-up](catalog/benchmark-follow-up.csv) also lists retrieved reports with conflicting or incomplete decisions.
 
 **[Additional literature](catalog/additional-review.md)** · After publication holds, 473 [provisional reports](catalog/additional-inclusions.csv) have support from selected excerpts, including 471 on assigned vaccination and 2 on controlled infection. A paper can reuse a study or appear in more than one version. Keep these findings separate from the main review. The [later phase review](catalog/phase-review.md) assessed [P0780](https://doi.org/10.4049/jimmunol.46.3.163) (controlled infection, supported) and [P1052](https://pubmed.ncbi.nlm.nih.gov/3952374/) (outside scope, set aside). These reports remain separate from the main selection.
 

@@ -1,6 +1,6 @@
 # What POLIS can report
 
-**Edition 2026-12-26.28 · 26 December 2026** · [Protocol in force](protocol.md) · [Record flow](../catalog/selection-flow.svg) · [Contributors and review status](ai-and-governance.md)
+**Edition 2026-12-26.29 · 26 December 2026** · [Protocol in force](protocol.md) · [Record flow](../catalog/selection-flow.svg) · [Contributors and review status](ai-and-governance.md)
 
 POLIS is a public evidence map. AI agents act as its reviewers, and no person has checked their decisions. Its current outputs describe records and public metadata. The right-hand column below lists the gaps a future review must address. A filled row does not establish compliance. The checklist numbers refer to the cited guidance. The descriptions and judgments are POLIS's own.
 
@@ -17,6 +17,8 @@ The [controlled infection review](../catalog/phase-review.md) treats the two exp
 A [retrospective check](../catalog/repeat-evidence.md) on the same 178 files required explicit evidence of the same measure in at least some of the same people. Of the 55, 24 met that standard after adjudication and 23 remained after the registration restriction. Six had a retained repeated-participant count. Applying an additional requirement for support by both initial readers leaves 19 of the 24 and four of those six. The [index](../catalog/controlled-index.md) lists 40 POLIS IDs for the 55, including provisional record IDs. The [overlap notes](reconciliation.md) explain how the later readings relate to earlier decisions.
 
 The [external bibliography](reference-sources.md) is a separate retrospective test. Its 492 selected references and 73 eligible reports outside prior material stay separate from the main screening counts. Selection was independent of the search results. The coordinator had already worked on the map. There is no controlled infection report in its indexed denominator. The original search found [7 of 73](../catalog/reference-coverage.md) eligible external reports. The [subsequent searches](../catalog/reference-recovery.md) recovered 65 of the missed 66 by PMID after the team saw the result. The latter comparison cannot establish sensitivity.
+
+The [second external test](expanded-sources.md) froze 48 query definitions and used new source selectors and masked readers. Of 699 publications read in duplicate, 112 met the same evidence rules, 412 remained unclear and 175 were excluded. On these 112 the original routes found 18 and the expanded routes found 100. The [pathway and era comparison](../catalog/expanded-benchmark.md) records uncertainty, omissions and the shortfall against the 95% combined target. Neither the earlier votes nor the main screening denominator changed.
 
 The [local expression collection](host-collection.md) organizes 5,541 observations without combining assays statistically or establishing how many people contributed. The public [source table](../catalog/host-collection.csv) gives feature coverage, missingness, comparison and permission status. Eligibility for the evidence map cannot establish the suitability of a measurement for analysis.
 

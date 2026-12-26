@@ -2,6 +2,12 @@
 
 This folder is the **audit trail** for the public [study catalog](../studies.csv). It connects searches, citations, registrations and deposits to the claims in [data](../README.md). It also records the questions still open. The folder contains public metadata and aggregate checks. Reviewer worksheets, downloaded article text and participant data are kept out of the repository.
 
+## Which search is current?
+
+The current [48 queries](history/2026-12-26.29/search/queries.csv) retain the original searches and include `vt1` and `vt2`. The [identifier table](history/2026-12-26.29/search/hits.csv), [first capture](history/2026-12-26.29/search/run.json) and [repeat](history/2026-12-26.29/search/replication.json) describe the expanded search. [Screening provenance](../../catalog/search-screening.csv) links every identifier to one of two existing review ledgers. The original [46 queries](queries.csv), [hits](hits.csv) and [run](run.json) remain the main review baseline. The snapshot records these separately as `expanded_search_version` and `search_version`.
+
+The [second external test](../../catalog/expanded-benchmark.md) has its own [reviewer assignments](history/2026-12-26.29/validation/reviewers.csv), [sources](history/2026-12-26.29/validation/sources.csv), [masked readings](history/2026-12-26.29/validation/readings.csv), [decision freeze](history/2026-12-26.29/validation/freeze.json), [scores](history/2026-12-26.29/evaluation/fresh-expanded.json) and [diagnostics](history/2026-12-26.29/diagnostics/clauses.json). The test informs the follow-up list. It never supplies a search match or alters an earlier decision.
+
 ## Who reads the records?
 
 AI agents do, under [protocol 1.4](../../docs/protocol.md#independent-screening). **No person has checked their decisions.** [reviewers.csv](reviewers.csv) lists each agent with its provider, model, settings, role and instructions.

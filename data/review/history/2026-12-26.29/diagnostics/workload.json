@@ -1,0 +1,68 @@
+{
+  "purpose": "Post-score workload only. No retrieval credit.",
+  "endpoint": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi",
+  "method": "POST",
+  "retmax": 0,
+  "checks": [
+    {
+      "current": {
+        "query_sha256": "41902c48dff17b2855b3d9d05256a2671632a665068d743a1c1fea369dcaab29",
+        "translation_sha256": "6e1142151f74d319df97866182232cb03729b12906952403d2edc83e2afbfe22",
+        "response_sha256": "e8f9edf8429cfc412a7d277e4d4cd96d4f6d45cb4202e2ff4188ef2b3aca1404",
+        "finished_utc": "2026-12-26T15:24:02Z",
+        "count": 13323
+      },
+      "topic": {
+        "query_sha256": "f81d69b000585693cab8c84607f48725c4256255ac4d110008cfc42cc2df3cec",
+        "translation_sha256": "89116b80b3a1cd2bbb8f8604018c2baf5e8ed7da3e17c581a65312254b8a5e6e",
+        "response_sha256": "f08a75f07636daa41ce75ae4bbaabbe82d5accf5fbd772a2eb32ad938c0e8da5",
+        "finished_utc": "2026-12-26T15:24:03Z",
+        "count": 48056
+      },
+      "shared": {
+        "query_sha256": "12279830e033cd4ab7374b8659d6f8d51a11f8e00a6ac92c91281caab388394b",
+        "translation_sha256": "600f4cafe22ccf82dc8652981395309bb32125261dae1cfcca91464254e9abb9",
+        "response_sha256": "c8b706645190bb2e6085670772864e5aebde7e393f25384dfe114e0b81b2626d",
+        "finished_utc": "2026-12-26T15:24:05Z",
+        "count": 11902
+      },
+      "additional": {
+        "query_sha256": "459f69f533801c00c209fdd45f185e5a27b6ee13fba05a6d03d19163434ed94d",
+        "translation_sha256": "b12b0314313cdfa11a10b0c73766a4a547211031ba157efd5e40cb34ba923315",
+        "response_sha256": "f81a9db0f20e01616883e80e7785388860caf053b69204651b1a7365a28a7819",
+        "finished_utc": "2026-12-26T15:24:07Z",
+        "count": 36154
+      }
+    },
+    {
+      "additional": {
+        "query_sha256": "459f69f533801c00c209fdd45f185e5a27b6ee13fba05a6d03d19163434ed94d",
+        "translation_sha256": "b12b0314313cdfa11a10b0c73766a4a547211031ba157efd5e40cb34ba923315",
+        "response_sha256": "f81a9db0f20e01616883e80e7785388860caf053b69204651b1a7365a28a7819",
+        "finished_utc": "2026-12-26T15:24:08Z",
+        "count": 36154
+      },
+      "shared": {
+        "query_sha256": "12279830e033cd4ab7374b8659d6f8d51a11f8e00a6ac92c91281caab388394b",
+        "translation_sha256": "600f4cafe22ccf82dc8652981395309bb32125261dae1cfcca91464254e9abb9",
+        "response_sha256": "c8b706645190bb2e6085670772864e5aebde7e393f25384dfe114e0b81b2626d",
+        "finished_utc": "2026-12-26T15:24:10Z",
+        "count": 11902
+      },
+      "topic": {
+        "query_sha256": "f81d69b000585693cab8c84607f48725c4256255ac4d110008cfc42cc2df3cec",
+        "translation_sha256": "89116b80b3a1cd2bbb8f8604018c2baf5e8ed7da3e17c581a65312254b8a5e6e",
+        "response_sha256": "f08a75f07636daa41ce75ae4bbaabbe82d5accf5fbd772a2eb32ad938c0e8da5",
+        "finished_utc": "2026-12-26T15:24:11Z",
+        "count": 48056
+      },
+      "current": {
+        "query_sha256": "41902c48dff17b2855b3d9d05256a2671632a665068d743a1c1fea369dcaab29",
+        "translation_sha256": "6e1142151f74d319df97866182232cb03729b12906952403d2edc83e2afbfe22",
+        "response_sha256": "e8f9edf8429cfc412a7d277e4d4cd96d4f6d45cb4202e2ff4188ef2b3aca1404",
+        "finished_utc": "2026-12-26T15:24:12Z",
+        "count": 13323
+      }
+    }
+  ]
+}

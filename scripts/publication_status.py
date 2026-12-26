@@ -12,7 +12,7 @@ import benchmark as b
 from catalog import DATA, indexed, require
 from recheck_searches import NCBI
 import reference_review as ref
-from reference_sources import digest as reference_digest, pubmed_record, REGISTRY
+from reference_sources import digest as reference_digest, pubmed_record, FIRST_REGISTRY as REGISTRY, EUROPEAN
 from render import GENERATED, table
 from screening import as_csv
 
@@ -20,7 +20,6 @@ ROOT = DATA / 'review/history/2026-12-26.20'
 EXPANDED = DATA / 'review/history/2026-12-26.22/publication-check'
 INLINE = ('pmid', 'relationship', 'position', 'source_sha256', 'response_sha256')
 MENTIONS = ('pmid', 'registries', 'response_sha256')
-EUROPEAN = re.compile(r'\b(?:19|20)[0-9]{2}-[0-9]{6}-[0-9]{2}(?:-[0-9]{2})?\b')
 RECEIPTS = ('captured_utc', 'response_sha256', 'items', 'url')
 RELATIONS = ('pmid', 'relationship', 'other_pmid', 'locator', 'response_sha256')
 CATEGORIES = ('pmid', 'classification', 'locator', 'response_sha256')
@@ -164,7 +163,7 @@ def parse(raw, url):
     seen = {}
     for entry in ET.fromstring(raw):
         require(entry.tag in ('PubmedArticle', 'PubmedBookArticle'), 'Unexpected PubMed material')
-        rec = pubmed_record(entry)
+        rec = pubmed_record(entry, original_fields=True)
         # Supplement earlier registry mentions. Leave the locked selection digest untouched.
         path = 'MedlineCitation/Article' if entry.tag == 'PubmedArticle' else 'BookDocument'
         accession_path = path + '/DataBankList/DataBank/AccessionNumberList/AccessionNumber'

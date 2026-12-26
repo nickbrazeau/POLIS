@@ -14,12 +14,14 @@ from benchmark import era, identifiers
 from catalog import require
 from materials import pubmed_items
 
-REGISTRY = re.compile(
+FIRST_REGISTRY = re.compile(
     r'\b(?:NCT\d{8}|ISRCTN\d{8}|ACTRN\d{14}|UMIN\d{9}|DRKS\d{8}|CHICTR[A-Z-]{0,6}\d{8,14})\b'
 )
+EUROPEAN = re.compile(r'\b(?:19|20)[0-9]{2}-[0-9]{6}-[0-9]{2}(?:-[0-9]{2})?\b')
+REGISTRY = re.compile(FIRST_REGISTRY.pattern + '|' + EUROPEAN.pattern)
 
 
-def pubmed_record(entry):
+def pubmed_record(entry, *, original_fields=False):
     """Read this publication only. References in PubmedData also have ArticleIdList nodes."""
     section, article = {
         'PubmedArticle': ('PubmedData', 'MedlineCitation/Article'),
@@ -55,7 +57,7 @@ def pubmed_record(entry):
         pmid=pmid,
         year=year or entry.findtext(article + '/ArticleDate/Year', ''),
         doi=aliases['doi'],
-        registry=sorted(set(REGISTRY.findall(registry.upper()))),
+        registry=sorted(set((FIRST_REGISTRY if original_fields else REGISTRY).findall(registry.upper()))),
         pmc=aliases['pmc'],
         title=title,
         abstract=abstract,

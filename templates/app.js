@@ -811,6 +811,58 @@ function showStudy(pid){
   inspector.scrollTop=0;
   el('close').focus({preventScroll:true});
 }
+function benchmarkView(search){
+  if(!search)return '';
+  const known=search.known;
+  const fields=[search.fresh,...search.pathways,...search.eras];
+  return `<h3>How many reports did the search find?</h3>
+    <p>The current ${fmt(search.queries.length)} searches returned ${fmt(search.hits)} distinct database identifiers. All ${fmt(search.pmids)} direct PubMed hits have a screening record. The expanded search keeps both wider vaccination queries. Study assignment and observed follow-up remain required for eligibility.</p>
+    <p><label for="benchmarkGroup">Compare combined retrieval on the fresh panel</label>
+      <select id="benchmarkGroup">${fields.map((r,i)=>`<option value="${i}">${i===0?'All eligible reports':e(r.group)}</option>`).join('')}</select></p>
+    <div id="benchmarkScore" aria-live="polite"></div>
+    <p>Two AI reviewers independently read ${fmt(search.reviewed)} reports. ${fmt(search.unclear)} remained unclear. The small infection and sequential groups leave substantial uncertainty. On the known reports used to revise the search, retrieval rose from ${known.original}/${known.denominator} to ${known.expanded}/${known.denominator}.</p>
+    <p>${external('expanded-benchmark.md','Full benchmark and uncertainty')} · ${external('benchmark-fresh.csv','Report trace')} · <button class="linkbutton" id="saveActiveQueries">Save current search terms as CSV ↓</button></p>
+    <details id="benchmarkReview"><summary>Review ${search.follow_up.length} misses and screening discrepancies</summary>
+      <p>Of ${search.fresh.expanded} fresh reports located, ${search.screening.positive||0} had an earlier positive screen. The earlier votes remain unchanged.</p>
+      <label for="benchmarkFilter">Show</label>
+      <select id="benchmarkFilter">
+        <option value="all">All reports for follow-up</option>
+        <option value="miss">Missed by the search</option>
+        <option value="negative">Retrieved and excluded</option>
+        <option value="unclear">Retrieved and unclear</option>
+        <option value="unavailable">Retrieved with unavailable evidence</option>
+      </select>
+      <p><button class="linkbutton" id="saveBenchmark">Save these reports as CSV ↓</button></p>
+      <div id="benchmarkList" aria-live="polite"></div>
+    </details>`;
+}
+function bindBenchmark(search){
+  if(!search)return;
+  const fields=[search.fresh,...search.pathways,...search.eras];
+  const score=()=>{
+    const row=fields[Number(el('benchmarkGroup').value)];
+    const value=(label,key)=>`<div class="benchmarkBar"><span>${label}</span>
+      <progress max="${row.denominator}" value="${row[key]}" aria-label="${label} retrieval"></progress>
+      <b>${row[key]}/${row.denominator} · ${Number(row[key+'_pct']).toFixed(1)}%</b></div>`;
+    el('benchmarkScore').innerHTML=row.denominator?
+      value('Original','original')+value('Expanded','expanded')+
+      `<p>Expanded 95% reference interval ${Number(row.lower_95_pct).toFixed(1)}–${Number(row.upper_95_pct).toFixed(1)}%. ${e(row.result)} for a ${row.goal_pct}% goal.</p>`:
+      '<p>Untested. There were no eligible reports in this group.</p>';
+  };
+  const follow=()=>{
+    const filter=el('benchmarkFilter').value;
+    const rows=search.follow_up.filter(r=>filter==='all'||(filter==='miss'?r.combined==='no':r.combined==='yes'&&r.screening_status===filter));
+    el('benchmarkList').innerHTML=`<p>${fmt(rows.length)} of ${fmt(search.follow_up.length)} reports</p><ul>${rows.map(r=>
+      `<li>${external(r.url,r.report_id)} · ${e(r.year)} · ${e(r.pathway)} · ${r.combined==='no'?'Missed':e(r.screening_status)}${r.screening_keys.length?' · '+join(r.screening_keys):''}</li>`).join('')}</ul>`;
+    el('saveBenchmark').disabled=!rows.length;
+    el('saveBenchmark').onclick=()=>writeCSV(rows,'benchmark-follow-up');
+  };
+  el('benchmarkGroup').onchange=score;
+  el('benchmarkFilter').onchange=follow;
+  el('saveActiveQueries').onclick=()=>writeCSV(search.queries,'current-queries');
+  score();
+  follow();
+}
 function showMethods(){
   const definitions=group=>pairs(Object.fromEntries(Object.entries(db.definitions[group]).map(([k,v])=>[k,e(v)])));
   el('results').innerHTML=`<div class="textblock">
@@ -818,7 +870,9 @@ function showMethods(){
     <p>${e(db.snapshot.scope)}. The same people must have host measurements at two or more visits, including a post-exposure measurement. A baseline can count. A trial may assign influenza vaccination without any deliberate infection. Treat later controlled infection as a separate episode. Exclude observational vaccination, natural experiments and natural-exposure studies.</p>
     <h3>Exposure pathways</h3>${definitions('pathways')}
     <p>Review the actual arm. The infection pathway retains the seasonal influenza A restriction. Check trial-assigned influenza vaccines separately, including live attenuated or multivalent vaccines. These labels guide screening and do not confirm eligibility.</p>
-    <p>${stats.queries} structured searches were supplemented by citation tracing, direct checks of study and repository pages, the published Duke study descriptions and the pinned HR-VILAGE metadata. Database counts below are unique identifiers within each database. Search hits include false positives.</p>
+    ${benchmarkView(db.expanded_search)}
+    <h3>Original screening frame</h3>
+    <p>${stats.queries} original searches were supplemented by citation tracing, direct checks of study and repository pages, the published Duke study descriptions and the pinned HR-VILAGE metadata. The counts below describe that original review. Search hits include false positives.</p>
     ${pairs(Object.fromEntries(Object.entries(stats.database_hits).map(([k,v])=>[k,fmt(v)])))}
     <p>The ${db.trials.length} registry hits and ${decisions.length} repository hits have preliminary decisions. PubMed citations in the catalog are selected references. Older or unindexed studies can be missing.</p>
     <p>${external(reviewURL('docs/protocol.md'),'Review protocol')} · ${external(reviewURL('docs/ai-and-governance.md'),'AI and responsibilities')} · ${external(reviewURL('catalog/screening.csv'),'Screening queue')} · ${external(reviewURL('docs/update.md'),'Reproduction guide')}</p>
@@ -830,11 +884,11 @@ function showMethods(){
     ${fmt(db.review_status.included)} are included. ${fmt(db.review_status.stages.unclear)} are unclear and ${fmt(db.review_status.stages.unavailable)} lack enough evidence. Sensitivity is unknown.</p>
     <p><button class="linkbutton" data-tab="review">Browse the full review</button> · ${external('review-findings.md','Evidence and agreement')} · ${external('all-records.csv','Index of all POLIS IDs')} · ${external('rechecks.md','Eligibility rechecks')}</p>
     <p>The <button class="linkbutton" data-tab="phases">infection evidence review</button> checks actual repeated observations separately after vaccination and after controlled infection. ${fmt(selectedPhases.length)} records meet the conservative infection criteria. ${external('phase-review.md','Review the reasons and limits')}</p>
-    <p>The original search found 7 of 73 eligible reports in an external comparison. Its sensitivity for the wider literature is unknown. The separate <button class="linkbutton" data-tab="additional">bibliographic screen</button> identified ${fmt(newReports.length)} additional reports after publication holds. ${external('reference-coverage.md','Retrieval test')} · ${external('additional-review.md','Additional findings')}</p>
+    <p>The separate <button class="linkbutton" data-tab="additional">bibliographic screen</button> identified ${fmt(newReports.length)} additional reports after publication holds. ${external('reference-coverage.md','Original retrieval test')} · ${external('additional-review.md','Additional findings')}</p>
     <p>The <button class="linkbutton" data-tab="shortlist">${currentReports.length} shortlisted reports</button> were selected for visit coverage. Later assessments set aside ${currentReports.filter(r=>r.report_check==='set aside').length} reports.</p>
     <p>The screening CSV gives the decision for every record. The ${external(reviewURL('data/review/README.md'),'review folder guide')} explains the columns and the vote ledger. Trial and repository notes are preliminary. See the ${external(reviewURL('docs/vaccination.md'),'vaccine screening examples')} and ${external(reviewURL('data/README.md'),'data and access definitions')}.</p>
     <h3>Repository decisions</h3>${pairs(stats.repository_decisions)}
-    <p><button class="linkbutton" data-tab="archive">Inspect the decisions</button> · <button class="linkbutton" id="saveQueries">Save the search terms as CSV ↓</button></p>
+    <p><button class="linkbutton" data-tab="archive">Inspect the decisions</button> · <button class="linkbutton" id="saveQueries">Save original search terms as CSV ↓</button></p>
     <p>The historical register contains ${stats.historical_references} citation leads, including ${stats.historical_linked} with a study link. The review also tracks ${stats.related_reports} supplementary report mappings, including reuse of existing study participants.</p>
     <h3>Counting rules</h3><p>The ${stats.catalog_records} initial records include ${stats.dispositions.Documented} documented study records. A record can span multiple cohorts or reuse participants. No unique-person total is reported.</p>
     <p><button class="linkbutton" data-tab="counts">Explore population claims and definitions</button> or <button class="linkbutton" id="savePopulations">save the glossary as CSV ↓</button>.</p>
@@ -859,6 +913,7 @@ function showMethods(){
     <p>${cites(['CARRAT','HCT','HCT-DATA','GEO-B','R-PAPER','T-PAPER'])}</p>
     <button class="quiet" id="saveJSON">Save complete metadata as JSON ↓</button></div>`;
   el('saveJSON').onclick=()=>download('polis.json','application/json',JSON.stringify(db,null,2)+'\n');
+  bindBenchmark(db.expanded_search);
   el('saveQueries').onclick=()=>writeCSV(db.queries,'queries');
   el('savePopulations').onclick=()=>writeCSV(db.populations,'populations');
 }

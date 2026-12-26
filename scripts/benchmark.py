@@ -51,6 +51,11 @@ METHODS = {
 }
 ERAS = ('before 1990', '1990–2009', '2010 onward')
 INPUTS = ('panel.csv', 'development.csv', 'plan.json')
+# Exact pre-score fingerprints. New panels must carry the full historical register.
+ARCHIVED_PANELS = {
+    'bee93e22133d4237abb507022a93e60f8fef3d337b27cd9f85c45a4360d9f8a1',
+    'c3cfc05ee4e0346ae81544f4207e945df7e5ecc7e84fee88ca3b21d899f56f76',
+}
 
 
 def rows(path, header):
@@ -340,6 +345,7 @@ def original_strategy(plan):
 
 def check_plan(folder):
     from active_search import definitions
+    import expanded_review as expanded
 
     plan = json.loads((folder / 'plan.json').read_text(encoding='utf-8'))
     for key in (
@@ -363,22 +369,28 @@ def check_plan(folder):
         and all(isinstance(v, str) and v.strip() for v in methods.values()),
         'Declare every supplementary method and its evidence prospectively',
     )
-    eligible, excluded = confirmed(
-        rows(folder / 'panel.csv', PANEL), rows(folder / 'development.csv', DEVELOPMENT), utc_today()
-    )
+    exposed = rows(folder / 'development.csv', DEVELOPMENT)
+    # Replay earlier experiments exactly as locked. Even a copy of a previous plan with
+    # a different panel must protect both publication pools from use as fresh evidence.
+    if fingerprint(folder) not in ARCHIVED_PANELS:
+        expanded.validate_development(exposed)
+    eligible, excluded = confirmed(rows(folder / 'panel.csv', PANEL), exposed, utc_today())
     return plan, eligible, excluded
 
 
 def prepare(folder):
     from active_search import definitions
+    from expanded_review import next_development
 
+    baseline = next_development()
     folder.mkdir(parents=True, exist_ok=False)
     for name, header in [
         ('panel.csv', PANEL),
         ('development.csv', DEVELOPMENT),
         ('events.csv', EVENTS),
     ]:
-        (folder / name).write_text(as_csv(header, []), encoding='utf-8')
+        contents = baseline if name == 'development.csv' else []
+        (folder / name).write_text(as_csv(header, contents), encoding='utf-8')
     plan = dict(
         scope_version='',
         sampling_frame='',

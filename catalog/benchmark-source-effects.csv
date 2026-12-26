@@ -1,0 +1,117 @@
+source_ids,url,era,listed,unique,remaining,indexed,original_discovery,expanded_discovery,original_combined,expanded_combined
+B01,https://doi.org/10.1016/0002-9343(47)90039-9,All,0,0,112,112,14,100,18,100
+B01,https://doi.org/10.1016/0002-9343(47)90039-9,before 1990,0,0,27,27,4,25,7,25
+B01,https://doi.org/10.1016/0002-9343(47)90039-9,1990–2009,0,0,40,40,4,33,4,33
+B01,https://doi.org/10.1016/0002-9343(47)90039-9,2010 onward,0,0,45,45,6,42,7,42
+B02,https://pmc.ncbi.nlm.nih.gov/articles/PMC2496328/,All,1,0,112,112,14,100,18,100
+B02,https://pmc.ncbi.nlm.nih.gov/articles/PMC2496328/,before 1990,1,0,27,27,4,25,7,25
+B02,https://pmc.ncbi.nlm.nih.gov/articles/PMC2496328/,1990–2009,0,0,40,40,4,33,4,33
+B02,https://pmc.ncbi.nlm.nih.gov/articles/PMC2496328/,2010 onward,0,0,45,45,6,42,7,42
+B03,https://doi.org/10.1111/j.1445-5994.1977.tb04412.x,All,3,2,110,110,13,98,17,98
+B03,https://doi.org/10.1111/j.1445-5994.1977.tb04412.x,before 1990,3,2,25,25,3,23,6,23
+B03,https://doi.org/10.1111/j.1445-5994.1977.tb04412.x,1990–2009,0,0,40,40,4,33,4,33
+B03,https://doi.org/10.1111/j.1445-5994.1977.tb04412.x,2010 onward,0,0,45,45,6,42,7,42
+B04,https://doi.org/10.1089/08828240260066242,All,4,0,112,112,14,100,18,100
+B04,https://doi.org/10.1089/08828240260066242,before 1990,3,0,27,27,4,25,7,25
+B04,https://doi.org/10.1089/08828240260066242,1990–2009,1,0,40,40,4,33,4,33
+B04,https://doi.org/10.1089/08828240260066242,2010 onward,0,0,45,45,6,42,7,42
+B05|I01,https://pmc.ncbi.nlm.nih.gov/articles/PMC2638553/,All,0,0,112,112,14,100,18,100
+B05|I01,https://pmc.ncbi.nlm.nih.gov/articles/PMC2638553/,before 1990,0,0,27,27,4,25,7,25
+B05|I01,https://pmc.ncbi.nlm.nih.gov/articles/PMC2638553/,1990–2009,0,0,40,40,4,33,4,33
+B05|I01,https://pmc.ncbi.nlm.nih.gov/articles/PMC2638553/,2010 onward,0,0,45,45,6,42,7,42
+B06,https://pmc.ncbi.nlm.nih.gov/articles/PMC2851702/,All,1,0,112,112,14,100,18,100
+B06,https://pmc.ncbi.nlm.nih.gov/articles/PMC2851702/,before 1990,1,0,27,27,4,25,7,25
+B06,https://pmc.ncbi.nlm.nih.gov/articles/PMC2851702/,1990–2009,0,0,40,40,4,33,4,33
+B06,https://pmc.ncbi.nlm.nih.gov/articles/PMC2851702/,2010 onward,0,0,45,45,6,42,7,42
+B07,https://pmc.ncbi.nlm.nih.gov/articles/PMC4519729/,All,0,0,112,112,14,100,18,100
+B07,https://pmc.ncbi.nlm.nih.gov/articles/PMC4519729/,before 1990,0,0,27,27,4,25,7,25
+B07,https://pmc.ncbi.nlm.nih.gov/articles/PMC4519729/,1990–2009,0,0,40,40,4,33,4,33
+B07,https://pmc.ncbi.nlm.nih.gov/articles/PMC4519729/,2010 onward,0,0,45,45,6,42,7,42
+B08,https://doi.org/10.1016/s1473-3099(23)00294-3,All,0,0,112,112,14,100,18,100
+B08,https://doi.org/10.1016/s1473-3099(23)00294-3,before 1990,0,0,27,27,4,25,7,25
+B08,https://doi.org/10.1016/s1473-3099(23)00294-3,1990–2009,0,0,40,40,4,33,4,33
+B08,https://doi.org/10.1016/s1473-3099(23)00294-3,2010 onward,0,0,45,45,6,42,7,42
+B09,https://pmc.ncbi.nlm.nih.gov/articles/PMC11672241/,All,0,0,112,112,14,100,18,100
+B09,https://pmc.ncbi.nlm.nih.gov/articles/PMC11672241/,before 1990,0,0,27,27,4,25,7,25
+B09,https://pmc.ncbi.nlm.nih.gov/articles/PMC11672241/,1990–2009,0,0,40,40,4,33,4,33
+B09,https://pmc.ncbi.nlm.nih.gov/articles/PMC11672241/,2010 onward,0,0,45,45,6,42,7,42
+B10,https://pmc.ncbi.nlm.nih.gov/articles/PMC13617365/,All,1,1,111,111,14,99,18,99
+B10,https://pmc.ncbi.nlm.nih.gov/articles/PMC13617365/,before 1990,0,0,27,27,4,25,7,25
+B10,https://pmc.ncbi.nlm.nih.gov/articles/PMC13617365/,1990–2009,0,0,40,40,4,33,4,33
+B10,https://pmc.ncbi.nlm.nih.gov/articles/PMC13617365/,2010 onward,1,1,44,44,6,41,7,41
+I02,https://doi.org/10.1016/s1473-3099(11)70142-6,All,0,0,112,112,14,100,18,100
+I02,https://doi.org/10.1016/s1473-3099(11)70142-6,before 1990,0,0,27,27,4,25,7,25
+I02,https://doi.org/10.1016/s1473-3099(11)70142-6,1990–2009,0,0,40,40,4,33,4,33
+I02,https://doi.org/10.1016/s1473-3099(11)70142-6,2010 onward,0,0,45,45,6,42,7,42
+I03,https://pmc.ncbi.nlm.nih.gov/articles/PMC4342672/,All,0,0,112,112,14,100,18,100
+I03,https://pmc.ncbi.nlm.nih.gov/articles/PMC4342672/,before 1990,0,0,27,27,4,25,7,25
+I03,https://pmc.ncbi.nlm.nih.gov/articles/PMC4342672/,1990–2009,0,0,40,40,4,33,4,33
+I03,https://pmc.ncbi.nlm.nih.gov/articles/PMC4342672/,2010 onward,0,0,45,45,6,42,7,42
+I04,https://pmc.ncbi.nlm.nih.gov/articles/PMC4711822/,All,1,1,111,111,13,99,17,99
+I04,https://pmc.ncbi.nlm.nih.gov/articles/PMC4711822/,before 1990,0,0,27,27,4,25,7,25
+I04,https://pmc.ncbi.nlm.nih.gov/articles/PMC4711822/,1990–2009,0,0,40,40,4,33,4,33
+I04,https://pmc.ncbi.nlm.nih.gov/articles/PMC4711822/,2010 onward,1,1,44,44,5,41,6,41
+I05,https://pmc.ncbi.nlm.nih.gov/articles/PMC6013893/,All,0,0,112,112,14,100,18,100
+I05,https://pmc.ncbi.nlm.nih.gov/articles/PMC6013893/,before 1990,0,0,27,27,4,25,7,25
+I05,https://pmc.ncbi.nlm.nih.gov/articles/PMC6013893/,1990–2009,0,0,40,40,4,33,4,33
+I05,https://pmc.ncbi.nlm.nih.gov/articles/PMC6013893/,2010 onward,0,0,45,45,6,42,7,42
+I06,https://doi.org/10.1016/j.vaccine.2019.06.053,All,0,0,112,112,14,100,18,100
+I06,https://doi.org/10.1016/j.vaccine.2019.06.053,before 1990,0,0,27,27,4,25,7,25
+I06,https://doi.org/10.1016/j.vaccine.2019.06.053,1990–2009,0,0,40,40,4,33,4,33
+I06,https://doi.org/10.1016/j.vaccine.2019.06.053,2010 onward,0,0,45,45,6,42,7,42
+I07,https://pmc.ncbi.nlm.nih.gov/articles/PMC9491212/,All,1,1,111,111,14,100,18,100
+I07,https://pmc.ncbi.nlm.nih.gov/articles/PMC9491212/,before 1990,0,0,27,27,4,25,7,25
+I07,https://pmc.ncbi.nlm.nih.gov/articles/PMC9491212/,1990–2009,0,0,40,40,4,33,4,33
+I07,https://pmc.ncbi.nlm.nih.gov/articles/PMC9491212/,2010 onward,1,1,44,44,6,42,7,42
+I08,https://pmc.ncbi.nlm.nih.gov/articles/PMC11534430/,All,0,0,112,112,14,100,18,100
+I08,https://pmc.ncbi.nlm.nih.gov/articles/PMC11534430/,before 1990,0,0,27,27,4,25,7,25
+I08,https://pmc.ncbi.nlm.nih.gov/articles/PMC11534430/,1990–2009,0,0,40,40,4,33,4,33
+I08,https://pmc.ncbi.nlm.nih.gov/articles/PMC11534430/,2010 onward,0,0,45,45,6,42,7,42
+I09,https://pmc.ncbi.nlm.nih.gov/articles/PMC12728294/,All,0,0,112,112,14,100,18,100
+I09,https://pmc.ncbi.nlm.nih.gov/articles/PMC12728294/,before 1990,0,0,27,27,4,25,7,25
+I09,https://pmc.ncbi.nlm.nih.gov/articles/PMC12728294/,1990–2009,0,0,40,40,4,33,4,33
+I09,https://pmc.ncbi.nlm.nih.gov/articles/PMC12728294/,2010 onward,0,0,45,45,6,42,7,42
+I10,https://clinicaltrials.gov/search?term=AREA%5BBriefTitle%5D%28influenza+AND+%28%22human+challenge%22+OR+%22human+viral+challenge%22+OR+%22influenza+challenge%22+OR+%22influenza+virus+challenge%22+OR+%22controlled+human+infection%22+OR+%22controlled+human+influenza%22+OR+%22experimental+influenza%22+OR+%22human+infection+study%22+OR+%22challenge+study%22+OR+%22challenge+trial%22+OR+%22influenza+infection+challenge%22%29%29+OR+AREA%5BOfficialTitle%5D%28influenza+AND+%28%22human+challenge%22+OR+%22human+viral+challenge%22+OR+%22influenza+challenge%22+OR+%22influenza+virus+challenge%22+OR+%22controlled+human+infection%22+OR+%22controlled+human+influenza%22+OR+%22experimental+influenza%22+OR+%22human+infection+study%22+OR+%22challenge+study%22+OR+%22challenge+trial%22+OR+%22influenza+infection+challenge%22%29%29,All,0,0,112,112,14,100,18,100
+I10,https://clinicaltrials.gov/search?term=AREA%5BBriefTitle%5D%28influenza+AND+%28%22human+challenge%22+OR+%22human+viral+challenge%22+OR+%22influenza+challenge%22+OR+%22influenza+virus+challenge%22+OR+%22controlled+human+infection%22+OR+%22controlled+human+influenza%22+OR+%22experimental+influenza%22+OR+%22human+infection+study%22+OR+%22challenge+study%22+OR+%22challenge+trial%22+OR+%22influenza+infection+challenge%22%29%29+OR+AREA%5BOfficialTitle%5D%28influenza+AND+%28%22human+challenge%22+OR+%22human+viral+challenge%22+OR+%22influenza+challenge%22+OR+%22influenza+virus+challenge%22+OR+%22controlled+human+infection%22+OR+%22controlled+human+influenza%22+OR+%22experimental+influenza%22+OR+%22human+infection+study%22+OR+%22challenge+study%22+OR+%22challenge+trial%22+OR+%22influenza+infection+challenge%22%29%29,before 1990,0,0,27,27,4,25,7,25
+I10,https://clinicaltrials.gov/search?term=AREA%5BBriefTitle%5D%28influenza+AND+%28%22human+challenge%22+OR+%22human+viral+challenge%22+OR+%22influenza+challenge%22+OR+%22influenza+virus+challenge%22+OR+%22controlled+human+infection%22+OR+%22controlled+human+influenza%22+OR+%22experimental+influenza%22+OR+%22human+infection+study%22+OR+%22challenge+study%22+OR+%22challenge+trial%22+OR+%22influenza+infection+challenge%22%29%29+OR+AREA%5BOfficialTitle%5D%28influenza+AND+%28%22human+challenge%22+OR+%22human+viral+challenge%22+OR+%22influenza+challenge%22+OR+%22influenza+virus+challenge%22+OR+%22controlled+human+infection%22+OR+%22controlled+human+influenza%22+OR+%22experimental+influenza%22+OR+%22human+infection+study%22+OR+%22challenge+study%22+OR+%22challenge+trial%22+OR+%22influenza+infection+challenge%22%29%29,1990–2009,0,0,40,40,4,33,4,33
+I10,https://clinicaltrials.gov/search?term=AREA%5BBriefTitle%5D%28influenza+AND+%28%22human+challenge%22+OR+%22human+viral+challenge%22+OR+%22influenza+challenge%22+OR+%22influenza+virus+challenge%22+OR+%22controlled+human+infection%22+OR+%22controlled+human+influenza%22+OR+%22experimental+influenza%22+OR+%22human+infection+study%22+OR+%22challenge+study%22+OR+%22challenge+trial%22+OR+%22influenza+infection+challenge%22%29%29+OR+AREA%5BOfficialTitle%5D%28influenza+AND+%28%22human+challenge%22+OR+%22human+viral+challenge%22+OR+%22influenza+challenge%22+OR+%22influenza+virus+challenge%22+OR+%22controlled+human+infection%22+OR+%22controlled+human+influenza%22+OR+%22experimental+influenza%22+OR+%22human+infection+study%22+OR+%22challenge+study%22+OR+%22challenge+trial%22+OR+%22influenza+infection+challenge%22%29%29,2010 onward,0,0,45,45,6,42,7,42
+V01,https://academic.oup.com/jid/issue/136/Supplement_3?browseBy=volume,All,4,4,108,108,14,97,18,97
+V01,https://academic.oup.com/jid/issue/136/Supplement_3?browseBy=volume,before 1990,4,4,23,23,4,22,7,22
+V01,https://academic.oup.com/jid/issue/136/Supplement_3?browseBy=volume,1990–2009,0,0,40,40,4,33,4,33
+V01,https://academic.oup.com/jid/issue/136/Supplement_3?browseBy=volume,2010 onward,0,0,45,45,6,42,7,42
+V02,https://doi.org/10.2165/00044011-199815010-00001,All,9,7,105,105,14,93,17,93
+V02,https://doi.org/10.2165/00044011-199815010-00001,before 1990,9,7,20,20,4,18,6,18
+V02,https://doi.org/10.2165/00044011-199815010-00001,1990–2009,0,0,40,40,4,33,4,33
+V02,https://doi.org/10.2165/00044011-199815010-00001,2010 onward,0,0,45,45,6,42,7,42
+V03,https://doi.org/10.1016/s0264-410x(01)00471-6,All,11,7,105,105,13,94,16,94
+V03,https://doi.org/10.1016/s0264-410x(01)00471-6,before 1990,5,1,26,26,4,24,6,24
+V03,https://doi.org/10.1016/s0264-410x(01)00471-6,1990–2009,6,6,34,34,3,28,3,28
+V03,https://doi.org/10.1016/s0264-410x(01)00471-6,2010 onward,0,0,45,45,6,42,7,42
+V04,https://pmc.ncbi.nlm.nih.gov/articles/PMC3245259/,All,41,39,73,73,11,68,15,68
+V04,https://pmc.ncbi.nlm.nih.gov/articles/PMC3245259/,before 1990,4,4,23,23,4,22,7,22
+V04,https://pmc.ncbi.nlm.nih.gov/articles/PMC3245259/,1990–2009,33,32,8,8,2,7,2,7
+V04,https://pmc.ncbi.nlm.nih.gov/articles/PMC3245259/,2010 onward,4,3,42,42,5,39,6,39
+V05,https://pmc.ncbi.nlm.nih.gov/articles/PMC3167852/,All,6,6,106,106,14,94,18,94
+V05,https://pmc.ncbi.nlm.nih.gov/articles/PMC3167852/,before 1990,0,0,27,27,4,25,7,25
+V05,https://pmc.ncbi.nlm.nih.gov/articles/PMC3167852/,1990–2009,0,0,40,40,4,33,4,33
+V05,https://pmc.ncbi.nlm.nih.gov/articles/PMC3167852/,2010 onward,6,6,39,39,6,36,7,36
+V06,https://pmc.ncbi.nlm.nih.gov/articles/PMC3706345/,All,0,0,112,112,14,100,18,100
+V06,https://pmc.ncbi.nlm.nih.gov/articles/PMC3706345/,before 1990,0,0,27,27,4,25,7,25
+V06,https://pmc.ncbi.nlm.nih.gov/articles/PMC3706345/,1990–2009,0,0,40,40,4,33,4,33
+V06,https://pmc.ncbi.nlm.nih.gov/articles/PMC3706345/,2010 onward,0,0,45,45,6,42,7,42
+V07,https://pmc.ncbi.nlm.nih.gov/articles/PMC6775043/,All,5,4,108,108,14,96,18,96
+V07,https://pmc.ncbi.nlm.nih.gov/articles/PMC6775043/,before 1990,0,0,27,27,4,25,7,25
+V07,https://pmc.ncbi.nlm.nih.gov/articles/PMC6775043/,1990–2009,0,0,40,40,4,33,4,33
+V07,https://pmc.ncbi.nlm.nih.gov/articles/PMC6775043/,2010 onward,5,4,41,41,6,38,7,38
+V08,https://pmc.ncbi.nlm.nih.gov/articles/PMC7873776/,All,4,3,109,109,14,97,18,97
+V08,https://pmc.ncbi.nlm.nih.gov/articles/PMC7873776/,before 1990,0,0,27,27,4,25,7,25
+V08,https://pmc.ncbi.nlm.nih.gov/articles/PMC7873776/,1990–2009,0,0,40,40,4,33,4,33
+V08,https://pmc.ncbi.nlm.nih.gov/articles/PMC7873776/,2010 onward,4,3,42,42,6,39,7,39
+V09,https://pmc.ncbi.nlm.nih.gov/articles/PMC12981527/,All,14,12,100,100,11,89,14,89
+V09,https://pmc.ncbi.nlm.nih.gov/articles/PMC12981527/,before 1990,4,3,24,24,3,22,6,22
+V09,https://pmc.ncbi.nlm.nih.gov/articles/PMC12981527/,1990–2009,1,1,39,39,4,32,4,32
+V09,https://pmc.ncbi.nlm.nih.gov/articles/PMC12981527/,2010 onward,9,8,37,37,4,35,4,35
+V10,https://pmc.ncbi.nlm.nih.gov/articles/PMC13310120/,All,16,16,96,96,12,85,16,85
+V10,https://pmc.ncbi.nlm.nih.gov/articles/PMC13310120/,before 1990,0,0,27,27,4,25,7,25
+V10,https://pmc.ncbi.nlm.nih.gov/articles/PMC13310120/,1990–2009,0,0,40,40,4,33,4,33
+V10,https://pmc.ncbi.nlm.nih.gov/articles/PMC13310120/,2010 onward,16,16,29,29,4,27,5,27

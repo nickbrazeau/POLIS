@@ -703,6 +703,18 @@ def verify(page, width, deep=False):
     assert rows() == METRICS['dataset_access']['Managed']
     tab('methods')
     assert 'What screening involves' in page.locator('#results').inner_text()
+    expanded = DATA['expanded_search']
+    for i, result in enumerate([expanded['fresh'], *expanded['pathways'], *expanded['eras']]):
+        page.locator('#benchmarkGroup').select_option(str(i))
+        score = page.locator('#benchmarkScore').inner_text()
+        for method in ('original', 'expanded'):
+            assert f'{result[method]}/{result["denominator"]}' in score
+        assert result['result'] in score
+    page.locator('#benchmarkReview summary').click()
+    for status, total in (('negative', 1), ('unavailable', 2), ('unclear', 31), ('all', 46), ('miss', 12)):
+        page.locator('#benchmarkFilter').select_option(status)
+        assert page.locator('#benchmarkList li').count() == total
+    layout()
     files = page.locator('#results a[href^="../"]').evaluate_all(
         'els => els.map(el => el.getAttribute("href"))'
     )
@@ -710,6 +722,13 @@ def verify(page, width, deep=False):
     assert all((ROOT / 'catalog' / name).is_file() for name in files)
     assert f'{DATA["review_status"]["stages"]["screening_excluded"]:,} records' in page.locator('#results').inner_text()
     if deep:
+        with save('#saveActiveQueries').open(encoding='utf-8-sig', newline='') as handle:
+            queries = list(csv.DictReader(handle))
+        assert queries == [{**r, 'hits': str(r['hits'])} for r in expanded['queries']]
+        with save('#saveBenchmark').open(encoding='utf-8-sig', newline='') as handle:
+            missed = list(csv.DictReader(handle))
+        with (ROOT / 'catalog/benchmark-misses.csv').open(encoding='utf-8', newline='') as handle:
+            assert missed == list(csv.DictReader(handle))
         with save('#savePopulations').open(encoding='utf-8-sig', newline='') as handle:
             assert list(csv.DictReader(handle)) == DATA['populations']
         assert json.loads(save('#saveJSON').read_text(encoding='utf-8')) == DATA

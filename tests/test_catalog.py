@@ -378,6 +378,16 @@ class Output(unittest.TestCase):
             self.assertTrue(rows)
             self.assertEqual(build.as_csv(tuple(rows[0]), rows), self.files[f'catalog/{name}.csv'])
         self.assertEqual(embedded.pop('host_collection'),json.loads(self.files['catalog/host-coverage.json']))
+        search = embedded.pop('expanded_search')
+        self.assertEqual(search['edition'], DATA['snapshot']['expanded_search_version'])
+        self.assertEqual(
+            build.as_csv(tuple(search['follow_up'][0]), search['follow_up']),
+            self.files['catalog/benchmark-follow-up.csv'],
+        )
+        self.assertEqual(
+            build.as_csv(tuple(search['queries'][0]), search['queries']),
+            (ROOT / 'data/review/history' / search['edition'] / 'search/queries.csv').read_text(encoding='utf-8'),
+        )
         self.assertEqual(embedded, compact(DATA))
         self.assertNotRegex(page, r'<(?:link|script|img)\s+[^>]*(?:src|href)="https?://')
         self.assertNotRegex(page, r'@@[A-Z]+@@')

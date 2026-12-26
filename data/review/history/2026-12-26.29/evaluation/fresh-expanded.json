@@ -1,0 +1,2168 @@
+{
+  "summary": {
+    "before 1990": {
+      "eligible": 27,
+      "indexing": {
+        "yes": 27
+      },
+      "discovery": {
+        "found": 25,
+        "denominator": 27,
+        "fraction": 0.9259259259259259,
+        "binomial_95": [
+          0.7571016531543723,
+          0.9908999270576938
+        ]
+      },
+      "all_pubmed": {
+        "found": 25,
+        "denominator": 27,
+        "fraction": 0.9259259259259259,
+        "binomial_95": [
+          0.7571016531543723,
+          0.9908999270576938
+        ]
+      },
+      "combined": {
+        "found": 25,
+        "denominator": 27,
+        "fraction": 0.9259259259259259,
+        "binomial_95": [
+          0.7571016531543723,
+          0.9908999270576938
+        ]
+      },
+      "families": 27,
+      "families_any_report": 25,
+      "unique_targeted": 0,
+      "unique_supplementary": 0
+    },
+    "1990–2009": {
+      "eligible": 40,
+      "indexing": {
+        "yes": 40
+      },
+      "discovery": {
+        "found": 33,
+        "denominator": 40,
+        "fraction": 0.825,
+        "binomial_95": [
+          0.6722098666384143,
+          0.9266172706479149
+        ]
+      },
+      "all_pubmed": {
+        "found": 33,
+        "denominator": 40,
+        "fraction": 0.825,
+        "binomial_95": [
+          0.6722098666384143,
+          0.9266172706479149
+        ]
+      },
+      "combined": {
+        "found": 33,
+        "denominator": 40,
+        "fraction": 0.825,
+        "binomial_95": [
+          0.6722098666384143,
+          0.9266172706479149
+        ]
+      },
+      "families": 40,
+      "families_any_report": 33,
+      "unique_targeted": 0,
+      "unique_supplementary": 0
+    },
+    "2010 onward": {
+      "eligible": 45,
+      "indexing": {
+        "yes": 45
+      },
+      "discovery": {
+        "found": 42,
+        "denominator": 45,
+        "fraction": 0.9333333333333333,
+        "binomial_95": [
+          0.8173155434217735,
+          0.9860349029556293
+        ]
+      },
+      "all_pubmed": {
+        "found": 42,
+        "denominator": 45,
+        "fraction": 0.9333333333333333,
+        "binomial_95": [
+          0.8173155434217735,
+          0.9860349029556293
+        ]
+      },
+      "combined": {
+        "found": 42,
+        "denominator": 45,
+        "fraction": 0.9333333333333333,
+        "binomial_95": [
+          0.8173155434217735,
+          0.9860349029556293
+        ]
+      },
+      "families": 44,
+      "families_any_report": 41,
+      "unique_targeted": 0,
+      "unique_supplementary": 0
+    },
+    "overall": {
+      "eligible": 112,
+      "indexing": {
+        "yes": 112
+      },
+      "discovery": {
+        "found": 100,
+        "denominator": 112,
+        "fraction": 0.8928571428571429,
+        "binomial_95": [
+          0.8203212448713052,
+          0.9433984007003114
+        ]
+      },
+      "all_pubmed": {
+        "found": 100,
+        "denominator": 112,
+        "fraction": 0.8928571428571429,
+        "binomial_95": [
+          0.8203212448713052,
+          0.9433984007003114
+        ]
+      },
+      "combined": {
+        "found": 100,
+        "denominator": 112,
+        "fraction": 0.8928571428571429,
+        "binomial_95": [
+          0.8203212448713052,
+          0.9433984007003114
+        ]
+      },
+      "families": 111,
+      "families_any_report": 99,
+      "unique_targeted": 0,
+      "unique_supplementary": 0
+    }
+  },
+  "by_report": [
+    {
+      "report_id": "M0005",
+      "family": "F0432",
+      "era": "1990–2009",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt1"
+      ]
+    },
+    {
+      "report_id": "M0009",
+      "family": "F0829",
+      "era": "1990–2009",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt1",
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0010",
+      "family": "F0286",
+      "era": "2010 onward",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt1",
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0035",
+      "family": "F0247",
+      "era": "1990–2009",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0036",
+      "family": "F0084",
+      "era": "2010 onward",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vp1",
+        "vt1",
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0037",
+      "family": "F0991",
+      "era": "2010 onward",
+      "indexed": "yes",
+      "discovery": false,
+      "all_pubmed": false,
+      "combined": false,
+      "routes": []
+    },
+    {
+      "report_id": "M0048",
+      "family": "F0130",
+      "era": "2010 onward",
+      "indexed": "yes",
+      "discovery": false,
+      "all_pubmed": false,
+      "combined": false,
+      "routes": []
+    },
+    {
+      "report_id": "M0059",
+      "family": "F0919",
+      "era": "1990–2009",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vp1",
+        "vt1",
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0075",
+      "family": "F0452",
+      "era": "1990–2009",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0080",
+      "family": "F1475",
+      "era": "1990–2009",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt1",
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0081",
+      "family": "F0082",
+      "era": "1990–2009",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vp1",
+        "vt1",
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0085",
+      "family": "F0338",
+      "era": "2010 onward",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt1",
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0095",
+      "family": "F1104",
+      "era": "before 1990",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt1",
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0117",
+      "family": "F0908",
+      "era": "1990–2009",
+      "indexed": "yes",
+      "discovery": false,
+      "all_pubmed": false,
+      "combined": false,
+      "routes": []
+    },
+    {
+      "report_id": "M0118",
+      "family": "F1028",
+      "era": "2010 onward",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt1",
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0120",
+      "family": "F1261",
+      "era": "2010 onward",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt1",
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0129",
+      "family": "F0132",
+      "era": "2010 onward",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt1",
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0135",
+      "family": "F0514",
+      "era": "1990–2009",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt1",
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0169",
+      "family": "F0125",
+      "era": "2010 onward",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0176",
+      "family": "F0123",
+      "era": "1990–2009",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt1"
+      ]
+    },
+    {
+      "report_id": "M0187",
+      "family": "F1389",
+      "era": "before 1990",
+      "indexed": "yes",
+      "discovery": false,
+      "all_pubmed": false,
+      "combined": false,
+      "routes": []
+    },
+    {
+      "report_id": "M0198",
+      "family": "F1348",
+      "era": "2010 onward",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt1",
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0200",
+      "family": "F0901",
+      "era": "1990–2009",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0209",
+      "family": "F0972",
+      "era": "2010 onward",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt1",
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0214",
+      "family": "F1382",
+      "era": "2010 onward",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt1",
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0217",
+      "family": "F1279",
+      "era": "1990–2009",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt1",
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0221",
+      "family": "F0688",
+      "era": "2010 onward",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt1",
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0228",
+      "family": "F1023",
+      "era": "1990–2009",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt1",
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0230",
+      "family": "F0803",
+      "era": "before 1990",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "pm8",
+        "vt1"
+      ]
+    },
+    {
+      "report_id": "M0231",
+      "family": "F0905",
+      "era": "1990–2009",
+      "indexed": "yes",
+      "discovery": false,
+      "all_pubmed": false,
+      "combined": false,
+      "routes": []
+    },
+    {
+      "report_id": "M0233",
+      "family": "F0045",
+      "era": "1990–2009",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt1"
+      ]
+    },
+    {
+      "report_id": "M0239",
+      "family": "F1315",
+      "era": "1990–2009",
+      "indexed": "yes",
+      "discovery": false,
+      "all_pubmed": false,
+      "combined": false,
+      "routes": []
+    },
+    {
+      "report_id": "M0254",
+      "family": "F0672",
+      "era": "2010 onward",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0260",
+      "family": "F0330",
+      "era": "2010 onward",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt1",
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0262",
+      "family": "F1527",
+      "era": "before 1990",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt1",
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0282",
+      "family": "F0673",
+      "era": "1990–2009",
+      "indexed": "yes",
+      "discovery": false,
+      "all_pubmed": false,
+      "combined": false,
+      "routes": []
+    },
+    {
+      "report_id": "M0291",
+      "family": "F0688",
+      "era": "2010 onward",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt1",
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0299",
+      "family": "F0049",
+      "era": "before 1990",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0309",
+      "family": "F0498",
+      "era": "before 1990",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "pm8",
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0314",
+      "family": "F1485",
+      "era": "2010 onward",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt1"
+      ]
+    },
+    {
+      "report_id": "M0327",
+      "family": "F1479",
+      "era": "1990–2009",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt1",
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0329",
+      "family": "F0857",
+      "era": "2010 onward",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt1",
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0343",
+      "family": "F0554",
+      "era": "1990–2009",
+      "indexed": "yes",
+      "discovery": false,
+      "all_pubmed": false,
+      "combined": false,
+      "routes": []
+    },
+    {
+      "report_id": "M0371",
+      "family": "F0327",
+      "era": "2010 onward",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt1",
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0380",
+      "family": "F0491",
+      "era": "before 1990",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "pm5"
+      ]
+    },
+    {
+      "report_id": "M0381",
+      "family": "F1084",
+      "era": "before 1990",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt1"
+      ]
+    },
+    {
+      "report_id": "M0399",
+      "family": "F1359",
+      "era": "2010 onward",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "pm3",
+        "pm6",
+        "forward"
+      ]
+    },
+    {
+      "report_id": "M0400",
+      "family": "F0804",
+      "era": "before 1990",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "pm8",
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0408",
+      "family": "F1146",
+      "era": "before 1990",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt1"
+      ]
+    },
+    {
+      "report_id": "M0418",
+      "family": "F0777",
+      "era": "before 1990",
+      "indexed": "yes",
+      "discovery": false,
+      "all_pubmed": false,
+      "combined": false,
+      "routes": []
+    },
+    {
+      "report_id": "M0421",
+      "family": "F0043",
+      "era": "1990–2009",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt1"
+      ]
+    },
+    {
+      "report_id": "M0433",
+      "family": "F0221",
+      "era": "1990–2009",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt1",
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0444",
+      "family": "F0464",
+      "era": "2010 onward",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt1",
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0445",
+      "family": "F0178",
+      "era": "1990–2009",
+      "indexed": "yes",
+      "discovery": false,
+      "all_pubmed": false,
+      "combined": false,
+      "routes": []
+    },
+    {
+      "report_id": "M0462",
+      "family": "F0510",
+      "era": "1990–2009",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0474",
+      "family": "F0869",
+      "era": "2010 onward",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt1",
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0480",
+      "family": "F1507",
+      "era": "before 1990",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt1"
+      ]
+    },
+    {
+      "report_id": "M0483",
+      "family": "F0927",
+      "era": "1990–2009",
+      "indexed": "yes",
+      "discovery": false,
+      "all_pubmed": false,
+      "combined": false,
+      "routes": []
+    },
+    {
+      "report_id": "M0497",
+      "family": "F1518",
+      "era": "before 1990",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "pm1",
+        "vt1",
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0503",
+      "family": "F1373",
+      "era": "before 1990",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "pm4"
+      ]
+    },
+    {
+      "report_id": "M0505",
+      "family": "F0107",
+      "era": "before 1990",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt1",
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0528",
+      "family": "F0608",
+      "era": "2010 onward",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt1",
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0542",
+      "family": "F1401",
+      "era": "before 1990",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt1",
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0543",
+      "family": "F0119",
+      "era": "2010 onward",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt1",
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0549",
+      "family": "F1506",
+      "era": "before 1990",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0554",
+      "family": "F0960",
+      "era": "2010 onward",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vp1",
+        "vt1",
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0560",
+      "family": "F0902",
+      "era": "1990–2009",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0569",
+      "family": "F1271",
+      "era": "2010 onward",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0584",
+      "family": "F0943",
+      "era": "2010 onward",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt1",
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0615",
+      "family": "F0925",
+      "era": "1990–2009",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0622",
+      "family": "F0055",
+      "era": "2010 onward",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0624",
+      "family": "F0696",
+      "era": "2010 onward",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt1",
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0625",
+      "family": "F0907",
+      "era": "1990–2009",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt1",
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0628",
+      "family": "F1354",
+      "era": "2010 onward",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt1",
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0640",
+      "family": "F0754",
+      "era": "before 1990",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt1"
+      ]
+    },
+    {
+      "report_id": "M0648",
+      "family": "F1007",
+      "era": "1990–2009",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0657",
+      "family": "F1522",
+      "era": "1990–2009",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt1",
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0659",
+      "family": "F0948",
+      "era": "2010 onward",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt1",
+        "registry_link"
+      ]
+    },
+    {
+      "report_id": "M0660",
+      "family": "F0025",
+      "era": "2010 onward",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt1",
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0666",
+      "family": "F1297",
+      "era": "1990–2009",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0682",
+      "family": "F0117",
+      "era": "2010 onward",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt1",
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0702",
+      "family": "F1110",
+      "era": "before 1990",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0704",
+      "family": "F0485",
+      "era": "before 1990",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt1",
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0712",
+      "family": "F0057",
+      "era": "2010 onward",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt1",
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0713",
+      "family": "F0489",
+      "era": "before 1990",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "pm3",
+        "pm8"
+      ]
+    },
+    {
+      "report_id": "M0715",
+      "family": "F0280",
+      "era": "2010 onward",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt1",
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0717",
+      "family": "F0366",
+      "era": "2010 onward",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt1",
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0721",
+      "family": "F0712",
+      "era": "2010 onward",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt1",
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0722",
+      "family": "F0342",
+      "era": "2010 onward",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vp1",
+        "vt1",
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0725",
+      "family": "F0103",
+      "era": "before 1990",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt1",
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0760",
+      "family": "F0838",
+      "era": "1990–2009",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt1",
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0773",
+      "family": "F0181",
+      "era": "1990–2009",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "pm3",
+        "pm5",
+        "pm8"
+      ]
+    },
+    {
+      "report_id": "M0782",
+      "family": "F0642",
+      "era": "1990–2009",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0798",
+      "family": "F1138",
+      "era": "2010 onward",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt1",
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0804",
+      "family": "F0276",
+      "era": "2010 onward",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt1",
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0827",
+      "family": "F0757",
+      "era": "before 1990",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt1"
+      ]
+    },
+    {
+      "report_id": "M0833",
+      "family": "F1497",
+      "era": "before 1990",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt1"
+      ]
+    },
+    {
+      "report_id": "M0836",
+      "family": "F0710",
+      "era": "2010 onward",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt1",
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0839",
+      "family": "F0709",
+      "era": "1990–2009",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0854",
+      "family": "F0173",
+      "era": "1990–2009",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt1",
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0867",
+      "family": "F1481",
+      "era": "1990–2009",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt1",
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0868",
+      "family": "F0880",
+      "era": "2010 onward",
+      "indexed": "yes",
+      "discovery": false,
+      "all_pubmed": false,
+      "combined": false,
+      "routes": []
+    },
+    {
+      "report_id": "M0869",
+      "family": "F0768",
+      "era": "before 1990",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt1",
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0884",
+      "family": "F0406",
+      "era": "1990–2009",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vp1",
+        "vt1"
+      ]
+    },
+    {
+      "report_id": "M0894",
+      "family": "F1205",
+      "era": "1990–2009",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0904",
+      "family": "F1179",
+      "era": "1990–2009",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt1"
+      ]
+    },
+    {
+      "report_id": "M0906",
+      "family": "F1488",
+      "era": "before 1990",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt1",
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0913",
+      "family": "F0198",
+      "era": "1990–2009",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt1"
+      ]
+    },
+    {
+      "report_id": "M0914",
+      "family": "F0329",
+      "era": "2010 onward",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt1",
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0915",
+      "family": "F0086",
+      "era": "2010 onward",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vp1",
+        "vt1",
+        "vt2"
+      ]
+    },
+    {
+      "report_id": "M0927",
+      "family": "F1520",
+      "era": "before 1990",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "vt1"
+      ]
+    },
+    {
+      "report_id": "M0929",
+      "family": "F0309",
+      "era": "2010 onward",
+      "indexed": "yes",
+      "discovery": true,
+      "all_pubmed": true,
+      "combined": true,
+      "routes": [
+        "pm3",
+        "vt1"
+      ]
+    }
+  ],
+  "supplementary_status": {
+    "second_index": "record",
+    "preprint": "record",
+    "backward": "record",
+    "forward": "record",
+    "other_prespecified": "record",
+    "registry_link": "record",
+    "data_link": "record"
+  },
+  "routes_complete": true,
+  "misses": [
+    "M0037",
+    "M0048",
+    "M0117",
+    "M0187",
+    "M0231",
+    "M0239",
+    "M0282",
+    "M0343",
+    "M0418",
+    "M0445",
+    "M0483",
+    "M0868"
+  ],
+  "assumptions": "Binomial limits require independent representative trials. Related reports and purposive sampling limit inference.",
+  "edition": "2026-12-26.29",
+  "reference_digest": "c3cfc05ee4e0346ae81544f4207e945df7e5ecc7e84fee88ca3b21d899f56f76",
+  "strategy_sha256": "e60e9fd3ca6a8da859d579c9ec6f3f5306541fccc65068d6a33d13c1611cf807",
+  "excluded": {
+    "M0001": "unclear",
+    "M0002": "unclear",
+    "M0003": "unclear",
+    "M0007": "exclude",
+    "M0008": "unclear",
+    "M0011": "unclear",
+    "M0012": "exclude",
+    "M0013": "exclude",
+    "M0014": "unclear",
+    "M0017": "unclear",
+    "M0018": "exclude",
+    "M0019": "unclear",
+    "M0020": "exclude",
+    "M0021": "unclear",
+    "M0023": "unclear",
+    "M0024": "exclude",
+    "M0025": "unclear",
+    "M0026": "exclude",
+    "M0027": "exclude",
+    "M0028": "unclear",
+    "M0029": "exclude",
+    "M0030": "unclear",
+    "M0031": "unclear",
+    "M0032": "unclear",
+    "M0033": "unclear",
+    "M0034": "unclear",
+    "M0039": "exclude",
+    "M0040": "unclear",
+    "M0042": "unclear",
+    "M0046": "unclear",
+    "M0047": "unclear",
+    "M0050": "exclude",
+    "M0051": "unclear",
+    "M0052": "unclear",
+    "M0053": "unclear",
+    "M0056": "exclude",
+    "M0057": "exclude",
+    "M0060": "unclear",
+    "M0061": "unclear",
+    "M0062": "exclude",
+    "M0065": "unclear",
+    "M0066": "unclear",
+    "M0067": "exclude",
+    "M0068": "unclear",
+    "M0070": "unclear",
+    "M0071": "unclear",
+    "M0072": "unclear",
+    "M0074": "unclear",
+    "M0076": "unclear",
+    "M0077": "unclear",
+    "M0078": "exclude",
+    "M0079": "unclear",
+    "M0082": "unclear",
+    "M0083": "unclear",
+    "M0084": "unclear",
+    "M0086": "exclude",
+    "M0087": "unclear",
+    "M0092": "unclear",
+    "M0093": "unclear",
+    "M0094": "unclear",
+    "M0096": "exclude",
+    "M0097": "unclear",
+    "M0098": "unclear",
+    "M0100": "unclear",
+    "M0102": "unclear",
+    "M0103": "exclude",
+    "M0105": "exclude",
+    "M0107": "unclear",
+    "M0108": "unclear",
+    "M0109": "unclear",
+    "M0110": "unclear",
+    "M0111": "unclear",
+    "M0112": "unclear",
+    "M0115": "exclude",
+    "M0116": "exclude",
+    "M0119": "unclear",
+    "M0121": "exclude",
+    "M0122": "exclude",
+    "M0123": "unclear",
+    "M0124": "unclear",
+    "M0126": "unclear",
+    "M0127": "unclear",
+    "M0128": "exclude",
+    "M0130": "unclear",
+    "M0131": "unclear",
+    "M0132": "unclear",
+    "M0134": "unclear",
+    "M0136": "exclude",
+    "M0138": "exclude",
+    "M0139": "unclear",
+    "M0140": "unclear",
+    "M0141": "unclear",
+    "M0142": "exclude",
+    "M0144": "exclude",
+    "M0145": "exclude",
+    "M0146": "unclear",
+    "M0147": "unclear",
+    "M0148": "exclude",
+    "M0152": "exclude",
+    "M0153": "unclear",
+    "M0155": "unclear",
+    "M0156": "exclude",
+    "M0157": "unclear",
+    "M0158": "unclear",
+    "M0159": "unclear",
+    "M0161": "unclear",
+    "M0163": "exclude",
+    "M0164": "unclear",
+    "M0166": "unclear",
+    "M0167": "unclear",
+    "M0168": "unclear",
+    "M0170": "unclear",
+    "M0171": "unclear",
+    "M0172": "exclude",
+    "M0173": "unclear",
+    "M0174": "unclear",
+    "M0175": "exclude",
+    "M0179": "unclear",
+    "M0180": "unclear",
+    "M0181": "unclear",
+    "M0182": "exclude",
+    "M0183": "exclude",
+    "M0184": "unclear",
+    "M0185": "unclear",
+    "M0189": "exclude",
+    "M0190": "exclude",
+    "M0191": "exclude",
+    "M0192": "unclear",
+    "M0193": "unclear",
+    "M0194": "exclude",
+    "M0195": "unclear",
+    "M0196": "unclear",
+    "M0197": "exclude",
+    "M0199": "unclear",
+    "M0203": "unclear",
+    "M0204": "exclude",
+    "M0205": "exclude",
+    "M0206": "unclear",
+    "M0207": "unclear",
+    "M0210": "unclear",
+    "M0211": "unclear",
+    "M0212": "exclude",
+    "M0213": "exclude",
+    "M0218": "exclude",
+    "M0219": "unclear",
+    "M0220": "unclear",
+    "M0222": "unclear",
+    "M0224": "unclear",
+    "M0225": "unclear",
+    "M0226": "unclear",
+    "M0229": "exclude",
+    "M0234": "unclear",
+    "M0235": "unclear",
+    "M0238": "unclear",
+    "M0242": "unclear",
+    "M0243": "unclear",
+    "M0244": "unclear",
+    "M0245": "exclude",
+    "M0250": "exclude",
+    "M0251": "unclear",
+    "M0253": "exclude",
+    "M0257": "unclear",
+    "M0258": "unclear",
+    "M0259": "exclude",
+    "M0261": "exclude",
+    "M0264": "unclear",
+    "M0265": "unclear",
+    "M0267": "unclear",
+    "M0268": "exclude",
+    "M0272": "unclear",
+    "M0273": "unclear",
+    "M0274": "unclear",
+    "M0275": "exclude",
+    "M0276": "unclear",
+    "M0277": "unclear",
+    "M0278": "unclear",
+    "M0280": "exclude",
+    "M0281": "exclude",
+    "M0284": "exclude",
+    "M0285": "exclude",
+    "M0287": "exclude",
+    "M0288": "unclear",
+    "M0289": "unclear",
+    "M0290": "unclear",
+    "M0293": "unclear",
+    "M0294": "unclear",
+    "M0297": "unclear",
+    "M0300": "exclude",
+    "M0301": "unclear",
+    "M0303": "unclear",
+    "M0304": "unclear",
+    "M0306": "unclear",
+    "M0308": "unclear",
+    "M0310": "unclear",
+    "M0311": "unclear",
+    "M0312": "unclear",
+    "M0313": "unclear",
+    "M0315": "unclear",
+    "M0316": "unclear",
+    "M0317": "exclude",
+    "M0319": "unclear",
+    "M0320": "unclear",
+    "M0321": "unclear",
+    "M0322": "unclear",
+    "M0324": "unclear",
+    "M0326": "exclude",
+    "M0328": "unclear",
+    "M0331": "exclude",
+    "M0332": "unclear",
+    "M0333": "exclude",
+    "M0334": "unclear",
+    "M0336": "unclear",
+    "M0337": "unclear",
+    "M0338": "unclear",
+    "M0339": "exclude",
+    "M0340": "unclear",
+    "M0341": "unclear",
+    "M0342": "unclear",
+    "M0344": "unclear",
+    "M0347": "unclear",
+    "M0348": "exclude",
+    "M0349": "exclude",
+    "M0350": "unclear",
+    "M0351": "unclear",
+    "M0355": "unclear",
+    "M0356": "unclear",
+    "M0357": "exclude",
+    "M0359": "unclear",
+    "M0360": "unclear",
+    "M0361": "unclear",
+    "M0362": "unclear",
+    "M0364": "unclear",
+    "M0365": "exclude",
+    "M0367": "unclear",
+    "M0370": "unclear",
+    "M0372": "unclear",
+    "M0373": "exclude",
+    "M0376": "unclear",
+    "M0378": "unclear",
+    "M0379": "unclear",
+    "M0382": "unclear",
+    "M0383": "exclude",
+    "M0384": "unclear",
+    "M0385": "unclear",
+    "M0386": "exclude",
+    "M0387": "exclude",
+    "M0389": "unclear",
+    "M0390": "unclear",
+    "M0391": "unclear",
+    "M0394": "unclear",
+    "M0396": "exclude",
+    "M0397": "unclear",
+    "M0398": "unclear",
+    "M0401": "unclear",
+    "M0402": "unclear",
+    "M0404": "unclear",
+    "M0405": "exclude",
+    "M0406": "exclude",
+    "M0407": "unclear",
+    "M0409": "unclear",
+    "M0410": "exclude",
+    "M0412": "unclear",
+    "M0413": "unclear",
+    "M0414": "unclear",
+    "M0416": "unclear",
+    "M0417": "exclude",
+    "M0419": "unclear",
+    "M0422": "unclear",
+    "M0423": "unclear",
+    "M0424": "unclear",
+    "M0425": "unclear",
+    "M0426": "exclude",
+    "M0428": "unclear",
+    "M0430": "unclear",
+    "M0431": "unclear",
+    "M0432": "unclear",
+    "M0434": "unclear",
+    "M0435": "unclear",
+    "M0437": "exclude",
+    "M0438": "unclear",
+    "M0442": "exclude",
+    "M0448": "unclear",
+    "M0452": "exclude",
+    "M0453": "unclear",
+    "M0454": "unclear",
+    "M0455": "exclude",
+    "M0458": "unclear",
+    "M0459": "exclude",
+    "M0461": "exclude",
+    "M0463": "exclude",
+    "M0464": "exclude",
+    "M0465": "unclear",
+    "M0467": "unclear",
+    "M0468": "unclear",
+    "M0471": "exclude",
+    "M0473": "exclude",
+    "M0475": "unclear",
+    "M0477": "unclear",
+    "M0478": "unclear",
+    "M0479": "exclude",
+    "M0481": "unclear",
+    "M0482": "unclear",
+    "M0484": "unclear",
+    "M0487": "exclude",
+    "M0488": "exclude",
+    "M0489": "exclude",
+    "M0490": "unclear",
+    "M0491": "unclear",
+    "M0492": "exclude",
+    "M0493": "unclear",
+    "M0494": "unclear",
+    "M0495": "unclear",
+    "M0496": "exclude",
+    "M0498": "unclear",
+    "M0499": "unclear",
+    "M0500": "unclear",
+    "M0501": "exclude",
+    "M0502": "unclear",
+    "M0504": "unclear",
+    "M0508": "unclear",
+    "M0509": "unclear",
+    "M0510": "unclear",
+    "M0511": "unclear",
+    "M0513": "exclude",
+    "M0514": "unclear",
+    "M0515": "exclude",
+    "M0516": "unclear",
+    "M0518": "unclear",
+    "M0520": "unclear",
+    "M0522": "unclear",
+    "M0523": "unclear",
+    "M0524": "unclear",
+    "M0525": "unclear",
+    "M0526": "unclear",
+    "M0527": "exclude",
+    "M0529": "unclear",
+    "M0530": "unclear",
+    "M0531": "exclude",
+    "M0532": "unclear",
+    "M0534": "exclude",
+    "M0535": "unclear",
+    "M0536": "unclear",
+    "M0538": "exclude",
+    "M0539": "unclear",
+    "M0540": "exclude",
+    "M0541": "unclear",
+    "M0544": "exclude",
+    "M0545": "unclear",
+    "M0547": "unclear",
+    "M0548": "unclear",
+    "M0550": "exclude",
+    "M0551": "unclear",
+    "M0552": "unclear",
+    "M0553": "unclear",
+    "M0557": "unclear",
+    "M0559": "exclude",
+    "M0561": "unclear",
+    "M0562": "unclear",
+    "M0564": "exclude",
+    "M0566": "unclear",
+    "M0567": "unclear",
+    "M0568": "unclear",
+    "M0571": "exclude",
+    "M0573": "exclude",
+    "M0574": "exclude",
+    "M0576": "exclude",
+    "M0577": "unclear",
+    "M0578": "unclear",
+    "M0580": "unclear",
+    "M0581": "unclear",
+    "M0583": "unclear",
+    "M0586": "unclear",
+    "M0587": "unclear",
+    "M0588": "unclear",
+    "M0590": "unclear",
+    "M0591": "exclude",
+    "M0592": "unclear",
+    "M0593": "exclude",
+    "M0594": "unclear",
+    "M0595": "unclear",
+    "M0596": "exclude",
+    "M0599": "unclear",
+    "M0601": "unclear",
+    "M0603": "unclear",
+    "M0605": "unclear",
+    "M0606": "exclude",
+    "M0607": "unclear",
+    "M0608": "unclear",
+    "M0610": "unclear",
+    "M0611": "unclear",
+    "M0612": "exclude",
+    "M0614": "unclear",
+    "M0616": "unclear",
+    "M0617": "unclear",
+    "M0618": "unclear",
+    "M0621": "unclear",
+    "M0623": "unclear",
+    "M0629": "unclear",
+    "M0632": "unclear",
+    "M0634": "unclear",
+    "M0635": "unclear",
+    "M0637": "unclear",
+    "M0638": "unclear",
+    "M0639": "unclear",
+    "M0641": "exclude",
+    "M0642": "exclude",
+    "M0643": "exclude",
+    "M0644": "unclear",
+    "M0645": "unclear",
+    "M0646": "unclear",
+    "M0647": "unclear",
+    "M0649": "unclear",
+    "M0650": "exclude",
+    "M0651": "exclude",
+    "M0652": "unclear",
+    "M0656": "unclear",
+    "M0662": "unclear",
+    "M0663": "unclear",
+    "M0664": "unclear",
+    "M0665": "exclude",
+    "M0669": "unclear",
+    "M0670": "exclude",
+    "M0671": "unclear",
+    "M0672": "unclear",
+    "M0674": "exclude",
+    "M0676": "exclude",
+    "M0677": "unclear",
+    "M0678": "unclear",
+    "M0679": "unclear",
+    "M0681": "exclude",
+    "M0683": "exclude",
+    "M0684": "exclude",
+    "M0685": "exclude",
+    "M0688": "unclear",
+    "M0690": "exclude",
+    "M0692": "unclear",
+    "M0693": "unclear",
+    "M0694": "unclear",
+    "M0696": "exclude",
+    "M0698": "unclear",
+    "M0699": "unclear",
+    "M0700": "unclear",
+    "M0703": "unclear",
+    "M0705": "unclear",
+    "M0706": "unclear",
+    "M0708": "unclear",
+    "M0710": "exclude",
+    "M0711": "unclear",
+    "M0716": "exclude",
+    "M0718": "unclear",
+    "M0719": "unclear",
+    "M0720": "unclear",
+    "M0723": "unclear",
+    "M0726": "unclear",
+    "M0728": "unclear",
+    "M0729": "exclude",
+    "M0731": "unclear",
+    "M0732": "exclude",
+    "M0733": "unclear",
+    "M0735": "unclear",
+    "M0736": "unclear",
+    "M0737": "exclude",
+    "M0738": "unclear",
+    "M0742": "exclude",
+    "M0743": "unclear",
+    "M0744": "exclude",
+    "M0745": "unclear",
+    "M0746": "unclear",
+    "M0748": "exclude",
+    "M0749": "unclear",
+    "M0750": "unclear",
+    "M0753": "exclude",
+    "M0754": "exclude",
+    "M0756": "unclear",
+    "M0757": "exclude",
+    "M0761": "unclear",
+    "M0762": "unclear",
+    "M0764": "unclear",
+    "M0765": "exclude",
+    "M0766": "exclude",
+    "M0767": "unclear",
+    "M0769": "unclear",
+    "M0770": "unclear",
+    "M0771": "unclear",
+    "M0772": "unclear",
+    "M0774": "unclear",
+    "M0776": "unclear",
+    "M0777": "exclude",
+    "M0779": "unclear",
+    "M0780": "unclear",
+    "M0784": "unclear",
+    "M0785": "unclear",
+    "M0786": "unclear",
+    "M0788": "unclear",
+    "M0790": "exclude",
+    "M0792": "exclude",
+    "M0793": "unclear",
+    "M0795": "unclear",
+    "M0796": "unclear",
+    "M0797": "unclear",
+    "M0799": "unclear",
+    "M0800": "exclude",
+    "M0801": "exclude",
+    "M0802": "unclear",
+    "M0803": "unclear",
+    "M0805": "unclear",
+    "M0806": "unclear",
+    "M0807": "exclude",
+    "M0808": "unclear",
+    "M0809": "unclear",
+    "M0810": "exclude",
+    "M0811": "unclear",
+    "M0812": "exclude",
+    "M0813": "unclear",
+    "M0814": "unclear",
+    "M0815": "exclude",
+    "M0817": "exclude",
+    "M0818": "unclear",
+    "M0819": "unclear",
+    "M0820": "unclear",
+    "M0821": "unclear",
+    "M0823": "unclear",
+    "M0824": "unclear",
+    "M0825": "unclear",
+    "M0826": "unclear",
+    "M0829": "unclear",
+    "M0830": "unclear",
+    "M0832": "unclear",
+    "M0835": "exclude",
+    "M0837": "unclear",
+    "M0840": "unclear",
+    "M0841": "unclear",
+    "M0842": "unclear",
+    "M0843": "unclear",
+    "M0844": "exclude",
+    "M0846": "unclear",
+    "M0847": "unclear",
+    "M0849": "unclear",
+    "M0850": "unclear",
+    "M0851": "exclude",
+    "M0852": "exclude",
+    "M0853": "unclear",
+    "M0855": "unclear",
+    "M0857": "unclear",
+    "M0859": "unclear",
+    "M0860": "unclear",
+    "M0862": "exclude",
+    "M0863": "unclear",
+    "M0866": "unclear",
+    "M0870": "unclear",
+    "M0872": "exclude",
+    "M0874": "exclude",
+    "M0875": "unclear",
+    "M0876": "unclear",
+    "M0879": "exclude",
+    "M0880": "unclear",
+    "M0885": "unclear",
+    "M0887": "exclude",
+    "M0888": "exclude",
+    "M0889": "unclear",
+    "M0892": "unclear",
+    "M0893": "exclude",
+    "M0896": "exclude",
+    "M0900": "unclear",
+    "M0901": "exclude",
+    "M0902": "exclude",
+    "M0903": "unclear",
+    "M0907": "unclear",
+    "M0908": "unclear",
+    "M0909": "unclear",
+    "M0911": "unclear",
+    "M0912": "exclude",
+    "M0916": "unclear",
+    "M0918": "unclear",
+    "M0919": "unclear",
+    "M0921": "unclear",
+    "M0922": "unclear",
+    "M0923": "exclude",
+    "M0925": "exclude",
+    "M0926": "unclear",
+    "M0931": "unclear",
+    "M0932": "unclear",
+    "M0934": "exclude",
+    "M0935": "unclear",
+    "M0936": "exclude",
+    "M0937": "unclear",
+    "M0938": "unclear"
+  },
+  "event_digest": "4961cd99595a8f9ef0357f32df5159b22bd58f7bdf53ceb3b00a8a7b19ce854c",
+  "search_digest": "767d14169bb935028c6f3d020e8d6436790045e83a4925eb7b91f448ed5d0e07"
+}

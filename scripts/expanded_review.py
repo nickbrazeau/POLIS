@@ -1,6 +1,6 @@
 """Verify the second external panel without consulting any search results or screening votes."""
 
-from collections import Counter
+from collections import Counter, defaultdict
 from datetime import date
 import re
 
@@ -12,6 +12,9 @@ import reference_sources as sources
 
 FRAMES = ('I', 'V', 'B')
 READERS = ('Q1', 'Q2', 'Q3')
+ASSIGNMENT_DIGEST = '42c44110dc7022ccb16a733d35542e37ef24b4989bb156d1a6c562016e7dbaa0'
+FREEZE_DIGEST = 'd3153e7e396c6b6a4c246ed929dc22f1836e0b253c4b6545bf1824b39ee0a6a3'
+IDENTITY_DIGEST = 'ec01607558b5422d2fcd8716f61f308f236e49e40a74a2725f0e8bafbf46a35d'
 LIMIT = 220
 ARTICLES = (
     'report_id',
@@ -184,6 +187,9 @@ def verify_assignment(folder=PANEL):
         'Review packets differ from the draw',
     )
     rr.verify_material(files, lines, assigned)
+    require(
+        digest(folder / 'assignment.json') == ASSIGNMENT_DIGEST, 'Assignment differs from original lock'
+    )
     return dict(
         articles=articles,
         occurrences=occurrences,
@@ -231,7 +237,121 @@ def verify(folder=PANEL):
         all(rr.read_time(x['captured_utc']).date() <= cutoff for x in data['articles'].values()),
         'Bibliographic lookup after search date',
     )
+    require(digest(folder / 'freeze.json') == FREEZE_DIGEST, 'Decisions differ from the original freeze')
     return dict(**data, lock=lock, votes=votes, panel=panel, eligible=eligible, excluded=excluded)
+
+
+def identity_check(articles, path=BASE / 'diagnostics/identity.json'):
+    """Post-score identity checks never supply hits or modify the original assignment."""
+    require(digest(path) == IDENTITY_DIGEST, 'Changed identity check')
+    audit = document(path)
+    require(audit['assignment_sha256'] == ASSIGNMENT_DIGEST, 'Different identity check assignment')
+    linked = {key for receipt in audit['europe_pmc'] for key in receipt['reports']}
+    require(
+        linked == {k for k, row in articles.items() if row['alias_check'].startswith('Europe PMC')},
+        'Incomplete Europe PMC aliases',
+    )
+    for row in audit['additional_registrations']:
+        source = articles[row['report_id']]
+        require(
+            row['pmid'] == source['pmid']
+            and row['response_sha256'] == source['response_sha256']
+            and sources.EUROPEAN.fullmatch(row['registration']),
+            'Different registration source',
+        )
+    for row in audit['additional_dois']:
+        source = articles[row['report_id']]
+        require(
+            row['pmid'] == source['pmid'] and not source['doi'] and row['doi'] and b.identifiers(row),
+            'Conflicting DOI evidence',
+        )
+    return audit
+
+
+def next_development():
+    """Carry forward both complete pools, aliases, registration links and earlier study blocks."""
+    from publication_status import expanded_records
+
+    data = verify_assignment()
+    old_lock = document(rr.BASE / 'freeze.json')
+    require(
+        digest(rr.BASE / 'occurrences.csv') == old_lock['inputs']['occurrences.csv'],
+        'First-panel study blocks changed',
+    )
+    first = b.rows(rr.BASE / 'articles.csv', rr.ARTICLES)
+    prior = b.rows(rr.BASE / 'earlier.csv', rr.EARLIER)
+    reports = indexed([*first, *data['articles'].values()], 'report_id')
+    # Apply the later registry audit only to known publications, never to the locked draw.
+    _, mentions = expanded_records()
+    audit = identity_check(data['articles'])
+    for link in audit['additional_dois']:
+        reports[link['report_id']]['doi'] = link['doi']
+    for link in audit['additional_registrations']:
+        mentions.setdefault(link['pmid'], []).append(link['registration'])
+    for row in [*prior, *reports.values()]:
+        registrations = set(filter(None, row['registries'].split('|')))
+        registrations.update(mentions.get(row['pmid'], []))
+        row['registries'] = '|'.join(sorted(registrations))
+    # A short source label such as B03 may denote different lists in the two exercises.
+    entries = [
+        dict(x, source_id='first-' + x['source_id'])
+        for x in b.rows(rr.BASE / 'occurrences.csv', rr.OCCURRENCES)
+    ] + data['occurrences']
+    trials = {
+        r['identifier']
+        for r in read_table(DATA / 'review/registrations.csv')
+        if r['relationship'] == 'Linked'
+    }
+    trials.update(t for r in [*prior, *reports.values()] for t in r['registries'].split('|') if t)
+    trials.update(r['study_block'] for r in entries if sources.REGISTRY.fullmatch(r['study_block']))
+    # A known registration can acquire a publication later, including a trial with no links today.
+    trials.update(r['registration'] for r in b.rows(PANEL / 'registrations.csv', REGISTRATIONS))
+    groups, rows = sources.families(reports, entries, prior, trials)
+    represented = {r['exposure'] for r in rows}
+    for trial in sorted(trials):
+        reason = 'Prior linked registration ' + trial
+        if reason not in represented:
+            rows.append(dict(family_id='trial-' + trial, pmid='', doi='', exposure=reason))
+    for key, record in reports.items():
+        frame = 'Second' if key in data['articles'] else 'First'
+        rows.append(
+            dict(
+                family_id=groups[key],
+                pmid=record['pmid'],
+                doi=record['doi'],
+                exposure=frame + ' external pool ' + key,
+            )
+        )
+    for entry in entries:
+        doi, key = entry['reported_doi'], entry['report_id']
+        if key and doi and doi != reports[key]['doi']:
+            require(rr.REDIRECTS.get(doi) == reports[key]['doi'], 'Unverified prior DOI redirect')
+            rows.append(dict(family_id=groups[key], pmid='', doi=doi, exposure='DOI redirect for ' + key))
+    # New panels can use F0001 etc. for unrelated families. Make linkage explicit.
+    return [dict(row, family_id='prior-' + row['family_id']) for row in rows]
+
+
+def validate_development(exposed):
+    """Allow additional or merged families, while preserving each known group and trial."""
+
+    def tokens(r):
+        return b.identifiers(r) or {('registration', r['exposure'])}
+
+    families = defaultdict(set)
+    for row in exposed:
+        for token in tokens(row):
+            families[token].add(row['family_id'])
+    prior = defaultdict(set)
+    for row in next_development():
+        prior[row['family_id']].update(tokens(row))
+    for group in prior.values():
+        require(
+            group <= families.keys(), 'Development register omits previously exposed publications or trials'
+        )
+        require(
+            len(set().union(*(families[k] for k in group))) == 1,
+            'Development register split a prior family',
+        )
 
 
 if __name__ == '__main__':

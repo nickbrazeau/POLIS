@@ -1,0 +1,82 @@
+{
+  "checked_utc": "2026-12-26T15:48:21Z",
+  "assignment_sha256": "42c44110dc7022ccb16a733d35542e37ef24b4989bb156d1a6c562016e7dbaa0",
+  "europe_pmc": [
+    {
+      "response_sha256": "41821300886a10ffffbe5ddf7a5ccab2951d14631aa373ce6c316761d88ae776",
+      "reports": [
+        "M0215",
+        "M0365",
+        "M0410",
+        "M0563",
+        "M0570",
+        "M0598",
+        "M0918"
+      ]
+    },
+    {
+      "response_sha256": "8bd67e10030b8e2a161ab4335a5cbd51a3e115fd5595cd60898b802767a78e4f",
+      "reports": [
+        "M0612"
+      ]
+    },
+    {
+      "response_sha256": "8e037cf68640935db6fcdeb60fbbc73bac85d82f126ce354886f965bfc4ecfa7",
+      "reports": [
+        "M0503"
+      ]
+    },
+    {
+      "response_sha256": "93a69d73cb83842e641c9d13628084725a5cd97e8ae3ab319e3b72ef8e6001ff",
+      "reports": [
+        "M0152",
+        "M0233",
+        "M0391",
+        "M0413",
+        "M0723"
+      ]
+    },
+    {
+      "response_sha256": "a7481afbced310d4c35c5dae66543da07942b091177913989edf7de2ba6fd7ea",
+      "reports": [
+        "M0106"
+      ]
+    },
+    {
+      "response_sha256": "c75bc25a8c42761c3346f4826b6b2f58694fb45abd2ce5cbce5eca7c80aedd6b",
+      "reports": [
+        "M0028",
+        "M0124",
+        "M0324",
+        "M0595",
+        "M0648"
+      ]
+    }
+  ],
+  "additional_dois": [
+    {
+      "report_id": "M0319",
+      "pmid": "18864082",
+      "doi": "10.4049/jimmunol.58.4.369",
+      "source": "https://api.crossref.org/works/10.4049%2Fjimmunol.58.4.369",
+      "captured_utc": "2026-12-26T15:47:36Z",
+      "response_sha256": "21e3fb1d0c793618107173755ba5ecd349ef5e0558c0e3edfbef1c279a493901"
+    },
+    {
+      "report_id": "M0614",
+      "pmid": "3451775",
+      "doi": "10.1111/j.1742-1241.1987.tb10670.x",
+      "source": "https://api.crossref.org/works/10.1111%2Fj.1742-1241.1987.tb10670.x",
+      "captured_utc": "2026-12-26T15:46:32Z",
+      "response_sha256": "ea5a758858ff6589b8c002a10f748da5b1c8c41990e9424f490dab8a7694424e"
+    }
+  ],
+  "additional_registrations": [
+    {
+      "report_id": "M0116",
+      "pmid": "30428049",
+      "registration": "2014-004068-39",
+      "response_sha256": "8d89e1ab839a224cdd52390dab410eac411ebf69b42e4ca23a4ddf6cb4ab611b"
+    }
+  ]
+}

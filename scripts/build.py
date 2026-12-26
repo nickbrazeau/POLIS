@@ -19,6 +19,8 @@ import host_extension
 import host_inventory
 import host_collection
 import reference_coverage
+import expanded_coverage
+import expanded_report
 import supplementary_records
 import supplementary_review
 import phases
@@ -97,6 +99,11 @@ def products(d):
             raise ValueError('Missing supplementary reading archive version')
         readings, batches = supplementary_review.published(d, state)
         d = {**d, **supplementary_review.display(readings)}
+        comparison = expanded_coverage.replay(d, queue, readings)
+        d['expanded_search'] = expanded_report.summary(comparison)
+        if d['snapshot'].get('expanded_search_version') != d['expanded_search']['edition']:
+            raise ValueError('Missing expanded search archive version')
+        supplement.update(expanded_report.products(comparison))
         if d['snapshot'].get('phase_version') != phases.BASE.parent.name:
             raise ValueError('Missing phase review archive version')
         phase_rows, phase_votes = phases.published(d, state, readings)

@@ -1,5 +1,12 @@
 # Release history
 
+## 2026-12-26.29 · Expand discovery and test it on a second panel
+
+- Keep all 46 original queries and make both broader vaccination searches routine. Repeat [all 48 searches](docs/search-validation.md#current-routine-search) and reconcile 14,114 database keys to the main and additional screening ledgers. Eligibility and previous decisions stay unchanged.
+- Freeze three [independent source frames](docs/expanded-sources.md) and 699 paired readings before scoring. The new [benchmark](catalog/expanded-benchmark.md) found 100 of 112 eligible reports, up from 18 of 112. This misses the 95% target. The controlled infection and sequential groups contained only three reports and one report respectively.
+- Preserve the original 7 of 73 and the separate recovery of 72 of 73 on known material. Publish [the 12 misses](catalog/benchmark-misses.csv), [screening discrepancies](catalog/benchmark-follow-up.csv), [vocabulary checks](catalog/benchmark-clauses.csv) and source sensitivity by era. Seed future comparison registers with both entire pools.
+- Add a pathway and period comparison to the offline catalog. Check the filtered follow-up download and both query exports. Reproduce the [new scores offline](docs/search-validation.md#replay-the-expanded-comparison).
+
 ## 2026-12-26.28 · Summarize the evidence and compare the repeat retrieval
 
 - Link the [executive summary](catalog/overview.md) to the current record decisions, trace all six explicit follow-up records with a reproduced denominator and report the [status of the seven work packages](docs/work-packages.md).

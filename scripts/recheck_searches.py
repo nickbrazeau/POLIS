@@ -56,7 +56,19 @@ def complete(ids, count, label):
     return unique
 
 
-def ncbi(db, term, details=None):
+def validate_pubmed_page(result, ids):
+    """A complete array of PMIDs must start at zero and fit in the returned page."""
+    require(
+        re.fullmatch(r'0|[1-9][0-9]*', str(result.get('count')))
+        and str(result.get('retstart')) == '0'
+        and isinstance(ids, list)
+        and all(isinstance(k, str) and re.fullmatch('[1-9][0-9]*', k) for k in ids)
+        and len(ids) == int(result['count']) <= PUBMED_LIMIT,
+        'Oversized, offset, truncated or invalid PubMed result. Check partitions before promotion.',
+    )
+
+
+def ncbi(db, term, details=None, *, allow_empty_diagnostic=False):
     # Both broad vaccine routes exceed 5,000. Never accept a partial first page.
     limit = PUBMED_LIMIT if db == 'pubmed' else 5000
     result = request(
@@ -67,17 +79,21 @@ def ncbi(db, term, details=None):
         f'NCBI error for {db}: {result.get("ERROR") or result.get("errorlist")}',
     )
     warnings = {k: v for k, v in result.get('warninglist', {}).items() if v}
-    require(not warnings, f'NCBI query needs review for {db}: {warnings}')
+    # Only post-score checks on small, known PMID lists can expect an explicit zero-result message.
+    empty = (
+        allow_empty_diagnostic and db == 'pubmed' and str(result.get('count')) == '0'
+        and warnings == {'outputmessages': ['No items found.']}
+    )
+    require(not warnings or empty, f'NCBI query needs review for {db}: {warnings}')
+    if db == 'pubmed':
+        validate_pubmed_page(result, result.get('idlist'))
     if details is not None:
+        if empty:
+            details['empty_message'] = 'No items found.'
         require(result.get('querytranslation'), f'No translated query returned for {db}')
         details['translation'] = result['querytranslation']
     n, ids = int(result['count']), result['idlist']
     if db == 'pubmed':
-        require(
-            0 <= n <= limit and int(result.get('retstart', -1)) == 0
-            and all(re.fullmatch('[1-9][0-9]*', k) for k in ids),
-            'Oversized, offset or invalid PubMed result. Check partitions before promotion.',
-        )
         return complete(ids, n, db)
     complete(ids, n, db)
     field = 'accession' if db == 'gds' else 'project_acc'

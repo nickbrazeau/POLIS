@@ -55,7 +55,7 @@
     }
   },
   "snapshot": {
-    "version": "2026-12-26.28",
+    "version": "2026-12-26.29",
     "reviewed_utc": "2026-12-26",
     "title": "POLIS influenza challenge and vaccination catalog",
     "scope": "Longitudinal human host response to controlled influenza infection or trial-assigned influenza vaccination",
@@ -65,6 +65,7 @@
     "protocol_version": "1.4",
     "scope_version": "1.1",
     "search_version": "2026-12-23.1",
+    "expanded_search_version": "2026-12-26.29",
     "focus_version": "2026-12-25.1",
     "assessment_version": "2026-12-26.6",
     "recheck_version": "2026-12-26.9",
@@ -278327,6 +278328,2229 @@
       "notice_action": ""
     }
   ],
+  "expanded_search": {
+    "edition": "2026-12-26.29",
+    "queries": [
+      {
+        "query_id": "pm1",
+        "database": "PubMed",
+        "query": "(influenza[tiab] OR H1N1[tiab] OR H3N2[tiab]) AND (\"influenza challenge\"[tiab] OR \"human challenge\"[tiab] OR \"challenge study\"[tiab] OR \"challenge studies\"[tiab] OR \"challenge trial\"[tiab] OR \"influenza virus challenge\"[tiab] OR \"controlled human infection\"[tiab] OR \"experimental influenza\"[tiab] OR \"human infection model\"[tiab] OR \"experimentally infected humans\"[tiab] OR \"experimentally induced influenza\"[tiab] OR \"controlled human influenza\"[tiab] OR \"human viral challenge\"[tiab] OR \"human influenza virus challenge\"[tiab:~0] OR \"human infection study\"[tiab] OR \"human infection studies\"[tiab] OR \"influenza A challenge\"[tiab:~0] OR \"influenza B challenge\"[tiab:~0] OR \"human influenza infection model\"[tiab] OR \"challenge model\"[tiab] OR CHIM[tiab]) NOT (animals[mh] NOT humans[mh])",
+        "hits": 685,
+        "purpose": "discovery"
+      },
+      {
+        "query_id": "pm2",
+        "database": "PubMed",
+        "query": "(influenza[tiab] OR H1N1[tiab] OR H3N2[tiab]) AND (volunteer*[tiab] OR participant*[tiab] OR human*[tiab] OR adult*[tiab] OR subject*[tiab]) AND (challenged[tiab] OR challenge[tiab] OR inoculated[tiab] OR \"experimental infection\"[tiab] OR \"experimentally infected\"[tiab]) AND (transcriptom*[tiab] OR proteom*[tiab] OR metabolom*[tiab] OR gene expression[tiab] OR epigen*[tiab] OR wearable*[tiab] OR systems biology[tiab] OR single-cell[tiab] OR microarray*[tiab] OR RNA-seq[tiab] OR repertoire*[tiab] OR microbiome*[tiab] OR lipidom*[tiab] OR methylation[tiab] OR \"gene signature\"[tiab] OR \"immune profiling\"[tiab]) NOT (animals[mh] NOT humans[mh])",
+        "hits": 215,
+        "purpose": "discovery"
+      },
+      {
+        "query_id": "pm3",
+        "database": "PubMed",
+        "query": "(influenza[ti] OR H1N1[ti] OR H3N2[ti] OR influenza A virus[mh]) AND (volunteers[tiab] OR volunteer[tiab] OR healthy adults[tiab]) AND (challenge[tiab] OR challenged[tiab] OR inoculated[tiab] OR \"experimentally\"[tiab] OR induced[ti]) NOT (animals[mh] NOT humans[mh])",
+        "hits": 272,
+        "purpose": "discovery"
+      },
+      {
+        "query_id": "pm4",
+        "database": "PubMed",
+        "query": "(influenza[tiab] OR h1n1[tiab] OR h3n2[tiab]) AND (\"human viral challenge\"[tiab] OR \"challenge in humans\"[tiab:~0] OR \"influenza-inoculated\"[tiab] OR \"challenge in healthy\"[tiab:~0] OR \"challenged volunteers\"[tiab] OR \"challenge in volunteers\"[tiab:~0] OR \"infected volunteers\"[tiab] OR \"healthy human challenge\"[tiab:~0] OR \"controlled human\"[tiab] OR \"virus challenge study\"[tiab] OR \"human infection\"[tiab] OR \"CHIVIM\"[tiab]) AND (transcriptom*[tiab] OR gene expression[tiab] OR signatures[tiab] OR metabolom*[tiab] OR proteom*[tiab] OR epigenom*[tiab] OR cytometry[tiab] OR trial[tiab] OR clinical[tiab] OR influenza[ti]) NOT (animals[mh] NOT humans[mh])",
+        "hits": 802,
+        "purpose": "discovery"
+      },
+      {
+        "query_id": "pm5",
+        "database": "PubMed",
+        "query": "(influenza[tiab] OR H1N1[tiab] OR H3N2[tiab]) AND (\"study of volunteers\"[tiab:~0] OR \"in man\"[ti] OR \"in volunteers\"[ti:~0] OR \"in human volunteers\"[ti:~0] OR \"experimental infection in humans\"[tiab] OR \"challenge of volunteers\"[tiab:~0] OR \"experimental human influenza\"[tiab] OR (\"human volunteers\"[tiab] AND (inoculat*[tiab] OR induced[ti] OR infect*[ti]))) AND (\"1900/01/01\"[dp] : \"2007/12/31\"[dp]) NOT (animals[mh] NOT humans[mh])",
+        "hits": 194,
+        "purpose": "discovery"
+      },
+      {
+        "query_id": "pm6",
+        "database": "PubMed",
+        "query": "((influenza[tiab] OR H1N1[tiab] OR H3N2[tiab] OR \"respiratory viral\"[tiab]) AND ((\"human challenge\"[tiab] OR \"viral challenge\"[tiab] OR \"challenge studies\"[tiab] OR \"challenge cohort\"[tiab] OR \"viral exposure\"[tiab] OR \"controlled exposure\"[tiab] OR \"experimental infection\"[tiab] OR \"controlled infection\"[tiab] OR \"experimental challenge\"[tiab] OR \"experimental inoculation\"[tiab] OR \"challenged with influenza\"[tiab:~0] OR \"influenza exposure\"[tiab] OR \"influenza inoculation\"[tiab] OR \"respiratory virus challenge\"[tiab]) OR ((Woods CW[au] OR Memoli MJ[au] OR Chiu C[au] OR Zaas AK[au]) AND (challenge[tiab] OR inoculated[tiab] OR symptom*[tiab] OR inoculation[tiab] OR transcriptom*[tiab])))) NOT (animals[mh] NOT humans[mh])",
+        "hits": 751,
+        "purpose": "discovery"
+      },
+      {
+        "query_id": "geo1",
+        "database": "GEO DataSets",
+        "query": "GSE[ETYP] AND \"Homo sapiens\"[Organism] AND (influenza OR H1N1 OR H3N2) AND (challenge OR challenged OR inoculation OR inoculated OR CHIM OR \"experimental infection\" OR \"controlled human\" OR \"experimental human\" OR \"experimental influenza\" OR \"experimentally infected\")",
+        "hits": 225,
+        "purpose": "discovery"
+      },
+      {
+        "query_id": "geo2",
+        "database": "GEO DataSets",
+        "query": "GSE[ETYP] AND \"Homo sapiens\"[Organism] AND (\"influenza\" OR \"H1N1\" OR \"H3N2\") AND (longitudinal OR volunteers OR \"human infection\" OR \"symptomatic\" OR \"baseline\" OR \"time course\")",
+        "hits": 120,
+        "purpose": "discovery"
+      },
+      {
+        "query_id": "geo3",
+        "database": "GEO DataSets",
+        "query": "\"Homo sapiens\"[Organism] AND GSE[ETYP] AND (\"viral challenge\" OR \"challenge studies\" OR \"controlled human infection\" OR \"viral inoculation\" OR \"human challenge\" OR \"respiratory virus challenge\" OR \"experimental influenza\" OR \"viral respiratory infection\")",
+        "hits": 49,
+        "purpose": "discovery"
+      },
+      {
+        "query_id": "ct2",
+        "database": "ClinicalTrials.gov",
+        "query": "{\"query.titles\": \"influenza AND (challenge OR \\\"controlled human\\\" OR \\\"human infection\\\" OR \\\"experimental infection\\\" OR CHIM)\"}",
+        "hits": 60,
+        "purpose": "discovery"
+      },
+      {
+        "query_id": "ct3",
+        "database": "ClinicalTrials.gov",
+        "query": "{\"query.term\": \"\\\"influenza challenge\\\" OR \\\"human influenza challenge\\\" OR \\\"influenza virus challenge\\\" OR \\\"influenza human challenge\\\" OR \\\"influenza A challenge\\\" OR \\\"influenza B challenge\\\" OR \\\"influenza controlled human infection\\\" OR \\\"influenza CHIM\\\"\"}",
+        "hits": 44,
+        "purpose": "discovery"
+      },
+      {
+        "query_id": "ct4",
+        "database": "ClinicalTrials.gov",
+        "query": "{\"query.cond\": \"influenza\", \"query.term\": \"challenge\"}",
+        "hits": 86,
+        "purpose": "discovery"
+      },
+      {
+        "query_id": "ct5",
+        "database": "ClinicalTrials.gov",
+        "query": "{\"query.cond\": \"influenza\", \"query.term\": \"\\\"experimental infection\\\" OR \\\"controlled human infection\\\" OR CHIM OR \\\"human infection model\\\" OR \\\"experimentally infected\\\" OR \\\"experimental influenza\\\"\"}",
+        "hits": 20,
+        "purpose": "discovery"
+      },
+      {
+        "query_id": "ct6",
+        "database": "ClinicalTrials.gov",
+        "query": "{\"query.term\": \"AREA[BriefTitle](flu OR H3N2 OR H1N1) AND (challenge OR CHIM OR \\\"human infection model\\\")\"}",
+        "hits": 68,
+        "purpose": "discovery"
+      },
+      {
+        "query_id": "ct7",
+        "database": "ClinicalTrials.gov",
+        "query": "{\"query.term\": \"AREA[BriefTitle](influenza OR flu OR H3N2 OR H1N1) AND (AREA[BriefSummary](\\\"challenge virus\\\" OR \\\"wild-type\\\" OR \\\"experimental infection\\\" OR \\\"challenged\\\" OR \\\"inoculated\\\") OR AREA[OfficialTitle](\\\"experimental infection\\\" OR \\\"challenge\\\" OR \\\"controlled human infection\\\"))\"}",
+        "hits": 59,
+        "purpose": "discovery"
+      },
+      {
+        "query_id": "ct9",
+        "database": "ClinicalTrials.gov",
+        "query": "{\"query.term\": \"\\\"influenza virus challenge\\\" OR \\\"influenza viral challenge\\\" OR \\\"challenged with influenza\\\" OR \\\"influenza A virus challenge\\\" OR \\\"influenza A human challenge\\\" OR \\\"H3N2 challenge\\\" OR \\\"influenza H3N2 challenge\\\" OR \\\"H1N1 challenge\\\" OR \\\"inoculated with influenza\\\" OR \\\"experimental human influenza\\\" OR \\\"controlled human influenza\\\" OR \\\"influenza human viral challenge\\\" OR \\\"influenza challenge model\\\" OR \\\"influenza challenge study\\\"\"}",
+        "hits": 44,
+        "purpose": "discovery"
+      },
+      {
+        "query_id": "ct12",
+        "database": "ClinicalTrials.gov",
+        "query": "{\"query.term\": \"(\\\"ECLIPSE\\\" AND influenza) OR (\\\"PROMETHEUS\\\" AND influenza) OR (\\\"SIGMA PLUS\\\" AND influenza) OR (\\\"PRESAGE\\\" AND influenza)\"}",
+        "hits": 3,
+        "purpose": "public study names"
+      },
+      {
+        "query_id": "ct11",
+        "database": "ClinicalTrials.gov",
+        "query": "{\"filter.ids\": \"NCT03999554,NCT01003288,NCT00868218,NCT03275389,NCT03300050,NCT03814720\"}",
+        "hits": 6,
+        "purpose": "reference check"
+      },
+      {
+        "query_id": "ae1",
+        "database": "ArrayExpress",
+        "query": "\"influenza challenge\"",
+        "hits": 5,
+        "purpose": "discovery"
+      },
+      {
+        "query_id": "ae2",
+        "database": "ArrayExpress",
+        "query": "influenza AND (\"human challenge\" OR \"influenza virus challenge\" OR \"experimental influenza\" OR \"controlled human\" OR \"influenza human challenge\")",
+        "hits": 4,
+        "purpose": "discovery"
+      },
+      {
+        "query_id": "ae3",
+        "database": "ArrayExpress",
+        "query": "influenza AND (\"experimental infection\" OR \"experimental human infection\" OR \"healthy volunteers\" OR \"challenge model\" OR \"H3N2 challenge\" OR \"H1N1 challenge\" OR \"human influenza challenge\")",
+        "hits": 8,
+        "purpose": "discovery"
+      },
+      {
+        "query_id": "ae4",
+        "database": "ArrayExpress",
+        "query": "\"influenza\" AND \"challenge\" AND \"Homo sapiens\"",
+        "hits": 14,
+        "purpose": "discovery"
+      },
+      {
+        "query_id": "pr1",
+        "database": "PRIDE",
+        "query": "\"influenza challenge\"",
+        "hits": 0,
+        "purpose": "discovery"
+      },
+      {
+        "query_id": "pr2",
+        "database": "PRIDE",
+        "query": "\"human challenge\"",
+        "hits": 0,
+        "purpose": "discovery"
+      },
+      {
+        "query_id": "pr3",
+        "database": "PRIDE",
+        "query": "\"influenza virus challenge\"",
+        "hits": 2,
+        "purpose": "discovery"
+      },
+      {
+        "query_id": "pr4",
+        "database": "PRIDE",
+        "query": "\"human influenza challenge\"",
+        "hits": 0,
+        "purpose": "discovery"
+      },
+      {
+        "query_id": "pr5",
+        "database": "PRIDE",
+        "query": "\"controlled human influenza\"",
+        "hits": 0,
+        "purpose": "discovery"
+      },
+      {
+        "query_id": "bp1",
+        "database": "BioProject",
+        "query": "(influenza[title] OR H1N1[title] OR H3N2[title]) AND (\"challenge\"[title] OR \"challenged\"[title] OR \"controlled\"[title] OR \"experimental\"[title]) AND (human[title] OR volunteer*[title] OR \"Homo sapiens\"[organism])",
+        "hits": 19,
+        "purpose": "discovery"
+      },
+      {
+        "query_id": "dc1",
+        "database": "DataCite",
+        "query": "titles.title:\"influenza challenge\"",
+        "hits": 68,
+        "purpose": "discovery"
+      },
+      {
+        "query_id": "dc2",
+        "database": "DataCite",
+        "query": "titles.title:(\"influenza human challenge\" OR \"human influenza challenge\" OR \"controlled human influenza\" OR \"influenza viral challenge\" OR (\"controlled human infection\" AND \"influenza\") OR (\"human challenge\" AND \"influenza\"))",
+        "hits": 50,
+        "purpose": "discovery"
+      },
+      {
+        "query_id": "dc3",
+        "database": "DataCite",
+        "query": "titles.title:(\"experimental influenza\" OR \"H1N1 challenge\" OR \"H3N2 challenge\" OR \"influenza challenge study\" OR \"influenza human infection\" OR \"experimental human influenza\" OR \"influenza A challenge\") AND types.resourceTypeGeneral:Dataset",
+        "hits": 14,
+        "purpose": "discovery"
+      },
+      {
+        "query_id": "dc4",
+        "database": "DataCite",
+        "query": "titles.title:(\"Influenza\" AND (\"human challenge\" OR \"experimental human infection\" OR \"human viral challenge\" OR \"challenge volunteers\" OR \"controlled infection\" OR \"oropharyngeal microbiome\" OR \"inoculated\" OR \"symptom scores\" OR \"Influenza Infection Model\" OR \"controlled human\" OR \"challenge study\")) AND types.resourceTypeGeneral:Dataset",
+        "hits": 28,
+        "purpose": "discovery"
+      },
+      {
+        "query_id": "dc5",
+        "database": "DataCite",
+        "query": "titles.title:(\"influenza virus challenge\" OR \"influenza volunteer\" OR \"controlled human influenza infection\" OR \"challenge with influenza\") AND types.resourceTypeGeneral:Dataset",
+        "hits": 11,
+        "purpose": "discovery"
+      },
+      {
+        "query_id": "dc6",
+        "database": "DataCite",
+        "query": "titles.title:\"human influenza challenge\" OR titles.title:\"influenza human challenge\" OR titles.title:\"controlled human influenza\" OR titles.title:\"experimental human influenza\" OR titles.title:\"influenza challenge model\" OR titles.title:\"influenza human viral challenge\" OR titles.title:\"influenza challenge cohort\" OR titles.title:\"influenza A human challenge\"",
+        "hits": 39,
+        "purpose": "discovery"
+      },
+      {
+        "query_id": "dc7",
+        "database": "DataCite",
+        "query": "(descriptions.description:\"human influenza challenge\" OR descriptions.description:\"controlled human influenza\" OR descriptions.description:\"influenza challenge study\" OR (descriptions.description:\"human challenge study\" AND titles.title:influenza)) AND types.resourceTypeGeneral:Dataset",
+        "hits": 5,
+        "purpose": "discovery"
+      },
+      {
+        "query_id": "dc8",
+        "database": "DataCite",
+        "query": "(titles.title:influenza AND (titles.title:\"controlled human\" OR titles.title:\"challenge trial\" OR titles.title:\"experimental human\" OR titles.title:\"H3N2 human\" OR titles.title:\"challenge study\" OR titles.title:\"human challenge\" OR titles.title:\"challenge model\" OR titles.title:\"human experimental\" OR titles.title:\"challenge infection\")) AND types.resourceTypeGeneral:Dataset",
+        "hits": 17,
+        "purpose": "discovery"
+      },
+      {
+        "query_id": "dc9",
+        "database": "DataCite",
+        "query": "publisher:Vivli AND (titles.title:influenza OR titles.title:H1N1 OR titles.title:H3N2) AND (titles.title:experimentally OR titles.title:infection OR titles.title:challenged OR titles.title:challenge OR titles.title:volunteers) AND types.resourceTypeGeneral:Dataset",
+        "hits": 23,
+        "purpose": "discovery"
+      },
+      {
+        "query_id": "dc10",
+        "database": "DataCite",
+        "query": "(titles.title:\"influenza\" OR titles.title:\"H3N2\" OR titles.title:\"H1N1\") AND (titles.title:\"presymptomatic\" OR titles.title:\"experimentally infected\" OR titles.title:\"experimental viral\" OR titles.title:\"human infection model\" OR titles.title:\"controlled viral\" OR titles.title:\"challenged volunteers\" OR titles.title:\"human volunteers\" OR titles.title:\"controlled infection\" OR titles.title:\"before exposure\" OR titles.title:\"influenza immune challenge\" OR titles.title:\"challenged with influenza\" OR titles.title:\"inoculation\" OR titles.title:\"human influenza infection\") AND types.resourceTypeGeneral:Dataset",
+        "hits": 22,
+        "purpose": "discovery"
+      },
+      {
+        "query_id": "dc11",
+        "database": "DataCite",
+        "query": "(descriptions.description:\"controlled human influenza\" OR descriptions.description:\"influenza challenge\" OR descriptions.description:\"human influenza challenge\" OR descriptions.description:\"experimental influenza virus infection\" OR descriptions.description:\"influenza human challenge\" OR descriptions.description:\"H3N2 challenge\" OR descriptions.description:\"H1N1 challenge\" OR descriptions.description:\"experimentally infected with influenza\" OR (descriptions.description:\"controlled human infection model\" AND titles.title:influenza)) AND types.resourceTypeGeneral:Dataset",
+        "hits": 21,
+        "purpose": "discovery"
+      },
+      {
+        "query_id": "dc12",
+        "database": "DataCite",
+        "query": "(titles.title:\"influenza\" OR titles.title:H3N2 OR titles.title:H1N1) AND (titles.title:\"challenge\" OR titles.title:\"CHIM\" OR titles.title:\"experimentally\" OR titles.title:\"experimental human\" OR titles.title:\"controlled human\") AND (titles.title:\"healthy adults\" OR titles.title:participants OR titles.title:\"human\" OR titles.title:volunteers OR titles.title:\"host response\" OR titles.title:human OR titles.title:\"transcriptomic\" OR titles.title:\"volunteers\" OR titles.title:\"immune profiling\") AND types.resourceTypeGeneral:Dataset",
+        "hits": 21,
+        "purpose": "discovery"
+      },
+      {
+        "query_id": "pm7",
+        "database": "PubMed",
+        "query": "(influenza[tiab] OR H1N1[tiab] OR H3N2[tiab] OR \"respiratory virus\"[tiab] OR rhinovirus[tiab]) AND (Cohen S[au] OR Doyle WJ[au] OR Skoner DP[au] OR Gentile DA[au] OR \"Pittsburgh Mind-Body\"[tiab] OR \"Common Cold Project\"[tiab]) AND (challenge[tiab] OR volunteers[tiab] OR challenged[tiab] OR participants[tiab] OR exposed[tiab] OR experimental[tiab] OR experiment*[tiab] OR cytokines[tiab]) NOT (animals[mh] NOT humans[mh])",
+        "hits": 62,
+        "purpose": "targeted follow-up"
+      },
+      {
+        "query_id": "pm8",
+        "database": "PubMed",
+        "query": "(influenza[ti] AND (humans[mh] OR volunteers[tiab] OR humans[tiab]) AND (\"challenge\"[tiab] OR challenged[tiab] OR \"experimentally infected\"[tiab] OR experimental[ti] OR volunteers[ti] OR \"volunteer studies\"[tiab]) AND (\"cytokines\"[tiab] OR \"t cell\"[tiab] OR \"T-cell\"[tiab] OR \"cell-mediated\"[tiab] OR \"cytotoxic\"[tiab] OR \"interleukin\"[tiab] OR \"antibody\"[tiab] OR \"lymphocytes\"[tiab] OR \"serologic\"[tiab]) AND (\"1900/01/01\"[dp] : \"2008/12/31\"[dp])) NOT (animals[mh] NOT humans[mh])",
+        "hits": 249,
+        "purpose": "targeted follow-up"
+      },
+      {
+        "query_id": "vp1",
+        "database": "PubMed",
+        "query": "(influenza[ti] OR flu[ti]) AND (vaccin*[ti] OR immuniz*[ti] OR immunis*[ti] OR LAIV[ti]) AND (clinical trial[pt] OR random*[tiab] OR interventional[tiab]) AND (longitudinal[tiab] OR paired[tiab] OR serial[tiab] OR \"before and after\"[tiab] OR \"time course\"[tiab] OR \"pre and post\"[tiab]) NOT (animals[mh] NOT humans[mh])",
+        "hits": 165,
+        "purpose": "vaccine discovery"
+      },
+      {
+        "query_id": "vp2",
+        "database": "PubMed",
+        "query": "(influenza[ti] OR flu[ti]) AND (vaccin*[ti] OR immuniz*[ti] OR immunis*[ti] OR LAIV[ti]) AND (transcriptom*[tiab] OR \"gene expression\"[tiab] OR \"systems biology\"[tiab] OR \"systems vaccinology\"[tiab] OR \"single cell\"[tiab] OR proteom*[tiab] OR metabolom*[tiab]) AND (humans[mh] OR volunteer*[tiab] OR participant*[tiab] OR adult*[tiab] OR children[tiab])",
+        "hits": 178,
+        "purpose": "vaccine discovery"
+      },
+      {
+        "query_id": "vg1",
+        "database": "GEO DataSets",
+        "query": "GSE[ETYP] AND \"Homo sapiens\"[Organism] AND (influenza OR H1N1 OR H3N2) AND (vaccine OR vaccination OR LAIV OR immunization OR immunisation)",
+        "hits": 230,
+        "purpose": "vaccine discovery"
+      },
+      {
+        "query_id": "vc1",
+        "database": "ClinicalTrials.gov",
+        "query": "{\"query.term\": \"AREA[StudyType]INTERVENTIONAL AND AREA[BriefTitle](influenza OR flu) AND AREA[BriefTitle](vaccine OR vaccination OR immunization OR immunisation OR LAIV) AND (longitudinal OR transcriptomic OR transcriptomics OR \\\"gene expression\\\" OR \\\"systems biology\\\" OR \\\"systems vaccinology\\\" OR proteomics OR metabolomics OR \\\"single cell\\\")\"}",
+        "hits": 149,
+        "purpose": "vaccine discovery"
+      },
+      {
+        "query_id": "vt1",
+        "database": "PubMed",
+        "query": "(\"Influenza Vaccines\"[MeSH Terms] OR ((influenza[tiab] OR flu[tiab]) AND (vaccin*[tiab] OR immuniz*[tiab] OR immunis*[tiab]))) AND (clinical trial[pt] OR randomized controlled trial[pt] OR controlled clinical trial[pt] OR random*[tiab] OR trial[tiab] OR trials[tiab] OR placebo[tiab] OR interventional[tiab]) NOT (animals[mh] NOT humans[mh])",
+        "hits": 6986,
+        "purpose": "vaccine discovery"
+      },
+      {
+        "query_id": "vt2",
+        "database": "PubMed",
+        "query": "(\"Influenza Vaccines\"[MeSH Terms] OR ((influenza[tiab] OR flu[tiab]) AND (vaccin*[tiab] OR immuniz*[tiab] OR immunis*[tiab]))) AND (immunogenic*[tiab] OR seroconver*[tiab] OR prevaccin*[tiab] OR pre-vaccination[tiab] OR postvaccin*[tiab] OR post-vaccination[tiab] OR baseline[tiab]) NOT (animals[mh] NOT humans[mh])",
+        "hits": 6560,
+        "purpose": "vaccine discovery"
+      }
+    ],
+    "hits": 14114,
+    "pmids": 13323,
+    "main_pubmed": 3019,
+    "additional_pubmed": 10304,
+    "known": {
+      "panel": "known",
+      "group": "All",
+      "measure": "combined",
+      "denominator": 73,
+      "original": 7,
+      "expanded": 72,
+      "original_pct": "9.5890",
+      "expanded_pct": "98.6301",
+      "original_lower_95_pct": "3.9429",
+      "original_upper_95_pct": "18.7642",
+      "lower_95_pct": "92.6024",
+      "upper_95_pct": "99.9653",
+      "goal_pct": "",
+      "result": ""
+    },
+    "fresh": {
+      "panel": "fresh",
+      "group": "All",
+      "measure": "combined",
+      "denominator": 112,
+      "original": 18,
+      "expanded": 100,
+      "original_pct": "16.0714",
+      "expanded_pct": "89.2857",
+      "original_lower_95_pct": "9.8121",
+      "original_upper_95_pct": "24.2054",
+      "lower_95_pct": "82.0321",
+      "upper_95_pct": "94.3398",
+      "goal_pct": 95,
+      "result": "Below target"
+    },
+    "pathways": [
+      {
+        "panel": "fresh",
+        "group": "Controlled infection",
+        "measure": "combined",
+        "denominator": 3,
+        "original": 3,
+        "expanded": 3,
+        "original_pct": "100.0000",
+        "expanded_pct": "100.0000",
+        "original_lower_95_pct": "29.2402",
+        "original_upper_95_pct": "100.0000",
+        "lower_95_pct": "29.2402",
+        "upper_95_pct": "100.0000",
+        "goal_pct": 95,
+        "result": "Reached"
+      },
+      {
+        "panel": "fresh",
+        "group": "Assigned vaccination",
+        "measure": "combined",
+        "denominator": 108,
+        "original": 14,
+        "expanded": 96,
+        "original_pct": "12.9630",
+        "expanded_pct": "88.8889",
+        "original_lower_95_pct": "7.2719",
+        "original_upper_95_pct": "20.7924",
+        "lower_95_pct": "81.3954",
+        "upper_95_pct": "94.1252",
+        "goal_pct": 95,
+        "result": "Below target"
+      },
+      {
+        "panel": "fresh",
+        "group": "Vaccination then infection",
+        "measure": "combined",
+        "denominator": 1,
+        "original": 1,
+        "expanded": 1,
+        "original_pct": "100.0000",
+        "expanded_pct": "100.0000",
+        "original_lower_95_pct": "2.5000",
+        "original_upper_95_pct": "100.0000",
+        "lower_95_pct": "2.5000",
+        "upper_95_pct": "100.0000",
+        "goal_pct": 95,
+        "result": "Reached"
+      }
+    ],
+    "eras": [
+      {
+        "panel": "fresh",
+        "group": "before 1990",
+        "measure": "combined",
+        "denominator": 27,
+        "original": 7,
+        "expanded": 25,
+        "original_pct": "25.9259",
+        "expanded_pct": "92.5926",
+        "original_lower_95_pct": "11.1145",
+        "original_upper_95_pct": "46.2849",
+        "lower_95_pct": "75.7102",
+        "upper_95_pct": "99.0900",
+        "goal_pct": 90,
+        "result": "Reached"
+      },
+      {
+        "panel": "fresh",
+        "group": "1990–2009",
+        "measure": "combined",
+        "denominator": 40,
+        "original": 4,
+        "expanded": 33,
+        "original_pct": "10.0000",
+        "expanded_pct": "82.5000",
+        "original_lower_95_pct": "2.7925",
+        "original_upper_95_pct": "23.6637",
+        "lower_95_pct": "67.2210",
+        "upper_95_pct": "92.6617",
+        "goal_pct": 90,
+        "result": "Below target"
+      },
+      {
+        "panel": "fresh",
+        "group": "2010 onward",
+        "measure": "combined",
+        "denominator": 45,
+        "original": 7,
+        "expanded": 42,
+        "original_pct": "15.5556",
+        "expanded_pct": "93.3333",
+        "original_lower_95_pct": "6.4909",
+        "original_upper_95_pct": "29.4552",
+        "lower_95_pct": "81.7316",
+        "upper_95_pct": "98.6035",
+        "goal_pct": 90,
+        "result": "Reached"
+      }
+    ],
+    "reviewed": 699,
+    "unclear": 412,
+    "screening": {
+      "negative": 1,
+      "unavailable": 2,
+      "positive": 66,
+      "unclear": 31
+    },
+    "follow_up": [
+      {
+        "report_id": "M0503",
+        "family": "F1373",
+        "year": "1967",
+        "era": "before 1990",
+        "pathway": "Controlled infection",
+        "sources": "B03",
+        "pmid": "4164554",
+        "doi": "10.4049/jimmunol.98.4.724",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/4164554/",
+        "indexed": "yes",
+        "original_discovery": "yes",
+        "original_all_pubmed": "yes",
+        "original_combined": "yes",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "retained",
+        "query_ids": [
+          "pm4"
+        ],
+        "supplementary": [],
+        "occurrences": [],
+        "in_frame": "yes",
+        "screening_keys": [
+          "PubMed 4164554"
+        ],
+        "screening_stage": [
+          "full"
+        ],
+        "screening_decision": [
+          "exclude"
+        ],
+        "screening_reason": [
+          "wrong_influenza"
+        ],
+        "screening_status": "negative",
+        "positive_screen": "no",
+        "follow_up": "Reconcile eligibility"
+      },
+      {
+        "report_id": "M0380",
+        "family": "F0491",
+        "year": "1969",
+        "era": "before 1990",
+        "pathway": "Assigned vaccination",
+        "sources": "B02|B03",
+        "pmid": "5278156",
+        "doi": "10.1017/s002217240004136x",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/5278156/",
+        "indexed": "yes",
+        "original_discovery": "yes",
+        "original_all_pubmed": "yes",
+        "original_combined": "yes",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "retained",
+        "query_ids": [
+          "pm5"
+        ],
+        "supplementary": [],
+        "occurrences": [],
+        "in_frame": "yes",
+        "screening_keys": [
+          "PubMed 5278156"
+        ],
+        "screening_stage": [
+          "full"
+        ],
+        "screening_decision": [
+          "unavailable"
+        ],
+        "screening_reason": [
+          ""
+        ],
+        "screening_status": "unavailable",
+        "positive_screen": "",
+        "follow_up": "Check unresolved evidence"
+      },
+      {
+        "report_id": "M0187",
+        "family": "F1389",
+        "year": "1977",
+        "era": "before 1990",
+        "pathway": "Assigned vaccination",
+        "sources": "V04",
+        "pmid": "859489",
+        "doi": "10.5694/j.1326-5377.1977.tb130704.x",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/859489/",
+        "indexed": "yes",
+        "original_discovery": "no",
+        "original_all_pubmed": "no",
+        "original_combined": "no",
+        "discovery": "no",
+        "all_pubmed": "no",
+        "combined": "no",
+        "change": "missed",
+        "query_ids": [],
+        "supplementary": [],
+        "occurrences": [],
+        "in_frame": "no",
+        "screening_keys": [],
+        "screening_stage": [],
+        "screening_decision": [],
+        "screening_reason": [],
+        "screening_status": "absent",
+        "positive_screen": "",
+        "follow_up": "Check missed report"
+      },
+      {
+        "report_id": "M0418",
+        "family": "F0777",
+        "year": "1977",
+        "era": "before 1990",
+        "pathway": "Assigned vaccination",
+        "sources": "V01",
+        "pmid": "564376",
+        "doi": "10.1093/infdis/136.supplement_3.s652",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/564376/",
+        "indexed": "yes",
+        "original_discovery": "no",
+        "original_all_pubmed": "no",
+        "original_combined": "no",
+        "discovery": "no",
+        "all_pubmed": "no",
+        "combined": "no",
+        "change": "missed",
+        "query_ids": [],
+        "supplementary": [],
+        "occurrences": [],
+        "in_frame": "no",
+        "screening_keys": [],
+        "screening_stage": [],
+        "screening_decision": [],
+        "screening_reason": [],
+        "screening_status": "absent",
+        "positive_screen": "",
+        "follow_up": "Check missed report"
+      },
+      {
+        "report_id": "M0549",
+        "family": "F1506",
+        "year": "1977",
+        "era": "before 1990",
+        "pathway": "Assigned vaccination",
+        "sources": "V02|V09",
+        "pmid": "604137",
+        "doi": "",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/604137/",
+        "indexed": "yes",
+        "original_discovery": "no",
+        "original_all_pubmed": "no",
+        "original_combined": "no",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "added",
+        "query_ids": [
+          "vt2"
+        ],
+        "supplementary": [],
+        "occurrences": [],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U07204"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "unclear"
+        ],
+        "screening_reason": [
+          "U"
+        ],
+        "screening_status": "unclear",
+        "positive_screen": "",
+        "follow_up": "Check unresolved evidence"
+      },
+      {
+        "report_id": "M0640",
+        "family": "F0754",
+        "year": "1977",
+        "era": "before 1990",
+        "pathway": "Assigned vaccination",
+        "sources": "V01",
+        "pmid": "342625",
+        "doi": "10.1093/infdis/136.supplement_3.s526",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/342625/",
+        "indexed": "yes",
+        "original_discovery": "no",
+        "original_all_pubmed": "no",
+        "original_combined": "no",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "added",
+        "query_ids": [
+          "vt1"
+        ],
+        "supplementary": [],
+        "occurrences": [],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U05837"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "unclear"
+        ],
+        "screening_reason": [
+          "A"
+        ],
+        "screening_status": "unclear",
+        "positive_screen": "",
+        "follow_up": "Check unresolved evidence"
+      },
+      {
+        "report_id": "M0869",
+        "family": "F0768",
+        "year": "1977",
+        "era": "before 1990",
+        "pathway": "Assigned vaccination",
+        "sources": "V01",
+        "pmid": "606780",
+        "doi": "10.1093/infdis/136.supplement_3.s604",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/606780/",
+        "indexed": "yes",
+        "original_discovery": "no",
+        "original_all_pubmed": "no",
+        "original_combined": "no",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "added",
+        "query_ids": [
+          "vt1",
+          "vt2"
+        ],
+        "supplementary": [],
+        "occurrences": [],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U09683"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "unclear"
+        ],
+        "screening_reason": [
+          "A"
+        ],
+        "screening_status": "unclear",
+        "positive_screen": "",
+        "follow_up": "Check unresolved evidence"
+      },
+      {
+        "report_id": "M0480",
+        "family": "F1507",
+        "year": "1978",
+        "era": "before 1990",
+        "pathway": "Assigned vaccination",
+        "sources": "V02",
+        "pmid": "622534",
+        "doi": "",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/622534/",
+        "indexed": "yes",
+        "original_discovery": "no",
+        "original_all_pubmed": "no",
+        "original_combined": "no",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "added",
+        "query_ids": [
+          "vt1"
+        ],
+        "supplementary": [],
+        "occurrences": [],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U05417"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "unclear"
+        ],
+        "screening_reason": [
+          "A"
+        ],
+        "screening_status": "unclear",
+        "positive_screen": "",
+        "follow_up": "Check unresolved evidence"
+      },
+      {
+        "report_id": "M0299",
+        "family": "F0049",
+        "year": "1979",
+        "era": "before 1990",
+        "pathway": "Assigned vaccination",
+        "sources": "V04",
+        "pmid": "761165",
+        "doi": "10.1002/1097-0142(197901)43:1<25::aid-cncr2820430103>3.0.co;2-q",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/761165/",
+        "indexed": "yes",
+        "original_discovery": "no",
+        "original_all_pubmed": "no",
+        "original_combined": "no",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "added",
+        "query_ids": [
+          "vt2"
+        ],
+        "supplementary": [],
+        "occurrences": [],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U04371"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "unclear"
+        ],
+        "screening_reason": [
+          "A"
+        ],
+        "screening_status": "unclear",
+        "positive_screen": "",
+        "follow_up": "Check unresolved evidence"
+      },
+      {
+        "report_id": "M0381",
+        "family": "F1084",
+        "year": "1979",
+        "era": "before 1990",
+        "pathway": "Assigned vaccination",
+        "sources": "V09",
+        "pmid": "478632",
+        "doi": "10.1128/iai.25.1.103-109.1979",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/478632/",
+        "indexed": "yes",
+        "original_discovery": "no",
+        "original_all_pubmed": "no",
+        "original_combined": "no",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "added",
+        "query_ids": [
+          "vt1"
+        ],
+        "supplementary": [],
+        "occurrences": [],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U06825"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "unclear"
+        ],
+        "screening_reason": [
+          "R"
+        ],
+        "screening_status": "unclear",
+        "positive_screen": "",
+        "follow_up": "Check unresolved evidence"
+      },
+      {
+        "report_id": "M0833",
+        "family": "F1497",
+        "year": "1979",
+        "era": "before 1990",
+        "pathway": "Assigned vaccination",
+        "sources": "V02",
+        "pmid": "44117",
+        "doi": "",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/44117/",
+        "indexed": "yes",
+        "original_discovery": "no",
+        "original_all_pubmed": "no",
+        "original_combined": "no",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "added",
+        "query_ids": [
+          "vt1"
+        ],
+        "supplementary": [],
+        "occurrences": [],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U08005"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "unclear"
+        ],
+        "screening_reason": [
+          "R"
+        ],
+        "screening_status": "unclear",
+        "positive_screen": "",
+        "follow_up": "Check unresolved evidence"
+      },
+      {
+        "report_id": "M0713",
+        "family": "F0489",
+        "year": "1983",
+        "era": "before 1990",
+        "pathway": "Vaccination then infection",
+        "sources": "B06|V02|V03",
+        "pmid": "6863909",
+        "doi": "10.1017/s0022172400028989",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/6863909/",
+        "indexed": "yes",
+        "original_discovery": "yes",
+        "original_all_pubmed": "yes",
+        "original_combined": "yes",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "retained",
+        "query_ids": [
+          "pm3",
+          "pm8"
+        ],
+        "supplementary": [],
+        "occurrences": [],
+        "in_frame": "yes",
+        "screening_keys": [
+          "PubMed 6863909"
+        ],
+        "screening_stage": [
+          "full"
+        ],
+        "screening_decision": [
+          "unavailable"
+        ],
+        "screening_reason": [
+          ""
+        ],
+        "screening_status": "unavailable",
+        "positive_screen": "",
+        "follow_up": "Check unresolved evidence"
+      },
+      {
+        "report_id": "M0095",
+        "family": "F1104",
+        "year": "1986",
+        "era": "before 1990",
+        "pathway": "Assigned vaccination",
+        "sources": "B04|V03",
+        "pmid": "3531226",
+        "doi": "10.1128/jcm.24.3.336-342.1986",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/3531226/",
+        "indexed": "yes",
+        "original_discovery": "no",
+        "original_all_pubmed": "no",
+        "original_combined": "no",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "added",
+        "query_ids": [
+          "vt1",
+          "vt2"
+        ],
+        "supplementary": [],
+        "occurrences": [],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U05974"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "unclear"
+        ],
+        "screening_reason": [
+          "A"
+        ],
+        "screening_status": "unclear",
+        "positive_screen": "",
+        "follow_up": "Check unresolved evidence"
+      },
+      {
+        "report_id": "M0906",
+        "family": "F1488",
+        "year": "1988",
+        "era": "before 1990",
+        "pathway": "Assigned vaccination",
+        "sources": "V02",
+        "pmid": "3067735",
+        "doi": "",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/3067735/",
+        "indexed": "yes",
+        "original_discovery": "no",
+        "original_all_pubmed": "no",
+        "original_combined": "no",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "added",
+        "query_ids": [
+          "vt1",
+          "vt2"
+        ],
+        "supplementary": [],
+        "occurrences": [],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U09370"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "unclear"
+        ],
+        "screening_reason": [
+          "A"
+        ],
+        "screening_status": "unclear",
+        "positive_screen": "",
+        "follow_up": "Check unresolved evidence"
+      },
+      {
+        "report_id": "M0702",
+        "family": "F1110",
+        "year": "1989",
+        "era": "before 1990",
+        "pathway": "Assigned vaccination",
+        "sources": "B04|V03",
+        "pmid": "2592535",
+        "doi": "10.1128/jcm.27.12.2666-2671.1989",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/2592535/",
+        "indexed": "yes",
+        "original_discovery": "no",
+        "original_all_pubmed": "no",
+        "original_combined": "no",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "added",
+        "query_ids": [
+          "vt2"
+        ],
+        "supplementary": [],
+        "occurrences": [],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U08361"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "unclear"
+        ],
+        "screening_reason": [
+          "A"
+        ],
+        "screening_status": "unclear",
+        "positive_screen": "",
+        "follow_up": "Check unresolved evidence"
+      },
+      {
+        "report_id": "M0231",
+        "family": "F0905",
+        "year": "1994",
+        "era": "1990–2009",
+        "pathway": "Assigned vaccination",
+        "sources": "V04",
+        "pmid": "7912086",
+        "doi": "10.1097/00002030-199404000-00008",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/7912086/",
+        "indexed": "yes",
+        "original_discovery": "no",
+        "original_all_pubmed": "no",
+        "original_combined": "no",
+        "discovery": "no",
+        "all_pubmed": "no",
+        "combined": "no",
+        "change": "missed",
+        "query_ids": [],
+        "supplementary": [],
+        "occurrences": [],
+        "in_frame": "no",
+        "screening_keys": [],
+        "screening_stage": [],
+        "screening_decision": [],
+        "screening_reason": [],
+        "screening_status": "absent",
+        "positive_screen": "",
+        "follow_up": "Check missed report"
+      },
+      {
+        "report_id": "M0657",
+        "family": "F1522",
+        "year": "1994",
+        "era": "1990–2009",
+        "pathway": "Assigned vaccination",
+        "sources": "V04",
+        "pmid": "7966058",
+        "doi": "",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/7966058/",
+        "indexed": "yes",
+        "original_discovery": "no",
+        "original_all_pubmed": "no",
+        "original_combined": "no",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "added",
+        "query_ids": [
+          "vt1",
+          "vt2"
+        ],
+        "supplementary": [],
+        "occurrences": [],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U01596"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "unclear"
+        ],
+        "screening_reason": [
+          "R"
+        ],
+        "screening_status": "unclear",
+        "positive_screen": "",
+        "follow_up": "Check unresolved evidence"
+      },
+      {
+        "report_id": "M0445",
+        "family": "F0178",
+        "year": "1995",
+        "era": "1990–2009",
+        "pathway": "Assigned vaccination",
+        "sources": "V03",
+        "pmid": "8525683",
+        "doi": "10.1016/0264-410x(95)00016-t",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8525683/",
+        "indexed": "yes",
+        "original_discovery": "no",
+        "original_all_pubmed": "no",
+        "original_combined": "no",
+        "discovery": "no",
+        "all_pubmed": "no",
+        "combined": "no",
+        "change": "missed",
+        "query_ids": [],
+        "supplementary": [],
+        "occurrences": [],
+        "in_frame": "no",
+        "screening_keys": [],
+        "screening_stage": [],
+        "screening_decision": [],
+        "screening_reason": [],
+        "screening_status": "absent",
+        "positive_screen": "",
+        "follow_up": "Check missed report"
+      },
+      {
+        "report_id": "M0343",
+        "family": "F0554",
+        "year": "1996",
+        "era": "1990–2009",
+        "pathway": "Assigned vaccination",
+        "sources": "V04",
+        "pmid": "8625509",
+        "doi": "10.1046/j.1365-2249.1996.25732.x",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8625509/",
+        "indexed": "yes",
+        "original_discovery": "no",
+        "original_all_pubmed": "no",
+        "original_combined": "no",
+        "discovery": "no",
+        "all_pubmed": "no",
+        "combined": "no",
+        "change": "missed",
+        "query_ids": [],
+        "supplementary": [],
+        "occurrences": [],
+        "in_frame": "no",
+        "screening_keys": [],
+        "screening_stage": [],
+        "screening_decision": [],
+        "screening_reason": [],
+        "screening_status": "absent",
+        "positive_screen": "",
+        "follow_up": "Check missed report"
+      },
+      {
+        "report_id": "M0421",
+        "family": "F0043",
+        "year": "1996",
+        "era": "1990–2009",
+        "pathway": "Assigned vaccination",
+        "sources": "V03",
+        "pmid": "8915874",
+        "doi": "10.1002/(sici)1096-9071(199610)50:2<105::aid-jmv1>3.0.co;2-e",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8915874/",
+        "indexed": "yes",
+        "original_discovery": "no",
+        "original_all_pubmed": "no",
+        "original_combined": "no",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "added",
+        "query_ids": [
+          "vt1"
+        ],
+        "supplementary": [],
+        "occurrences": [],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U03899"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "unclear"
+        ],
+        "screening_reason": [
+          "A"
+        ],
+        "screening_status": "unclear",
+        "positive_screen": "",
+        "follow_up": "Check unresolved evidence"
+      },
+      {
+        "report_id": "M0648",
+        "family": "F1007",
+        "year": "1996",
+        "era": "1990–2009",
+        "pathway": "Assigned vaccination",
+        "sources": "V04",
+        "pmid": "8996778",
+        "doi": "10.1111/j.1399-0012.1996.tb00744.x",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8996778/",
+        "indexed": "yes",
+        "original_discovery": "no",
+        "original_all_pubmed": "no",
+        "original_combined": "no",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "added",
+        "query_ids": [
+          "vt2"
+        ],
+        "supplementary": [],
+        "occurrences": [],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U09288"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "unclear"
+        ],
+        "screening_reason": [
+          "A"
+        ],
+        "screening_status": "unclear",
+        "positive_screen": "",
+        "follow_up": "Check unresolved evidence"
+      },
+      {
+        "report_id": "M0625",
+        "family": "F0907",
+        "year": "1997",
+        "era": "1990–2009",
+        "pathway": "Assigned vaccination",
+        "sources": "V04",
+        "pmid": "9223736",
+        "doi": "10.1097/00002030-199708000-00010",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9223736/",
+        "indexed": "yes",
+        "original_discovery": "no",
+        "original_all_pubmed": "no",
+        "original_combined": "no",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "added",
+        "query_ids": [
+          "vt1",
+          "vt2"
+        ],
+        "supplementary": [],
+        "occurrences": [],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U06185"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "unclear"
+        ],
+        "screening_reason": [
+          "A"
+        ],
+        "screening_status": "unclear",
+        "positive_screen": "",
+        "follow_up": "Check unresolved evidence"
+      },
+      {
+        "report_id": "M0117",
+        "family": "F0908",
+        "year": "1998",
+        "era": "1990–2009",
+        "pathway": "Assigned vaccination",
+        "sources": "V04",
+        "pmid": "9863863",
+        "doi": "10.1097/00002030-199817000-00002",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9863863/",
+        "indexed": "yes",
+        "original_discovery": "no",
+        "original_all_pubmed": "no",
+        "original_combined": "no",
+        "discovery": "no",
+        "all_pubmed": "no",
+        "combined": "no",
+        "change": "missed",
+        "query_ids": [],
+        "supplementary": [],
+        "occurrences": [],
+        "in_frame": "no",
+        "screening_keys": [],
+        "screening_stage": [],
+        "screening_decision": [],
+        "screening_reason": [],
+        "screening_status": "absent",
+        "positive_screen": "",
+        "follow_up": "Check missed report"
+      },
+      {
+        "report_id": "M0282",
+        "family": "F0673",
+        "year": "1998",
+        "era": "1990–2009",
+        "pathway": "Assigned vaccination",
+        "sources": "V04",
+        "pmid": "9643372",
+        "doi": "10.1089/aid.1998.14.727",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9643372/",
+        "indexed": "yes",
+        "original_discovery": "no",
+        "original_all_pubmed": "no",
+        "original_combined": "no",
+        "discovery": "no",
+        "all_pubmed": "no",
+        "combined": "no",
+        "change": "missed",
+        "query_ids": [],
+        "supplementary": [],
+        "occurrences": [],
+        "in_frame": "no",
+        "screening_keys": [],
+        "screening_stage": [],
+        "screening_decision": [],
+        "screening_reason": [],
+        "screening_status": "absent",
+        "positive_screen": "",
+        "follow_up": "Check missed report"
+      },
+      {
+        "report_id": "M0233",
+        "family": "F0045",
+        "year": "2000",
+        "era": "1990–2009",
+        "pathway": "Assigned vaccination",
+        "sources": "V04",
+        "pmid": "10745238",
+        "doi": "10.1002/(sici)1096-9071(200005)61:1<85::aid-jmv14>3.0.co;2-h",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/10745238/",
+        "indexed": "yes",
+        "original_discovery": "no",
+        "original_all_pubmed": "no",
+        "original_combined": "no",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "added",
+        "query_ids": [
+          "vt1"
+        ],
+        "supplementary": [],
+        "occurrences": [],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U07220"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "unclear"
+        ],
+        "screening_reason": [
+          "A"
+        ],
+        "screening_status": "unclear",
+        "positive_screen": "",
+        "follow_up": "Check unresolved evidence"
+      },
+      {
+        "report_id": "M0483",
+        "family": "F0927",
+        "year": "2000",
+        "era": "1990–2009",
+        "pathway": "Assigned vaccination",
+        "sources": "V04",
+        "pmid": "10706057",
+        "doi": "10.1097/00007890-200002150-00023",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/10706057/",
+        "indexed": "yes",
+        "original_discovery": "no",
+        "original_all_pubmed": "no",
+        "original_combined": "no",
+        "discovery": "no",
+        "all_pubmed": "no",
+        "combined": "no",
+        "change": "missed",
+        "query_ids": [],
+        "supplementary": [],
+        "occurrences": [],
+        "in_frame": "no",
+        "screening_keys": [],
+        "screening_stage": [],
+        "screening_decision": [],
+        "screening_reason": [],
+        "screening_status": "absent",
+        "positive_screen": "",
+        "follow_up": "Check missed report"
+      },
+      {
+        "report_id": "M0075",
+        "family": "F0452",
+        "year": "2001",
+        "era": "1990–2009",
+        "pathway": "Assigned vaccination",
+        "sources": "V04",
+        "pmid": "11557327",
+        "doi": "10.1016/s0953-6205(01)00149-2",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11557327/",
+        "indexed": "yes",
+        "original_discovery": "no",
+        "original_all_pubmed": "no",
+        "original_combined": "no",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "added",
+        "query_ids": [
+          "vt2"
+        ],
+        "supplementary": [],
+        "occurrences": [],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U03371"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "unclear"
+        ],
+        "screening_reason": [
+          "A"
+        ],
+        "screening_status": "unclear",
+        "positive_screen": "",
+        "follow_up": "Check unresolved evidence"
+      },
+      {
+        "report_id": "M0894",
+        "family": "F1205",
+        "year": "2004",
+        "era": "1990–2009",
+        "pathway": "Assigned vaccination",
+        "sources": "V04",
+        "pmid": "15458281",
+        "doi": "10.1177/147323000403200506",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15458281/",
+        "indexed": "yes",
+        "original_discovery": "no",
+        "original_all_pubmed": "no",
+        "original_combined": "no",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "added",
+        "query_ids": [
+          "vt2"
+        ],
+        "supplementary": [],
+        "occurrences": [],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U02977"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "unclear"
+        ],
+        "screening_reason": [
+          "A"
+        ],
+        "screening_status": "unclear",
+        "positive_screen": "",
+        "follow_up": "Check unresolved evidence"
+      },
+      {
+        "report_id": "M0239",
+        "family": "F1315",
+        "year": "2005",
+        "era": "1990–2009",
+        "pathway": "Assigned vaccination",
+        "sources": "V04",
+        "pmid": "16303886",
+        "doi": "10.3121/cmr.3.4.214",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16303886/",
+        "indexed": "yes",
+        "original_discovery": "no",
+        "original_all_pubmed": "no",
+        "original_combined": "no",
+        "discovery": "no",
+        "all_pubmed": "no",
+        "combined": "no",
+        "change": "missed",
+        "query_ids": [],
+        "supplementary": [],
+        "occurrences": [],
+        "in_frame": "no",
+        "screening_keys": [],
+        "screening_stage": [],
+        "screening_decision": [],
+        "screening_reason": [],
+        "screening_status": "absent",
+        "positive_screen": "",
+        "follow_up": "Check missed report"
+      },
+      {
+        "report_id": "M0035",
+        "family": "F0247",
+        "year": "2006",
+        "era": "1990–2009",
+        "pathway": "Assigned vaccination",
+        "sources": "V04",
+        "pmid": "16288937",
+        "doi": "10.1016/j.vaccine.2005.10.007",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16288937/",
+        "indexed": "yes",
+        "original_discovery": "no",
+        "original_all_pubmed": "no",
+        "original_combined": "no",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "added",
+        "query_ids": [
+          "vt2"
+        ],
+        "supplementary": [],
+        "occurrences": [],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U06071"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "unclear"
+        ],
+        "screening_reason": [
+          "R"
+        ],
+        "screening_status": "unclear",
+        "positive_screen": "",
+        "follow_up": "Check unresolved evidence"
+      },
+      {
+        "report_id": "M0327",
+        "family": "F1479",
+        "year": "2007",
+        "era": "1990–2009",
+        "pathway": "Assigned vaccination",
+        "sources": "V04",
+        "pmid": "17304653",
+        "doi": "",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17304653/",
+        "indexed": "yes",
+        "original_discovery": "no",
+        "original_all_pubmed": "no",
+        "original_combined": "no",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "added",
+        "query_ids": [
+          "vt1",
+          "vt2"
+        ],
+        "supplementary": [],
+        "occurrences": [],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U01527"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "unclear"
+        ],
+        "screening_reason": [
+          "A"
+        ],
+        "screening_status": "unclear",
+        "positive_screen": "",
+        "follow_up": "Check unresolved evidence"
+      },
+      {
+        "report_id": "M0666",
+        "family": "F1297",
+        "year": "2007",
+        "era": "1990–2009",
+        "pathway": "Assigned vaccination",
+        "sources": "V04",
+        "pmid": "17612772",
+        "doi": "10.1590/s0074-02762007005000055",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17612772/",
+        "indexed": "yes",
+        "original_discovery": "no",
+        "original_all_pubmed": "no",
+        "original_combined": "no",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "added",
+        "query_ids": [
+          "vt2"
+        ],
+        "supplementary": [],
+        "occurrences": [],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U04049"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "unclear"
+        ],
+        "screening_reason": [
+          "A"
+        ],
+        "screening_status": "unclear",
+        "positive_screen": "",
+        "follow_up": "Check unresolved evidence"
+      },
+      {
+        "report_id": "M0118",
+        "family": "F1028",
+        "year": "2010",
+        "era": "2010 onward",
+        "pathway": "Assigned vaccination",
+        "sources": "V05",
+        "pmid": "20039974",
+        "doi": "10.1111/j.1742-1241.2009.02309.x",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/20039974/",
+        "indexed": "yes",
+        "original_discovery": "no",
+        "original_all_pubmed": "no",
+        "original_combined": "no",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "added",
+        "query_ids": [
+          "vt1",
+          "vt2"
+        ],
+        "supplementary": [],
+        "occurrences": [],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U02464"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "unclear"
+        ],
+        "screening_reason": [
+          "R"
+        ],
+        "screening_status": "unclear",
+        "positive_screen": "",
+        "follow_up": "Check unresolved evidence"
+      },
+      {
+        "report_id": "M0129",
+        "family": "F0132",
+        "year": "2010",
+        "era": "2010 onward",
+        "pathway": "Assigned vaccination",
+        "sources": "V05",
+        "pmid": "20586002",
+        "doi": "10.1007/s12325-010-0043-4",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/20586002/",
+        "indexed": "yes",
+        "original_discovery": "no",
+        "original_all_pubmed": "no",
+        "original_combined": "no",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "added",
+        "query_ids": [
+          "vt1",
+          "vt2"
+        ],
+        "supplementary": [],
+        "occurrences": [],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U01419"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "unclear"
+        ],
+        "screening_reason": [
+          "A"
+        ],
+        "screening_status": "unclear",
+        "positive_screen": "",
+        "follow_up": "Check unresolved evidence"
+      },
+      {
+        "report_id": "M0254",
+        "family": "F0672",
+        "year": "2010",
+        "era": "2010 onward",
+        "pathway": "Assigned vaccination",
+        "sources": "V04",
+        "pmid": "21067352",
+        "doi": "10.1086/657403",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21067352/",
+        "indexed": "yes",
+        "original_discovery": "no",
+        "original_all_pubmed": "no",
+        "original_combined": "no",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "added",
+        "query_ids": [
+          "vt2"
+        ],
+        "supplementary": [],
+        "occurrences": [],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U09437"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "unclear"
+        ],
+        "screening_reason": [
+          "A"
+        ],
+        "screening_status": "unclear",
+        "positive_screen": "",
+        "follow_up": "Check unresolved evidence"
+      },
+      {
+        "report_id": "M0314",
+        "family": "F1485",
+        "year": "2010",
+        "era": "2010 onward",
+        "pathway": "Assigned vaccination",
+        "sources": "V04|V09",
+        "pmid": "20802416",
+        "doi": "",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/20802416/",
+        "indexed": "yes",
+        "original_discovery": "no",
+        "original_all_pubmed": "no",
+        "original_combined": "no",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "added",
+        "query_ids": [
+          "vt1"
+        ],
+        "supplementary": [],
+        "occurrences": [],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U06523"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "unclear"
+        ],
+        "screening_reason": [
+          "A"
+        ],
+        "screening_status": "unclear",
+        "positive_screen": "",
+        "follow_up": "Check unresolved evidence"
+      },
+      {
+        "report_id": "M0715",
+        "family": "F0280",
+        "year": "2010",
+        "era": "2010 onward",
+        "pathway": "Assigned vaccination",
+        "sources": "V05",
+        "pmid": "20600478",
+        "doi": "10.1016/j.vaccine.2010.06.065",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/20600478/",
+        "indexed": "yes",
+        "original_discovery": "no",
+        "original_all_pubmed": "no",
+        "original_combined": "no",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "added",
+        "query_ids": [
+          "vt1",
+          "vt2"
+        ],
+        "supplementary": [],
+        "occurrences": [],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U06757"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "unclear"
+        ],
+        "screening_reason": [
+          "A"
+        ],
+        "screening_status": "unclear",
+        "positive_screen": "",
+        "follow_up": "Check unresolved evidence"
+      },
+      {
+        "report_id": "M0804",
+        "family": "F0276",
+        "year": "2010",
+        "era": "2010 onward",
+        "pathway": "Assigned vaccination",
+        "sources": "V08",
+        "pmid": "20412877",
+        "doi": "10.1016/j.vaccine.2010.04.006",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/20412877/",
+        "indexed": "yes",
+        "original_discovery": "no",
+        "original_all_pubmed": "no",
+        "original_combined": "no",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "added",
+        "query_ids": [
+          "vt1",
+          "vt2"
+        ],
+        "supplementary": [],
+        "occurrences": [],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U03811"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "unclear"
+        ],
+        "screening_reason": [
+          "A"
+        ],
+        "screening_status": "unclear",
+        "positive_screen": "",
+        "follow_up": "Check unresolved evidence"
+      },
+      {
+        "report_id": "M0048",
+        "family": "F0130",
+        "year": "2011",
+        "era": "2010 onward",
+        "pathway": "Assigned vaccination",
+        "sources": "V09",
+        "pmid": "21732013",
+        "doi": "10.1007/s10875-011-9563-1",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21732013/",
+        "indexed": "yes",
+        "original_discovery": "no",
+        "original_all_pubmed": "no",
+        "original_combined": "no",
+        "discovery": "no",
+        "all_pubmed": "no",
+        "combined": "no",
+        "change": "missed",
+        "query_ids": [],
+        "supplementary": [],
+        "occurrences": [],
+        "in_frame": "no",
+        "screening_keys": [],
+        "screening_stage": [],
+        "screening_decision": [],
+        "screening_reason": [],
+        "screening_status": "absent",
+        "positive_screen": "",
+        "follow_up": "Check missed report"
+      },
+      {
+        "report_id": "M0624",
+        "family": "F0696",
+        "year": "2014",
+        "era": "2010 onward",
+        "pathway": "Assigned vaccination",
+        "sources": "V07|V08",
+        "pmid": "25048848",
+        "doi": "10.1093/cid/ciu582",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25048848/",
+        "indexed": "yes",
+        "original_discovery": "no",
+        "original_all_pubmed": "no",
+        "original_combined": "no",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "added",
+        "query_ids": [
+          "vt1",
+          "vt2"
+        ],
+        "supplementary": [],
+        "occurrences": [],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U04296"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "unclear"
+        ],
+        "screening_reason": [
+          "A"
+        ],
+        "screening_status": "unclear",
+        "positive_screen": "",
+        "follow_up": "Check unresolved evidence"
+      },
+      {
+        "report_id": "M0260",
+        "family": "F0330",
+        "year": "2015",
+        "era": "2010 onward",
+        "pathway": "Assigned vaccination",
+        "sources": "V07",
+        "pmid": "26519549",
+        "doi": "10.1016/j.vaccine.2015.10.088",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26519549/",
+        "indexed": "yes",
+        "original_discovery": "no",
+        "original_all_pubmed": "no",
+        "original_combined": "no",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "added",
+        "query_ids": [
+          "vt1",
+          "vt2"
+        ],
+        "supplementary": [],
+        "occurrences": [],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U08308"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "unclear"
+        ],
+        "screening_reason": [
+          "R"
+        ],
+        "screening_status": "unclear",
+        "positive_screen": "",
+        "follow_up": "Check unresolved evidence"
+      },
+      {
+        "report_id": "M0371",
+        "family": "F0327",
+        "year": "2015",
+        "era": "2010 onward",
+        "pathway": "Assigned vaccination",
+        "sources": "V07",
+        "pmid": "25980426",
+        "doi": "10.1016/j.vaccine.2015.05.003",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25980426/",
+        "indexed": "yes",
+        "original_discovery": "no",
+        "original_all_pubmed": "no",
+        "original_combined": "no",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "added",
+        "query_ids": [
+          "vt1",
+          "vt2"
+        ],
+        "supplementary": [],
+        "occurrences": [],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U00846"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "unclear"
+        ],
+        "screening_reason": [
+          "R"
+        ],
+        "screening_status": "unclear",
+        "positive_screen": "",
+        "follow_up": "Check unresolved evidence"
+      },
+      {
+        "report_id": "M0914",
+        "family": "F0329",
+        "year": "2015",
+        "era": "2010 onward",
+        "pathway": "Assigned vaccination",
+        "sources": "V07",
+        "pmid": "26431983",
+        "doi": "10.1016/j.vaccine.2015.09.010",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26431983/",
+        "indexed": "yes",
+        "original_discovery": "no",
+        "original_all_pubmed": "no",
+        "original_combined": "no",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "added",
+        "query_ids": [
+          "vt1",
+          "vt2"
+        ],
+        "supplementary": [],
+        "occurrences": [],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U06585"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "unclear"
+        ],
+        "screening_reason": [
+          "A"
+        ],
+        "screening_status": "unclear",
+        "positive_screen": "",
+        "follow_up": "Check unresolved evidence"
+      },
+      {
+        "report_id": "M0528",
+        "family": "F0608",
+        "year": "2016",
+        "era": "2010 onward",
+        "pathway": "Assigned vaccination",
+        "sources": "V08",
+        "pmid": "27153158",
+        "doi": "10.1080/21645515.2016.1149276",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27153158/",
+        "indexed": "yes",
+        "original_discovery": "no",
+        "original_all_pubmed": "no",
+        "original_combined": "no",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "added",
+        "query_ids": [
+          "vt1",
+          "vt2"
+        ],
+        "supplementary": [],
+        "occurrences": [],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U04824"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "unclear"
+        ],
+        "screening_reason": [
+          "U"
+        ],
+        "screening_status": "unclear",
+        "positive_screen": "",
+        "follow_up": "Check unresolved evidence"
+      },
+      {
+        "report_id": "M0868",
+        "family": "F0880",
+        "year": "2016",
+        "era": "2010 onward",
+        "pathway": "Assigned vaccination",
+        "sources": "I07",
+        "pmid": "27419180",
+        "doi": "10.1093/ofid/ofw108",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27419180/",
+        "indexed": "yes",
+        "original_discovery": "no",
+        "original_all_pubmed": "no",
+        "original_combined": "no",
+        "discovery": "no",
+        "all_pubmed": "no",
+        "combined": "no",
+        "change": "missed",
+        "query_ids": [],
+        "supplementary": [],
+        "occurrences": [],
+        "in_frame": "no",
+        "screening_keys": [],
+        "screening_stage": [],
+        "screening_decision": [],
+        "screening_reason": [],
+        "screening_status": "absent",
+        "positive_screen": "",
+        "follow_up": "Check missed report"
+      },
+      {
+        "report_id": "M0037",
+        "family": "F0991",
+        "year": "2024",
+        "era": "2010 onward",
+        "pathway": "Assigned vaccination",
+        "sources": "V10",
+        "pmid": "38140806",
+        "doi": "10.1111/apa.17070",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38140806/",
+        "indexed": "yes",
+        "original_discovery": "no",
+        "original_all_pubmed": "no",
+        "original_combined": "no",
+        "discovery": "no",
+        "all_pubmed": "no",
+        "combined": "no",
+        "change": "missed",
+        "query_ids": [],
+        "supplementary": [],
+        "occurrences": [],
+        "in_frame": "no",
+        "screening_keys": [],
+        "screening_stage": [],
+        "screening_decision": [],
+        "screening_reason": [],
+        "screening_status": "absent",
+        "positive_screen": "",
+        "follow_up": "Check missed report"
+      }
+    ]
+  },
   "phase_review": [
     {
       "case_id": "H0001",

@@ -7,12 +7,11 @@ from datetime import datetime, timezone
 from hashlib import sha256
 import json
 from pathlib import Path
-import re
 
 import benchmark as b
 from catalog import DATA, ROOT, require
 from materials import private
-from recheck_searches import NCBI, PUBMED_LIMIT, request
+from recheck_searches import NCBI, PUBMED_LIMIT, request, validate_pubmed_page
 from screening import as_csv
 
 PLAN = ROOT / 'docs/supplementary-screen.md'
@@ -38,6 +37,7 @@ def now():
 
 
 def validate_query(result, ids):
+    validate_pubmed_page(result, ids)
     require(
         not result.get('ERROR')
         and not result.get('errorlist')
@@ -48,12 +48,7 @@ def validate_query(result, ids):
         result.get('querytranslation') and 0 < int(result['count']) <= LIMIT,
         'Review query translation or size',
     )
-    require(
-        int(result.get('retstart', -1)) == 0
-        and len(ids) == len(set(ids)) == int(result['count'])
-        and all(re.fullmatch('[1-9][0-9]*', v) for v in ids),
-        'Invalid, truncated or duplicated PubMed identifiers',
-    )
+    require(len(ids) == len(set(ids)), 'Duplicated PubMed identifiers')
 
 
 def collect(target, fetch=request):
@@ -132,7 +127,7 @@ def verify(folder):
     for name, term in TERMS.items():
         item = log['queries'][name]
         validate_query(
-            dict(querytranslation=item['translation'], count=item['reported'], retstart=0), grouped[name]
+            dict(querytranslation=item['translation'], count=item['reported'], retstart=0), sorted(grouped[name])
         )
         require(
             term == item['term'] and item['sha256'] == hash_ids(grouped[name]), 'Query or membership changed'

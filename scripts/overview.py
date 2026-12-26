@@ -5,7 +5,7 @@ import csv
 import io
 
 from catalog import require
-from render import GENERATED, comparison_totals, table
+from render import GENERATED, benchmark_summary, comparison_totals, table
 from screening import record_key
 
 
@@ -71,6 +71,10 @@ def report(d, recovery_csv):
         'Recheck original and later searches',
     )
     recovered = sum(r['found_by_query'] == 'yes' for r in misses)
+    expanded = d['expanded_search']
+    known = expanded['known']
+    require((known['original'],known['denominator'],known['expanded'])==(found,total,found+recovered),
+            'Known-panel retrieval disagrees with the original or recovery ledger')
     h = d['host_collection']
     assessed = h['samples'] - h['paired_not_assessed']
     paired = Counter()
@@ -115,7 +119,8 @@ def report(d, recovery_csv):
                 '## What did the review cover?',
                 '**Eligibility.** We looked for repeated human host measurements in the same participants after controlled seasonal influenza A infection, trial-assigned influenza vaccination or both. '
                 'Vaccination alone can qualify. Self-selected vaccination, natural experiments and natural exposure alone fall outside the [protocol](../docs/protocol.md).',
-                f'**Methods.** The main search used {len(d["queries"])} queries and [supplementary routes](../docs/search-validation.md). '
+                f'**Methods.** The original main search used {len(d["queries"])} queries and [supplementary routes](../docs/search-validation.md). '
+                f'The {len(expanded["queries"])} routine queries now include two wider vaccination searches. '
                 'AI agents screened titles and summaries, then read the best available material in pairs with a third agent for differences. '
                 'Available material ranged from title or missing-text records to complete articles. '
                 f'The review recorded **{d["human_readings"]:,} human readings**. Agreement between agents cannot establish accuracy.',
@@ -127,10 +132,20 @@ def report(d, recovery_csv):
                 f'These comprise {paths["infection"]} controlled infection, {paths["vaccine_then_infection"]} vaccination followed by controlled infection and {paths["vaccine"]} assigned vaccination alone. '
                 'The [period review](phase-review.md) and [within-person assessment](repeat-evidence.md) narrow the infection evidence further.',
                 '## What might the search have missed?',
+                f'**[Fresh benchmark](expanded-benchmark.md)** · {benchmark_summary(d)} '
+                'No original match was lost. Every [miss](benchmark-misses.csv) involved assigned vaccination. '
+                'The small number of eligible infection reports limits interpretation.',
+                table(['Pathway','Eligible','Original combined','Expanded combined'],
+                      [[r['group'],r['denominator'],r['original'],r['expanded']] for r in expanded['pathways']]),
+                f'Of {expanded["fresh"]["expanded"]} retrieved reports, {expanded["screening"].get("positive",0)} '
+                'had a positive decision in one of the earlier screening ledgers. The '
+                f'[{len(expanded["follow_up"])} reports for follow-up](benchmark-follow-up.csv) include misses and '
+                'retrieved reports with unresolved evidence or conflicting decisions. The original votes remain intact.',
                 f'The original routes located [**{found} of {total} external reports**](reference-coverage.md) in a frozen retrospective comparison. '
                 'The only controlled infection report lacked a confirmed PMID. This panel cannot estimate retrieval for indexed controlled infection studies. '
                 f'[Two vaccine searches](reference-recovery.md) retrieved {recovered} of the {len(misses)} known misses after the team saw them. '
-                'That result cannot validate the amended strategy or establish [screening sensitivity](../docs/ai-screening.md).',
+                f'Replaying all expanded routes on those known reports gave {known["expanded"]} of {total}. '
+                'That diagnostic cannot validate the amended strategy or establish [screening sensitivity](../docs/ai-screening.md).',
                 f'The [additional screen](additional-review.md) lists {len(extra):,} provisional reports after publication holds. '
                 'They have a different evidence standard. Keep them separate from the main totals and check [publication notices](publication-status.md) before reuse.',
                 '## What can be reproduced?',

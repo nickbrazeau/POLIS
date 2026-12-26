@@ -1,0 +1,13 @@
+report_id,family,year,era,pathway,sources,pmid,doi,url,indexed,original_discovery,original_all_pubmed,original_combined,discovery,all_pubmed,combined,change,query_ids,supplementary,occurrences,in_frame,screening_keys,screening_stage,screening_decision,screening_reason,screening_status,positive_screen,follow_up
+M0187,F1389,1977,before 1990,Assigned vaccination,V04,859489,10.5694/j.1326-5377.1977.tb130704.x,https://pubmed.ncbi.nlm.nih.gov/859489/,yes,no,no,no,no,no,no,missed,,,,no,,,,,absent,,Check missed report
+M0418,F0777,1977,before 1990,Assigned vaccination,V01,564376,10.1093/infdis/136.supplement_3.s652,https://pubmed.ncbi.nlm.nih.gov/564376/,yes,no,no,no,no,no,no,missed,,,,no,,,,,absent,,Check missed report
+M0231,F0905,1994,1990–2009,Assigned vaccination,V04,7912086,10.1097/00002030-199404000-00008,https://pubmed.ncbi.nlm.nih.gov/7912086/,yes,no,no,no,no,no,no,missed,,,,no,,,,,absent,,Check missed report
+M0445,F0178,1995,1990–2009,Assigned vaccination,V03,8525683,10.1016/0264-410x(95)00016-t,https://pubmed.ncbi.nlm.nih.gov/8525683/,yes,no,no,no,no,no,no,missed,,,,no,,,,,absent,,Check missed report
+M0343,F0554,1996,1990–2009,Assigned vaccination,V04,8625509,10.1046/j.1365-2249.1996.25732.x,https://pubmed.ncbi.nlm.nih.gov/8625509/,yes,no,no,no,no,no,no,missed,,,,no,,,,,absent,,Check missed report
+M0117,F0908,1998,1990–2009,Assigned vaccination,V04,9863863,10.1097/00002030-199817000-00002,https://pubmed.ncbi.nlm.nih.gov/9863863/,yes,no,no,no,no,no,no,missed,,,,no,,,,,absent,,Check missed report
+M0282,F0673,1998,1990–2009,Assigned vaccination,V04,9643372,10.1089/aid.1998.14.727,https://pubmed.ncbi.nlm.nih.gov/9643372/,yes,no,no,no,no,no,no,missed,,,,no,,,,,absent,,Check missed report
+M0483,F0927,2000,1990–2009,Assigned vaccination,V04,10706057,10.1097/00007890-200002150-00023,https://pubmed.ncbi.nlm.nih.gov/10706057/,yes,no,no,no,no,no,no,missed,,,,no,,,,,absent,,Check missed report
+M0239,F1315,2005,1990–2009,Assigned vaccination,V04,16303886,10.3121/cmr.3.4.214,https://pubmed.ncbi.nlm.nih.gov/16303886/,yes,no,no,no,no,no,no,missed,,,,no,,,,,absent,,Check missed report
+M0048,F0130,2011,2010 onward,Assigned vaccination,V09,21732013,10.1007/s10875-011-9563-1,https://pubmed.ncbi.nlm.nih.gov/21732013/,yes,no,no,no,no,no,no,missed,,,,no,,,,,absent,,Check missed report
+M0868,F0880,2016,2010 onward,Assigned vaccination,I07,27419180,10.1093/ofid/ofw108,https://pubmed.ncbi.nlm.nih.gov/27419180/,yes,no,no,no,no,no,no,missed,,,,no,,,,,absent,,Check missed report
+M0037,F0991,2024,2010 onward,Assigned vaccination,V10,38140806,10.1111/apa.17070,https://pubmed.ncbi.nlm.nih.gov/38140806/,yes,no,no,no,no,no,no,missed,,,,no,,,,,absent,,Check missed report

@@ -43,8 +43,15 @@ extra_ban = re.compile(
 )
 
 
-def excerpt(data, extra=None):
-    from reference_sources import REGISTRY
+# Additional exclusions applied only in the second external assignment.
+expanded_ban = re.compile(
+    r'(?i)(?:[∧×]|\d+\s*(?:micrograms?|micrograms? per|microli(?:tres?|ters?)|units?\b)|\b(?:dissemination|spread|evolution|dose|inocul\w*|infectious doses?|dilution|stock|intravenous|production|shedding|viral load|pharmacokinetics?|concentrations? of vaccine|plaque.forming|RNA copies|ID50|intravenously|nasally|efficiency of infection|transmissibility)\b)'
+)
+
+
+def excerpt(data, extra=None, *, expanded=False):
+    # Reconstruct the historical masking rule even when future linkage rules change.
+    from reference_sources import FIRST_REGISTRY as REGISTRY
 
     parts = []
 
@@ -52,6 +59,7 @@ def excerpt(data, extra=None):
         text = cleaned(evidence)
         if (
             not text
+            or (expanded and expanded_ban.search(text))
             or extra_ban.search(text)
             or re.search(
                 r'(?i)\b(?:inoculat|risk factor|enhanced susceptibility|droplet|laboratory method|inoculum|vial|replicat|resistan|virulen|aerosol|evade|immune escape|preparation|concentration|dilution|lethal|engineer|construct|variants?|exposure to .+? strain|viruses? (?:was|were) (?:prepared|administered|given)|amino.acid|purification|pathogeni|experimental conditions|immunization protocol|saline|dispens|formulation contained|incubation time|stocks? of|broth|directly into|nasopharyngeal instill|atomizer|sprayed|nasally|instillat|vaccine was prepared|transgenic|molecular basis|titration|intramuscul|administered (?:as|in|at|via)|recombin|optimization|antigenic determinants?|viral burden|emerging strain|antigenic properties|adaptation|transpos|gene therapy|reverse.transcript)',

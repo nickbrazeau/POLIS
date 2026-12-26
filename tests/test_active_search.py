@@ -82,6 +82,12 @@ class ActiveSearch(unittest.TestCase):
             self.assertEqual(send.call_args.args[1]['retmax'], 9999)
         for invalid in [
             {'retstart': '1'},
+            {'retstart': 0.5},
+            {'count': 6986.5},
+            {'count': '3', 'idlist': '123'},
+            {'count': '3', 'idlist': {'1': 0, '2': 0, '3': 0}},
+            {'count': '3', 'idlist': [1, 2, 3]},
+            {'count': '1', 'idlist': [None]},
             {'count': '10000'},
             {'idlist': identifiers[:-1]},
             {'idlist': identifiers[:-1] + ['1']},

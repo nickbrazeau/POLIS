@@ -1,10 +1,14 @@
 # Verification and maintenance record
 
-**Edition 2026-12-26.28 · 26 December 2026 UTC** · [Changes](../CHANGELOG.md) · [Reporting gaps](reporting.md) · [Running the checks](update.md)
+**Edition 2026-12-26.29 · 26 December 2026 UTC** · [Changes](../CHANGELOG.md) · [Reporting gaps](reporting.md) · [Running the checks](update.md)
 
 The edition is a proposed amendment to a public evidence map. A clean rebuild establishes that the files agree. It does not verify every factual judgment in them. Only AI agents have voted. There is no prospective registration, human sign-off, release DOI or blanket permission for reuse.
 
 ## Checks added on 26 December
+
+- Replay the [expanded benchmark](../catalog/expanded-benchmark.md) from two matching 48-query captures, 1,204 citation occurrences, 699 review packets, 1,431 decisions and both locked comparisons. A separate AI reviewer reconstructed the sampling ranks and exposure exclusions. Another independently joined the public identifiers and confirmed all three new comparisons and the original result. Test incomplete retrieval, reused votes, alias conflicts, empty denominators, changed timestamps, evidence pointers, source omissions, sample contamination and tampered scores.
+- Rebuild all 938 external citations, 699 masked files and 4,574 evidence locations from 81 retained responses. Check the six Europe PMC responses supporting 20 aliases, the original DOI evidence and the [later identity checks](../data/review/history/2026-12-26.29/diagnostics/identity.json). Verify that the additional aliases, registration links and earlier study groups leave the sampling and eligible family counts unchanged. Repeat the earlier checks on 13,602 PubMed citations and the first 708 external citations using their original field and masking rules.
+- Check [restricted clause matches](../catalog/benchmark-clauses.csv) and two independent count-only requests for each workload measure. Neither can supply a hit. In the offline browser, compare all pathways and publication periods, export both search tables, filter the follow-up list and compare the exported misses with the public CSV.
 
 - Independently reconstruct the [executive summary](../catalog/overview.md) from the public records. An AI reviewer checked the three selections, six repeated counts and both sample groups. Correct the guidance on the initial eligibility filter. This earlier table contains a suspended publication that is absent from the current selections. Test for missing or conflicting denominators, suspension, removal of selections and inconsistent source group totals.
 

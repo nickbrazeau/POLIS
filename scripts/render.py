@@ -104,7 +104,7 @@ def review_steps(d):
     flow = d['review_status']
     stages = flow['stages']
     headline = (
-        f'Last search {d["search_run"]["finished_utc"][:10]} UTC · {fmt(flow["records"])} records · '
+        f'Last search {d["search_run"]["finished_utc"][:10]} UTC · Main review · {fmt(flow["records"])} records · '
         f'{fmt(flow["included"])} included · {fmt(flow["excluded"])} excluded · {fmt(flow["pending"])} unresolved'
     )
     checks = Counter(r['finding'] for r in d.get('population_checks', ()))
@@ -139,9 +139,7 @@ def review_steps(d):
         ('Best available evidence', full_status(d)),
         (
             'Search validation',
-            ('The original search located {}/{} external reports, mostly vaccine studies. '
-             'No prospective validation or specialist review.').format(*comparison_totals())
-            if d.get('assessments') else 'Development checks only.',
+            benchmark_summary(d),
         ),
         ('Extraction', extraction),
         ('Study and release appraisal', appraisal + caution),
@@ -367,6 +365,21 @@ def comparison_totals():
     return sum(row['combined'] for row in observed), len(observed)
 
 
+def benchmark_summary(d):
+    if d.get('expanded_search'):
+        fresh = d['expanded_search']['fresh']
+        return (
+            f'The expanded routes found {fresh["expanded"]}/{fresh["denominator"]} fresh reports '
+            f'({float(fresh["expanded_pct"]):.1f}%). The original routes found '
+            f'{fresh["original"]}/{fresh["denominator"]}. The combined target is {fresh["goal_pct"]}%.'
+        )
+    if d.get('assessments'):
+        return 'The original search located {}/{} external reports. No prospective validation.'.format(
+            *comparison_totals()
+        )
+    return 'Development checks only.'
+
+
 def evidence_summary(d):
     """Recompute decision-sensitive totals from the current assessment and source records."""
     if not d.get('denominators'):
@@ -398,10 +411,13 @@ def evidence_summary(d):
            f"Both initial readers supported {fmt(sum(r['both_readers_explicit']=='yes' for r in explicit))} of these. "
            f"Among the {fmt(len(explicit))}, {fmt(sum(r['repeat_count_available']=='yes' for r in explicit))} also have a retained count of people assessed repeatedly. "
            "[Find related records by POLIS ID](catalog/controlled-index.md)."] if phase and 'repeat_review' in d else []),
-        f"**[Search coverage is limited](catalog/reference-coverage.md).** The original search and its supplementary routes found "
-        f"{located} of {total} eligible reports in a retrospective comparison. All indexed examples concerned vaccination. "
-        "The comparison cannot establish coverage for controlled infection. "
-        "The [follow-up search](catalog/reference-recovery.md) used the known gaps to revise the terms.",
+        *([f"**[New search benchmark](catalog/expanded-benchmark.md)** · Both wider vaccination searches are now routine. "
+           f"The original routes found [{located} of {total} known reports](catalog/reference-coverage.md). "
+           f"The expanded routes found {d['expanded_search']['known']['expanded']} of {total} after revision. "
+           "Only the fresh panel tests the revision. It includes just three controlled infection reports and "
+           "one sequential report. All [remaining misses](catalog/benchmark-misses.csv) concern assigned vaccination. "
+           "The [screening follow-up](catalog/benchmark-follow-up.csv) also lists retrieved reports with conflicting or incomplete decisions."]
+          if 'expanded_search' in d else [f"**[Original search coverage](catalog/reference-coverage.md)** · {located} of {total} eligible reports."]),
         *(["**[Additional literature](catalog/additional-review.md)** · After publication holds, "
            f"{fmt(len(d['additional_publications']))} [provisional reports](catalog/additional-inclusions.csv) "
            "have support from selected excerpts, including "
@@ -807,7 +823,11 @@ def main_catalog(d):
             ],
         ),
         '## Review progress',
-        f'The {metrics["queries"]} saved searches returned {fmt(metrics["raw_search_hits"])} query matches and '
+        *([f'**[Expanded search](expanded-benchmark.md)** · {benchmark_summary(d)} '
+           f'The {len(d["expanded_search"]["queries"])} routine searches produced '
+           f'[{fmt(d["expanded_search"]["hits"])} distinct identifiers](search-screening.csv) across the two screening ledgers.'
+           ] if 'expanded_search' in d else []),
+        f'The original {metrics["queries"]} searches returned {fmt(metrics["raw_search_hits"])} query matches and '
         f'{fmt(metrics["distinct_hits"])} distinct database–identifier pairs. The [independent screening queue](screening.csv) '
         f'also accounts for {fmt(flow["supplemental"])} additional identifiers. Multiple identifiers can represent one study.',
         table(
@@ -816,8 +836,8 @@ def main_catalog(d):
         ),
         f'Independent review has resolved {fmt(flow["included"])} inclusions and {fmt(flow["excluded"])} exclusions at the record level. '
         f'{fmt(flow["pending"])} records remain open, including unclear and unavailable evidence. Curated leads and preliminary archive or registry decisions remain separate from formal screening.',
-        '[Screening progress](review-progress.md) · [Exact queries](../data/review/queries.csv) · [Identifier ledger](../data/review/hits.csv) · '
-        '[Search log](../data/review/run.json) · [Trial triage](../data/review/trials.csv) · [Repository triage](../data/review/repository_screen.csv)',
+        '[Screening progress](review-progress.md) · [Original queries](../data/review/queries.csv) · [Original identifier ledger](../data/review/hits.csv) · '
+        '[Original search log](../data/review/run.json) · [Trial triage](../data/review/trials.csv) · [Repository triage](../data/review/repository_screen.csv)',
         '[Release appraisals](appraisals.md) · [AI source checks](population-checks.md) · [Population definitions](populations.md) · [Population locators](../data/counts.csv) · [Corrections](../data/review/corrections.csv) · '
         '[Publication updates](../data/review/notices.csv) · [Release permissions](../data/review/access.csv) · '
         '[Aggregate metadata checks](../data/review/metadata_audit.json)',
