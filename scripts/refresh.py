@@ -9,7 +9,7 @@ import json
 from pathlib import Path
 import sys
 
-from catalog import DATA, read_table, indexed, require
+from catalog import catalog, read_table, indexed, require
 from recheck_searches import check_grouping, search, NCBI, TRIALS, EBI, DATACITE, ENTREZ
 
 ENDPOINT = {
@@ -178,6 +178,8 @@ def capture(queries, previous, destination, *, fetch=None, clock=now, baseline=N
 
 
 def main():
+    from active_search import load
+
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
         'destination', type=Path, help='Use a new working directory outside the release files'
@@ -185,17 +187,20 @@ def main():
     parser.add_argument(
         '--queries',
         type=Path,
-        default=DATA / 'review/queries.csv',
         help='Optional edited query table for a protocol amendment',
+    )
+    parser.add_argument(
+        '--original', action='store_true', help='Use the archived 46-query screening baseline'
     )
     args = parser.parse_args()
     try:
+        baseline = catalog() if args.original else load()
         return capture(
-            read_table(args.queries),
-            read_table(DATA / 'review/hits.csv'),
+            read_table(args.queries) if args.queries else baseline['queries'],
+            baseline['hits'],
             args.destination,
-            baseline=read_table(DATA / 'review/queries.csv'),
-            old_run=json.loads((DATA / 'review/run.json').read_text(encoding='utf-8')),
+            baseline=baseline['queries'],
+            old_run=baseline['search_run'],
         )
     except (OSError, ValueError) as err:
         parser.error(str(err))

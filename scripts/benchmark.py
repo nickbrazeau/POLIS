@@ -333,7 +333,14 @@ def utc_today():
     return datetime.now(timezone.utc).date()
 
 
+def original_strategy(plan):
+    """Allow an exact replay of a locked legacy plan without making it the default."""
+    return plan.get('strategy_sha256') == strategy_hash(read_table(DATA / 'review/queries.csv'))
+
+
 def check_plan(folder):
+    from active_search import definitions
+
     plan = json.loads((folder / 'plan.json').read_text(encoding='utf-8'))
     for key in (
         'scope_version',
@@ -347,7 +354,8 @@ def check_plan(folder):
     require(
         cutoff.isoformat() == plan['index_cutoff'] and cutoff <= utc_today(), 'Invalid index cutoff'
     )
-    check_strategy(plan, read_table(DATA / 'review/queries.csv'))
+    if not original_strategy(plan):
+        check_strategy(plan, definitions())
     methods = plan.get('supplementary_methods')
     require(
         isinstance(methods, dict)
@@ -362,6 +370,8 @@ def check_plan(folder):
 
 
 def prepare(folder):
+    from active_search import definitions
+
     folder.mkdir(parents=True, exist_ok=False)
     for name, header in [
         ('panel.csv', PANEL),
@@ -375,13 +385,15 @@ def prepare(folder):
         index_cutoff='',
         independence_check='',
         strategy_reference='',
-        strategy_sha256=strategy_hash(read_table(DATA / 'review/queries.csv')),
+        strategy_sha256=strategy_hash(definitions()),
         supplementary_methods={},
     )
     (folder / 'plan.json').write_text(json.dumps(plan, indent=2) + '\n', encoding='utf-8')
 
 
 def main():
+    from active_search import load
+
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('action', choices=('prepare', 'freeze', 'score'))
     parser.add_argument('folder', type=Path)
@@ -402,7 +414,7 @@ def main():
             print('Record this digest independently before revealing results', digest)
             return
         require(args.digest == digest, 'Reference set differs from the external freeze digest')
-        d = catalog()
+        d = catalog() if original_strategy(plan) else load()
         check_strategy(plan, d['queries'])
         require(
             d['snapshot']['scope_version'] == plan['scope_version'],

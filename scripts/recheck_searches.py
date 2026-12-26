@@ -2,7 +2,7 @@
 """Replay the saved bibliographic queries and report changes to the identifier sets.
 
 Reads public metadata only. Does not edit the pinned snapshot or classify new hits.
-Pass query IDs to check a subset. The default is all saved queries.
+Pass query IDs to check a subset. The default includes both broad vaccine routes.
 """
 
 import argparse
@@ -22,6 +22,7 @@ TRIALS = 'https://clinicaltrials.gov/api/v2/studies'
 EBI = 'https://www.ebi.ac.uk/'
 DATACITE = 'https://api.datacite.org/dois'
 ENTREZ = {'PubMed': 'pubmed', 'GEO DataSets': 'gds', 'BioProject': 'bioproject'}
+PUBMED_LIMIT = 9999
 
 
 def request(base, params, *, with_headers=False):
@@ -56,9 +57,10 @@ def complete(ids, count, label):
 
 
 def ncbi(db, term, details=None):
-    # 5,000 was the original search ceiling. A larger future set needs an explicit review.
+    # Both broad vaccine routes exceed 5,000. Never accept a partial first page.
+    limit = PUBMED_LIMIT if db == 'pubmed' else 5000
     result = request(
-        NCBI + 'esearch.fcgi', {'db': db, 'term': term, 'retmode': 'json', 'retmax': 5000}
+        NCBI + 'esearch.fcgi', {'db': db, 'term': term, 'retmode': 'json', 'retmax': limit}
     )['esearchresult']
     require(
         not result.get('ERROR') and not result.get('errorlist'),
@@ -71,6 +73,11 @@ def ncbi(db, term, details=None):
         details['translation'] = result['querytranslation']
     n, ids = int(result['count']), result['idlist']
     if db == 'pubmed':
+        require(
+            0 <= n <= limit and int(result.get('retstart', -1)) == 0
+            and all(re.fullmatch('[1-9][0-9]*', k) for k in ids),
+            'Oversized, offset or invalid PubMed result. Check partitions before promotion.',
+        )
         return complete(ids, n, db)
     complete(ids, n, db)
     field = 'accession' if db == 'gds' else 'project_acc'
@@ -234,7 +241,8 @@ def compare(d, only=()):
     failed, changed = 0, 0
     for qid in only or queries:
         try:
-            live = search(queries[qid])
+            details = {}
+            live = search(queries[qid], details)
         except (OSError, ValueError, KeyError, TypeError, IndexError, AttributeError) as exc:
             print(f'{qid} incomplete ({exc}). Saved results unchanged.', file=sys.stderr, flush=True)
             failed += 1
@@ -244,11 +252,14 @@ def compare(d, only=()):
             f'{qid}  {len(old)} saved  {len(live)} live  +{len(live - old)}  -{len(old - live)}',
             flush=True,
         )
-        if live != old:
+        before = d.get('search_run', {}).get('queries', {}).get(qid, {})
+        translated = before.get('translation') != details.get('translation')
+        if live != old or translated:
             changed += 1
             print(
                 json.dumps(
-                    {'query_id': qid, 'added': sorted(live - old), 'removed': sorted(old - live)}
+                    {'query_id': qid, 'added': sorted(live - old), 'removed': sorted(old - live),
+                     'translation_changed': translated}
                 ),
                 flush=True,
             )
@@ -257,10 +268,13 @@ def compare(d, only=()):
 
 
 def main():
+    from active_search import load
+
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('ids', nargs='*', help='Query IDs from data/review/queries.csv')
+    parser.add_argument('ids', nargs='*', help='Query IDs from the selected search')
+    parser.add_argument('--original', action='store_true', help='Compare the 46 archived queries only')
     args = parser.parse_args()
-    d = catalog()
+    d = catalog() if args.original else load()
     unknown = set(args.ids) - {r['query_id'] for r in d['queries']}
     if unknown:
         parser.error(f'Unknown query IDs {sorted(unknown)}')

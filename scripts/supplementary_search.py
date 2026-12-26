@@ -12,7 +12,7 @@ import re
 import benchmark as b
 from catalog import DATA, ROOT, require
 from materials import private
-from recheck_searches import NCBI, request
+from recheck_searches import NCBI, PUBMED_LIMIT, request
 from screening import as_csv
 
 PLAN = ROOT / 'docs/supplementary-screen.md'
@@ -26,7 +26,7 @@ TERMS = {
 }
 RECORDS = ('pmid', 'queries')
 ENDPOINT = NCBI + 'esearch.fcgi'
-LIMIT = 9999
+LIMIT = PUBMED_LIMIT
 
 
 def hash_ids(ids):
