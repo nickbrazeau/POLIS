@@ -12,6 +12,7 @@ import population_checks
 import field_audit
 import review_report
 import supplement_report
+import title_audit
 from figure import render_figure
 from render import (
     compact,
@@ -96,6 +97,7 @@ def products(d):
     out.update(review_report.products(d))
     if d.get('assessments'):
         out.update(supplement_report.products(d, queue))
+        out.update(title_audit.products(d))
     out['catalog/SHA256SUMS'] = checksums(out)
     return out
 

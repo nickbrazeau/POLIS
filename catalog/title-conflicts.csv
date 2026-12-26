@@ -1,0 +1,10 @@
+database,identifier,url,stratum,original,original_reason,original_group,archived_outcome,archived_evidence,evidence,answer_1,locator_1,answer_2,locator_2,signal,follow_up
+PubMed,22039424,https://pubmed.ncbi.nlm.nih.gov/22039424/,,advance,,infection_profile,include,article excerpts,title and summary,L,S,L,S,both exclude,no
+PubMed,26148331,https://pubmed.ncbi.nlm.nih.gov/26148331/,,advance,,vaccine_other,include,article excerpts,title and summary,L,S,L,S,both exclude,no
+PubMed,27707932,https://pubmed.ncbi.nlm.nih.gov/27707932/,,advance,,infection_other,include,article excerpts,title and summary,L,B,L,B,both exclude,no
+PubMed,28846502,https://pubmed.ncbi.nlm.nih.gov/28846502/,,advance,,unclear,include,article excerpts,title and summary,E,S,E,S,both exclude,no
+PubMed,34938285,https://pubmed.ncbi.nlm.nih.gov/34938285/,,advance,,vaccine_other,include,article excerpts,title and summary,E,B,E,B,both exclude,no
+PubMed,35028607,https://pubmed.ncbi.nlm.nih.gov/35028607/,,advance,,vaccine_other,include,article excerpts,title and summary,L,B,L,B,both exclude,no
+PubMed,36400089,https://pubmed.ncbi.nlm.nih.gov/36400089/,,advance,,vaccine_other,include,abstract,title and summary,L,B,L,B,both exclude,no
+PubMed,36465279,https://pubmed.ncbi.nlm.nih.gov/36465279/,,advance,,infection_profile,include,article excerpts,title and summary,L,S,L,S,both exclude,no
+PubMed,42947258,https://pubmed.ncbi.nlm.nih.gov/42947258/,,advance,,vaccine_other,include,article excerpts,title and summary,E,B,E,B,both exclude,no

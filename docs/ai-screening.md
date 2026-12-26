@@ -32,6 +32,10 @@ The [grouping rules](../scripts/ai_focus.py) first defer pairs agreeing on no ex
 
 The models agreed on exposure for 1,910 of 1,999 records. Shared training, common instructions, incomplete text and a single provider allow correlated errors. Agreement does not establish accuracy. Neither model’s estimates of participants or visits supply the sample counts below.
 
+## Independent check after the title screen
+
+Two separate Codex agents re-read all 3,969 original title files with the [new instructions](title-audit.md). The first 100 reproduced the frozen practice materials with 50 randomly selected and 50 enriched cases. Neither reader saw the previous decisions. [Agreement and differences](../catalog/title-audit.md) are reported separately by sample. These AI judgments have no human reference standard. The [flag list](../catalog/title-flags.csv) includes seven plausible and 78 uncertain cases among the original exclusions. Nine records that both new readers would have excluded were included in the full-evidence review. These signals cannot change the formal votes on their own.
+
 ## How were the 13 reports chosen?
 
 The list is a **curated selection** from these leads. We set the preferences after inspecting the evidence, so they describe the checks on the chosen reports. They do not rank every eligible report.

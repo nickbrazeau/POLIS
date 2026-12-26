@@ -1,5 +1,10 @@
 # Release history
 
+## 2026-12-26.8 · Replay two new readings of every title and summary
+
+- Publish the [paired check](catalog/title-audit.md) of the 3,969-record frame. Preserve all original formal decisions. Keep the two practice samples separate and report undefined bootstrap estimates.
+- Flag 85 earlier exclusions for more evidence. Report the nine formal inclusions for which both new readers would have excluded the title. These counts describe disagreement and cannot establish sensitivity.
+
 ## 2026-12-26.7 · Check Europe PMC records outside the search frame
 
 - Publish [two independent AI readings](catalog/supplement-leads.csv) per unmatched title and abstract and retain every possible or uncertain lead.

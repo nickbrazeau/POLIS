@@ -1,0 +1,160 @@
+database,identifier,url,stratum,original,original_reason,original_group,archived_outcome,archived_evidence,evidence,answer_1,locator_1,answer_2,locator_2,signal,follow_up
+ArrayExpress,E-GEOD-41080,https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-GEOD-41080,,advance,,vaccine_other,exclude,repository record,title and summary,P,S,L,B,possible,no
+BioProject,PRJNA934666,https://www.ncbi.nlm.nih.gov/bioproject/PRJNA934666,,advance,,unclear,unclear,repository record,title and summary,U,S,P,S,possible,no
+ClinicalTrials.gov,NCT00885105,https://clinicaltrials.gov/study/NCT00885105,,advance,,vaccine_other,unclear,registry record,title and summary,P,B,U,B,possible,no
+ClinicalTrials.gov,NCT04320862,https://clinicaltrials.gov/study/NCT04320862,,exclude,wrong_exposure,,,,title and summary,I,B,E,B,both exclude,no
+DataCite,10.17863/cam.81042,https://doi.org/10.17863/cam.81042,random,advance,,vaccine_profile,exclude,repository record,title and summary,P,B,L,B,possible,no
+DataCite,10.25934/00005609,https://doi.org/10.25934/00005609,,exclude,wrong_exposure,,,,title and summary,U,T,E,T,uncertainty only,yes
+DataCite,10.25934/00005613,https://doi.org/10.25934/00005613,,exclude,wrong_exposure,,,,title and summary,U,T,E,T,uncertainty only,yes
+DataCite,10.6084/m9.figshare.14121717.v1,https://doi.org/10.6084/m9.figshare.14121717.v1,,advance,,infection_other,exclude,repository record,title and summary,L,B,N,B,both exclude,no
+DataCite,10.6084/m9.figshare.c.3622391_d1.v1,https://doi.org/10.6084/m9.figshare.c.3622391_d1.v1,,exclude,wrong_exposure,,,,title and summary,E,B,N,B,both exclude,no
+DataCite,10.7924/r4g163n0s,https://doi.org/10.7924/r4g163n0s,,advance,,infection_other,exclude,repository record,title and summary,L,S,P,S,possible,no
+GEO DataSets,GSE102012,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE102012,,advance,,vaccine_profile,include,repository record,title and summary,P,B,U,B,possible,no
+GEO DataSets,GSE117827,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE117827,,exclude,wrong_exposure,,,,title and summary,I,S,E,S,both exclude,no
+GEO DataSets,GSE161731,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE161731,,exclude,wrong_exposure,,,,title and summary,U,S,E,S,uncertainty only,yes
+GEO DataSets,GSE196192,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE196192,,exclude,wrong_exposure,,,,title and summary,E,S,U,S,uncertainty only,yes
+GEO DataSets,GSE202262,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE202262,,exclude,wrong_exposure,,,,title and summary,E,S,N,S,both exclude,no
+GEO DataSets,GSE205796,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE205796,,advance,,infection_profile,exclude,repository record,title and summary,L,S,P,S,possible,no
+GEO DataSets,GSE208612,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE208612,,exclude,wrong_exposure,,,,title and summary,I,B,E,S,both exclude,no
+GEO DataSets,GSE261278,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE261278,,exclude,wrong_exposure,,,,title and summary,I,B,E,S,both exclude,no
+GEO DataSets,GSE270312,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE270312,,exclude,wrong_exposure,,,,title and summary,I,B,E,S,both exclude,no
+GEO DataSets,GSE275288,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE275288,,exclude,wrong_exposure,,,,title and summary,U,B,N,B,uncertainty only,yes
+GEO DataSets,GSE310641,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE310641,,advance,,vaccine_other,exclude,repository record,title and summary,P,B,L,S,possible,no
+GEO DataSets,GSE41080,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE41080,,advance,,vaccine_other,exclude,repository record,title and summary,P,S,L,B,possible,no
+GEO DataSets,GSE64361,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE64361,,advance,,vaccine_profile,exclude,repository record,title and summary,P,B,U,B,possible,no
+GEO DataSets,GSE93731,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE93731,,exclude,wrong_exposure,,,,title and summary,U,S,E,S,uncertainty only,yes
+PubMed,1083399,https://pubmed.ncbi.nlm.nih.gov/1083399/,,exclude,wrong_exposure,,,,title and summary,I,B,E,B,both exclude,no
+PubMed,10977472,https://pubmed.ncbi.nlm.nih.gov/10977472/,,exclude,no_primary_evidence,,,,title and summary,E,B,R,B,both exclude,no
+PubMed,11779391,https://pubmed.ncbi.nlm.nih.gov/11779391/,,exclude,no_primary_evidence,,,,title and summary,R,S,P,S,possible,yes
+PubMed,11779396,https://pubmed.ncbi.nlm.nih.gov/11779396/,,exclude,no_primary_evidence,,,,title and summary,P,B,R,S,possible,yes
+PubMed,13956814,https://pubmed.ncbi.nlm.nih.gov/13956814/,,advance,,infection_other,unavailable,title only,title only,U,T,P,T,possible,no
+PubMed,14557146,https://pubmed.ncbi.nlm.nih.gov/14557146/,,advance,,vaccine_other,unclear,abstract,title and summary,P,B,U,S,possible,no
+PubMed,14619436,https://pubmed.ncbi.nlm.nih.gov/14619436/,,exclude,wrong_exposure,,,,title and summary,R,S,E,S,both exclude,no
+PubMed,14663646,https://pubmed.ncbi.nlm.nih.gov/14663646/,,exclude,no_primary_evidence,,,,title and summary,I,B,E,S,both exclude,no
+PubMed,15157379,https://pubmed.ncbi.nlm.nih.gov/15157379/,,exclude,wrong_exposure,,,,title only,R,T,I,T,both exclude,no
+PubMed,15157399,https://pubmed.ncbi.nlm.nih.gov/15157399/,,exclude,wrong_exposure,,,,title only,R,T,I,T,both exclude,no
+PubMed,15575048,https://pubmed.ncbi.nlm.nih.gov/15575048/,,exclude,wrong_exposure,,,,title only,R,T,I,T,both exclude,no
+PubMed,15675618,https://pubmed.ncbi.nlm.nih.gov/15675618/,,exclude,wrong_exposure,,,,title and summary,I,B,E,S,both exclude,no
+PubMed,16435281,https://pubmed.ncbi.nlm.nih.gov/16435281/,,exclude,wrong_exposure,,,,title and summary,N,S,U,B,uncertainty only,yes
+PubMed,16440064,https://pubmed.ncbi.nlm.nih.gov/16440064/,,exclude,no_primary_evidence,,,,title and summary,E,B,R,B,both exclude,no
+PubMed,16865064,https://pubmed.ncbi.nlm.nih.gov/16865064/,,advance,,vaccine_other,include,abstract,title and summary,P,S,U,B,possible,no
+PubMed,17038815,https://pubmed.ncbi.nlm.nih.gov/17038815/,,exclude,no_primary_evidence,,,,title and summary,R,B,E,S,both exclude,no
+PubMed,17429716,https://pubmed.ncbi.nlm.nih.gov/17429716/,,exclude,nonhuman,,,,title and summary,E,B,N,B,both exclude,no
+PubMed,17533555,https://pubmed.ncbi.nlm.nih.gov/17533555/,,exclude,nonhuman,,,,title and summary,E,B,N,B,both exclude,no
+PubMed,1756300,https://pubmed.ncbi.nlm.nih.gov/1756300/,,exclude,wrong_exposure,,,,title and summary,R,B,N,S,both exclude,no
+PubMed,17578077,https://pubmed.ncbi.nlm.nih.gov/17578077/,,exclude,no_primary_evidence,,,,title and summary,R,B,E,S,both exclude,no
+PubMed,18284444,https://pubmed.ncbi.nlm.nih.gov/18284444/,,advance,,vaccine_other,include,abstract,title and summary,L,B,U,B,uncertainty only,no
+PubMed,18746448,https://pubmed.ncbi.nlm.nih.gov/18746448/,,advance,,unclear,unavailable,title only,title only,U,T,I,T,uncertainty only,no
+PubMed,18981164,https://pubmed.ncbi.nlm.nih.gov/18981164/,,exclude,wrong_exposure,,,,title and summary,U,B,E,S,uncertainty only,yes
+PubMed,19044052,https://pubmed.ncbi.nlm.nih.gov/19044052/,,exclude,no_primary_evidence,,,,title and summary,R,B,E,S,both exclude,no
+PubMed,19203846,https://pubmed.ncbi.nlm.nih.gov/19203846/,,exclude,nonhuman,,,,title and summary,N,B,E,B,both exclude,no
+PubMed,19332969,https://pubmed.ncbi.nlm.nih.gov/19332969/,,exclude,wrong_exposure,,,,title and summary,E,S,N,S,both exclude,no
+PubMed,19522652,https://pubmed.ncbi.nlm.nih.gov/19522652/,,exclude,wrong_exposure,,,,title and summary,E,B,I,B,both exclude,no
+PubMed,19575526,https://pubmed.ncbi.nlm.nih.gov/19575526/,,exclude,wrong_exposure,,,,title only,R,T,E,T,both exclude,no
+PubMed,19733195,https://pubmed.ncbi.nlm.nih.gov/19733195/,,exclude,wrong_exposure,,,,title and summary,L,B,E,S,both exclude,no
+PubMed,19870491,https://pubmed.ncbi.nlm.nih.gov/19870491/,,advance,,infection_other,unavailable,abstract,title and summary,P,S,U,S,possible,no
+PubMed,19899247,https://pubmed.ncbi.nlm.nih.gov/19899247/,,exclude,no_primary_evidence,,,,title and summary,R,B,E,S,both exclude,no
+PubMed,19970066,https://pubmed.ncbi.nlm.nih.gov/19970066/,,exclude,wrong_exposure,,,,title only,N,T,E,T,both exclude,no
+PubMed,2037035,https://pubmed.ncbi.nlm.nih.gov/2037035/,,advance,,unclear,exclude,title only,title only,P,T,U,T,possible,no
+PubMed,20401350,https://pubmed.ncbi.nlm.nih.gov/20401350/,,exclude,wrong_exposure,,,,title and summary,E,S,N,S,both exclude,no
+PubMed,2082552,https://pubmed.ncbi.nlm.nih.gov/2082552/,,exclude,wrong_exposure,,,,title and summary,U,S,E,S,uncertainty only,yes
+PubMed,21152078,https://pubmed.ncbi.nlm.nih.gov/21152078/,,exclude,wrong_exposure,,,,title and summary,E,B,N,B,both exclude,no
+PubMed,21352792,https://pubmed.ncbi.nlm.nih.gov/21352792/,,advance,,infection_other,exclude,abstract,title and summary,N,S,R,S,both exclude,no
+PubMed,21538249,https://pubmed.ncbi.nlm.nih.gov/21538249/,,exclude,nonhuman,,,,title and summary,E,B,N,B,both exclude,no
+PubMed,22078059,https://pubmed.ncbi.nlm.nih.gov/22078059/,,advance,,infection_other,exclude,abstract,title and summary,L,B,U,S,uncertainty only,no
+PubMed,22284946,https://pubmed.ncbi.nlm.nih.gov/22284946/,,advance,,vaccine_other,unavailable,abstract,title and summary,P,B,U,B,possible,no
+PubMed,22495226,https://pubmed.ncbi.nlm.nih.gov/22495226/,,advance,,unclear,unavailable,abstract,title and summary,E,S,U,S,uncertainty only,no
+PubMed,22638836,https://pubmed.ncbi.nlm.nih.gov/22638836/,,exclude,no_primary_evidence,,,,title and summary,R,B,E,B,both exclude,no
+PubMed,23308319,https://pubmed.ncbi.nlm.nih.gov/23308319/,random,exclude,nonhuman,,,,title and summary,E,S,N,S,both exclude,no
+PubMed,23617282,https://pubmed.ncbi.nlm.nih.gov/23617282/,,exclude,no_primary_evidence,,,,title and summary,R,B,P,B,possible,yes
+PubMed,23718218,https://pubmed.ncbi.nlm.nih.gov/23718218/,,exclude,wrong_exposure,,,,title and summary,E,B,N,B,both exclude,no
+PubMed,23791049,https://pubmed.ncbi.nlm.nih.gov/23791049/,,exclude,nonhuman,,,,title and summary,I,B,E,S,both exclude,no
+PubMed,23830306,https://pubmed.ncbi.nlm.nih.gov/23830306/,,exclude,wrong_exposure,,,,title and summary,R,B,I,B,both exclude,no
+PubMed,23881153,https://pubmed.ncbi.nlm.nih.gov/23881153/,,exclude,wrong_exposure,,,,title only,E,T,N,T,both exclude,no
+PubMed,23905466,https://pubmed.ncbi.nlm.nih.gov/23905466/,,exclude,wrong_exposure,,,,title and summary,E,S,R,B,both exclude,no
+PubMed,24125614,https://pubmed.ncbi.nlm.nih.gov/24125614/,,exclude,wrong_exposure,,,,title and summary,E,B,N,B,both exclude,no
+PubMed,24136722,https://pubmed.ncbi.nlm.nih.gov/24136722/,,exclude,nonhuman,,,,title and summary,E,B,N,B,both exclude,no
+PubMed,24492306,https://pubmed.ncbi.nlm.nih.gov/24492306/,,exclude,wrong_exposure,,,,title and summary,E,B,N,B,both exclude,no
+PubMed,24694966,https://pubmed.ncbi.nlm.nih.gov/24694966/,,exclude,wrong_exposure,,,,title only,R,T,I,T,both exclude,no
+PubMed,24851863,https://pubmed.ncbi.nlm.nih.gov/24851863/,,exclude,wrong_exposure,,,,title and summary,N,S,E,S,both exclude,no
+PubMed,24904589,https://pubmed.ncbi.nlm.nih.gov/24904589/,,exclude,wrong_influenza,,,,title and summary,I,B,N,S,both exclude,no
+PubMed,24993558,https://pubmed.ncbi.nlm.nih.gov/24993558/,,exclude,nonhuman,,,,title and summary,E,S,N,B,both exclude,no
+PubMed,25005926,https://pubmed.ncbi.nlm.nih.gov/25005926/,,exclude,nonhuman,,,,title and summary,R,B,N,B,both exclude,no
+PubMed,25210166,https://pubmed.ncbi.nlm.nih.gov/25210166/,,exclude,nonhuman,,,,title and summary,E,B,N,S,both exclude,no
+PubMed,25281756,https://pubmed.ncbi.nlm.nih.gov/25281756/,,exclude,no_primary_evidence,,,,title only,U,T,R,T,uncertainty only,yes
+PubMed,25359684,https://pubmed.ncbi.nlm.nih.gov/25359684/,,advance,,infection_other,exclude,abstract,title and summary,U,S,P,S,possible,no
+PubMed,25384439,https://pubmed.ncbi.nlm.nih.gov/25384439/,,exclude,nonhuman,,,,title and summary,R,S,E,B,both exclude,no
+PubMed,25394781,https://pubmed.ncbi.nlm.nih.gov/25394781/,,exclude,wrong_exposure,,,,title and summary,E,S,N,B,both exclude,no
+PubMed,26184958,https://pubmed.ncbi.nlm.nih.gov/26184958/,,exclude,nonhuman,,,,title and summary,R,B,E,B,both exclude,no
+PubMed,26372386,https://pubmed.ncbi.nlm.nih.gov/26372386/,,exclude,wrong_exposure,,,,title and summary,U,B,E,S,uncertainty only,yes
+PubMed,26637961,https://pubmed.ncbi.nlm.nih.gov/26637961/,,advance,,vaccine_other,include,article excerpts,title and summary,U,B,P,B,possible,no
+PubMed,27169600,https://pubmed.ncbi.nlm.nih.gov/27169600/,,exclude,nonhuman,,,,title and summary,E,B,N,B,both exclude,no
+PubMed,27188368,https://pubmed.ncbi.nlm.nih.gov/27188368/,,exclude,nonhuman,,,,title and summary,E,B,N,B,both exclude,no
+PubMed,2754013,https://pubmed.ncbi.nlm.nih.gov/2754013/,,exclude,nonhuman,,,,title and summary,E,B,N,B,both exclude,no
+PubMed,27864633,https://pubmed.ncbi.nlm.nih.gov/27864633/,,exclude,nonhuman,,,,title and summary,E,B,N,B,both exclude,no
+PubMed,2846999,https://pubmed.ncbi.nlm.nih.gov/2846999/,,exclude,wrong_exposure,,,,title only,I,T,E,T,both exclude,no
+PubMed,28584098,https://pubmed.ncbi.nlm.nih.gov/28584098/,,advance,,unclear,exclude,abstract,title and summary,U,B,I,B,uncertainty only,no
+PubMed,28791803,https://pubmed.ncbi.nlm.nih.gov/28791803/,,exclude,nonhuman,,,,title and summary,E,B,N,B,both exclude,no
+PubMed,29269431,https://pubmed.ncbi.nlm.nih.gov/29269431/,,exclude,no_primary_evidence,,,,title only,U,T,R,T,uncertainty only,yes
+PubMed,29410330,https://pubmed.ncbi.nlm.nih.gov/29410330/,,advance,,vaccine_other,include,article excerpts,title and summary,L,S,U,B,uncertainty only,no
+PubMed,2943076,https://pubmed.ncbi.nlm.nih.gov/2943076/,,exclude,nonhuman,,,,title and summary,E,B,N,S,both exclude,no
+PubMed,29453412,https://pubmed.ncbi.nlm.nih.gov/29453412/,,exclude,nonhuman,,,,title and summary,N,S,U,S,uncertainty only,yes
+PubMed,29483030,https://pubmed.ncbi.nlm.nih.gov/29483030/,,exclude,wrong_exposure,,,,title and summary,L,B,E,S,both exclude,no
+PubMed,29541846,https://pubmed.ncbi.nlm.nih.gov/29541846/,,exclude,nonhuman,,,,title and summary,E,B,N,S,both exclude,no
+PubMed,30226306,https://pubmed.ncbi.nlm.nih.gov/30226306/,,exclude,wrong_exposure,,,,title and summary,N,B,E,B,both exclude,no
+PubMed,30239628,https://pubmed.ncbi.nlm.nih.gov/30239628/,,exclude,wrong_exposure,,,,title and summary,I,B,N,S,both exclude,no
+PubMed,30457979,https://pubmed.ncbi.nlm.nih.gov/30457979/,,advance,,vaccine_profile,unavailable,abstract,title and summary,P,B,U,B,possible,no
+PubMed,30462955,https://pubmed.ncbi.nlm.nih.gov/30462955/,,exclude,wrong_exposure,,,,title and summary,E,S,N,B,both exclude,no
+PubMed,30692574,https://pubmed.ncbi.nlm.nih.gov/30692574/,,exclude,wrong_exposure,,,,title and summary,E,S,N,S,both exclude,no
+PubMed,30866780,https://pubmed.ncbi.nlm.nih.gov/30866780/,,exclude,wrong_exposure,,,,title and summary,E,B,N,B,both exclude,no
+PubMed,31951605,https://pubmed.ncbi.nlm.nih.gov/31951605/,,exclude,nonhuman,,,,title and summary,E,S,N,B,both exclude,no
+PubMed,32358456,https://pubmed.ncbi.nlm.nih.gov/32358456/,,advance,,unclear,exclude,abstract,title and summary,U,B,I,B,uncertainty only,no
+PubMed,32511497,https://pubmed.ncbi.nlm.nih.gov/32511497/,,exclude,wrong_exposure,,,,title and summary,I,B,E,S,both exclude,no
+PubMed,32792250,https://pubmed.ncbi.nlm.nih.gov/32792250/,,advance,,vaccine_other,exclude,abstract,title and summary,L,S,P,B,possible,no
+PubMed,32849652,https://pubmed.ncbi.nlm.nih.gov/32849652/,,exclude,nonhuman,,,,title and summary,R,B,N,S,both exclude,no
+PubMed,32904817,https://pubmed.ncbi.nlm.nih.gov/32904817/,,exclude,wrong_exposure,,,,title and summary,I,T,E,T,both exclude,no
+PubMed,32908992,https://pubmed.ncbi.nlm.nih.gov/32908992/,,exclude,wrong_exposure,,,,title and summary,I,B,E,S,both exclude,no
+PubMed,33141180,https://pubmed.ncbi.nlm.nih.gov/33141180/,,exclude,wrong_exposure,,,,title and summary,I,B,E,B,both exclude,no
+PubMed,33762439,https://pubmed.ncbi.nlm.nih.gov/33762439/,,exclude,wrong_exposure,,,,title and summary,I,B,E,S,both exclude,no
+PubMed,34192524,https://pubmed.ncbi.nlm.nih.gov/34192524/,,exclude,nonhuman,,,,title and summary,E,B,N,B,both exclude,no
+PubMed,34343985,https://pubmed.ncbi.nlm.nih.gov/34343985/,,advance,,vaccine_profile,include,article excerpts,title and summary,U,B,P,B,possible,no
+PubMed,34778494,https://pubmed.ncbi.nlm.nih.gov/34778494/,,exclude,wrong_exposure,,,,title and summary,I,S,E,S,both exclude,no
+PubMed,34802442,https://pubmed.ncbi.nlm.nih.gov/34802442/,,exclude,wrong_influenza,,,,title and summary,I,B,E,S,both exclude,no
+PubMed,34960210,https://pubmed.ncbi.nlm.nih.gov/34960210/,,exclude,no_primary_evidence,,,,title and summary,U,B,R,B,uncertainty only,yes
+PubMed,35015745,https://pubmed.ncbi.nlm.nih.gov/35015745/,,exclude,wrong_exposure,,,,title and summary,I,B,E,S,both exclude,no
+PubMed,35846832,https://pubmed.ncbi.nlm.nih.gov/35846832/,,exclude,no_primary_evidence,,,,title and summary,I,B,R,S,both exclude,no
+PubMed,35879995,https://pubmed.ncbi.nlm.nih.gov/35879995/,,exclude,wrong_exposure,,,,title and summary,U,S,E,S,uncertainty only,yes
+PubMed,36274727,https://pubmed.ncbi.nlm.nih.gov/36274727/,,advance,,infection_profile,exclude,article excerpts,title and summary,P,S,L,S,possible,no
+PubMed,36708513,https://pubmed.ncbi.nlm.nih.gov/36708513/,,exclude,wrong_exposure,,,,title and summary,I,B,E,B,both exclude,no
+PubMed,367483,https://pubmed.ncbi.nlm.nih.gov/367483/,,exclude,wrong_exposure,,,,title only,E,T,U,T,uncertainty only,yes
+PubMed,37743305,https://pubmed.ncbi.nlm.nih.gov/37743305/,,exclude,wrong_exposure,,,,title and summary,E,B,N,B,both exclude,no
+PubMed,37780074,https://pubmed.ncbi.nlm.nih.gov/37780074/,,exclude,wrong_exposure,,,,title and summary,I,S,N,S,both exclude,no
+PubMed,37788262,https://pubmed.ncbi.nlm.nih.gov/37788262/,,exclude,wrong_exposure,,,,title and summary,I,B,E,S,both exclude,no
+PubMed,38051928,https://pubmed.ncbi.nlm.nih.gov/38051928/,,exclude,wrong_exposure,,,,title and summary,I,S,E,B,both exclude,no
+PubMed,38704275,https://pubmed.ncbi.nlm.nih.gov/38704275/,,exclude,wrong_exposure,,,,title only,E,T,I,T,both exclude,no
+PubMed,38845845,https://pubmed.ncbi.nlm.nih.gov/38845845/,,exclude,wrong_exposure,,,,title and summary,R,B,E,S,both exclude,no
+PubMed,391110,https://pubmed.ncbi.nlm.nih.gov/391110/,,exclude,wrong_exposure,,,,title and summary,N,B,E,S,both exclude,no
+PubMed,39510068,https://pubmed.ncbi.nlm.nih.gov/39510068/,,exclude,wrong_exposure,,,,title and summary,I,B,E,S,both exclude,no
+PubMed,40024794,https://pubmed.ncbi.nlm.nih.gov/40024794/,,exclude,nonhuman,,,,title and summary,R,S,E,S,both exclude,no
+PubMed,40456237,https://pubmed.ncbi.nlm.nih.gov/40456237/,,exclude,wrong_exposure,,,,title and summary,I,B,E,S,both exclude,no
+PubMed,40654992,https://pubmed.ncbi.nlm.nih.gov/40654992/,,advance,,unclear,unavailable,abstract,title and summary,P,B,U,B,possible,no
+PubMed,40969992,https://pubmed.ncbi.nlm.nih.gov/40969992/,,exclude,wrong_exposure,,,,title and summary,I,B,E,B,both exclude,no
+PubMed,41055343,https://pubmed.ncbi.nlm.nih.gov/41055343/,,advance,,infection_other,exclude,title only,title only,U,T,P,T,possible,no
+PubMed,41071551,https://pubmed.ncbi.nlm.nih.gov/41071551/,,exclude,wrong_exposure,,,,title and summary,N,S,E,S,both exclude,no
+PubMed,41483846,https://pubmed.ncbi.nlm.nih.gov/41483846/,,exclude,wrong_exposure,,,,title and summary,I,B,E,B,both exclude,no
+PubMed,41895293,https://pubmed.ncbi.nlm.nih.gov/41895293/,,advance,,unclear,exclude,article excerpts,title and summary,N,S,U,B,uncertainty only,no
+PubMed,42091589,https://pubmed.ncbi.nlm.nih.gov/42091589/,,advance,,infection_profile,exclude,article excerpts,title and summary,P,S,L,S,possible,no
+PubMed,42096326,https://pubmed.ncbi.nlm.nih.gov/42096326/,,exclude,wrong_exposure,,,,title only,E,T,I,T,both exclude,no
+PubMed,42297975,https://pubmed.ncbi.nlm.nih.gov/42297975/,,advance,,vaccine_profile,include,article excerpts,title and summary,U,B,E,S,uncertainty only,no
+PubMed,42521848,https://pubmed.ncbi.nlm.nih.gov/42521848/,,exclude,wrong_exposure,,,,title and summary,N,S,E,S,both exclude,no
+PubMed,42840593,https://pubmed.ncbi.nlm.nih.gov/42840593/,,exclude,nonhuman,,,,title and summary,N,B,E,S,both exclude,no
+PubMed,42943479,https://pubmed.ncbi.nlm.nih.gov/42943479/,,exclude,nonhuman,,,,title and summary,R,B,E,S,both exclude,no
+PubMed,43178887,https://pubmed.ncbi.nlm.nih.gov/43178887/,,exclude,wrong_exposure,,,,title and summary,E,S,I,B,both exclude,no
+PubMed,4509641,https://pubmed.ncbi.nlm.nih.gov/4509641/,,advance,,unclear,unavailable,abstract,title and summary,P,B,L,S,possible,no
+PubMed,4743544,https://pubmed.ncbi.nlm.nih.gov/4743544/,,advance,,unclear,unavailable,title only,title only,P,T,U,T,possible,no
+PubMed,501338,https://pubmed.ncbi.nlm.nih.gov/501338/,,exclude,wrong_exposure,,,,title and summary,P,B,U,B,possible,yes
+PubMed,59094,https://pubmed.ncbi.nlm.nih.gov/59094/,,advance,,infection_other,unavailable,abstract,title and summary,U,B,I,B,uncertainty only,no
+PubMed,6449941,https://pubmed.ncbi.nlm.nih.gov/6449941/,,advance,,unclear,unavailable,title only,title only,U,T,E,T,uncertainty only,no
+PubMed,7807026,https://pubmed.ncbi.nlm.nih.gov/7807026/,,exclude,wrong_exposure,,,,title and summary,N,S,E,S,both exclude,no
+PubMed,9223114,https://pubmed.ncbi.nlm.nih.gov/9223114/,,exclude,wrong_exposure,,,,title and summary,I,S,N,S,both exclude,no
+UK HRA,HRA-CT,https://www.hra.nhs.uk/planning-and-improving-research/application-summaries/research-summaries/phase-2a-study-of-intravenous-ct-p27-post-exposure-to-influenza-a-h3n2/,,advance,,unclear,unclear,web page,title only,U,T,P,T,possible,no

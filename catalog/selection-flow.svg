@@ -4,7 +4,7 @@
 <rect width="800" height="548" rx="16" fill="#f8faf8"/>
 <g fill="#183847" font-family="system-ui, sans-serif">
 <text x="26" y="36" font-size="21" font-weight="700">Selection of records</text>
-<text x="774" y="35" font-size="14" text-anchor="end">2026-12-26.7</text>
+<text x="774" y="35" font-size="14" text-anchor="end">2026-12-26.8</text>
 <rect x="26" y="59" width="363" height="58" rx="9" fill="#e2f0eb" stroke="#93b8ad"/>
 <text x="42" y="94" font-size="16">Records found</text>
 <text x="370" y="95" text-anchor="end" font-size="20" font-weight="700">3,969</text>

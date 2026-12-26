@@ -40,6 +40,14 @@ python3 scripts/record_index.py .work/recheck .work/reviewer/review-2026-12-23.1
 
 The second command refreshes PubMed citations and their capture times. Compare the results with the [released citation table](../data/review/history/2026-12-26.6/assessments/citations.csv) before promotion. Do not renumber published IDs. For a new frame, save a new source archive, retire outdated votes explicitly and carry forward the existing assignments before allocating new IDs. Keep the previously frozen frame for historical replays. Recompute the outputs, review the differences and run all checks in a separate checkout. [Reopen a record](../CONTRIBUTING.md#check-or-overturn-a-decision) to remove a current decision while retaining its history.
 
+### Preserve the separate title check
+
+The [audit program](../scripts/title_audit.py) checks the frozen instructions, source digests, reader orders, practice selection, flags and bootstrap estimates offline. To recheck the private reading files, the custodian can run this command with a new output filename and compare that output with the [released table](../data/review/history/2026-12-26.8/title/readings.csv). The program verifies both frozen input files, the original practice material and the two forms. It cannot reproduce an agent's judgment from a digest.
+
+```sh
+python3 scripts/title_audit.py .work/reviewer/review-2026-12-23.1/materials.csv .work/continuation/title .work/rechecked-titles.csv
+```
+
 ## 2. Capture the next search
 
 The proposed schedule is quarterly and event-driven. Start from a passing checkout. Record the prior commit, reason for the run, protocol version, UTC date and responsible reviewer. Run all searches even when looking for changes since a given date. Indexes can add older papers or revise existing records.

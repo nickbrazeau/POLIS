@@ -1,6 +1,6 @@
 # What POLIS can report
 
-**Edition 2026-12-26.7 · 26 December 2026** · [Protocol in force](protocol.md) · [Record flow](../catalog/selection-flow.svg) · [Contributors and review status](ai-and-governance.md)
+**Edition 2026-12-26.8 · 26 December 2026** · [Protocol in force](protocol.md) · [Record flow](../catalog/selection-flow.svg) · [Contributors and review status](ai-and-governance.md)
 
 POLIS is a public evidence map. AI agents act as its reviewers, and no person has checked their decisions. Its current outputs describe records and public metadata. The right-hand column below lists the gaps a future review must address. A filled row does not establish compliance. The checklist numbers refer to the cited guidance. The descriptions and judgments are POLIS's own.
 
@@ -14,7 +14,7 @@ The [PRISMA extension for scoping reviews](https://www.prisma-statement.org/scop
 | 2 | The [catalog summary](../catalog/README.md) and [progress report](../catalog/review-progress.md) give counts by unit. | No structured review abstract or final results. |
 | 3–4 | The [question and objectives](protocol.md#objectives-and-units) address repeated host measures, public releases and overlapping reports. | Update the rationale at each approved release. |
 | 5 | [Protocol 1.4](protocol.md), [draft v2](protocol-v2-draft.md) and [amendments](../CHANGELOG.md) distinguish initial curation from later work. | No prospective registration. The repository owner chose AI reviewers on 25 December 2026. No review lead has approved the protocol. |
-| 6 | [Eligibility](protocol.md#eligibility-for-the-first-synthesis) includes assigned vaccination, preserves longitudinal observation in the same people and separates broader leads. | Calibration, interpretation of ambiguous evidence and formal arm decisions remain open. |
+| 6 | [Eligibility](protocol.md#eligibility-for-the-first-synthesis) includes assigned vaccination, preserves longitudinal observation in the same people and separates broader leads. | The [retrospective practice check](../catalog/title-audit.md) cannot provide prospective calibration or establish decisions by arm. |
 | 7–8 | The [search reporting record](search-reporting.md) covers all 16 PRISMA-S items and marks the gaps. The [search history](search-validation.md) records dates, amendments, overlaps and feasibility checks. | Initial manual browsing cannot be reconstructed in full. Search peer review, independent validation, more sources and language coverage need work. |
 | 9 | [AI agents](../data/review/reviewers.csv) screened every title and summary and assessed all 1,488 advanced records using the [best available material](../catalog/review-findings.md). Their [answers](../data/review/title_screen.csv) and [votes](../data/review/decisions.csv) are public. | No person has checked them. The process cannot estimate sensitivity, specificity or precision. |
 | 10–11 | The [dictionary](data-dictionary.md), [record extractions](../catalog/assessments.csv) and [population claims](../data/counts.csv) identify units, locators and reviewer differences. | Two agents checked [107 counts](../catalog/population-checks.md). Thirteen needed a post hoc follow-up. One remains disputed. No human verification or independent translation. |

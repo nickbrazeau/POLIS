@@ -1011,7 +1011,7 @@ def screening_results(d):
             '### Full-evidence findings',
             '[Decisions and agreement](review-findings.md) · [All assessed records](assessments.csv) · '
             '[Unresolved records and withheld fields](follow-up.csv) · [Evidence record index](record-index.csv) · '
-            '[Separate Europe PMC leads](supplement-leads.md)',
+            '[Separate Europe PMC leads](supplement-leads.md) · [Independent title check](title-audit.md)',
             'The vote counts below refer to eligibility. The [structured readings](../data/review/history/2026-12-26.6/assessments/readings.csv) '
             'also preserve third opinions on facts alone. A record may be open because of missing evidence even after all votes were cast.',
         ]

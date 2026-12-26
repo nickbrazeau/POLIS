@@ -1,0 +1,86 @@
+database,identifier,url,stratum,original,original_reason,original_group,archived_outcome,archived_evidence,evidence,answer_1,locator_1,answer_2,locator_2,signal,follow_up
+DOI,10.3886/icpsr36365.v1,https://doi.org/10.3886/ICPSR36365.v1,,exclude,wrong_exposure,,,,title and summary,U,B,U,B,uncertainty only,yes
+DataCite,10.25405/ncl.34262550,https://doi.org/10.25405/ncl.34262550,,exclude,wrong_exposure,,,,title and summary,U,B,U,B,uncertainty only,yes
+DataCite,10.25405/ncl.34262550.v1,https://doi.org/10.25405/ncl.34262550.v1,,exclude,wrong_exposure,,,,title and summary,U,B,U,B,uncertainty only,yes
+DataCite,10.25934/00001975,https://doi.org/10.25934/00001975,,exclude,wrong_exposure,,,,title and summary,U,T,U,T,uncertainty only,yes
+DataCite,10.25934/00003310,https://doi.org/10.25934/00003310,,exclude,wrong_exposure,,,,title and summary,U,T,U,T,uncertainty only,yes
+DataCite,10.25934/00003311,https://doi.org/10.25934/00003311,,exclude,wrong_exposure,,,,title and summary,U,T,U,T,uncertainty only,yes
+DataCite,10.25934/00005606,https://doi.org/10.25934/00005606,,exclude,wrong_exposure,,,,title and summary,U,T,U,T,uncertainty only,yes
+DataCite,10.25934/00005609,https://doi.org/10.25934/00005609,,exclude,wrong_exposure,,,,title and summary,U,T,E,T,uncertainty only,yes
+DataCite,10.25934/00005610,https://doi.org/10.25934/00005610,,exclude,wrong_exposure,,,,title and summary,U,T,U,T,uncertainty only,yes
+DataCite,10.25934/00005613,https://doi.org/10.25934/00005613,,exclude,wrong_exposure,,,,title and summary,U,T,E,T,uncertainty only,yes
+DataCite,10.6084/m9.figshare.26653287,https://doi.org/10.6084/m9.figshare.26653287,,exclude,wrong_exposure,,,,title and summary,U,B,U,B,uncertainty only,yes
+DataCite,10.6084/m9.figshare.26653287.v1,https://doi.org/10.6084/m9.figshare.26653287.v1,,exclude,wrong_exposure,,,,title and summary,U,B,U,B,uncertainty only,yes
+DataCite,10.6084/m9.figshare.26653290,https://doi.org/10.6084/m9.figshare.26653290,,exclude,wrong_exposure,,,,title and summary,U,B,U,B,uncertainty only,yes
+DataCite,10.6084/m9.figshare.26653290.v1,https://doi.org/10.6084/m9.figshare.26653290.v1,,exclude,wrong_exposure,,,,title and summary,U,B,U,B,uncertainty only,yes
+DataCite,10.6084/m9.figshare.26653293,https://doi.org/10.6084/m9.figshare.26653293,,exclude,wrong_exposure,,,,title and summary,U,B,U,B,uncertainty only,yes
+DataCite,10.6084/m9.figshare.26653293.v1,https://doi.org/10.6084/m9.figshare.26653293.v1,,exclude,wrong_exposure,,,,title and summary,U,B,U,B,uncertainty only,yes
+DataCite,10.6084/m9.figshare.26653296,https://doi.org/10.6084/m9.figshare.26653296,,exclude,wrong_exposure,,,,title and summary,U,B,U,B,uncertainty only,yes
+DataCite,10.6084/m9.figshare.26653296.v1,https://doi.org/10.6084/m9.figshare.26653296.v1,,exclude,wrong_exposure,,,,title and summary,U,B,U,B,uncertainty only,yes
+DataCite,10.6084/m9.figshare.26653299,https://doi.org/10.6084/m9.figshare.26653299,,exclude,wrong_exposure,,,,title and summary,U,B,U,B,uncertainty only,yes
+DataCite,10.6084/m9.figshare.26653299.v1,https://doi.org/10.6084/m9.figshare.26653299.v1,,exclude,wrong_exposure,,,,title and summary,U,B,U,B,uncertainty only,yes
+DataCite,10.6084/m9.figshare.26653302,https://doi.org/10.6084/m9.figshare.26653302,,exclude,wrong_exposure,,,,title and summary,U,B,U,B,uncertainty only,yes
+DataCite,10.6084/m9.figshare.26653302.v1,https://doi.org/10.6084/m9.figshare.26653302.v1,,exclude,wrong_exposure,,,,title and summary,U,B,U,B,uncertainty only,yes
+GEO DataSets,GSE142709,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE142709,,exclude,wrong_exposure,,,,title and summary,U,T,U,T,uncertainty only,yes
+GEO DataSets,GSE147832,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE147832,,exclude,wrong_exposure,,,,title and summary,U,B,U,B,uncertainty only,yes
+GEO DataSets,GSE158123,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE158123,,exclude,wrong_exposure,,,,title and summary,U,T,U,T,uncertainty only,yes
+GEO DataSets,GSE161731,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE161731,,exclude,wrong_exposure,,,,title and summary,U,S,E,S,uncertainty only,yes
+GEO DataSets,GSE162632,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE162632,,exclude,nonhuman,,,,title and summary,U,S,U,S,uncertainty only,yes
+GEO DataSets,GSE163959,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE163959,,exclude,nonhuman,,,,title and summary,U,B,U,B,uncertainty only,yes
+GEO DataSets,GSE196192,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE196192,,exclude,wrong_exposure,,,,title and summary,E,S,U,S,uncertainty only,yes
+GEO DataSets,GSE275288,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE275288,,exclude,wrong_exposure,,,,title and summary,U,B,N,B,uncertainty only,yes
+GEO DataSets,GSE32140,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE32140,,exclude,wrong_exposure,,,,title and summary,U,T,U,T,uncertainty only,yes
+GEO DataSets,GSE43184,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE43184,,exclude,wrong_exposure,,,,title and summary,U,S,U,S,uncertainty only,yes
+GEO DataSets,GSE64346,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE64346,,exclude,wrong_exposure,,,,title and summary,U,B,U,B,uncertainty only,yes
+GEO DataSets,GSE82050,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE82050,,exclude,wrong_exposure,,,,title and summary,U,B,U,B,uncertainty only,yes
+GEO DataSets,GSE93731,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE93731,,exclude,wrong_exposure,,,,title and summary,U,S,E,S,uncertainty only,yes
+PubMed,11248804,https://pubmed.ncbi.nlm.nih.gov/11248804/,,exclude,nonhuman,,,,title and summary,U,S,U,B,uncertainty only,yes
+PubMed,11779391,https://pubmed.ncbi.nlm.nih.gov/11779391/,,exclude,no_primary_evidence,,,,title and summary,R,S,P,S,possible,yes
+PubMed,11779396,https://pubmed.ncbi.nlm.nih.gov/11779396/,,exclude,no_primary_evidence,,,,title and summary,P,B,R,S,possible,yes
+PubMed,12594287,https://pubmed.ncbi.nlm.nih.gov/12594287/,,exclude,wrong_exposure,,,,title and summary,U,B,U,S,uncertainty only,yes
+PubMed,13721374,https://pubmed.ncbi.nlm.nih.gov/13721374/,,exclude,no_primary_evidence,,,,title only,U,T,U,T,uncertainty only,yes
+PubMed,13757007,https://pubmed.ncbi.nlm.nih.gov/13757007/,,exclude,wrong_exposure,,,,title only,U,T,U,T,uncertainty only,yes
+PubMed,14295514,https://pubmed.ncbi.nlm.nih.gov/14295514/,,exclude,no_primary_evidence,,,,title only,U,T,U,T,uncertainty only,yes
+PubMed,15068844,https://pubmed.ncbi.nlm.nih.gov/15068844/,,exclude,nonhuman,,,,title and summary,U,B,U,B,uncertainty only,yes
+PubMed,16435281,https://pubmed.ncbi.nlm.nih.gov/16435281/,,exclude,wrong_exposure,,,,title and summary,N,S,U,B,uncertainty only,yes
+PubMed,18981164,https://pubmed.ncbi.nlm.nih.gov/18981164/,,exclude,wrong_exposure,,,,title and summary,U,B,E,S,uncertainty only,yes
+PubMed,19828606,https://pubmed.ncbi.nlm.nih.gov/19828606/,,exclude,wrong_exposure,,,,title and summary,U,B,U,B,uncertainty only,yes
+PubMed,19990314,https://pubmed.ncbi.nlm.nih.gov/19990314/,,exclude,no_primary_evidence,,,,title only,U,T,U,T,uncertainty only,yes
+PubMed,2082552,https://pubmed.ncbi.nlm.nih.gov/2082552/,,exclude,wrong_exposure,,,,title and summary,U,S,E,S,uncertainty only,yes
+PubMed,21408152,https://pubmed.ncbi.nlm.nih.gov/21408152/,,exclude,wrong_exposure,,,,title and summary,U,B,U,B,uncertainty only,yes
+PubMed,21894258,https://pubmed.ncbi.nlm.nih.gov/21894258/,,exclude,nonhuman,,,,title and summary,U,B,U,S,uncertainty only,yes
+PubMed,22773866,https://pubmed.ncbi.nlm.nih.gov/22773866/,,exclude,wrong_influenza,,,,title and summary,U,B,U,S,uncertainty only,yes
+PubMed,23562160,https://pubmed.ncbi.nlm.nih.gov/23562160/,,exclude,wrong_exposure,,,,title and summary,U,S,U,S,uncertainty only,yes
+PubMed,23617282,https://pubmed.ncbi.nlm.nih.gov/23617282/,,exclude,no_primary_evidence,,,,title and summary,R,B,P,B,possible,yes
+PubMed,25281756,https://pubmed.ncbi.nlm.nih.gov/25281756/,,exclude,no_primary_evidence,,,,title only,U,T,R,T,uncertainty only,yes
+PubMed,26372386,https://pubmed.ncbi.nlm.nih.gov/26372386/,,exclude,wrong_exposure,,,,title and summary,U,B,E,S,uncertainty only,yes
+PubMed,28325769,https://pubmed.ncbi.nlm.nih.gov/28325769/,,exclude,wrong_exposure,,,,title and summary,U,B,U,B,uncertainty only,yes
+PubMed,29269431,https://pubmed.ncbi.nlm.nih.gov/29269431/,,exclude,no_primary_evidence,,,,title only,U,T,R,T,uncertainty only,yes
+PubMed,29453412,https://pubmed.ncbi.nlm.nih.gov/29453412/,,exclude,nonhuman,,,,title and summary,N,S,U,S,uncertainty only,yes
+PubMed,29714672,https://pubmed.ncbi.nlm.nih.gov/29714672/,,exclude,wrong_exposure,,,,title and summary,U,B,U,B,uncertainty only,yes
+PubMed,30053040,https://pubmed.ncbi.nlm.nih.gov/30053040/,,exclude,no_primary_evidence,,,,title only,U,T,U,T,uncertainty only,yes
+PubMed,30952177,https://pubmed.ncbi.nlm.nih.gov/30952177/,,exclude,wrong_exposure,,,,title and summary,U,S,U,S,uncertainty only,yes
+PubMed,32267667,https://pubmed.ncbi.nlm.nih.gov/32267667/,,exclude,nonhuman,,,,title and summary,U,S,U,S,uncertainty only,yes
+PubMed,32640177,https://pubmed.ncbi.nlm.nih.gov/32640177/,,exclude,no_primary_evidence,,,,title and summary,P,S,P,S,possible,yes
+PubMed,3318587,https://pubmed.ncbi.nlm.nih.gov/3318587/,,exclude,no_primary_evidence,,,,title and summary,U,S,U,S,uncertainty only,yes
+PubMed,33326020,https://pubmed.ncbi.nlm.nih.gov/33326020/,,exclude,wrong_exposure,,,,title and summary,U,B,U,S,uncertainty only,yes
+PubMed,34960210,https://pubmed.ncbi.nlm.nih.gov/34960210/,,exclude,no_primary_evidence,,,,title and summary,U,B,R,B,uncertainty only,yes
+PubMed,35879995,https://pubmed.ncbi.nlm.nih.gov/35879995/,,exclude,wrong_exposure,,,,title and summary,U,S,E,S,uncertainty only,yes
+PubMed,367483,https://pubmed.ncbi.nlm.nih.gov/367483/,,exclude,wrong_exposure,,,,title only,E,T,U,T,uncertainty only,yes
+PubMed,37698553,https://pubmed.ncbi.nlm.nih.gov/37698553/,,exclude,wrong_exposure,,,,title and summary,U,B,U,B,uncertainty only,yes
+PubMed,38036004,https://pubmed.ncbi.nlm.nih.gov/38036004/,,exclude,wrong_exposure,,,,title and summary,U,B,U,S,uncertainty only,yes
+PubMed,39097412,https://pubmed.ncbi.nlm.nih.gov/39097412/,,exclude,wrong_exposure,,,,title and summary,U,B,U,B,uncertainty only,yes
+PubMed,39541970,https://pubmed.ncbi.nlm.nih.gov/39541970/,,exclude,wrong_exposure,,,,title and summary,U,S,U,S,uncertainty only,yes
+PubMed,40060466,https://pubmed.ncbi.nlm.nih.gov/40060466/,,exclude,nonhuman,,,,title and summary,U,B,U,B,uncertainty only,yes
+PubMed,40199998,https://pubmed.ncbi.nlm.nih.gov/40199998/,,exclude,wrong_exposure,,,,title and summary,U,B,U,B,uncertainty only,yes
+PubMed,4074315,https://pubmed.ncbi.nlm.nih.gov/4074315/,,exclude,wrong_exposure,,,,title only,U,T,U,T,uncertainty only,yes
+PubMed,41022865,https://pubmed.ncbi.nlm.nih.gov/41022865/,,exclude,wrong_exposure,,,,title and summary,U,B,U,B,uncertainty only,yes
+PubMed,41941276,https://pubmed.ncbi.nlm.nih.gov/41941276/,,exclude,wrong_exposure,,,,title and summary,U,B,U,B,uncertainty only,yes
+PubMed,4732474,https://pubmed.ncbi.nlm.nih.gov/4732474/,,exclude,no_primary_evidence,,,,title only,U,T,U,T,uncertainty only,yes
+PubMed,501338,https://pubmed.ncbi.nlm.nih.gov/501338/,,exclude,wrong_exposure,,,,title and summary,P,B,U,B,possible,yes
+PubMed,5763468,https://pubmed.ncbi.nlm.nih.gov/5763468/,,exclude,wrong_exposure,,,,title only,U,T,U,T,uncertainty only,yes
+PubMed,5956708,https://pubmed.ncbi.nlm.nih.gov/5956708/,,exclude,wrong_exposure,,,,title only,U,T,U,T,uncertainty only,yes
+PubMed,6160798,https://pubmed.ncbi.nlm.nih.gov/6160798/,,exclude,wrong_exposure,,,,title and summary,U,S,U,S,uncertainty only,yes
+PubMed,6262450,https://pubmed.ncbi.nlm.nih.gov/6262450/,,exclude,wrong_exposure,,,,title and summary,U,S,U,S,uncertainty only,yes
+PubMed,785431,https://pubmed.ncbi.nlm.nih.gov/785431/,,exclude,no_primary_evidence,,,,title and summary,P,B,P,S,possible,yes
+Sponsor,CC-SUB,https://ir.cocrystalpharma.com/press-releases/detail/199/cocrystal-pharma-to-extend-phase-2a-influenza-challenge,,exclude,no_primary_evidence,,,,title only,P,T,P,T,possible,yes

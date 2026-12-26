@@ -49,6 +49,7 @@ The list holds 13 reports. Nine concern controlled infection, and four concern v
 | Understand the public Woods pilot | [Collation plan](docs/open-data-plan.md), [published protocols](data/review/dee_protocols.csv) and [aggregate checks](data/review/pilot.csv) |
 | Trace links and unresolved eligibility questions | [Relationships](catalog/relationships.csv), [scope worklist](catalog/scope-triage.csv) and [record flow](catalog/selection-flow.svg) |
 | Examine coverage and gaps | [Search validation](docs/search-validation.md), [reporting checklist](docs/search-reporting.md) and [supplementary probes](data/review/history/2026-12-26.1/supplement/run.json) and [Europe PMC checks](catalog/supplement-leads.md) |
+| Examine possible missed titles | [Independent title check](catalog/title-audit.md), [all 3,969 paired readings](catalog/title-audit.csv) and [flags among earlier exclusions](catalog/title-flags.csv) |
 | Audit the search and selection process | [Queries](data/review/queries.csv), [run log](data/review/run.json), [decision on every record](catalog/screening.csv), [title and summary answers](data/review/title_screen.csv) and [votes](data/review/decisions.csv) |
 | Check what changed and what the tests missed | [Verification record](docs/verification.md), [fault tests](docs/fault-testing.md) and [reporting gaps](docs/reporting.md) |
 | Use the catalog programmatically | [JSON](catalog/polis.json), [field definitions](docs/data-dictionary.md) and [checksums](catalog/SHA256SUMS) |
