@@ -170,6 +170,11 @@ def verify(page, width, deep=False):
     active = [row for row in DATA['reading_list'] if row['reading_order']]
     kinds = Counter(row['exposure'] for row in active)
     tracks = Counter(row['track'] for row in DATA['reading_list'])
+    assert page.locator('#tabs [aria-current]').get_attribute('data-tab') == 'phases'
+    assert page.locator('#tabs button').first.get_attribute('data-tab')=='phases'
+    assert page.locator('#filter0').input_value()=='Conservative set'
+    assert int(page.locator('#counter b').inner_text())==sum(r['conservative']=='yes' for r in DATA['phase_review'])
+    tab('shortlist')
     assert page.locator('#tabs [aria-current]').get_attribute('data-tab') == 'shortlist'
     assert rows() == len(active) == 13
     assert page.locator('#reset').is_disabled()
@@ -446,6 +451,12 @@ def verify(page, width, deep=False):
     layout()
     page.keyboard.press('Escape')
     page.locator('#reset').click()
+    for pid,label in [('P1052','Later review · Outside scope'),('P0780','Later review · Controlled infection')]:
+        search(pid)
+        page.locator(f'#results [data-open="{pid}"]').first.click()
+        assert label in page.locator('#detailBody').inner_text()
+        page.keyboard.press('Escape')
+        page.locator('#reset').click()
     page.locator('#filter4').select_option('check correction')
     assert int(page.locator('#counter b').inner_text()) == sum(
         r['publication_status']=='check correction' for r in newly

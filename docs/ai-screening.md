@@ -2,7 +2,7 @@
 
 **Protocol 1.4 · 26 December 2026** · [The 13 reports](../catalog/shortlist.md) · [Eligibility](protocol.md#eligibility-for-the-first-synthesis) · [Answers for every record](../data/review/title_screen.csv)
 
-Two pairs of AI agents read the titles and summaries of the queue on 23 and 25 December. At first their answers only set priorities for people. Under [protocol 1.4](protocol.md#independent-screening) they are the first stage of the review. **Nobody has checked them. Sensitivity and precision are unknown.**
+Two pairs of AI agents read the titles and summaries from the 23 December search on 24 and 25 December UTC. At first their answers only set priorities for people. Under [protocol 1.4](protocol.md#independent-screening) they are the first stage of the review. **Nobody has checked them. Sensitivity and precision are unknown.**
 
 ## What happened to the 3,969 records?
 

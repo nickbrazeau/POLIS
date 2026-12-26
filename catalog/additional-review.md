@@ -9,6 +9,8 @@ The [additional identification routes](additional-sources.md) produced 11,409 un
 
 The bibliographic readings found 474 eligible, 6,112 excluded and 3,906 unclear reports outside the main ledger. The publication check withheld 1 of the eligible reports. For the new addresses the publication check found 10 correction flags, 2 version flags and 1 outside its coverage. Review the [flagged records](additional-alerts.csv) before using them. The absence of a flag cannot establish validity.
 
+The [later phase review](phase-review.md) assessed [P0780](https://doi.org/10.4049/jimmunol.46.3.163) (controlled infection, supported) and [P1052](https://pubmed.ncbi.nlm.nih.gov/3952374/) (outside scope, set aside). These reports remain separate from the main selection.
+
 ## Evidence outside the original ledger
 
 Infection means controlled infection. Sequential means vaccination followed by controlled infection. Vaccine means trial-assigned vaccination. The pathway count describes the reported design. A sequential reading can reflect repeated observations during only one phase.

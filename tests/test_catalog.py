@@ -333,7 +333,7 @@ class Output(unittest.TestCase):
         headline, steps = review_steps(modified)
         self.assertIn('2026-11-05 UTC', headline)
         self.assertIn('3 included', headline)
-        self.assertIn('21 open', headline)
+        self.assertIn('21 unresolved', headline)
         self.assertEqual(len(steps), 7)
         readme = build.front_page(modified, self.files['README.md'])
         page = render_html(modified, self.files['catalog/figure-1.svg'])

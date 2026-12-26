@@ -401,12 +401,22 @@ def open_records(d):
     return {record_key(r) for r in reconcile(d)[0] if r['stage'] == 'full' and r['status'] in waiting}
 
 
-def worksheet(d, reviewer, stage=None, role='reviewer', *, batch=None):
+def worksheet(d, reviewer, stage=None, role='reviewer', *, batch=None, record=None):
     require(human_code(reviewer), 'Use an uppercase human reviewer code')
     focused = bool(d.get('focus_reading'))
     stage = stage or ('full' if focused else 'screen')
     require(stage in OPTIONS and role in ROLES, 'Invalid stage or role')
-    require(stage == 'full' or not focused, 'Listed reports start at full evidence. Use --stage full')
+    require(not batch or not record, 'Choose one record or a batch')
+    title_exception = focused and stage == 'screen' and record is not None and d.get('title_screen')
+    require(
+        stage == 'full' or not focused or title_exception,
+        'Listed reports start at full evidence. Use --stage full or name one title exclusion with --record',
+    )
+    if title_exception:
+        from title_screen import outcomes
+
+        require(outcomes(d).get(record, ('',))[0] == 'exclude', 'Choose an excluded title')
+
     seen = {record_key(r) for r in d['decisions'] if r['stage'] == stage and r['reviewer'] == reviewer}
     records, _ = reconcile(d)
     if focused and not d.get('title_screen'):
@@ -414,6 +424,14 @@ def worksheet(d, reviewer, stage=None, role='reviewer', *, batch=None):
 
         frame = {record_key(r): r for r in records}
         records = [frame[k] for k in active_keys(d)]
+    if record is not None:
+        records = [r for r in records if record_key(r) == record]
+        require(len(records) == 1, 'Unknown or unavailable record')
+        if title_exception and not any(
+            record_key(v) == record and v['stage'] == 'screen' for v in d['decisions']
+        ):
+            # Blank only this assignment. Keep the historical result and the ledger unchanged.
+            records = [dict(records[0], status='unreviewed')]
     allowed = ['conflict'] if role == 'adjudicator' else ['unreviewed', 'one_review']
     for r in batch_rows(records, batch):
         if r['stage'] == stage and r['status'] in allowed and record_key(r) not in seen:
@@ -510,6 +528,8 @@ def main():
     export = commands.add_parser('export', help='Write a focused independent worksheet')
     export.add_argument('output', type=Path)
     export.add_argument('--reviewer', required=True)
+    export.add_argument('--record', nargs=2, metavar=('DATABASE', 'IDENTIFIER'),
+                        help='Select one pending record or revisit one AI title exclusion with --stage screen')
     export.add_argument('--batch', metavar='I/N', help='One of N fixed batches of shortlisted reports (e.g. 1/2)')
     export.add_argument('--material', type=Path, help='Local cache prepared by materials.py')
     export.add_argument('--stage', choices=OPTIONS, help='Listed reports start at full, the default here')
@@ -556,7 +576,10 @@ def main():
         require(not args.output.exists(), 'Choose a new output file')
         fields = FIELDS
         if args.command == 'export':
-            rows = list(worksheet(d, args.reviewer, args.stage, args.role, batch=args.batch))
+            record = tuple(args.record) if args.record else None
+            rows = list(worksheet(d, args.reviewer, args.stage, args.role, batch=args.batch, record=record))
+            require(not record or rows, 'Record does not need this reading or reviewer')
+
             if args.material:
                 from materials import read_cache
 

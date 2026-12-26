@@ -1,10 +1,12 @@
 # Verification and maintenance record
 
-**Edition 2026-12-26.23 · 26 December 2026 UTC** · [Changes](../CHANGELOG.md) · [Reporting gaps](reporting.md) · [Running the checks](update.md)
+**Edition 2026-12-26.24 · 26 December 2026 UTC** · [Changes](../CHANGELOG.md) · [Reporting gaps](reporting.md) · [Running the checks](update.md)
 
 The edition is a proposed amendment to a public evidence map. A clean rebuild establishes that the files agree. It does not verify every factual judgment in them. Only AI agents have voted. There is no prospective registration, human sign-off, release DOI or blanket permission for reuse.
 
 ## Checks added on 26 December
+
+- Exercise a single-record title appeal with synthetic text. Collect and export one record, generate separate local forms, merge two votes and rebuild the public decision table. Test a disagreement, third vote, restored full review, dependent retirement and budget accounting. Check membership swaps and changed translations in supplementary searches. Test the default conservative view and the two provisional infection reports against their later readings.
 
 - Reconcile [coverage across 19 series](host-collection.md) with the two component files. Reconstruct both component gene histograms from the joint distribution and verify per-source missingness, visit totals and attribution. Test private label collisions, emitted metadata, changed values, absent genes, unexpected data layers, permission changes and manifest changes. The optional scientific tests use synthetic measurements only. Private verification also requires the two original local builds.
 - Test reopening decisions after a phase assignment. The assignment and votes stay fixed, withdrawn records leave the conservative comparison and the current source totals update. Cross-check each PMID against the complete registry index. Preserve candidate links for records outside the additional search. Test old publication type labels and the positions of notices without identifiers.

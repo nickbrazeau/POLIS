@@ -1,6 +1,6 @@
 # What POLIS can report
 
-**Edition 2026-12-26.23 · 26 December 2026** · [Protocol in force](protocol.md) · [Record flow](../catalog/selection-flow.svg) · [Contributors and review status](ai-and-governance.md)
+**Edition 2026-12-26.24 · 26 December 2026** · [Protocol in force](protocol.md) · [Record flow](../catalog/selection-flow.svg) · [Contributors and review status](ai-and-governance.md)
 
 POLIS is a public evidence map. AI agents act as its reviewers, and no person has checked their decisions. Its current outputs describe records and public metadata. The right-hand column below lists the gaps a future review must address. A filled row does not establish compliance. The checklist numbers refer to the cited guidance. The descriptions and judgments are POLIS's own.
 
@@ -66,7 +66,7 @@ Use the [PRISMA 2020 checklist](https://www.prisma-statement.org/prisma-2020-che
 | Item | Record for each version | Evidence or gap |
 | --- | --- | --- |
 | L1 | Report why continual updating is warranted, frequency and triggers for search, screening, extraction, synthesis and publication, and criteria for pausing or retiring. | New reports, deposits, corrections and changing access can alter the map. The [maintenance proposal](verification.md) requires owner approval, capacity and observed cycles. |
-| L2 | State changes to methods since the prior version, date, rationale and effects on earlier decisions. Report unchanged methods explicitly. | Six queries regrouped, pagination corrected, scope unchanged. [Amendment history](update.md#december-grouping-amendment) records effects on the search. |
+| L2 | State changes to methods since the prior version, date, rationale and effects on earlier decisions. Report unchanged methods explicitly. | The [22 December syntax change](update.md#december-grouping-amendment) preserved scope. The [later amendments](../CHANGELOG.md) added assigned vaccination on 23 December, introduced AI reviewers on 25 December and expanded coverage and follow-up checks on 26 December. The historical searches and votes remain available. |
 | L3 | Give new, unchanged, changed and removed evidence by unit. Explain whether conclusions changed and whether the synthesis was refreshed. | [Membership differences](../data/review/history/2026-12-22.1/to-2026-12-22.2.csv) and [catalog amendments](../CHANGELOG.md) cover the map. No synthesized conclusions exist to update. |
 | L4 | Name the responsible authors and contributors by version, with consent, roles, support and conflicts. | [AI assistance](ai-and-governance.md) is disclosed. Consenting human names and signed responsibilities remain pending. |
 

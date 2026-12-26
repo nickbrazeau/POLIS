@@ -1,5 +1,11 @@
 # Release history
 
+## 2026-12-26.24 · Start with the conservative selection and test the correction process
+
+- Open the offline catalog on the [infection evidence](catalog/phase-review.md). Label the initial inventory and link [every POLIS ID](catalog/all-records.csv). Show how much material was available at the second stage. The separate phase check supports P0780 and sets P1052 aside. Both initial readings remain visible.
+- Add single-record title appeals to the [contributor workflow](CONTRIBUTING.md#recheck-a-title-exclusion) with checks for stage, role, duplicate assignments, local forms, adjudication and withdrawal. No live votes were edited.
+- Correct the date of the first AI reading to 24 December UTC for the 23 December search. Update the [refresh instructions](docs/update.md) and require the follow-up search comparison to report changes even when totals agree.
+
 ## 2026-12-26.23 · Reconcile the two local host files and preserve historical assignments
 
 - Add a private [collection builder and verifier](docs/host-collection.md) for 5,541 observations from 19 series on 38,227 human Gene IDs. Release [per-series counts](catalog/host-collection.csv) and [aggregate checks](catalog/host-coverage.json). Distinguish unmeasured genes, missing values and measurements on the original scales. Publish no sample mappings or values.

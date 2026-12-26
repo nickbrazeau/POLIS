@@ -683,7 +683,30 @@ def linked_paper(row):
     return f'[{row["pmid"] or row["doi"]}]({row["url"]})'
 
 
-def report(rows, totals):
+def phase_summary(phases, prefix=''):
+    cases = [r for r in phases if r['additional_support']]
+    if not cases:
+        return ''
+    designs = {
+        'I': 'controlled infection',
+        'B': 'vaccination followed by infection',
+        'V': 'vaccination alone',
+        'O': 'outside scope',
+        'U': 'uncertain design',
+    }
+    decisions = []
+    for row in sorted(cases, key=lambda r: r['study_ids']):
+        key = ', '.join(row['study_ids']) or row['case_id']
+        label = 'supported' if row['additional_support'] == 'yes' else 'set aside'
+        decisions.append(f'[{key}]({row["url"]}) ({designs[row["design"]]}, {label})')
+    return (
+        f'The [later phase review]({prefix}phase-review.md) assessed '
+        + ' and '.join(decisions)
+        + '. These reports remain separate from the main selection.'
+    )
+
+
+def report(rows, totals, phases=()):
     decisions = [r for r in rows if r['category'] != 'main']
     prior = [r for r in rows if r['category'] == 'main']
     panel = [r for r in rows if r['category'] == 'panel']
@@ -735,6 +758,7 @@ def report(rows, totals):
         f'The publication check withheld {len(positive) - len(added):,} of the eligible reports. '
         f'For the new addresses the publication check found {counts["check correction"]:,} correction flags, {counts["check version"]:,} version flags and {counts["outside PubMed check"]:,} outside its coverage. '
         'Review the [flagged records](additional-alerts.csv) before using them. The absence of a flag cannot establish validity.',
+        phase_summary(phases),
         '## Evidence outside the original ledger',
         'Infection means controlled infection. Sequential means vaccination followed by controlled infection. Vaccine means trial-assigned vaccination. The pathway count describes the reported design. A sequential reading can reflect repeated observations during only one phase.',
         table(
@@ -847,5 +871,5 @@ def products(d, rows, totals):
         'catalog/additional-alerts.csv': screening.as_csv(SCREEN, flags),
         'catalog/additional-batches.csv': screening.as_csv(BATCH, totals),
         'catalog/all-records.csv': screening.as_csv(BOOK, address_book(d, rows)),
-        'catalog/additional-review.md': report(rows, totals),
+        'catalog/additional-review.md': report(rows, totals, d.get('phase_review', ())),
     }

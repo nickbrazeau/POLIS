@@ -32,7 +32,13 @@ def read_sheet(path, d):
         rows and all(None not in r and None not in r.values() for r in rows), 'Empty or malformed worksheet'
     )
     first = rows[0]
-    expected = {record_key(r): r for r in worksheet(d, first['reviewer'], first['stage'], first['role'])}
+    record = None
+    if first['stage'] == 'screen' and d.get('focus_reading'):
+        require(len(rows) == 1, 'Title exceptions require a single record')
+        record = record_key(first)
+    expected = {record_key(r): r for r in worksheet(
+        d, first['reviewer'], first['stage'], first['role'], record=record
+    )}
     for row in rows:
         assignment = expected.pop(record_key(row), None)
         require(

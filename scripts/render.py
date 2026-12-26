@@ -105,7 +105,7 @@ def review_steps(d):
     stages = flow['stages']
     headline = (
         f'Last search {d["search_run"]["finished_utc"][:10]} UTC · {fmt(flow["records"])} records · '
-        f'{fmt(flow["included"])} included · {fmt(flow["excluded"])} excluded · {fmt(flow["pending"])} open'
+        f'{fmt(flow["included"])} included · {fmt(flow["excluded"])} excluded · {fmt(flow["pending"])} unresolved'
     )
     checks = Counter(r['finding'] for r in d.get('population_checks', ()))
     extraction = (
@@ -136,7 +136,7 @@ def review_steps(d):
             f'{fmt(stages["screening_excluded"])} records excluded, {fmt(stages["advanced"])} advanced, '
             f'{fmt(stages["screening_pending"])} open.',
         ),
-        ('Full evidence', full_status(d)),
+        ('Best available evidence', full_status(d)),
         (
             'Search validation',
             ('The original search located {}/{} external reports, mostly vaccine studies. '
@@ -176,6 +176,13 @@ def full_status(d):
         )
     if d.get('rechecks'):
         retained = sum(r['retained_fields'] == 'yes' for r in d['assessments'])
+        levels=Counter(r['level'] for r in d['assessments'])
+        parts.append(
+            f'Of {fmt(sum(levels.values()))} archived files, {fmt(levels["article text"])} supplied article text, '
+            f'{fmt(levels["article excerpts"])} excerpts, {fmt(levels["abstract"])} abstracts, '
+            f'{fmt(levels["title only"])} titles only and {fmt(levels["no text"])} no text. '
+            'The others were repository, registry or web records.'
+        )
         parts.append(f'The initial eligibility recheck retained fields for {fmt(retained)} records.')
     if d.get('confirmation'):
         confirmed = sum(r['confirmed_fields'] == 'yes' for r in d['assessments'])
@@ -377,6 +384,7 @@ def evidence_summary(d):
     established = [r for r in phase if r['study_link']=='catalog link']
     addresses = {key for r in established for key in r['study_ids']}
     stats = d.get('host_collection')
+    from supplementary_review import phase_summary
     return '\n\n'.join([
         *([f"**[Controlled infection](catalog/phase-review.md)** · {fmt(len(phase))} records meet the conservative "
            f"criteria for repeated observations after controlled infection. Of these, {fmt(len(established))} "
@@ -394,7 +402,7 @@ def evidence_summary(d):
            f"{fmt(sum(r['code']=='V' for r in d['additional_publications']))} on assigned vaccination and "
            f"{fmt(sum(r['code']=='I' for r in d['additional_publications']))} on controlled infection. "
            "A paper can reuse a study or appear in more than one version. Keep these findings separate "
-           "from the main review."] if 'additional_publications' in d else []),
+           "from the main review. " + phase_summary(d.get('phase_review', ()), 'catalog/')] if 'additional_publications' in d else []),
         f"**[The {fmt(len(supported))} supported records](catalog/confirmed-records.csv)** include "
         f"{fmt(paths['infection'])} on controlled infection, {fmt(paths['vaccine_then_infection'])} on vaccination "
         f"followed by controlled infection and {fmt(paths['vaccine'])} on assigned vaccination alone. "
@@ -761,13 +769,14 @@ def main_catalog(d):
         GENERATED + '# POLIS · Influenza challenge and vaccination studies',
         f'**{d["snapshot"]["version"]}** · Last search {d["search_run"]["finished_utc"][:10]} UTC · '
         '[Review protocol](../docs/protocol.md) · [Collation plan](../docs/open-data-plan.md) · [Reproduce this edition](../docs/update.md)',
-        f'This edition maps **{metrics["catalog_records"]} records** to public evidence. '
+        f'The initial inventory maps **{metrics["catalog_records"]} records** to public evidence. '
         f'**{documented} documented records** describe human influenza challenge or vaccination studies and study families. '
         'Records can overlap. A unique participant count remains open.',
-        '[All records in POLIS ID order](#study-index) · [Full evidence by ID](evidence.md) · [Study CSV](study-index.csv) · [Resource CSV](../data/releases.csv) · '
+        '[Every POLIS ID](all-records.csv) · [Initial inventory in ID order](#study-index) · [Evidence for the initial inventory](evidence.md) · [Study CSV](study-index.csv) · [Resource CSV](../data/releases.csv) · '
         '[Relationship table](relationships.csv) · [Scope worklist](scope-triage.csv) · '
         '[Interactive catalog for download](index.html) · [JSON](polis.json)',
         '## Where to start',
+        '[Controlled infection selection](controlled-records.csv) · [Phase review and limitations](phase-review.md) · [Local collection](../docs/host-collection.md) · [Source inventory](host-inventory.csv)',
         '[13 reports and their latest checks](shortlist.md) · [CSV with sources and decisions](shortlist.csv) · '
         '[Decision on every record](screening.csv). ' + who_decided(d),
         '[Decisions and agreement](review-findings.md) · [All POLIS IDs](all-records.csv) · [Additional publications](additional-review.md) · '

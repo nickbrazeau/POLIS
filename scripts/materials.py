@@ -390,7 +390,9 @@ def carry_forward(path, d):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('output', type=Path)
-    parser.add_argument('--open', action='store_true', help='Keep only the records that people can read now')
+    subset = parser.add_mutually_exclusive_group()
+    subset.add_argument('--open', action='store_true', help='Keep only outstanding full-stage records')
+    subset.add_argument('--record', nargs=2, metavar=('DATABASE', 'IDENTIFIER'), help='Collect one record only')
     source = parser.add_mutually_exclusive_group()
     source.add_argument('--from-search', type=Path, help='Reuse the complete source edition cache offline')
     source.add_argument(
@@ -406,17 +408,22 @@ def main():
             chosen = open_records(d)
             require(chosen, 'No record is open. Reopen one first')
             records = {k: r for k, r in records.items() if k in chosen}
+        if args.record:
+            key = tuple(args.record)
+            require(key in records, 'Unknown record')
+            records = {key: records[key]}
+        complete = not (args.open or args.record)
         if args.from_search:
             rows = [r for r in carry_forward(args.from_search, d) if record_key(r) in records]
         else:
-            old = read_cache(args.retry, d, complete=not args.open) if args.retry else {}
+            old = read_cache(args.retry, d, complete=complete) if args.retry else {}
             rows = build_rows(
                 records, d['snapshot']['version'], datetime.now(timezone.utc).isoformat(), old
             )
         path.parent.mkdir(parents=True, exist_ok=True)
         with path.open('x', encoding='utf-8', newline='') as f:
             f.write(as_csv(HEADER, rows))
-        read_cache(path, d, complete=not args.open)
+        read_cache(path, d, complete=complete)
         print(f'{len(rows)} rows. Local text only. {dict(Counter(r["text_status"] for r in rows))}')
         return int(any(r['text_status'].startswith('Lookup incomplete') for r in rows))
     except (ValueError, OSError) as e:

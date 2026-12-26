@@ -378,6 +378,123 @@ class HumanReview(unittest.TestCase):
         self.assertEqual({r['stage'] for r in rows}, {'screen'})
         self.assertEqual(len(list(s.worksheet(earlier, 'AA'))), len(QUEUE))
 
+    def test_one_excluded_title_can_be_reassessed_without_showing_prior_answers(self):
+        d = catalog()
+        original = list(d['decisions'])
+        key = next(
+            s.record_key(r)
+            for r in d['title_screen']
+            if r['database'] == 'PubMed' and r['result'] == 'exclude'
+        )
+        advanced = next(s.record_key(r) for r in d['title_screen'] if r['result'] == 'advance')
+
+        def assign(reader, role='reviewer', stage='screen'):
+            return list(s.worksheet(d, reader, stage, role, record=key))
+
+        with self.assertRaisesRegex(ValueError, 'excluded title'):
+            list(s.worksheet(d, 'RR', 'screen', record=advanced))
+        with self.assertRaisesRegex(ValueError, 'or a batch'):
+            list(s.worksheet(d, 'RR', 'screen', batch='1/2', record=key))
+        a, b = assign('RA'), assign('RB')
+        self.assertEqual(a, [dict(b[0], reviewer='RA')])
+        self.assertEqual(set(a[0]), {'database', 'identifier', 'stage', 'role', 'reviewer', 'source_url'})
+        self.assertFalse(assign('RC', 'adjudicator'))
+        self.assertFalse(assign('RA', stage='full'))
+        self.assertEqual(original, d['decisions'])
+        d['decisions'].append(vote(key, 'RA', 'advance', stage='screen'))
+        self.assertFalse(assign('RA'))
+        self.assertEqual(assign('RB'), b)
+        d['decisions'].append(vote(key, 'RB', 'exclude', stage='screen'))
+        self.assertFalse(assign('RC'))
+        self.assertFalse(assign('RA', 'adjudicator'))
+        self.assertEqual([s.record_key(r) for r in assign('RC', 'adjudicator')], [key])
+        d['decisions'].append(vote(key, 'RC', 'advance', 'adjudicator', stage='screen'))
+        self.assertFalse(assign('RD'))
+        self.assertIn(key, s.open_records(d))
+        self.assertEqual([s.record_key(r) for r in assign('RD', stage='full')], [key])
+        d['decisions'].extend(vote(key, who) for who in ('RD', 'RE'))
+        self.assertEqual(s.reconcile(d)[1]['included'], d['review_status']['included'] + 1)
+        retained, retired, event = s.reopen(d, key, 'screen', 'RF', 'Recheck source', date.fromisoformat(DAY))
+        self.assertEqual(retained, original)
+        self.assertEqual(len(retired), 5)
+        self.assertEqual(event['other_reads_after_reopening'], d['snapshot']['other_reads'] + 5)
+        # Two exclusion votes resolve the exception and prevent extra readings.
+        d['decisions'] = original + [vote(key, who, 'exclude', stage='screen') for who in ('RA', 'RB')]
+        self.assertFalse(assign('RC'))
+        self.assertNotIn(key, s.open_records(d))
+
+    def test_title_exception_command_roundtrip(self):
+        d = catalog()
+        key = next(
+            s.record_key(r)
+            for r in d['title_screen']
+            if r['database'] == 'PubMed' and r['result'] == 'exclude'
+        )
+        asked = []
+
+        def source(ids):
+            asked.extend(ids)
+            return [(k, 'A synthetic title', 'Synthetic summary') for k in ids]
+
+        def run(module, *argv):
+            with (
+                patch.object(sys, 'argv', ['tool', *map(str, argv)]),
+                patch.object(module, 'catalog', return_value=d),
+                patch.dict(materials.BATCH, {'PubMed': (60, source)}, clear=True),
+                patch.object(materials, 'single', side_effect=AssertionError('Live lookup')),
+                redirect_stdout(io.StringIO()),
+            ):
+                module.main()
+
+        with TemporaryDirectory() as folder:
+            cache = Path(folder) / 'single.csv'
+            run(materials, cache, '--record', *key)
+            self.assertEqual(asked, [key[1]])
+            self.assertEqual(list(materials.read_cache(cache, d, complete=False)), [key])
+            returned = []
+            for reader in ('RR', 'RS'):
+                sheet = Path(folder) / (reader + '.csv')
+                form = sheet.with_suffix('.html')
+                run(
+                    s,
+                    'export',
+                    sheet,
+                    '--reviewer',
+                    reader,
+                    '--stage',
+                    'screen',
+                    '--record',
+                    *key,
+                    '--material',
+                    cache,
+                )
+                rows = reading_form.read_sheet(sheet, d)
+                self.assertEqual(len(rows), 1)
+                run(reading_form, sheet, form)
+                self.assertIn('A synthetic title', form.read_text())
+                sheet.write_text(
+                    s.as_csv(
+                        s.FIELDS + ('edition',),
+                        [
+                            dict(
+                                vote(key, reader, 'advance', stage='screen'), edition=d['snapshot']['version']
+                            )
+                        ],
+                    )
+                )
+                returned.append(sheet)
+            merged = Path(folder) / 'merged.csv'
+            run(s, 'merge', merged, *returned)
+            votes = s.read_decisions(merged)
+            self.assertEqual(len(votes), len(d['decisions']) + 2)
+            self.assertIn(key, s.open_records(dict(d, decisions=votes)))
+            with patch('screening.read_decisions', return_value=votes):
+                updated = catalog()
+            published = build.products(updated)
+            rows = list(csv.DictReader(io.StringIO(published['catalog/screening.csv'])))
+            self.assertEqual(next(r for r in rows if s.record_key(r) == key)['status'], 'unreviewed')
+            self.assertEqual(updated['review_status']['stages']['advanced'], len(TO_READ) + 1)
+
     def test_limit_counts_every_human_reading_and_no_agent(self):
         d = dict(D, decisions=[], snapshot=dict(D['snapshot'], other_reads=11))
         self.assertEqual(sl.check_budget(d, []), 39)

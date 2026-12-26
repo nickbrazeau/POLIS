@@ -222,6 +222,22 @@ def products(missed):
     }
 
 
+def compare(current, previous):
+    """Report every changed route, even when the overall number of publications stays fixed."""
+    result, ids = current
+    other, earlier = previous
+    differences = {}
+    for name in TERMS:
+        latest = {pmid for pmid in ids if name in ids[pmid]}
+        before = {pmid for pmid in earlier if name in earlier[pmid]}
+        differences[name] = dict(
+            added=sorted(latest - before, key=int),
+            removed=sorted(before - latest, key=int),
+            translation=result['queries'][name]['translation'] != other['queries'][name]['translation'],
+        )
+    return differences
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('folder', type=Path)
@@ -237,20 +253,22 @@ def main():
         'unique',
     )
     if args.compare:
-        other, earlier = verify(args.compare)
-        for name in TERMS:
-            a = {pmid for pmid in ids if name in ids[pmid]}
-            b_ids = {pmid for pmid in earlier if name in earlier[pmid]}
+        changes = compare((result, ids), verify(args.compare))
+        for name, values in changes.items():
             print(
                 name,
-                len(a - b_ids),
+                len(values['added']),
                 'added',
-                len(b_ids - a),
+                len(values['removed']),
                 'removed',
-                int(result['queries'][name]['translation'] != other['queries'][name]['translation']),
+                int(values['translation']),
                 'translation changes',
             )
+        if any(any(row.values()) for row in changes.values()):
+            print('Review the changed searches before promotion.')
+            return 1
+    return 0
 
 
 if __name__ == '__main__':
-    main()
+    raise SystemExit(main())

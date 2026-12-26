@@ -13,13 +13,13 @@ For controlled infection, start with [the conservative selection](catalog/contro
 The public data list holds 13 reports. Nine concern controlled infection, and four concern assigned vaccination. The [later checks](catalog/shortlist.md) set aside six reports. Two series have any sample rows supported by both the report and the deposit decisions. Eleven of the 13 have a public sample sheet with repeated visits under the same label. Nobody has confirmed that each label is one person. The other two still need a confirmed key to people and visits.
 
 <!-- review status -->
-**Last search 2026-12-26 UTC · 3,969 records · 771 included · 2,737 excluded · 461 open**
+**Last search 2026-12-26 UTC · 3,969 records · 771 included · 2,737 excluded · 461 unresolved**
 
 | Review step | Current evidence |
 | --- | --- |
 | Who decided | AI agents made the decisions. No person has checked them. |
 | Titles and summaries | 2,481 records excluded, 1,488 advanced, 0 open. |
-| Full evidence | 1,488 of 1,488 records read. 771 included, 256 excluded, 223 unclear, 238 without enough evidence. The initial eligibility recheck retained fields for 754 records. The stricter comparison supports 358 of them. |
+| Best available evidence | 1,488 of 1,488 records read. 771 included, 256 excluded, 223 unclear, 238 without enough evidence. Of 1,488 archived files, 12 supplied article text, 334 excerpts, 489 abstracts, 121 titles only and 1 no text. The others were repository, registry or web records. The initial eligibility recheck retained fields for 754 records. The stricter comparison supports 358 of them. |
 | Search validation | The original search located 7/73 external reports, mostly vaccine studies. No prospective validation or specialist review. |
 | Extraction | Two AI agents checked 107 population claims. 94 supported initially, 9 supported on follow-up, 3 reclassified, 1 unresolved. |
 | Study and release appraisal | Two AI agents assessed six domains for 71 pairings. 29 have identity support. 4 have conflicting reports. Permissions require separate review. Current metadata unconfirmed for FR-FCM-Z2NZ. |
@@ -29,7 +29,7 @@ The public data list holds 13 reports. Nine concern controlled infection, and fo
 
 **[Search coverage is limited](catalog/reference-coverage.md).** The original search and its supplementary routes found 7 of 73 eligible reports in a retrospective comparison. All indexed examples concerned vaccination. The comparison cannot establish coverage for controlled infection. The [follow-up search](catalog/reference-recovery.md) used the known gaps to revise the terms.
 
-**[Additional literature](catalog/additional-review.md)** · After publication holds, 473 [provisional reports](catalog/additional-inclusions.csv) have support from selected excerpts, including 471 on assigned vaccination and 2 on controlled infection. A paper can reuse a study or appear in more than one version. Keep these findings separate from the main review.
+**[Additional literature](catalog/additional-review.md)** · After publication holds, 473 [provisional reports](catalog/additional-inclusions.csv) have support from selected excerpts, including 471 on assigned vaccination and 2 on controlled infection. A paper can reuse a study or appear in more than one version. Keep these findings separate from the main review. The [later phase review](catalog/phase-review.md) assessed [P0780](https://doi.org/10.4049/jimmunol.46.3.163) (controlled infection, supported) and [P1052](https://pubmed.ncbi.nlm.nih.gov/3952374/) (outside scope, set aside). These reports remain separate from the main selection.
 
 **[The 358 supported records](catalog/confirmed-records.csv)** include 90 on controlled infection, 20 on vaccination followed by controlled infection and 248 on assigned vaccination alone. Two additional AI readings and an adjudicator checked study assignment, repeated observations and direct evidence. A [later population check](catalog/denominator-checks.md) found the same pathway in 302 records. Use the `group_check` column to identify discordant or mixed groups.
 

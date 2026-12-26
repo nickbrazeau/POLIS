@@ -92,13 +92,13 @@ def products(d):
         if d['snapshot'].get('supplementary_version') != supplementary_review.BASE.parent.name:
             raise ValueError('Missing supplementary reading archive version')
         readings, batches = supplementary_review.published(d, state)
-        supplement.update(supplementary_review.products(d, readings, batches))
         d = {**d, **supplementary_review.display(readings)}
         if d['snapshot'].get('phase_version') != phases.BASE.parent.name:
             raise ValueError('Missing phase review archive version')
         phase_rows, phase_votes = phases.published(d, state, readings)
         supplement.update(phases.products(phase_rows, phase_votes))
         d['phase_review'] = phase_rows
+        supplement.update(supplementary_review.products(d, readings, batches))
         if d['snapshot'].get('collection_version') != host_collection.BASE.parent.name:
             raise ValueError('Missing collection archive version')
         d['host_collection'] = host_collection.check_published(d, phase_rows)

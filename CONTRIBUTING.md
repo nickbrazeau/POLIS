@@ -14,13 +14,13 @@ Do not submit identifiable information, participant or sample-level records, unp
 
 AI agents made the review decisions under [protocol 1.4](docs/protocol.md#independent-screening). No person has checked them, so a second look is welcome. [screening.csv](catalog/screening.csv) gives the decision for every record. The [vote ledger](data/review/decisions.csv) names the agent, the reason and the place in the source. Report an error through an issue as described above.
 
-**To replace a decision,** first retire the agents’ votes. The command writes the remaining votes, the retired votes and a dated event into a new local folder. It changes nothing public.
+**To replace a full-stage decision,** first retire the existing votes. The command writes the remaining votes, the retired votes and a dated event into a new local folder. It changes nothing public.
 
 ```sh
 python3 scripts/screening.py reopen .work/reopened PubMed 26801061 --stage full --reviewer R03 --reason "Newly available correction"
 ```
 
-Promote `decisions.csv` from that folder, keep `reopen.json` and `retired.csv` in `data/review/history/EDITION/`, where `EDITION` is the version named in `reopen.json`, and rebuild. The record is open again. Two people then read it separately. Give each a code that does not start with `AI` and that names nobody.
+Review the diff on a branch. Keep `reopen.json` and `retired.csv` in a new history subdirectory for that event. The event names the starting edition, each affected record and the prior ledger digest. Copy the retained `decisions.csv` into `data/review/`, carry `other_reads_after_reopening` into the snapshot’s `other_reads` and rebuild. Preserve the assessment archive. The record is open again. Two people then read it separately. Give each a code that does not start with `AI` and that names nobody.
 
 ```sh
 umask 077
@@ -30,18 +30,30 @@ python3 scripts/reading_form.py .work/full-A.csv .work/reader-A.html
 python3 scripts/screening.py merge .work/reviewed.csv .work/returned-A.csv .work/returned-B.csv
 ```
 
-The form opens in a browser, works offline and returns only completed decisions. The merge checks the returned files against the current ledger and refuses to overwrite a file. If the two people disagree, export a sheet with `--role adjudicator` for a third.
+The form opens in a browser, works offline and returns only completed decisions. The merge checks the returned files against the current ledger and refuses to overwrite a file. Review and stage the resulting ledger in `data/review/decisions.csv` on the branch. For a disagreement, run the export again with `--role adjudicator` and a third reviewer code against that staged ledger. Keep all three votes. Review dates must fall on or before the snapshot’s UTC review date.
 
 - Full-evidence decisions are `include`, `exclude`, `unclear` or `unavailable`. An exclusion needs one `reason` from the [ordered list](docs/protocol.md#independent-screening). For `duplicate`, give the other record as it appears in [screening.csv](catalog/screening.csv).
 - Give a public HTTPS source, a precise `locator` and the date as YYYY-MM-DD. Do not copy source text into a public field.
-- Two people can also bring back a record that the agents excluded on its title and summary. Both vote `advance` at the `screen` stage.
 - The review owner allows people 50 readings in all. Count readings outside the ledger, including retired ones, in `other_reads` in [snapshot.json](data/review/snapshot.json).
 
 Keep source text, drafts and forms under `.work/`, which Git ignores. Never publish a form or a worksheet with abstracts.
 
+### Recheck a title exclusion
+
+The original title decisions stay in [title_screen.csv](data/review/title_screen.csv). For a first appeal there is no ledger vote to retire. Name one excluded title in both commands. Substitute the database and identifier from the screening CSV. The following example illustrates the command using an existing key. It expresses no new judgment about that paper.
+
+```sh
+umask 077
+python3 scripts/materials.py .work/one-title.csv --record PubMed 10364342
+python3 scripts/screening.py export .work/title-A.csv --reviewer R01 --stage screen --record PubMed 10364342 --material .work/one-title.csv
+python3 scripts/reading_form.py .work/title-A.csv .work/title-A.html
+```
+
+Export a separate blank form for a second reader. Their choices are `advance` and `exclude`. Use the same merge and disagreement procedure as above. A single vote leaves a decision pending. Two matching advances or an adjudicated advance return the record to full review. Use `--open` to collect that material or select the same record again with `--record` and export with `--stage full`. A further appeal of ledger votes uses `reopen --stage screen`. Retiring those votes also retires dependent full-stage votes and restores the original title decision until reconsideration.
+
 ## Run the AI reviewers
 
-The [update guide](docs/update.md) gives the full sequence. [evidence.py](scripts/evidence.py) collects one local file per record. [agent_review.py](scripts/agent_review.py) assigns batches, checks every answer against the evidence and settles the votes. Agents work from [frozen instructions](docs/agent-review-instructions.md). Add a new entry to [reviewers.csv](data/review/reviewers.csv) for a new model, provider or instruction text. Never reuse a code.
+The [update guide](docs/update.md) distinguishes replay of the existing edition from manual review of a new search. The archived programs are specific to their evidence files and assignments. [evidence.py](scripts/evidence.py) collects one local file per record. [agent_review.py](scripts/agent_review.py) assigns batches, checks every answer against the evidence and settles the votes. Agents work from [frozen instructions](docs/agent-review-instructions.md). Add a new entry to [reviewers.csv](data/review/reviewers.csv) for a new model, provider or instruction text. Never reuse a code.
 
 ## Check individual claims and release links
 

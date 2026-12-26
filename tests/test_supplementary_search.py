@@ -1,6 +1,8 @@
 """Check completeness, provenance, and separation from the original comparison."""
 
 from collections import Counter
+from contextlib import redirect_stdout
+import io
 import json
 from pathlib import Path
 from shutil import copytree
@@ -63,6 +65,30 @@ class AddedSearch(unittest.TestCase):
             (folder / 'pmids.csv').write_text((folder / 'pmids.csv').read_text().replace('vt1|vt2', 'vt2'))
             with self.assertRaisesRegex(ValueError, 'truncated'):
                 ss.verify(folder)
+
+    def test_cli_flags_membership_or_translation_drift_at_constant_size(self):
+        earlier = (self.first, self.hits)
+        moved = dict(self.hits)
+        a = next(k for k, v in moved.items() if v == ['vt1'])
+        b = next(k for k, v in moved.items() if v == ['vt2'])
+        moved[a], moved[b] = moved[b], moved[a]
+        changes = ss.compare((self.repeat, moved), earlier)
+        self.assertEqual(changes['vt1'], dict(added=[b], removed=[a], translation=False))
+        self.assertEqual(changes['vt2'], dict(added=[a], removed=[b], translation=False))
+        edited = json.loads(json.dumps(self.repeat))
+        edited['queries']['vt1']['translation'] += ' changed'
+        for current, expected in (
+            ((self.repeat, self.hits), 0),
+            ((self.repeat, moved), 1),
+            ((edited, self.hits), 1),
+        ):
+            with (
+                patch.object(ss, 'verify', side_effect=[current, earlier]),
+                patch.object(sys, 'argv', ['tool', 'new', '--verify', '--compare', 'old']),
+                redirect_stdout(io.StringIO()) as output,
+            ):
+                self.assertEqual(ss.main(), expected)
+                self.assertEqual('Review the changed searches' in output.getvalue(), bool(expected))
 
     def test_no_partial_or_ambiguous_retrieval(self):
         valid = dict(count='2', retstart='0', querytranslation='example')

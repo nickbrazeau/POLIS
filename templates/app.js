@@ -11,6 +11,7 @@ const phaseRows = db.phase_review || [];
 const phasesByRecord = new Map(phaseRows.map(r=>[r.database+'|'+r.identifier,r]));
 const phaseFor = (database,identifier) => phasesByRecord.get(database+'|'+identifier);
 const selectedPhases = phaseRows.filter(r=>r.conservative==='yes');
+const defaultView = phaseRows.length?'phases':'shortlist';
 const phaseGroup = r => r.conservative==='yes'?'Conservative set':
   r.conservative==='no'?'Main record set aside':r.main_status?'Earlier comparison only':'Outside main review';
 const phaseDesign = {I:'Controlled infection',B:'Vaccination then infection',V:'Assigned vaccination',O:'Outside scope',U:'Unresolved'};
@@ -293,11 +294,20 @@ const reportEarlier = r => r.category==='main'?
   (needsReview(r)?tag('Recheck')+'<br>':'')+'Main · '+e(r.main_status)+
     sub(r.comparison)+links(r.main_ids):links([r.polis_id])+sub('Provisional report ID');
 const reportFiles = r => r.file_id.startsWith('E')?'2026-12-26.18/reference':'2026-12-26.20/reading-list';
+const laterReport = r => {
+  const result = phaseFor(r.database || (r.pmid?'PubMed':'DOI'),r.identifier || r.pmid || r.doi);
+  if(!result)return '';
+  const note=result.additional_support==='yes'?'Direct support in the separate assessment. Outside the main comparison.':
+    result.additional_support==='no'?'Outside the supported infection set. The earlier bibliographic vote is preserved.':phaseText(result);
+  return `<p><strong>Later review · ${e(phaseDesign[result.design])}</strong> ${e(note)}
+      ${external('phase-review.md','Phase evidence')} · ${e(result.case_id)}</p>`;
+};
 function showReport(r) {
   el('drawerid').textContent=r.polis_id+'   /   individual publication';
   el('detailBody').innerHTML=`<h2 id="detailHeading">${e(reportTitle(r))}</h2>
     <p>${external(r.url,'Open publication')} · ${e(r.year)} · ${e(r.year_basis)}</p>
     <p class="help">This provisional ID identifies one report. A positive reading establishes bibliographic support only. It cannot confirm a distinct study, population or data release.</p>
+    ${laterReport(r)}
     ${pairs({'DOI':e(r.doi||'—'),'Reported design':e(r.pathway),'Publication check':reportCheck(r),
       'Routes':join(reportRoute(r)),'Possible overlap':reportOverlap(r)})}
     <h3>${e(reportSource(r))}</h3>
@@ -311,7 +321,7 @@ function showReport(r) {
 }
 const evidencePhase = (database,identifier) => {
   const row = phaseFor(database,identifier);
-  return row ? sub('Phase review · '+phaseText(row)) : '';
+  return row ? sub('Phase review · '+phaseDesign[row.design]+' · '+phaseText(row)) : '';
 };
 const phaseLabel = (row,key) => row[key+'_support']==='yes'?tag('Supported'):e(phaseObserved[row[key]]);
 const phaseEarlier = r => (r.main_status?sub('Earlier decision · '+r.main_status):'')+
@@ -455,7 +465,7 @@ const views = {
   },
   studies: {
     label:'Studies', rows:db.studies, noun:'records',
-    help:'<strong>Open a record to see its evidence.</strong> Documented studies still need checks for eligibility and overlapping participants.',
+    help:`<strong>The initial inventory has ${fmt(stats.catalog_records)} records.</strong> Open a record to inspect its evidence. Multiple records can describe the same study. ${external('all-records.csv','Every POLIS ID')} · <button class="linkbutton" data-tab="review">Main assessments</button> · <button class="linkbutton" data-tab="additional">Additional reports</button>`,
     placeholder:'Find a study, protocol, trial, PMID or accession',
     filters:[
       filter('All dispositions', r=>r.disposition, Object.keys(db.definitions.dispositions)),
@@ -584,7 +594,7 @@ function linkedStudies(sid) {
     ...db.historical.filter(r=>r.source_id===sid).flatMap(r=>r.study_ids),
   ])].sort();
 }
-let view = 'shortlist', filtered = [], direction = 1, sortKey = null, pageStart = 0;
+let view = defaultView, filtered = [], direction = 1, sortKey = null, pageStart = 0;
 const optionsHTML = (opt) => opt.map(v=>`<option value="${e(v)}">${e(v)}</option>`).join('');
 function table(heads, rows, opts={}) {
   const header = heads.map((h,i)=>{
@@ -790,17 +800,17 @@ function showMethods(){
     <p>${fmt(stats.raw_search_hits)} query matches reduce to ${fmt(stats.distinct_hits)} distinct database identifiers. Other routes add ${fmt(db.review_status.supplemental)}. The ${fmt(db.review_status.records)} records include citations, registrations and repository listings. A study can have several records.</p>
     <p><strong>${reviewerNote}</strong>
     Two readers assessed available titles and summaries. Records retained after screening received two full-evidence readings and a third opinion on differences. A full-evidence reading can rely on partial text.
-    ${fmt(db.review_status.stages.screening_excluded)} records were excluded on title and summary, and ${fmt(db.review_status.stages.full_attempt_recorded)} were read on full evidence.
+    ${fmt(db.review_status.stages.screening_excluded)} records were excluded on title and summary, and ${fmt(db.review_status.stages.full_attempt_recorded)} received the next review using the best available material.
     ${fmt(db.review_status.included)} are included. ${fmt(db.review_status.stages.unclear)} are unclear and ${fmt(db.review_status.stages.unavailable)} lack enough evidence. Sensitivity is unknown.</p>
     <p><button class="linkbutton" data-tab="review">Browse the full review</button> · ${external('review-findings.md','Evidence and agreement')} · ${external('all-records.csv','Index of all POLIS IDs')} · ${external('rechecks.md','Eligibility rechecks')}</p>
     <p>The <button class="linkbutton" data-tab="phases">infection evidence review</button> checks actual repeated observations separately after vaccination and after controlled infection. ${fmt(selectedPhases.length)} records meet the conservative infection criteria. ${external('phase-review.md','Review the reasons and limits')}</p>
     <p>The original search found 7 of 73 eligible reports in an external comparison. Its sensitivity for the wider literature is unknown. The separate <button class="linkbutton" data-tab="additional">bibliographic screen</button> identified ${fmt(newReports.length)} additional reports after publication holds. ${external('reference-coverage.md','Retrieval test')} · ${external('additional-review.md','Additional findings')}</p>
-    <p>The <button class="linkbutton" data-tab="shortlist">${currentReports.length} shortlisted reports</button> are a starting point. They have the best-labeled open series that we know.</p>
+    <p>The <button class="linkbutton" data-tab="shortlist">${currentReports.length} shortlisted reports</button> were selected for visit coverage. Later assessments set aside ${currentReports.filter(r=>r.report_check==='set aside').length} reports.</p>
     <p>The screening CSV gives the decision for every record. The ${external(reviewURL('data/review/README.md'),'review folder guide')} explains the columns and the vote ledger. Trial and repository notes are preliminary. See the ${external(reviewURL('docs/vaccination.md'),'vaccine screening examples')} and ${external(reviewURL('data/README.md'),'data and access definitions')}.</p>
     <h3>Repository decisions</h3>${pairs(stats.repository_decisions)}
     <p><button class="linkbutton" data-tab="archive">Inspect the decisions</button> · <button class="linkbutton" id="saveQueries">Save the search terms as CSV ↓</button></p>
     <p>The historical register contains ${stats.historical_references} citation leads, including ${stats.historical_linked} with a study link. The review also tracks ${stats.related_reports} supplementary report mappings, including reuse of existing study participants.</p>
-    <h3>Counting rules</h3><p>${stats.catalog_records} records include ${stats.dispositions.Documented} documented study records. A record can span multiple cohorts or reuse participants. No unique-person total is reported.</p>
+    <h3>Counting rules</h3><p>The ${stats.catalog_records} initial records include ${stats.dispositions.Documented} documented study records. A record can span multiple cohorts or reuse participants. No unique-person total is reported.</p>
     <p><button class="linkbutton" data-tab="counts">Explore population claims and definitions</button> or <button class="linkbutton" id="savePopulations">save the glossary as CSV ↓</button>.</p>
     <h3>Study and release links</h3>
     <p>Two AI agents checked each proposed pairing and a third settled differing judgments. ${external(reviewURL('catalog/appraisals.md'),'Appraisal methods and conflicts')} · ${external(reviewURL('catalog/field-checks.csv'),'Full field checks')} · ${external(reviewURL('data/review/history/2026-12-26.5/appraisals/pointers.csv'),'Source lines')}</p>
@@ -827,7 +837,7 @@ function showMethods(){
   el('savePopulations').onclick=()=>writeCSV(db.populations,'populations');
 }
 function changeView(name,preset={}) {
-  if (!Object.hasOwn(views,name)) name='shortlist';
+  if (!Object.hasOwn(views,name)) name=defaultView;
   view=name;
   filtered=[]; direction=1; sortKey=null;
   const v=views[view];
@@ -873,12 +883,14 @@ function writeCSV(entries,name){
 }
 el('saveFig').onclick=()=>download('figure-1.svg','image/svg+xml',el('figure').querySelector('svg').outerHTML);
 const shortLabels = {counts:'Counts',collation:'Plan',history:'History',trials:'Trials',archive:'Archives'};
-el('tabs').innerHTML=Object.entries(views).map(([id,v])=>{
+const tabs = [defaultView,...Object.keys(views).filter(id=>id!==defaultView)];
+el('tabs').innerHTML=tabs.map(id=>{
+  const v=views[id];
   const label=shortLabels[id]?`<span class="longlabel">${e(v.label)}</span><span class="abbrev">${e(shortLabels[id])}</span>`:e(v.label);
   return `<button data-tab="${id}" aria-label="${e(v.label)}">${label}</button>`;
 }).join('');
 const catalogStats=[
-  [stats.catalog_records,'catalog records','studies',''],
+  [stats.catalog_records,'initial records','studies',''],
   [stats.dispositions.Documented,'documented records','studies','documented'],
   [stats.open_datasets.length,'public listings','releases','open']
 ];
@@ -947,7 +959,7 @@ document.addEventListener('keydown',event=>{
 });
 function openLocation(){
   const fragment=canonical(location.hash.slice(1));
-  if(fragment==='main')return;
+  if(fragment==='main') { if(!el('tabs').querySelector('[aria-current]'))changeView(defaultView); return; }
   if(inspector.open)inspector.close();
   if(Object.hasOwn(reportsByID,fragment)){
     changeView('additional');
@@ -955,7 +967,7 @@ function openLocation(){
     return;
   }
   const isRecord=Object.hasOwn(recordsByID,fragment);
-  changeView(Object.hasOwn(views,fragment)?fragment:Object.hasOwn(studies,fragment)?'studies':isRecord?'review':'shortlist');
+  changeView(Object.hasOwn(views,fragment)?fragment:Object.hasOwn(studies,fragment)?'studies':isRecord?'review':defaultView);
   if(Object.hasOwn(studies,fragment)||isRecord)showStudy(fragment);
 }
 window.addEventListener('hashchange',openLocation);
