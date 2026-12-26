@@ -1,0 +1,16 @@
+namespace,identifier,publication_type,year,animals_heading,humans_heading,link_basis,comparison_database,comparison_id
+ETH,644672,Dissertation,2014,,,,,
+MED,19933854,PubMed record,2009,yes,no,,,
+MED,24702331,PubMed record,2014,yes,no,,,
+MED,27859043,PubMed record,2017,yes,no,,,
+MED,27923906,PubMed record,2017,yes,no,,,
+MED,8546401,PubMed record,1995,yes,no,,,
+PMC,PMC3315945,Abstract,2010,,,,,
+PMC,PMC6255491,Abstract,2018,,,,,
+PMC,PMC6810737,Abstract,2019,,,,,
+PMC,PMC7776045,Abstract,2020,,,trial in abstract,ClinicalTrials.gov,NCT03999554
+PMC,PMC7778303,Abstract,2020,,,title match,PubMed,33211860
+PMC,PMC9752074,Abstract,2022,,,,,
+PPR,PPR1030144,Preprint,2025,,,title match,PubMed,42277039
+PPR,PPR1232480,Preprint,2025,,,,,
+PPR,PPR64385,Preprint,2018,,,,,

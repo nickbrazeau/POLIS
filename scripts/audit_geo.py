@@ -16,7 +16,7 @@ import urllib.request
 ROOT = Path(__file__).resolve().parents[1]
 AUDIT = ROOT / "data/review/geo_fields.csv"
 SUBJECTS = ("subject id", "subject", "patient")
-TIMES = ("time point", "timepoint", "time [days]", "time p.i.", "study date", "time_hpi")
+TIMES = ("time point", "timepoint", "time [days]", "time p.i.", "study date", "time_hpi", "day")
 FIELDS = [
     "accession",
     "samples",

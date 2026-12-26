@@ -1,0 +1,11 @@
+{
+  "assignment_sha256": "26cc7903f413f1db44d0c224e4fbb1f47133ed1919b462bfd1338476c73bb654",
+  "guidance_sha256": {
+    "docs/reference-reading.md": "03e6bddf43b929a98cfd0a47b33159d2bf868508b47d66405d6949ff04a6ae7a",
+    "docs/supplementary-screen.md": "2d146676dd6b5151531a962397abb07dd77fc3a7a76361c49fbc9c79d63b4b4e"
+  },
+  "frozen_utc": "2026-12-26T06:57:53Z",
+  "readings_sha256": "1b451d0232e063eea2a936b30e51ee60a3693db54ea72a567a8165cf753d5d7b",
+  "pairs": 10149,
+  "readings": 20925
+}

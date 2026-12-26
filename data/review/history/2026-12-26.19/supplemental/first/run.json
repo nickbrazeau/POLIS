@@ -1,0 +1,27 @@
+{
+  "plan_sha256": "2d146676dd6b5151531a962397abb07dd77fc3a7a76361c49fbc9c79d63b4b4e",
+  "planned_utc": "2026-12-26T05:36:17Z",
+  "started_utc": "2026-12-26T05:37:10Z",
+  "endpoint": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi",
+  "retmax": 9999,
+  "queries": {
+    "vt1": {
+      "term": "(\"Influenza Vaccines\"[MeSH Terms] OR ((influenza[tiab] OR flu[tiab]) AND (vaccin*[tiab] OR immuniz*[tiab] OR immunis*[tiab]))) AND (clinical trial[pt] OR randomized controlled trial[pt] OR controlled clinical trial[pt] OR random*[tiab] OR trial[tiab] OR trials[tiab] OR placebo[tiab] OR interventional[tiab]) NOT (animals[mh] NOT humans[mh])",
+      "translation": "((\"Influenza Vaccines\"[MeSH Terms] OR ((\"influenza\"[Title/Abstract] OR \"flu\"[Title/Abstract]) AND (\"vaccin*\"[Title/Abstract] OR \"immuniz*\"[Title/Abstract] OR \"immunis*\"[Title/Abstract]))) AND (\"clinical trial\"[Publication Type] OR \"randomized controlled trial\"[Publication Type] OR \"controlled clinical trial\"[Publication Type] OR \"random*\"[Title/Abstract] OR \"trial\"[Title/Abstract] OR \"trials\"[Title/Abstract] OR \"placebo\"[Title/Abstract] OR \"interventional\"[Title/Abstract])) NOT (\"animals\"[MeSH Terms] NOT \"humans\"[MeSH Terms])",
+      "reported": 6986,
+      "sha256": "926f854ae494c3fc3c4b4a908c5d3cb53c4c4e29e4d5311cb8537f5ba944ba47",
+      "started_utc": "2026-12-26T05:37:10Z",
+      "finished_utc": "2026-12-26T05:37:11Z"
+    },
+    "vt2": {
+      "term": "(\"Influenza Vaccines\"[MeSH Terms] OR ((influenza[tiab] OR flu[tiab]) AND (vaccin*[tiab] OR immuniz*[tiab] OR immunis*[tiab]))) AND (immunogenic*[tiab] OR seroconver*[tiab] OR prevaccin*[tiab] OR pre-vaccination[tiab] OR postvaccin*[tiab] OR post-vaccination[tiab] OR baseline[tiab]) NOT (animals[mh] NOT humans[mh])",
+      "translation": "((\"Influenza Vaccines\"[MeSH Terms] OR ((\"influenza\"[Title/Abstract] OR \"flu\"[Title/Abstract]) AND (\"vaccin*\"[Title/Abstract] OR \"immuniz*\"[Title/Abstract] OR \"immunis*\"[Title/Abstract]))) AND (\"immunogenic*\"[Title/Abstract] OR \"seroconver*\"[Title/Abstract] OR \"prevaccin*\"[Title/Abstract] OR \"pre-vaccination\"[Title/Abstract] OR \"postvaccin*\"[Title/Abstract] OR \"post-vaccination\"[Title/Abstract] OR \"baseline\"[Title/Abstract])) NOT (\"animals\"[MeSH Terms] NOT \"humans\"[MeSH Terms])",
+      "reported": 6560,
+      "sha256": "a1da7e1b6d97e507d8da550c5cf327d0b063243970a69b263616debd071fd7b7",
+      "started_utc": "2026-12-26T05:37:11Z",
+      "finished_utc": "2026-12-26T05:37:13Z"
+    }
+  },
+  "finished_utc": "2026-12-26T05:37:13Z",
+  "distinct": 11122
+}

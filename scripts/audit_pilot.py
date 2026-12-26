@@ -117,7 +117,7 @@ def collect(rows, hr, protocols, series_size):
 
 
 def main():
-    hr = read_table(DATA / 'hr_vilage.csv')
+    hr = read_table(DATA / 'review/hr_vilage.csv')
     protocols = read_table(DATA / 'review/dee_protocols.csv')
     size = indexed(read_table(DATA / 'review/geo_fields.csv'), 'accession')[SERIES]['samples']
     for attempt in range(3):

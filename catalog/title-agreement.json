@@ -1,0 +1,84 @@
+{
+  "enriched": {
+    "advance_advance": 47,
+    "advance_exclude": 0,
+    "exclude_advance": 0,
+    "exclude_exclude": 3,
+    "metrics": {
+      "agreement": {
+        "bootstrap_95": [
+          1.0,
+          1.0
+        ],
+        "estimate": 1.0,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "bootstrap_95": [
+          1.0,
+          1.0
+        ],
+        "estimate": 1.0,
+        "undefined_draws": 89
+      },
+      "negative_agreement": {
+        "bootstrap_95": [
+          1.0,
+          1.0
+        ],
+        "estimate": 1.0,
+        "undefined_draws": 89
+      },
+      "positive_agreement": {
+        "bootstrap_95": [
+          1.0,
+          1.0
+        ],
+        "estimate": 1.0,
+        "undefined_draws": 0
+      }
+    },
+    "n": 50
+  },
+  "random": {
+    "advance_advance": 20,
+    "advance_exclude": 1,
+    "exclude_advance": 0,
+    "exclude_exclude": 29,
+    "metrics": {
+      "agreement": {
+        "bootstrap_95": [
+          0.94,
+          1.0
+        ],
+        "estimate": 0.98,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "bootstrap_95": [
+          0.8648648648648647,
+          1.0
+        ],
+        "estimate": 0.9586776859504131,
+        "undefined_draws": 0
+      },
+      "negative_agreement": {
+        "bootstrap_95": [
+          0.9411764705882353,
+          1.0
+        ],
+        "estimate": 0.9830508474576272,
+        "undefined_draws": 0
+      },
+      "positive_agreement": {
+        "bootstrap_95": [
+          0.9142857142857143,
+          1.0
+        ],
+        "estimate": 0.975609756097561,
+        "undefined_draws": 0
+      }
+    },
+    "n": 50
+  }
+}

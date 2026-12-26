@@ -4,13 +4,15 @@
 Reads public metadata only. Does not edit the pinned snapshot or classify new hits.
 Pass query IDs to check a subset. The default is all saved queries.
 """
+
 import argparse
 from collections import defaultdict
 import json
+import re
 import sys
 import time
 from urllib.error import HTTPError
-from urllib.parse import urlencode
+from urllib.parse import parse_qs, urlencode, urlsplit
 from urllib.request import Request, urlopen
 
 from catalog import catalog, indexed, require
@@ -22,7 +24,7 @@ DATACITE = 'https://api.datacite.org/dois'
 ENTREZ = {'PubMed': 'pubmed', 'GEO DataSets': 'gds', 'BioProject': 'bioproject'}
 
 
-def request(base, params):
+def request(base, params, *, with_headers=False):
     """Use modest request rates and retry transient metadata-service errors."""
     url = base + '?' + urlencode(params)
     for attempt in range(3):
@@ -32,10 +34,13 @@ def request(base, params):
                 url, headers={'User-Agent': 'POLIS-bibliography/1.0', 'Accept': 'application/json'}
             )
             with urlopen(req, timeout=55) as response:
-                return json.load(response)
+                data = json.load(response)
+                return (data, response.headers) if with_headers else data
         except (OSError, ValueError) as exc:
-            if isinstance(exc, HTTPError) and exc.code not in (408, 429, 500, 502, 503, 504):
-                raise
+            if isinstance(exc, HTTPError):
+                exc.close()
+                if exc.code not in (408, 429, 500, 502, 503, 504):
+                    raise
             if attempt == 2:
                 raise
             time.sleep(2 ** (attempt + 1))
@@ -52,12 +57,12 @@ def complete(ids, count, label):
 
 def ncbi(db, term, details=None):
     # 5,000 was the original search ceiling. A larger future set needs an explicit review.
-    result = request(NCBI + 'esearch.fcgi', {'db': db, 'term': term, 'retmode': 'json', 'retmax': 5000})[
-        'esearchresult'
-    ]
+    result = request(
+        NCBI + 'esearch.fcgi', {'db': db, 'term': term, 'retmode': 'json', 'retmax': 5000}
+    )['esearchresult']
     require(
         not result.get('ERROR') and not result.get('errorlist'),
-        f"NCBI error for {db}: {result.get('ERROR') or result.get('errorlist')}",
+        f'NCBI error for {db}: {result.get("ERROR") or result.get("errorlist")}',
     )
     warnings = {k: v for k, v in result.get('warninglist', {}).items() if v}
     require(not warnings, f'NCBI query needs review for {db}: {warnings}')
@@ -79,24 +84,105 @@ def ncbi(db, term, details=None):
     return complete(accessions, n, db)
 
 
+def check_grouping(query):
+    """Reject mixed AND/OR within a single group, ignoring field tags and quoted literals."""
+    if query.lstrip().startswith('{'):
+        params = json.loads(query)
+        require(isinstance(params, dict) and params, 'Empty registry query')
+        for value in params.values():
+            require(isinstance(value, str) and value.strip(), 'Invalid registry query')
+            check_grouping(value)
+        return
+    groups = [set()]
+    for token in re.findall(r'"(?:[^"\\]|\\.)*"|\[[^\]]*\]|[()"]|\b(?:AND|OR)\b', query):
+        if token == '(':
+            groups.append(set())
+        elif token == ')':
+            require(len(groups) > 1, 'Unmatched closing parenthesis')
+            groups.pop()
+        elif token == '"':
+            raise ValueError('Unclosed quotation mark')
+        elif token in ('AND', 'OR'):
+            groups[-1].add(token)
+            require(len(groups[-1]) == 1, 'Use parentheses to separate AND and OR')
+    require(len(groups) == 1, 'Unclosed parenthesis')
+
+
+def reported_total(value, label, previous=None):
+    """Retain the first denominator throughout the capture, including a reported zero."""
+    require(
+        isinstance(value, (int, str)) and str(value).isdecimal(), f'{label} missing or invalid total'
+    )
+    total = int(value)
+    require(previous is None or total == previous, f'{label} total changed during pagination')
+    return total
+
+
+def extend_page(ids, batch, total, label):
+    require(len(ids) + len(batch) <= total, f'{label} exceeded reported total')
+    require(batch or len(ids) == total, f'{label} empty page before reported total')
+    require(
+        len(set(batch)) == len(batch) and ids.isdisjoint(batch),
+        f'{label} duplicate identifier during pagination',
+    )
+    require(
+        all(isinstance(i, str) and i.strip() == i and i for i in batch), f'{label} invalid identifier'
+    )
+    ids.update(batch)
+
+
 def clinic(term):
-    filters = json.loads(term)
-    params = {**filters, 'pageSize': 500, 'countTotal': 'true', 'fields': 'NCTId'}
-    ids, tokens = [], set()
+    params = {**json.loads(term), 'pageSize': 500, 'countTotal': 'true', 'fields': 'NCTId'}
+    ids, tokens, total = set(), set(), None
     while True:
         result = request(TRIALS, params)
-        ids.extend(r['protocolSection']['identificationModule']['nctId'] for r in result['studies'])
+        # The API supplies totalCount on the first page only.
+        if total is None or 'totalCount' in result:
+            total = reported_total(result.get('totalCount'), 'ClinicalTrials.gov', total)
+        batch = [r['protocolSection']['identificationModule']['nctId'] for r in result['studies']]
+        extend_page(ids, batch, total, 'ClinicalTrials.gov')
         token = result.get('nextPageToken')
         if not token:
-            return complete(ids, result['totalCount'], 'ClinicalTrials.gov')
+            return complete(ids, total, 'ClinicalTrials.gov')
         require(token not in tokens, 'Repeated page token')
+        require(len(ids) < total, 'ClinicalTrials.gov next page after reported total')
         tokens.add(token)
-        params['pageToken'] = token
+        params = {**params, 'pageToken': token}
+
+
+def pride_page(term, page):
+    data, headers = request(
+        EBI + 'pride/ws/archive/v2/search/projects',
+        {'keyword': term, 'pageSize': 40, 'page': page},
+        with_headers=True,
+    )
+    value = headers.get('total_records')
+    if isinstance(data, list):
+        return [v['accession'] for v in data], reported_total(value, 'PRIDE')
+    total = reported_total(data['page']['totalElements'], 'PRIDE')
+    if value is not None:
+        reported_total(value, 'PRIDE', total)
+    return [v['accession'] for v in data.get('_embedded', {}).get('projects', [])], total
+
+
+def next_cursor(link, seen):
+    """Use only the cursor from the service. Retain the original endpoint and query."""
+    require(isinstance(link, str), 'DataCite cursor missing before reported total')
+    u = urlsplit(link)
+    require(
+        (u.scheme, u.netloc, u.path) == ('https', 'api.datacite.org', '/dois'),
+        'Unexpected DataCite cursor destination',
+    )
+    values = parse_qs(u.query).get('page[cursor]', [])
+    require(len(values) == 1 and values[0] not in seen, 'Missing or repeated DataCite cursor')
+    seen.add(values[0])
+    return values[0]
 
 
 def archive(kind, term):
     page = 0 if kind == 'PRIDE' else 1
-    ids = []
+    cursor, seen = '1', {'1'}
+    ids, total = set(), None
     while True:
         if kind == 'ArrayExpress':
             r = request(
@@ -104,34 +190,29 @@ def archive(kind, term):
                 {'query': term, 'pageSize': 100, 'page': page},
             )
             batch = [v.get('accession') or v.get('accno') for v in r['hits']]
-            count = int(r['totalHits'])
+            count = r['totalHits']
         elif kind == 'PRIDE':
-            r = request(
-                EBI + 'pride/ws/archive/v2/search/projects',
-                {'keyword': term, 'pageSize': 40, 'page': page},
-            )
-            if isinstance(r, list):
-                # A list-only API response provides no total. Never accept an ambiguous full page.
-                require(len(r) < 40, 'PRIDE returned a full page with no pagination metadata')
-                return complete([v['accession'] for v in r], len(r), kind)
-            count = int(r['page']['totalElements'])
-            batch = [v['accession'] for v in r.get('_embedded', {}).get('projects', [])]
+            batch, count = pride_page(term, page)
         elif kind == 'DataCite':
-            params = {
-                'query': term,
-                'page[size]': 200,
-                'fields[dois]': 'titles,publicationYear,publisher,types,relatedIdentifiers,creators',
-            }
-            if page > 1:
-                params['page[number]'] = page
-            r = request(DATACITE, params)
-            count = int(r['meta']['total'])
+            r = request(
+                DATACITE,
+                {
+                    'query': term,
+                    'page[size]': 200,
+                    'page[cursor]': cursor,
+                    'fields[dois]': 'titles,publicationYear,publisher,types,relatedIdentifiers,creators',
+                },
+            )
+            count = r['meta']['total']
             batch = [v['id'] for v in r['data']]
         else:
             raise ValueError(f'Unsupported archive {kind}')
-        ids.extend(batch)
-        if not batch or len(ids) >= count:
-            return complete(ids, count, kind)
+        total = reported_total(count, kind, total)
+        extend_page(ids, batch, total, kind)
+        if len(ids) == total:
+            return ids
+        if kind == 'DataCite':
+            cursor = next_cursor(r.get('links', {}).get('next'), seen)
         page += 1
 
 
@@ -154,13 +235,14 @@ def compare(d, only=()):
     for qid in only or queries:
         try:
             live = search(queries[qid])
-        except (OSError, ValueError, KeyError, TypeError) as exc:
+        except (OSError, ValueError, KeyError, TypeError, IndexError, AttributeError) as exc:
             print(f'{qid} incomplete ({exc}). Saved results unchanged.', file=sys.stderr, flush=True)
             failed += 1
             continue
         old = found[qid]
         print(
-            f'{qid}  {len(old)} saved  {len(live)} live  +{len(live-old)}  -{len(old-live)}', flush=True
+            f'{qid}  {len(old)} saved  {len(live)} live  +{len(live - old)}  -{len(old - live)}',
+            flush=True,
         )
         if live != old:
             changed += 1

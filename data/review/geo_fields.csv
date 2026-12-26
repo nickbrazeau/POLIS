@@ -11,3 +11,6 @@ GSE253685,339,disease state|study date|study group|tissue,,,study date,5,,,0,4,
 GSE253686,297,study date|study group|tissue|treatment,,,study date,4,,,0,0,
 GSE299820,755,tissue|treatment,,,,,,,,,
 GSE306525,92,batch|tissue|treatment,,,,,,,,,
+GSE52005,140,age (years)|gender|immport_expsamp_acc|race|time point|tissue|vaccine,,,time point,4,,,0,,
+GSE74975,230,age|cohort|day|sex|subject|tissue|vaccine|visit,subject,82,day,5,230,0,0,,0
+GSE230494,60,cell type|time point|tissue,,,time point,2,,,0,,

@@ -1,0 +1,386 @@
+polis_id,field,label,status,title_locations,summary_locations
+P001,modalities,Cellular immunity,check unlisted term,,PMID24140015
+P001,modalities,Clinical,check unlisted term,,GSE17156|GSE30550|GSE52428|PMID23326326|PMID23704802|PMID24048524|PMID26506932
+P001,modalities,Cytokines,term and tag,PMID26506932,GSE30550|PMID26506932
+P001,modalities,Gene expression,check unlisted term,GSE17156|GSE52428|GSE73072|PMID19664979|PMID20643599|PMID20961438|PMID24048524|PMID26193668,GSE17156|GSE30550|GSE52428|GSE73072|PMID19664979|PMID20643599|PMID20961438|PMID21901105|PMID23326326|PMID23704802|PMID24048524|PMID26193668|PMID26801061|PMID30356117|PMID34433834
+P001,subtype,H1N1,check unlisted term,GSE52428|GSE73072|PMID23326326,GSE52428|PMID20643599|PMID22039424|PMID23326326|PMID24048524|PMID26193668|PMID26801061|PMID30356117|PMID34433834
+P001,subtype,H3N2,term and tag,GSE30550|GSE52428|GSE73072|PMID22039424|PMID23326326,GSE17156|GSE30550|GSE52428|PMID20643599|PMID21901105|PMID22039424|PMID23326326|PMID24048524|PMID24140015|PMID26193668|PMID26506932|PMID26801061|PMID28238698|PMID30356117|PMID34433834
+P001,modalities,Microarray,term and tag,,GSE17156|GSE52428|GSE73072|PMID20961438|PMID23704802|PMID26801061
+P001,modalities,Proteomics,term and tag,,PMID28238698
+P001,modalities,Serology,check tag in full source,,
+P001,modalities,Symptoms,check unlisted term,GSE17156|PMID19664979|PMID21901105|PMID26506932,GSE17156|GSE30550|GSE52428|PMID19664979|PMID20643599|PMID21901105|PMID23326326|PMID23704802|PMID24140015|PMID26193668|PMID26506932|PMID29898768|PMID30356117|PMID34433834
+P001,modalities,Targeted RNA,check tag in full source,,
+P002,modalities,Clinical,check unlisted term,,GSE52428|PMID23326326|PMID23704802|PMID24048524
+P002,modalities,Gene expression,check unlisted term,GSE52428|GSE73072|PMID24048524|PMID26193668,GSE52428|GSE73072|PMID23326326|PMID23704802|PMID24048524|PMID26193668|PMID26801061|PMID30356117|PMID34433834
+P002,subtype,H1N1,term and tag,GSE52428|GSE73072|PMID23326326,GSE52428|PMID23326326|PMID24048524|PMID26193668|PMID26801061|PMID30356117|PMID34433834
+P002,subtype,H3N2,check unlisted term,GSE52428|GSE73072|PMID23326326,GSE52428|PMID23326326|PMID24048524|PMID26193668|PMID26801061|PMID30356117|PMID34433834
+P002,modalities,Microarray,term and tag,,GSE52428|GSE73072|PMID23704802|PMID26801061
+P002,modalities,Symptoms,check unlisted term,,GSE52428|PMID23326326|PMID23704802|PMID26193668|PMID29898768|PMID30356117|PMID34433834
+P002,modalities,Targeted RNA,check tag in full source,,
+P003,modalities,Gene expression,check unlisted term,GSE73072,GSE73072|PMID26801061|PMID30356117|PMID34433834
+P003,subtype,H1N1,term and tag,GSE73072,PMID26801061|PMID30356117|PMID34433834
+P003,subtype,H3N2,check unlisted term,GSE73072,PMID26801061|PMID30356117|PMID34433834
+P003,modalities,Microarray,term and tag,,GSE73072|PMID26801061
+P003,modalities,Symptoms,check unlisted term,,PMID29898768|PMID30356117|PMID34433834
+P004,modalities,Clinical,check unlisted term,,PMID26933666
+P004,modalities,Cytokines,check unlisted term,,PMID26933666
+P004,modalities,Gene expression,check unlisted term,GSE73072,GSE73072|PMID26801061|PMID30356117|PMID30619110|PMID34433834
+P004,subtype,H1N1,check unlisted term,GSE73072,PMID26801061|PMID30356117|PMID34433834
+P004,subtype,H3N2,term and tag,GSE73072,PMID26801061|PMID28238698|PMID30356117|PMID30619110|PMID34433834
+P004,modalities,Microarray,term and tag,,GSE73072|PMID26801061
+P004,modalities,Proteomics,term and tag,,PMID28238698
+P004,modalities,Small RNA,term and tag,PMID30619110,PMID30619110
+P004,modalities,Symptoms,check unlisted term,,PMID26933666|PMID29898768|PMID30356117|PMID34433834
+P005,modalities,Cellular immunity,term and tag,PMID22441650|PMID23658773,PMID22441650|PMID23658773
+P005,modalities,Clinical,check unlisted term,,PMID22531678
+P005,modalities,Gene expression,check unlisted term,GSE61754|PMID25345603,GSE61754|PMID25345603
+P005,subtype,H1N1,check unlisted term,,PMID22531678
+P005,subtype,H3N2,term and tag,,GSE61754|PMID25345603
+P005,modalities,Microarray,check tag in full source,,
+P005,modalities,Serology,check unlisted term,,PMID22441650
+P005,modalities,Symptoms,check unlisted term,,GSE61754|PMID22441650|PMID22531678|PMID25345603|PMID29898768
+P006,modalities,Clinical,check unlisted term,GSE90732|PMID28595644,NCT02014870|PMID25645025
+P006,modalities,Gene expression,check unlisted term,PMID28595644,PMID28595644
+P006,subtype,H1N1,term and tag,NCT02014870|GSE90732|PMID25645025,NCT02014870|PMID25645025|PMID28567036
+P006,modalities,Microarray,term and tag,,GSE90732|PMID28595644
+P006,modalities,Serology,check unlisted term,,PMID28567036
+P006,modalities,Symptoms,check unlisted term,GSE90732|PMID28595644,NCT02014870|GSE90732|PMID25645025|PMID28595644
+P006,modalities,Targeted RNA,check tag in full source,,
+P007,modalities,Clinical,check unlisted term,,PMID36465279
+P007,subtype,H1N1,term and tag,,PMID34586364
+P007,modalities,Host genetics,term and tag,PMID36465279,
+P007,modalities,Serology,check unlisted term,,PMID34586364
+P007,modalities,Single-cell RNA,check unlisted term,,PMID36465279
+P007,modalities,Symptoms,check unlisted term,PMID34586364,PMID34586364
+P007,modalities,Wearables,term and tag,PMID34586364,PMID34586364
+P008,modalities,Bulk RNA-seq,check tag in full source,,
+P008,modalities,Cellular immunity,term and tag,PMID42387215,PMID42387215
+P008,modalities,Clinical,check unlisted term,,PMID42387215
+P008,modalities,Gene expression,check unlisted term,,PMID40542254
+P008,subtype,H3N2,term and tag,,NCT04204993|PMID35759279|PMID40542254|PMID42387215
+P008,modalities,Metabolomics,check tag in full source,,
+P008,modalities,Symptoms,check unlisted term,PMID42387215,NCT04204993|PMID35759279|PMID42387215
+P008,modalities,Wearables,term and tag,NCT04204993|PMID35759279,NCT04204993|PMID35759279
+P010,modalities,Symptoms,check tag in full source,,
+P011,modalities,Bulk RNA-seq,check tag in full source,,
+P011,modalities,Cellular immunity,term and tag,PMID34256007|PMID42387215,NCT02755948|GSE175551|PMID34256007|PMID42387215
+P011,modalities,Clinical,check unlisted term,,PMID42387215
+P011,modalities,Cytokines,check unlisted term,,PMID34256007
+P011,modalities,Gene expression,check unlisted term,PMID34256007,
+P011,subtype,H1N1,term and tag,,PMID34256007
+P011,subtype,H3N2,check unlisted term,,PMID42387215
+P011,modalities,Symptoms,check unlisted term,PMID42387215,PMID34256007|PMID42387215
+P011,modalities,Targeted RNA,check unlisted term,,PMID34256007
+P012,modalities,Bulk RNA-seq,check tag in full source,,
+P012,modalities,Cellular immunity,term and tag,PMID42387215,NCT02755948|PMID42387215
+P012,modalities,Clinical,check unlisted term,,PMID42277039|PMID42387215
+P012,modalities,Cytokines,check unlisted term,,PMID42277039
+P012,modalities,Gene expression,check unlisted term,,PMID39616162
+P012,subtype,H3N2,term and tag,,NCT04204993|PMID42387215
+P012,modalities,Symptoms,check unlisted term,PMID42387215,NCT04204993|PMID39616162|PMID42387215
+P012,modalities,Targeted proteins,check tag in full source,,
+P012,modalities,Wearables,check unlisted term,NCT04204993,NCT04204993
+P013,modalities,Bulk RNA-seq,check tag in full source,,
+P013,modalities,Cellular immunity,check unlisted term,PMID38729196,GSE306525|PMID38729196|PMID40964403
+P013,modalities,Chromatin,term and tag,,GSE299820|GSE306525|PMID40964403|PMID40966076|PMID41593234
+P013,modalities,Cytokines,check unlisted term,,GSE299820|GSE306525|PMID40964403|PMID40966076
+P013,modalities,Gene expression,check unlisted term,,GSE299820|GSE306525|PMID39225561|PMID40964403|PMID40966076
+P013,subtype,H3N2,term and tag,NCT03883113|PMID38729196,NCT03883113|GSE299820|PMID38729196|PMID39225561|PMID40966076
+P013,modalities,Methylation,term and tag,,GSE306525|PMID40964403|PMID40966076|PMID41593234
+P013,modalities,Single-cell RNA,check tag in full source,,
+P013,modalities,Small RNA,check tag in full source,,
+P013,modalities,Symptoms,check unlisted term,PMID34768722,PMID34768722|PMID38729196
+P013,modalities,Targeted RNA,check unlisted term,,PMID38729196
+P013,modalities,Wearables,term and tag,,PMID34768722
+P014,modalities,Clinical,check unlisted term,,PMID25416753|PMID30953061|PMID31088926
+P014,modalities,Gene expression,check unlisted term,GSE118223|PMID31088926,GSE118223|PMID30953061|PMID31088926
+P014,subtype,H1N1,term and tag,NCT01646138|PMID25416753,NCT01646138|PMID25416753|PMID30953061|PMID31088926|PMID34423369
+P014,modalities,Microarray,check tag in full source,,
+P014,modalities,Serology,term and tag,,PMID30953061|PMID31088926|PMID34423369
+P014,modalities,Symptoms,check unlisted term,,PMID25416753|PMID30953061|PMID31088926|PMID34423369|PMID39541970
+P015,modalities,Cellular immunity,check unlisted term,,PMID40768601
+P015,modalities,Clinical,check unlisted term,,PMID29362240|PMID30953061|PMID31088926
+P015,modalities,Gene expression,check unlisted term,GSE118223|PMID31088926,GSE118223|PMID30953061|PMID31088926|PMID40768601
+P015,subtype,H1N1,term and tag,PMID27094330,PMID27094330|PMID29362240|PMID30953061|PMID31088926|PMID34423369|PMID40768601
+P015,modalities,Microarray,check tag in full source,,
+P015,modalities,Proteomics,check unlisted term,,PMID40768601
+P015,modalities,Serology,term and tag,,PMID27094330|PMID29362240|PMID30055573|PMID30953061|PMID31088926|PMID34423369
+P015,modalities,Symptoms,check unlisted term,PMID30055573,PMID27094330|PMID29362240|PMID30055573|PMID30953061|PMID31088926|PMID34423369
+P016,modalities,Cellular immunity,check unlisted term,,PMID38193710|PMID40768601
+P016,modalities,Clinical,check unlisted term,,PMID38193710
+P016,modalities,Gene expression,check unlisted term,GSE253685|GSE253686,GSE253685|GSE253686|PMID40768601
+P016,subtype,H1N1,term and tag,,PMID40768601
+P016,modalities,Microarray,check tag in full source,,
+P016,modalities,Proteomics,check unlisted term,,PMID40768601
+P016,modalities,Repertoire,check tag in full source,,
+P016,modalities,Serology,term and tag,,PMID38193710
+P016,modalities,Symptoms,check unlisted term,,NCT03845231|PMID38193710
+P016,modalities,Targeted proteins,check tag in full source,,
+P017,modalities,Clinical,check unlisted term,,PMID36702771
+P017,subtype,H1N1,term and tag,PMID36702771,NCT04044352
+P017,modalities,Serology,term and tag,,PMID36702771
+P017,modalities,Symptoms,term and tag,,NCT04044352|PMID36702771
+P018,modalities,Cellular immunity,check unlisted term,,PMID33044226
+P018,subtype,H1N1,term and tag,PMID33044226,PMID33044226|PMID41939909
+P018,modalities,Mass cytometry,term and tag,,PMID33044226|PMID41939909
+P018,modalities,Proteomics,check unlisted term,PMID41939909,
+P018,modalities,Serology,check tag in full source,,
+P019,modalities,Cellular immunity,check unlisted term,,PMID34784508
+P019,subtype,H1N1,term and tag,NCT02918006|PMID33632249,NCT02918006|PMID31978354|PMID33632249|PMID34784508|PMID41939909
+P019,modalities,Mass cytometry,term and tag,,PMID34784508|PMID41939909
+P019,modalities,Proteomics,check unlisted term,PMID41939909,
+P019,modalities,Serology,term and tag,,PMID31978354
+P019,modalities,Symptoms,check unlisted term,,PMID31978354
+P020,modalities,Clinical,check unlisted term,PMID28595644,
+P020,modalities,Gene expression,check unlisted term,PMID28595644,PMID28595644
+P020,subtype,H1N1,term and tag,,PMID28567036
+P020,modalities,Microarray,check unlisted term,,PMID28595644
+P020,modalities,Serology,term and tag,,PMID28567036
+P020,modalities,Symptoms,check unlisted term,PMID28595644,PMID28595644
+P020,modalities,Targeted RNA,check tag in full source,,
+P021,modalities,Clinical,term and tag,,PMID32705798|PMID40509995
+P021,subtype,H3N2,term and tag,PMID32658939,PMID32658939|PMID32705798|PMID40509995
+P021,modalities,Serology,term and tag,,PMID32658939
+P021,modalities,Symptoms,check unlisted term,PMID32705798|PMID40509995,PMID32542890|PMID32705798|PMID40509995
+P022,modalities,Clinical,check tag in full source,,
+P022,subtype,H3N2,term and tag,,PMID22131338
+P022,modalities,Serology,term and tag,,PMID22131338
+P022,modalities,Symptoms,check unlisted term,,PMID22131338
+P023,subtype,H3N2,term and tag,,PMID30445563
+P023,modalities,Microbiome,term and tag,PMID30445563,PMID30445563
+P023,modalities,Symptoms,check unlisted term,,PMID30445563
+P024,modalities,Clinical,term and tag,,PMID41282858|PMID41861822
+P024,subtype,H3N2,term and tag,PMID40778160,NCT05332899|PMID39589151|PMID40778160|PMID41400368
+P024,modalities,Serology,term and tag,,PMID39589151|PMID40778160|PMID41400368
+P024,modalities,Symptoms,check unlisted term,,NCT05332899|PMID39589151|PMID40778160|PMID41282858|PMID41400368|PMID41861822
+P025,modalities,Mass cytometry,check tag in full source,,
+P026,modalities,Cellular immunity,term and tag,PMID25994549|PMID26084515,PMID25994549
+P026,modalities,Clinical,term and tag,,PMID25994549|PMID26084515
+P026,subtype,H3N2,term and tag,,PMID25994549
+P026,modalities,Serology,check unlisted term,,PMID25994549
+P026,modalities,Symptoms,check unlisted term,PMID25994549,PMID25994549|PMID26084515
+P027,modalities,Cellular immunity,term and tag,,PMID32194999
+P027,modalities,Clinical,check tag in full source,,
+P027,subtype,H1N1,term and tag,NCT03180801,PMID32194999|PMID34423369
+P027,modalities,Serology,check unlisted term,,PMID34423369
+P027,modalities,Symptoms,check unlisted term,,PMID32194999|PMID34423369
+P028,modalities,Clinical,term and tag,,NCT02594189
+P028,subtype,H1N1,check unlisted term,,PMID30770534
+P028,subtype,H3N2,term and tag,NCT02594189|PMID30770534,NCT02594189|PMID30770534
+P028,modalities,Serology,term and tag,,PMID30770534
+P028,modalities,Symptoms,check unlisted term,,NCT02594189|PMID30770534
+P029,modalities,Clinical,check tag in full source,,
+P029,subtype,H1N1,term and tag,NCT02371668|PMID33211860,PMID33211860|PMID34423369
+P029,modalities,Serology,term and tag,,PMID34423369
+P029,modalities,Symptoms,check unlisted term,,NCT02371668|PMID33211860|PMID34423369
+P030,modalities,Clinical,term and tag,,PMID28005959
+P030,subtype,H3N2,term and tag,,PMID28005959
+P030,modalities,Serology,term and tag,,PMID28005959
+P030,modalities,Symptoms,check unlisted term,,PMID28005959
+P031,modalities,Clinical,term and tag,,PMID19368793
+P031,subtype,H3N2,check tag in full source,,
+P031,modalities,Serology,term and tag,,PMID19368793
+P031,modalities,Symptoms,check unlisted term,,NCT00349037|PMID19368793
+P032,modalities,Clinical,term and tag,,PMID29244026
+P032,subtype,H1N1,check unlisted term,,PMID29244026
+P032,subtype,H3N2,term and tag,,PMID29244026
+P032,modalities,Symptoms,check unlisted term,,PMID29244026
+P033,modalities,Clinical,check tag in full source,,
+P033,modalities,Cytokines,check unlisted term,,PMID25281755
+P033,subtype,H3N2,term and tag,,PMID25281755
+P033,modalities,Symptoms,check unlisted term,,PMID25281755
+P034,modalities,Cellular immunity,check tag in full source,,
+P034,modalities,Clinical,term and tag,,PMID27354365|PMID28807912
+P034,subtype,H1N1,check unlisted term,,PMID27354365
+P034,subtype,H3N2,term and tag,,PMID27354365|PMID28807912
+P034,modalities,Serology,check tag in full source,,
+P034,modalities,Symptoms,check unlisted term,,PMID27354365|PMID28807912
+P034,modalities,Targeted RNA,check unlisted term,,PMID28807912
+P035,modalities,Clinical,check tag in full source,,
+P035,subtype,H1N1,check unlisted term,,PMID26761707
+P035,subtype,H3N2,term and tag,NCT02525055|PMID26761707|PMID27280602,NCT02525055|PMID26761707
+P035,modalities,Serology,check tag in full source,,
+P036,modalities,Clinical,check tag in full source,,
+P036,modalities,Cytokines,check unlisted term,,PMID32151645
+P036,subtype,H1N1,term and tag,,NCT02468115|PMID32151645
+P036,modalities,Symptoms,check unlisted term,,PMID32151645
+P037,modalities,Clinical,check tag in full source,,
+P037,subtype,H3N2,term and tag,,PMID30053042
+P037,modalities,Symptoms,check unlisted term,,PMID30053042
+P038,modalities,Clinical,term and tag,,PMID29567461
+P038,subtype,H3N2,term and tag,,NCT03220048|PMID29567461
+P038,modalities,Serology,check unlisted term,,PMID29567461
+P038,modalities,Symptoms,check unlisted term,,PMID29567461
+P039,modalities,Clinical,check tag in full source,,
+P039,modalities,Gene expression,check tag in full source,,
+P039,subtype,H3N2,check tag in full source,,
+P040,modalities,Clinical,check tag in full source,,
+P040,subtype,H3N2,check tag in full source,,
+P040,modalities,Symptoms,check unlisted term,,PMID40593264
+P041,modalities,Clinical,term and tag,,PMID41060047
+P041,subtype,H3N2,term and tag,PMID41060047,PMID41060047
+P041,modalities,Symptoms,check unlisted term,,PMID41060047
+P041,modalities,Targeted RNA,check unlisted term,,PMID41060047
+P042,modalities,Clinical,check tag in full source,,
+P042,subtype,H1N1,term and tag,,PMID43010566
+P043,modalities,Clinical,term and tag,,PMID34323977
+P043,subtype,H3N2,term and tag,PMID34323977,PMID34323977
+P043,modalities,Serology,check tag in full source,,
+P043,modalities,Symptoms,check unlisted term,,PMID34323977
+P044,modalities,Clinical,term and tag,,PMID41259791
+P044,subtype,H1N1,term and tag,,PMID41259791
+P044,modalities,Serology,check tag in full source,,
+P044,modalities,Symptoms,check unlisted term,,PMID41259791
+P045,modalities,Cellular immunity,term and tag,PMID22286307,PMID22286307
+P045,subtype,H1N1,term and tag,,PMID22286307
+P045,subtype,H3N2,term and tag,,PMID22286307
+P045,modalities,Serology,check unlisted term,,PMID22286307
+P046,modalities,Cellular immunity,term and tag,PMID24415790,PMID24415790
+P046,subtype,H1N1,term and tag,,PMID24415790
+P046,modalities,Serology,term and tag,,PMID24415790
+P047,modalities,Clinical,check tag in full source,,
+P047,subtype,H1N1,term and tag,,NCT02746211
+P048,modalities,Clinical,check tag in full source,,
+P048,subtype,H3N2,term and tag,,NCT00947687
+P049,modalities,Clinical,check tag in full source,,
+P049,subtype,H3N2,term and tag,,NCT01938352
+P050,modalities,Clinical,check tag in full source,,
+P050,subtype,H3N2,check tag in full source,,
+P050,modalities,Targeted RNA,check unlisted term,,NCT02071914
+P051,modalities,Clinical,check tag in full source,,
+P052,modalities,Clinical,check tag in full source,,
+P052,subtype,H3N2,term and tag,,NCT04372719
+P053,modalities,Clinical,check unlisted term,,PMID36465279
+P053,modalities,Gene expression,check tag in full source,,
+P053,subtype,H1N1,term and tag,,PMID34586364
+P053,modalities,Host genetics,check unlisted term,PMID36465279,
+P053,modalities,Metabolomics,check tag in full source,,
+P053,modalities,Serology,check unlisted term,,PMID34586364
+P053,modalities,Single-cell RNA,check unlisted term,,PMID36465279
+P053,modalities,Symptoms,check unlisted term,PMID34586364,PMID34586364
+P053,modalities,Wearables,check unlisted term,PMID34586364,PMID34586364
+P054,modalities,Clinical,check tag in full source,,
+P054,subtype,H1N1,term and tag,,NCT04850898
+P055,modalities,Clinical,term and tag,,NCT04978454
+P055,subtype,H3N2,term and tag,NCT04978454,NCT04978454
+P055,modalities,Serology,check tag in full source,,
+P055,modalities,Symptoms,check unlisted term,,NCT04978454
+P056,modalities,Clinical,check tag in full source,,
+P056,subtype,H1N1,term and tag,NCT05572450,NCT05572450
+P057,modalities,Clinical,check tag in full source,,
+P057,subtype,H3N2,check tag in full source,,
+P058,modalities,Clinical,check tag in full source,,
+P058,subtype,H3N2,term and tag,NCT06476275,NCT06476275
+P058,modalities,Serology,check unlisted term,,NCT06476275
+P059,modalities,Clinical,check tag in full source,,
+P059,subtype,H3N2,term and tag,NCT06613737,NCT06613737
+P060,modalities,Clinical,check tag in full source,,
+P060,subtype,H3N2,term and tag,NCT06972810,NCT06972810
+P060,modalities,Symptoms,check unlisted term,,NCT06972810
+P061,modalities,Clinical,term and tag,,NCT05436444
+P061,modalities,Symptoms,check unlisted term,,NCT05436444
+P062,modalities,Clinical,check tag in full source,,
+P062,subtype,H3N2,term and tag,,NCT06753474
+P062,modalities,Symptoms,check unlisted term,,NCT06753474
+P063,modalities,Clinical,check tag in full source,,
+P063,subtype,H3N2,term and tag,,NCT06620185
+P064,modalities,Clinical,check tag in full source,,
+P064,subtype,H3N2,term and tag,,NCT07063849
+P064,modalities,Symptoms,check unlisted term,,NCT07063849
+P065,modalities,Clinical,term and tag,,NCT07110532
+P065,subtype,H1N1,check tag in full source,,
+P065,modalities,Serology,check unlisted term,,NCT07110532
+P065,modalities,Symptoms,check unlisted term,,NCT07110532
+P066,modalities,Clinical,check tag in full source,,
+P066,subtype,H1N1,term and tag,NCT07215858,
+P066,modalities,Symptoms,check unlisted term,,NCT07215858
+P067,modalities,Clinical,term and tag,,NCT07215871
+P067,modalities,Symptoms,check unlisted term,,NCT07215871
+P068,modalities,Clinical,check tag in full source,,
+P068,subtype,H3N2,term and tag,NCT07305207,
+P069,modalities,Clinical,check tag in full source,,
+P069,subtype,H1N1,term and tag,,NCT07503405
+P070,modalities,Clinical,check tag in full source,,
+P071,modalities,Clinical,check tag in full source,,
+P072,modalities,Clinical,check tag in full source,,
+P072,subtype,H3N2,check tag in full source,,
+P073,modalities,Cellular immunity,check tag in full source,,
+P073,modalities,Single-cell RNA,check tag in full source,,
+P073,modalities,Symptoms,check unlisted term,,PMID42864130
+P074,modalities,Clinical,check tag in full source,,
+P074,subtype,H1N1,check unlisted term,,PMID40657316|PMID41499634
+P074,subtype,H3N2,check unlisted term,,PMID40657316|PMID41499634
+P074,modalities,Serology,check unlisted term,,PMID40657316|PMID41499634
+P075,modalities,Clinical,check tag in full source,,
+P075,modalities,Symptoms,check unlisted term,,NCT07342556
+P076,subtype,H1N1,check tag in full source,,
+P076,subtype,H3N2,check tag in full source,,
+P076,modalities,Serology,check tag in full source,,
+P076,modalities,Symptoms,check unlisted term,,NCT02511002
+P077,modalities,Wearables,term and tag,,NCT04772170
+P078,modalities,Gene expression,check unlisted term,,PMID26801061
+P078,subtype,H1N1,check unlisted term,,PMID26801061
+P078,subtype,H3N2,check unlisted term,,PMID26801061
+P078,modalities,Microarray,term and tag,,PMID26801061
+P079,modalities,Gene expression,check unlisted term,,PMID26801061
+P079,subtype,H1N1,check unlisted term,,PMID26801061
+P079,subtype,H3N2,check unlisted term,,PMID26801061
+P079,modalities,Microarray,term and tag,,PMID26801061
+P080,modalities,Gene expression,check unlisted term,,PMID26801061
+P080,subtype,H1N1,check unlisted term,,PMID26801061
+P080,subtype,H3N2,check unlisted term,,PMID26801061
+P080,modalities,Microarray,term and tag,,PMID26801061
+P081,modalities,Cellular immunity,check unlisted term,,PMID38898278
+P081,modalities,Gene expression,check unlisted term,,PMID38898278
+P081,modalities,Single-cell RNA,check tag in full source,,
+P082,modalities,Clinical,check tag in full source,,
+P083,modalities,Clinical,term and tag,,PMID10517426|PMID23669386
+P083,modalities,Cytokines,term and tag,,PMID10517426
+P083,subtype,H1N1,term and tag,,PMID10517426
+P083,modalities,Symptoms,term and tag,PMID41666202,PMID10517426|PMID23669386|PMID41666202
+P084,modalities,Clinical,term and tag,,PMID23669386
+P084,modalities,Symptoms,term and tag,PMID41666202,PMID23669386|PMID41666202
+P085,modalities,Clinical,check tag in full source,,
+P085,subtype,H1N1,check tag in full source,,
+P086,modalities,Clinical,check tag in full source,,
+P087,modalities,Clinical,term and tag,,PMID23669386
+P087,modalities,Symptoms,check unlisted term,,PMID23669386
+P088,modalities,Clinical,check tag in full source,,
+P088,modalities,Cytokines,term and tag,PMID17055218,PMID17055218
+P088,subtype,H1N1,check tag in full source,,
+P088,modalities,Symptoms,term and tag,,PMID17101814
+P089,modalities,Clinical,check unlisted term,,PMID10204970
+P089,modalities,Cytokines,term and tag,PMID10204970,PMID10204970
+P089,subtype,H1N1,check tag in full source,,
+P089,modalities,Symptoms,term and tag,,PMID10204970
+P090,modalities,Cellular immunity,check tag in full source,,
+P090,modalities,Clinical,check unlisted term,,PMID10353855
+P090,modalities,Cytokines,term and tag,PMID10353855|PMID9729523,PMID10353855|PMID10359884|PMID9729523
+P090,subtype,H1N1,term and tag,,PMID9729523
+P090,modalities,Serology,check unlisted term,,PMID11770697|PMID14533659|PMID9119602
+P090,modalities,Symptoms,term and tag,,PMID10353855|PMID10359884|PMID11686422|PMID14533659|PMID9729523
+P090,modalities,Targeted metabolites,check tag in full source,,
+P091,modalities,Cellular immunity,term and tag,PMID6602294,PMID6602294
+P091,subtype,H1N1,check tag in full source,,
+P091,modalities,Serology,term and tag,,PMID6602294
+P091,modalities,Symptoms,check tag in full source,,
+P092,modalities,Cellular immunity,term and tag,,PMID231094
+P092,modalities,Serology,check unlisted term,,PMID231094
+P093,modalities,Clinical,check unlisted term,,PMID9449698
+P093,modalities,Cytokines,term and tag,PMID9449698,PMID9449698
+P093,subtype,H1N1,term and tag,,PMID9449698
+P093,modalities,Symptoms,term and tag,PMID9449698,PMID9449698
+P094,modalities,Clinical,check unlisted term,,PMID10438343
+P094,modalities,Cytokines,term and tag,PMID10438343,PMID10438343
+P094,subtype,H1N1,term and tag,,PMID10438343
+P094,modalities,Symptoms,term and tag,,PMID10438343
+P095,modalities,Clinical,check tag in full source,,
+P095,subtype,H1N1,term and tag,PMID7399693,PMID7399693
+P095,subtype,H3N2,check unlisted term,PMID7399693,PMID7399693
+P095,modalities,Serology,check tag in full source,,
+P095,modalities,Symptoms,check unlisted term,,PMID7399693
+P096,modalities,Cellular immunity,check unlisted term,,PMID32194999
+P096,modalities,Clinical,check unlisted term,,PMID25416753
+P096,subtype,H1N1,term and tag,PMID25416753|PMID27094330|PMID33211860,PMID25416753|PMID27094330|PMID32194999|PMID33211860|PMID34423369
+P096,modalities,Serology,term and tag,,PMID27094330|PMID34423369
+P096,modalities,Symptoms,term and tag,,PMID25416753|PMID27094330|PMID32194999|PMID33211860|PMID34423369

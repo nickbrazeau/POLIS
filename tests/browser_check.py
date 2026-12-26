@@ -1,16 +1,123 @@
 #!/usr/bin/env python3
 """Optional Playwright test of the local catalog. No server, internet or test data required."""
+
 import argparse
+from collections import Counter
 import csv
 import json
 from pathlib import Path
+import sys
+from tempfile import TemporaryDirectory
 import xml.etree.ElementTree as ET
 from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'scripts'))
+import reading_form
+import screening
+
 CATALOG = (ROOT / 'catalog/index.html').as_uri()
 DATA = json.loads((ROOT / 'catalog/polis.json').read_text(encoding='utf-8'))
 METRICS = DATA['metrics']
+
+
+def verify_sentinels(page):
+    """Plain text stays escaped in HTML. Arithmetic-like labels stay text in CSV."""
+    page.goto(CATALOG)
+    assert page.evaluate("() => e('A & B')") == 'A &amp; B', 'HTML text escaping'
+    cases = ['=1+1', '+2', '-3', '@label', 'A, "quoted" label', 'A & B']
+    with page.expect_download() as download:
+        page.evaluate("labels => writeCSV(labels.map(value => ({value})), 'labels')", cases)
+    assert download.value.failure() is None
+    with download.value.path().open(encoding='utf-8-sig', newline='') as handle:
+        rows = [row['value'] for row in csv.DictReader(handle)]
+    assert rows == ["'" + v for v in cases[:4]] + cases[4:], 'CSV text escaping'
+
+
+def verify_reader(page):
+    """Exercise the private form with synthetic text. No actual votes or local caches are used."""
+    # The public JSON omits voting ledgers. Make a fresh, explicitly unread shortlist for this test.
+    fixture = {**DATA, 'decisions': [], 'title_screen': [], 'reviewers': []}
+    rows = [
+        dict(row, edition=DATA['snapshot']['version'], title='Example </script><b>report</b>',
+             summary='Artificial summary', retrieved_utc='2026-12-24T12:00:00Z', text_status='Available')
+        for row in list(screening.worksheet(fixture, 'QA1'))[:2]
+    ]
+    linked = reading_form.public_records(DATA)
+    with TemporaryDirectory() as tmp:
+        form = Path(tmp) / 'example.html'
+        form.write_text(reading_form.page(rows, linked), encoding='utf-8')
+
+        def choices():
+            return page.locator('input[type=radio]').evaluate_all('els => els.map(el => el.value)')
+
+        def verify_linked(row):
+            shown = page.locator('#linkedRecords a').evaluate_all(
+                'els => els.map(el => [el.textContent, el.getAttribute("href")])'
+            )
+            assert shown == [[name + ' ↗', url] for name, url in linked[screening.record_key(row)]], shown
+
+        page.goto(form.as_uri())
+        assert page.locator('#heading').inner_text() == 'Full evidence'
+        assert page.locator('#title').inner_text() == rows[0]['title']
+        assert not page.locator('#title b').count()
+        assert page.locator('#download').is_disabled()
+        assert page.locator('#questions li:visible').count() == 4
+        assert 'the other reader' in page.locator('#guidance').inner_text()
+        assert choices() == list(screening.OPTIONS['full'])
+        assert page.locator('#reason option[value="inseparable_arm"]').count() == 1
+        verify_linked(rows[0])
+        page.locator('input[value="include"]').check()
+        page.locator('#locator').fill('=1+2')
+        assert page.locator('#download').is_disabled()
+        assert 'letter or number' in page.locator('#hint').inner_text()
+        note = 'Abstract, "results" paragraph'
+        page.locator('#locator').fill(note)
+        page.reload()
+        assert page.locator('#locator').input_value() == note
+        assert page.locator('input[value="include"]').is_checked()
+        assert page.locator('#count').inner_text() == '1 of 2 complete'
+
+        def download():
+            with page.expect_download() as event:
+                page.locator('#download').click()
+            path = event.value.path()
+            assert 'Artificial summary' not in path.read_text()
+            votes = screening.read_decisions(path, worksheet=True, edition=rows[0]['edition'])
+            # The browser dates a decision today, which can be later than the edition.
+            screening.reconcile(fixture, votes, as_of=screening.utc_day())
+            return votes
+
+        votes = download()
+        assert len(votes) == 1 and votes[0]['locator'] == note
+        page.locator('#next').click()
+        verify_linked(rows[1])
+        page.locator('input[value="exclude"]').check()
+        page.locator('#reason').select_option('duplicate')
+        page.locator('#locator').fill('Synthetic record')
+        assert page.locator('#count').inner_text() == '1 of 2 complete'
+        page.locator('#duplicate_database').fill('PubMed')
+        page.locator('#duplicate_identifier').fill(rows[0]['identifier'])
+        assert page.locator('#count').inner_text() == '2 of 2 complete'
+        assert download()[1]['duplicate_identifier'] == rows[0]['identifier']
+        page.locator('input[value="unclear"]').check()
+        new = download()[1]
+        assert new['reason'] == new['duplicate_database'] == new['duplicate_identifier'] == ''
+        assert page.evaluate('document.body.scrollWidth <= document.body.clientWidth')
+        # The third reader is told about the disagreement, so that advice does not apply.
+        form.write_text(reading_form.page([dict(rows[0], role='adjudicator')], linked), encoding='utf-8')
+        page.reload()
+        assert 'the other reader' not in page.locator('#guidance').inner_text()
+        # A different reviewer or stage must always start with a separate, empty draft.
+        for second in (dict(rows[0], reviewer='QA2'), dict(rows[0], stage='screen')):
+            form.write_text(reading_form.page([second], linked), encoding='utf-8')
+            page.reload()
+            assert page.locator('#download').is_disabled() and not page.locator('#locator').input_value()
+        # A first screen shows the title and summary alone.
+        assert page.locator('#heading').inner_text() == 'Initial screening'
+        assert choices() == list(screening.OPTIONS['screen'])
+        assert not page.locator('#reason option[value="inseparable_arm"]').count()
+        assert page.locator('#questions').is_hidden() and page.locator('#linked').is_hidden()
 
 
 def verify(page, width, deep=False):
@@ -52,6 +159,189 @@ def verify(page, width, deep=False):
 
     page.goto(CATALOG)
     layout()
+    status = page.locator('#review-status')
+    assert DATA['search_run']['finished_utc'][:10] in status.inner_text()
+    assert f'{DATA["review_status"]["included"]:,} included' in status.inner_text()
+    status.locator('summary').click()
+    assert status.locator('dt:visible').count() == 7
+    assert 'AI agents made the decisions. No person has checked them.' in status.inner_text()
+    layout()
+    status.locator('summary').click()
+    active = [row for row in DATA['reading_list'] if row['reading_order']]
+    kinds = Counter(row['exposure'] for row in active)
+    tracks = Counter(row['track'] for row in DATA['reading_list'])
+    assert page.locator('#tabs [aria-current]').get_attribute('data-tab') == 'phases'
+    assert page.locator('#tabs button').first.get_attribute('data-tab')=='phases'
+    assert page.locator('#filter0').input_value()=='Conservative set'
+    assert int(page.locator('#counter b').inner_text())==sum(r['conservative']=='yes' for r in DATA['phase_review'])
+    tab('shortlist')
+    assert page.locator('#tabs [aria-current]').get_attribute('data-tab') == 'shortlist'
+    assert rows() == len(active) == 13
+    assert page.locator('#reset').is_disabled()
+    assert 'GSE73072' in page.locator('#results tbody tr').first.inner_text()
+    assert 'Paper · set aside' in page.locator('#results tbody tr').first.inner_text()
+    page.locator('#filter2').select_option('set aside')
+    assert rows() == sum(r['report_check']=='set aside' for r in active)
+    page.locator('#reset').click()
+    page.locator('#filter3').select_option('Paired support')
+    assert rows() == sum(bool(r['paired_rows']) for r in active) == 2
+    assert '116 paired rows' in page.locator('#results').inner_text()
+    page.locator('#results details summary').first.click()
+    assert 'mixed groups or studies' in page.locator('#results').inner_text()
+    layout()
+    page.locator('#reset').click()
+    if deep:
+        with save('#export').open(encoding='utf-8-sig', newline='') as handle:
+            selected = list(csv.DictReader(handle))
+        assert [r['pmid'] for r in selected] == [r['pmid'] for r in active]
+        with (ROOT/'catalog/shortlist.csv').open(encoding='utf-8',newline='') as fh:
+            assert selected==[r for r in csv.DictReader(fh) if r['reading_order']]
+    numbers = page.locator('.stats b').all_inner_texts()
+    live = sum(r['active']=='yes' and r['outcome']=='include' for r in DATA['assessments'])
+    assert numbers == [str(n) for n in (kinds['Challenge'], kinds['Vaccine'], live)]
+    page.locator('[data-preset="vaccine"]').click()
+    assert rows() == kinds['Vaccine'] and page.locator('#filter0').input_value() == 'Current list'
+    page.locator('[data-preset="challenge"]').click()
+    assert rows() == kinds['Challenge'] and page.locator('#filter1').input_value() == 'Challenge'
+    page.locator('#filter0').select_option('Check linkage')
+    assert rows() == tracks['Check linkage']
+    layout()
+    page.locator('#filter0').select_option('Check labels')
+    assert rows() == tracks['Check labels'] and '—' in page.locator('#results tbody').inner_text()
+    layout()
+    page.locator('#reset').click()
+    search('NCT01910519')
+    assert rows() == 1 and 'P0101' in page.locator('#results').inner_text()
+    page.locator('#results [data-open="P0101"]').click()
+    assert page.locator('#detailBody .note').count() == 3
+    assert 'GSE102012' in page.locator('#detailBody').inner_text()
+    layout()
+    page.keyboard.press('Escape')
+    page.locator('#results details summary').click()
+    assert 'Data and Code' in page.locator('#results').inner_text()
+    assert page.locator('#results a[href*="NCT01910519"]').count() == 1
+    page.locator('#reset').click()
+    page.locator('#filter0').select_option('Reserve')
+    assert rows() == tracks['Reserve'] == len(DATA['reading_list']) - len(active)
+    layout()
+    page.locator('#filter0').select_option('')
+    assert rows() == len(DATA['reading_list'])
+    page.locator('#reset').click()
+    assert rows() == len(active)
+    page.locator('#results [data-open="P0002"]').click()
+    assert page.locator('#detail').is_visible()
+    page.keyboard.press('Escape')
+    page.locator('[data-preset="included"]').click()
+    assert page.locator('#filter0').input_value() == 'Included' and rows() == 50
+    included = [r for r in DATA['assessments'] if r['active'] == 'yes' and r['outcome'] == 'include']
+    assert int(page.locator('#counter b').inner_text()) == len(included)
+    first = page.locator('#results tbody tr').first.inner_text()
+    page.locator('#later').click()
+    assert '51–100' in page.locator('.paging').inner_text()
+    assert page.locator('#results tbody tr').first.inner_text() != first
+    if deep:
+        with save('#export').open(encoding='utf-8-sig', newline='') as handle:
+            entries = list(csv.DictReader(handle))
+        assert [(r['database'], r['identifier']) for r in entries] == [
+            (r['database'], r['identifier']) for r in included
+        ]
+    layout()
+    page.locator('#earlier').click()
+    assert page.locator('#results tbody tr').first.inner_text() == first
+    page.locator('#filter5').select_option('Facts withheld')
+    assert rows() == sum(r['extraction'] in ('withheld', 'inconsistent') for r in included)
+    page.locator('#reset').click()
+    assert int(page.locator('#counter b').inner_text()) == len(DATA['assessments'])
+    page.locator('#filter11').select_option('suspended')
+    assert rows() == sum(r['publication_check'] == 'suspended' for r in DATA['assessments'])
+    assert 'Suspend reuse' in page.locator('#results').inner_text()
+    assert '22685513' in page.locator('#results').inner_text()
+    layout()
+    page.locator('#reset').click()
+    page.locator('#filter6').select_option('disputed inclusion')
+    assert rows() == 2 and 'Disputed inclusion' in page.locator('#results').inner_text()
+    assert 'Reported fields' not in page.locator('#results').inner_text()
+    layout()
+    page.locator('#reset').click()
+    page.locator('#filter7').select_option('Retained fields')
+    kept = [r for r in included if r['retained_fields'] == 'yes']
+    assert int(page.locator('#counter b').inner_text()) == len(kept)
+    if deep:
+        with save('#export').open(encoding='utf-8-sig', newline='') as handle:
+            exported = list(csv.DictReader(handle))
+        assert [(r['database'], r['identifier']) for r in exported] == [
+            (r['database'], r['identifier']) for r in kept
+        ]
+    page.locator('#filter8').select_option('Supported records')
+    supported = [r for r in kept if r['confirmed_fields'] == 'yes']
+    assert 0 < len(supported) < len(kept)
+    assert int(page.locator('#counter b').inner_text()) == len(supported)
+    assert 'Supported in the stricter check' in page.locator('#results').inner_text()
+    if deep:
+        with save('#export').open(encoding='utf-8-sig', newline='') as handle:
+            downloaded = list(csv.DictReader(handle))
+        with (ROOT / 'catalog/confirmed-records.csv').open(encoding='utf-8', newline='') as handle:
+            archived = list(csv.DictReader(handle))
+        assert [(r['database'], r['identifier']) for r in downloaded] == [
+            (r['database'], r['identifier']) for r in archived
+        ]
+    page.locator('#filter9').select_option('different pathway')
+    diffs = [r for r in supported if r['group_check'] == 'different pathway']
+    assert int(page.locator('#counter b').inner_text()) == len(diffs)
+    assert 'Later check · different pathway' in page.locator('#results').inner_text()
+    page.locator('#filter9').select_option('same pathway')
+    page.locator('#filter10').select_option('registration conflict')
+    assert rows()==1 and 'Reported registration differs' in page.locator('#results').inner_text()
+    layout()
+    page.locator('#filter10').select_option('deposit coverage unverified')
+    deposits = [r for r in supported if r['number_scope'] == 'deposit coverage unverified']
+    assert int(page.locator('#counter b').inner_text()) == len(deposits)
+    if deep:
+        with save('#export').open(encoding='utf-8-sig', newline='') as handle:
+            scoped = list(csv.DictReader(handle))
+        assert len(scoped) == len(deposits)
+        assert all(r['group_check'] == 'same pathway' and not (r['exposed'] or r['measured']) for r in scoped)
+    page.locator('#filter10').select_option(index=0)
+    page.locator('#filter9').select_option(index=0)
+    page.locator('#filter8').select_option('Set aside after confirmation')
+    assert int(page.locator('#counter b').inner_text()) == len(kept) - len(supported)
+    assert 'Set aside after confirmation' in page.locator('#results').inner_text()
+    assert 'Reported fields' not in page.locator('#results').inner_text()
+    layout()
+    page.locator('#reset').click()
+    page.locator('#later').click()
+    page.locator('#filter2').select_option('PubMed')
+    assert '1–50' in page.locator('.paging').inner_text()
+    search('36496417')
+    assert rows() == 1 and 'P0102' in page.locator('#results').inner_text()
+    page.locator('#results .evidence-trace summary').click()
+    detail = page.locator('#results .evidence-trace').inner_text()
+    assert 'AI-' in detail and 'undefined' not in detail and 'DOI' in detail
+    search('231094')
+    assert 'P0092 has two groups' in page.locator('#results').inner_text()
+    assert 'Received 53' not in page.locator('#results').inner_text()
+    page.locator('#results tbody tr').filter(has_text='PubMed 231094').first.locator('.evidence-trace summary').click()
+    assert 'mixed study totals' in page.locator('#results').inner_text()
+    search('31491384')
+    record = page.locator('#results tbody tr').filter(has_text='PubMed 31491384').first
+    record.locator('.evidence-trace summary').click()
+    for deposit in ('GSE120717', 'GSE120718'):
+        assert deposit in record.locator('.evidence-trace').inner_text()
+    layout()
+    tab('review')
+    page.locator('#filter12').select_option('New evidence lead')
+    assert rows()==2
+    assert 'NCT05523089' in page.locator('#results').inner_text()
+    assert '19870491' in page.locator('#results').inner_text()
+    page.locator('#results details summary').filter(has_text='Later evidence').first.click()
+    assert 'AI readings' in page.locator('#results').inner_text()
+    layout()
+    page.locator('#filter12').select_option('Still uncertain after rereading')
+    assert int(page.locator('#counter b').inner_text()) == 16
+    page.locator('#filter12').select_option(index=0)
+    page.locator('#filter0').select_option('Unclear')
+    assert int(page.locator('#counter b').inner_text()) == DATA['review_status']['stages']['unclear']
+    tab('studies')
     assert rows() == len(DATA['studies'])
     if width > 900:
         page.locator('[data-sort="6"]').click()
@@ -75,29 +365,30 @@ def verify(page, width, deep=False):
     assert page.locator('#search').evaluate('el=>document.activeElement===el')
     for term in ['GSE299820', 'Barinthus', '38729196', 'NCT03883113', '10.1016/j.celrep.2025.116312']:
         search(term)
-        assert page.locator('#results [data-open="P013"]').count() == 1, term
+        assert page.locator('#results [data-open="P0013"]').count() == 1, term
     search('GSE299820')
     assert rows() == 1
-    page.locator('#results [data-open="P013"]').click()
+    page.locator('#results [data-open="P0013"]').click()
     assert page.locator('#detail').is_visible()
     content = page.locator('#detailBody').text_content()
     assert all(v in content for v in ('145', '118', '114', '755', 'Dryad', 'PRJNA1273890'))
+    assert all(v in content for v in ('2018-004015-49', 'Located', '39855249', 'Undetermined'))
     layout()
     page.keyboard.press('Escape')
     assert not page.locator('#detail').is_visible()
     search('ICPSR36365.v1')
     assert rows() == 1
-    page.locator('#results [data-open="P088"]').click()
+    page.locator('#results [data-open="P0088"]').click()
     content = page.locator('#detailBody').text_content()
     assert all(v in content for v in ('193', '38', '189', 'Registration', 'Cytokines'))
     page.keyboard.press('Escape')
     for term in ['phs003204', 'GSE306525', 'PRJNA1311046', '41593234']:
         search(term)
-        assert page.locator('#results [data-open="P013"]').count() == 1, term
+        assert page.locator('#results [data-open="P0013"]').count() == 1, term
     search('Pro00006750')
     assert rows() == 1
     search('Pro00019238')
-    assert page.locator('#results tr[data-pid="P003"]').count() == 1
+    assert page.locator('#results tr[data-pid="P0003"]').count() == 1
     search('absentstudy-000000')
     assert rows() == 0 and page.locator('#export').is_disabled()
     page.locator('.empty .linkbutton').click()
@@ -110,10 +401,169 @@ def verify(page, width, deep=False):
         assert [r['accession'] for r in exported] == METRICS['open_datasets']
     tab('releases')
     assert rows() == len(DATA['releases'])
+    for accession in METRICS['open_without_current_metadata']:
+        search(accession)
+        evidence = next(row for row in DATA['access'] if row['accession'] == accession)
+        assert evidence['evidence_type'] in page.locator('#results').inner_text()
     search('GSE73072')
-    page.locator('#results [data-open="P001"]').first.click()
+    page.locator('#results [data-open="P0001"]').first.click()
     assert 'Pro00006750' in page.locator('#detailBody').text_content()
     page.locator('#close').click()
+    tab('phases')
+    phases = DATA['phase_review']
+    supported = [r for r in phases if r['conservative']=='yes']
+    assert int(page.locator('#counter b').inner_text()) == len(supported)
+    page.locator('#results details summary').first.click()
+    assert 'Publication ·' in page.locator('#results').inner_text()
+    layout()
+    if deep:
+        with save('#export').open(encoding='utf-8-sig',newline='') as handle:
+            download = list(csv.DictReader(handle))
+        with (ROOT/'catalog/controlled-records.csv').open(encoding='utf-8',newline='') as handle:
+            assert download==list(csv.DictReader(handle))
+    page.locator('[data-preset="explicit"]').click()
+    assert page.locator('#filter10').input_value()=='Explicit follow-up'
+    assert int(page.locator('#counter b').inner_text()) == 24
+    assert 'Later reading' in page.locator('#results').inner_text()
+    if deep:
+        with save('#export').open(encoding='utf-8-sig',newline='') as handle:
+            explicit_rows = list(csv.DictReader(handle))
+        with (ROOT/'catalog/explicit-repeats.csv').open(encoding='utf-8',newline='') as handle:
+            assert [r['case_id'] for r in explicit_rows]==[r['case_id'] for r in csv.DictReader(handle)]
+    page.locator('#filter12').select_option('Both support repetition')
+    assert int(page.locator('#counter b').inner_text()) == 19
+    page.locator('#filter12').select_option(index=0)
+    page.locator('#filter8').select_option('Retained after multi-ID check')
+    assert int(page.locator('#counter b').inner_text()) == 23
+    page.locator('#filter9').select_option('Count available')
+    assert int(page.locator('#counter b').inner_text()) == 6
+    page.locator('#filter12').select_option('Both support repetition')
+    assert int(page.locator('#counter b').inner_text()) == 4
+    layout()
+    page.locator('#reset').click()
+    page.locator('#filter8').select_option('Retained after multi-ID check')
+    assert int(page.locator('#counter b').inner_text()) == 51
+    page.locator('#reset').click()
+    page.locator('#filter9').select_option('Count available')
+    assert int(page.locator('#counter b').inner_text()) == 11
+    page.locator('#reset').click()
+    page.locator('[data-preset="priorLinks"]').click()
+    assert int(page.locator('#counter b').inner_text()) == sum(r['study_link']=='catalog link' for r in supported)
+    page.locator('[data-preset="allPhases"]').click()
+    assert int(page.locator('#counter b').inner_text()) == len(phases)
+    search('35759279')
+    assert rows() == 1 and 'Main record set aside' in page.locator('#results').inner_text()
+    page.locator('#results details summary').first.click()
+    assert 'registration conflict' in page.locator('#results').inner_text()
+    layout()
+    page.locator('#reset').click()
+    assert int(page.locator('#counter b').inner_text()) == len(supported)
+    tab('additional')
+    newly = DATA['additional_publications']
+    comparisons = DATA['additional_comparison']
+    assert rows() == 50 and page.locator('#filter0').input_value() == 'Additional reports'
+    assert int(page.locator('#counter b').inner_text()) == len(newly)
+    assert len({r['polis_id'] for r in newly}) == len(newly)
+    reference = newly[0]
+    if deep:
+        with save('#export').open(encoding='utf-8-sig', newline='') as handle:
+            selected = list(csv.DictReader(handle))
+        with (ROOT / 'catalog/additional-inclusions.csv').open(encoding='utf-8', newline='') as handle:
+            assert selected == list(csv.DictReader(handle))
+    page.locator('#later').click()
+    assert newly[50]['polis_id'] in page.locator('#results tbody tr').first.inner_text()
+    search(reference['file_id'])
+    assert rows() == 1
+    page.locator(f'#results [data-open="{reference["polis_id"]}"]').first.click()
+    assert reference['file_id'] in page.locator('#detailBody').inner_text()
+    assert page.locator('#detailBody a').first.get_attribute('href') == reference['url']
+    assert 'provisional ID' in page.locator('#detailBody').inner_text()
+    layout()
+    page.keyboard.press('Escape')
+    page.locator('#reset').click()
+    for pid,label in [('P1052','Later review · Outside scope'),('P0780','Later review · Controlled infection')]:
+        search(pid)
+        page.locator(f'#results [data-open="{pid}"]').first.click()
+        assert label in page.locator('#detailBody').inner_text()
+        page.keyboard.press('Escape')
+        page.locator('#reset').click()
+    page.locator('#filter4').select_option('check correction')
+    assert int(page.locator('#counter b').inner_text()) == sum(
+        r['publication_status']=='check correction' for r in newly
+    )
+    page.locator('[data-preset="recheck"]').click()
+    assert rows() == sum(r['decision']=='eligible' and r['main_status']!='include' for r in comparisons) == 4
+    assert 'E0009' in page.locator('#results').inner_text()
+    page.locator('#results details summary').first.click()
+    assert 'First ·' in page.locator('#results').inner_text()
+    layout()
+    page.locator('[data-preset="compared"]').click()
+    assert int(page.locator('#counter b').inner_text()) == len(comparisons)
+    assert '119 comparable decisions and 30 unavailable' in page.locator('body').inner_text()
+    if deep:
+        with save('#export').open(encoding='utf-8-sig', newline='') as handle:
+            selected = list(csv.DictReader(handle))
+        with (ROOT / 'catalog/additional-comparison.csv').open(encoding='utf-8', newline='') as handle:
+            assert selected == list(csv.DictReader(handle))
+        page.goto(CATALOG+'#'+reference['polis_id'])
+        assert page.locator('#drawerid').inner_text().startswith(reference['polis_id'])
+        page.keyboard.press('Escape')
+    tab('files')
+    inventory = DATA['host_inventory']
+    combined = DATA['host_collection']
+    assert f"{combined['samples']:,} sample rows from {combined['series']} series" in page.locator('body').inner_text()
+    assert page.locator('a[href="../docs/host-collection.md"]').first.is_visible()
+    assert page.locator('a[href="host-collection.csv"]').first.is_visible()
+    def totals():
+        return page.locator('#file-totals strong').all_inner_texts()
+    assert rows() == len(inventory)
+    assert totals() == ['4,275','417','1,266','19']
+    assert page.locator('#results .inner').filter(has_text='undefined').count()==0
+    if deep:
+        with save('#export').open(encoding='utf-8-sig', newline='') as handle:
+            result=list(csv.DictReader(handle))
+        with (ROOT/'catalog/host-inventory.csv').open(encoding='utf-8',newline='') as handle:
+            assert result==list(csv.DictReader(handle))
+    page.locator('#filter1').select_option('Paired support')
+    assert rows()==2 and totals()==['420','417','0','0']
+    page.locator('#filter2').select_option('Controlled infection')
+    assert rows()==1 and totals()==['119','116','0','0']
+    assert 'E-MTAB-13038' in page.locator('#results').inner_text()
+    page.locator('#results [data-open="P0012"]').first.click()
+    assert page.locator('#detail').is_visible()
+    page.keyboard.press('Escape')
+    page.locator('[data-preset="extraFile"]').click()
+    assert rows()==6 and totals()==['0','0','1,266','0']
+    search('P0201')
+    assert rows()==1
+    page.locator('#results summary').filter(has_text='Source links').click()
+    assert '30374129' in page.locator('#results').inner_text()
+    assert 'unresolved inclusion' in page.locator('#results').inner_text()
+    layout()
+    page.locator('[data-preset="noFile"]').click()
+    assert rows()==19 and totals()==['0','0','0','19']
+    search('FR-FCM-Z2NZ')
+    assert rows()==1 and 'unconfirmed' in page.locator('#results').inner_text()
+    search('GSE274606')
+    page.locator('#results summary').filter(has_text='Source links').click()
+    assert 'matching title' in page.locator('#results').inner_text()
+    page.locator('#reset').click()
+    assert rows()==len(inventory)
+    page.locator('[data-preset="firstFile"]').click()
+    assert rows()==13
+    if width>900:
+        page.locator('#results [data-sort="1"]').click()
+        page.locator('#results [data-sort="1"]').click()
+        assert page.locator('#sort-order').input_value()=='1:-1'
+    else:
+        page.get_by_role('combobox',name='Sort results',exact=True).select_option('1:-1')
+    assert 'GSE73072' in page.locator('#results tbody tr').first.inner_text()
+    if deep:
+        with save('#export').open(encoding='utf-8-sig',newline='') as handle:
+            result=list(csv.DictReader(handle))
+        assert len(result)==13 and result[0]['accession']=='GSE73072'
+        assert sum(int(r['retained']) for r in result)==4275
+    layout()
     tab('collation')
     assert rows() == len(DATA['collation'])
     page.locator('#filter0').select_option('1')
@@ -121,16 +571,36 @@ def verify(page, width, deep=False):
     if deep:
         with save('#export').open(encoding='utf-8-sig', newline='') as handle:
             result = list(csv.DictReader(handle))
-        assert len(result) == 1 and result[0]['study_ids'] == 'P001|P002|P003|P004'
+        assert len(result) == 1 and result[0]['study_ids'] == 'P0001|P0002|P0003|P0004'
         assert result[0]['acceptance'] and result[0]['url'].startswith('https://')
     page.locator('#reset').click()
     page.locator('#filter1').select_option('Queued')
     assert rows() == METRICS['collation_status']['Queued']
     search('GSE90732')
     assert rows() == 1
-    page.locator('#results [data-open="P006"]').click()
+    page.locator('#results [data-open="P0006"]').click()
     assert 'Data collation' in page.locator('#detailBody').text_content()
     page.locator('#close').click()
+    tab('appraisals')
+    assert rows() == len(DATA['appraisals']) == 71
+    page.locator('#filter4').select_option('conflicting')
+    assert rows() == 4
+    search('GSE253685')
+    assert rows() == 1
+    page.locator('#results summary').click()
+    assert page.locator('#results .trace').count() == 6
+    assert 'Adjudicated after' in page.locator('#results').inner_text()
+    layout()
+    if deep:
+        with save('#export').open(encoding='utf-8-sig', newline='') as handle:
+            exported = list(csv.DictReader(handle))
+        assert len(exported) == 1 and exported[0]['reporting_consistency'] == 'conflicting'
+    page.locator('#results button[data-open="P0016"]').click()
+    assert 'Conflicting evidence' in page.locator('#detailBody').inner_text()
+    page.locator('#detailBody summary', has_text='Record evidence').click()
+    assert 'conflicting identity' in page.locator('#detailBody').inner_text()
+    layout()
+    page.keyboard.press('Escape')
     tab('coverage')
     assert page.locator('#figure svg').is_visible()
     if deep:
@@ -162,16 +632,17 @@ def verify(page, width, deep=False):
     if deep:
         with save('#export').open(encoding='utf-8-sig', newline='') as handle:
             result = list(csv.DictReader(handle))
-        assert len(result) == 1 and result[0]['study_ids'] == 'P006|P020'
+        assert len(result) == 1 and result[0]['study_ids'] == 'P0006|P0020'
         assert result[0]['accession'] == '10.6084/m9.figshare.c.3799267'
         assert 'dc1' in result[0]['query_ids'].split('|')
     page.locator('#reset').click()
     page.locator('#filter1').select_option('Unresolved')
-    assert rows() == 1 and 'GSE64346' in page.locator('#results').text_content()
+    assert rows() == METRICS['repository_decisions']['Unresolved']
+    assert 'GSE64346' in page.locator('#results').text_content()
     page.locator('#reset').click()
     search('GSE306525')
     assert rows() == 1
-    page.locator('#results [data-open="P013"]').click()
+    page.locator('#results [data-open="P0013"]').click()
     assert 'phs003204.v1.p1' in page.locator('#detailBody').text_content()
     page.locator('#close').click()
     tab('history')
@@ -182,15 +653,82 @@ def verify(page, width, deep=False):
     assert rows() == len(DATA['sources'])
     search('10.1038/s41591-026-04483-7')
     assert 'Papargyris' in page.locator('#results').text_content()
-    tab('methods')
+    tab('counts')
+    assert rows() == len(DATA['counts'])
+    page.locator('#filter2').select_option('P0015')
+    assert rows() == sum('P0015' in r['study_ids'] for r in DATA['counts'])
+    page.locator('#filter0').select_option('Challenged')
+    assert rows() == 1
+    assert 'Subset of C081' in page.locator('#results').inner_text()
+    page.locator('#results summary').click()
+    assert 'Receipt does not establish infection' in page.locator('#results').inner_text()
+    layout()
     if deep:
+        with save('#export').open(encoding='utf-8-sig', newline='') as handle:
+            exported = list(csv.DictReader(handle))
+        assert len(exported) == 1 and exported[0]['claim_id'] == 'C082'
+        assert exported[0]['people'] == '71' and exported[0]['meaning']
+        assert exported[0]['check'] == 'supported initially' and exported[0]['check_source']
+    page.locator('#reset').click()
+    search('C026')
+    assert 'Provisional count' in page.locator('#results').inner_text()
+    assert '39855249' in page.locator('#results').inner_text()
+    if deep:
+        with save('#export').open(encoding='utf-8-sig', newline='') as handle:
+            exported = list(csv.DictReader(handle))
+        assert {r['notice_effect'] for r in exported} == {'unresolved'}
+        assert {r['notice_pmid'] for r in exported} == {'39855249'}
+    layout()
+    page.locator('#reset').click()
+    page.locator('#filter5').select_option('unresolved')
+    assert rows() == 1 and 'C041' in page.locator('#results').inner_text()
+    assert 'Disputed' in page.locator('#results').inner_text()
+    layout()
+    tab('studies')
+    page.locator('#filter1').select_option('Assigned vaccine')
+    assert rows() == sum(r['pathway'] == 'Assigned vaccine' for r in DATA['studies'])
+    page.locator('#results [data-open="P0099"]').click()
+    content = page.locator('#detailBody').inner_text()
+    assert all(x in content for x in ('Assignment', 'Repeated observations', 'GSE230494', 'NCT04110366'))
+    layout()
+    page.keyboard.press('Escape')
+    page.locator('#reset').click()
+    search('p013')
+    assert page.locator('#results [data-open="P0013"]').count() == 1
+    tab('releases')
+    page.locator('#filter1').select_option('Managed')
+    assert rows() == sum(METRICS['managed_roles'].values())
+    assert 'controlled access' in page.locator('#explanation').inner_text()
+    page.locator('#filter0').select_option('Dataset')
+    assert rows() == METRICS['dataset_access']['Managed']
+    tab('methods')
+    assert 'What screening involves' in page.locator('#results').inner_text()
+    files = page.locator('#results a[href^="../"]').evaluate_all(
+        'els => els.map(el => el.getAttribute("href"))'
+    )
+    assert {'../docs/protocol.md', '../data/review/README.md', '../docs/vaccination.md'} <= set(files)
+    assert all((ROOT / 'catalog' / name).is_file() for name in files)
+    assert f'{DATA["review_status"]["stages"]["screening_excluded"]:,} records' in page.locator('#results').inner_text()
+    if deep:
+        with save('#savePopulations').open(encoding='utf-8-sig', newline='') as handle:
+            assert list(csv.DictReader(handle)) == DATA['populations']
         assert json.loads(save('#saveJSON').read_text(encoding='utf-8')) == DATA
         with save('#saveQueries').open(encoding='utf-8-sig', newline='') as handle:
             queries = list(csv.DictReader(handle))
         assert queries == [{**r, 'hits': str(r['hits'])} for r in DATA['queries']]
         page.locator('#results [data-tab="archive"]').click()
         assert rows() == len(DATA['repository_screen'])
+    page.goto(CATALOG + '#P0103')
+    page.locator('#detail[open]').wait_for()
+    assert page.locator('#drawerid').inner_text().startswith('P0103')
+    assert page.locator('#detailBody .note').count() == 1
+    layout()
+    page.locator('#close').click()
     page.goto(CATALOG + '#P007')
+    page.locator('#detail[open]').wait_for()
+    assert page.locator('#drawerid').inner_text().startswith('P0007')
+    page.locator('#close').click()
+    page.goto(CATALOG + '#P0007')
     page.locator('#detail[open]').wait_for()
     assert 'PROMETHEUS' in page.locator('#detailHeading').inner_text()
     assert 'Recruited' in page.locator('#detailBody').inner_text()
@@ -210,14 +748,35 @@ def verify(page, width, deep=False):
             page.keyboard.press('Escape')
 
 
+def verify_figure_spacing(page, filename):
+    """Check neighboring labels and counts, allowing a one-pixel baseline offset."""
+    page.goto((ROOT / 'catalog' / filename).as_uri())
+    collisions = page.evaluate("""() => {
+        const all = [...document.querySelectorAll('text')];
+        const labels = all.map(el => ({
+            label: el.textContent, line: el.getAttribute('y'), box: el.getBBox()
+        }));
+        return labels.slice(1).flatMap((b, i) => {
+            const a = labels[i];
+            const gap = b.box.x - a.box.x - a.box.width;
+            return Math.abs(a.line - b.line) <= 1 && gap < 3 ? [[a.label, b.label, gap]] : [];
+        });
+    }""")
+    assert not collisions, collisions
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
-        '--channel', default='chrome', help='Chrome by default. Use chromium for bundled browser.'
+        '--channel', default='chrome', help='Chrome by default. Use chromium or headless-shell for bundled browsers.'
+    )
+    parser.add_argument(
+        '--sentinels-only', action='store_true', help='Check text handling and export only'
     )
     args = parser.parse_args()
     with sync_playwright() as p:
-        browser = p.chromium.launch(channel=args.channel, headless=True)
+        channel = None if args.channel == 'headless-shell' else args.channel
+        browser = p.chromium.launch(channel=channel, headless=True)
         for w, h in [(1390, 946), (950, 800), (768, 900), (390, 844), (320, 700)]:
             issues = []
             context = browser.new_context(
@@ -231,10 +790,20 @@ def main():
                 'request',
                 lambda req: issues.append(req.url) if req.url.startswith(('http:', 'https:')) else None,
             )
-            verify(page, w, deep=w == 1390)
+            if w == 1390:
+                verify_sentinels(page)
+            if not args.sentinels_only:
+                if w in (1390, 320):
+                    verify_reader(page)
+                if w == 1390:
+                    verify_figure_spacing(page, 'figure-1.svg')
+                    verify_figure_spacing(page, 'selection-flow.svg')
+                verify(page, w, deep=w == 1390)
             assert not issues, issues
             print(f'Passed offline browser checks at {w} × {h}.', flush=True)
             context.close()
+            if args.sentinels_only:
+                break
         browser.close()
 
 

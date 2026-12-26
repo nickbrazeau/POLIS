@@ -1,0 +1,11 @@
+{
+  "protocol": "docs/confirmation.md",
+  "sha256": "303f32b9ed9073d531b1312bff00e61e0f192af9bcfb00b5a20606cf3158ab81",
+  "primary": 754,
+  "diagnostic": 6,
+  "per_block": 190,
+  "inputs": {
+    "packets.csv": "4106496b4214016e80aea640c5727be1e6e2a6badfad640e52e592fd369b23b3",
+    "lines.csv": "c2f1ae66773ac64fd394a1fac51847386f43c4875e380e88d229e4a0f4e14542"
+  }
+}

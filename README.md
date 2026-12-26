@@ -2,46 +2,114 @@
 
 **Pooled Omics of Longitudinal Immune Studies**
 
-POLIS maps public evidence about human influenza challenge studies. It connects study reports, trial registrations and host-response datasets so a reader can check **which participants were measured, what was released and where two reports might describe the same people**.
+POLIS maps public evidence on longitudinal human responses to controlled influenza infection and trial-assigned influenza vaccination. It connects study reports, trial registrations and host-response datasets so a reader can check **which participants were measured, what was released and where two reports might describe the same people**.
 
-**Status**  ·  Public evidence map and protocol for a living systematic review. Independent screening is pending. This repository contains aggregate metadata and review tools. There is no pooled participant dataset.
+**Public evidence map** · AI agents searched, screened and wrote this edition, and they also act as its reviewers. **No person has checked their decisions.** This repository contains aggregate metadata and review tools. Participant-level values remain outside the repository.
 
-[Browse the catalog](catalog/README.md) · [See the collation plan](docs/open-data-plan.md) · [Check review progress](catalog/review-progress.md) · [Read the protocol](docs/protocol.md)
+**[Executive summary](catalog/overview.md)** · [Evidence by POLIS ID](catalog/controlled-index.md) · [Offline catalog](catalog/index.html) · [Search gaps](catalog/reference-coverage.md) · [Local collection](docs/host-collection.md) · [Work packages](docs/work-packages.md)
+
+For controlled infection, start with [records showing the same measure in the same people](catalog/explicit-repeats.csv). Use the [wider selection](catalog/controlled-records.csv) to check evidence for a specific period. For assigned vaccination and all other pathways, see the [full comparison](catalog/confirmation.md).
+
+<!-- review status -->
+**Last search 2026-12-26 UTC · 3,969 records · 771 included · 2,737 excluded · 461 unresolved**
+
+| Review step | Current evidence |
+| --- | --- |
+| Who decided | AI agents made the decisions. No person has checked them. |
+| Titles and summaries | 2,481 records excluded, 1,488 advanced, 0 open. |
+| Best available evidence | 1,488 of 1,488 records read. 771 included, 256 excluded, 223 unclear, 238 without enough evidence. Of 1,488 archived files, 12 supplied article text, 334 excerpts, 489 abstracts, 121 titles only and 1 no text. The others were repository, registry or web records. The initial eligibility recheck retained fields for 754 records. The stricter comparison supports 358 of them. |
+| Search validation | The original search located 7/73 external reports, mostly vaccine studies. No prospective validation or specialist review. |
+| Extraction | Two AI agents checked 107 population claims. 94 supported initially, 9 supported on follow-up, 3 reclassified, 1 unresolved. |
+| Study and release appraisal | Two AI agents assessed six domains for 71 pairings. 29 have identity support. 4 have conflicting reports. Permissions require separate review. Current metadata unconfirmed for FR-FCM-Z2NZ. |
+| Registration and sign-off | No prospective registration. No person has signed off on this edition. |
+
+**[Controlled infection](catalog/phase-review.md)** · 55 records meet the conservative criteria for repeated observations after controlled infection. Of these, 40 link to 25 existing POLIS IDs and 15 have provisional record IDs. Excluding every address with several linked registrations leaves 51 records. Several can describe the same participants.
+
+**[Explicit within-person follow-up](catalog/repeat-evidence.md)** · 24 of the 55 selected records document the same measure in at least some of the same people in a retrospective AI check. Both initial readers supported 19 of these. Among the 24, 6 also have a retained count of people assessed repeatedly. [Find related records by POLIS ID](catalog/controlled-index.md).
+
+**[Search coverage is limited](catalog/reference-coverage.md).** The original search and its supplementary routes found 7 of 73 eligible reports in a retrospective comparison. All indexed examples concerned vaccination. The comparison cannot establish coverage for controlled infection. The [follow-up search](catalog/reference-recovery.md) used the known gaps to revise the terms.
+
+**[Additional literature](catalog/additional-review.md)** · After publication holds, 473 [provisional reports](catalog/additional-inclusions.csv) have support from selected excerpts, including 471 on assigned vaccination and 2 on controlled infection. A paper can reuse a study or appear in more than one version. Keep these findings separate from the main review. The [later phase review](catalog/phase-review.md) assessed [P0780](https://doi.org/10.4049/jimmunol.46.3.163) (controlled infection, supported) and [P1052](https://pubmed.ncbi.nlm.nih.gov/3952374/) (outside scope, set aside). These reports remain separate from the main selection.
+
+**[The 358 supported records](catalog/confirmed-records.csv)** include 90 on controlled infection, 20 on vaccination followed by controlled infection and 248 on assigned vaccination alone. Two additional AI readings and an adjudicator checked study assignment, repeated observations and direct evidence. A [later population check](catalog/denominator-checks.md) found the same pathway in 302 records. Use the `group_check` column to identify discordant or mixed groups.
+
+**[Check the population counts](docs/count-scope.md) before using a number.** Of the supported records, 50 have a retained count of people who received the intervention, 31 have a count of people measured repeatedly and 22 have both. Blank fields indicate unresolved evidence or scope. Several records can describe the same people.
+
+**[Check publication notices](catalog/publication-status.md).** The original readings remain visible when a publication is suspended from reuse. Two historical FLU010 counts are provisional pending verification of a correction.
+
+**[Local host collection](docs/host-collection.md)** · One local file indexes 5,541 sample rows from 19 series by 38,227 human Gene IDs. 6,730 genes occur in every series. Native units and time origins differ. See [coverage and missing values by series](catalog/host-collection.csv).
+
+**Source checks** · [Reproduce the first collation](docs/host-data-protocol.md) of 4,275 sample rows in 13 series. The [source comparison](catalog/host-sources.md) finds 1,581 rows with evidence of agreement between the named paper and deposit. Also requiring [eligibility support for both](catalog/confirmation.md#link-to-the-expression-file) leaves 417 rows in 2 series. The two decisions share evidence. These are sample counts. Reuse conditions remain unresolved.
+
+**[Additional vaccine series](catalog/host-extension.md)** · The separate local file contains 1,266 rows from 6 further series. Study-level linkage remains unverified. The [source checks](catalog/host-extension-links.csv) separate title matches and shared identifiers from actual citations.
+
+<!-- end review status -->
+
+[AI use and responsibilities](docs/ai-and-governance.md) · [Assessment of the work plan](docs/plan-review.md) · [Protocol v2 draft](docs/protocol-v2-draft.md) · [AI screening and priorities](docs/ai-screening.md)
+
+[Browse all POLIS IDs](catalog/all-records.csv) · [See the collation plan](docs/open-data-plan.md) · [Check review progress](catalog/review-progress.md) · [Read the protocol](docs/protocol.md)
+
+## Which studies qualify?
+
+[Protocol 1.4](docs/protocol.md) covers controlled seasonal influenza A infection and trials where the study assigns influenza vaccination of any kind. Vaccination can be the only challenge. The same participants must have repeated host measurements. Check that the vaccine group has at least one post-vaccination observation. Separate later controlled infection from vaccination. Exclude observational vaccination, natural experiments and studies relying only on natural exposure. [Examples, searches and limitations](docs/vaccination.md) explain the amendment.
 
 ## Start here
 
 | If you want to… | Open |
 | --- | --- |
+| Find the strongest evidence for repeated measurements | [Evidence by POLIS ID](catalog/controlled-index.md), [individual follow-up](catalog/repeat-evidence.md) and [all phase decisions](catalog/phase-review.csv) |
+| Find public files and inspect their limits | [Initial shortlist](catalog/shortlist.md), [source inventory](catalog/host-inventory.csv), [combined coverage](catalog/host-collection.csv) and [symptom workbook](catalog/symptom-coverage.md) |
+| Distinguish recorded enrollment from people measured repeatedly | [Who was counted](catalog/denominator-checks.md), [individual audit results](catalog/denominator-checks.csv) and [study-level definitions](catalog/populations.md) |
+| Check study assignment and repeated observations | [Criteria and results](catalog/confirmation.md), [all codes and reasons](catalog/confirmation.csv) and [the narrower export](catalog/confirmed-records.csv) |
+| Inspect additional publications | [Findings](catalog/additional-review.md), [supported reports](catalog/additional-inclusions.csv), [publication alerts](catalog/additional-alerts.csv) and [all decisions](catalog/additional-screening.csv) |
+| Examine decisions and extracted fields | [Findings and agreement](catalog/review-findings.md), [all assessments](catalog/assessments.csv) and [unresolved evidence](catalog/follow-up.csv) |
+| Follow up the unresolved records | [What became available](catalog/availability.md), [worklist](catalog/unresolved-evidence.csv) and [separate readings](catalog/later-readings.csv) |
+| Check whether the registry posted outcome values | [ClinicalTrials.gov checks](catalog/trial-results.md) and [all 232 trial records](catalog/trial-results.csv) |
+| Check which references might overlap | [All identifiers](catalog/all-records.csv) and [shared trial or resource identifiers](catalog/shared-identifiers.csv) and [explicit publication citations](catalog/publication-links.csv) |
 | Find a study and follow the evidence | [Study index](catalog/study-index.csv) or [evidence by study ID](catalog/evidence.md) |
 | See what is available and what still needs checking | [Release ledger](data/releases.csv), [priority worklist](catalog/collation.csv) and [coverage figure](catalog/figure-1.svg) |
+| Check coverage, selection, assay details and access | [Study and release appraisals](catalog/appraisals.md), [pairings](catalog/appraisals.csv) and [record and group checks](catalog/field-checks.csv) |
+| Understand which participants were counted | [AI source checks](catalog/population-checks.md), [population definitions](catalog/populations.md), [claims](data/counts.csv) and [machine-readable glossary](data/populations.csv) |
+| Learn what the review folder contains | [Data guide](data/README.md) and [review audit trail](data/review/README.md) |
+| Check or overturn a decision | [How to replace an AI decision](CONTRIBUTING.md#check-or-overturn-a-decision) and [how votes are counted](data/review/README.md) |
 | Understand the public Woods pilot | [Collation plan](docs/open-data-plan.md), [published protocols](data/review/dee_protocols.csv) and [aggregate checks](data/review/pilot.csv) |
-| Audit the search and selection process | [Queries](data/review/queries.csv), [run log](data/review/run.json), [screening queue](catalog/screening.csv) and [decision ledger](data/review/decisions.csv) |
+| Trace links and unresolved eligibility questions | [Relationships](catalog/relationships.csv), [scope worklist](catalog/scope-triage.csv) and [record flow](catalog/selection-flow.svg) |
+| Examine coverage and gaps | [Search validation](docs/search-validation.md), [reporting checklist](docs/search-reporting.md) and [supplementary probes](data/review/history/2026-12-26.1/supplement/run.json) and [Europe PMC checks](catalog/supplement-leads.md) |
+| Examine possible missed titles | [Independent title check](catalog/title-audit.md), [all 3,969 paired readings](catalog/title-audit.csv) and [flags among earlier exclusions](catalog/title-flags.csv) |
+| Audit the search and selection process | [Queries](data/review/queries.csv), [run log](data/review/run.json), [decision on every record](catalog/screening.csv), [title and summary answers](data/review/title_screen.csv) and [votes](data/review/decisions.csv) |
+| Check what changed and what the tests missed | [Verification record](docs/verification.md), [fault tests](docs/fault-testing.md) and [reporting gaps](docs/reporting.md) |
 | Use the catalog programmatically | [JSON](catalog/polis.json), [field definitions](docs/data-dictionary.md) and [checksums](catalog/SHA256SUMS) |
 | Review a record or contribute a correction | [Contributor guide](CONTRIBUTING.md) and [change log](CHANGELOG.md) |
 
-For interactive search, [download the project](https://github.com/nickbrazeau/POLIS/archive/refs/heads/main.zip), extract it and open [catalog/index.html](catalog/index.html) in a browser. It works offline, including filtering, study details and CSV export. Following a source link requires internet access.
+For interactive search, download the ZIP of the branch or commit you are reading, extract it and open [catalog/index.html](catalog/index.html) in a browser. It works offline, including filtering, study details and CSV export. Following a source link requires internet access.
 
 ## What the numbers mean
 
-A catalog entry can represent a study family, a follow-up analysis or a lead that falls outside the first synthesis. **Documented** means public evidence supports the existence of a human influenza A study. It still needs an eligibility decision. The [current totals](catalog/README.md) count records, resources and search results separately.
+Each catalog record uses a single POLIS ID such as `P0001`. The index distinguishes the initial inventory, two report groups and provisional IDs for single records. Distinct IDs can describe the same trial. The [migration table](data/review/legacy_ids.csv) connects older links. [Sun and colleagues](https://doi.org/10.1038/s41597-026-08752-5) contributed the HR-VILAGE metadata used to cross-check six study subsets. The [source crosswalk](data/review/hr_vilage.csv) connects their labels to the POLIS IDs. A catalog entry can represent a study family, a follow-up analysis or a lead that falls outside the first synthesis. **Documented** means public evidence supports the existence of a human influenza challenge or assigned vaccination study. The eligibility decision applies separately to each report or deposit. The [current totals](catalog/README.md) count records, resources and search results separately.
 
-**Open** describes a public file or listing. Access conditions, permission to redistribute, participant linkage and eligibility are separate checks. The [public Woods pilot](data/review/pilot.csv) illustrates this distinction. The four influenza groups in [GSE73072](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE73072) agree in aggregate with the [HR-VILAGE study metadata](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/blob/c68349578b97af04d1102eac5ad9f30f85362c53/study_meta.csv). Other respiratory groups share that accession. Counts alone cannot establish individual identity.
+**Managed** means the underlying files require controlled access. A public description can be visible before any authorization. Files, indexes and ancillary resources have separate roles. See [access definitions](data/README.md) and check permissions for analysis and redistribution.
+
+**Included** and **excluded** are decisions by [AI agents](data/review/reviewers.csv). Two agents judge each record separately. A record leaves the review on its title and summary only when both agents rule it out. On full evidence a third agent settles disagreements. [Review progress](catalog/review-progress.md) gives the counts. Agents can share errors, and eligible studies can be missing.
+
+**Open** includes current and previously reported public listings. Check the date and evidence level in the [access ledger](data/review/access.csv). Access conditions, permission to redistribute, participant linkage and eligibility are separate checks. The [public Woods pilot](data/review/pilot.csv) illustrates this distinction. The four influenza groups in [GSE73072](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE73072) agree in aggregate with the [HR-VILAGE study metadata](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/blob/c68349578b97af04d1102eac5ad9f30f85362c53/study_meta.csv). Other respiratory groups share that accession. Counts alone cannot establish individual identity.
 
 ## Reproduce this checkout
 
-The offline build and unit tests use Python 3.10 or newer with the standard library. No service credentials, server or data downloads are needed.
+The offline build and unit tests use Python 3.10 or newer with the standard library. The command below also requires Make. The [update guide](docs/update.md) gives the individual Python commands. No service credentials, server or data downloads are needed.
 
 ```sh
 git clone https://github.com/nickbrazeau/POLIS.git
 cd POLIS
-python3 scripts/build.py --check
-python3 -m unittest discover -s tests
+# For the proposed edition in pull request 8, fetch the review branch.
+git fetch origin refs/pull/8/head
+git switch --detach FETCH_HEAD
+make verify-edition
 ```
 
 Run `python3 scripts/build.py` after editing the source tables. The [update guide](docs/update.md) explains live search reruns, independent verification and publication of a new edition. Historical results stay available through version control. Each edition identifies the reviewed search and the work still outstanding.
 
 ## Citation and reuse
 
-Cite **POLIS contributors, POLIS influenza challenge catalog**, with the [version](CITATION.cff), commit and date used. Cite the source publications and data repositories for their own work.
+Cite **POLIS contributors, POLIS influenza challenge and vaccination catalog**, with the [version](CITATION.cff), commit and date used. Cite the source publications and data repositories for their own work.
 
 [MIT](LICENSES/MIT.txt) covers original code. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) covers original review text and curated metadata. Source data retain their own terms. See the [license and attribution guidance](LICENSE.md).

@@ -19,7 +19,7 @@ COLUMNS = [
 ]
 MARKS = {
     'open': ('#057668', 'Public listing'),
-    'managed': ('#384cad', 'Managed dataset'),
+    'managed': ('#384cad', 'Controlled access'),
     'registration': ('#1c718a', 'Registration'),
     'request': ('#a04b17', 'Author request'),
     'derived': ('#6b42a2', 'Derived files'),
@@ -77,13 +77,9 @@ def matrix(data):
 
 def render_figure(data):
     rows = matrix(data)
-    groups = [
-        ('Backbone', '01    HR-VILAGE backbone'),
-        ('External', '02    Other cohorts and related analyses'),
-    ]
     width, left, right, top, line = 1512, 430, 46, 276, 34
     col = (width - left - right) / len(COLUMNS)
-    height = top + len(rows) * line + len(groups) * 41 + 180
+    height = top + len(rows) * line + 180
     parts = []
     add = parts.append
     add(
@@ -91,7 +87,7 @@ def render_figure(data):
     )
     add('<title id="f-title">POLIS Figure 1. Host measurements and access by study record</title>')
     add(
-        '<desc id="f-description">Assay coverage for records with a mapped modality, grouped by source. '
+        '<desc id="f-description">Assay coverage for records with a mapped modality, ordered by POLIS identifier. '
         'Several rows may point to the same release. The catalog supplies a text alternative with source links.</desc>'
     )
     add(
@@ -174,51 +170,46 @@ def render_figure(data):
                 'middle',
             )
     y = top
-    for key, label in groups:
-        subset = [(r, c) for r, c in rows if r['layer'] == key]
-        rect(46, y, width - right - 46, 33, '#e0eee9', 4)
-        text(56, y + 22, label, 15.5, 'bold')
-        text(width - right - 12, y + 22, f'{len(subset)} records', 13.5, 'mono faint', 'end')
-        y += 35
-        for i, (r, cells) in enumerate(subset):
-            pid = r['polis_id']
-            if i % 2:
-                rect(46, y, width - right - 46, line, '#f2f5f2')
-            text(55, y + 22, pid, 14, 'mono faint')
-            label = {
-                'P011': 'BioVacSafe',
-                'P012': 'Imperial combined',
-                'P013': 'FLU010 · Barinthus',
-                'P016': 'NIH · Walters',
-                'P023': 'Oropharyngeal study',
-                'P025': 'FluPRINT · adults',
-                'P077': 'NIH digital follow-up',
-                'P088': 'Pittsburgh · PMBC',
-                'P090': 'Pittsburgh · immune reports',
-                'P093': 'Hayden · cytokines',
-                'P094': 'Fritz · nasal cytokines',
-            }.get(pid, r['name'])
-            text(122, y + 22, label, 15.5)
-            subtype = ' / '.join(r['subtype'])
-            text(409, y + 22, '—' if subtype == 'Unresolved' else subtype, 13, 'mono faint', 'end')
-            for j, cell in enumerate(cells):
-                x = left + col * (j + 0.5)
-                if j in (0, 5, 7, 9, 11):
-                    rect(left + col * j, y, 1, line, '#dce5e2')
-                if cell:
-                    title = ', '.join(MARKS[m][1] for m in cell)
-                    add(f'<g><title>{escape(pid+" · "+COLUMNS[j][0]+" · "+title)}</title>')
-                    for n, kind in enumerate(cell):
-                        mark(x + 20 * (n - (len(cell) - 1) / 2), y + 16, kind)
-                    add('</g>')
-            y += line
-        y += 6
+    for i, (r, cells) in enumerate(sorted(rows, key=lambda item: item[0]['polis_id'])):
+        pid = r['polis_id']
+        if i % 2:
+            rect(46, y, width - right - 46, line, '#f2f5f2')
+        text(55, y + 22, pid, 14, 'mono faint')
+        label = {
+            'P0011': 'BioVacSafe',
+            'P0012': 'Imperial combined',
+            'P0013': 'FLU010 · Barinthus',
+            'P0016': 'NIH · Walters',
+            'P0023': 'Oropharyngeal study',
+            'P0025': 'FluPRINT · adults',
+            'P0077': 'NIH digital follow-up',
+            'P0088': 'Pittsburgh · PMBC',
+            'P0090': 'Pittsburgh · immune reports',
+            'P0093': 'Hayden · cytokines',
+            'P0094': 'Fritz · nasal cytokines',
+            'P0097': 'Pediatric TIV / LAIV',
+            'P0098': 'Childhood TIV',
+        }.get(pid, r['name'])
+        text(122, y + 22, label, 15.5)
+        subtype = ' / '.join(r['subtype'])
+        text(409, y + 22, '—' if subtype == 'Unresolved' else subtype, 13, 'mono faint', 'end')
+        for j, cell in enumerate(cells):
+            x = left + col * (j + 0.5)
+            if j in (0, 5, 7, 9, 11):
+                rect(left + col * j, y, 1, line, '#dce5e2')
+            if cell:
+                title = ', '.join(MARKS[m][1] for m in cell)
+                add(f'<g><title>{escape(pid+" · "+COLUMNS[j][0]+" · "+title)}</title>')
+                for n, kind in enumerate(cell):
+                    mark(x + 20 * (n - (len(cell) - 1) / 2), y + 16, kind)
+                add('</g>')
+        y += line
     rect(46, y + 9, width - right - 46, 1, '#b0c6bf')
     text(46, y + 44, 'Reading the matrix', 19, 'bold')
     text(
         46,
         y + 72,
-        'The same dataset can appear on multiple rows. The two bulk RNA symbols for P012 refer to open nasal counts and managed blood data.',
+        'The same dataset can appear on multiple rows. The two bulk RNA symbols for P0012 refer to open nasal counts and controlled-access blood data.',
         16,
         'faint',
     )

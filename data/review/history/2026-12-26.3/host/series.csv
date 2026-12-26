@@ -1,0 +1,15 @@
+accession,status,sheet_rows,outside_subset,selected,unlinked,empty,unresolved_group,no_repeat,retained,labels,label_visits,replicate_excess,strict_labels,strict_samples,native_features,mapped_features,all_missing_genes,genes,missing_cells,assay_units,note
+GSE73072,linked,2886,1186,1700,0,0,0,0,1700,81,1700,0,81,1700,12023,11886,0,11886,0,RMA processed array,Only the four influenza groups. Distinct group and source labels.
+GSE90732,linked,108,0,108,0,0,0,0,108,21,105,3,18,90,47323,31165,0,20675,0,neqc processed array,
+GSE61754,linked,88,0,88,0,2,0,0,86,22,86,0,22,86,36073,23475,0,16694,0,variance-stabilized array,Empty columns excluded before repeat counts.
+GSE118223,linked,414,0,414,0,0,0,0,414,83,406,8,77,376,41000,30381,22,19239,1762479,submitted array signal,Two candidate parent studies. No per-sample parent assignment.
+GSE253685,linked,339,0,339,0,0,4,2,333,69,331,2,67,322,41000,30381,0,19261,742249,submitted array signal,
+GSE253686,linked,297,0,297,0,0,12,1,284,71,284,0,71,284,41000,30381,6,19255,388160,submitted array signal,
+E-MTAB-13038,linked,119,0,119,0,0,0,0,119,18,119,0,17,116,60649,36305,0,36305,0,normalized counts,
+E-MTAB-13041,held,146,0,146,146,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unlinked,No documented crosswalk from value columns to sample names.
+GSE175551,linked,135,0,135,0,0,0,0,135,12,35,0,11,117,15255,13365,0,13365,0,raw gene counts,Repeat visits required within compartment and T-cell fraction.
+GSE74975,linked,230,0,230,0,0,0,1,229,81,229,0,67,201,54715,42297,0,20368,0,RMA log2 array,
+GSE102012,linked,384,0,384,0,0,0,0,384,50,384,0,49,377,54715,42297,0,20368,0,RMA log2 array,
+GSE217770,linked,371,63,308,7,0,0,0,301,43,301,0,43,301,11798,11016,0,11016,0,submitted log FPKM,One inconsistent visit identifier. All visits of that label withheld.
+GSE52005,linked,140,0,140,0,0,0,0,140,37,140,0,33,131,47323,31165,0,20675,0,normalized array signal,
+GSE230494,linked,60,0,60,0,0,0,18,42,21,42,0,0,0,58612,35642,0,35642,0,submitted gene counts,Two time points by design. No reference-plus-two subset.

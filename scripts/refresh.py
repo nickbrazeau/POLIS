@@ -10,7 +10,7 @@ from pathlib import Path
 import sys
 
 from catalog import DATA, read_table, indexed, require
-from recheck_searches import search, NCBI, TRIALS, EBI, DATACITE, ENTREZ
+from recheck_searches import check_grouping, search, NCBI, TRIALS, EBI, DATACITE, ENTREZ
 
 ENDPOINT = {
     **{name: NCBI + 'esearch.fcgi?db=' + code for name, code in ENTREZ.items()},
@@ -90,6 +90,10 @@ def capture(queries, previous, destination, *, fetch=None, clock=now, baseline=N
             and q['purpose'],
             'Invalid query table',
         )
+        try:
+            check_grouping(q['query'])
+        except ValueError as error:
+            raise ValueError(f"{q['query_id']}: {error}") from error
     destination.mkdir(parents=True, exist_ok=False)
     run = {'started_utc': clock(), 'queries': {}, 'complete': False}
     old = flatten(previous)

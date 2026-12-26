@@ -1,0 +1,67 @@
+{
+  "as_of": "2026-12-26",
+  "metadata": {
+    "collection": "10.6084/m9.figshare.c.7265209.v1",
+    "item": "10.6084/m9.figshare.25954900.v3",
+    "collection_size": 1,
+    "listed_files": 5,
+    "checked_files": 1,
+    "workbook": {
+      "id": 46955899,
+      "name": "figure-3-daily-symptom-scores.xlsx",
+      "download_url": "https://ndownloader.figshare.com/files/46955899",
+      "size": 11741,
+      "is_link_only": false
+    },
+    "public": true,
+    "embargoed": false,
+    "confidential": false,
+    "figshare_license": null,
+    "datacite_item_rights": "CC-BY-4.0",
+    "datacite_collection_rights": "CC-BY-4.0"
+  },
+  "coverage": {
+    "source_labels": 8,
+    "categories": 8,
+    "days": 8,
+    "label_days": 64,
+    "numeric_cells": 512
+  },
+  "inputs": {
+    "parent.json": {
+      "url": "https://api.figshare.com/v2/collections/7265209",
+      "bytes": 5684,
+      "sha256": "2512e84fcc399b2ecc8fc51ac5ededf2425f67be9fcee980e9ba26f12c6d0bfd"
+    },
+    "collection.json": {
+      "url": "https://api.figshare.com/v2/collections/7265209/articles",
+      "bytes": 811,
+      "sha256": "c772154264ab8206ba8f390ce079221ffb575737f81db9a37d54953200cd5a02"
+    },
+    "article.json": {
+      "url": "https://api.figshare.com/v2/articles/25954900/versions/3",
+      "bytes": 8697,
+      "sha256": "961aeb80d43ef3ede232cad32f7f21a19a982a1a03f5298bd15c8956e9925fe4"
+    },
+    "current.json": {
+      "url": "https://api.figshare.com/v2/articles/25954900",
+      "bytes": 8695,
+      "sha256": "5e373390515d78ed0b33e897134ea3339f99315976a6e42485ac767edfc891dc"
+    },
+    "dc-c.7265209.v1.json": {
+      "url": "https://api.datacite.org/dois/10.6084/m9.figshare.c.7265209.v1",
+      "bytes": 9308,
+      "sha256": "5febb8e96b22eca3c58eeb6b9dd96bff4ecfd87f31a3b43a96b8846a369c6ac1"
+    },
+    "dc-25954900.v3.json": {
+      "url": "https://api.datacite.org/dois/10.6084/m9.figshare.25954900.v3",
+      "bytes": 16693,
+      "sha256": "3da20edfb901faf7420da4463693719f9ab08bd838b32cb85e882c0d10c3f7b4"
+    },
+    "scores.xlsx": {
+      "url": "https://ndownloader.figshare.com/files/46955899",
+      "bytes": 11741,
+      "sha256": "abc6d4fed3c1d7b366b3a09b5d3be25a9ab9fc7e5cbf8e8f66822e90e48626b4"
+    }
+  }
+}

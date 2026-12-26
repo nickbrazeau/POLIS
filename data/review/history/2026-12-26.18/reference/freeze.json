@@ -1,0 +1,29 @@
+{
+  "edition": "2026-12-26.18",
+  "approved": "AI review only",
+  "assigned_utc": "2026-12-26T05:15:59Z",
+  "locked_utc": "2026-12-26T05:24:21Z",
+  "reference_digest": "bee93e22133d4237abb507022a93e60f8fef3d337b27cd9f85c45a4360d9f8a1",
+  "inputs": {
+    "articles.csv": "d25b64c36733489786d1582e1ad4ee62008d95b45f56ba9b686d9b290bf6fbb8",
+    "earlier.csv": "362b5be7944fae5b0b01241c3b634d06c7c4db93d9c45427b586332b9410d578",
+    "files.csv": "cfbabf2f94e2e535a6a2eadf53211715be3de986019a812c209bf052191886f3",
+    "lines.csv": "1c5ac8b4e2e2534075a01673c6ebae27b53401ca3fe7b514bcb10c58fd04a012",
+    "occurrences.csv": "940a40b31e1f880fc67383674c2c2d97532475ba3982dcec72c2e4350f42fb32",
+    "sources.csv": "16798144d7994a9fed3d6271625caa70cb8cfb820957f32d8048c9b20941172e",
+    "development.csv": "2ac691a37cfb3b6b5ef5e54b5d55fe9d887c8b6d9ba21dacb0c243bdbe87fe2f",
+    "plan.json": "c5191df7cbdc4fd7655a00c49c667e780a6bc92ae3f5dc0f6f5a46b7284f23d8",
+    "readings.csv": "1df12e1758b3186cc005a8b51e8681d32cdc44eb0befa693309c10af9eb1ce0a",
+    "panel.csv": "4208d4bb05612bef7a1e81a78414390812966c9fb1cdf98507023e01fef6cd32"
+  },
+  "instructions": {
+    "docs/reference-test.md": {
+      "sha256": "49ff33f7d897b64c157f4d7da601fd368a24c2e28192b786368c5411d4f36fe3",
+      "recorded_utc": "2026-12-26T04:56:58Z"
+    },
+    "docs/reference-reading.md": {
+      "sha256": "03e6bddf43b929a98cfd0a47b33159d2bf868508b47d66405d6949ff04a6ae7a",
+      "recorded_utc": "2026-12-26T05:11:24Z"
+    }
+  }
+}

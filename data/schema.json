@@ -1,0 +1,390 @@
+{
+  "scope_version": "1.1",
+  "protocol_version": "1.4",
+  "scope": "Longitudinal human host response to controlled influenza infection or trial-assigned influenza vaccination",
+  "columns": {
+    "studies.csv": [
+      "polis_id",
+      "name",
+      "programme",
+      "year",
+      "year_basis",
+      "disposition",
+      "subtype",
+      "design",
+      "specimens",
+      "modalities",
+      "evidence_note",
+      "source_ids",
+      "scope_check",
+      "scope_sources",
+      "pathway"
+    ],
+    "sources.csv": [
+      "source_id",
+      "type",
+      "label",
+      "url"
+    ],
+    "releases.csv": [
+      "accession",
+      "study_ids",
+      "repository",
+      "role",
+      "access",
+      "modalities",
+      "specimens",
+      "records",
+      "unit",
+      "selection_note",
+      "source_ids",
+      "url"
+    ],
+    "counts.csv": [
+      "study_ids",
+      "population",
+      "people",
+      "definition",
+      "source_ids",
+      "claim_id",
+      "basis",
+      "parent_claim",
+      "locator_source",
+      "locator",
+      "trace_status",
+      "checked_on",
+      "registry_total"
+    ],
+    "overlaps.csv": [
+      "study_ids",
+      "relationship",
+      "interpretation",
+      "source_ids",
+      "overlap_id",
+      "link_type",
+      "locator",
+      "assessment"
+    ],
+    "requests.csv": [
+      "study_ids",
+      "modalities",
+      "channel",
+      "evidence_note",
+      "source_ids",
+      "request_id",
+      "owner_role",
+      "status",
+      "next_step"
+    ],
+    "historical.csv": [
+      "source_id",
+      "year",
+      "first_author",
+      "topic",
+      "carrat_reference",
+      "hct_rows",
+      "review_sources",
+      "study_ids",
+      "decision"
+    ],
+    "collation.csv": [
+      "accession",
+      "priority",
+      "status",
+      "owner_role",
+      "reuse_status",
+      "terms_url",
+      "terms_date",
+      "terms_level",
+      "terms_note",
+      "verified_use",
+      "next_step",
+      "acceptance"
+    ],
+    "review/queries.csv": [
+      "query_id",
+      "database",
+      "query",
+      "hits",
+      "purpose"
+    ],
+    "review/hits.csv": [
+      "database",
+      "identifier",
+      "query_ids"
+    ],
+    "review/trials.csv": [
+      "trial_id",
+      "start_date",
+      "status",
+      "enrollment",
+      "enrollment_type",
+      "results_posted",
+      "last_update",
+      "study_ids",
+      "decision",
+      "basis",
+      "url"
+    ],
+    "review/repository_screen.csv": [
+      "database",
+      "identifier",
+      "decision",
+      "accession",
+      "note"
+    ],
+    "review/dee_protocols.csv": [
+      "polis_id",
+      "label",
+      "duke_irb",
+      "report_year",
+      "report_people",
+      "source_ids"
+    ],
+    "review/geo.csv": [
+      "accession",
+      "bioproject",
+      "platform",
+      "assay",
+      "geo_samples",
+      "public_date",
+      "last_update",
+      "supplementary_files",
+      "url"
+    ],
+    "review/geo_fields.csv": [
+      "accession",
+      "samples",
+      "characteristic_names",
+      "person_field",
+      "person_labels",
+      "time_field",
+      "time_labels",
+      "distinct_pairs",
+      "missing_person",
+      "missing_time",
+      "missing_study_group",
+      "extra_pair_rows"
+    ],
+    "review/hr_mixed.csv": [
+      "accession",
+      "basis",
+      "decision",
+      "url"
+    ],
+    "review/bibliography.csv": [
+      "pmid",
+      "short_title",
+      "journal",
+      "published",
+      "doi",
+      "pmcid"
+    ],
+    "review/related_reports.csv": [
+      "source_id",
+      "study_ids",
+      "focus",
+      "interpretation"
+    ],
+    "review/report_aliases.csv": [
+      "source_id",
+      "pmcid",
+      "pmid",
+      "doi",
+      "locator",
+      "checked_on"
+    ],
+    "review/resource_totals.csv": [
+      "accession",
+      "records",
+      "unit",
+      "project",
+      "platform",
+      "public_date",
+      "source",
+      "locator",
+      "checked_on"
+    ],
+    "review/pilot.csv": [
+      "polis_id",
+      "accession",
+      "group_label",
+      "virus_label",
+      "samples",
+      "person_labels",
+      "time_labels",
+      "distinct_pairs",
+      "observed_hours"
+    ],
+    "review/additional.csv": [
+      "database",
+      "identifier",
+      "source_id",
+      "route"
+    ],
+    "review/registrations.csv": [
+      "polis_id",
+      "source_id",
+      "database",
+      "identifier",
+      "relationship",
+      "locator"
+    ],
+    "review/groups.csv": [
+      "group_id",
+      "polis_id",
+      "group_kind",
+      "label",
+      "claim_ids",
+      "source_ids",
+      "locator"
+    ],
+    "review/access.csv": [
+      "accession",
+      "listed_access",
+      "listed_records",
+      "listed_unit",
+      "evidence_url",
+      "locator",
+      "evidence_type",
+      "as_of",
+      "terms_url",
+      "use_scope",
+      "analysis",
+      "redistribution",
+      "decision_source",
+      "assessor",
+      "decided_on",
+      "owner_role",
+      "next_step"
+    ],
+    "review/corrections.csv": [
+      "target",
+      "field",
+      "source_ids",
+      "locator",
+      "action",
+      "finding",
+      "checked_on"
+    ],
+    "review/notices.csv": [
+      "pmid",
+      "notice_type",
+      "related_pmid"
+    ],
+    "review/hr_vilage.csv": [
+      "polis_id",
+      "hr_id",
+      "accession",
+      "platform",
+      "specimen",
+      "subjects",
+      "observations",
+      "observed_days"
+    ],
+    "review/legacy_ids.csv": [
+      "previous_id",
+      "polis_id"
+    ],
+    "review/reassessment.csv": [
+      "database",
+      "identifier",
+      "prior_edition",
+      "prior_decision",
+      "trigger"
+    ],
+    "review/vaccine_links.csv": [
+      "database",
+      "identifier",
+      "study_type",
+      "allocation",
+      "geo_pmids",
+      "result_pmids",
+      "derived_pmids",
+      "checked_on"
+    ],
+    "review/vaccine_evidence.csv": [
+      "polis_id",
+      "assignment_locator",
+      "repeated_measure",
+      "repeated_host_locator",
+      "open_question",
+      "source_ids",
+      "checked_on"
+    ],
+    "populations.csv": [
+      "population",
+      "category",
+      "meaning",
+      "caution"
+    ],
+    "review/sample_sheets.csv": [
+      "accession",
+      "person",
+      "visit",
+      "subset",
+      "reference",
+      "follow_up",
+      "arm_field",
+      "source_rows",
+      "samples",
+      "unlabelled",
+      "person_labels",
+      "distinct_pairs",
+      "repeated_labels",
+      "reference_plus_two",
+      "missing_arm",
+      "changing_arm",
+      "checked_on"
+    ],
+    "review/shortlist.csv": [
+      "track",
+      "exposure",
+      "name",
+      "pmid",
+      "study_ids",
+      "accession",
+      "companion",
+      "profile",
+      "locator",
+      "question",
+      "trial",
+      "claim_ids",
+      "label_basis"
+    ],
+    "review/challenge_leads.csv": [
+      "database",
+      "identifier",
+      "finding",
+      "locator",
+      "assessment"
+    ],
+    "review/reviewers.csv": [
+      "code",
+      "task",
+      "provider",
+      "model",
+      "settings",
+      "role",
+      "stage",
+      "instructions",
+      "first_used"
+    ],
+    "review/title_screen.csv": [
+      "database",
+      "identifier",
+      "text",
+      "decision_1",
+      "reason_1",
+      "decision_2",
+      "reason_2",
+      "exposure_3",
+      "record_3",
+      "exposure_4",
+      "record_4",
+      "result",
+      "reason",
+      "group"
+    ]
+  }
+}

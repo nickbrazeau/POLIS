@@ -1,0 +1,104 @@
+source_id,year,carrat_reference,hct_rows,database,identifier,first_route,query_ids,review_stage,decision,url
+PMID14295514,1965,37,,PubMed,14295514,targeted only,pm8,screen,exclude,https://pubmed.ncbi.nlm.nih.gov/14295514/
+PMID5918954,1966,19,,PubMed,5918954,other route only,,full,unavailable,https://pubmed.ncbi.nlm.nih.gov/5918954/
+PMID4286006,1966,106,,PubMed,4286006,other route only,,full,unavailable,https://pubmed.ncbi.nlm.nih.gov/4286006/
+PMID5907488,1966,107,,PubMed,5907488,other route only,,full,unavailable,https://pubmed.ncbi.nlm.nih.gov/5907488/
+PMID5309454,1969,,196|197,PubMed,5309454,general search,pm3|pm5|pm6|pm8,full,include,https://pubmed.ncbi.nlm.nih.gov/5309454/
+PMID5441118,1970,16,,PubMed,5441118,general search,pm5,full,unavailable,https://pubmed.ncbi.nlm.nih.gov/5441118/
+PMID4915518,1970,92,,PubMed,4915518,other route only,,full,unavailable,https://pubmed.ncbi.nlm.nih.gov/4915518/
+PMID5000515,1971,46,,PubMed,5000515,general search,pm1|pm5,full,unavailable,https://pubmed.ncbi.nlm.nih.gov/5000515/
+PMID4554123,1972,18,,PubMed,4554123,general search,pm5,full,unavailable,https://pubmed.ncbi.nlm.nih.gov/4554123/
+PMID4120640,1973,108,,PubMed,4120640,other route only,,full,unavailable,https://pubmed.ncbi.nlm.nih.gov/4120640/
+PMID16558116,1974,94,,PubMed,16558116,general search,pm3|pm4|pm8,full,include,https://pubmed.ncbi.nlm.nih.gov/16558116/
+PMID4475057,1974,93,,PubMed,4475057,other route only,,full,unavailable,https://pubmed.ncbi.nlm.nih.gov/4475057/
+PMID1107299,1975,95,,PubMed,1107299,general search,pm1|pm5,full,unavailable,https://pubmed.ncbi.nlm.nih.gov/1107299/
+PMID1211921,1975,40,156,PubMed,1211921,general search,pm1|pm5|pm8,full,include,https://pubmed.ncbi.nlm.nih.gov/1211921/
+PMID1202110,1975,,230|231,PubMed,1202110,general search,pm1|pm3|pm6|pm8,full,include,https://pubmed.ncbi.nlm.nih.gov/1202110/
+PMID778307,1976,78,,PubMed,778307,targeted only,pm8,full,include,https://pubmed.ncbi.nlm.nih.gov/778307/
+PMID1083484,1976,,232|233,PubMed,1083484,general search,pm3,full,include,https://pubmed.ncbi.nlm.nih.gov/1083484/
+PMID778306,1976,17,,PubMed,778306,general search,pm1,full,exclude,https://pubmed.ncbi.nlm.nih.gov/778306/
+PMID925382,1977,,122,PubMed,925382,general search,pm3|pm8,full,include,https://pubmed.ncbi.nlm.nih.gov/925382/
+PMID921245,1977,25,208,PubMed,921245,general search,pm1|pm3|pm5|pm8,full,include,https://pubmed.ncbi.nlm.nih.gov/921245/
+PMID894078,1977,,226|227,PubMed,894078,general search,pm4,full,include,https://pubmed.ncbi.nlm.nih.gov/894078/
+PMID730356,1978,96,149,PubMed,730356,general search,pm3|pm5|pm8,full,include,https://pubmed.ncbi.nlm.nih.gov/730356/
+PMID669819,1978,100,212|213|214,PubMed,669819,general search,pm3|pm5|pm8,full,unavailable,https://pubmed.ncbi.nlm.nih.gov/669819/
+PMID500204,1979,97,157|158,PubMed,500204,general search,pm3,full,include,https://pubmed.ncbi.nlm.nih.gov/500204/
+PMID479857,1979,48,205,PubMed,479857,general search,pm1|pm3,full,include,https://pubmed.ncbi.nlm.nih.gov/479857/
+PMID422239,1979,98,,PubMed,422239,general search,pm3,full,include,https://pubmed.ncbi.nlm.nih.gov/422239/
+PMID422240,1979,99,,PubMed,422240,targeted only,pm8,full,include,https://pubmed.ncbi.nlm.nih.gov/422240/
+PMID7216417,1980,83,,PubMed,7216417,other route only,,full,include,https://pubmed.ncbi.nlm.nih.gov/7216417/
+PMID7425858,1980,104,,PubMed,7425858,other route only,,screen,exclude,https://pubmed.ncbi.nlm.nih.gov/7425858/
+PMID7251144,1981,102,385|386|387,PubMed,7251144,other route only,,full,unavailable,https://pubmed.ncbi.nlm.nih.gov/7251144/
+PMID7141686,1982,,128|129|130|131,PubMed,7141686,general search,pm3|pm8,full,include,https://pubmed.ncbi.nlm.nih.gov/7141686/
+PMID7137990,1982,,174,PubMed,7137990,general search,pm1|pm3|pm5,full,include,https://pubmed.ncbi.nlm.nih.gov/7137990/
+PMID6750006,1982,39,193|194|195,PubMed,6750006,general search,pm3|pm8,full,include,https://pubmed.ncbi.nlm.nih.gov/6750006/
+PMID7085075,1982,103,,PubMed,7085075,other route only,,full,unavailable,https://pubmed.ncbi.nlm.nih.gov/7085075/
+PMID6852910,1983,101,132|133|134,PubMed,6852910,general search,pm3,full,include,https://pubmed.ncbi.nlm.nih.gov/6852910/
+PMID6143042,1984,,135|136|137,PubMed,6143042,general search,pm6|pm8,full,unavailable,https://pubmed.ncbi.nlm.nih.gov/6143042/
+PMID6094684,1984,43,,PubMed,6094684,general search,pm3|pm5,full,include,https://pubmed.ncbi.nlm.nih.gov/6094684/
+PMID6531960,1984,,253|254|255,PubMed,6531960,other route only,,full,include,https://pubmed.ncbi.nlm.nih.gov/6531960/
+PMID3973422,1985,84,,PubMed,3973422,other route only,,full,unavailable,https://pubmed.ncbi.nlm.nih.gov/3973422/
+PMID4031039,1985,23,,PubMed,4031039,general search,pm5,full,include,https://pubmed.ncbi.nlm.nih.gov/4031039/
+PMID4056002,1985,,238,PubMed,4056002,other route only,,full,unavailable,https://pubmed.ncbi.nlm.nih.gov/4056002/
+PMID3973057,1985,44,,PubMed,3973057,general search,pm1|pm3,full,include,https://pubmed.ncbi.nlm.nih.gov/3973057/
+PMID3531141,1986,42,115|116|117|118,PubMed,3531141,general search,pm1|pm3|pm5,full,include,https://pubmed.ncbi.nlm.nih.gov/3531141/
+PMID3700611,1986,110,138|139|140,PubMed,3700611,general search,pm6|pm8,full,unavailable,https://pubmed.ncbi.nlm.nih.gov/3700611/
+PMID3722363,1986,109,,PubMed,3722363,general search,pm6|pm8,full,unavailable,https://pubmed.ncbi.nlm.nih.gov/3722363/
+PMID3711273,1986,,239|240|241|242|243|244,PubMed,3711273,general search,pm3,full,include,https://pubmed.ncbi.nlm.nih.gov/3711273/
+PMID3435099,1987,85,237,PubMed,3435099,general search,pm3|pm6|pm8,full,include,https://pubmed.ncbi.nlm.nih.gov/3435099/
+PMID3598236,1987,75,,PubMed,3598236,general search,pm1,full,unavailable,https://pubmed.ncbi.nlm.nih.gov/3598236/
+PMID3198936,1988,111,,PubMed,3198936,general search,pm3,full,include,https://pubmed.ncbi.nlm.nih.gov/3198936/
+PMID3336068,1988,105,245|246|247,PubMed,3336068,general search,pm3,full,unavailable,https://pubmed.ncbi.nlm.nih.gov/3336068/
+PMID2712549,1989,28,225,PubMed,2712549,general search,pm1|pm6,full,unavailable,https://pubmed.ncbi.nlm.nih.gov/2712549/
+PMID2921600,1989,82,,PubMed,2921600,general search,pm6|pm8,full,include,https://pubmed.ncbi.nlm.nih.gov/2921600/
+PMID2324538,1990,,141|142|143,PubMed,2324538,general search,pm3|pm8,full,include,https://pubmed.ncbi.nlm.nih.gov/2324538/
+PMID2153185,1990,29,445|446|447|448,PubMed,2153185,general search,pm3|pm5|pm8,full,include,https://pubmed.ncbi.nlm.nih.gov/2153185/
+PMID2310304,1990,,216|217|218|219|220,PubMed,2310304,general search,pm3,full,exclude,https://pubmed.ncbi.nlm.nih.gov/2310304/
+PMID2353803,1990,38,,PubMed,2353803,general search,pm1|pm6|pm8,full,unavailable,https://pubmed.ncbi.nlm.nih.gov/2353803/
+PMID2024815,1991,45,123,PubMed,2024815,general search,pm1|pm3|pm5|pm6,full,include,https://pubmed.ncbi.nlm.nih.gov/2024815/
+PMID1551982,1992,30,,PubMed,1551982,other route only,,full,unavailable,https://pubmed.ncbi.nlm.nih.gov/1551982/
+PMID8335984,1993,41,,PubMed,8335984,other route only,,full,include,https://pubmed.ncbi.nlm.nih.gov/8335984/
+PMID8291861,1994,34,160,PubMed,8291861,general search,pm1|pm3|pm7|pm8,full,include,https://pubmed.ncbi.nlm.nih.gov/8291861/
+PMID8067760,1994,32,183,PubMed,8067760,general search,pm1|pm6,full,include,https://pubmed.ncbi.nlm.nih.gov/8067760/
+PMID8195389,1994,76,,PubMed,8195389,general search,pm3,full,include,https://pubmed.ncbi.nlm.nih.gov/8195389/
+PMID8163832,1994,,277|278|279,PubMed,8163832,other route only,,full,exclude,https://pubmed.ncbi.nlm.nih.gov/8163832/
+PMID7594675,1995,36,,PubMed,7594675,targeted only,pm7|pm8,full,include,https://pubmed.ncbi.nlm.nih.gov/7594675/
+PMID7890365,1995,81,,PubMed,7890365,general search,pm1|pm6|pm7,full,include,https://pubmed.ncbi.nlm.nih.gov/7890365/
+PMID8739859,1996,86,,PubMed,8739859,general search,pm1|pm7,full,include,https://pubmed.ncbi.nlm.nih.gov/8739859/
+PMID8544269,1996,26,184,PubMed,8544269,general search,pm1|pm3|pm5|pm8,full,include,https://pubmed.ncbi.nlm.nih.gov/8544269/
+PMID8635289,1996,80,,PubMed,8635289,targeted only,pm7,full,include,https://pubmed.ncbi.nlm.nih.gov/8635289/
+PMID8810602,1996,79,,PubMed,8810602,targeted only,pm7,full,include,https://pubmed.ncbi.nlm.nih.gov/8810602/
+PMID9119602,1996,87,,PubMed,9119602,general search,pm1|pm3|pm7|pm8,full,include,https://pubmed.ncbi.nlm.nih.gov/9119602/
+PMID9395349,1997,33,272|273|274,PubMed,9395349,general search,pm1|pm3|pm5,full,include,https://pubmed.ncbi.nlm.nih.gov/9395349/
+PMID9593010,1998,20,375,PubMed,9593010,general search,pm1|pm7,full,include,https://pubmed.ncbi.nlm.nih.gov/9593010/
+PMID9729523,1998,31,,PubMed,9729523,general search,pm1|pm8,full,include,https://pubmed.ncbi.nlm.nih.gov/9729523/
+PMID9449698,1998,21,,PubMed,9449698,general search,pm3|pm5,full,include,https://pubmed.ncbi.nlm.nih.gov/9449698/
+PMID9726729,1998,22,211,PubMed,9726729,general search,pm1|pm3|pm5,full,include,https://pubmed.ncbi.nlm.nih.gov/9726729/
+PMID10390212,1999,90,125,PubMed,10390212,general search,pm5,full,include,https://pubmed.ncbi.nlm.nih.gov/10390212/
+PMID12731753,1999,89,,PubMed,12731753,general search,pm1|pm3|pm5,full,include,https://pubmed.ncbi.nlm.nih.gov/12731753/
+PMID10204970,1999,,147,PubMed,10204970,general search,pm6|pm7,full,include,https://pubmed.ncbi.nlm.nih.gov/10204970/
+PMID10890787,1999,35,,PubMed,10890787,targeted only,pm7,full,unavailable,https://pubmed.ncbi.nlm.nih.gov/10890787/
+PMID10438343,1999,74,,PubMed,10438343,general search,pm1|pm3|pm8,full,include,https://pubmed.ncbi.nlm.nih.gov/10438343/
+PMID10517426,1999,77,185|186|187,PubMed,10517426,general search,pm1|pm3|pm5|pm8,full,include,https://pubmed.ncbi.nlm.nih.gov/10517426/
+PMID10580204,1999,47,,PubMed,10580204,general search,pm3|pm8,full,include,https://pubmed.ncbi.nlm.nih.gov/10580204/
+PMID10996490,2000,91,,PubMed,10996490,general search,pm1|pm6|pm7,full,include,https://pubmed.ncbi.nlm.nih.gov/10996490/
+PMID11075941,2000,15,,PubMed,11075941,general search,pm1|pm5,full,exclude,https://pubmed.ncbi.nlm.nih.gov/11075941/
+PMID11770697,2001,88,,PubMed,11770697,general search,pm1|pm6|pm7,full,include,https://pubmed.ncbi.nlm.nih.gov/11770697/
+PMID11170976,2001,,439,PubMed,11170976,general search,pm3|pm4,full,exclude,https://pubmed.ncbi.nlm.nih.gov/11170976/
+PMID11424113,2001,27,,PubMed,11424113,general search,pm1|pm5,screen,exclude,https://pubmed.ncbi.nlm.nih.gov/11424113/
+PMID14533659,2003,,164,PubMed,14533659,general search,pm3|pm6|pm7,full,include,https://pubmed.ncbi.nlm.nih.gov/14533659/
+PMID16430195,2005,24,406|407|408|409|410,PubMed,16430195,general search,pm1|pm3|pm5,full,unavailable,https://pubmed.ncbi.nlm.nih.gov/16430195/
+PMID19368793,2009,,441|442|443|444,PubMed,19368793,general search,pm1,full,unavailable,https://pubmed.ncbi.nlm.nih.gov/19368793/
+PMID22531678,2012,,79,PubMed,22531678,general search,pm4|pm6,full,include,https://pubmed.ncbi.nlm.nih.gov/22531678/
+PMID22286307,2012,,491|492|493,PubMed,22286307,general search,pm1|pm3|pm4,full,include,https://pubmed.ncbi.nlm.nih.gov/22286307/
+PMID25281755,2015,,472,PubMed,25281755,general search,pm3|pm6,full,include,https://pubmed.ncbi.nlm.nih.gov/25281755/
+PMID25645025,2015,,111,PubMed,25645025,general search,pm1|pm3|pm6,full,include,https://pubmed.ncbi.nlm.nih.gov/25645025/
+PMID26761707,2016,,43,PubMed,26761707,general search,pm1|pm3|pm4|pm6,full,include,https://pubmed.ncbi.nlm.nih.gov/26761707/
+PMID28005959,2016,,71,PubMed,28005959,general search,pm1|pm4|pm6,full,include,https://pubmed.ncbi.nlm.nih.gov/28005959/
+PMID26506932,2016,,88,PubMed,26506932,general search,pm1|pm3|pm6,full,include,https://pubmed.ncbi.nlm.nih.gov/26506932/
+PMID27094330,2016,,458|459|460,PubMed,27094330,general search,pm1|pm3|pm4|pm6,full,include,https://pubmed.ncbi.nlm.nih.gov/27094330/
+PMID28807912,2017,,84,PubMed,28807912,general search,pm1|pm3,full,include,https://pubmed.ncbi.nlm.nih.gov/28807912/
+PMID29567461,2018,,16,PubMed,29567461,other route only,,full,include,https://pubmed.ncbi.nlm.nih.gov/29567461/
+PMC6810285,2019,,41,PubMed Central,PMC6810285,other route only,,full,unavailable,https://pmc.ncbi.nlm.nih.gov/articles/PMC6810285/
+PMID32658939,2020,,92,PubMed,32658939,general search,pm1|pm3|pm6,full,include,https://pubmed.ncbi.nlm.nih.gov/32658939/
+PMID32194999,2020,,96,PubMed,32194999,general search,pm1|pm6,full,include,https://pubmed.ncbi.nlm.nih.gov/32194999/

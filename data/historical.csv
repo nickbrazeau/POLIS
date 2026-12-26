@@ -9,133 +9,133 @@ PMID4868123,1968,Togo Y,Clinical intervention,,,,,Check study identity
 PMID5309454,1969,Kasel JA,Legacy clinical report,,196|197,HCT|HCT-DATA,,Check study identity
 PMID5441118,1970,Jao RL,Host immune response,16,,CARRAT|CARRAT-BIB,,Check study identity
 PMID4915518,1970,Smorodintsev AA,Legacy clinical report,92,,CARRAT|CARRAT-BIB,,Check influenza B scope
-PMID5000515,1971,Couch RB,Vaccine or mixed design,46,,CARRAT|CARRAT-BIB,,Check wild-type arm
+PMID5000515,1971,Couch RB,Vaccine or mixed design,46,,CARRAT|CARRAT-BIB,,Check assigned vaccine or infection arm
 PMID4112183,1972,Beare AS,Clinical intervention,,,,,Check study identity
 PMID4554123,1972,Togo Y,Clinical intervention,18,,CARRAT|CARRAT-BIB,,Check study identity
-PMID4509641,1972,Hobson D,Antibodies and immune correlates,,,,,Attenuated exposure
-PMID4506997,1972,Freestone DS,Vaccine or mixed design,,,,,Check wild-type arm
+PMID4509641,1972,Hobson D,Antibodies and immune correlates,,,,,Check assigned vaccine or infection arm
+PMID4506997,1972,Freestone DS,Vaccine or mixed design,,,,,Check assigned vaccine or infection arm
 PMID4664176,1972,Geiker VI,Clinical phenotype,,,,,Check study identity
 PMID4597726,1973,Longley S,Clinical intervention,,,,,Check study identity
 PMID4120640,1973,Merigan TC,Host immune response,108,,CARRAT|CARRAT-BIB,,Check study identity
 PMID4802537,1973,Tyrrell DA,Antibodies and immune correlates,,,,,Check wild-type arm
 PMID16558116,1974,Kantzler GB,Host immune response,94,,CARRAT|CARRAT-BIB,,Check study identity
-PMID4475057,1974,Lauteria SF,Vaccine or mixed design,93,,CARRAT|CARRAT-BIB,,Check wild-type arm
+PMID4475057,1974,Lauteria SF,Vaccine or mixed design,93,,CARRAT|CARRAT-BIB,,Check assigned vaccine or infection arm
 PMID1107299,1975,Arroyo M,Clinical intervention,95,,CARRAT|CARRAT-BIB,,Check study identity
 PMID1126573,1975,Couch RB,Antibodies and immune correlates,,,,,Check study identity
 PMID1211921,1975,Douglas RG Jr,Host immune response,40,156,CARRAT|CARRAT-BIB|HCT|HCT-DATA,,Check study identity
-PMID1202110,1975,Rytel MW,Vaccine or mixed design,,230|231,HCT|HCT-DATA,,Check wild-type arm
+PMID1202110,1975,Rytel MW,Vaccine or mixed design,,230|231,HCT|HCT-DATA,,Check assigned vaccine or infection arm
 PMID1221704,1975,Agranovskaia EN,Antibodies and immune correlates,,,,,Check study identity
 PMID778307,1976,Cohen A,Clinical intervention,78,,CARRAT|CARRAT-BIB,,Check study identity
 PMID5868,1976,Rudenko LG,Antibodies and immune correlates,,,,,Check study identity
 PMID1083484,1976,Scheinberg M,Host immune response,,232|233,HCT|HCT-DATA,,Check study identity
 PMID778306,1976,Togo Y,Clinical intervention,17,,CARRAT|CARRAT-BIB,,Check study identity
-PMID925382,1977,Betts RF,Vaccine or mixed design,,122,HCT|HCT-DATA,,Check wild-type arm
+PMID925382,1977,Betts RF,Vaccine or mixed design,,122,HCT|HCT-DATA,,Check assigned vaccine or infection arm
 PMID300761,1977,Dolin R,Host immune response,,,,,Check study identity
 PMID342306,1977,Donikian MA,Host immunity,,,,,Check study identity
 PMID921245,1977,Magnussen CR,Legacy clinical report,25,208,CARRAT|CARRAT-BIB|HCT|HCT-DATA,,Check study identity
-PMID894078,1977,Richman DD,Vaccine or mixed design,,226|227,HCT|HCT-DATA,,Check wild-type arm
+PMID894078,1977,Richman DD,Vaccine or mixed design,,226|227,HCT|HCT-DATA,,Check assigned vaccine or infection arm
 PMID730356,1978,Cretescu L,Antibodies and immune correlates,96,149,CARRAT|CARRAT-BIB|HCT|HCT-DATA,,Check study identity
 PMID640733,1978,Dolin R,Host immune response,,,,,Check study identity
 PMID723791,1978,Jennings R,Host immune response,,,,,Check study identity
 PMID632564,1978,Larson HE,Antibodies and immune correlates,,,,,Check study identity
-PMID669819,1978,Murphy BR,Vaccine or mixed design,100,212|213|214,CARRAT|CARRAT-BIB|HCT|HCT-DATA,,Check wild-type arm
+PMID669819,1978,Murphy BR,Vaccine or mixed design,100,212|213|214,CARRAT|CARRAT-BIB|HCT|HCT-DATA,,Check assigned vaccine or infection arm
 PMID500204,1979,Douglas RG Jr,Antibodies and immune correlates,97,157|158,CARRAT|CARRAT-BIB|HCT|HCT-DATA,,Check study identity
-PMID479857,1979,Little JW,Vaccine or mixed design,48,205,CARRAT|CARRAT-BIB|HCT|HCT-DATA,,Check wild-type arm
-PMID422239,1979,Murphy BR,Vaccine or mixed design,98,,CARRAT|CARRAT-BIB,,Check wild-type arm
-PMID422240,1979,Murphy BR,Vaccine or mixed design,99,,CARRAT|CARRAT-BIB,,Check wild-type arm
-PMID231094,1979,Reichman RC,Host immune response,,,,P092,Linked report
-PMID7216417,1980,Murphy BR,Vaccine or mixed design,83,,CARRAT|CARRAT-BIB,,Check wild-type arm
-PMID7425858,1980,Murphy BR,Vaccine or mixed design,104,,CARRAT|CARRAT-BIB,,Check wild-type arm
-PMID7399693,1980,Beare AS,Vaccine or mixed design,,,,P095,Linked report
+PMID479857,1979,Little JW,Vaccine or mixed design,48,205,CARRAT|CARRAT-BIB|HCT|HCT-DATA,,Check assigned vaccine or infection arm
+PMID422239,1979,Murphy BR,Vaccine or mixed design,98,,CARRAT|CARRAT-BIB,,Check assigned vaccine or infection arm
+PMID422240,1979,Murphy BR,Vaccine or mixed design,99,,CARRAT|CARRAT-BIB,,Check assigned vaccine or infection arm
+PMID231094,1979,Reichman RC,Host immune response,,,,P0092,Linked report
+PMID7216417,1980,Murphy BR,Vaccine or mixed design,83,,CARRAT|CARRAT-BIB,,Check assigned vaccine or infection arm
+PMID7425858,1980,Murphy BR,Vaccine or mixed design,104,,CARRAT|CARRAT-BIB,,Check assigned vaccine or infection arm
+PMID7399693,1980,Beare AS,Vaccine or mixed design,,,,P0095,Linked report
 PMID6965977,1980,Fainstein V,Host immune response,,,,,Check study identity
 PMID6170850,1981,Ennis FA,Host immune response,,,,,Check study identity
-PMID7251144,1981,Murphy BR,Vaccine or mixed design,102,385|386|387,CARRAT|CARRAT-BIB|HCT|HCT-DATA,,Check wild-type arm
+PMID7251144,1981,Murphy BR,Vaccine or mixed design,102,385|386|387,CARRAT|CARRAT-BIB|HCT|HCT-DATA,,Check assigned vaccine or infection arm
 PMID7141686,1982,Cate TR,Vaccine or mixed design,,128|129|130|131,HCT|HCT-DATA,,Check study identity
 PMID7137990,1982,Hayden FG,Clinical intervention,,174,HCT|HCT-DATA,,Check study identity
 PMID6750006,1982,Hobbins TE,Clinical phenotype,39,193|194|195,CARRAT|CARRAT-BIB|HCT|HCT-DATA,,Check study identity
-PMID7085075,1982,Tolpin MD,Vaccine or mixed design,103,,CARRAT|CARRAT-BIB,,Check wild-type arm
+PMID7085075,1982,Tolpin MD,Vaccine or mixed design,103,,CARRAT|CARRAT-BIB,,Check assigned vaccine or infection arm
 PMID6852910,1983,Clements ML,Antibodies and immune correlates,101,132|133|134,CARRAT|CARRAT-BIB|HCT|HCT-DATA,,Check wild-type arm
-PMID6602294,1983,McMichael AJ,Host immune response,,,,P091,Linked report
-PMID6822725,1983,Goodeve A,Antibodies and immune correlates,,,,,Attenuated exposure
-PMID6863910,1983,Clark A,Vaccine or mixed design,,,,,Attenuated exposure
-PMID6143042,1984,Clements ML,Vaccine or mixed design,,135|136|137,HCT|HCT-DATA,,Check wild-type arm
+PMID6602294,1983,McMichael AJ,Host immune response,,,,P0091,Linked report
+PMID6822725,1983,Goodeve A,Antibodies and immune correlates,,,,,Check assigned vaccine or infection arm
+PMID6863910,1983,Clark A,Vaccine or mixed design,,,,,Check assigned vaccine or infection arm
+PMID6143042,1984,Clements ML,Vaccine or mixed design,,135|136|137,HCT|HCT-DATA,,Check assigned vaccine or infection arm
 PMID6094684,1984,Phillpotts RJ,Host immune response,43,,CARRAT|CARRAT-BIB,,Check study identity
-PMID6531960,1984,Tian SF,Vaccine or mixed design,,253|254|255,HCT|HCT-DATA,,Check wild-type arm
-PMID3973422,1985,Betts RF,Vaccine or mixed design,84,,CARRAT|CARRAT-BIB,,Check wild-type arm
+PMID6531960,1984,Tian SF,Vaccine or mixed design,,253|254|255,HCT|HCT-DATA,,Check assigned vaccine or infection arm
+PMID3973422,1985,Betts RF,Vaccine or mixed design,84,,CARRAT|CARRAT-BIB,,Check assigned vaccine or infection arm
 PMID4031039,1985,Brown TA,Antibodies and immune correlates,23,,CARRAT|CARRAT-BIB,,Check study identity
-PMID4056002,1985,Snyder MH,Vaccine or mixed design,,238,HCT|HCT-DATA,,Check wild-type arm
+PMID4056002,1985,Snyder MH,Vaccine or mixed design,,238,HCT|HCT-DATA,,Check assigned vaccine or infection arm
 PMID3973057,1985,Whicher JT,Host immune response,44,,CARRAT|CARRAT-BIB,,Check study identity
 PMID3531141,1986,Al-Nakib W,Clinical intervention,42,115|116|117|118,CARRAT|CARRAT-BIB|HCT|HCT-DATA,,Check study identity
 PMID3700611,1986,Clements ML,Vaccine or mixed design,110,138|139|140,CARRAT|CARRAT-BIB|HCT|HCT-DATA,,Check study identity
 PMID3722363,1986,Clements ML,Antibodies and immune correlates,109,,CARRAT|CARRAT-BIB,,Check study identity
-PMID3711273,1986,Snyder MH,Vaccine or mixed design,,239|240|241|242|243|244,HCT|HCT-DATA,,Check wild-type arm
+PMID3711273,1986,Snyder MH,Vaccine or mixed design,,239|240|241|242|243|244,HCT|HCT-DATA,,Check assigned vaccine or infection arm
 PMID3435099,1987,Sears SD,Legacy clinical report,85,237,CARRAT|CARRAT-BIB|HCT|HCT-DATA,,Check study identity
 PMID3598236,1987,Treanor JJ,Host immune response,75,,CARRAT|CARRAT-BIB,,Check study identity
-PMID3198936,1988,Sears SD,Vaccine or mixed design,111,,CARRAT|CARRAT-BIB,,Check wild-type arm
-PMID3336068,1988,Snyder MH,Vaccine or mixed design,105,245|246|247,CARRAT|CARRAT-BIB|HCT|HCT-DATA,,Check wild-type arm
+PMID3198936,1988,Sears SD,Vaccine or mixed design,111,,CARRAT|CARRAT-BIB,,Check assigned vaccine or infection arm
+PMID3336068,1988,Snyder MH,Vaccine or mixed design,105,245|246|247,CARRAT|CARRAT-BIB|HCT|HCT-DATA,,Check assigned vaccine or infection arm
 PMID2596839,1989,Higgins PG,Legacy clinical report,,,,,Check study identity
 PMID2712549,1989,Reuman PD,Clinical intervention,28,225,CARRAT|CARRAT-BIB|HCT|HCT-DATA,,Check study identity
 PMID2921600,1989,Reuman PD,Host immunity,82,,CARRAT|CARRAT-BIB,,Check study identity
 PMID2559360,1989,Smith AP,Clinical phenotype,,,,,Check study identity
-PMID2324538,1990,Clements ML,Vaccine or mixed design,,141|142|143,HCT|HCT-DATA,,Check wild-type arm
-PMID2153185,1990,Keitel WA,Vaccine or mixed design,29,445|446|447|448,CARRAT|CARRAT-BIB|HCT|HCT-DATA,,Check wild-type arm
+PMID2324538,1990,Clements ML,Vaccine or mixed design,,141|142|143,HCT|HCT-DATA,,Check assigned vaccine or infection arm
+PMID2153185,1990,Keitel WA,Vaccine or mixed design,29,445|446|447|448,CARRAT|CARRAT-BIB|HCT|HCT-DATA,,Check assigned vaccine or infection arm
 PMID2310304,1990,Oxford JS,Host immune response,,216|217|218|219|220,HCT|HCT-DATA,,Check wild-type arm
 PMID2353803,1990,Reuman PD,Antibodies and immune correlates,38,,CARRAT|CARRAT-BIB,,Check study identity
 PMID2024815,1991,Bjornson AB,Host immune response,45,123,CARRAT|CARRAT-BIB|HCT|HCT-DATA,,Check study identity
-PMID1551982,1992,Clements ML,Vaccine or mixed design,30,,CARRAT|CARRAT-BIB,,Check wild-type arm
+PMID1551982,1992,Clements ML,Vaccine or mixed design,30,,CARRAT|CARRAT-BIB,,Check assigned vaccine or infection arm
 PMID1522795,1992,Roberts NJ Jr,Host immune response,,,,,Check study identity
-PMID8335984,1993,Treanor JJ,Vaccine or mixed design,41,,CARRAT|CARRAT-BIB,,Check wild-type arm
+PMID8335984,1993,Treanor JJ,Vaccine or mixed design,41,,CARRAT|CARRAT-BIB,,Check assigned vaccine or infection arm
 PMID8291861,1994,Doyle WJ,Clinical phenotype,34,160,CARRAT|CARRAT-BIB|HCT|HCT-DATA,,Check study identity
 PMID8067760,1994,Hayden FG,Clinical intervention,32,183,CARRAT|CARRAT-BIB|HCT|HCT-DATA,,Check study identity
-PMID8195389,1994,Youngner JS,Vaccine or mixed design,76,,CARRAT|CARRAT-BIB,,Check wild-type arm
-PMID8163832,1994,Zuckerman MA,Vaccine or mixed design,,277|278|279,HCT|HCT-DATA,,Check wild-type arm
+PMID8195389,1994,Youngner JS,Vaccine or mixed design,76,,CARRAT|CARRAT-BIB,,Check assigned vaccine or infection arm
+PMID8163832,1994,Zuckerman MA,Vaccine or mixed design,,277|278|279,HCT|HCT-DATA,,Check assigned vaccine or infection arm
 PMID7594675,1995,Buchman CA,Clinical phenotype,36,,CARRAT|CARRAT-BIB,,Check study identity
 PMID7890365,1995,Wadowsky RM,Legacy clinical report,81,,CARRAT|CARRAT-BIB,,Check study identity
 PMID8739859,1996,Doyle WJ,Clinical phenotype,86,,CARRAT|CARRAT-BIB,,Check study identity
 PMID8544269,1996,Hayden FG,Clinical intervention,26,184,CARRAT|CARRAT-BIB|HCT|HCT-DATA,,Check study identity
 PMID8635289,1996,Skoner DP,Host immune response,80,,CARRAT|CARRAT-BIB,,Check study identity
 PMID8810602,1996,Skoner DP,Clinical phenotype,79,,CARRAT|CARRAT-BIB,,Check study identity
-PMID9119602,1996,Skoner DP,Host immune response,87,,CARRAT|CARRAT-BIB,P090,Provisional report link
+PMID9119602,1996,Skoner DP,Host immune response,87,,CARRAT|CARRAT-BIB,P0090,Provisional report link
 PMID9395349,1997,Walker JB,Clinical intervention,33,272|273|274,CARRAT|CARRAT-BIB|HCT|HCT-DATA,,Check study identity
 PMID9593010,1998,Doyle WJ,Clinical intervention,20,375,CARRAT|CARRAT-BIB|HCT|HCT-DATA,,Check study identity
-PMID9729523,1998,Gentile D,Host immune response,31,,CARRAT|CARRAT-BIB,P090,Provisional report link
-PMID9449698,1998,Hayden FG,Host immune response,21,,CARRAT|CARRAT-BIB,P093,Linked report
+PMID9729523,1998,Gentile D,Host immune response,31,,CARRAT|CARRAT-BIB,P0090,Provisional report link
+PMID9449698,1998,Hayden FG,Host immune response,21,,CARRAT|CARRAT-BIB,P0093,Linked report
 PMID9726729,1998,Murphy AW,Clinical phenotype,22,211,CARRAT|CARRAT-BIB|HCT|HCT-DATA,,Check study identity
 PMID10390212,1999,Calfee DP,Clinical intervention,90,125,CARRAT|CARRAT-BIB|HCT|HCT-DATA,,Check study identity
 PMID12731753,1999,Calfee DP,Clinical intervention,89,,CARRAT|CARRAT-BIB,,Check study identity
-PMID10204970,1999,Cohen S,Host immune response,,147,HCT|HCT-DATA,P089,Linked report
+PMID10204970,1999,Cohen S,Host immune response,,147,HCT|HCT-DATA,P0089,Linked report
 PMID10890787,1999,Doyle WJ,Clinical phenotype,35,,CARRAT|CARRAT-BIB,,Check study identity
-PMID10438343,1999,Fritz RS,Host immune response,74,,CARRAT|CARRAT-BIB,P094,Linked report
-PMID10517426,1999,Hayden FG,Clinical intervention,77,185|186|187,CARRAT|CARRAT-BIB|HCT|HCT-DATA,P083,Linked report
+PMID10438343,1999,Fritz RS,Host immune response,74,,CARRAT|CARRAT-BIB,P0094,Linked report
+PMID10517426,1999,Hayden FG,Clinical intervention,77,185|186|187,CARRAT|CARRAT-BIB|HCT|HCT-DATA,P0083,Linked report
 PMID10580204,1999,Treanor JJ,Clinical intervention,47,,CARRAT|CARRAT-BIB,,Check wild-type arm
-PMID10359884,1999,Gentile DA,Host immune response,,,,P090,Provisional report link
-PMID10353855,1999,Skoner DP,Host immune response,,,,P090,Provisional report link
+PMID10359884,1999,Gentile DA,Host immune response,,,,P0090,Provisional report link
+PMID10353855,1999,Skoner DP,Host immune response,,,,P0090,Provisional report link
 PMID10996490,2000,Doyle WJ,Clinical phenotype,91,,CARRAT|CARRAT-BIB,,Check study identity
-PMID11075941,2000,Hayden FG,Influenza B,15,,CARRAT|CARRAT-BIB,P084,Linked report
+PMID11075941,2000,Hayden FG,Influenza B,15,,CARRAT|CARRAT-BIB,P0084,Linked report
 PMID11130213,2000,Plaisance KI,Clinical intervention,,,,,Check study identity
-PMID11770697,2001,Gentile DA,Host immune response,88,,CARRAT|CARRAT-BIB,P090,Provisional report link
+PMID11770697,2001,Gentile DA,Host immune response,88,,CARRAT|CARRAT-BIB,P0090,Provisional report link
 PMID11170976,2001,Gubareva LV,Clinical intervention,,439,HCT|HCT-DATA,,Non-host analysis
 PMID11424113,2001,Kaiser L,Host immune response,27,,CARRAT|CARRAT-BIB,,Check study identity
-PMID11686422,2001,Skoner DP,Host immune response,,,,P090,Provisional report link
+PMID11686422,2001,Skoner DP,Host immune response,,,,P0090,Provisional report link
 PMID12645994,2002,Iyer GR,Clinical intervention,,,,,Check study identity
-PMID14533659,2003,Gentile DA,Host immune response,,164,HCT|HCT-DATA,P090,Provisional report link
+PMID14533659,2003,Gentile DA,Host immune response,,164,HCT|HCT-DATA,P0090,Provisional report link
 PMID15088780,2003,Treanor J,Antibodies and immune correlates,,,,,Background synthesis
 PMID14582815,2003,Gentile DA,Host immune response,,,,,Check study identity
 PMID16430195,2005,Barroso L,Clinical intervention,24,406|407|408|409|410,CARRAT|CARRAT-BIB|HCT|HCT-DATA,,Check study identity
-PMID17101814,2006,Cohen S,Host immune response,,,,P088,Linked report
-PMID17055218,2007,Janicki-Deverts D,Host immune response,,,,P088,Linked report
+PMID17101814,2006,Cohen S,Host immune response,,,,P0088,Linked report
+PMID17055218,2007,Janicki-Deverts D,Host immune response,,,,P0088,Linked report
 PMID18974084,2008,Basta NE,Vaccine or mixed design,,,,,Background synthesis
-PMID19368793,2009,Jones S,Vaccine or mixed design,,441|442|443|444,HCT|HCT-DATA,P031,Linked report
-PMID22531678,2012,Lillie PJ,Legacy clinical report,,79,HCT|HCT-DATA,P005,Linked report
-PMID22286307,2012,Wilkinson TM,Host immune response,,491|492|493,HCT|HCT-DATA,P045,Linked report
-PMID25281755,2015,Ramos EL,Antibodies and immune correlates,,472,HCT|HCT-DATA,P033,Linked report
-PMID25645025,2015,Watson JM,Legacy clinical report,,111,HCT|HCT-DATA,P006,Linked report
-PMID26761707,2016,Fullen DJ,Antibodies and immune correlates,,43,HCT|HCT-DATA,P035,Linked report
-PMID28005959,2016,Lambkin-Williams R,Antibodies and immune correlates,,71,HCT|HCT-DATA,P030,Linked report
-PMID26506932,2016,McClain MT,Host immune response,,88,HCT|HCT-DATA,P001,Linked report
-PMID27094330,2016,Memoli MJ,Antibodies and immune correlates,,458|459|460,HCT|HCT-DATA,P015,Linked report
-PMID28807912,2017,McBride JM,Antibodies and immune correlates,,84,HCT|HCT-DATA,P034,Linked report
-PMID29567461,2018,Malcolm BA,Clinical intervention,,16,HCT|HCT-DATA,P038,Linked report
-PMC6810285,2019,Eiden J,Vaccine or mixed design,,41,HCT|HCT-DATA,P043,Provisional report link
-PMID32658939,2020,Nguyen-Van-Tam JS,Transmission cohort,,92,HCT|HCT-DATA,P021,Linked report
-PMID32194999,2020,Pleguezuelos O,Vaccine or mixed design,,96,HCT|HCT-DATA,P027,Linked report
+PMID19368793,2009,Jones S,Vaccine or mixed design,,441|442|443|444,HCT|HCT-DATA,P0031,Linked report
+PMID22531678,2012,Lillie PJ,Legacy clinical report,,79,HCT|HCT-DATA,P0005,Linked report
+PMID22286307,2012,Wilkinson TM,Host immune response,,491|492|493,HCT|HCT-DATA,P0045,Linked report
+PMID25281755,2015,Ramos EL,Antibodies and immune correlates,,472,HCT|HCT-DATA,P0033,Linked report
+PMID25645025,2015,Watson JM,Legacy clinical report,,111,HCT|HCT-DATA,P0006,Linked report
+PMID26761707,2016,Fullen DJ,Antibodies and immune correlates,,43,HCT|HCT-DATA,P0035,Linked report
+PMID28005959,2016,Lambkin-Williams R,Antibodies and immune correlates,,71,HCT|HCT-DATA,P0030,Linked report
+PMID26506932,2016,McClain MT,Host immune response,,88,HCT|HCT-DATA,P0001,Linked report
+PMID27094330,2016,Memoli MJ,Antibodies and immune correlates,,458|459|460,HCT|HCT-DATA,P0015,Linked report
+PMID28807912,2017,McBride JM,Antibodies and immune correlates,,84,HCT|HCT-DATA,P0034,Linked report
+PMID29567461,2018,Malcolm BA,Clinical intervention,,16,HCT|HCT-DATA,P0038,Linked report
+PMC6810285,2019,Eiden J,Vaccine or mixed design,,41,HCT|HCT-DATA,P0043,Provisional report link
+PMID32658939,2020,Nguyen-Van-Tam JS,Transmission cohort,,92,HCT|HCT-DATA,P0021,Linked report
+PMID32194999,2020,Pleguezuelos O,Vaccine or mixed design,,96,HCT|HCT-DATA,P0027,Linked report

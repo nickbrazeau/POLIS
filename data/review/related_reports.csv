@@ -1,19 +1,19 @@
 source_id,study_ids,focus,interpretation
-PMID20961438,P001,Expression reanalysis,Statnikov reuses the mixed respiratory GSE17156 profiles. Keep the earlier series as an overlap check.
-PMID21062443,P001,Expression methods,Chen analyzes Duke respiratory challenge arrays. Verify the precise influenza subset before reusing the analysis.
-PMID23704802,P001|P002,Trajectory analysis,Chen describes two influenza challenge time courses. The DEE assignments are provisional and need a sample key.
-PMID29898768,P001|P002|P003|P004|P005,Cell composition,Bongen uses three groups from GSE73072 and validates in GSE61754. The listed DEE records give the possible source pool. Verify the single H1N1 group separately.
-PMID34433834,P001|P002|P003|P004,Expression reanalysis,"Aminian uses GSE73072, including non-influenza groups. A prediction split adds no new participants."
-PMID29362240,P015,Antibody analysis,Park identifies NCT01971255. Retain its antibody subset within the earlier NIH study.
-PMID33632249,P019,Diagnostic comparison,The assay comparison cites NCT02918006. It supplies clinical context for VXA-CHAL-201.
-PMID32705798,P021,Clinical comparison,The comparison includes a community group. Confirm the exposed subset with EMIT and retain community participants separately.
-PMID26084515,P026,Cross-trial comparison,Uses the early FLU-v trial and comparison groups. NCT01226758 identifies one contributing study.
-PMID40657316,P074,Preprint,The earlier EMIT-2 report gives NCT05666245. Keep the natural donor study excluded and avoid a separate preprint count.
-PMID23669386,P083|P084|P087,Clinical reanalysis,Two earlier oseltamivir study populations contribute. The trial-to-archive map is provisional.
-PMID17055218,P088,Inflammation and mood,The mixed-pathogen analysis includes 189 adults. Use the 38-person influenza figure from the study source when defining the source arm. Confirm the retained subgroup separately.
-PMID34423369,P014|P015|P027|P029|P096,Cross-trial comparison,The analysis includes selected participants from four earlier NIH trials. See the pooled record and relationship ledger.
-PMID36465279,P007,Genetic analysis,Schott names PROMETHEUS and cites the Grzesiak wearable paper. The linked GSE205796 profiles cell lines. Do not assign its single-cell measurements to the volunteers.
-PMID39225561,P013,Matched multi-omics,"Schuetter identifies 13 paired FLU010 contributors to chromatin, RNA and small-RNA analyses. A planned DTRA release is mentioned. File availability has not been verified."
-PMID41593234,P013,Methylation analysis,Wang names FLU010 and describes 18 placebo donors. The dbGaP collection covers multiple exposures. The companion accessibility data have a separate GEO listing.
-PMID40964403,P013,Chromatin preprint,Wang cites the Gündüz preprint as the companion analysis. The mixed GSE306525 design lists five influenza donors. Check for overlap with PRJNA1276501 before combining.
-PMID39541970,P014,Antibody analysis,Chakraborty identifies NCT01646138 for the experimental influenza samples. Keep the other human cohorts and cited public array analyses separate.
+PMID20961438,P0001,Expression reanalysis,Statnikov reuses the mixed respiratory GSE17156 profiles. Keep the earlier series as an overlap check.
+PMID21062443,P0001,Expression methods,Chen analyzes Duke respiratory challenge arrays. Verify the precise influenza subset before reusing the analysis.
+PMID23704802,P0001|P0002,Trajectory analysis,Chen describes two influenza challenge time courses. The DEE assignments are provisional and need a sample key.
+PMID29898768,P0001|P0002|P0003|P0004|P0005,Cell composition,Bongen uses three groups from GSE73072 and validates in GSE61754. The listed DEE records give the possible source pool. Verify the single H1N1 group separately.
+PMID34433834,P0001|P0002|P0003|P0004,Expression reanalysis,"Aminian uses GSE73072, including non-influenza groups. A prediction split adds no new participants."
+PMID29362240,P0015,Antibody analysis,Park identifies NCT01971255. Retain its antibody subset within the earlier NIH study.
+PMID33632249,P0019,Diagnostic comparison,The assay comparison cites NCT02918006. It supplies clinical context for VXA-CHAL-201.
+PMID32705798,P0021,Clinical comparison,The comparison includes a community group. Confirm the exposed subset with EMIT and retain community participants separately.
+PMID26084515,P0026,Cross-trial comparison,Uses the early FLU-v trial and comparison groups. NCT01226758 identifies one contributing study.
+PMID40657316,P0074,Preprint,The earlier EMIT-2 report gives NCT05666245. Keep the natural donor study excluded and avoid a separate preprint count.
+PMID23669386,P0083|P0084|P0087,Clinical reanalysis,Two earlier oseltamivir study populations contribute. The trial-to-archive map is provisional.
+PMID17055218,P0088,Inflammation and mood,The mixed-pathogen analysis includes 189 adults. Use the 38-person influenza figure from the study source when defining the source arm. Confirm the retained subgroup separately.
+PMID34423369,P0014|P0015|P0027|P0029|P0096,Cross-trial comparison,The analysis includes selected participants from four earlier NIH trials. See the pooled record and relationship ledger.
+PMID36465279,P0007,Genetic analysis,Schott names PROMETHEUS and cites the Grzesiak wearable paper. The linked GSE205796 profiles cell lines. Do not assign its single-cell measurements to the volunteers.
+PMID39225561,P0013,Matched multi-omics,"Schuetter identifies 13 paired FLU010 contributors to chromatin, RNA and small-RNA analyses. A planned DTRA release is mentioned. File availability has not been verified."
+PMID41593234,P0013,Methylation analysis,Wang names FLU010 and describes 18 placebo donors. The dbGaP collection covers multiple exposures. The companion accessibility data have a separate GEO listing.
+PMID40964403,P0013,Chromatin preprint,Wang cites the Gündüz preprint as the companion analysis. The mixed GSE306525 design lists five influenza donors. Check for overlap with PRJNA1276501 before combining.
+PMID39541970,P0014,Antibody analysis,Chakraborty identifies NCT01646138 for the experimental influenza samples. Keep the other human cohorts and cited public array analyses separate.

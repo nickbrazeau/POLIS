@@ -1,0 +1,66 @@
+code,group,category,target,key,change,result,evidence
+Z0,control,unchanged,,,"""""",accepted,
+RSUB1,fresh,subtype,studies,P068,"{""subtype"": ""H1N1""}",survived,
+RSUB2,fresh,subtype,studies,P090,"{""subtype"": ""H3N2""}",survived,
+RSUB3,fresh,subtype,studies,P016,"{""subtype"": ""H3N2""}",test,test_documented_views_reconcile
+RSUB4,fresh,subtype,studies,P053,"{""subtype"": ""H3N2""}",survived,
+RSUB5,fresh,subtype,studies,P039,"{""subtype"": ""H1N1""}",test,test_documented_views_reconcile
+RSUB6,fresh,subtype,studies,P060,"{""subtype"": ""H1N1""}",survived,
+RSUB7,fresh,subtype,studies,P027,"{""subtype"": ""H3N2""}",test,test_documented_views_reconcile
+RSUB8,fresh,subtype,studies,P017,"{""subtype"": ""H3N2""}",validation,P017 subtype contradicts the catalog label
+RPOP1,fresh,population,counts,C040,"{""people"": ""32""}",survived,
+RPOP2,fresh,population,counts,C076,"{""people"": ""39""}",test,test_mixed_populations_and_secondary_reports
+RPOP3,fresh,population,counts,C010,"{""people"": ""22""}",validation,P004 HR denominator mismatch
+RPOP4,fresh,population,counts,C075,"{""people"": ""165""}",test,test_mixed_populations_and_secondary_reports
+RPOP5,fresh,population,counts,C074,"{""people"": ""16""}",survived,
+RPOP6,fresh,population,counts,C027,"{""people"": ""119""}",validation,"C027 report count, population or locator source changed"
+RPOP7,fresh,population,counts,C084,"{""people"": ""67""}",validation,C084 enrollment disagrees with registration
+RPOP8,fresh,population,counts,C019,"{""people"": ""21""}",survived,
+RYEA1,fresh,year,studies,P083,"{""year"": ""1998""}",validation,P083 publication year differs from bibliography
+RYEA2,fresh,year,studies,P036,"{""year"": ""2014""}",validation,P036 start year differs from linked registration
+RYEA3,fresh,year,studies,P093,"{""year"": ""1997""}",validation,P093 publication year differs from bibliography
+RYEA4,fresh,year,studies,P037,"{""year"": ""2014""}",validation,P037 start year differs from linked registration
+RYEA5,fresh,year,studies,P018,"{""year"": ""2014""}",validation,P018 start year differs from linked registration
+RYEA6,fresh,year,studies,P006,"{""year"": ""2012""}",validation,P006 start year differs from linked registration
+RYEA7,fresh,year,studies,P011,"{""year"": ""2011""}",validation,P011 start year differs from linked registration
+RYEA8,fresh,year,studies,P048,"{""year"": ""2008""}",validation,P048 start year differs from linked registration
+RACC1,fresh,access,releases,10.6084/m9.figshare.c.3799267,"{""access"": ""Managed""}",validation,10.6084/m9.figshare.c.3799267 access differs from dated evidence
+RACC2,fresh,access,releases,PRJNA1276501,"{""access"": ""Managed""}",validation,PRJNA1276501 access differs from dated evidence
+RACC3,fresh,access,releases,GSE52428,"{""access"": ""Managed""}",validation,GSE52428 access differs from dated evidence
+RACC4,fresh,access,releases,GSE61754,"{""access"": ""Managed""}",validation,GSE61754 access differs from dated evidence
+RACC5,fresh,access,releases,10.25934/00005634,"{""access"": ""Open""}",validation,10.25934/00005634 access differs from dated evidence
+RACC6,fresh,access,releases,10.6084/m9.figshare.29527262,"{""access"": ""Managed""}",validation,10.6084/m9.figshare.29527262 access differs from dated evidence
+RACC7,fresh,access,releases,10.13016/dbao-qi2i,"{""access"": ""Managed""}",validation,10.13016/dbao-qi2i access differs from dated evidence
+RACC8,fresh,access,releases,10.6084/m9.figshare.25954900,"{""access"": ""Managed""}",validation,10.6084/m9.figshare.25954900 access differs from dated evidence
+ROVE1,fresh,overlap,overlaps,O018,"""delete""",test error,test_fixture_guard_and_reproducible_seed
+ROVE2,fresh,overlap,overlaps,O014,"""delete""",test error,test_fixture_guard_and_reproducible_seed
+ROVE3,fresh,overlap,overlaps,O011,"""delete""",test error,test_fixture_guard_and_reproducible_seed
+ROVE4,fresh,overlap,overlaps,O012,"""delete""",test error,test_fixture_guard_and_reproducible_seed
+ROVE5,fresh,overlap,overlaps,O006,"""delete""",test error,test_fixture_guard_and_reproducible_seed
+ROVE6,fresh,overlap,overlaps,O016,"""delete""",test error,test_fixture_guard_and_reproducible_seed
+ROVE7,fresh,overlap,overlaps,O013,"""delete""",test error,test_fixture_guard_and_reproducible_seed
+ROVE8,fresh,overlap,overlaps,O008,"""delete""",test error,test_fixture_guard_and_reproducible_seed
+RMOD1,fresh,modality,studies,P020,"{""modalities"": ""Targeted RNA""}",survived,
+RMOD2,fresh,modality,studies,P093,"{""modalities"": ""Cytokines""}",survived,
+RMOD3,fresh,modality,studies,P029,"{""modalities"": ""Clinical""}",survived,
+RMOD4,fresh,modality,studies,P073,"{""modalities"": ""Single-cell RNA""}",survived,
+RMOD5,fresh,modality,studies,P004,"{""modalities"": ""Microarray|Proteomics""}",survived,
+RMOD6,fresh,modality,studies,P084,"{""modalities"": ""Clinical""}",survived,
+RMOD7,fresh,modality,studies,P046,"{""modalities"": ""Serology""}",survived,
+RMOD8,fresh,modality,studies,P091,"{""modalities"": ""Cellular immunity|Serology""}",survived,
+RREL1,fresh,release,releases,10.5281/zenodo.17307293,"{""records"": ""2""}",validation,10.5281/zenodo.17307293 count or unit differs from dated evidence
+RREL2,fresh,release,releases,GSE17156,"{""records"": ""114""}",validation,GSE17156 count or unit differs from dated evidence
+RREL3,fresh,release,releases,E-MTAB-12993,"{""records"": ""471""}",validation,E-MTAB-12993 count or unit differs from dated evidence
+RREL4,fresh,release,releases,GSE118223,"{""records"": ""415""}",validation,GSE118223 count or unit differs from dated evidence
+RREL5,fresh,release,releases,GSE175551,"{""records"": ""136""}",validation,GSE175551 count or unit differs from dated evidence
+RREL6,fresh,release,releases,GSE253685,"{""records"": ""340""}",validation,GSE253685 count or unit differs from dated evidence
+RREL7,fresh,release,releases,GSE306525,"{""records"": ""93""}",validation,GSE306525 count or unit differs from dated evidence
+RREL8,fresh,release,releases,10.5061/dryad.rr4xgxdgt,"{""records"": ""14""}",validation,10.5061/dryad.rr4xgxdgt count or unit differs from dated evidence
+RCIT1,fresh,citation,sources,PMID3598236,"{""url"": ""https://pubmed.ncbi.nlm.nih.gov/36465279/""}",validation,Missing or duplicate url
+RCIT2,fresh,citation,sources,PMID24678238,"{""url"": ""https://pubmed.ncbi.nlm.nih.gov/25281755/""}",validation,Missing or duplicate url
+RCIT3,fresh,citation,sources,PMID2024815,"{""url"": ""https://pubmed.ncbi.nlm.nih.gov/20643599/""}",validation,Missing or duplicate url
+RCIT4,fresh,citation,sources,PMID43010566,"{""url"": ""https://pubmed.ncbi.nlm.nih.gov/4475057/""}",validation,Missing or duplicate url
+RCIT5,fresh,citation,sources,PMID4868123,"{""url"": ""https://pubmed.ncbi.nlm.nih.gov/4870515/""}",validation,Missing or duplicate url
+RCIT6,fresh,citation,sources,PMID6143042,"{""url"": ""https://pubmed.ncbi.nlm.nih.gov/6170850/""}",validation,Missing or duplicate url
+RCIT7,fresh,citation,sources,PMID22531678,"{""url"": ""https://pubmed.ncbi.nlm.nih.gov/2310304/""}",validation,Missing or duplicate url
+RCIT8,fresh,citation,sources,PMID23669386,"{""url"": ""https://pubmed.ncbi.nlm.nih.gov/23704802/""}",validation,Missing or duplicate url

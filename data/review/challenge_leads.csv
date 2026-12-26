@@ -1,0 +1,15 @@
+database,identifier,finding,locator,assessment
+DOI,10.12688/f1000research.162267.1,Collection,"Abstract, Methods",Curates existing repositories. Retain as a source of citations and accessions.
+DataCite,10.17863/cam.126036,Related report,"DataCite title, abstract and resource type",Journal article matching the Paterson study in P0011 (PMID 34256007). No separate cohort established.
+GEO DataSets,GSE205796,Different material,GEO summary and repository screen,Cell-line data. The separate human validation in the report belongs with P0007 (PROMETHEUS).
+PubMed,23506672,Reanalysis,"Results and discussion, Evaluation on gene expression data","The challenge example uses GSE30550, already tracked for overlap."
+PubMed,24795717,Insufficient follow-up,"Results, Isolation and identification of the B-cell clone",Clonal pairs from one participant at a single visit do not demonstrate serial profiles.
+PubMed,25015847,Reanalysis,"Materials and methods, Experimental data",The authors reanalyze the earlier Zaas study. No new cohort identified.
+PubMed,26682989,Reanalysis,"Results, specificity of the viral signature","The influenza challenge comparison uses GSE52428, already tracked for overlap."
+PubMed,29928719,Reanalysis,"Introduction, example dataset",The clustering example uses the previously released GSE30550.
+PubMed,36274727,Reanalysis,"Results, section 2.1",The five challenge groups come from GSE73072 and GSE61754.
+PubMed,36528702,Reanalysis,"Introduction, data for the experiments",The methods example uses GSE73072.
+PubMed,37005391,Reanalysis,"Results, Figure 1",The influenza time series come from GSE73072.
+PubMed,37404475,Reanalysis,"Materials and Methods, Dataset",The benchmark uses GSE73072.
+PubMed,41593342,Reanalysis,"Introduction, source cohorts",The controlled challenge transcriptomes come from GSE73072.
+PubMed,42091589,Reanalysis,"Data availability, controlled infection studies","The influenza data point to EGAD50000000956, already recorded under P0012. Reconcile subsets before use."

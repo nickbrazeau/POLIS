@@ -125,8 +125,6 @@ class SearchRun(unittest.TestCase):
                     validate(d)
 
     def test_pilot_to_first_edition_is_traceable(self):
-        if BASELINE['snapshot']['version'] != '2026-12-22.1':
-            self.skipTest('The pilot diff describes only the initial edition.')
         p = DATA / 'review/history/2026-12-22-pilot'
         old = refresh.flatten(read_table(p / 'hits.csv'))
         diff = read_table(p / 'to-baseline.csv')
@@ -139,7 +137,8 @@ class SearchRun(unittest.TestCase):
             after = set(r['new_query_ids'].split('|'))
             self.assertTrue(old.get(key, set()) < after)
             old[key] = after
-        self.assertEqual(old, refresh.flatten(BASELINE['hits']))
+        initial = read_table(p.parent / '2026-12-22.1/hits.csv')
+        self.assertEqual(old, refresh.flatten(initial))
 
 
 class Review(unittest.TestCase):
@@ -181,9 +180,41 @@ class Review(unittest.TestCase):
         self.assertEqual(len(rows), len({screening.record_key(r) for r in rows}))
         self.assertEqual(len(rows), len(BASELINE['hits']) + flow['supplemental'])
         self.assertEqual(len(rows), sum(flow[k] for k in ('pending', 'excluded', 'included')))
-        if BASELINE['snapshot']['version'] == '2026-12-22.1':
-            self.assertEqual((flow['pending'], flow['supplemental']), (2959, 57))
-            self.assertEqual(BASELINE['decisions'], [])
+        expected = set(refresh.flatten(BASELINE['hits']))
+        self.assertEqual(flow['supplemental'], sum(screening.record_key(r) not in expected for r in rows))
+        self.assertEqual(flow['pending'], sum(r['status'] not in ('include', 'exclude') for r in rows))
+        # AI agents settled every title and summary, so no record waits at that stage.
+        self.assertFalse([r for r in rows if r['stage'] == 'screen' and r['status'] != 'exclude'])
+        self.assertEqual(flow, BASELINE['review_status'])
+
+    def test_unchanged_batches_and_outstanding_work_by_stage(self):
+        def work():
+            return screening.reconcile(self.d)[1]['workload']
+
+        def sheet(code, stage='screen', role='reviewer', batch='1/2'):
+            return [r['identifier'] for r in screening.worksheet(self.d, code, stage, role, batch=batch)]
+
+        self.assertEqual(sheet('AA'), ['1', '3'])
+        self.assertEqual(sheet('BB', batch='2/2'), ['2'])
+        self.assertEqual(work()['screen'], {'readings': 6, 'disagreements': 0})
+        self.d['decisions'] = [self.vote('AA')]
+        self.assertEqual(sheet('AA'), ['3'])
+        self.assertEqual(sheet('BB'), ['1', '3'])
+        self.assertEqual(work()['screen']['readings'], 5)
+        self.d['decisions'].append(self.vote('BB', 'exclude', reason='nonhuman'))
+        self.assertEqual(work()['screen'], {'readings': 4, 'disagreements': 1})
+        self.assertEqual(sheet('CC', role='adjudicator'), ['1'])
+        self.assertEqual(sheet('CC', role='adjudicator', batch='2/2'), [])
+        self.d['decisions'].append(self.vote('CC', role='adjudicator'))
+        self.assertEqual(sheet('BB'), ['3'])
+        self.assertEqual(sheet('AA', 'full'), ['1'])
+        self.assertEqual(sheet('BB', 'full', batch='2/2'), [])
+        self.assertEqual(work()['screen'], {'readings': 4, 'disagreements': 0})
+        self.assertEqual(work()['full'], {'readings': 2, 'disagreements': 0})
+        self.d['decisions'].append(self.vote('AA', 'include', stage='full'))
+        self.assertEqual(work()['full']['readings'], 1)
+        self.d['decisions'].append(self.vote('BB', 'include', stage='full'))
+        self.assertEqual(work()['full']['readings'], 0)
 
     def test_worksheet_does_not_leak_another_vote(self):
         self.d['decisions'] = [self.vote('AA', 'exclude', reason='nonhuman')]
@@ -366,7 +397,7 @@ class Metadata(unittest.TestCase):
         self.assertIn(f"date-released: {BASELINE['snapshot']['reviewed_utc']}", citation)
         self.assertIn(BASELINE['snapshot']['version'], (ROOT / 'CHANGELOG.md').read_text())
 
-    def test_all_public_study_links_resolve(self):
+    def test_local_release_links_match_public_worklist(self):
         work = list(csv.DictReader(io.StringIO((ROOT / 'catalog/collation.csv').read_text())))
         releases = indexed(BASELINE['releases'], 'accession')
         for r in work:

@@ -1,0 +1,18 @@
+{
+  "outcome": "stopped",
+  "date_utc": "2026-12-26",
+  "stage": "transport",
+  "reason": "Python could not validate the server certificate chain. Retried the entire run using the system CA file with certificate verification enabled.",
+  "failed_query_ids": [
+    "pm1",
+    "pm2",
+    "pm3",
+    "pm4",
+    "pm5",
+    "pm6",
+    "geo1",
+    "geo2",
+    "geo3"
+  ],
+  "accepted_identifiers": 0
+}

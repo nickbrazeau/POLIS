@@ -1,0 +1,86 @@
+{
+  "checked_on": "2026-12-23",
+  "counts": {
+    "C026": 145,
+    "C027": 118,
+    "C034": 74,
+    "C035": 76,
+    "C061": 161
+  },
+  "liu_table_1": {
+    "DEE2": {
+      "people": 17,
+      "protocol": "Pro00006750",
+      "visits": 21,
+      "year": 2009
+    },
+    "DEE3": {
+      "people": 24,
+      "protocol": "Pro00018132",
+      "visits": 20,
+      "year": 2009
+    },
+    "DEE4": {
+      "people": 19,
+      "protocol": "Pro00019238",
+      "visits": 21,
+      "year": 2010
+    },
+    "DEE5": {
+      "people": 21,
+      "protocol": "Pro00029521",
+      "visits": 23,
+      "year": 2011
+    }
+  },
+  "parts": [
+    20,
+    141
+  ],
+  "wording": {
+    "P0006": {
+      "locator": "PubMed abstract, terminology check",
+      "source_id": "PMID25645025"
+    },
+    "P0014": {
+      "locator": "PubMed abstract, terminology check",
+      "source_id": "PMID25416753"
+    },
+    "P0015": {
+      "locator": "PubMed abstract, terminology check",
+      "source_id": "PMID27094330"
+    },
+    "P0018": {
+      "locator": "ClinicalTrials.gov, armsInterventionsModule, identificationModule",
+      "source_id": "NCT04106817"
+    },
+    "P0019": {
+      "locator": "ClinicalTrials.gov, descriptionModule",
+      "source_id": "NCT02918006"
+    },
+    "P0020": {
+      "locator": "ClinicalTrials.gov, armsInterventionsModule",
+      "source_id": "NCT02071329"
+    },
+    "P0028": {
+      "locator": "PubMed abstract, terminology check",
+      "source_id": "PMID30770534"
+    },
+    "P0035": {
+      "locator": "ClinicalTrials.gov, conditionsModule, descriptionModule, identificationModule",
+      "source_id": "NCT02525055"
+    },
+    "P0038": {
+      "locator": "PMC7126195, Methods, sec2 paragraph 1",
+      "source_id": "PMID29567461"
+    },
+    "P0052": {
+      "locator": "ClinicalTrials.gov, armsInterventionsModule, identificationModule",
+      "source_id": "NCT04372719"
+    },
+    "P0095": {
+      "locator": "PubMed abstract, terminology check",
+      "source_id": "PMID7399693"
+    }
+  }
+}

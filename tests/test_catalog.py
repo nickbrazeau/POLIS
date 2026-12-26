@@ -1,5 +1,4 @@
 """Offline regression tests for the discovery snapshot, interpretation and outputs."""
-from collections import Counter
 from contextlib import redirect_stderr, redirect_stdout
 from copy import deepcopy
 import csv
@@ -16,13 +15,13 @@ from xml.etree import ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
-import audit_backbone
+import audit_hr_vilage
 import audit_geo
 import build
 import recheck_searches as replay
 from catalog import catalog, indexed, read_table, validate
 from figure import matrix
-from render import render_html
+from render import compact, render_html
 
 DATA = catalog()
 STUDIES = indexed(DATA['studies'], 'polis_id')
@@ -35,32 +34,32 @@ class Evidence(unittest.TestCase):
         self.assertEqual(
             METRICS['dispositions'],
             {
-                'Documented': 46,
+                'Documented': 50,
                 'Candidate': 21,
                 'Combined': 5,
-                'Watch': 8,
-                'Pipeline': 8,
+                'Watch': 7,
+                'Pipeline': 9,
                 'Excluded': 3,
                 'Anchor': 4,
             },
         )
         self.assertEqual(sum(METRICS['dispositions'].values()), len(STUDIES))
-        self.assertEqual(METRICS['documented_by_layer'], {'Backbone': 6, 'External': 40})
-        self.assertEqual(METRICS['documented_by_subtype'], {'H1N1': 24, 'H3N2': 21, 'Influenza A': 1})
-        for key in ('layer', 'programme', 'subtype', 'scope'):
-            self.assertEqual(sum(METRICS[f'documented_by_{key}'].values()), 46)
+        self.assertTrue(all('pathway' in r and 'layer' not in r for r in DATA['studies']))
+        self.assertEqual(METRICS['documented_by_subtype'], {'H1N1': 24, 'H3N2': 22, 'Influenza A': 1, 'Seasonal vaccine': 2, 'LAIV': 1})
+        for key in ('pathway', 'programme', 'subtype', 'scope'):
+            self.assertEqual(sum(METRICS[f'documented_by_{key}'].values()), 50)
         self.assertIsNone(METRICS['unique_people'])
-        self.assertEqual(STUDIES['P073']['scope_check'], 'LAIV only')
-        self.assertEqual(STUDIES['P010']['disposition'], 'Excluded')
+        self.assertEqual(STUDIES['P0073']['scope_check'], 'Await results')
+        self.assertEqual(STUDIES['P0010']['disposition'], 'Excluded')
 
     def test_release_roles(self):
-        self.assertEqual(len(RESOURCES), 50)
+        self.assertEqual(len(RESOURCES), 56)
         self.assertEqual(
-            METRICS['dataset_access'], {'Open': 15, 'Managed': 2, 'Check terms': 1, 'Registration': 1}
+            METRICS['dataset_access'], {'Open': 18, 'Managed': 2, 'Check terms': 1, 'Registration': 1}
         )
-        self.assertEqual(len(set(METRICS['open_datasets'])), 15)
+        self.assertEqual(len(set(METRICS['open_datasets'])), 18)
         self.assertEqual(RESOURCES['EGAD50000000956']['access'], 'Managed')
-        self.assertEqual(RESOURCES['E-MTAB-13038']['study_ids'], ['P012'])
+        self.assertEqual(RESOURCES['E-MTAB-13038']['study_ids'], ['P0012'])
         self.assertEqual(RESOURCES['10.21417/KAW2025STM']['access'], 'Check terms')
         self.assertEqual(RESOURCES['10.5061/dryad.rr4xgxdgt']['unit'], 'workbooks')
         self.assertEqual(
@@ -79,7 +78,7 @@ class Evidence(unittest.TestCase):
 
     def test_overlapping_denominators(self):
         self.assertEqual(
-            {r['population']: r['people'] for r in DATA['counts'] if r['study_ids'] == ['P013']},
+            {r['population']: r['people'] for r in DATA['counts'] if r['study_ids'] == ['P0013']},
             {
                 'Randomized': 145,
                 'Entered challenge': 118,
@@ -98,7 +97,7 @@ class Evidence(unittest.TestCase):
             set(
                 x['people']
                 for x in DATA['counts']
-                if x['population'] == 'Challenged' and x['study_ids'] == ['P012']
+                if x['population'] == 'Challenged' and x['study_ids'] == ['P0012']
             ),
             {27, 30},
         )
@@ -108,15 +107,15 @@ class Evidence(unittest.TestCase):
         counts = lambda code: {
             r['population']: r['people'] for r in DATA['counts'] if code in r['study_ids']
         }
-        self.assertEqual(counts('P088'), {'Enrolled': 193, 'Challenged': 38, 'Analyzed': 189})
-        self.assertEqual(counts('P096'), {'Analyzed': 164})
-        self.assertEqual(counts('P007'), {'Recruited': 39, 'Analyzed': 31, 'Genetic analysis': 38})
+        self.assertEqual(counts('P0088'), {'Enrolled': 193, 'Challenged': 38, 'Analyzed': 189})
+        self.assertEqual(counts('P0096'), {'Analyzed': 164})
+        self.assertEqual(counts('P0007'), {'Recruited': 39, 'Analyzed': 31, 'Genetic analysis': 38})
         self.assertNotIn('GSE205796', RESOURCES)
         self.assertEqual(len(DATA['related_reports']), 18)
-        self.assertEqual(METRICS['population_claims'], 80)
-        self.assertEqual(RESOURCES['10.3886/ICPSR36365.v1']['study_ids'], ['P088'])
+        self.assertEqual(METRICS['population_claims'], 107)
+        self.assertEqual(RESOURCES['10.3886/ICPSR36365.v1']['study_ids'], ['P0088'])
 
-    def test_backbone(self):
+    def test_hr_vilage(self):
         self.assertEqual(
             [METRICS[k] for k in ('hr_rows', 'hr_series', 'hr_subject_entries', 'hr_observations')],
             [6, 3, 124, 1896],
@@ -135,7 +134,7 @@ class Evidence(unittest.TestCase):
         )
         self.assertTrue(any(t % 1 for x in DATA['hr_vilage'] for t in x['observed_days']))
 
-    def test_backbone_filter_handles_other_pathogens(self):
+    def test_hr_vilage_filter_handles_other_pathogens(self):
         rows = [
             dict(
                 study_ID=x['hr_id'],
@@ -155,36 +154,36 @@ class Evidence(unittest.TestCase):
         )
         rows.append(dict(study_ID='other', study_type='inoculation', pathogen='HRV'))
         rows.append(dict(study_ID='vaccine', study_type='vaccine', pathogen='H3N2'))
-        self.assertEqual(audit_backbone.check(DATA, rows), {'H1N1': 3, 'H3N2': 3, 'HRV': 1})
+        self.assertEqual(audit_hr_vilage.check(DATA, rows), {'H1N1': 3, 'H3N2': 3, 'HRV': 1})
         rows[0]['num_observations'] += 1
         with self.assertRaisesRegex(ValueError, 'count mismatch'):
-            audit_backbone.check(DATA, rows)
+            audit_hr_vilage.check(DATA, rows)
 
     def test_public_study_links(self):
         protocols = indexed(DATA['dee_protocols'], 'polis_id')
-        self.assertEqual(protocols['P001']['duke_irb'], 'Pro00006750')
+        self.assertEqual(protocols['P0001']['duke_irb'], 'Pro00006750')
         self.assertEqual([x['report_people'] for x in protocols.values()], [17, 24, 19, 21])
-        self.assertIsNone(STUDIES['P010']['year'])
-        self.assertIn('DUKE', STUDIES['P007']['source_ids'])
-        self.assertIn('NCT04204993', STUDIES['P008']['source_ids'])
+        self.assertIsNone(STUDIES['P0010']['year'])
+        self.assertIn('DUKE', STUDIES['P0007']['source_ids'])
+        self.assertIn('NCT04204993', STUDIES['P0008']['source_ids'])
 
     def test_literature_and_registry_screen(self):
-        self.assertEqual(METRICS['queries'], 42)
+        self.assertEqual(METRICS['queries'], 46)
         self.assertEqual(
             METRICS['database_hits'],
             {
-                'PubMed': 2317,
-                'GEO DataSets': 301,
-                'ClinicalTrials.gov': 109,
-                'DataCite': 135,
+                'PubMed': 2918,
+                'GEO DataSets': 346,
+                'ClinicalTrials.gov': 250,
+                'DataCite': 155,
                 'BioProject': 19,
                 'ArrayExpress': 19,
                 'PRIDE': 2,
             },
         )
-        self.assertEqual(len(DATA['hits']), 2902)
-        self.assertEqual(METRICS['trial_decisions'], {'Catalogued': 59, 'Screened out': 50})
-        self.assertEqual(len(DATA['bibliography']), 230)
+        self.assertEqual(len(DATA['hits']), 3709)
+        self.assertEqual(METRICS['trial_decisions'], {'Catalogued': 61, 'Screened out': 29, 'Unresolved': 160})
+        self.assertEqual(len(DATA['bibliography']), 234)
         self.assertTrue(all(len(k['short_title'].split()) <= 21 for k in DATA['bibliography']))
         refs = DATA['historical']
         self.assertEqual(len(refs), 140)
@@ -200,9 +199,9 @@ class Evidence(unittest.TestCase):
     def test_every_repository_hit_has_one_decision(self):
         self.assertEqual(
             METRICS['repository_decisions'],
-            {'Alias': 44, 'Catalogued': 36, 'Screened out': 395, 'Unresolved': 1},
+            {'Alias': 46, 'Catalogued': 39, 'Screened out': 245, 'Unresolved': 211},
         )
-        self.assertEqual(len(DATA['repository_screen']), 476)
+        self.assertEqual(len(DATA['repository_screen']), 541)
         self.assertEqual(indexed(DATA['queries'], 'query_id')['dc1']['hits'], 68)
         for r in DATA['repository_screen']:
             if r['decision'] in ('Alias', 'Catalogued'):
@@ -219,7 +218,7 @@ class Evidence(unittest.TestCase):
 
     def test_geo_coverage(self):
         fields = indexed(DATA['geo_fields'], 'accession')
-        self.assertEqual(len(fields), 12)
+        self.assertEqual(len(fields), 15)
         self.assertEqual(fields['GSE306525']['characteristic_names'], ['batch', 'tissue', 'treatment'])
         self.assertEqual(fields['GSE90732']['distinct_pairs'], 105)
         self.assertEqual(fields['GSE90732']['extra_pair_rows'], 3)
@@ -264,12 +263,14 @@ class Replay(unittest.TestCase):
             replay,
             'request',
             side_effect=[
-                {'meta': {'total': 2}, 'data': [{'id': 'a'}]},
+                {'meta': {'total': 2}, 'data': [{'id': 'a'}],
+                 'links': {'next': replay.DATACITE + '?page%5Bcursor%5D=two'}},
                 {'meta': {'total': 2}, 'data': [{'id': 'b'}]},
             ],
         ) as mock:
             self.assertEqual(replay.archive('DataCite', 'query'), {'a', 'b'})
-            self.assertEqual(mock.call_args.args[1]['page[number]'], 2)
+            self.assertEqual(mock.call_args_list[0].args[1]['page[cursor]'], '1')
+            self.assertEqual(mock.call_args.args[1]['page[cursor]'], 'two')
         with patch.object(
             replay,
             'request',
@@ -279,7 +280,11 @@ class Replay(unittest.TestCase):
             ],
         ):
             self.assertEqual(replay.ncbi('gds', 'query'), {'GSE42'})
-        with patch.object(replay, 'request', return_value={'studies': [], 'nextPageToken': 'repeat'}):
+        def registry_page(identifier):
+            return {'studies': [{'protocolSection': {'identificationModule': {'nctId': identifier}}}],
+                    'nextPageToken': 'repeat', 'totalCount': 3}
+
+        with patch.object(replay, 'request', side_effect=[registry_page('A'), registry_page('B')]):
             with self.assertRaisesRegex(ValueError, 'Repeated page token'):
                 replay.clinic('{}')
 
@@ -309,9 +314,37 @@ class Output(unittest.TestCase):
         cls.files = build.products(DATA)
 
     def test_checked_in_products_are_current(self):
-        self.assertEqual(len(self.files), 10)
+        # Require every catalog product to be generated and keep the expected core explicit.
+        public = {f.relative_to(ROOT).as_posix() for f in (ROOT / 'catalog').iterdir()
+                  if f.is_file() and not f.name.startswith('.')}
+        self.assertEqual(public | {'README.md'}, self.files.keys())
+        self.assertTrue({'catalog/shortlist.md', 'catalog/shortlist.csv', 'catalog/historical-coverage.csv',
+                         'catalog/historical-coverage.md', 'catalog/index.html', 'catalog/polis.json',
+                         'catalog/selection-flow.svg', 'catalog/screening.csv'} <= self.files.keys())
         self.assertFalse(build.write(self.files, check=True))
         self.assertEqual(build.products(catalog()), self.files)
+
+    def test_status_follows_actual_search_and_decisions(self):
+        modified = deepcopy(DATA)
+        modified['search_run']['finished_utc'] = '2026-11-05T04:00:00Z'
+        modified['review_status'].update(included=3, pending=21)
+        from render import review_steps
+
+        headline, steps = review_steps(modified)
+        self.assertIn('2026-11-05 UTC', headline)
+        self.assertIn('3 included', headline)
+        self.assertIn('21 unresolved', headline)
+        self.assertEqual(len(steps), 7)
+        readme = build.front_page(modified, self.files['README.md'])
+        page = render_html(modified, self.files['catalog/figure-1.svg'])
+        for value in (readme, page):
+            self.assertIn(headline, value)
+            for label, status in steps:
+                self.assertIn(label, value)
+                self.assertIn(status, value)
+        for invalid in ('missing', '<!-- end review status --><!-- review status -->', readme * 2):
+            with self.assertRaises(ValueError):
+                build.front_page(modified, invalid)
 
     def test_review_progress_matches_source_units(self):
         overview = self.files['catalog/README.md']
@@ -332,7 +365,20 @@ class Output(unittest.TestCase):
             r'<script type="application/json" id="catalog-data">(.*?)</script>', page, re.S
         )[1]
         self.assertEqual(json.loads(literal), json.loads(self.files['catalog/polis.json']))
-        self.assertEqual(json.loads(literal), DATA)
+        embedded = json.loads(literal)
+        exports = {
+            'additional_publications': 'additional-inclusions',
+            'additional_comparison': 'additional-comparison',
+            'phase_review': 'phase-review',
+            'repeat_review': 'repeat-evidence',
+            'later_readings': 'later-readings',
+        }
+        for prop, name in exports.items():
+            rows = embedded.pop(prop)
+            self.assertTrue(rows)
+            self.assertEqual(build.as_csv(tuple(rows[0]), rows), self.files[f'catalog/{name}.csv'])
+        self.assertEqual(embedded.pop('host_collection'),json.loads(self.files['catalog/host-coverage.json']))
+        self.assertEqual(embedded, compact(DATA))
         self.assertNotRegex(page, r'<(?:link|script|img)\s+[^>]*(?:src|href)="https?://')
         self.assertNotRegex(page, r'@@[A-Z]+@@')
 
@@ -344,7 +390,7 @@ class Output(unittest.TestCase):
         self.assertIn(r'\u003c/script\u003e', page)
 
     def test_markdown_record_links_and_anchors(self):
-        docs = [*ROOT.glob('*.md'), *ROOT.glob('docs/*.md'), *ROOT.glob('catalog/*.md')]
+        docs = [*ROOT.glob('*.md'), *ROOT.glob('docs/*.md'), *ROOT.glob('catalog/*.md'), *ROOT.glob('data/**/*.md')]
         for path in docs:
             body = path.read_text(encoding='utf-8')
             for target in re.findall(r'\]\(([^)]+)\)', body):
@@ -358,8 +404,14 @@ class Output(unittest.TestCase):
                 if u.fragment:
                     text = dest.read_text(encoding='utf-8')
                     anchors = set(re.findall('<a id="([^"]+)"', text))
+                    if dest == ROOT / 'catalog/index.html':
+                        # The offline catalog also routes fragment links to registered views.
+                        views = text.split('const views = {', 1)[1].split('\n};', 1)[0]
+                        self.assertIn('Object.hasOwn(views,fragment)?fragment:', text)
+                        anchors.update(re.findall(r'^  ([a-zA-Z]+): \{$', views, re.M))
                     anchors.update(
-                        s.lower().replace(' ', '-') for s in re.findall(r'^#+ (.+)$', text, re.M)
+                        re.sub(r'[^\w -]', '', s.lower()).replace(' ', '-')
+                        for s in re.findall(r'^#+ (.+)$', text, re.M)
                     )
                     self.assertIn(u.fragment, anchors, (path, target))
         appendix = self.files['catalog/evidence.md']
@@ -371,11 +423,11 @@ class Output(unittest.TestCase):
         ET.fromstring(figure)
         self.assertIn(figure, self.files['catalog/index.html'])
         grid = {row['polis_id']: cells for row, cells in matrix(DATA)}
-        self.assertEqual(grid['P012'][1], ['open', 'managed'])
-        self.assertEqual(grid['P013'][6], ['managed'])
-        self.assertEqual(grid['P088'][7], ['registration'])
-        self.assertNotIn('P010', grid)
-        self.assertEqual(grid['P007'][11], ['reported'])
+        self.assertEqual(grid['P0012'][1], ['open', 'managed'])
+        self.assertEqual(grid['P0013'][6], ['managed'])
+        self.assertEqual(grid['P0088'][7], ['registration'])
+        self.assertNotIn('P0010', grid)
+        self.assertEqual(grid['P0007'][11], ['reported'])
         self.assertFalse(
             any(STUDIES[k]['disposition'] in ('Watch', 'Excluded', 'Pipeline', 'Anchor') for k in grid)
         )
@@ -385,12 +437,12 @@ class Output(unittest.TestCase):
             list(csv.DictReader(io.StringIO(self.files['catalog/study-index.csv']))), 'polis_id'
         )
         self.assertEqual(set(records), set(STUDIES))
-        self.assertEqual(records['P043']['trial_ids'], '2017-004971-30')
-        self.assertEqual(records['P016']['trial_ids'], 'NCT03845231')
-        self.assertEqual(records['P022']['trial_ids'], '')
-        self.assertEqual(records['P012']['open_dataset_ids'], 'E-MTAB-13038')
-        self.assertEqual(records['P001']['duke_irb'], 'Pro00006750')
-        self.assertNotIn('PRJNA1276569', records['P013']['open_dataset_ids'])
+        self.assertEqual(records['P0043']['trial_ids'], '2017-004971-30')
+        self.assertEqual(records['P0016']['trial_ids'], 'NCT03845231')
+        self.assertEqual(records['P0022']['trial_ids'], '')
+        self.assertEqual(records['P0012']['open_dataset_ids'], 'E-MTAB-13038')
+        self.assertEqual(records['P0001']['duke_irb'], 'Pro00006750')
+        self.assertNotIn('PRJNA1276569', records['P0013']['open_dataset_ids'])
 
     def test_detects_stale_or_missing_without_writing(self):
         with TemporaryDirectory() as directory:
@@ -409,15 +461,15 @@ class Output(unittest.TestCase):
 class BadInputs(unittest.TestCase):
     def test_broken_crosswalks_are_rejected(self):
         cases = [
-            ('studies', 0, 'polis_id', 'P002', 'duplicate polis_id'),
-            ('releases', 0, 'study_ids', ['P999'], 'unknown study'),
+            ('studies', 0, 'polis_id', 'P0002', 'duplicate polis_id'),
+            ('releases', 0, 'study_ids', ['P0999'], 'unknown study'),
             ('counts', 0, 'source_ids', ['BAD'], 'unknown source'),
             ('counts', 0, 'people', 0, 'positive value'),
-            ('hr_vilage', 0, 'observations', 99, 'Backbone total mismatch'),
+            ('hr_vilage', 0, 'observations', 99, 'HR-VILAGE total mismatch'),
             ('geo_fields', 0, 'samples', 100, 'sample counts differ'),
             ('queries', 0, 'hits', 0, 'search count mismatch'),
             ('sources', 0, 'url', 'javascript:void(0)', 'invalid source URL'),
-            ('studies', 0, 'layer', 'Comparator', 'comparator leak'),
+            ('studies', 0, 'disposition', 'Anchor', 'comparator leak'),
             ('trials', 0, 'decision', 'Catalogued', 'screening decision'),
         ]
         for name, i, key, val, pattern in cases:

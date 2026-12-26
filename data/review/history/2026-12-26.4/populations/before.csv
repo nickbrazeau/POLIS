@@ -1,0 +1,6 @@
+study_ids,population,people,definition,source_ids,claim_id,basis,parent_claim,locator_source,locator,trace_status,checked_on,registry_total
+P0008|P0012,Analyzed,20,Rosenheim H3N2 analysis. Blood samples came from 19 people and nasal samples from 17. Check overlap with the later combined study.,PMID39616162,C019,Observed,,PMID39616162,"Methods, Human challenge and patient cohorts, H3N2 group",Located,2026-12-22,
+P0015,Analyzed,65,Diary report population. The symptomatic subset is smaller.,PMID30055573,C032,Observed,,PMID30055573,"Methods, Sample, and abstract Results",Located,2026-12-22,
+P0020,Analyzed,33,"Second Muller validation set, qRT-PCR in the placebo subgroup.",PMID28595644,C041,Observed,,PMID28595644,"Abstract Methods, second validation set",Located,2026-12-22,
+P0034,Challenged,100,"Deng pharmacokinetic report, compared with 101 enrolled in the trial.",PMID28639229|PMID28807912,C053,Observed,,PMID28639229,"Abstract Methods, all subjects",Located,2026-12-22,
+P0015,Symptomatic,61,Participants reporting symptoms in the diary analysis.,PMID30055573,C083,Observed,C032,PMID30055573,"Abstract Results, symptomatic subgroup",Located,2026-12-22,

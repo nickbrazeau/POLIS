@@ -1,0 +1,18 @@
+{
+  "plan_commit": "6f324161de0950cca667f747a1b9fb704bb79468",
+  "plan_utc": "2026-12-26T07:42:06Z",
+  "plan_sha256": "798475e82d1590bd982344be701dbdecb2eb7fdc770e09d46ec7c32f2fd20126",
+  "instructions_sha256": "fb2611bdabb5c33c6b7a2859d7b2ed9da3239d4ad9801c12f474becf95e4d6f8",
+  "phase_sha256": "4ad2f55512fc5b75d3e8bfd285b4de39c50cb754e16512f3a639c442bf03586f",
+  "orders": {
+    "Z1": "cca641a41bcdea4dd1d3eaa1dcf8d06498e07347768835e9f05a16e2e1bb7f54",
+    "Z2": "a35433ba832e3ed6bfa93522a8b4e5e92e4b672990bc18c70ee2728021f4141b",
+    "Z3": "549f49bfe97c5efb728a12a305341449bd5b4f4edd5d2018d5610dd7b48cbd96"
+  },
+  "assigned_utc": "2026-12-26T07:42:43Z",
+  "adjudication_utc": "2026-12-26T07:45:32Z",
+  "files": 178,
+  "readings": 372,
+  "readings_sha256": "a612a5322b2209133dc5b55a803e65fe9373413a8f28d3d33ac2f0ab262fb87b",
+  "frozen_utc": "2026-12-26T07:46:58Z"
+}

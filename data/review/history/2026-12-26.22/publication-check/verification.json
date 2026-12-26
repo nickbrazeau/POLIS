@@ -1,0 +1,9 @@
+{
+  "verified_utc": "2026-12-26T07:13:18Z",
+  "files": {
+    "additional-effects.csv": "6aace650d406bdc5cbc696e59cc114a7fce60dcd0cf87ce68de4c3cc87ada7ac",
+    "main-effects.csv": "4a9c52a9e45971917867b8e1c93c7b4a6269235cff5aed533d7b8459c049bfb0",
+    "registries.csv": "423082daf368b6db738c6b6d98b866ac8c43e280c7a4e3d6a2c64764c3bb5cc6",
+    "unlinked.csv": "eb77aa6edf4cefbe6da725f2a5f38dc842aa9a2c5ae7fe7b5f3ad1d4422f1a0c"
+  }
+}

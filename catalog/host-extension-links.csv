@@ -1,0 +1,21 @@
+accession,url,target_type,target_id,target_url,target_ids,target_check,group_check,citation,accession_in_report,shared_accessions,shared_registrations,title_match
+GSE107990,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE107990,PubMed,30405641,https://pubmed.ncbi.nlm.nih.gov/30405641/,P0483,supported,same pathway,yes,yes,GSE107990,NCT03266237,
+GSE107990,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE107990,PubMed,30455722,https://pubmed.ncbi.nlm.nih.gov/30455722/,P0484,set aside,,no,no retained match,,NCT03266237,
+GSE107990,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE107990,PubMed,30726743,https://pubmed.ncbi.nlm.nih.gov/30726743/,,outside full review,,yes,not assessed,,,
+GSE107990,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE107990,PubMed,34471863,https://pubmed.ncbi.nlm.nih.gov/34471863/,P0546,supported,same pathway,yes,yes,GSE107990,NCT03266237,
+GSE117580,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE117580,PubMed,30374129,https://pubmed.ncbi.nlm.nih.gov/30374129/,P0482,unresolved inclusion,,yes,not assessed,,,
+GSE120717,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE120717,GEO DataSets,GSE120718,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE120718,P0203,supported,same pathway,no,,GSE120719,,
+GSE120717,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE120717,PubMed,31491384,https://pubmed.ncbi.nlm.nih.gov/31491384/,P0498,supported,same pathway,yes,no retained match,,,
+GSE120718,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE120718,GEO DataSets,GSE120717,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE120717,P0202,supported,same pathway,no,,GSE120719,,
+GSE120718,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE120718,PubMed,31491384,https://pubmed.ncbi.nlm.nih.gov/31491384/,P0498,supported,same pathway,yes,no retained match,,,
+GSE165904,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE165904,GEO DataSets,GSE165903,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE165903,P0213,set aside,,no,,GSE165907,,
+GSE165904,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE165904,GEO DataSets,GSE165905,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE165905,P0215,set aside,,no,,GSE165907,,
+GSE165904,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE165904,GEO DataSets,GSE165906,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE165906,P0216,set aside,,no,,GSE165907,,
+GSE165904,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE165904,GEO DataSets,GSE165907,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE165907,P0217,set aside,,no,,GSE165904|GSE165907,,
+GSE165904,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE165904,PubMed,34174187,https://pubmed.ncbi.nlm.nih.gov/34174187/,P0101,supported,mixed population,yes,no retained match,,,
+GSE195793,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE195793,PubMed,35739193,https://pubmed.ncbi.nlm.nih.gov/35739193/,P0561,supported,same pathway,yes,yes,GSE195793,,
+GSE211368,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE211368,GEO DataSets,GSE211560,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE211560,P0237,set aside,,no,,,,title with suffix
+GSE211368,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE211368,PubMed,36371426,https://pubmed.ncbi.nlm.nih.gov/36371426/,P0573,set aside,,yes,no retained match,,,
+GSE211368,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE211368,PubMed,39331702,https://pubmed.ncbi.nlm.nih.gov/39331702/,P0614,set aside,,yes,yes,GSE211368,,
+GSE223316,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE223316,PubMed,37443176,https://pubmed.ncbi.nlm.nih.gov/37443176/,P0592,supported,same pathway,yes,no retained match,,,
+GSE274606,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE274606,PubMed,37665976,https://pubmed.ncbi.nlm.nih.gov/37665976/,P0594,supported,same pathway,no,no retained match,,,matching title

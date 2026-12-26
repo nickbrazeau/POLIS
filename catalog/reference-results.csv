@@ -1,0 +1,74 @@
+report_id,family,year,era,pathway,sources,pmid,doi,url,indexed,general,vaccine,discovery,targeted,all_pubmed,combined,query_ids,supplementary,occurrences,in_frame,screening_keys,screening_stages,screening_decisions,confirmation,benchmark_result
+E0367,F0774,1943,before 1990,Controlled infection,A04|A05,,10.4049/jimmunol.46.3.163,https://doi.org/10.4049/jimmunol.46.3.163,unknown,no,no,no,no,no,no,,,,no,,,,,missed
+E0143,F0024,1977,before 1990,Assigned vaccination,B01,831465,10.1093/oxfordjournals.aje.a112355,https://pubmed.ncbi.nlm.nih.gov/831465/,yes,no,no,no,no,no,no,,,,no,,,,,missed
+E0354,F0113,1979,before 1990,Assigned vaccination,B02,396336,10.1093/infdis/140.6.844,https://pubmed.ncbi.nlm.nih.gov/396336/,yes,no,no,no,no,no,no,,,,no,,,,,missed
+E0096,F0045,1981,before 1990,Assigned vaccination,B01,7031855,10.3109/inf.1981.13.issue-2.03,https://pubmed.ncbi.nlm.nih.gov/7031855/,yes,no,no,no,no,no,no,,,,no,,,,,missed
+E0120,F0111,1986,before 1990,Assigned vaccination,B02,3524050,10.1016/0264-410x(86)90049-6,https://pubmed.ncbi.nlm.nih.gov/3524050/,yes,no,no,no,no,no,no,,,,no,,,,,missed
+E0013,F0010,1988,before 1990,Assigned vaccination,B01|B06,3337087,10.1093/oxfordjournals.aje.a114809,https://pubmed.ncbi.nlm.nih.gov/3337087/,yes,no,no,no,no,no,no,,,,no,,,,,missed
+E0227,F0419,1989,before 1990,Assigned vaccination,B06,2815966,10.1016/0264-410x(89)90190-4,https://pubmed.ncbi.nlm.nih.gov/2815966/,yes,no,no,no,no,no,no,,,,no,,,,,missed
+E0608,F0683,1991,1990–2009,Assigned vaccination,B04,2037667,10.1128/jcm.29.3.498-505.1991,https://pubmed.ncbi.nlm.nih.gov/2037667/,yes,yes,no,yes,yes,yes,yes,pm3|pm8,,,yes,PubMed 2037667,full,include,set aside,discovery
+E0392,F0131,1992,1990–2009,Assigned vaccination,B02|B05,1552202,10.1093/infdis/165.4.727,https://pubmed.ncbi.nlm.nih.gov/1552202/,yes,no,no,no,no,no,no,,,,no,,,,,missed
+E0064,F0656,1994,1990–2009,Assigned vaccination,B04,7496915,10.1128/cdli.1.1.16-20.1994,https://pubmed.ncbi.nlm.nih.gov/7496915/,yes,no,no,no,no,no,no,,,,no,,,,,missed
+E0127,F0641,1994,1990–2009,Assigned vaccination,B04,8120307,10.1111/j.1532-5415.1994.tb01746.x,https://pubmed.ncbi.nlm.nih.gov/8120307/,yes,no,no,no,no,no,no,,,,no,,,,,missed
+E0307,F0260,1994,1990–2009,Assigned vaccination,B05|B06,7966893,10.1001/jama.1994.03520210045030,https://pubmed.ncbi.nlm.nih.gov/7966893/,yes,no,no,no,no,no,no,,,,no,,,,,missed
+E0386,F0184,1994,1990–2009,Assigned vaccination,B02,8091754,,https://pubmed.ncbi.nlm.nih.gov/8091754/,yes,no,no,no,no,no,no,,,,no,,,,,missed
+E0089,F0373,1999,1990–2009,Assigned vaccination,B05,10078487,10.1001/jama.281.10.908,https://pubmed.ncbi.nlm.nih.gov/10078487/,yes,no,no,no,no,no,no,,,,no,,,,,missed
+E0463,F0048,1999,1990–2009,Assigned vaccination,B01|B05,10493337,10.1097/00006454-199909000-00007,https://pubmed.ncbi.nlm.nih.gov/10493337/,yes,no,no,no,no,no,no,,,,no,,,,,missed
+E0204,F0469,2000,1990–2009,Assigned vaccination,B04,10714435,10.1016/s0165-2478(99)00171-6,https://pubmed.ncbi.nlm.nih.gov/10714435/,yes,no,no,no,no,no,no,,,,no,,,,,missed
+E0376,F0274,2000,1990–2009,Assigned vaccination,B05,10979921,10.1086/315820,https://pubmed.ncbi.nlm.nih.gov/10979921/,yes,no,no,no,no,no,no,,,,no,,,,,missed
+E0445,F0283,2000,1990–2009,Assigned vaccination,B05,10669363,10.1086/315246,https://pubmed.ncbi.nlm.nih.gov/10669363/,yes,no,no,no,no,no,no,,,,no,,,,,missed
+E0557,F0337,2000,1990–2009,Assigned vaccination,B05,18159300,10.1155/2000/602862,https://pubmed.ncbi.nlm.nih.gov/18159300/,yes,no,no,no,no,no,no,,,,no,,,,,missed
+E0070,F0117,2001,1990–2009,Assigned vaccination,B02|B05,11319482,,https://pubmed.ncbi.nlm.nih.gov/11319482/,yes,no,no,no,no,no,no,,,,no,,,,,missed
+E0128,F0015,2001,1990–2009,Assigned vaccination,B01|B05,11715169,10.1590/s1020-49892001001000003,https://pubmed.ncbi.nlm.nih.gov/11715169/,yes,no,no,no,no,no,no,,,,no,,,,,missed
+E0470,F0319,2001,1990–2009,Assigned vaccination,B04|B05,11292151,10.1007/bf03351492,https://pubmed.ncbi.nlm.nih.gov/11292151/,yes,no,no,no,no,no,no,,,,no,,,,,missed
+E0680,F0152,2001,1990–2009,Assigned vaccination,B02,11734734,10.1097/00006454-200108000-00005,https://pubmed.ncbi.nlm.nih.gov/11734734/,yes,no,no,no,no,no,no,,,,no,,,,,missed
+E0653,F0320,2002,1990–2009,Assigned vaccination,B05,11791098,10.1097/00006454-200201000-00010,https://pubmed.ncbi.nlm.nih.gov/11791098/,yes,no,yes,yes,no,yes,yes,vp1,,,yes,PubMed 11791098,full,include,supported,discovery
+E0137,F0201,2003,1990–2009,Assigned vaccination,B04|B05,12804845,10.1016/s0264-410x(03)00251-2,https://pubmed.ncbi.nlm.nih.gov/12804845/,yes,no,no,no,no,no,no,,,,no,,,,,missed
+E0487,F0049,2003,1990–2009,Assigned vaccination,B01,12652385,10.1086/368189,https://pubmed.ncbi.nlm.nih.gov/12652385/,yes,no,no,no,no,no,no,,,,no,,,,,missed
+E0579,F0374,2004,1990–2009,Assigned vaccination,B05,15612969,10.1111/j.1440-1843.2004.00616.x,https://pubmed.ncbi.nlm.nih.gov/15612969/,yes,no,no,no,no,no,no,,,,no,,,,,missed
+E0669,F0210,2004,1990–2009,Assigned vaccination,B05,15572533,10.1183/09031936.04.00060504,https://pubmed.ncbi.nlm.nih.gov/15572533/,yes,no,no,no,no,no,no,,,,no,,,,,missed
+E0643,F0128,2007,1990–2009,Assigned vaccination,B02|B05,17596805,10.1097/inf.0b013e31806166f8,https://pubmed.ncbi.nlm.nih.gov/17596805/,yes,no,no,no,no,no,no,,,,no,,,,,missed
+E0292,F0241,2008,1990–2009,Assigned vaccination,B05,18003811,10.1128/cvi.00316-07,https://pubmed.ncbi.nlm.nih.gov/18003811/,yes,no,no,no,no,no,no,,,,no,,,,,missed
+E0295,F0269,2008,1990–2009,Assigned vaccination,B05,18652550,10.1086/590434,https://pubmed.ncbi.nlm.nih.gov/18652550/,yes,no,no,no,no,no,no,,,,no,,,,,missed
+E0275,F0248,2009,1990–2009,Assigned vaccination,B05,19508159,10.1086/599790,https://pubmed.ncbi.nlm.nih.gov/19508159/,yes,no,no,no,no,no,no,,,,no,,,,,missed
+E0544,F0191,2009,1990–2009,Assigned vaccination,B05,19849996,10.1016/j.vaccine.2009.10.033,https://pubmed.ncbi.nlm.nih.gov/19849996/,yes,no,no,no,no,no,no,,,,no,,,,,missed
+E0634,F0247,2009,1990–2009,Assigned vaccination,B05,19361304,10.1086/598193,https://pubmed.ncbi.nlm.nih.gov/19361304/,yes,no,no,no,no,no,no,,,,no,,,,,missed
+E0631,F0358,2010,2010 onward,Assigned vaccination,B05,20504306,10.1186/1471-2334-10-134,https://pubmed.ncbi.nlm.nih.gov/20504306/,yes,yes,no,yes,no,yes,yes,pm3,,,yes,PubMed 20504306,full,include,supported,discovery
+E0570,F0604,2011,2010 onward,Assigned vaccination,A04,21357945,10.1093/infdis/jiq156,https://pubmed.ncbi.nlm.nih.gov/21357945/,yes,no,yes,yes,no,yes,yes,vp2,data_link,GSE48018 geo_pmids position 1|GSE48023 geo_pmids position 1|GSE48024 geo_pmids position 1,yes,PubMed 21357945,full,include,supported,discovery
+E0583,F0197,2011,2010 onward,Assigned vaccination,B05,21277410,10.1016/j.vaccine.2011.01.039,https://pubmed.ncbi.nlm.nih.gov/21277410/,yes,no,no,no,no,no,no,,,,no,,,,,missed
+E0635,F0027,2011,2010 onward,Assigned vaccination,B01|B05,21835220,10.1016/j.vaccine.2011.07.128,https://pubmed.ncbi.nlm.nih.gov/21835220/,yes,no,no,no,no,no,no,,,,no,,,,,missed
+E0165,F0273,2012,2010 onward,Assigned vaccination,B05,22910287,10.1016/j.vaccine.2012.08.014,https://pubmed.ncbi.nlm.nih.gov/22910287/,yes,no,no,no,no,no,no,,,,no,,,,,missed
+E0303,F0118,2012,2010 onward,Assigned vaccination,B02,22670050,10.1093/cid/cis518,https://pubmed.ncbi.nlm.nih.gov/22670050/,yes,no,no,no,no,no,no,,,,no,,,,,missed
+E0155,F0270,2013,2010 onward,Assigned vaccination,B05,23778938,10.4161/hv.25295,https://pubmed.ncbi.nlm.nih.gov/23778938/,yes,no,no,no,no,no,no,,,,no,,,,,missed
+E0233,F0262,2013,2010 onward,Assigned vaccination,B05,23228813,10.1016/j.vaccine.2012.11.074,https://pubmed.ncbi.nlm.nih.gov/23228813/,yes,no,no,no,no,no,no,,,,no,,,,,missed
+E0239,F0258,2013,2010 onward,Assigned vaccination,B05,23499604,10.1016/j.vaccine.2013.03.008,https://pubmed.ncbi.nlm.nih.gov/23499604/,yes,no,no,no,no,no,no,,,,no,,,,,missed
+E0569,F0316,2013,2010 onward,Assigned vaccination,B05,24016810,10.1016/j.vaccine.2013.08.069,https://pubmed.ncbi.nlm.nih.gov/24016810/,yes,no,no,no,no,no,no,,,,no,,,,,missed
+E0678,F0237,2013,2010 onward,Assigned vaccination,B05,23470848,10.1093/infdis/jit091,https://pubmed.ncbi.nlm.nih.gov/23470848/,yes,no,no,no,no,no,no,,,,no,,,,,missed
+E0036,F0322,2014,2010 onward,Assigned vaccination,B05,25386965,10.1097/inf.0000000000000463,https://pubmed.ncbi.nlm.nih.gov/25386965/,yes,no,no,no,no,no,no,,,,no,,,,,missed
+E0083,F0261,2014,2010 onward,Assigned vaccination,B05,24445833,10.1097/inf.0000000000000254,https://pubmed.ncbi.nlm.nih.gov/24445833/,yes,no,no,no,no,no,no,,,,no,,,,,missed
+E0188,F0332,2014,2010 onward,Assigned vaccination,B05,24828092,10.1128/cvi.00615-13,https://pubmed.ncbi.nlm.nih.gov/24828092/,yes,no,no,no,no,no,no,,,,no,,,,,missed
+E0573,F0313,2014,2010 onward,Assigned vaccination,B05,25223266,10.1016/j.vaccine.2014.08.068,https://pubmed.ncbi.nlm.nih.gov/25223266/,yes,no,no,no,no,no,no,,,,no,,,,,missed
+E0017,F0257,2015,2010 onward,Assigned vaccination,B05,25523718,10.1111/petr.12419,https://pubmed.ncbi.nlm.nih.gov/25523718/,yes,no,yes,yes,no,yes,yes,vp1,,,yes,PubMed 25523718,full,include,supported,discovery
+E0103,F0236,2015,2010 onward,Assigned vaccination,B05,26555348,10.1016/j.vaccine.2015.10.131,https://pubmed.ncbi.nlm.nih.gov/26555348/,yes,no,no,no,no,no,no,,,,no,,,,,missed
+E0111,F0277,2015,2010 onward,Assigned vaccination,B05,25656094,10.1111/nep.12416,https://pubmed.ncbi.nlm.nih.gov/25656094/,yes,no,no,no,no,no,no,,,,no,,,,,missed
+E0469,F0267,2015,2010 onward,Assigned vaccination,B05,26585940,10.1016/j.ijid.2015.11.004,https://pubmed.ncbi.nlm.nih.gov/26585940/,yes,no,no,no,no,no,no,,,,no,,,,,missed
+E0541,F0259,2015,2010 onward,Assigned vaccination,B05,25613721,10.1016/j.vaccine.2015.01.025,https://pubmed.ncbi.nlm.nih.gov/25613721/,yes,no,no,no,no,no,no,,,,no,,,,,missed
+E0028,F0196,2016,2010 onward,Assigned vaccination,B05,27322354,10.1080/21645515.2016.1182270,https://pubmed.ncbi.nlm.nih.gov/27322354/,yes,no,no,no,no,no,no,,,,no,,,,,missed
+E0231,F0266,2016,2010 onward,Assigned vaccination,B05,26705931,10.1016/j.bbmt.2015.12.003,https://pubmed.ncbi.nlm.nih.gov/26705931/,yes,no,yes,yes,no,yes,yes,vp1,,,yes,PubMed 26705931,full,include,set aside,discovery
+E0599,F0369,2016,2010 onward,Assigned vaccination,B05,26407273,10.1093/jpids/piv041,https://pubmed.ncbi.nlm.nih.gov/26407273/,yes,no,no,no,no,no,no,,,,no,,,,,missed
+E0606,F0187,2016,2010 onward,Assigned vaccination,B05,27567493,10.1016/j.vaccine.2016.08.052,https://pubmed.ncbi.nlm.nih.gov/27567493/,yes,no,no,no,no,no,no,,,,no,,,,,missed
+E0699,F0115,2016,2010 onward,Assigned vaccination,B02|B05,27746226,10.1016/s2214-109x(16)30200-5,https://pubmed.ncbi.nlm.nih.gov/27746226/,yes,no,no,no,no,no,no,,,,no,,,,,missed
+E0186,F0323,2017,2010 onward,Assigned vaccination,B05,29100706,10.1016/j.vaccine.2017.10.074,https://pubmed.ncbi.nlm.nih.gov/29100706/,yes,no,no,no,no,no,no,,,,no,,,,,missed
+E0196,F0208,2017,2010 onward,Assigned vaccination,B05,29157960,10.1016/j.vaccine.2017.10.106,https://pubmed.ncbi.nlm.nih.gov/29157960/,yes,no,no,no,no,no,no,,,,no,,,,,missed
+E0627,F0344,2017,2010 onward,Assigned vaccination,B05,28522338,10.1016/s1473-3099(17)30252-9,https://pubmed.ncbi.nlm.nih.gov/28522338/,yes,no,yes,yes,no,yes,yes,vp1,,,yes,PubMed 28522338,full,include,supported,discovery
+E0673,F0263,2017,2010 onward,Assigned vaccination,B05,28700265,10.1080/21645515.2017.1344375,https://pubmed.ncbi.nlm.nih.gov/28700265/,yes,no,no,no,no,no,no,,,,no,,,,,missed
+E0039,F0311,2018,2010 onward,Assigned vaccination,B05,29253089,10.1093/cid/cix1082,https://pubmed.ncbi.nlm.nih.gov/29253089/,yes,no,no,no,no,no,no,,,,no,,,,,missed
+E0206,F0239,2018,2010 onward,Assigned vaccination,B05,29610401,10.1542/peds.2017-3021,https://pubmed.ncbi.nlm.nih.gov/29610401/,yes,no,no,no,no,no,no,,,,no,,,,,missed
+E0442,F0209,2018,2010 onward,Assigned vaccination,B05,29961606,10.1016/j.vaccine.2018.06.036,https://pubmed.ncbi.nlm.nih.gov/29961606/,yes,no,no,no,no,no,no,,,,no,,,,,missed
+E0320,F0215,2019,2010 onward,Assigned vaccination,B05,31431411,10.1016/j.vaccine.2019.08.016,https://pubmed.ncbi.nlm.nih.gov/31431411/,yes,no,no,no,no,no,no,,,,no,,,,,missed
+E0597,F0340,2019,2010 onward,Assigned vaccination,B05,30396317,10.1080/21645515.2018.1536589,https://pubmed.ncbi.nlm.nih.gov/30396317/,yes,no,no,no,no,no,no,,,,no,,,,,missed
+E0050,F0346,2020,2010 onward,Assigned vaccination,B05,32518891,10.1177/2515135520925336,https://pubmed.ncbi.nlm.nih.gov/32518891/,yes,no,no,no,no,no,no,,,,no,,,,,missed
+E0073,F0271,2020,2010 onward,Assigned vaccination,B05,32347785,10.1080/21645515.2020.1721994,https://pubmed.ncbi.nlm.nih.gov/32347785/,yes,no,no,no,no,no,no,,,,no,,,,,missed
+E0225,F0366,2020,2010 onward,Assigned vaccination,B05,31526225,10.1080/21645515.2019.1667202,https://pubmed.ncbi.nlm.nih.gov/31526225/,yes,no,no,no,no,no,no,,,,no,,,,,missed
+E0473,F0246,2020,2010 onward,Assigned vaccination,B05,31635976,10.1016/j.vaccine.2019.10.021,https://pubmed.ncbi.nlm.nih.gov/31635976/,yes,no,no,no,no,no,no,,,,no,,,,,missed
+E0691,F0221,2020,2010 onward,Assigned vaccination,B05,32732142,10.1016/j.vaccine.2020.06.071,https://pubmed.ncbi.nlm.nih.gov/32732142/,yes,no,no,no,no,no,no,,,,no,,,,,missed

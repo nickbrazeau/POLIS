@@ -23,7 +23,7 @@ def check(d, rows):
         if r['study_type'] == 'mixed exposure' and 'influenza' in r['pathogen'].lower()
     }
     require(mixed == {r['accession'] for r in d['hr_mixed']}, 'Check the mixed-exposure decisions')
-    require(set(hr) == set(selected), 'Backbone selection differs from the study metadata')
+    require(set(hr) == set(selected), 'HR-VILAGE selection differs from the study metadata')
     for key, r in selected.items():
         item = hr[key]
         require(item['accession'] == key.split('_')[0], f'{key} accession mismatch')
@@ -50,7 +50,7 @@ def main():
     with urllib.request.urlopen(request, timeout=60) as response:
         rows = list(csv.DictReader(io.TextIOWrapper(response, encoding='utf-8-sig', newline='')))
     counts = check(d, rows)
-    print(f"Checked {len(rows)} study metadata rows at revision {d['snapshot']['backbone_revision']}.")
+    print(f"Checked {len(rows)} study metadata rows at revision {d['snapshot']['hr_vilage_revision']}.")
     print('Inoculation rows by pathogen')
     for key, value in sorted(counts.items()):
         print(f'  {key}  {value}')

@@ -1,0 +1,503 @@
+pmid,url,main_stage,main_status,confirmation,study_ids,reference,in_follow_up,status,reasons,recorded_links,unlinked_notices,incoming_notices,publication_types,response_sha256
+1413525,https://pubmed.ncbi.nlm.nih.gov/1413525/,,,,,,yes,check correction,ErratumIn,,ErratumIn at position 1,,,62ad11913c63f3ca4b2e30258bc423ea5dda221b59ff73fd9a671418361ff320
+2182673,https://pubmed.ncbi.nlm.nih.gov/2182673/,full,include,set aside,P0361,E0471,yes,check correction,ErratumIn,,ErratumIn at position 1,,,e25a8a72d27d255772140fd87ee8d2d90db2ef231d037f35a18d607b85ce2114
+2200894,https://pubmed.ncbi.nlm.nih.gov/2200894/,,,,,,yes,check correction,ErratumIn,,ErratumIn at position 1,,,9185925a0a9111ec11b519b1139e1926ef3ee1a68c414a1d241951623bce1492
+2703026,https://pubmed.ncbi.nlm.nih.gov/2703026/,screen,exclude,,,,no,check correction,ErratumIn,,ErratumIn at position 1,,,e25a8a72d27d255772140fd87ee8d2d90db2ef231d037f35a18d607b85ce2114
+7737874,https://pubmed.ncbi.nlm.nih.gov/7737874/,,,,,,yes,check correction,Corrected and Republished Article|RepublishedFrom,RepublishedFrom 7868350,,,Corrected and Republished Article,9c61b7dbf39c66299a6f44c31f6d9788683be82038d36ab5956ccbcdd875390e
+7868350,https://pubmed.ncbi.nlm.nih.gov/7868350/,,,,,,yes,check version,RepublishedIn,RepublishedIn 7737874,,,,9c61b7dbf39c66299a6f44c31f6d9788683be82038d36ab5956ccbcdd875390e
+7979851,https://pubmed.ncbi.nlm.nih.gov/7979851/,,,,,,yes,check correction,ErratumIn,,ErratumIn at position 1,,,17c3260cf204cbe8acd0a3ea07f47c3ec32b49c447583c79aec0769a9d95b00a
+8879982,https://pubmed.ncbi.nlm.nih.gov/8879982/,,,,,,yes,check correction,ErratumIn,,ErratumIn at position 1,,,5179683e388b78b6aa8f46b660e3fe0f778504db78e47831776f095f06ffe50a
+8892495,https://pubmed.ncbi.nlm.nih.gov/8892495/,,,,,,yes,check correction,ErratumIn,,ErratumIn at position 1,,,5179683e388b78b6aa8f46b660e3fe0f778504db78e47831776f095f06ffe50a
+9179135,https://pubmed.ncbi.nlm.nih.gov/9179135/,,,,,,yes,check correction,ErratumIn,,ErratumIn at position 1,,,8de1edfda9de4777dd6c8d53a6812906386d998cb75bdcba9e7539472a359345
+9366399,https://pubmed.ncbi.nlm.nih.gov/9366399/,,,,,,yes,check correction,ErratumIn,,ErratumIn at position 1,,,691b392af2f099c1e0af9c2542ba2eebd3d40045406c87a11fefe45345f9ed6f
+10403596,https://pubmed.ncbi.nlm.nih.gov/10403596/,,,,,,yes,check correction,ErratumIn,,ErratumIn at position 1,,,376094238a515ad68bc9acd103f7d8a917ffa7b9265dc092ff16edfd2cf42787
+10671339,https://pubmed.ncbi.nlm.nih.gov/10671339/,,,,,,yes,check correction,ErratumIn,,ErratumIn at position 1,,,61fe41ec7b2d4974fa2389c6ac2e93d415209c3c86c6a3139a3eceb2baf6722c
+10796536,https://pubmed.ncbi.nlm.nih.gov/10796536/,,,,,,yes,check version,UpdateIn,UpdateIn 11034684,,UpdateOf 11034684,,c2ea0af50dc8d94ba019d4696f8dc4d8725a0234aa5684cf323bce837e292c7b
+10796625,https://pubmed.ncbi.nlm.nih.gov/10796625/,screen,exclude,,,,no,check version,UpdateIn,UpdateIn 20166059,,,,0698521dff7721dfa5b27495248c625f26489fc490fa7ff6878eb1c6846753a9
+10796628,https://pubmed.ncbi.nlm.nih.gov/10796628/,,,,,,yes,check version,UpdateIn,UpdateIn 11687102,,UpdateOf 11687102,,c2ea0af50dc8d94ba019d4696f8dc4d8725a0234aa5684cf323bce837e292c7b
+10796675,https://pubmed.ncbi.nlm.nih.gov/10796675/,,,,,,yes,check version,UpdateIn,UpdateIn 14973976,,UpdateOf 14973976,,c2ea0af50dc8d94ba019d4696f8dc4d8725a0234aa5684cf323bce837e292c7b
+10796814,https://pubmed.ncbi.nlm.nih.gov/10796814/,,,,,,yes,check version,UpdateIn,UpdateIn 19821281,,UpdateOf 19821281,,c2ea0af50dc8d94ba019d4696f8dc4d8725a0234aa5684cf323bce837e292c7b
+10866439,https://pubmed.ncbi.nlm.nih.gov/10866439/,,,,,,yes,check correction,ErratumIn,,ErratumIn at position 1,,,c2ea0af50dc8d94ba019d4696f8dc4d8725a0234aa5684cf323bce837e292c7b
+11034684,https://pubmed.ncbi.nlm.nih.gov/11034684/,,,,,,yes,check version,UpdateIn|UpdateOf,UpdateIn 15106150|UpdateOf 10796536,,UpdateOf 15106150,,aeebffa0cb78e4d1f694595d143e932aea2b83bf45cdb00c14bc42d7e3bb8393
+11034751,https://pubmed.ncbi.nlm.nih.gov/11034751/,,,,,,yes,check version,UpdateIn,UpdateIn 16437444,,UpdateOf 16437444,,aeebffa0cb78e4d1f694595d143e932aea2b83bf45cdb00c14bc42d7e3bb8393
+11270942,https://pubmed.ncbi.nlm.nih.gov/11270942/,screen,exclude,,,,yes,check correction,ErratumIn,,ErratumIn at position 1,,,b10b00e50c32eda2a186bf049191424bd2652251160dd9c1baf7b6fcf28cafa1
+11555062,https://pubmed.ncbi.nlm.nih.gov/11555062/,,,,,,yes,check correction,ErratumIn,,ErratumIn at position 1,,,ef6fc9404dbc53a90faadf2e8c276a79379e99b8b521521b1e7e698d150132ab
+11687102,https://pubmed.ncbi.nlm.nih.gov/11687102/,,,,,,yes,check version,UpdateIn|UpdateOf,UpdateIn 15266445|UpdateOf 10796628,,UpdateOf 15266445,,ef6fc9404dbc53a90faadf2e8c276a79379e99b8b521521b1e7e698d150132ab
+11745362,https://pubmed.ncbi.nlm.nih.gov/11745362/,,,,,,yes,check correction,ErratumIn,,ErratumIn at position 1,,,ef6fc9404dbc53a90faadf2e8c276a79379e99b8b521521b1e7e698d150132ab
+12136133,https://pubmed.ncbi.nlm.nih.gov/12136133/,,,,,,yes,check correction,ErratumIn,,ErratumIn at position 1,,,336195e72830e0c1b918de3291ff3e5793ef5273abca02baf0b3b49774dfe305
+12236277,https://pubmed.ncbi.nlm.nih.gov/12236277/,,,,,,yes,check correction,ErratumIn,,ErratumIn at position 1,,,336195e72830e0c1b918de3291ff3e5793ef5273abca02baf0b3b49774dfe305
+12519624,https://pubmed.ncbi.nlm.nih.gov/12519624/,,,,,,yes,check version,UpdateIn,UpdateIn 16034918,,UpdateOf 16034918,,336195e72830e0c1b918de3291ff3e5793ef5273abca02baf0b3b49774dfe305
+12612580,https://pubmed.ncbi.nlm.nih.gov/12612580/,,,,,E0283,no,check correction,ErratumIn,ErratumIn 38600358,,,,db6d8dde7e2baf717acf41455e0d6a001564c71ba082263ef59e2f7712bac87b
+12899570,https://pubmed.ncbi.nlm.nih.gov/12899570/,,,,,,yes,check correction,ErratumIn,,ErratumIn at position 1,,,4c956867795ef7165aa20641efca0a2c16e63fc398affd3e1fc4b5f01e7a5c64
+12917931,https://pubmed.ncbi.nlm.nih.gov/12917931/,,,,,,yes,check version,UpdateIn,UpdateIn 17253479,,,,4c956867795ef7165aa20641efca0a2c16e63fc398affd3e1fc4b5f01e7a5c64
+14687309,https://pubmed.ncbi.nlm.nih.gov/14687309/,,,,,,yes,check correction,ErratumIn,,ErratumIn at position 1,,,d03394f49617e6429fb78a873ff2f8d309c431eb71f6896dfe8e237a0a3aa1ae
+14973976,https://pubmed.ncbi.nlm.nih.gov/14973976/,,,,,,yes,check version,UpdateIn|UpdateOf,UpdateIn 16855981|UpdateOf 10796675,,UpdateOf 16855981,,d03394f49617e6429fb78a873ff2f8d309c431eb71f6896dfe8e237a0a3aa1ae
+15071282,https://pubmed.ncbi.nlm.nih.gov/15071282/,,,,,E0056,yes,check correction,ErratumIn,,ErratumIn at position 1,,,0d90ac222504c9c8e44fda5c8fbf0144da06d6ed93844f3d12a494126b979a47
+15106150,https://pubmed.ncbi.nlm.nih.gov/15106150/,,,,,,yes,check version,UpdateIn|UpdateOf,UpdateIn 18425863|UpdateOf 11034684,,UpdateOf 18425863,,feb35cea1ad51abfc242ebd325d02d372dace04b8dbcea059ea34e832abcfc12
+15149789,https://pubmed.ncbi.nlm.nih.gov/15149789/,full,include,supported,P0304,,yes,check correction,ErratumIn,,ErratumIn at position 1,,,0d90ac222504c9c8e44fda5c8fbf0144da06d6ed93844f3d12a494126b979a47
+15266445,https://pubmed.ncbi.nlm.nih.gov/15266445/,,,,,,yes,check version,UpdateIn|UpdateOf,UpdateIn 17443504|UpdateOf 11687102,,UpdateOf 17443504,,feb35cea1ad51abfc242ebd325d02d372dace04b8dbcea059ea34e832abcfc12
+15534165,https://pubmed.ncbi.nlm.nih.gov/15534165/,,,,,,yes,check correction,ErratumIn,,ErratumIn at position 1,,,8779572df2c16bb08973475ff3b3c83a828c99b6a2462852268aee7e2b00b587
+15767623,https://pubmed.ncbi.nlm.nih.gov/15767623/,,,,,E0301,no,check correction,ErratumIn,,ErratumIn at position 1,,,2b5ac07a262e227cec820009272d4cd737be57c7c8523b03674e2ec277f41eaf
+15824067,https://pubmed.ncbi.nlm.nih.gov/15824067/,,,,,,yes,suspended,Retracted Publication|RetractionIn,RetractionIn 22596273,,,Retracted Publication,9a48417f3f1dacf6a5816e99b569c4454704a9bbf4bfd9c1075124e6c9ea6ed0
+16034918,https://pubmed.ncbi.nlm.nih.gov/16034918/,,,,,,yes,check version,UpdateIn|UpdateOf,UpdateIn 29342498|UpdateOf 12519624,,UpdateOf 29342498,,11fdab58b94e0c1fb9d798a97f0b39663d6a07b1222d15f87bf851902c10edc3
+16104444,https://pubmed.ncbi.nlm.nih.gov/16104444/,,,,,E0108,yes,check correction,ErratumIn,,ErratumIn at position 1,,,2b5ac07a262e227cec820009272d4cd737be57c7c8523b03674e2ec277f41eaf
+16198765,https://pubmed.ncbi.nlm.nih.gov/16198765/,,,,,,yes,check correction,ErratumIn,,ErratumIn at position 1,,,5c4dd893aa068da03b0f983271b0fbaa2cf5d897f7631e6f10979cfdf669ffb1
+16333007,https://pubmed.ncbi.nlm.nih.gov/16333007/,,,,,,yes,check correction,ErratumIn,,ErratumIn at position 1,,,5c4dd893aa068da03b0f983271b0fbaa2cf5d897f7631e6f10979cfdf669ffb1
+16437444,https://pubmed.ncbi.nlm.nih.gov/16437444/,,,,,,yes,check version,UpdateIn|UpdateOf,UpdateIn 29943802|UpdateOf 11034751,,UpdateOf 29943802,,99bee08a877c5f0402a6f6309344c6b3e0ef6b4af5a04d2062305c76a20e5758
+16437500,https://pubmed.ncbi.nlm.nih.gov/16437500/,,,,,,yes,check version,UpdateIn,UpdateIn 18425905,,UpdateOf 18425905,,99bee08a877c5f0402a6f6309344c6b3e0ef6b4af5a04d2062305c76a20e5758
+16651286,https://pubmed.ncbi.nlm.nih.gov/16651286/,,,,,E0458,no,check correction,ErratumIn,,ErratumIn at position 1,,,859d2f3a68e819575727f666a32f90868ca1e82d1970ef1dbef2467464b2f02f
+16855981,https://pubmed.ncbi.nlm.nih.gov/16855981/,,,,,,yes,check version,UpdateIn|UpdateOf,UpdateIn 19588329|UpdateOf 14973976,,UpdateOf 19588329,,e959f17e3e52ed81c9ee55b90518512f153d1f2f1fe4d387820feae4dffc2356
+16856068,https://pubmed.ncbi.nlm.nih.gov/16856068/,,,,,,yes,check version,UpdateIn,UpdateIn 20166072,,UpdateOf 20166072,,e959f17e3e52ed81c9ee55b90518512f153d1f2f1fe4d387820feae4dffc2356
+16856082,https://pubmed.ncbi.nlm.nih.gov/16856082/,,,,,,yes,check version,UpdateIn,UpdateIn 20166073,,UpdateOf 20166073,,e959f17e3e52ed81c9ee55b90518512f153d1f2f1fe4d387820feae4dffc2356
+16982936,https://pubmed.ncbi.nlm.nih.gov/16982936/,,,,,,yes,check correction,ErratumIn,,ErratumIn at position 1,,,e959f17e3e52ed81c9ee55b90518512f153d1f2f1fe4d387820feae4dffc2356
+17010820,https://pubmed.ncbi.nlm.nih.gov/17010820/,,,,,,yes,check correction,ErratumIn,,ErratumIn at position 1,,,f75591c80af7060e84b68783904c0ac3f6b5631f05078af534d8dd106cd9ceee
+17021999,https://pubmed.ncbi.nlm.nih.gov/17021999/,,,,,,yes,check correction,ErratumIn,,ErratumIn at position 1,,,f75591c80af7060e84b68783904c0ac3f6b5631f05078af534d8dd106cd9ceee
+17064823,https://pubmed.ncbi.nlm.nih.gov/17064823/,,,,,,yes,check correction,ErratumIn,,ErratumIn at position 1,,,f75591c80af7060e84b68783904c0ac3f6b5631f05078af534d8dd106cd9ceee
+17301299,https://pubmed.ncbi.nlm.nih.gov/17301299/,,,,,E0244,yes,check correction,ErratumIn,,ErratumIn at position 1,,,8a9b00c786720232f5073537ecbd74d8574ff2396552066ea013f5bec057146a
+17375072,https://pubmed.ncbi.nlm.nih.gov/17375072/,,,,,,yes,check correction,ErratumIn,,ErratumIn at position 1,,,b4ae305703c04c3583d1e966add2c919b47a573f8e42ff7f400c1c6be92f7700
+17443504,https://pubmed.ncbi.nlm.nih.gov/17443504/,,,,,,yes,check version,UpdateIn|UpdateOf,UpdateIn 20614424|UpdateOf 15266445,,UpdateOf 20614424,,b4ae305703c04c3583d1e966add2c919b47a573f8e42ff7f400c1c6be92f7700
+17636836,https://pubmed.ncbi.nlm.nih.gov/17636836/,,,,,,yes,check version,UpdateOf,,UpdateOf at position 1,,,a51c597f9953f745688ee2bf3bfcdeaa91492fb38aa88e7eec35d4b648a583cb
+17943895,https://pubmed.ncbi.nlm.nih.gov/17943895/,,,,,,yes,check version,UpdateIn,UpdateIn 20091588,,UpdateOf 20091588,,a51c597f9953f745688ee2bf3bfcdeaa91492fb38aa88e7eec35d4b648a583cb
+18184632,https://pubmed.ncbi.nlm.nih.gov/18184632/,,,,,,yes,check correction,ErratumIn,,ErratumIn at position 1,,,8de35b185239c3eac9f2f267289fc07d6b9ef818575ee993aeb813227bf82bd3
+18425863,https://pubmed.ncbi.nlm.nih.gov/18425863/,,,,,,yes,check version,UpdateIn|UpdateOf,UpdateIn 23450529|UpdateOf 15106150,,UpdateOf 23450529,,8252976033babf6426db7deb7dcf2e9f6306dd95ed6b32893c909783bfccc203
+18425905,https://pubmed.ncbi.nlm.nih.gov/18425905/,,,,,,yes,check version,UpdateIn|UpdateOf,UpdateIn 22895945|UpdateOf 16437500,,UpdateOf 22895945,,8252976033babf6426db7deb7dcf2e9f6306dd95ed6b32893c909783bfccc203
+18594319,https://pubmed.ncbi.nlm.nih.gov/18594319/,,,,,,yes,check correction,ErratumIn,,ErratumIn at position 1,,,6caddd962e42adf73fa84822d3e0976c8846e93747dc0ce9fd3a0d33f477d030
+18625625,https://pubmed.ncbi.nlm.nih.gov/18625625/,,,,,,yes,check correction,ErratumIn,,ErratumIn at position 1,,,6caddd962e42adf73fa84822d3e0976c8846e93747dc0ce9fd3a0d33f477d030
+18646119,https://pubmed.ncbi.nlm.nih.gov/18646119/,,,,,,yes,check version,UpdateIn,UpdateIn 25940444,,UpdateOf 25940444,,b3f9d9b2caad3d79e72fb9f443bc298f243ac114bc54c1c0a21ae122191bff74
+18799552,https://pubmed.ncbi.nlm.nih.gov/18799552/,,,,,E0048,yes,check correction,ErratumIn,,ErratumIn at position 1,,,6fab2d1b1a486920786270dfb6279140c2659b6b84425bd5787a26c47eaa08de
+18817518,https://pubmed.ncbi.nlm.nih.gov/18817518/,,,,,,yes,check correction,ErratumIn,,ErratumIn at position 1,,,b3f9d9b2caad3d79e72fb9f443bc298f243ac114bc54c1c0a21ae122191bff74
+18930093,https://pubmed.ncbi.nlm.nih.gov/18930093/,,,,,E0190,yes,check correction,ErratumIn,,ErratumIn at position 1,,,37bd3829753df8b0b6ee26c1f9e374283c69accbed9196b1549dff9415855176
+19124371,https://pubmed.ncbi.nlm.nih.gov/19124371/,,,,,,yes,check correction,ErratumIn,,ErratumIn at position 1,,,3f59a5edb29d36c5389d3d48428f93112cf103cc2787e33fb2b7fd9b28426106
+19197383,https://pubmed.ncbi.nlm.nih.gov/19197383/,,,,,,yes,check correction,ErratumIn,,ErratumIn at position 1,,,3f59a5edb29d36c5389d3d48428f93112cf103cc2787e33fb2b7fd9b28426106
+19370631,https://pubmed.ncbi.nlm.nih.gov/19370631/,,,,,,yes,check version,UpdateOf,UpdateOf 17443619,,,,3b38f502a819bf2f7ee49c6b84a53c967611e6649a4970c6d27415ac1a16d581
+19370636,https://pubmed.ncbi.nlm.nih.gov/19370636/,screen,exclude,,,,yes,check version,UpdateIn,UpdateIn 23904194,,UpdateOf 23904194,,37bd3829753df8b0b6ee26c1f9e374283c69accbed9196b1549dff9415855176
+19404874,https://pubmed.ncbi.nlm.nih.gov/19404874/,screen,exclude,,,,no,check correction,ErratumIn,,ErratumIn at position 1,,,37bd3829753df8b0b6ee26c1f9e374283c69accbed9196b1549dff9415855176
+19423869,https://pubmed.ncbi.nlm.nih.gov/19423869/,screen,exclude,,,,no,check correction,ErratumIn,,ErratumIn at position 1,,,37bd3829753df8b0b6ee26c1f9e374283c69accbed9196b1549dff9415855176
+19487948,https://pubmed.ncbi.nlm.nih.gov/19487948/,,,,,,yes,check correction,ErratumIn,ErratumIn 29958191,,,,2c810ab61909053430771907361bd98ba094f59578a29c6b09c76e5c84c1261a
+19588329,https://pubmed.ncbi.nlm.nih.gov/19588329/,,,,,,yes,check version,UpdateIn|UpdateOf,UpdateIn 23235586|UpdateOf 16855981,,UpdateOf 23235586,,2c810ab61909053430771907361bd98ba094f59578a29c6b09c76e5c84c1261a
+19588375,https://pubmed.ncbi.nlm.nih.gov/19588375/,,,,,,yes,check version,UpdateIn,UpdateIn 22513932,,,,2c810ab61909053430771907361bd98ba094f59578a29c6b09c76e5c84c1261a
+19673651,https://pubmed.ncbi.nlm.nih.gov/19673651/,,,,,,yes,check correction,ErratumIn,,ErratumIn at position 1,,,f1241bc3655f13f7db641be5f0d21893cabebc9206ed353f6e2c851ac54e84b6
+19798682,https://pubmed.ncbi.nlm.nih.gov/19798682/,,,,,,yes,check correction,ErratumIn,,ErratumIn at position 1,,,f1241bc3655f13f7db641be5f0d21893cabebc9206ed353f6e2c851ac54e84b6
+19818846,https://pubmed.ncbi.nlm.nih.gov/19818846/,,,,,,yes,check correction,ErratumIn,,ErratumIn at position 1,,,f1241bc3655f13f7db641be5f0d21893cabebc9206ed353f6e2c851ac54e84b6
+19821281,https://pubmed.ncbi.nlm.nih.gov/19821281/,,,,,,yes,check version,UpdateIn|UpdateOf,UpdateIn 24604671|UpdateOf 10796814,,UpdateOf 24604671,,f1241bc3655f13f7db641be5f0d21893cabebc9206ed353f6e2c851ac54e84b6
+20018364,https://pubmed.ncbi.nlm.nih.gov/20018364/,,,,,,yes,check correction,ErratumIn,,ErratumIn at position 1,,,a8591ce4457994c12fb5ef108716c33ff6a36de8bb59a6826ceeb6c702155085
+20091588,https://pubmed.ncbi.nlm.nih.gov/20091588/,,,,,,yes,check version,UpdateIn|UpdateOf,UpdateIn 21735402|UpdateOf 17943895,,UpdateOf 21735402,,92fe02cd168ebaa612276a13876e2281f17ce830e94e4ac41a6b44bd098f9c5a
+20102734,https://pubmed.ncbi.nlm.nih.gov/20102734/,,,,,,yes,check correction,ErratumIn,,ErratumIn at position 1,,,92fe02cd168ebaa612276a13876e2281f17ce830e94e4ac41a6b44bd098f9c5a
+20166072,https://pubmed.ncbi.nlm.nih.gov/20166072/,,,,,,yes,check version,UpdateIn|UpdateOf,UpdateIn 29388197|UpdateOf 16856068,,UpdateOf 29388197,,92fe02cd168ebaa612276a13876e2281f17ce830e94e4ac41a6b44bd098f9c5a
+20166073,https://pubmed.ncbi.nlm.nih.gov/20166073/,,,,,,yes,check version,UpdateIn|UpdateOf,UpdateIn 23881655|UpdateOf 16856082,,UpdateOf 23881655,,92fe02cd168ebaa612276a13876e2281f17ce830e94e4ac41a6b44bd098f9c5a
+20377741,https://pubmed.ncbi.nlm.nih.gov/20377741/,,,,,,yes,check correction,ErratumIn,,ErratumIn at position 1,,,4e4a555dc8b185e7aa9dbffff37e2a5802b29aeb893dbf2aaf84f320bffa0d96
+20462659,https://pubmed.ncbi.nlm.nih.gov/20462659/,,,,,,yes,suspended,Retracted Publication|RetractionIn,RetractionIn 20964248,,,Retracted Publication,a20466f9c9344dab7df28d92e45cd8185916c91d7fd4e00872d207152511f795
+20495156,https://pubmed.ncbi.nlm.nih.gov/20495156/,,,,,,yes,check correction,ErratumIn,,ErratumIn at position 1,,,a20466f9c9344dab7df28d92e45cd8185916c91d7fd4e00872d207152511f795
+20614424,https://pubmed.ncbi.nlm.nih.gov/20614424/,,,,,,yes,check version,UpdateIn|UpdateOf,UpdateIn 24623315|UpdateOf 17443504,,UpdateOf 24623315,,9e2e86d8b45984e0412a8dc2641705a90f6b72f75294f409807e59a67abe907a
+20824843,https://pubmed.ncbi.nlm.nih.gov/20824843/,,,,,,yes,check version,UpdateIn,UpdateIn 24999919,,UpdateOf 24999919,,9e2e86d8b45984e0412a8dc2641705a90f6b72f75294f409807e59a67abe907a
+20883966,https://pubmed.ncbi.nlm.nih.gov/20883966/,,,,,,yes,check correction,ErratumIn,,ErratumIn at position 1,,,b7408f103f9d9a71f3a1984f2be5f69004a2d2a213c6af6326f54ac624c73d0e
+21151563,https://pubmed.ncbi.nlm.nih.gov/21151563/,full,include,set aside,P0348,,yes,suspended,ExpressionOfConcernIn,ExpressionOfConcernIn 22685513,,,,2df7f8b886f613309fa3850f385b9829fddad8b8eaa90886255a146f8af108fc
+21270336,https://pubmed.ncbi.nlm.nih.gov/21270336/,,,,,,yes,check correction,ErratumIn,,ErratumIn at position 1,,,1fafc0931bb3c310606f8ce2387f0e582788bc6e35f914489b89a85b346ac32d
+21550310,https://pubmed.ncbi.nlm.nih.gov/21550310/,,,,,,yes,check correction,ErratumIn,,ErratumIn at position 1,,,0db68729439c8cd530508c180a3fe5a981557677dc940b78e143da4bec6e6aa6
+21554915,https://pubmed.ncbi.nlm.nih.gov/21554915/,full,include,set aside,P0355,,yes,check correction,ErratumIn,ErratumIn 23387064,,ErratumFor 23387064,,2df7f8b886f613309fa3850f385b9829fddad8b8eaa90886255a146f8af108fc
+21672004,https://pubmed.ncbi.nlm.nih.gov/21672004/,,,,,,yes,check correction,ErratumIn,,ErratumIn at position 1,,,66681efb904b132db947bdeffd1410952007bfc1f4bb59c9bceaeaca09ddbb8a
+21735402,https://pubmed.ncbi.nlm.nih.gov/21735402/,,,,,,yes,check version,UpdateIn|UpdateOf,UpdateIn 33215698|UpdateOf 20091588,,UpdateOf 33215698,,bb1bc725fa3f90178dd344777bb6d85bb7aaee82aafce0dac1b842bdeebb27bf
+21849283,https://pubmed.ncbi.nlm.nih.gov/21849283/,screen,exclude,,,,no,check correction,ErratumIn,,ErratumIn at position 1,,,13581b10fb5e443ed534c641766c6e54e7d7a43aedbf76165ff458c5b8074fb2
+21983214,https://pubmed.ncbi.nlm.nih.gov/21983214/,,,,,,yes,check correction,ErratumIn,,ErratumIn at position 1,,,5597a501a7e03624817e77ec8c26bfb3b2cc6955b7639208e3c8c308212bbe51
+22032844,https://pubmed.ncbi.nlm.nih.gov/22032844/,,,,,,yes,check correction,ErratumIn,,ErratumIn at position 1,,,5597a501a7e03624817e77ec8c26bfb3b2cc6955b7639208e3c8c308212bbe51
+22231357,https://pubmed.ncbi.nlm.nih.gov/22231357/,,,,,,yes,check correction,ErratumIn,,ErratumIn at position 1,,,6c8487ea0d441dc784ef1dd2b04d722b5b4c44c06d870a85e18c60792ea3c3e1
+22363775,https://pubmed.ncbi.nlm.nih.gov/22363775/,,,,,,yes,check correction,ErratumIn,,ErratumIn at position 1,,,cf6062bef4fe24541afd781d30e85777b64bb1484d4d7f7dec8399fef1590697
+22371002,https://pubmed.ncbi.nlm.nih.gov/22371002/,,,,,,yes,check correction,ErratumIn,,ErratumIn at position 1,,,cf6062bef4fe24541afd781d30e85777b64bb1484d4d7f7dec8399fef1590697
+22441650,https://pubmed.ncbi.nlm.nih.gov/22441650/,full,include,supported,P0005,,yes,check correction,ErratumIn,ErratumIn 31120522,,ErratumFor 31120522,,1330fcb91ab54dcc91c56680f3c4af1c06d539cb7d86d367d07535267a9a4e1b
+22615311,https://pubmed.ncbi.nlm.nih.gov/22615311/,,,,,,yes,check correction,ErratumIn,,ErratumIn at position 1,,,790a55c41bb08d73f1ef50af3097c741974f4360a815847893f237ac47257378
+22682289,https://pubmed.ncbi.nlm.nih.gov/22682289/,,,,,,yes,check correction,ErratumIn,,ErratumIn at position 1,,,46c2747ee28436c3424ba361283a618970b64a0e3530f9e2b0f8a0e68eaecb19
+22895945,https://pubmed.ncbi.nlm.nih.gov/22895945/,,,,,,yes,check version,UpdateIn|UpdateOf,UpdateIn 29388195|UpdateOf 18425905,,UpdateOf 29388195,,c41d2c6e63b0050604193ab881c18f113f00b849694b2584c6e9d4b0e735e095
+22895958,https://pubmed.ncbi.nlm.nih.gov/22895958/,,,,,,yes,check version,UpdateOf,,UpdateOf at position 1,,,c41d2c6e63b0050604193ab881c18f113f00b849694b2584c6e9d4b0e735e095
+23092876,https://pubmed.ncbi.nlm.nih.gov/23092876/,,,,,,yes,check correction,ErratumIn,ErratumIn 28148692,,,,be3880620e5807a5e460be2882d8750f7dc4f43234453c65eb2e8e53589c7c94
+23176882,https://pubmed.ncbi.nlm.nih.gov/23176882/,,,,,,yes,check correction,ErratumIn,,ErratumIn at position 1|ErratumIn at position 2,,,be3880620e5807a5e460be2882d8750f7dc4f43234453c65eb2e8e53589c7c94
+23235586,https://pubmed.ncbi.nlm.nih.gov/23235586/,,,,,,yes,check version,UpdateIn|UpdateOf,UpdateIn 25629583|UpdateOf 19588329,,UpdateOf 25629583,,5bf45a088f4dcc390e9fd1499b68cfcc40d62d4f592467bbfb2e4b5f8518a307
+23329681,https://pubmed.ncbi.nlm.nih.gov/23329681/,screen,exclude,,,,no,check correction,ErratumIn,,ErratumIn at position 1,,,78724b3b8fd22a0ec328ea4182d74ad28f8907d099a9d44cee058dafb6000118
+23362618,https://pubmed.ncbi.nlm.nih.gov/23362618/,,,,,,yes,check correction,ErratumIn,,ErratumIn at position 1,,,ddf62f0d94ce5371fea7e09fd5bc12f1ef30d1c9de54dbb5d54d652fbb0515e7
+23387064,https://pubmed.ncbi.nlm.nih.gov/23387064/,,,,,,yes,notice,ErratumFor|Published Erratum,ErratumFor 21554915,,,Published Erratum,ddf62f0d94ce5371fea7e09fd5bc12f1ef30d1c9de54dbb5d54d652fbb0515e7
+23388195,https://pubmed.ncbi.nlm.nih.gov/23388195/,,,,,,yes,check correction,ErratumIn,ErratumIn 23427201,,,,ddf62f0d94ce5371fea7e09fd5bc12f1ef30d1c9de54dbb5d54d652fbb0515e7
+23390249,https://pubmed.ncbi.nlm.nih.gov/23390249/,,,,,,yes,check correction,ErratumIn,,ErratumIn at position 1,,,ddf62f0d94ce5371fea7e09fd5bc12f1ef30d1c9de54dbb5d54d652fbb0515e7
+23437033,https://pubmed.ncbi.nlm.nih.gov/23437033/,screen,exclude,,,,no,check correction,ErratumIn,,ErratumIn at position 1,,,78724b3b8fd22a0ec328ea4182d74ad28f8907d099a9d44cee058dafb6000118
+23450529,https://pubmed.ncbi.nlm.nih.gov/23450529/,,,,,,yes,check version,UpdateOf,UpdateOf 18425863,,,,ddf62f0d94ce5371fea7e09fd5bc12f1ef30d1c9de54dbb5d54d652fbb0515e7
+23591775,https://pubmed.ncbi.nlm.nih.gov/23591775/,full,include,set aside,P0384,E0596,no,check correction,ErratumIn,,ErratumIn at position 1|ErratumIn at position 2,,,2cf3ae39b183c6e11fcd93ee8a76998b955b7cad67914be72388097c78651401
+23728640,https://pubmed.ncbi.nlm.nih.gov/23728640/,,,,,,yes,check version,UpdateIn|UpdateOf,UpdateIn 26144877|UpdateOf 16235306,,UpdateOf 26144877,,4f5086c87f8ece82b4fa0c63cac8ee0d2b3178ef51666d949e57cbbdfe940f52
+23847058,https://pubmed.ncbi.nlm.nih.gov/23847058/,,,,,E0193,yes,check correction,ErratumIn,,ErratumIn at position 1,,,2cf3ae39b183c6e11fcd93ee8a76998b955b7cad67914be72388097c78651401
+23878721,https://pubmed.ncbi.nlm.nih.gov/23878721/,full,include,supported,P0392,E0152,no,check correction,ErratumIn,ErratumIn 27576045,,,,2cf3ae39b183c6e11fcd93ee8a76998b955b7cad67914be72388097c78651401
+23881153,https://pubmed.ncbi.nlm.nih.gov/23881153/,screen,exclude,,,,no,check correction,ErratumIn,,ErratumIn at position 1,,,2cf3ae39b183c6e11fcd93ee8a76998b955b7cad67914be72388097c78651401
+23881655,https://pubmed.ncbi.nlm.nih.gov/23881655/,,,,,,yes,check version,UpdateIn|UpdateOf,UpdateIn 27251461|UpdateOf 20166073,,UpdateOf 27251461,,9e4e42aa355e40487dcceed21402f6678493f7523a3306983d4a3dbe3fd67796
+23904194,https://pubmed.ncbi.nlm.nih.gov/23904194/,screen,exclude,,,,yes,check version,UpdateOf,UpdateOf 19370636,,,,740cfab8386731017887c8c3b5d04084f123566834d5aa395852c7fa55fb9017
+24105764,https://pubmed.ncbi.nlm.nih.gov/24105764/,screen,exclude,,,,no,check correction,ErratumIn,,ErratumIn at position 1,,,740cfab8386731017887c8c3b5d04084f123566834d5aa395852c7fa55fb9017
+24134219,https://pubmed.ncbi.nlm.nih.gov/24134219/,,,,,E0226,no,check correction,ErratumIn,ErratumIn 27995693,,,,740cfab8386731017887c8c3b5d04084f123566834d5aa395852c7fa55fb9017
+24147076,https://pubmed.ncbi.nlm.nih.gov/24147076/,,,,,,yes,check correction,ErratumIn,,ErratumIn at position 1,,,b09d5f9f8d941ee9c3666bd64a7c0288ff1ed47af80f02cdb0f9d71735801596
+24166741,https://pubmed.ncbi.nlm.nih.gov/24166741/,,,,,,yes,check version,UpdateIn,UpdateIn 29388675,,UpdateOf 29388675,,b09d5f9f8d941ee9c3666bd64a7c0288ff1ed47af80f02cdb0f9d71735801596
+24170085,https://pubmed.ncbi.nlm.nih.gov/24170085/,,,,,,yes,check correction,ErratumIn,,ErratumIn at position 1,,,b09d5f9f8d941ee9c3666bd64a7c0288ff1ed47af80f02cdb0f9d71735801596
+24176616,https://pubmed.ncbi.nlm.nih.gov/24176616/,screen,exclude,,,,no,check correction,ErratumIn,,ErratumIn at position 1,,,740cfab8386731017887c8c3b5d04084f123566834d5aa395852c7fa55fb9017
+24358269,https://pubmed.ncbi.nlm.nih.gov/24358269/,,,,,,yes,check correction,ErratumIn,,ErratumIn at position 1,,,4d2042251600cfc63bfd6f338df0406446ee1aff0ba507c8d75e3530fb5dbcc2
+24475246,https://pubmed.ncbi.nlm.nih.gov/24475246/,screen,exclude,,,,no,check correction,ErratumIn,,ErratumIn at position 1,,,bc5f8dcf4f4408e358f1ca74eec83edd0ff7d4204c375f2d04e61f0167fd6f90
+24553294,https://pubmed.ncbi.nlm.nih.gov/24553294/,,,,,,yes,check correction,ErratumIn,,ErratumIn at position 1,,,c5a6b2ab490032137c5007b2d10341a66a42855d36937cf4a69f619fbf429bdb
+24604671,https://pubmed.ncbi.nlm.nih.gov/24604671/,,,,,,yes,check version,UpdateOf,UpdateOf 19821281,,,,c5a6b2ab490032137c5007b2d10341a66a42855d36937cf4a69f619fbf429bdb
+24604819,https://pubmed.ncbi.nlm.nih.gov/24604819/,,,,,,yes,check correction,ErratumIn,,ErratumIn at position 1,,,c5a6b2ab490032137c5007b2d10341a66a42855d36937cf4a69f619fbf429bdb
+24623315,https://pubmed.ncbi.nlm.nih.gov/24623315/,,,,,,yes,check version,UpdateIn|UpdateOf,UpdateIn 29388196|UpdateOf 20614424,,UpdateOf 29388196,,c5a6b2ab490032137c5007b2d10341a66a42855d36937cf4a69f619fbf429bdb
+24696098,https://pubmed.ncbi.nlm.nih.gov/24696098/,,,,,,yes,check version,UpdateIn|UpdateOf,UpdateIn 31135969|UpdateOf 19370566,,UpdateOf 31135969,,c5a6b2ab490032137c5007b2d10341a66a42855d36937cf4a69f619fbf429bdb
+24725414,https://pubmed.ncbi.nlm.nih.gov/24725414/,full,include,set aside,P0406,E0349,yes,check correction,ErratumIn,,ErratumIn at position 1,,,c82937c918a1fd2a8351b8ca184a54120dd775dac6dd13344917609a360d19fe
+24910991,https://pubmed.ncbi.nlm.nih.gov/24910991/,,,,,,yes,check correction,ErratumIn,,ErratumIn at position 1,,,b0b4627e3e312af44e6d5194954670b53fc51ddbc397b60af210948e508b031c
+24999919,https://pubmed.ncbi.nlm.nih.gov/24999919/,,,,,,yes,check version,UpdateIn|UpdateOf,UpdateIn 29845606|UpdateOf 20824843,,UpdateOf 29845606,,6e2f683a1fe2aaeeffed5292148e5cf897445e93ce3395545f57bc273d295678
+25197278,https://pubmed.ncbi.nlm.nih.gov/25197278/,screen,exclude,,,,no,check correction,ErratumIn,ErratumIn 39104793,,,,c33abb180dfe13984f3310f49a0c40491797c8c4bb2b519d290a5b887dc64607
+25233282,https://pubmed.ncbi.nlm.nih.gov/25233282/,,,,,,yes,check correction,ErratumIn,,ErratumIn at position 1,,,4da673071d90b6619bdbb876ee01771f6947a3ac672e519ba23e48492350cea4
+25629583,https://pubmed.ncbi.nlm.nih.gov/25629583/,,,,,,yes,check version,UpdateOf,UpdateOf 23235586,,,,dcb5a4bb6ba672ae8cf2686e5d6ec8011f31b246c67f2514ca11507c950ddac9
+25672568,https://pubmed.ncbi.nlm.nih.gov/25672568/,,,,,,yes,check correction,ErratumIn,ErratumIn 25749223,ErratumIn at position 1,,,cb9ceb7dda5b015dc127c614ed0bc56837a32aa0c51f0e100477a325540625b3
+25699182,https://pubmed.ncbi.nlm.nih.gov/25699182/,,,,,,yes,check correction,ErratumIn,ErratumIn 25859388,,,,cb9ceb7dda5b015dc127c614ed0bc56837a32aa0c51f0e100477a325540625b3
+25706537,https://pubmed.ncbi.nlm.nih.gov/25706537/,full,include,set aside,P0416,,no,check correction,ErratumIn,ErratumIn 25822497,,,,078e5be8347f31101e1f73c225234e27c25c4fd6711e0c289a7e2f95ec0fd618
+25803008,https://pubmed.ncbi.nlm.nih.gov/25803008/,,,,,,yes,check version,UpdateIn,UpdateIn 29039160,,UpdateOf 29039160,,989537e4ab2ff91d9b9396d6d0da39c872d759f9f6fa3681fc4841fade526aab
+25940444,https://pubmed.ncbi.nlm.nih.gov/25940444/,,,,,,yes,check version,UpdateOf,UpdateOf 18646119,,,,acb8a58d970aa05fc5b4f3950a6b0280bece8552755e3a06102b985ed5c506fd
+26012956,https://pubmed.ncbi.nlm.nih.gov/26012956/,,,,,,yes,check correction,ErratumIn,ErratumIn 26936072,,,,acb8a58d970aa05fc5b4f3950a6b0280bece8552755e3a06102b985ed5c506fd
+26053679,https://pubmed.ncbi.nlm.nih.gov/26053679/,,,,,,yes,check correction,ErratumIn,ErratumIn 26107633,,ErratumFor 26107633,,acb8a58d970aa05fc5b4f3950a6b0280bece8552755e3a06102b985ed5c506fd
+26059051,https://pubmed.ncbi.nlm.nih.gov/26059051/,,,,,,yes,check version,UpdateOf,,UpdateOf at position 1,,,acb8a58d970aa05fc5b4f3950a6b0280bece8552755e3a06102b985ed5c506fd
+26080370,https://pubmed.ncbi.nlm.nih.gov/26080370/,,,,,,yes,check correction,ErratumIn,ErratumIn 31269213,,,,acb8a58d970aa05fc5b4f3950a6b0280bece8552755e3a06102b985ed5c506fd
+26107625,https://pubmed.ncbi.nlm.nih.gov/26107625/,,,,,,yes,check correction,ErratumIn,ErratumIn 27658259,,,,df0eb976f001b24101c35652640740a343049419eedaec97a80460370b094777
+26107633,https://pubmed.ncbi.nlm.nih.gov/26107633/,,,,,,yes,notice,ErratumFor|Published Erratum,ErratumFor 26053679,,,Published Erratum,df0eb976f001b24101c35652640740a343049419eedaec97a80460370b094777
+26111238,https://pubmed.ncbi.nlm.nih.gov/26111238/,,,,,,yes,check correction,ErratumIn,ErratumIn 26132773,,,,df0eb976f001b24101c35652640740a343049419eedaec97a80460370b094777
+26111374,https://pubmed.ncbi.nlm.nih.gov/26111374/,,,,,,yes,check correction,ErratumIn,ErratumIn 26295484,,,,df0eb976f001b24101c35652640740a343049419eedaec97a80460370b094777
+26131806,https://pubmed.ncbi.nlm.nih.gov/26131806/,,,,,,yes,check correction,ErratumIn,,ErratumIn at position 1,,,df0eb976f001b24101c35652640740a343049419eedaec97a80460370b094777
+26144877,https://pubmed.ncbi.nlm.nih.gov/26144877/,,,,,,yes,check version,UpdateOf,UpdateOf 23728640,,,,df0eb976f001b24101c35652640740a343049419eedaec97a80460370b094777
+26687547,https://pubmed.ncbi.nlm.nih.gov/26687547/,screen,exclude,,,,no,check correction,ErratumIn,ErratumIn 26957359,,,,824305fa36cbad165abdac63e948ab16efeec2a6ea3a8e1357b8d418aadb90f0
+26710263,https://pubmed.ncbi.nlm.nih.gov/26710263/,screen,exclude,,,,yes,notice,ErratumFor,,ErratumFor at position 1,,,824305fa36cbad165abdac63e948ab16efeec2a6ea3a8e1357b8d418aadb90f0
+26761707,https://pubmed.ncbi.nlm.nih.gov/26761707/,full,include,supported,P0035,E0670,yes,check correction,ErratumIn,ErratumIn 27280602,,ErratumFor 27280602,,824305fa36cbad165abdac63e948ab16efeec2a6ea3a8e1357b8d418aadb90f0
+26878114,https://pubmed.ncbi.nlm.nih.gov/26878114/,,,,,,yes,check correction,ErratumIn,ErratumIn 33239822,,,,f7eba3dcb82d8e95669aea303bb9cedfff60df1c9b79f609409a0032c89712e7
+26912624,https://pubmed.ncbi.nlm.nih.gov/26912624/,screen,exclude,,,,no,check correction,ErratumIn,ErratumIn 38819164,,,,824305fa36cbad165abdac63e948ab16efeec2a6ea3a8e1357b8d418aadb90f0
+27129425,https://pubmed.ncbi.nlm.nih.gov/27129425/,,,,,,yes,check correction,ErratumIn,ErratumIn 27543455,,,,2262ea3ed7aad1ccb4d17c89e370ae2ccce150525664d6b4ffaebb65232e2a4e
+27247344,https://pubmed.ncbi.nlm.nih.gov/27247344/,,,,,,yes,check correction,ErratumIn,ErratumIn 27697891,,,,6d631afef56c9b87131487e68eaed7b76a408f487931e624bdc871373ab1a1ff
+27251461,https://pubmed.ncbi.nlm.nih.gov/27251461/,,,,,,yes,check version,UpdateIn|UpdateOf,UpdateIn 40013540|UpdateOf 23881655,,UpdateOf 40013540,,6d631afef56c9b87131487e68eaed7b76a408f487931e624bdc871373ab1a1ff
+27251567,https://pubmed.ncbi.nlm.nih.gov/27251567/,,,,,,yes,check correction,ErratumIn,ErratumIn 27373485,,,,6d631afef56c9b87131487e68eaed7b76a408f487931e624bdc871373ab1a1ff
+27280602,https://pubmed.ncbi.nlm.nih.gov/27280602/,full,exclude,,P0035,,no,notice,ErratumFor|Published Erratum,ErratumFor 26761707,,,Published Erratum,34d1138ac49c957c85d9f26023949ef6026e6e06ba0e0ea9220037c5049d39ee
+27545762,https://pubmed.ncbi.nlm.nih.gov/27545762/,,,,,,yes,check version,UpdateOf,,UpdateOf at position 1,,,fb5f983d85f5ffe6b82a05ef6533a361c00bb2c482fa328713a16d7f3daf6ecb
+27724865,https://pubmed.ncbi.nlm.nih.gov/27724865/,,,,,,yes,check correction,ErratumIn,ErratumIn 27989234,,,,5e3c85d623e26b4ac9fe88b20d0af45f7bc2db55d0f71871844be5ebebc99903
+28017403,https://pubmed.ncbi.nlm.nih.gov/28017403/,,,,,,yes,check correction,ErratumIn,ErratumIn 28024962|ErratumIn 28170333,,,,bee9088ef59d697d0e42a000ff2ba54398b200ccb7c88383aad167a5f395f02b
+28017428,https://pubmed.ncbi.nlm.nih.gov/28017428/,,,,,,yes,check correction,ErratumIn,ErratumIn 32473877,,,,bee9088ef59d697d0e42a000ff2ba54398b200ccb7c88383aad167a5f395f02b
+28162825,https://pubmed.ncbi.nlm.nih.gov/28162825/,,,,,,yes,check correction,ErratumIn,ErratumIn 28457674,,,,0f67a212cbdf6711c569c5be1a3fd18bd84de83586c0abc6ecd37f5fc9feff28
+28251891,https://pubmed.ncbi.nlm.nih.gov/28251891/,,,,,,yes,check correction,ErratumIn,ErratumIn 28277219,,,,0f67a212cbdf6711c569c5be1a3fd18bd84de83586c0abc6ecd37f5fc9feff28
+28424686,https://pubmed.ncbi.nlm.nih.gov/28424686/,screen,exclude,,,,no,check correction,ErratumIn,ErratumIn 30131811,,,,43eb5fb47018d268ea3c51724bdec434fd36d5690649e0b07870d4b158868a4f
+28455520,https://pubmed.ncbi.nlm.nih.gov/28455520/,,,,,,yes,check correction,ErratumIn,ErratumIn 31594990,,,,b0c76207e15afbba17d0f1a62b89bf013ed9eb64e9be35a158949888e2650629
+28457665,https://pubmed.ncbi.nlm.nih.gov/28457665/,,,,,,yes,check correction,ErratumIn,ErratumIn 35921837,,ErratumFor 35921837,,b0c76207e15afbba17d0f1a62b89bf013ed9eb64e9be35a158949888e2650629
+28463499,https://pubmed.ncbi.nlm.nih.gov/28463499/,,,,,,yes,check correction,ErratumIn,ErratumIn 28654238,,,,b0c76207e15afbba17d0f1a62b89bf013ed9eb64e9be35a158949888e2650629
+28558777,https://pubmed.ncbi.nlm.nih.gov/28558777/,,,,,,yes,check correction,ErratumIn,ErratumIn 28629336,,,,dcf6013970ea211df0e3e47e0f54225d57ecf27c83badab92028b6099fe332b7
+28562111,https://pubmed.ncbi.nlm.nih.gov/28562111/,,,,,,yes,check correction,ErratumIn,ErratumIn 28714787,,,,dcf6013970ea211df0e3e47e0f54225d57ecf27c83badab92028b6099fe332b7
+28584855,https://pubmed.ncbi.nlm.nih.gov/28584855/,,,,,,yes,check correction,ErratumIn,ErratumIn 29404379,,,,dcf6013970ea211df0e3e47e0f54225d57ecf27c83badab92028b6099fe332b7
+28739603,https://pubmed.ncbi.nlm.nih.gov/28739603/,,,,,,yes,check correction,ErratumIn,ErratumIn 28827449,,,,c11406b686542272e4b12055fe13e8351c2733d76c83d0400bae5111f849d7d1
+28823248,https://pubmed.ncbi.nlm.nih.gov/28823248/,,,,,,yes,suspended,Retracted Publication|RetractionIn,RetractionIn 30098597,,,Retracted Publication,c11406b686542272e4b12055fe13e8351c2733d76c83d0400bae5111f849d7d1
+28914750,https://pubmed.ncbi.nlm.nih.gov/28914750/,,,,,E0263,yes,check correction,ErratumIn,ErratumIn 29762387,,,,cec384943da44215d9b89507c59b63eb2934783ee65e0fdb75dcd922f92a6e0e
+29039160,https://pubmed.ncbi.nlm.nih.gov/29039160/,,,,,,yes,check version,UpdateOf,UpdateOf 25803008,,,,f349004870dfb9d8e593d2034dc85a938099c2908323da7adcba1f081a3c0c80
+29342498,https://pubmed.ncbi.nlm.nih.gov/29342498/,,,,,,yes,check version,UpdateOf,UpdateOf 16034918,,,,4203b062f7818fbf119d633c0758396c51a34ab8e53446f4ecb0babf26995039
+29388195,https://pubmed.ncbi.nlm.nih.gov/29388195/,,,,,,yes,check version,UpdateOf,UpdateOf 22895945,,,,4203b062f7818fbf119d633c0758396c51a34ab8e53446f4ecb0babf26995039
+29388196,https://pubmed.ncbi.nlm.nih.gov/29388196/,,,,,,yes,check version,UpdateOf,UpdateOf 24623315,,,,4203b062f7818fbf119d633c0758396c51a34ab8e53446f4ecb0babf26995039
+29388197,https://pubmed.ncbi.nlm.nih.gov/29388197/,,,,,,yes,check version,UpdateOf,UpdateOf 20166072,,,,4203b062f7818fbf119d633c0758396c51a34ab8e53446f4ecb0babf26995039
+29388675,https://pubmed.ncbi.nlm.nih.gov/29388675/,,,,,,yes,check version,UpdateOf,UpdateOf 24166741,,,,4203b062f7818fbf119d633c0758396c51a34ab8e53446f4ecb0babf26995039
+29424779,https://pubmed.ncbi.nlm.nih.gov/29424779/,,,,,,yes,check correction,ErratumIn,ErratumIn 30829752,,,,4203b062f7818fbf119d633c0758396c51a34ab8e53446f4ecb0babf26995039
+29447357,https://pubmed.ncbi.nlm.nih.gov/29447357/,,,,,,yes,check correction,ErratumIn,ErratumIn 30942383,,,,4203b062f7818fbf119d633c0758396c51a34ab8e53446f4ecb0babf26995039
+29519670,https://pubmed.ncbi.nlm.nih.gov/29519670/,,,,,,yes,check correction,ErratumIn,ErratumIn 29735416,,,,43f927a23cf0bc72ae29ae151bca88fe3a41a667d47205c91d8d596c31c74026
+29845606,https://pubmed.ncbi.nlm.nih.gov/29845606/,,,,,,yes,check version,UpdateOf,UpdateOf 24999919,,,,03439ebee26ed5ac7e7fca35b4187516ff5403824c5f5d3af18f1666022047dd
+29902052,https://pubmed.ncbi.nlm.nih.gov/29902052/,screen,exclude,,,,no,notice,ErratumFor|Published Erratum,ErratumFor 28358524,,,Published Erratum,b19120fd2ff34033ceee507b2cfcd9487e90531b913e18877d9e70182d70eabc
+29943802,https://pubmed.ncbi.nlm.nih.gov/29943802/,,,,,,yes,check version,UpdateOf,UpdateOf 16437444,,,,03439ebee26ed5ac7e7fca35b4187516ff5403824c5f5d3af18f1666022047dd
+29961833,https://pubmed.ncbi.nlm.nih.gov/29961833/,,,,,,yes,check correction,ErratumIn,ErratumIn 30169867,,,,03439ebee26ed5ac7e7fca35b4187516ff5403824c5f5d3af18f1666022047dd
+30131880,https://pubmed.ncbi.nlm.nih.gov/30131880/,full,include,set aside,P0479,,yes,check correction,ErratumIn,ErratumIn 30245861,,,,b19120fd2ff34033ceee507b2cfcd9487e90531b913e18877d9e70182d70eabc
+30223475,https://pubmed.ncbi.nlm.nih.gov/30223475/,,,,,,yes,check correction,ErratumIn,ErratumIn 30486441,,,,33acc7c52511594e71ddd739e5658100e8bf201d206f8541f4ddff43089b76d8
+30369932,https://pubmed.ncbi.nlm.nih.gov/30369932/,,,,,,yes,check correction,ErratumIn,ErratumIn 36341429,,,,c9bc5f4ba2f4bc2674edbbacc6b3f78f541b8048473500376b11b475ac03d75e
+30393473,https://pubmed.ncbi.nlm.nih.gov/30393473/,screen,exclude,,,,no,notice,ErratumFor|Published Erratum,ErratumFor 29760700,,,Published Erratum,013c84e6ad7c0d196968c2a4994605ecc9ce64aae5f4c58c51a567a26f669775
+30425995,https://pubmed.ncbi.nlm.nih.gov/30425995/,screen,exclude,,,,no,check correction,ErratumIn,ErratumIn 30723721,,,,013c84e6ad7c0d196968c2a4994605ecc9ce64aae5f4c58c51a567a26f669775
+30496437,https://pubmed.ncbi.nlm.nih.gov/30496437/,,,,,,yes,check correction,ErratumIn,ErratumIn 30951599,,,,eaf5eb34d0007a103044218e286c85732cb311eb60c68e3bffc0ca46b0fd6c14
+30530581,https://pubmed.ncbi.nlm.nih.gov/30530581/,,,,,,yes,check correction,ErratumIn,ErratumIn 30819718,,,,eaf5eb34d0007a103044218e286c85732cb311eb60c68e3bffc0ca46b0fd6c14
+30553695,https://pubmed.ncbi.nlm.nih.gov/30553695/,,,,,,yes,check correction,ErratumIn,ErratumIn 31003828,,,,eaf5eb34d0007a103044218e286c85732cb311eb60c68e3bffc0ca46b0fd6c14
+30566567,https://pubmed.ncbi.nlm.nih.gov/30566567/,,,,,E0147,no,check correction,ErratumIn,ErratumIn 30753352,,,,013c84e6ad7c0d196968c2a4994605ecc9ce64aae5f4c58c51a567a26f669775
+30648228,https://pubmed.ncbi.nlm.nih.gov/30648228/,,,,,,yes,check correction,ErratumIn,ErratumIn 30810910,,,,eaf5eb34d0007a103044218e286c85732cb311eb60c68e3bffc0ca46b0fd6c14
+30745147,https://pubmed.ncbi.nlm.nih.gov/30745147/,,,,,E0061,yes,check correction,ErratumIn,ErratumIn 36509639,,ErratumFor 36509639,,d1d3b874221378ae6ae0f36fb99ffd7254845441d467ca41623fe6c631bdec39
+30933856,https://pubmed.ncbi.nlm.nih.gov/30933856/,,,,,,yes,check correction,ErratumIn,ErratumIn 31839177,,ErratumFor 31839177,,bec35571e37c0cc282a338c154925b1ecb6b62f9b9323eaed1448e5204de0ce4
+31002409,https://pubmed.ncbi.nlm.nih.gov/31002409/,,,,,,yes,check correction,ErratumIn,ErratumIn 32091147,,,,bec35571e37c0cc282a338c154925b1ecb6b62f9b9323eaed1448e5204de0ce4
+31008712,https://pubmed.ncbi.nlm.nih.gov/31008712/,,,,,,yes,check correction,ErratumIn,ErratumIn 32379698,,,,bec35571e37c0cc282a338c154925b1ecb6b62f9b9323eaed1448e5204de0ce4
+31102782,https://pubmed.ncbi.nlm.nih.gov/31102782/,,,,,,yes,check correction,ErratumIn,ErratumIn 31904565,,,,bec35571e37c0cc282a338c154925b1ecb6b62f9b9323eaed1448e5204de0ce4
+31120522,https://pubmed.ncbi.nlm.nih.gov/31120522/,full,unavailable,,,,no,notice,ErratumFor|Published Erratum,ErratumFor 22441650,,,Published Erratum,d1d3b874221378ae6ae0f36fb99ffd7254845441d467ca41623fe6c631bdec39
+31135969,https://pubmed.ncbi.nlm.nih.gov/31135969/,,,,,,yes,check version,UpdateIn|UpdateOf,UpdateIn 33231293|UpdateOf 24696098,,UpdateOf 33231293,,8a0373486a03244e6993d67b9aefab26552acdf2309d805d2ca5cdf87145d033
+31216350,https://pubmed.ncbi.nlm.nih.gov/31216350/,screen,exclude,,,,no,notice,ErratumFor|Published Erratum,ErratumFor 31091283,,,Published Erratum,d1d3b874221378ae6ae0f36fb99ffd7254845441d467ca41623fe6c631bdec39
+31312529,https://pubmed.ncbi.nlm.nih.gov/31312529/,full,include,set aside,P0494,,no,check correction,ErratumIn,ErratumIn 31428462,,,,573f8d0ac762fb7fbe2c88f4328fae4cb1c5743b0983ffd43f4de0e89720b388
+31370782,https://pubmed.ncbi.nlm.nih.gov/31370782/,screen,exclude,,,,no,check correction,ErratumIn,ErratumIn 33357216,,,,573f8d0ac762fb7fbe2c88f4328fae4cb1c5743b0983ffd43f4de0e89720b388
+31372959,https://pubmed.ncbi.nlm.nih.gov/31372959/,,,,,,yes,check correction,ErratumIn,ErratumIn 31761991,,,,ba88c7f3943e16e74f40fee0adee4fbc822bacef3f58f411f57a347870b1c439
+31527787,https://pubmed.ncbi.nlm.nih.gov/31527787/,screen,exclude,,,,no,check correction,ErratumIn,ErratumIn 31827237,,ErratumFor 31827237,,573f8d0ac762fb7fbe2c88f4328fae4cb1c5743b0983ffd43f4de0e89720b388
+31555138,https://pubmed.ncbi.nlm.nih.gov/31555138/,,,,,,yes,check correction,ErratumIn,ErratumIn 31649544,,,,4fb0be6bf71799885e19ec7dafe100982f02bad04406bd76aff31ae43df5d429
+31571862,https://pubmed.ncbi.nlm.nih.gov/31571862/,,,,,,yes,suspended,Retracted Publication|RetractionIn,RetractionIn 38650838,,,Retracted Publication,4fb0be6bf71799885e19ec7dafe100982f02bad04406bd76aff31ae43df5d429
+31827237,https://pubmed.ncbi.nlm.nih.gov/31827237/,screen,exclude,,,,no,notice,ErratumFor|Published Erratum,ErratumFor 31527787,,,Published Erratum,dbafaefbc29f7bd609a5606eb2b8dc431445973c817e16ab0dc7ccf336545740
+31839177,https://pubmed.ncbi.nlm.nih.gov/31839177/,,,,,,yes,notice,ErratumFor|Published Erratum,ErratumFor 30933856,,,Published Erratum,25a4a37f7e389a6008f7d1f628b3125d4fa7726c191b90c7d3297caacaa48186
+31885556,https://pubmed.ncbi.nlm.nih.gov/31885556/,,,,,,yes,check correction,ErratumIn,ErratumIn 33293953,,,,25a4a37f7e389a6008f7d1f628b3125d4fa7726c191b90c7d3297caacaa48186
+31978259,https://pubmed.ncbi.nlm.nih.gov/31978259/,,,,,,yes,check version,UpdateOf,,UpdateOf at position 1,,,25a4a37f7e389a6008f7d1f628b3125d4fa7726c191b90c7d3297caacaa48186
+31983473,https://pubmed.ncbi.nlm.nih.gov/31983473/,,,,,,yes,check correction,ErratumIn,ErratumIn 32444163,,,,25a4a37f7e389a6008f7d1f628b3125d4fa7726c191b90c7d3297caacaa48186
+32060419,https://pubmed.ncbi.nlm.nih.gov/32060419/,,,,,,yes,check correction,ErratumIn,ErratumIn 32494049,,,,1cb4141bc713508e4becf1a60867e43b5bf7c62726cb376353e7e704df8197d2
+32078591,https://pubmed.ncbi.nlm.nih.gov/32078591/,,,,,,yes,check correction,ErratumIn,ErratumIn 32214078,,,,1cb4141bc713508e4becf1a60867e43b5bf7c62726cb376353e7e704df8197d2
+32081953,https://pubmed.ncbi.nlm.nih.gov/32081953/,screen,exclude,,,,no,check correction,ErratumIn,ErratumIn 32198442,,,,242f2b5e0c069e18b08ca3fa7c334b2bea3fe9656b3030fc3b2a056be383cb5d
+32101559,https://pubmed.ncbi.nlm.nih.gov/32101559/,screen,exclude,,,,no,check correction,ErratumIn,ErratumIn 32339202,,,,242f2b5e0c069e18b08ca3fa7c334b2bea3fe9656b3030fc3b2a056be383cb5d
+32139794,https://pubmed.ncbi.nlm.nih.gov/32139794/,screen,exclude,,,,no,notice,ErratumFor|Published Erratum,ErratumFor 32042001,,,Published Erratum,242f2b5e0c069e18b08ca3fa7c334b2bea3fe9656b3030fc3b2a056be383cb5d
+32213332,https://pubmed.ncbi.nlm.nih.gov/32213332/,,,,,,yes,check correction,ErratumIn,ErratumIn 32224309,,,,336129c20777627b8105e636178552479bc11b1472b4afb53bd3e7d316a8c4b1
+32320003,https://pubmed.ncbi.nlm.nih.gov/32320003/,screen,exclude,,,,no,check correction,ErratumIn,ErratumIn 32330939,,,,242f2b5e0c069e18b08ca3fa7c334b2bea3fe9656b3030fc3b2a056be383cb5d
+32363221,https://pubmed.ncbi.nlm.nih.gov/32363221/,,,,,,yes,check correction,ErratumIn,ErratumIn 32572377,,,,336129c20777627b8105e636178552479bc11b1472b4afb53bd3e7d316a8c4b1
+32399480,https://pubmed.ncbi.nlm.nih.gov/32399480/,screen,exclude,,,,no,check correction,ErratumIn,ErratumIn 32904817,,ErratumFor 32904817,,242f2b5e0c069e18b08ca3fa7c334b2bea3fe9656b3030fc3b2a056be383cb5d
+32511497,https://pubmed.ncbi.nlm.nih.gov/32511497/,screen,exclude,,,,no,check version,UpdateIn,UpdateIn 32855547,,,,242f2b5e0c069e18b08ca3fa7c334b2bea3fe9656b3030fc3b2a056be383cb5d
+32601207,https://pubmed.ncbi.nlm.nih.gov/32601207/,screen,exclude,,,,no,check correction,ErratumIn,ErratumIn 32900961,,ErratumFor 32900961,,f89d796b133aed193b25fbfd4b70bfee308fb5c99d7783ab360066b8b0e18383
+32743571,https://pubmed.ncbi.nlm.nih.gov/32743571/,,,,,,yes,check version,UpdateIn,UpdateIn 33232870,,,,379cdd39260653d27748f0e4f180a195d4fcd8752eb1f4ba842528cef6c0805f
+32743603,https://pubmed.ncbi.nlm.nih.gov/32743603/,screen,exclude,,,,no,check version,UpdateIn,UpdateIn 33597532,,UpdateOf 33597532,,f89d796b133aed193b25fbfd4b70bfee308fb5c99d7783ab360066b8b0e18383
+32766572,https://pubmed.ncbi.nlm.nih.gov/32766572/,,,,,,yes,check version,UpdateIn,UpdateIn 33348607,,UpdateOf 33348607,,379cdd39260653d27748f0e4f180a195d4fcd8752eb1f4ba842528cef6c0805f
+32817314,https://pubmed.ncbi.nlm.nih.gov/32817314/,,,,,,yes,check correction,ErratumIn,ErratumIn 33837741,,,,379cdd39260653d27748f0e4f180a195d4fcd8752eb1f4ba842528cef6c0805f
+32900961,https://pubmed.ncbi.nlm.nih.gov/32900961/,screen,exclude,,,,no,notice,ErratumFor|Published Erratum,ErratumFor 32601207,,,Published Erratum,f89d796b133aed193b25fbfd4b70bfee308fb5c99d7783ab360066b8b0e18383
+32904817,https://pubmed.ncbi.nlm.nih.gov/32904817/,screen,exclude,,,,no,notice,ErratumFor|Published Erratum,ErratumFor 32399480,,,Published Erratum,f89d796b133aed193b25fbfd4b70bfee308fb5c99d7783ab360066b8b0e18383
+32908992,https://pubmed.ncbi.nlm.nih.gov/32908992/,screen,exclude,,,,no,check version,UpdateIn,UpdateIn 33141180,,UpdateOf 33141180,,f89d796b133aed193b25fbfd4b70bfee308fb5c99d7783ab360066b8b0e18383
+33006609,https://pubmed.ncbi.nlm.nih.gov/33006609/,,,,,,yes,check correction,ErratumIn,ErratumIn 33377143,,,,6410ccf461a1f81b8114e9001e142d235e01b4cf4667b00bd298aa2fd5f2de12
+33079199,https://pubmed.ncbi.nlm.nih.gov/33079199/,,,,,,yes,check correction,ErratumIn,ErratumIn 33226426,,,,f51640bb53ba4718b0931d7e97f892acb71b49c64933ea2897c88aedcb848b8a
+33106810,https://pubmed.ncbi.nlm.nih.gov/33106810/,screen,exclude,,,,no,check version,UpdateIn,UpdateIn 33464672,,,,8654a2cb7d3f3640b6bd5914f63463ecef1046737cfbcd65232dc297bb281ef3
+33106813,https://pubmed.ncbi.nlm.nih.gov/33106813/,,,,,,yes,check version,UpdateIn,UpdateIn 33760821,,UpdateOf 33760821,,f51640bb53ba4718b0931d7e97f892acb71b49c64933ea2897c88aedcb848b8a
+33110761,https://pubmed.ncbi.nlm.nih.gov/33110761/,screen,exclude,,,,no,check correction,ErratumIn,ErratumIn 34956840,,,,8654a2cb7d3f3640b6bd5914f63463ecef1046737cfbcd65232dc297bb281ef3
+33141180,https://pubmed.ncbi.nlm.nih.gov/33141180/,screen,exclude,,,,no,check version,UpdateOf,UpdateOf 32908992,,,,8654a2cb7d3f3640b6bd5914f63463ecef1046737cfbcd65232dc297bb281ef3
+33215698,https://pubmed.ncbi.nlm.nih.gov/33215698/,,,,,,yes,check version,UpdateIn|UpdateOf,UpdateIn 36715243|UpdateOf 21735402,,UpdateOf 36715243,,0e56e0255228ba6f6648852c5be0cf3e12f80d7f134c63ce9b220933531157c0
+33231293,https://pubmed.ncbi.nlm.nih.gov/33231293/,,,,,,yes,check version,UpdateOf,UpdateOf 31135969,,,,0e56e0255228ba6f6648852c5be0cf3e12f80d7f134c63ce9b220933531157c0
+33268521,https://pubmed.ncbi.nlm.nih.gov/33268521/,,,,,,yes,check correction,ErratumIn,ErratumIn 36165629,,,,0e56e0255228ba6f6648852c5be0cf3e12f80d7f134c63ce9b220933531157c0
+33348607,https://pubmed.ncbi.nlm.nih.gov/33348607/,,,,,,yes,check version,UpdateOf,UpdateOf 32766572,,,,0e56e0255228ba6f6648852c5be0cf3e12f80d7f134c63ce9b220933531157c0
+33397387,https://pubmed.ncbi.nlm.nih.gov/33397387/,,,,,,yes,check version,UpdateOf,UpdateOf 32995778,,,,0e56e0255228ba6f6648852c5be0cf3e12f80d7f134c63ce9b220933531157c0
+33469600,https://pubmed.ncbi.nlm.nih.gov/33469600/,,,,,,yes,check version,UpdateIn,UpdateIn 34572438,,,,b8c1880ba92621e9f48ae3cf6bb21a2aff88bc3d9a8435b5ba3a0eefef13041e
+33485888,https://pubmed.ncbi.nlm.nih.gov/33485888/,,,,,,yes,check correction,ErratumIn,ErratumIn 38458006,,,,b8c1880ba92621e9f48ae3cf6bb21a2aff88bc3d9a8435b5ba3a0eefef13041e
+33563754,https://pubmed.ncbi.nlm.nih.gov/33563754/,,,,,E0091,no,check correction,ErratumIn,ErratumIn 34183423,,,,8654a2cb7d3f3640b6bd5914f63463ecef1046737cfbcd65232dc297bb281ef3
+33578007,https://pubmed.ncbi.nlm.nih.gov/33578007/,,,,,,yes,check correction,ErratumIn,ErratumIn 34411947,,,,ea5dee2f2a04246d550b693a184a9fcc94e2d95adfd20580c4a5eaf2f8e4a1f2
+33594366,https://pubmed.ncbi.nlm.nih.gov/33594366/,,,,,,yes,check version,UpdateIn,UpdateIn 33873199,,,,ea5dee2f2a04246d550b693a184a9fcc94e2d95adfd20580c4a5eaf2f8e4a1f2
+33597532,https://pubmed.ncbi.nlm.nih.gov/33597532/,screen,exclude,,,,no,check version,UpdateOf,UpdateOf 32743603,,,,8654a2cb7d3f3640b6bd5914f63463ecef1046737cfbcd65232dc297bb281ef3
+33632249,https://pubmed.ncbi.nlm.nih.gov/33632249/,full,exclude,,P0019,,no,check correction,ErratumIn,ErratumIn 33722237,,ErratumFor 33722237,,8654a2cb7d3f3640b6bd5914f63463ecef1046737cfbcd65232dc297bb281ef3
+33688682,https://pubmed.ncbi.nlm.nih.gov/33688682/,,,,,,yes,check version,UpdateIn,UpdateIn 37098954,,UpdateOf 37098954,,ea5dee2f2a04246d550b693a184a9fcc94e2d95adfd20580c4a5eaf2f8e4a1f2
+33722237,https://pubmed.ncbi.nlm.nih.gov/33722237/,full,exclude,,,,no,notice,ErratumFor|Published Erratum,ErratumFor 33632249,,,Published Erratum,0370b35bc14a954c4ded532b2e8d27220c9e1e3f5dfef5504a860995e0eef2a9
+33747167,https://pubmed.ncbi.nlm.nih.gov/33747167/,screen,exclude,,,,no,suspended,Retracted Publication|RetractionIn,RetractionIn 40787595,,,Retracted Publication,0370b35bc14a954c4ded532b2e8d27220c9e1e3f5dfef5504a860995e0eef2a9
+33760821,https://pubmed.ncbi.nlm.nih.gov/33760821/,,,,,,yes,check version,UpdateOf,UpdateOf 33106813,,,,0a16a1214b090267429ff88114bf72c72fe1c1538b312a09bf4b9047fa43cdf0
+33767257,https://pubmed.ncbi.nlm.nih.gov/33767257/,,,,,,yes,check correction,ErratumIn,ErratumIn 34193891,,,,0a16a1214b090267429ff88114bf72c72fe1c1538b312a09bf4b9047fa43cdf0
+34013285,https://pubmed.ncbi.nlm.nih.gov/34013285/,,,,,,yes,check version,UpdateIn,UpdateIn 34035003,,,,be84c7be3d5e24c93badfbee9de1da006ffb7e7a1f99df60995a161fb3cebcce
+34013294,https://pubmed.ncbi.nlm.nih.gov/34013294/,,,,,,yes,check version,UpdateIn,UpdateIn 34702753,,UpdateOf 34702753,,be84c7be3d5e24c93badfbee9de1da006ffb7e7a1f99df60995a161fb3cebcce
+34076628,https://pubmed.ncbi.nlm.nih.gov/34076628/,,,,,,yes,check version,UpdateOf,,UpdateOf at position 1,,,be84c7be3d5e24c93badfbee9de1da006ffb7e7a1f99df60995a161fb3cebcce
+34127978,https://pubmed.ncbi.nlm.nih.gov/34127978/,,,,,,yes,check version,UpdateIn,UpdateIn 34489131,,,,19fc859e94fcb6f790388a044a3931fa9b368ec29a4cfca81016c3406c73e4b4
+34192524,https://pubmed.ncbi.nlm.nih.gov/34192524/,screen,exclude,,,,no,suspended,Retracted Publication|RetractionIn,,RetractionIn at position 1,,Retracted Publication,0370b35bc14a954c4ded532b2e8d27220c9e1e3f5dfef5504a860995e0eef2a9
+34215337,https://pubmed.ncbi.nlm.nih.gov/34215337/,,,,,,yes,check version,UpdateOf,UpdateOf 33330855,,,,19fc859e94fcb6f790388a044a3931fa9b368ec29a4cfca81016c3406c73e4b4
+34267228,https://pubmed.ncbi.nlm.nih.gov/34267228/,,,,,,yes,check correction,ErratumIn,ErratumIn 36418329,,,,8a0877369804fc01bca19530d70e9cba3ef1291227df15016421fce48c6e8435
+34341793,https://pubmed.ncbi.nlm.nih.gov/34341793/,screen,exclude,,,,no,check version,UpdateIn,UpdateIn 35164569,,UpdateOf 35164569,,0370b35bc14a954c4ded532b2e8d27220c9e1e3f5dfef5504a860995e0eef2a9
+34352228,https://pubmed.ncbi.nlm.nih.gov/34352228/,,,,,E0632,no,check version,UpdateOf,UpdateOf 33619488,,,,0370b35bc14a954c4ded532b2e8d27220c9e1e3f5dfef5504a860995e0eef2a9
+34584422,https://pubmed.ncbi.nlm.nih.gov/34584422/,,,,,,yes,check correction,ErratumIn,ErratumIn 34703241,,,,b6f17bcbb77644344ac9a16bdda3c70d972b81ec6065b4fb94989a249bc5485c
+34630986,https://pubmed.ncbi.nlm.nih.gov/34630986/,,,,,,yes,suspended,Retracted Publication|RetractionIn,RetractionIn 37946930,,,Retracted Publication,bf6c29d04ccc14fed5e87afa4f490eb63c9b17f6e19ad4104030dd5300492e7a
+34693241,https://pubmed.ncbi.nlm.nih.gov/34693241/,,,,,,yes,check correction,ErratumIn,ErratumIn 36992679,,,,bf6c29d04ccc14fed5e87afa4f490eb63c9b17f6e19ad4104030dd5300492e7a
+34702753,https://pubmed.ncbi.nlm.nih.gov/34702753/,,,,,,yes,check version,UpdateOf,UpdateOf 34013294,,,,bf6c29d04ccc14fed5e87afa4f490eb63c9b17f6e19ad4104030dd5300492e7a
+34845453,https://pubmed.ncbi.nlm.nih.gov/34845453/,screen,exclude,,,,no,check version,UpdateIn,UpdateIn 36032397,,,,3172f5b172ae39a71dfa416f9386771f8ce142fa5bbb4e6be2d7b0510cec36c4
+34865624,https://pubmed.ncbi.nlm.nih.gov/34865624/,,,,,,yes,check correction,ErratumIn,ErratumIn 39030469,,,,0a9db2a60693e88a782cf7a2aaeffebeca28f3274ecc1ee5fb13aa969cbf7578
+35018380,https://pubmed.ncbi.nlm.nih.gov/35018380/,,,,,,yes,check version,UpdateIn,UpdateIn 35759261,,UpdateOf 35759261,,0a9db2a60693e88a782cf7a2aaeffebeca28f3274ecc1ee5fb13aa969cbf7578
+35028607,https://pubmed.ncbi.nlm.nih.gov/35028607/,full,include,set aside,P0552,,yes,check correction,ErratumIn,ErratumIn 35243419,,,,e7c61ea90666dab95de3c05d419d04168954ba72c5d1b13b0903bbaa8aa44a84
+35128529,https://pubmed.ncbi.nlm.nih.gov/35128529/,full,include,supported,P0556,,yes,check correction,ErratumIn,ErratumIn 35822002,,ErratumFor 35822002,,e7c61ea90666dab95de3c05d419d04168954ba72c5d1b13b0903bbaa8aa44a84
+35164569,https://pubmed.ncbi.nlm.nih.gov/35164569/,screen,exclude,,,,no,check version,UpdateOf,UpdateOf 34341793,,,,e7c61ea90666dab95de3c05d419d04168954ba72c5d1b13b0903bbaa8aa44a84
+35191378,https://pubmed.ncbi.nlm.nih.gov/35191378/,,,,,,yes,check version,UpdateOf,UpdateOf 34931189,,,,94c09f80cdd74fca87d56a3cc474232a0b8a80b3a34c69989d85360e8e0c45b4
+35233581,https://pubmed.ncbi.nlm.nih.gov/35233581/,,,,,,yes,check version,UpdateIn,UpdateIn 36599369,,UpdateOf 36599369,,94c09f80cdd74fca87d56a3cc474232a0b8a80b3a34c69989d85360e8e0c45b4
+35342923,https://pubmed.ncbi.nlm.nih.gov/35342923/,,,,,,yes,check correction,ErratumIn,ErratumIn 35896656,,,,b3765a6556f56193c2da72a9490b9b9977c395f414703643a348a9c3ed1d312b
+35410774,https://pubmed.ncbi.nlm.nih.gov/35410774/,,,,,,yes,check correction,ErratumIn,ErratumIn 36272762,,,,b3765a6556f56193c2da72a9490b9b9977c395f414703643a348a9c3ed1d312b
+35421376,https://pubmed.ncbi.nlm.nih.gov/35421376/,,,,,,yes,check correction,ErratumIn,ErratumIn 35561737,,,,b3765a6556f56193c2da72a9490b9b9977c395f414703643a348a9c3ed1d312b
+35461522,https://pubmed.ncbi.nlm.nih.gov/35461522/,full,include,set aside,P0559,,yes,check correction,ErratumIn,ErratumIn 35512719,,,,e7c61ea90666dab95de3c05d419d04168954ba72c5d1b13b0903bbaa8aa44a84
+35498410,https://pubmed.ncbi.nlm.nih.gov/35498410/,,,,,,yes,check correction,ErratumIn,ErratumIn 37051198,,,,11a9e8666a08cb83f51871c2712d22b716ef667fd1cbcf6dc82ae8f0b7d0f746
+35514131,https://pubmed.ncbi.nlm.nih.gov/35514131/,,,,,,yes,check version,UpdateOf,,UpdateOf at position 1,,,11a9e8666a08cb83f51871c2712d22b716ef667fd1cbcf6dc82ae8f0b7d0f746
+35663997,https://pubmed.ncbi.nlm.nih.gov/35663997/,,,,,,yes,check correction,ErratumIn,ErratumIn 35769471,,,,6a8f35865f1ca2904f999d93ef5e1243b5e0386072a2cd6ece3110db9bcdb4c6
+35733209,https://pubmed.ncbi.nlm.nih.gov/35733209/,,,,,,yes,check version,UpdateOf,UpdateOf 35441173,,,,6a8f35865f1ca2904f999d93ef5e1243b5e0386072a2cd6ece3110db9bcdb4c6
+35759261,https://pubmed.ncbi.nlm.nih.gov/35759261/,,,,,,yes,check version,UpdateOf,UpdateOf 35018380,,,,6a8f35865f1ca2904f999d93ef5e1243b5e0386072a2cd6ece3110db9bcdb4c6
+35822002,https://pubmed.ncbi.nlm.nih.gov/35822002/,,,,,,yes,notice,ErratumFor|Published Erratum,ErratumFor 35128529,,,Published Erratum,307bbfa1abf874539eaa22ce96700a4169dba35c75b4b11de4c075318a8383f0
+35869526,https://pubmed.ncbi.nlm.nih.gov/35869526/,,,,,,yes,check correction,ErratumIn,ErratumIn 37218017,,,,307bbfa1abf874539eaa22ce96700a4169dba35c75b4b11de4c075318a8383f0
+35921837,https://pubmed.ncbi.nlm.nih.gov/35921837/,,,,,,yes,notice,ErratumFor|Published Erratum,ErratumFor 28457665,,,Published Erratum,307bbfa1abf874539eaa22ce96700a4169dba35c75b4b11de4c075318a8383f0
+35967428,https://pubmed.ncbi.nlm.nih.gov/35967428/,,,,,,yes,check correction,ErratumIn,ErratumIn 39011046,,,,307bbfa1abf874539eaa22ce96700a4169dba35c75b4b11de4c075318a8383f0
+36001877,https://pubmed.ncbi.nlm.nih.gov/36001877/,,,,,,yes,check version,UpdateOf,UpdateOf 25927096,,,,76867d829f69bdf0433c4d02ec8bba7b9c2e4aeb228976330b88cb30cc1b3fd1
+36248851,https://pubmed.ncbi.nlm.nih.gov/36248851/,screen,exclude,,,,no,check correction,ErratumIn,ErratumIn 37771593,,,,9f881ae9cedd076e7c46b9e408cd999428825eb5a7a6e9ee0c5aa40c9e5f2099
+36320414,https://pubmed.ncbi.nlm.nih.gov/36320414/,,,,,,yes,check correction,ErratumIn,ErratumIn 36570424,,,,72506655217ba0f562d32e0cf6109cbe76656650c3a42f2d8cf3168b76b06718
+36334607,https://pubmed.ncbi.nlm.nih.gov/36334607/,,,,,,yes,check correction,ErratumIn,ErratumIn 36462521,,,,72506655217ba0f562d32e0cf6109cbe76656650c3a42f2d8cf3168b76b06718
+36351385,https://pubmed.ncbi.nlm.nih.gov/36351385/,full,include,set aside,P0570,,no,check correction,ErratumIn,ErratumIn 38281131,,,,9f881ae9cedd076e7c46b9e408cd999428825eb5a7a6e9ee0c5aa40c9e5f2099
+36400089,https://pubmed.ncbi.nlm.nih.gov/36400089/,full,include,supported,P0574,,yes,check correction,ErratumIn,ErratumIn 36462511,,,,2b3391f0855591d761e21a3c6805b20e68bb9d90d5ebdef9b07140ecda8bfea5
+36415458,https://pubmed.ncbi.nlm.nih.gov/36415458/,screen,exclude,,,,no,check version,UpdateIn,UpdateIn 38238318,,,,2b3391f0855591d761e21a3c6805b20e68bb9d90d5ebdef9b07140ecda8bfea5
+36509639,https://pubmed.ncbi.nlm.nih.gov/36509639/,,,,,,yes,notice,ErratumFor|Published Erratum,ErratumFor 30745147,,,Published Erratum,45568f00ada640546a6c542efd2904e1c3dff09c79bf2244c07d4b68453860e2
+36574905,https://pubmed.ncbi.nlm.nih.gov/36574905/,,,,,,yes,check correction,ErratumIn,ErratumIn 36650078,,,,45568f00ada640546a6c542efd2904e1c3dff09c79bf2244c07d4b68453860e2
+36599369,https://pubmed.ncbi.nlm.nih.gov/36599369/,full,include,set aside,P0577,,yes,check version,UpdateOf,UpdateOf 35233581,,,,2b3391f0855591d761e21a3c6805b20e68bb9d90d5ebdef9b07140ecda8bfea5
+36679895,https://pubmed.ncbi.nlm.nih.gov/36679895/,,,,,,yes,check correction,ErratumIn,ErratumIn 38140271,,,,fd2d2e7cafd59c10b0bb9f7e4bc4c4aae16c2c02cf0d5b420e09818f8fb5aa1d
+36694464,https://pubmed.ncbi.nlm.nih.gov/36694464/,,,,,,yes,check correction,ErratumIn,ErratumIn 37307814|ErratumIn 38043532,,,,fd2d2e7cafd59c10b0bb9f7e4bc4c4aae16c2c02cf0d5b420e09818f8fb5aa1d
+36715243,https://pubmed.ncbi.nlm.nih.gov/36715243/,,,,,,yes,check version,UpdateOf,UpdateOf 33215698,,,,fd2d2e7cafd59c10b0bb9f7e4bc4c4aae16c2c02cf0d5b420e09818f8fb5aa1d
+36798418,https://pubmed.ncbi.nlm.nih.gov/36798418/,,,,,,yes,check version,UpdateIn,UpdateIn 37644610,,UpdateOf 37644610,,fd2d2e7cafd59c10b0bb9f7e4bc4c4aae16c2c02cf0d5b420e09818f8fb5aa1d
+36865250,https://pubmed.ncbi.nlm.nih.gov/36865250/,,,,,,yes,check version,UpdateIn,UpdateIn 37353648,,UpdateOf 37353648,,c029a96260fde5a1ae6a813ad3cab541b5d1d389af967b7a4224dbd04460b457
+36917669,https://pubmed.ncbi.nlm.nih.gov/36917669/,,,,,,yes,check correction,ErratumIn,ErratumIn 39786923,,,,c029a96260fde5a1ae6a813ad3cab541b5d1d389af967b7a4224dbd04460b457
+36993430,https://pubmed.ncbi.nlm.nih.gov/36993430/,,,,,,yes,check version,UpdateIn,UpdateIn 38961223,,,,c029a96260fde5a1ae6a813ad3cab541b5d1d389af967b7a4224dbd04460b457
+37016669,https://pubmed.ncbi.nlm.nih.gov/37016669/,,,,,,yes,check version,UpdateIn,UpdateIn 38687898,,UpdateOf 38687898,,fe1a9c4e1f81cae3279b578fe5e274ae13268b11b8c1cea2b75bd9e7964f2bf4
+37098954,https://pubmed.ncbi.nlm.nih.gov/37098954/,,,,,,yes,check version,UpdateOf,UpdateOf 33688682,,,,fe1a9c4e1f81cae3279b578fe5e274ae13268b11b8c1cea2b75bd9e7964f2bf4
+37162920,https://pubmed.ncbi.nlm.nih.gov/37162920/,,,,,,yes,check version,UpdateIn,UpdateIn 38782954,,UpdateOf 38782954,,fe1a9c4e1f81cae3279b578fe5e274ae13268b11b8c1cea2b75bd9e7964f2bf4
+37243045,https://pubmed.ncbi.nlm.nih.gov/37243045/,,,,,,yes,check correction,ErratumIn,ErratumIn 37766188,,,,c9d5ddd12e43c4d739260af57ff69a187a534b4ad3415d195283451ef7f9eb04
+37292861,https://pubmed.ncbi.nlm.nih.gov/37292861/,,,,,,yes,check version,UpdateIn,UpdateIn 38318166,,UpdateOf 38318166,,c9d5ddd12e43c4d739260af57ff69a187a534b4ad3415d195283451ef7f9eb04
+37292967,https://pubmed.ncbi.nlm.nih.gov/37292967/,,,,,,yes,check version,UpdateIn,UpdateIn 38096052,,,,c9d5ddd12e43c4d739260af57ff69a187a534b4ad3415d195283451ef7f9eb04
+37292995,https://pubmed.ncbi.nlm.nih.gov/37292995/,,,,,,yes,check version,UpdateIn,UpdateIn 38096058,,,,c9d5ddd12e43c4d739260af57ff69a187a534b4ad3415d195283451ef7f9eb04
+37293015,https://pubmed.ncbi.nlm.nih.gov/37293015/,screen,exclude,,,,no,check version,UpdateIn,UpdateIn 38407202,UpdateIn at position 1,UpdateOf 38407202,,5a623b481710b6ff5886a2de12a19e51f2d94f864ace9af8e70dbf1e3c2ed51d
+37307844,https://pubmed.ncbi.nlm.nih.gov/37307844/,,,,,E0129,no,check correction,ErratumIn,ErratumIn 37392751,,,,5a623b481710b6ff5886a2de12a19e51f2d94f864ace9af8e70dbf1e3c2ed51d
+37353648,https://pubmed.ncbi.nlm.nih.gov/37353648/,,,,,,yes,check correction,ErratumIn|UpdateOf,ErratumIn 37872306|UpdateOf 36865250,,,,c9d5ddd12e43c4d739260af57ff69a187a534b4ad3415d195283451ef7f9eb04
+37425926,https://pubmed.ncbi.nlm.nih.gov/37425926/,full,include,supported,P0591,,no,check version,UpdateIn,UpdateIn 41593234,,UpdateOf 41593234,,5a623b481710b6ff5886a2de12a19e51f2d94f864ace9af8e70dbf1e3c2ed51d
+37481211,https://pubmed.ncbi.nlm.nih.gov/37481211/,,,,,,yes,check correction,ErratumIn,ErratumIn 37951826,,,,481e85e4084f07cd0ee768920dc1447df6dc3c1c61db1548f185c11c797ce318
+37644610,https://pubmed.ncbi.nlm.nih.gov/37644610/,,,,,,yes,check version,UpdateOf,UpdateOf 36798418,,,,0049e7ca433988971d3522932be56b70d5c40c434339d22066e905940b801e0d
+37645896,https://pubmed.ncbi.nlm.nih.gov/37645896/,,,,,,yes,check version,UpdateIn,UpdateIn 38035791,,UpdateOf 38035791,,0049e7ca433988971d3522932be56b70d5c40c434339d22066e905940b801e0d
+37698546,https://pubmed.ncbi.nlm.nih.gov/37698546/,screen,exclude,,,,no,check version,UpdateOf,,UpdateOf at position 1|UpdateOf at position 2|UpdateOf at position 3,,,aaa67778a7be8c25af0fa723de0c456755c7385378f3564a0e6bd1f9cdcabb79
+37745590,https://pubmed.ncbi.nlm.nih.gov/37745590/,,,,,,yes,check version,UpdateIn,UpdateIn 38567194,,UpdateOf 38567194,,438730f3110460193742d26d2ff9c5767cf85032a47b349ca05e9205c9bf3fe6
+37781590,https://pubmed.ncbi.nlm.nih.gov/37781590/,full,include,supported,P0595,,yes,check version,UpdateIn,UpdateIn 38717904,,UpdateOf 38717904,,aaa67778a7be8c25af0fa723de0c456755c7385378f3564a0e6bd1f9cdcabb79
+37781954,https://pubmed.ncbi.nlm.nih.gov/37781954/,screen,exclude,,,,no,check version,UpdateOf,UpdateOf 31696946,,,,aaa67778a7be8c25af0fa723de0c456755c7385378f3564a0e6bd1f9cdcabb79
+37873251,https://pubmed.ncbi.nlm.nih.gov/37873251/,screen,exclude,,,,no,check version,UpdateIn,UpdateIn 39826256,,UpdateOf 39826256,,aaa67778a7be8c25af0fa723de0c456755c7385378f3564a0e6bd1f9cdcabb79
+38035791,https://pubmed.ncbi.nlm.nih.gov/38035791/,,,,,,yes,check version,UpdateOf,UpdateOf 37645896,,,,22b29290ae8ee17f63594269f54aa1843577933afbaeb6cb3f9d6b722c012ee0
+38077071,https://pubmed.ncbi.nlm.nih.gov/38077071/,,,,,,yes,check version,UpdateIn,UpdateIn 38441028,,UpdateOf 38441028,,22b29290ae8ee17f63594269f54aa1843577933afbaeb6cb3f9d6b722c012ee0
+38240057,https://pubmed.ncbi.nlm.nih.gov/38240057/,screen,exclude,,,,no,check correction,ErratumIn,ErratumIn 38275018,,,,68a83d2a3205e1066511bc725052703bceefaa4d222da9f36dcb8b91931307a1
+38243767,https://pubmed.ncbi.nlm.nih.gov/38243767/,,,,,,yes,check correction,ErratumIn,ErratumIn 38537122,,,,c8630c3837c556768a1a9345125271d152eeea9216437f84cedc28c1c6460f65
+38314063,https://pubmed.ncbi.nlm.nih.gov/38314063/,,,,,,yes,check correction,ErratumIn,ErratumIn 39192516|ErratumIn 39988966,,,,c8630c3837c556768a1a9345125271d152eeea9216437f84cedc28c1c6460f65
+38318166,https://pubmed.ncbi.nlm.nih.gov/38318166/,,,,,,yes,check version,UpdateOf,UpdateOf 37292861,,,,c8630c3837c556768a1a9345125271d152eeea9216437f84cedc28c1c6460f65
+38318206,https://pubmed.ncbi.nlm.nih.gov/38318206/,,,,,,yes,check version,UpdateIn,UpdateIn 38890702,,UpdateOf 38890702,,c8630c3837c556768a1a9345125271d152eeea9216437f84cedc28c1c6460f65
+38328256,https://pubmed.ncbi.nlm.nih.gov/38328256/,,,,,,yes,check version,UpdateIn,UpdateIn 39089348,,UpdateOf 39089348,,c8630c3837c556768a1a9345125271d152eeea9216437f84cedc28c1c6460f65
+38343865,https://pubmed.ncbi.nlm.nih.gov/38343865/,,,,,,yes,check version,UpdateIn,UpdateIn 39638659,,UpdateOf 39638659,,c8630c3837c556768a1a9345125271d152eeea9216437f84cedc28c1c6460f65
+38352398,https://pubmed.ncbi.nlm.nih.gov/38352398/,screen,exclude,,,,no,check version,UpdateIn,UpdateIn 38734312,,,,68a83d2a3205e1066511bc725052703bceefaa4d222da9f36dcb8b91931307a1
+38407202,https://pubmed.ncbi.nlm.nih.gov/38407202/,screen,exclude,,,,no,check version,UpdateOf,UpdateOf 37293015,,,,68a83d2a3205e1066511bc725052703bceefaa4d222da9f36dcb8b91931307a1
+38423811,https://pubmed.ncbi.nlm.nih.gov/38423811/,,,,,,yes,check correction,ErratumIn,ErratumIn 42365746,,ErratumFor 42365746,,acb5e9e935193379ba4d7752c25a3897c4c5752c977cdac9b62ce38c330f5066
+38441028,https://pubmed.ncbi.nlm.nih.gov/38441028/,screen,exclude,,,,yes,check version,UpdateOf,UpdateOf 38077071,,,,68a83d2a3205e1066511bc725052703bceefaa4d222da9f36dcb8b91931307a1
+38464191,https://pubmed.ncbi.nlm.nih.gov/38464191/,screen,exclude,,,,no,check version,UpdateIn,UpdateIn 38920382,,UpdateOf 38920382,,68a83d2a3205e1066511bc725052703bceefaa4d222da9f36dcb8b91931307a1
+38495929,https://pubmed.ncbi.nlm.nih.gov/38495929/,,,,,,yes,check correction,ErratumIn,ErratumIn 40808856,,,,acb5e9e935193379ba4d7752c25a3897c4c5752c977cdac9b62ce38c330f5066
+38562682,https://pubmed.ncbi.nlm.nih.gov/38562682/,,,,,,yes,check version,UpdateIn,UpdateIn 41193805,,UpdateOf 41193805,,1fb051519df29a26294a313248a747b52924f7eb7332d60da387190cace0ce94
+38562902,https://pubmed.ncbi.nlm.nih.gov/38562902/,screen,exclude,,,,no,check version,UpdateIn,UpdateIn 38964332,,UpdateOf 38964332,,68a83d2a3205e1066511bc725052703bceefaa4d222da9f36dcb8b91931307a1
+38567194,https://pubmed.ncbi.nlm.nih.gov/38567194/,,,,,,yes,check version,UpdateOf,UpdateOf 37745590,,,,1fb051519df29a26294a313248a747b52924f7eb7332d60da387190cace0ce94
+38615070,https://pubmed.ncbi.nlm.nih.gov/38615070/,,,,,,yes,check correction,ErratumIn,ErratumIn 39300094,,,,1fb051519df29a26294a313248a747b52924f7eb7332d60da387190cace0ce94
+38687898,https://pubmed.ncbi.nlm.nih.gov/38687898/,,,,,,yes,check version,UpdateOf,UpdateOf 37016669,,,,1fb051519df29a26294a313248a747b52924f7eb7332d60da387190cace0ce94
+38717904,https://pubmed.ncbi.nlm.nih.gov/38717904/,full,include,set aside,P0604,,yes,check version,UpdateOf,UpdateOf 37781590,,,,68a83d2a3205e1066511bc725052703bceefaa4d222da9f36dcb8b91931307a1
+38729196,https://pubmed.ncbi.nlm.nih.gov/38729196/,full,include,supported,P0013,,yes,check correction,ErratumIn,ErratumIn 39855249,,ErratumFor 39855249,,68a83d2a3205e1066511bc725052703bceefaa4d222da9f36dcb8b91931307a1
+38730508,https://pubmed.ncbi.nlm.nih.gov/38730508/,,,,,,yes,suspended,Retracted Publication|RetractionIn,RetractionIn 42618960,,,Retracted Publication,1fb051519df29a26294a313248a747b52924f7eb7332d60da387190cace0ce94
+38782954,https://pubmed.ncbi.nlm.nih.gov/38782954/,,,,,,yes,check version,UpdateOf,UpdateOf 37162920,,,,65eb8d0828cac0dc0c8a339661ccf25a17507d74a587b6441ce57f3be638014d
+38795774,https://pubmed.ncbi.nlm.nih.gov/38795774/,,,,,,yes,check correction,ErratumIn,ErratumIn 39270534,,ErratumFor 39270534,,65eb8d0828cac0dc0c8a339661ccf25a17507d74a587b6441ce57f3be638014d
+38798684,https://pubmed.ncbi.nlm.nih.gov/38798684/,,,,,,yes,check version,UpdateIn,UpdateIn 39041887,,UpdateOf 39041887,,65eb8d0828cac0dc0c8a339661ccf25a17507d74a587b6441ce57f3be638014d
+38823176,https://pubmed.ncbi.nlm.nih.gov/38823176/,,,,,,yes,suspended,Retracted Publication|RetractionIn,RetractionIn 42896313,,RetractionOf 42896313,Retracted Publication,65eb8d0828cac0dc0c8a339661ccf25a17507d74a587b6441ce57f3be638014d
+38826189,https://pubmed.ncbi.nlm.nih.gov/38826189/,full,include,set aside,P0605,,no,check version,UpdateIn,UpdateIn 39169387,,UpdateOf 39169387,,685a21183a98a345c9521ebd094087445eb52cbb65733590cc18032d0cc8d2cc
+38890702,https://pubmed.ncbi.nlm.nih.gov/38890702/,,,,,,yes,check version,UpdateOf,UpdateOf 38318206,,,,65eb8d0828cac0dc0c8a339661ccf25a17507d74a587b6441ce57f3be638014d
+38898278,https://pubmed.ncbi.nlm.nih.gov/38898278/,screen,exclude,,,,no,check correction,ErratumIn,ErratumIn 39090314,,ErratumFor 39090314,,685a21183a98a345c9521ebd094087445eb52cbb65733590cc18032d0cc8d2cc
+38920382,https://pubmed.ncbi.nlm.nih.gov/38920382/,screen,exclude,,,,no,check version,UpdateOf,UpdateOf 38464191,,,,685a21183a98a345c9521ebd094087445eb52cbb65733590cc18032d0cc8d2cc
+38964332,https://pubmed.ncbi.nlm.nih.gov/38964332/,screen,exclude,,,,no,check version,UpdateOf,UpdateOf 38562902,,,,685a21183a98a345c9521ebd094087445eb52cbb65733590cc18032d0cc8d2cc
+39026813,https://pubmed.ncbi.nlm.nih.gov/39026813/,,,,,,yes,check version,UpdateIn,UpdateIn 39912630,,UpdateOf 39912630,,d7322260320b74674968a0abc1d883e0d7e613ba65e42ee0f75386b0f18bdd39
+39041887,https://pubmed.ncbi.nlm.nih.gov/39041887/,,,,,,yes,check version,UpdateOf,UpdateOf 38798684,,,,d7322260320b74674968a0abc1d883e0d7e613ba65e42ee0f75386b0f18bdd39
+39089348,https://pubmed.ncbi.nlm.nih.gov/39089348/,full,include,set aside,P0611,,yes,check version,UpdateOf,UpdateOf 38328256,,,,685a21183a98a345c9521ebd094087445eb52cbb65733590cc18032d0cc8d2cc
+39090314,https://pubmed.ncbi.nlm.nih.gov/39090314/,screen,exclude,,,,no,notice,ErratumFor|Published Erratum,ErratumFor 38898278,,,Published Erratum,685a21183a98a345c9521ebd094087445eb52cbb65733590cc18032d0cc8d2cc
+39164477,https://pubmed.ncbi.nlm.nih.gov/39164477/,,,,,,yes,check version,UpdateOf,UpdateOf 37693531,,,,d7322260320b74674968a0abc1d883e0d7e613ba65e42ee0f75386b0f18bdd39
+39169387,https://pubmed.ncbi.nlm.nih.gov/39169387/,full,include,set aside,P0612,,no,check version,UpdateOf,UpdateOf 38826189,,,,685a21183a98a345c9521ebd094087445eb52cbb65733590cc18032d0cc8d2cc
+39185245,https://pubmed.ncbi.nlm.nih.gov/39185245/,screen,exclude,,,,no,check version,UpdateIn,UpdateIn 39949778,,,,685a21183a98a345c9521ebd094087445eb52cbb65733590cc18032d0cc8d2cc
+39270534,https://pubmed.ncbi.nlm.nih.gov/39270534/,,,,,,yes,notice,ErratumFor|Published Erratum,ErratumFor 38795774,,,Published Erratum,ad1569e8389af008f5bf96451d867b7058a9a3f0c23b93fe53a26a40c2089f7e
+39319780,https://pubmed.ncbi.nlm.nih.gov/39319780/,,,,,,yes,check version,UpdateOf,UpdateOf 37873362,,,,ad1569e8389af008f5bf96451d867b7058a9a3f0c23b93fe53a26a40c2089f7e
+39358703,https://pubmed.ncbi.nlm.nih.gov/39358703/,,,,,,yes,check correction,ErratumIn,ErratumIn 39487443,,,,5b6a0f2cbe90a967a708b516001a33a77b4a719d3f2c26967718acba1a84238d
+39372734,https://pubmed.ncbi.nlm.nih.gov/39372734/,,,,,,yes,check version,UpdateIn,UpdateIn 40139568,,UpdateOf 40139568,,5b6a0f2cbe90a967a708b516001a33a77b4a719d3f2c26967718acba1a84238d
+39372918,https://pubmed.ncbi.nlm.nih.gov/39372918/,,,,,,yes,check version,UpdateIn,UpdateIn 39820465,,UpdateOf 39820465,,5b6a0f2cbe90a967a708b516001a33a77b4a719d3f2c26967718acba1a84238d
+39416092,https://pubmed.ncbi.nlm.nih.gov/39416092/,full,include,set aside,P0616,,yes,check version,UpdateIn,UpdateIn 42297975,,UpdateOf 42297975,,a0b6f68efe4d0e30415a19afff08f71335cd754c0bdf3f88ed6121957ae6286f
+39445787,https://pubmed.ncbi.nlm.nih.gov/39445787/,,,,,,yes,check correction,ErratumIn,ErratumIn 39680448,,,,5b6a0f2cbe90a967a708b516001a33a77b4a719d3f2c26967718acba1a84238d
+39464079,https://pubmed.ncbi.nlm.nih.gov/39464079/,screen,exclude,,,,no,check version,UpdateIn,UpdateIn 40715353,,,,a0b6f68efe4d0e30415a19afff08f71335cd754c0bdf3f88ed6121957ae6286f
+39512761,https://pubmed.ncbi.nlm.nih.gov/39512761/,,,,,,yes,check correction,ErratumIn,ErratumIn 40678107,,,,e3090267667e3123a7afd6ab1e1a25427e54fceb898711ab5b4f87517a8876f9
+39553979,https://pubmed.ncbi.nlm.nih.gov/39553979/,,,,,,yes,check version,UpdateIn,UpdateIn 41094140,,UpdateOf 41094140,,e3090267667e3123a7afd6ab1e1a25427e54fceb898711ab5b4f87517a8876f9
+39574881,https://pubmed.ncbi.nlm.nih.gov/39574881/,,,,,,yes,check version,UpdateIn,UpdateIn 40082696,,UpdateOf 40082696,,e3090267667e3123a7afd6ab1e1a25427e54fceb898711ab5b4f87517a8876f9
+39587669,https://pubmed.ncbi.nlm.nih.gov/39587669/,,,,,,yes,check correction,ErratumIn,ErratumIn 39663539,,ErratumFor 39663539,,e3090267667e3123a7afd6ab1e1a25427e54fceb898711ab5b4f87517a8876f9
+39589151,https://pubmed.ncbi.nlm.nih.gov/39589151/,full,include,supported,P0024,,no,check correction,ErratumIn,ErratumIn 41055343,,ErratumFor 41055343,,a0b6f68efe4d0e30415a19afff08f71335cd754c0bdf3f88ed6121957ae6286f
+39591703,https://pubmed.ncbi.nlm.nih.gov/39591703/,,,,,,yes,check correction,ErratumIn,ErratumIn 39733480,,,,e3090267667e3123a7afd6ab1e1a25427e54fceb898711ab5b4f87517a8876f9
+39638659,https://pubmed.ncbi.nlm.nih.gov/39638659/,,,,,,yes,check version,UpdateOf,UpdateOf 38343865,,,,e3090267667e3123a7afd6ab1e1a25427e54fceb898711ab5b4f87517a8876f9
+39663539,https://pubmed.ncbi.nlm.nih.gov/39663539/,,,,,,yes,notice,ErratumFor|Published Erratum,ErratumFor 39587669,,,Published Erratum,e3090267667e3123a7afd6ab1e1a25427e54fceb898711ab5b4f87517a8876f9
+39671195,https://pubmed.ncbi.nlm.nih.gov/39671195/,,,,,,yes,check correction,ErratumIn,ErratumIn 40553477,,,,804b1b7abbbceb666831001d6aaa681c91812d430be7fcbbaced648b2c3bdd0c
+39803488,https://pubmed.ncbi.nlm.nih.gov/39803488/,screen,exclude,,,,no,check version,UpdateIn,UpdateIn 40262372,,UpdateOf 40262372,,a0b6f68efe4d0e30415a19afff08f71335cd754c0bdf3f88ed6121957ae6286f
+39815008,https://pubmed.ncbi.nlm.nih.gov/39815008/,,,,,,yes,check correction,ErratumIn,ErratumIn 40506515,,,,804b1b7abbbceb666831001d6aaa681c91812d430be7fcbbaced648b2c3bdd0c
+39820465,https://pubmed.ncbi.nlm.nih.gov/39820465/,,,,,,yes,check version,UpdateOf,UpdateOf 39372918,,,,804b1b7abbbceb666831001d6aaa681c91812d430be7fcbbaced648b2c3bdd0c
+39826256,https://pubmed.ncbi.nlm.nih.gov/39826256/,screen,exclude,,,,no,check version,UpdateOf,UpdateOf 37873251,,,,a0b6f68efe4d0e30415a19afff08f71335cd754c0bdf3f88ed6121957ae6286f
+39855249,https://pubmed.ncbi.nlm.nih.gov/39855249/,full,exclude,,,,no,notice,ErratumFor|Published Erratum,ErratumFor 38729196,,,Published Erratum,a0b6f68efe4d0e30415a19afff08f71335cd754c0bdf3f88ed6121957ae6286f
+39896552,https://pubmed.ncbi.nlm.nih.gov/39896552/,,,,,,yes,check version,UpdateIn,UpdateIn 40663396,,UpdateOf 40663396,,00f401a4be7cdfa608a24e8664a3cfa61049a7fc429bcc9cc014e8f020c52046
+39912630,https://pubmed.ncbi.nlm.nih.gov/39912630/,,,,,,yes,check version,UpdateOf,UpdateOf 39026813,,,,00f401a4be7cdfa608a24e8664a3cfa61049a7fc429bcc9cc014e8f020c52046
+39946829,https://pubmed.ncbi.nlm.nih.gov/39946829/,,,,,,yes,check correction,ErratumIn,ErratumIn 40286564,,ErratumFor 40286564,,00f401a4be7cdfa608a24e8664a3cfa61049a7fc429bcc9cc014e8f020c52046
+39975920,https://pubmed.ncbi.nlm.nih.gov/39975920/,screen,exclude,,,,no,check version,UpdateIn,UpdateIn 42401593,,UpdateOf 42401593,,02ff489413bd80c9c54415c4ac146162e6a0953172ba069aa93cb4e39c99c5aa
+39994168,https://pubmed.ncbi.nlm.nih.gov/39994168/,,,,,,yes,check correction,ErratumIn,ErratumIn 40696564,,,,00f401a4be7cdfa608a24e8664a3cfa61049a7fc429bcc9cc014e8f020c52046
+40013540,https://pubmed.ncbi.nlm.nih.gov/40013540/,,,,,,yes,check version,UpdateOf,UpdateOf 27251461,,,,00f401a4be7cdfa608a24e8664a3cfa61049a7fc429bcc9cc014e8f020c52046
+40018546,https://pubmed.ncbi.nlm.nih.gov/40018546/,,,,,,yes,check correction,ErratumIn,ErratumIn 40756168,,,,00f401a4be7cdfa608a24e8664a3cfa61049a7fc429bcc9cc014e8f020c52046
+40060453,https://pubmed.ncbi.nlm.nih.gov/40060453/,,,,,,yes,check version,UpdateIn,UpdateIn 41794027,,,,eb87d768cbbba0aee9e7a5c85fcc836958ca8419100375988b9f53a7ae6482c8
+40060466,https://pubmed.ncbi.nlm.nih.gov/40060466/,screen,exclude,,,,no,check version,UpdateIn,UpdateIn 42880243,,,,02ff489413bd80c9c54415c4ac146162e6a0953172ba069aa93cb4e39c99c5aa
+40061340,https://pubmed.ncbi.nlm.nih.gov/40061340/,,,,,,yes,check version,UpdateIn,UpdateIn 40946064,,UpdateOf 40946064,,eb87d768cbbba0aee9e7a5c85fcc836958ca8419100375988b9f53a7ae6482c8
+40075519,https://pubmed.ncbi.nlm.nih.gov/40075519/,,,,,,yes,check correction,ErratumIn,ErratumIn 40781629,,,,eb87d768cbbba0aee9e7a5c85fcc836958ca8419100375988b9f53a7ae6482c8
+40082696,https://pubmed.ncbi.nlm.nih.gov/40082696/,,,,,,yes,check version,UpdateOf,UpdateOf 39574881,,,,eb87d768cbbba0aee9e7a5c85fcc836958ca8419100375988b9f53a7ae6482c8
+40092447,https://pubmed.ncbi.nlm.nih.gov/40092447/,,,,,,yes,check version,UpdateIn,UpdateIn 41198655,,UpdateOf 41198655,,eb87d768cbbba0aee9e7a5c85fcc836958ca8419100375988b9f53a7ae6482c8
+40139568,https://pubmed.ncbi.nlm.nih.gov/40139568/,,,,,,yes,check version,UpdateOf,UpdateOf 39372734,,,,eb87d768cbbba0aee9e7a5c85fcc836958ca8419100375988b9f53a7ae6482c8
+40237463,https://pubmed.ncbi.nlm.nih.gov/40237463/,screen,exclude,,,,yes,check version,UpdateOf,,UpdateOf at position 1,,,02ff489413bd80c9c54415c4ac146162e6a0953172ba069aa93cb4e39c99c5aa
+40251448,https://pubmed.ncbi.nlm.nih.gov/40251448/,screen,exclude,,,,no,suspended,ErratumIn|ExpressionOfConcernIn|Retracted Publication|RetractionIn,ErratumIn 41116034|ExpressionOfConcernIn 41188385|RetractionIn 41781464,,,Retracted Publication,02ff489413bd80c9c54415c4ac146162e6a0953172ba069aa93cb4e39c99c5aa
+40262372,https://pubmed.ncbi.nlm.nih.gov/40262372/,screen,exclude,,,,no,check version,UpdateOf,UpdateOf 39803488,,,,02ff489413bd80c9c54415c4ac146162e6a0953172ba069aa93cb4e39c99c5aa
+40286564,https://pubmed.ncbi.nlm.nih.gov/40286564/,,,,,,yes,notice,ErratumFor|Published Erratum,ErratumFor 39946829,,,Published Erratum,e90c7c6e4cb2ba15cb1c40f7ed951f20d549ed256a3ffa67a6e93996f4fbe1e7
+40301369,https://pubmed.ncbi.nlm.nih.gov/40301369/,,,,,,yes,check correction,ErratumIn,ErratumIn 40500262,,,,e90c7c6e4cb2ba15cb1c40f7ed951f20d549ed256a3ffa67a6e93996f4fbe1e7
+40333241,https://pubmed.ncbi.nlm.nih.gov/40333241/,,,,,,yes,check correction,ErratumIn,ErratumIn 41893822,,,,e90c7c6e4cb2ba15cb1c40f7ed951f20d549ed256a3ffa67a6e93996f4fbe1e7
+40343023,https://pubmed.ncbi.nlm.nih.gov/40343023/,,,,,,yes,check version,UpdateIn,UpdateIn 42059366,,UpdateOf 42059366,,e90c7c6e4cb2ba15cb1c40f7ed951f20d549ed256a3ffa67a6e93996f4fbe1e7
+40343335,https://pubmed.ncbi.nlm.nih.gov/40343335/,,,,,,yes,check version,UpdateIn,UpdateIn 42059366,,UpdateOf 42059366,,e90c7c6e4cb2ba15cb1c40f7ed951f20d549ed256a3ffa67a6e93996f4fbe1e7
+40391889,https://pubmed.ncbi.nlm.nih.gov/40391889/,screen,exclude,,,,yes,check version,UpdateOf,UpdateOf 38168412,,,,02ff489413bd80c9c54415c4ac146162e6a0953172ba069aa93cb4e39c99c5aa
+40396505,https://pubmed.ncbi.nlm.nih.gov/40396505/,,,,,,yes,check version,UpdateOf,,UpdateOf at position 1,,,8932f23804e5621cbd0530b65b7be2f01c5d734eddc6dea17497bd12e0eb01e8
+40413212,https://pubmed.ncbi.nlm.nih.gov/40413212/,,,,,,yes,suspended,Retracted Publication|RetractionIn,RetractionIn 41444245,,,Retracted Publication,8932f23804e5621cbd0530b65b7be2f01c5d734eddc6dea17497bd12e0eb01e8
+40432079,https://pubmed.ncbi.nlm.nih.gov/40432079/,,,,,,yes,check correction,ErratumIn,ErratumIn 40872972,,ErratumFor 40872972,,8932f23804e5621cbd0530b65b7be2f01c5d734eddc6dea17497bd12e0eb01e8
+40456237,https://pubmed.ncbi.nlm.nih.gov/40456237/,screen,exclude,,,,no,check version,UpdateOf,UpdateOf 39071292,,,,02ff489413bd80c9c54415c4ac146162e6a0953172ba069aa93cb4e39c99c5aa
+40488740,https://pubmed.ncbi.nlm.nih.gov/40488740/,,,,,,yes,check version,UpdateOf,,UpdateOf at position 1,,,8932f23804e5621cbd0530b65b7be2f01c5d734eddc6dea17497bd12e0eb01e8
+40501891,https://pubmed.ncbi.nlm.nih.gov/40501891/,screen,exclude,,,,no,check version,UpdateIn,UpdateIn 40633129,,,,02ff489413bd80c9c54415c4ac146162e6a0953172ba069aa93cb4e39c99c5aa
+40630575,https://pubmed.ncbi.nlm.nih.gov/40630575/,,,,,,yes,check version,UpdateIn,UpdateIn 41237217,,UpdateOf 41237217,,25a79e1301cb823c2755fd9b8f053059a24e1845cefae56a5b07fb819c85558f
+40654992,https://pubmed.ncbi.nlm.nih.gov/40654992/,full,unavailable,,,,no,check version,UpdateIn,UpdateIn 41998201,,UpdateOf 41998201,,2ec02d5dcb0a4874cb58fffc4906a0f4de913a479cba27b73113eb4a579c107e
+40657316,https://pubmed.ncbi.nlm.nih.gov/40657316/,full,exclude,,P0074,,yes,check version,UpdateIn,UpdateIn 41499634,,UpdateOf 41499634,,2ec02d5dcb0a4874cb58fffc4906a0f4de913a479cba27b73113eb4a579c107e
+40663396,https://pubmed.ncbi.nlm.nih.gov/40663396/,full,include,set aside,P0632,,yes,check version,UpdateOf,UpdateOf 39896552,,,,2ec02d5dcb0a4874cb58fffc4906a0f4de913a479cba27b73113eb4a579c107e
+40667012,https://pubmed.ncbi.nlm.nih.gov/40667012/,screen,exclude,,,,yes,check version,UpdateIn,UpdateIn 43214746,,UpdateOf 43214746,,2ec02d5dcb0a4874cb58fffc4906a0f4de913a479cba27b73113eb4a579c107e
+40678222,https://pubmed.ncbi.nlm.nih.gov/40678222/,screen,exclude,,,,no,check version,UpdateIn,UpdateIn 42006910,,UpdateOf 42006910,,2ec02d5dcb0a4874cb58fffc4906a0f4de913a479cba27b73113eb4a579c107e
+40720318,https://pubmed.ncbi.nlm.nih.gov/40720318/,screen,exclude,,,,no,notice,ErratumFor|Published Erratum,ErratumFor 28358524,,,Published Erratum,2ec02d5dcb0a4874cb58fffc4906a0f4de913a479cba27b73113eb4a579c107e
+40791425,https://pubmed.ncbi.nlm.nih.gov/40791425/,,,,,,yes,check version,UpdateIn,UpdateIn 42054493,,UpdateOf 42054493,,05b5549442bf033dc335d392b677ce042daf90159487ef3da63e42b95b66d65c
+40821798,https://pubmed.ncbi.nlm.nih.gov/40821798/,,,,,,yes,check correction,ErratumIn,ErratumIn 40909288,,ErratumFor 40909288,,05b5549442bf033dc335d392b677ce042daf90159487ef3da63e42b95b66d65c
+40836981,https://pubmed.ncbi.nlm.nih.gov/40836981/,,,,,,yes,check correction,ErratumIn,ErratumIn 40836988,,ErratumFor 40836988,,05b5549442bf033dc335d392b677ce042daf90159487ef3da63e42b95b66d65c
+40836988,https://pubmed.ncbi.nlm.nih.gov/40836988/,,,,,,yes,notice,ErratumFor|Published Erratum,ErratumFor 40836981,,,Published Erratum,05b5549442bf033dc335d392b677ce042daf90159487ef3da63e42b95b66d65c
+40872972,https://pubmed.ncbi.nlm.nih.gov/40872972/,,,,,,yes,notice,ErratumFor|Published Erratum,ErratumFor 40432079,,,Published Erratum,c6f6a8496d5c0ee6be046c747c0c67003f2ae361e862b6bc0c5cb72d9b69d2fe
+40909288,https://pubmed.ncbi.nlm.nih.gov/40909288/,,,,,,yes,notice,ErratumFor|Published Erratum,ErratumFor 40821798,,,Published Erratum,c6f6a8496d5c0ee6be046c747c0c67003f2ae361e862b6bc0c5cb72d9b69d2fe
+40924000,https://pubmed.ncbi.nlm.nih.gov/40924000/,screen,exclude,,,,no,check version,UpdateOf,,UpdateOf at position 1|UpdateOf at position 2|UpdateOf at position 3,,,2ec02d5dcb0a4874cb58fffc4906a0f4de913a479cba27b73113eb4a579c107e
+40946064,https://pubmed.ncbi.nlm.nih.gov/40946064/,,,,,,yes,check version,UpdateOf,UpdateOf 40061340,,,,c6f6a8496d5c0ee6be046c747c0c67003f2ae361e862b6bc0c5cb72d9b69d2fe
+41042511,https://pubmed.ncbi.nlm.nih.gov/41042511/,,,,,,yes,check correction,ErratumIn,ErratumIn 41171282,,,,8de66de3583a1797dfa4ac0c0d35c8efef2bae6fe662f3ebecdbc1d0f5b27e12
+41055343,https://pubmed.ncbi.nlm.nih.gov/41055343/,full,exclude,,P0024,,no,notice,ErratumFor|Published Erratum,ErratumFor 39589151,,,Published Erratum,7e415c06186d1a998bb129315b9e3a64519b2679973e69685e3dc6d1e23de588
+41094140,https://pubmed.ncbi.nlm.nih.gov/41094140/,,,,,,yes,check version,UpdateOf,UpdateOf 39553979,,,,8de66de3583a1797dfa4ac0c0d35c8efef2bae6fe662f3ebecdbc1d0f5b27e12
+41120231,https://pubmed.ncbi.nlm.nih.gov/41120231/,screen,exclude,,,,no,notice,ErratumFor|Published Erratum,ErratumFor 40721095,,,Published Erratum,7e415c06186d1a998bb129315b9e3a64519b2679973e69685e3dc6d1e23de588
+41180339,https://pubmed.ncbi.nlm.nih.gov/41180339/,,,,,,yes,check correction,ErratumIn,ErratumIn 42327437,,,,216c7ab5f2c5d857eda11a2666cb9e7b9ab5fd3ebb6bddec6185fcd4efbcdae4
+41193805,https://pubmed.ncbi.nlm.nih.gov/41193805/,,,,,,yes,check version,UpdateOf,UpdateOf 38562682,,,,216c7ab5f2c5d857eda11a2666cb9e7b9ab5fd3ebb6bddec6185fcd4efbcdae4
+41198655,https://pubmed.ncbi.nlm.nih.gov/41198655/,full,include,supported,P0636,,yes,check version,UpdateOf,UpdateOf 40092447,,,,7e415c06186d1a998bb129315b9e3a64519b2679973e69685e3dc6d1e23de588
+41237217,https://pubmed.ncbi.nlm.nih.gov/41237217/,,,,,,yes,check version,UpdateOf,UpdateOf 40630575,,,,216c7ab5f2c5d857eda11a2666cb9e7b9ab5fd3ebb6bddec6185fcd4efbcdae4
+41279233,https://pubmed.ncbi.nlm.nih.gov/41279233/,screen,exclude,,,,no,check version,UpdateIn,UpdateIn 42390927,,UpdateOf 42390927,,7e415c06186d1a998bb129315b9e3a64519b2679973e69685e3dc6d1e23de588
+41282858,https://pubmed.ncbi.nlm.nih.gov/41282858/,full,include,supported,P0024,,no,check version,UpdateIn,UpdateIn 41861822,,UpdateOf 41861822,,7e415c06186d1a998bb129315b9e3a64519b2679973e69685e3dc6d1e23de588
+41332566,https://pubmed.ncbi.nlm.nih.gov/41332566/,,,,,,yes,check version,UpdateIn,UpdateIn 41488663,,,,e9a47f8a3be55d193c49fcfbb11d302d4e8184213ceaa0cddc3334e6ddd098e9
+41332801,https://pubmed.ncbi.nlm.nih.gov/41332801/,,,,,,yes,check version,UpdateIn,UpdateIn 41841736,,UpdateOf 41841736,,e9a47f8a3be55d193c49fcfbb11d302d4e8184213ceaa0cddc3334e6ddd098e9
+41359709,https://pubmed.ncbi.nlm.nih.gov/41359709/,,,,,,yes,check version,UpdateOf,,UpdateOf at position 1|UpdateOf at position 2|UpdateOf at position 3,,,e9a47f8a3be55d193c49fcfbb11d302d4e8184213ceaa0cddc3334e6ddd098e9
+41492108,https://pubmed.ncbi.nlm.nih.gov/41492108/,,,,,,yes,check version,UpdateOf,,UpdateOf at position 1|UpdateOf at position 2|UpdateOf at position 3,,,1c527c46df0c3587493b16fe5ea2105bbf01ebe80e93def331cc833fc955aace
+41499634,https://pubmed.ncbi.nlm.nih.gov/41499634/,full,exclude,,P0074,,yes,check version,UpdateOf,UpdateOf 40657316,,,,208f16e894c1c6e1d11cb6ef83518d7bbc10182fb62e0d9c5e54ae267be400c8
+41540926,https://pubmed.ncbi.nlm.nih.gov/41540926/,,,,,,yes,suspended,ExpressionOfConcernIn|Retracted Publication|RetractionIn,ExpressionOfConcernIn 41546487|RetractionIn 41716089,,,Retracted Publication,1c527c46df0c3587493b16fe5ea2105bbf01ebe80e93def331cc833fc955aace
+41593234,https://pubmed.ncbi.nlm.nih.gov/41593234/,full,unclear,,P0013,,no,check version,UpdateOf,UpdateOf 37425926,,,,208f16e894c1c6e1d11cb6ef83518d7bbc10182fb62e0d9c5e54ae267be400c8
+41676538,https://pubmed.ncbi.nlm.nih.gov/41676538/,screen,exclude,,,,no,check version,UpdateIn,UpdateIn 42008667,,UpdateOf 42008667,,208f16e894c1c6e1d11cb6ef83518d7bbc10182fb62e0d9c5e54ae267be400c8
+41746067,https://pubmed.ncbi.nlm.nih.gov/41746067/,,,,,,yes,check correction,ErratumIn,ErratumIn 42646741,,ErratumFor 42646741,,8d6980fefc3145b929f94312fe865bb41d4bc2adfe722950be6fd3958fca125e
+41757177,https://pubmed.ncbi.nlm.nih.gov/41757177/,,,,,,yes,check version,UpdateIn,UpdateIn 42284681,,UpdateOf 42284681,,8d6980fefc3145b929f94312fe865bb41d4bc2adfe722950be6fd3958fca125e
+41803326,https://pubmed.ncbi.nlm.nih.gov/41803326/,screen,exclude,,,,no,check correction,ErratumIn,ErratumIn 42009748,,,,208f16e894c1c6e1d11cb6ef83518d7bbc10182fb62e0d9c5e54ae267be400c8
+41813896,https://pubmed.ncbi.nlm.nih.gov/41813896/,screen,exclude,,,,no,check version,UpdateOf,UpdateOf 40671817,,,,208f16e894c1c6e1d11cb6ef83518d7bbc10182fb62e0d9c5e54ae267be400c8
+41841736,https://pubmed.ncbi.nlm.nih.gov/41841736/,,,,,,yes,check version,UpdateOf,UpdateOf 41332801,,,,0ac889716b655f9e6c1f4e7285f260ac1568d68b15de7f345a278910dd066145
+41861822,https://pubmed.ncbi.nlm.nih.gov/41861822/,full,unavailable,,P0024,,no,check version,UpdateOf,UpdateOf 41282858,,,,208f16e894c1c6e1d11cb6ef83518d7bbc10182fb62e0d9c5e54ae267be400c8
+41893744,https://pubmed.ncbi.nlm.nih.gov/41893744/,,,,,,yes,check correction,ErratumIn,ErratumIn 42797655,,,,0ac889716b655f9e6c1f4e7285f260ac1568d68b15de7f345a278910dd066145
+41895293,https://pubmed.ncbi.nlm.nih.gov/41895293/,full,exclude,,,,no,check version,UpdateOf,UpdateOf 40747420,,,,208f16e894c1c6e1d11cb6ef83518d7bbc10182fb62e0d9c5e54ae267be400c8
+41998201,https://pubmed.ncbi.nlm.nih.gov/41998201/,full,unclear,,,,no,check version,UpdateOf,UpdateOf 40654992,,,,6c661a1a4c5b363900f0d57e7752ad01746c3a85d2d308a46987aceefc79bb6e
+42000148,https://pubmed.ncbi.nlm.nih.gov/42000148/,,,,,,yes,suspended,Retracted Publication|RetractionIn,RetractionIn 42409714,,RetractionOf 42409714,Retracted Publication,3c10f59f6dc7381a6a84848caf5cb524af398200d36950ac1901f11d21d6e98e
+42006910,https://pubmed.ncbi.nlm.nih.gov/42006910/,screen,exclude,,,,no,check version,UpdateOf,UpdateOf 40678222,,,,6c661a1a4c5b363900f0d57e7752ad01746c3a85d2d308a46987aceefc79bb6e
+42008667,https://pubmed.ncbi.nlm.nih.gov/42008667/,screen,exclude,,,,no,check version,UpdateOf,UpdateOf 41676538,,,,6c661a1a4c5b363900f0d57e7752ad01746c3a85d2d308a46987aceefc79bb6e
+42054493,https://pubmed.ncbi.nlm.nih.gov/42054493/,,,,,,yes,check version,UpdateOf,UpdateOf 40791425,,,,3c10f59f6dc7381a6a84848caf5cb524af398200d36950ac1901f11d21d6e98e
+42059366,https://pubmed.ncbi.nlm.nih.gov/42059366/,,,,,,yes,check version,UpdateOf,UpdateOf 40343023|UpdateOf 40343335,,,,3c10f59f6dc7381a6a84848caf5cb524af398200d36950ac1901f11d21d6e98e
+42078399,https://pubmed.ncbi.nlm.nih.gov/42078399/,,,,,,yes,check version,UpdateIn,UpdateIn 42437685,,UpdateOf 42437685,,63e18d2747376b64a79c584698992365e715016ac4ccd762b723a3b4460b3aed
+42200639,https://pubmed.ncbi.nlm.nih.gov/42200639/,,,,,,yes,check version,UpdateOf,UpdateOf 41809001,,,,63e18d2747376b64a79c584698992365e715016ac4ccd762b723a3b4460b3aed
+42248304,https://pubmed.ncbi.nlm.nih.gov/42248304/,,,,,,yes,check correction,ErratumIn,ErratumIn 42759230,,ErratumFor 42759230,,63e18d2747376b64a79c584698992365e715016ac4ccd762b723a3b4460b3aed
+42267847,https://pubmed.ncbi.nlm.nih.gov/42267847/,,,,,,yes,check version,UpdateOf,UpdateOf 41292749,,,,63e18d2747376b64a79c584698992365e715016ac4ccd762b723a3b4460b3aed
+42284681,https://pubmed.ncbi.nlm.nih.gov/42284681/,,,,,,yes,check version,UpdateOf,UpdateOf 41757177,,,,e27f8fe9e69fb4094e49c6ec28f500714e5f231ab830bf1d811287806798afa7
+42297975,https://pubmed.ncbi.nlm.nih.gov/42297975/,full,include,set aside,P0646,,no,check version,UpdateOf,UpdateOf 39416092,,,,6c661a1a4c5b363900f0d57e7752ad01746c3a85d2d308a46987aceefc79bb6e
+42365746,https://pubmed.ncbi.nlm.nih.gov/42365746/,,,,,,yes,notice,ErratumFor|Published Erratum,ErratumFor 38423811,,,Published Erratum,e27f8fe9e69fb4094e49c6ec28f500714e5f231ab830bf1d811287806798afa7
+42368009,https://pubmed.ncbi.nlm.nih.gov/42368009/,,,,,,yes,check version,UpdateIn,UpdateIn 42801862,,,,e27f8fe9e69fb4094e49c6ec28f500714e5f231ab830bf1d811287806798afa7
+42390927,https://pubmed.ncbi.nlm.nih.gov/42390927/,screen,exclude,,,,no,check version,UpdateOf,UpdateOf 41279233,,,,6c661a1a4c5b363900f0d57e7752ad01746c3a85d2d308a46987aceefc79bb6e
+42401593,https://pubmed.ncbi.nlm.nih.gov/42401593/,screen,exclude,,,,no,check version,UpdateOf,UpdateOf 39975920,,,,6c661a1a4c5b363900f0d57e7752ad01746c3a85d2d308a46987aceefc79bb6e
+42409714,https://pubmed.ncbi.nlm.nih.gov/42409714/,,,,,,yes,notice,Retraction Notice|RetractionOf,RetractionOf 42000148,,,Retraction Notice,d023769dca1f3c184e17811ee2af25084b4dc14c34e045e697312f6348126e5b
+42437685,https://pubmed.ncbi.nlm.nih.gov/42437685/,,,,,,yes,check version,UpdateOf,UpdateOf 42078399,,,,d023769dca1f3c184e17811ee2af25084b4dc14c34e045e697312f6348126e5b
+42617510,https://pubmed.ncbi.nlm.nih.gov/42617510/,,,,,,yes,check correction,ErratumIn,ErratumIn 43051072,,,,8adf0abd4319bd0d7cbe15bff260c156dbafe0adf662b14ae0bbe3ed67f92ea1
+42620111,https://pubmed.ncbi.nlm.nih.gov/42620111/,screen,exclude,,,,yes,check version,UpdateIn,UpdateIn 43152374,,UpdateOf 43152374,,e3461daba1810bd285f7cafef2266851c5d1d23af5793b50d0656f2d3c38a9b0
+42646741,https://pubmed.ncbi.nlm.nih.gov/42646741/,,,,,,yes,notice,ErratumFor|Published Erratum,ErratumFor 41746067,,,Published Erratum,8adf0abd4319bd0d7cbe15bff260c156dbafe0adf662b14ae0bbe3ed67f92ea1
+42686997,https://pubmed.ncbi.nlm.nih.gov/42686997/,screen,exclude,,,,no,check version,UpdateOf,UpdateOf 42255505,,,,e3461daba1810bd285f7cafef2266851c5d1d23af5793b50d0656f2d3c38a9b0
+42691825,https://pubmed.ncbi.nlm.nih.gov/42691825/,,,,,,yes,check correction,ErratumIn,ErratumIn 42966687,,,,0544a0953a8483d2b8841fef007e58e9d9c7772b7fdae610cd43f8b7492033f9
+42759230,https://pubmed.ncbi.nlm.nih.gov/42759230/,,,,,,yes,notice,ErratumFor|Published Erratum,ErratumFor 42248304,,,Published Erratum,0544a0953a8483d2b8841fef007e58e9d9c7772b7fdae610cd43f8b7492033f9
+42816626,https://pubmed.ncbi.nlm.nih.gov/42816626/,screen,exclude,,,,no,check correction,ErratumIn,ErratumIn 43113731,,,,e3461daba1810bd285f7cafef2266851c5d1d23af5793b50d0656f2d3c38a9b0
+42835288,https://pubmed.ncbi.nlm.nih.gov/42835288/,,,,,,yes,check correction,ErratumIn,ErratumIn 42899107,,,,41792f5bc2d8cc46cf88bea985b8ab4e7f7329297e3cd28cd0f03c3faf99a9c9
+42896313,https://pubmed.ncbi.nlm.nih.gov/42896313/,,,,,,yes,notice,Retraction Notice|RetractionOf,RetractionOf 38823176,,,Retraction Notice,41792f5bc2d8cc46cf88bea985b8ab4e7f7329297e3cd28cd0f03c3faf99a9c9
+42949743,https://pubmed.ncbi.nlm.nih.gov/42949743/,,,,,,yes,check correction,ErratumIn,ErratumIn 43137954,,,,41792f5bc2d8cc46cf88bea985b8ab4e7f7329297e3cd28cd0f03c3faf99a9c9
+43032544,https://pubmed.ncbi.nlm.nih.gov/43032544/,,,,,,yes,check correction,ErratumIn,ErratumIn 43236485,,,,080f9f2934d8ab38fa67f7d0baddcc97f09cdff978b62e55fc393e1cbea5e88b
+43043347,https://pubmed.ncbi.nlm.nih.gov/43043347/,,,,,,yes,check version,UpdateOf,UpdateOf 40492094,,,,080f9f2934d8ab38fa67f7d0baddcc97f09cdff978b62e55fc393e1cbea5e88b
+43152374,https://pubmed.ncbi.nlm.nih.gov/43152374/,screen,exclude,,,,yes,check version,UpdateOf,UpdateOf 42620111,,,,6d0ecdc91f1c331877368f65589542303aff9b84279148299b11a6ec463d8b05
+43214746,https://pubmed.ncbi.nlm.nih.gov/43214746/,screen,exclude,,,,yes,check version,UpdateOf,UpdateOf 40667012,,,,6d0ecdc91f1c331877368f65589542303aff9b84279148299b11a6ec463d8b05

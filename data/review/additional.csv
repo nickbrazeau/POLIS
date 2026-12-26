@@ -1,6 +1,6 @@
 database,identifier,source_id,route
 PubMed Central,PMC6810285,PMC6810285,Historical bibliography
-arXiv,2505.14725,HRPAPER,Backbone paper
+arXiv,2505.14725,HRPAPER,HR-VILAGE citation
 ISRCTN,ISRCTN13284643,ISRCTN13284643,Registry follow-up
 ISRCTN,ISRCTN13559330,ISRCTN13559330,Registry follow-up
 ISRCTN,ISRCTN13789612,ISRCTN13789612,Registry follow-up
@@ -19,3 +19,22 @@ Institution,DUKE,DUKE,Study directory
 Institution,CMU-PMBC,CMU-PMBC,Study directory
 Institution,CCP-SCOPE,CCP-SCOPE,Study directory
 Institution,TOMIC,TOMIC,Study directory
+PubMed,43130251,HISTORY-PM1,Previous search · pm1
+DOI,10.1038/s41597-026-08752-5,HR-DESC,Companion report
+DOI,10.1038/s41541-026-01601-x,DMID20,Registry follow-up
+Sponsor,CC-SUB,CC-SUB,Sponsor report
+BioProject,PRJEB62868,ENA-62868,ENA project cross-reference
+DataCite,10.5281/zenodo.19472463,EMU-ACCESS,Repository follow-up
+Synapse,syn5647810,DREAM-PROJECT,Companion resource
+BioProject,PRJNA347853,DUKE-COMP,Companion resource
+EudraCT,2018-004015-49,EU-2018-004015-49,Registry follow-up
+EudraCT,2016-002134-74,EU-2016-002134-74,Registry follow-up
+EudraCT,2011-005929-49,EU-2011-005929-49,Registry follow-up
+EudraCT,2012-000854-73,EU-2012-000854-73,Registry follow-up
+EudraCT,2013-001983-52,EU-2013-001983-52,Registry follow-up
+EudraCT,2013-004544-32,EU-2013-004544-32,Registry follow-up
+EudraCT,2021-003463-97,EU-2021-003463-97,Registry follow-up
+EudraCT,2007-004660-47,EU-2007-004660-47,Registry follow-up
+CTIS,2023-505020-57-00,CTIS-2023-505020-57-00,Registry follow-up
+CTIS,2024-514832-26-00,CTIS-2024-514832-26-00,Registry follow-up
+DOI,10.12688/f1000research.162267.1,LAN-COLLECTION,Companion report

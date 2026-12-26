@@ -1,0 +1,150 @@
+"""Short reader-facing summary assembled from the same decisions as the detailed exports."""
+
+from collections import Counter
+import csv
+import io
+
+from catalog import require
+from render import GENERATED, comparison_totals, table
+from screening import record_key
+
+
+def ids(records):
+    return {pid for row in records for pid in row['study_ids']}
+
+
+def count_details(d, records):
+    if not records:
+        return []
+    denominator = {record_key(r): r for r in d['denominators']}
+    evidence = {record_key(r): r for r in d['assessments']}
+    rows = []
+    for r in sorted(records, key=lambda item: (item['study_ids'], item['case_id'])):
+        n = denominator[record_key(r)]
+        e = evidence[record_key(r)]
+        require(
+            n['repeated_result'] == 'reproduced'
+            and n['released_measured']
+            and n['released_measured'] == e['measured']
+            and e['confirmed_fields'] == 'yes'
+            and n['study_ids'] == e['study_ids'] == r['study_ids']
+            and n['url'] == e['url'] == r['url'],
+            'Check released denominator against the selected record',
+        )
+        rows.append(
+            [
+                ', '.join(r['study_ids']),
+                f'[{r["identifier"]}]({r["url"]})',
+                r['both_readers_explicit'],
+                n['released_measured'],
+                n['count_warning'] or '—',
+            ]
+        )
+    return [
+        '### Which records supply a count?',
+        'Agreement here means both initial readers saw explicit repetition. A third reading resolved differences. '
+        'The [denominator review](denominator-checks.csv) assessed the count separately. '
+        'Read each count within its source. Never sum these rows. A dash means the count review lists no additional caution.',
+        table(
+            ['POLIS ID', 'Source', 'Both readers', 'People measured repeatedly', 'Count or linkage caution'],
+            rows,
+        ),
+    ]
+
+
+def report(d, recovery_csv):
+    status = d['review_status']
+    s = status['stages']
+    supported = [r for r in d['assessments'] if r['confirmed_fields'] == 'yes']
+    paths = Counter(r['pathway'] for r in supported)
+    selected = [r for r in d['phase_review'] if r['conservative'] == 'yes']
+    explicit = [r for r in d['repeat_review'] if r['conservative_and_explicit'] == 'yes']
+    require({r['case_id'] for r in explicit} <= {r['case_id'] for r in selected}, 'Recheck repetition subset')
+    counted = [r for r in explicit if r['repeat_count_available'] == 'yes']
+    both = [r for r in explicit if r['both_readers_explicit'] == 'yes']
+    active = sum(r['current_lead'] == 'yes' for r in d['later_readings'])
+    extra = d['additional_publications']
+    found, total = comparison_totals()
+    misses = list(csv.DictReader(io.StringIO(recovery_csv)))
+    require(
+        len(misses) == total - found and len({r['report_id'] for r in misses}) == len(misses),
+        'Recheck original and later searches',
+    )
+    recovered = sum(r['found_by_query'] == 'yes' for r in misses)
+    h = d['host_collection']
+    assessed = h['samples'] - h['paired_not_assessed']
+    paired = Counter()
+    for source in d['host_confirmation']:
+        paired[source['source_group']] += source['confirmed'] or 0
+    require(paired['Challenge'] + paired['Vaccine'] == h['paired_support'], 'Recheck paired sample groups')
+    version = d['snapshot']['version']
+    date = d['search_run']['finished_utc'][:10]
+    return (
+        '\n\n'.join(
+            [
+                GENERATED + '# POLIS evidence map at a glance',
+                f'**Edition {version}** · Last main search {date} UTC · [Offline catalog](index.html) · '
+                '[Evidence by POLIS ID](controlled-index.md) · [Verification](../docs/verification.md)',
+                '## Which records document follow-up after controlled infection?',
+                f'**{len(explicit)} records under {len(ids(explicit))} POLIS IDs** explicitly describe the same host measure in at least some of the same people. '
+                f'Both initial readers saw explicit repetition in {len(both)}. '
+                f'A repeated-participant count is available for {len(counted)}. This count can span more than one period and may differ from the denominator of the specific comparison.',
+                table(
+                    ['What the available evidence supports', 'Records', 'POLIS IDs'],
+                    [
+                        [f'[{label}]({link})', len(rows), len(ids(rows))]
+                        for label, link, rows in [
+                            (
+                                'Conservative selection after controlled infection',
+                                'controlled-records.csv',
+                                selected,
+                            ),
+                            ('Individual follow-up or paired comparison', 'explicit-repeats.csv', explicit),
+                            (
+                                'Explicit repetition and a repeated-participant count',
+                                'repeat-evidence.csv',
+                                counted,
+                            ),
+                        ]
+                    ],
+                ),
+                'Each row narrows the one above. A paper, trial entry and deposit can describe the same people. '
+                'A provisional ID may identify a single report. The table cannot establish the number of independent studies or participants. '
+                '[See the evidence by ID](controlled-index.md) and [compare conflicting readings](../docs/reconciliation.md).',
+                *count_details(d, counted),
+                '## What did the review cover?',
+                '**Eligibility.** We looked for repeated human host measurements in the same participants after controlled seasonal influenza A infection, trial-assigned influenza vaccination or both. '
+                'Vaccination alone can qualify. Self-selected vaccination, natural experiments and natural exposure alone fall outside the [protocol](../docs/protocol.md).',
+                f'**Methods.** The main search used {len(d["queries"])} queries and [supplementary routes](../docs/search-validation.md). '
+                'AI agents screened titles and summaries, then read the best available material in pairs with a third agent for differences. '
+                'Available material ranged from title or missing-text records to complete articles. '
+                f'The review recorded **{d["human_readings"]:,} human readings**. Agreement between agents cannot establish accuracy.',
+                f'**Main review.** Of [**{status["records"]:,} records**](screening.csv), {s["advanced"]:,} advanced and {s["full_attempt_recorded"]:,} received a second-stage assessment. '
+                f'The ledger shows {status["included"]:,} included, {status["excluded"]:,} excluded and {status["pending"]:,} unresolved or pending. '
+                f'Among the latter, {s["unclear"]:,} were unclear and {s["unavailable"]:,} had insufficient material. '
+                f'The [later source check](availability.md) lists {active} active leads separately.',
+                f'**Stricter assessment.** [**{len(supported):,} records**](confirmed-records.csv) support assignment, repeated observations and a direct contribution. '
+                f'These comprise {paths["infection"]} controlled infection, {paths["vaccine_then_infection"]} vaccination followed by controlled infection and {paths["vaccine"]} assigned vaccination alone. '
+                'The [period review](phase-review.md) and [within-person assessment](repeat-evidence.md) narrow the infection evidence further.',
+                '## What might the search have missed?',
+                f'The original routes located [**{found} of {total} external reports**](reference-coverage.md) in a frozen retrospective comparison. '
+                'The only controlled infection report lacked a confirmed PMID. This panel cannot estimate retrieval for indexed controlled infection studies. '
+                f'[Two vaccine searches](reference-recovery.md) retrieved {recovered} of the {len(misses)} known misses after the team saw them. '
+                'That result cannot validate the amended strategy or establish [screening sensitivity](../docs/ai-screening.md).',
+                f'The [additional screen](additional-review.md) lists {len(extra):,} provisional reports after publication holds. '
+                'They have a different evidence standard. Keep them separate from the main totals and check [publication notices](publication-status.md) before reuse.',
+                '## What can be reproduced?',
+                f'The [local collection](../docs/host-collection.md) indexes **{h["samples"]:,} sample rows from {h["series"]} series** across {h["union_genes"]:,} human Gene IDs. '
+                f'{h["shared_genes"]:,} appear in all series. Units and study time origins differ. '
+                f'Of {assessed:,} assessed rows, {h["paired_support"]:,} have paired report and deposit support across the controlled group ({paired["Challenge"]:,}) and vaccination group ({paired["Vaccine"]:,}). '
+                f'Among paired rows, **{h["paired_and_both_infection_records"]:,} pass the conservative infection criteria for both sources**. '
+                f'Across all assessed rows, {h["six_domains"]:,} pass all six appraisal domains. '
+                f'The remaining {h["paired_not_assessed"]:,} rows lack a paired assessment. '
+                'The [source register](host-collection.csv) distinguishes absent genes from missing values.',
+                'Use this edition to find records and check their provenance. It provides no pooled effect estimate. '
+                'Study overlap, use-specific permissions, independent validation and release approval remain open. '
+                '[Work packages](../docs/work-packages.md) · [How to reproduce the checks](../docs/update.md) · [Report a correction](../CONTRIBUTING.md)',
+            ]
+        )
+        + '\n'
+    )

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="548" viewBox="0 0 800 548" role="img" aria-labelledby="title desc">
+<title id="title">POLIS selection of database records</title>
+<desc id="desc">Each box on the left loses the counts to its right before the next stage. Duplicate records are counted within exclusions.</desc>
+<rect width="800" height="548" rx="16" fill="#f8faf8"/>
+<g fill="#183847" font-family="system-ui, sans-serif">
+<text x="26" y="36" font-size="21" font-weight="700">Selection of records</text>
+<text x="774" y="35" font-size="14" text-anchor="end">2026-12-26.28</text>
+<rect x="26" y="59" width="363" height="58" rx="9" fill="#e2f0eb" stroke="#93b8ad"/>
+<text x="42" y="94" font-size="16">Records found</text>
+<text x="370" y="95" text-anchor="end" font-size="20" font-weight="700">3,969</text>
+<path d="M207 117V153M202 148l5 5 5-5M390 88h30" fill="none" stroke="#526e72" stroke-width="2"/>
+<rect x="422" y="59" width="351" height="70" rx="8" fill="#f4eee3"/>
+<text x="439" y="85" font-size="15">Excluded on title and summary</text>
+<text x="755" y="85" text-anchor="end" font-size="16" font-weight="600">2,481</text>
+<text x="439" y="113" font-size="15">Not screened</text>
+<text x="755" y="113" text-anchor="end" font-size="16" font-weight="600">0</text>
+<rect x="26" y="159" width="363" height="58" rx="9" fill="#e2f0eb" stroke="#93b8ad"/>
+<text x="42" y="194" font-size="16">Advanced to second stage</text>
+<text x="370" y="195" text-anchor="end" font-size="20" font-weight="700">1,488</text>
+<path d="M207 217V253M202 248l5 5 5-5M390 188h30" fill="none" stroke="#526e72" stroke-width="2"/>
+<rect x="422" y="159" width="351" height="70" rx="8" fill="#f4eee3"/>
+<text x="439" y="185" font-size="15">Vaccine trials left for a later round</text>
+<text x="755" y="185" text-anchor="end" font-size="16" font-weight="600">0</text>
+<text x="439" y="213" font-size="15">Not read yet</text>
+<text x="755" y="213" text-anchor="end" font-size="16" font-weight="600">0</text>
+<rect x="26" y="259" width="363" height="58" rx="9" fill="#e2f0eb" stroke="#93b8ad"/>
+<text x="42" y="294" font-size="16">Assessed on available evidence</text>
+<text x="370" y="295" text-anchor="end" font-size="20" font-weight="700">1,488</text>
+<path d="M207 317V401M202 396l5 5 5-5M390 288h30" fill="none" stroke="#526e72" stroke-width="2"/>
+<rect x="422" y="259" width="351" height="126" rx="8" fill="#f4eee3"/>
+<text x="439" y="285" font-size="15">Excluded</text>
+<text x="755" y="285" text-anchor="end" font-size="16" font-weight="600">256</text>
+<text x="439" y="313" font-size="15">Eligibility unclear</text>
+<text x="755" y="313" text-anchor="end" font-size="16" font-weight="600">223</text>
+<text x="439" y="341" font-size="15">Not enough evidence available</text>
+<text x="755" y="341" text-anchor="end" font-size="16" font-weight="600">238</text>
+<text x="439" y="369" font-size="15">Awaiting a further vote</text>
+<text x="755" y="369" text-anchor="end" font-size="16" font-weight="600">0</text>
+<rect x="26" y="407" width="363" height="58" rx="9" fill="#e2f0eb" stroke="#93b8ad"/>
+<text x="42" y="442" font-size="16">Included records</text>
+<text x="370" y="443" text-anchor="end" font-size="20" font-weight="700">771</text>
+<text x="26" y="498" font-size="14">AI agents made the decisions. No person has checked them.</text>
+<text x="26" y="520" font-size="14">Exclusions include 36 duplicate records. A study can have several records.</text>
+</g></svg>

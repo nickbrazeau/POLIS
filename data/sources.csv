@@ -10,7 +10,7 @@ CCP-KEY,Repository,"Common Cold Project • PMBC codebook, p. 25",https://www.cm
 CCP-SCOPE,Institution,Carnegie Mellon • five-study comparison,https://www.cmu.edu/common-cold-project/the-5-studies/title.html
 CCP-USE,Repository,Common Cold Project • registration and terms,https://www.cmu.edu/common-cold-project/data/index.html
 CMU-PMBC,Institution,Carnegie Mellon • Mind-Body Center Study,https://www.cmu.edu/common-cold-project/mind-body-center/index.html
-COHEN-FULL,Paper,"Cohen • enrollment and analyzed subset, p. 2",https://citeseerx.ist.psu.edu/document?doi=110bd21c742a4d47d2197eb64087e0032d169592&repid=rep1&type=pdf#page=2
+COHEN-FULL,Paper,"Cohen et al. • enrollment and analyzed subset, Methods p. 176",https://doi.org/10.1097/00006842-199903000-00009
 DRY,Repository,Dryad • FLU010 metadata,https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.rr4xgxdgt
 DUKE,Institution,Duke CIDDI BioBank,https://medicine.duke.edu/divisions/infectious-diseases/research/institutes-and-labs/center-infectious-disease-diagnostics-1
 EMIT,Repository,University of Nottingham • EMIT data,https://repository.nottingham.ac.uk/entities/product/b94a949e-6a6f-4f0b-81f1-93264d20c1d9
@@ -31,7 +31,7 @@ GIURGEA,Paper,Giurgea • pooled study table,https://pmc.ncbi.nlm.nih.gov/articl
 GIURGEA-REF,Review,Giurgea • references 19 and 23 to 25,https://api.crossref.org/works/10.1093/infdis/jiab422
 HCT,Review,Adams-Phipps et al. (2023) • challenge trial review,https://pmc.ncbi.nlm.nih.gov/articles/PMC9938741/
 HCT-DATA,Review,1Day Sooner • Included sheet at 7df469c,https://github.com/1DaySooner/HCTSystematicReview/blob/7df469c05b0e73b4232847268c4080260866013c/dataset.xlsm
-HR,Backbone,HR-VILAGE-3K3M • study metadata,https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/blob/c68349578b97af04d1102eac5ad9f30f85362c53/study_meta.csv
+HR,Repository,HR-VILAGE-3K3M • study metadata,https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/blob/c68349578b97af04d1102eac5ad9f30f85362c53/study_meta.csv
 HRA-CC,Ethics summary,UK HRA • CC-42344,https://www.hra.nhs.uk/planning-and-improving-research/application-summaries/research-summaries/phase-2a-study-of-antiviral-activity-of-cc-42344-in-a-human-viral-challenge-model-in-healthy-adults/
 HRA-CD,Ethics summary,UK HRA • CD388,https://www.hra.nhs.uk/planning-and-improving-research/application-summaries/research-summaries/phase-2a-study-of-the-prophylactic-antiviral-activity-of-cd388-in-an-influenza-challenge-model/
 HRA-CR,Ethics summary,UK HRA • F21-CLD-203,https://www.hra.nhs.uk/planning-and-improving-research/application-summaries/research-summaries/f21-cld-203-cr9114-human-influenza-a-challenge-model/
@@ -39,9 +39,9 @@ HRA-CT,Ethics summary,UK HRA • CT-P27,https://www.hra.nhs.uk/planning-and-impr
 HRA-P,Ethics summary,UK HRA • Prometheus,https://www.hra.nhs.uk/planning-and-improving-research/application-summaries/research-summaries/prometheus/
 HRA-PUR,Ethics summary,UK HRA • PUR003,https://www.hra.nhs.uk/planning-and-improving-research/application-summaries/research-summaries/dose-ranging-double-blind-placebo-controlled-study-of-inhaled-pur003/
 HRCIT,Repository,HR-VILAGE • versioned repository,https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/tree/c68349578b97af04d1102eac5ad9f30f85362c53/
-HROVER,Backbone,HR-VILAGE duplicate map,https://github.com/XuejunSun98/HR-VILAGE-3K3M/blob/c8d0eb9616f2ad60f30c9882928798a9cd209130/README.md
+HROVER,Repository,HR-VILAGE duplicate map,https://github.com/XuejunSun98/HR-VILAGE-3K3M/blob/c8d0eb9616f2ad60f30c9882928798a9cd209130/README.md
 HRPAPER,Paper,Sun et al. • HR-VILAGE-3K3M,https://arxiv.org/abs/2505.14725
-HRPUB,Backbone,HR-VILAGE-3K3M • study citations,https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/blob/c68349578b97af04d1102eac5ad9f30f85362c53/study_citations.csv
+HRPUB,Repository,HR-VILAGE-3K3M • study citations,https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/blob/c68349578b97af04d1102eac5ad9f30f85362c53/study_citations.csv
 ISRCTN13284643,Registry,ISRCTN13284643,https://www.isrctn.com/ISRCTN13284643
 ISRCTN13559330,Registry,ISRCTN13559330,https://www.isrctn.com/ISRCTN13559330
 ISRCTN13789612,Registry,ISRCTN13789612,https://www.isrctn.com/ISRCTN13789612
@@ -368,3 +368,40 @@ ECHO-13,Paper,Schuetter et al. • FLU010 analysis,https://pmc.ncbi.nlm.nih.gov/
 ECHO-CODE,Repository,Zenodo • Wang analysis code,https://zenodo.org/records/17307293
 PMID39541970,Paper,Chakraborty S (2025),https://pubmed.ncbi.nlm.nih.gov/39541970/
 CHAK,Paper,Chakraborty et al. • human cohorts,https://pmc.ncbi.nlm.nih.gov/articles/PMC11735284/
+HISTORY-PM1,Search history,First public search • former pm1 hit,https://github.com/nickbrazeau/POLIS/blob/7331845d3cd267d16ee17632abd58110eb8cf95c/data/review/hits.csv#L2697
+PATERSON,Paper,Paterson et al. • accepted manuscript,https://api.repository.cam.ac.uk/server/api/core/bitstreams/3af5e85c-6b01-4d88-a50f-42551857c998/content
+HR-DESC,Paper,Sun et al. • HR-VILAGE data descriptor,https://doi.org/10.1038/s41597-026-08752-5
+DMID20,Paper,DMID 20-0005 • primary report,https://doi.org/10.1038/s41541-026-01601-x
+CC-SUB,Sponsor report,"Cocrystal • clinical update, 31 December 2024",https://ir.cocrystalpharma.com/press-releases/detail/199/cocrystal-pharma-to-extend-phase-2a-influenza-challenge
+HAYDEN-B,Paper,Hayden et al. • influenza B report,https://doi.org/10.1177/135965350000500305
+HAYDEN-A,Paper,Hayden et al. • influenza A report,https://jamanetwork.com/journals/jama/fullarticle/191957
+ENA-62868,Repository,ENA • PRJEB62868 project,https://www.ebi.ac.uk/ena/browser/view/PRJEB62868
+EMU-ACCESS,Repository,"Zenodo • Emory study deposit, restricted",https://doi.org/10.5281/zenodo.19472463
+DREAM-PROJECT,Repository,Synapse • Respiratory Viral DREAM Challenge,https://www.synapse.org/Synapse:syn5647810
+DUKE-COMP,Repository,BioProject • potential companion record,https://www.ncbi.nlm.nih.gov/bioproject/PRJNA347853
+FG-COL,Repository,Figshare • collection 7265209,https://doi.org/10.6084/m9.figshare.c.7265209
+ZEN-POSTER,Repository,Zenodo • poster record,https://doi.org/10.5281/zenodo.22102476
+EU-2018-004015-49,Registry,EudraCT 2018-004015-49 • FLU010,https://www.clinicaltrialsregister.eu/ctr-search/trial/2018-004015-49/BE
+EU-2016-002134-74,Registry,EudraCT 2016-002134-74 • FLU-v-004,https://www.clinicaltrialsregister.eu/ctr-search/trial/2016-002134-74/GB
+EU-2011-005929-49,Registry,EudraCT 2011-005929-49 • VX11-787-101,https://www.clinicaltrialsregister.eu/ctr-search/trial/2011-005929-49/GB
+EU-2012-000854-73,Registry,EudraCT 2012-000854-73 • TCN-032-002,https://www.clinicaltrialsregister.eu/ctr-search/trial/2012-000854-73/GB
+EU-2013-001983-52,Registry,EudraCT 2013-001983-52 • GV28985,https://www.clinicaltrialsregister.eu/ctr-search/trial/2013-001983-52/GB
+EU-2013-004544-32,Registry,EudraCT 2013-004544-32 • CT-P27 2.1,https://www.clinicaltrialsregister.eu/ctr-search/trial/2013-004544-32/GB
+EU-2021-003463-97,Registry,EudraCT 2021-003463-97 • RVL-VRL01,https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-003463-97/BE
+EU-2007-004660-47,Registry,EudraCT 2007-004660-47 • BCX1812-203,https://www.clinicaltrialsregister.eu/ctr-search/trial/2007-004660-47/GB
+CTIS-2023-505020-57-00,Registry,CTIS 2023-505020-57-00,https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2023-505020-57-00
+CTIS-2024-514832-26-00,Registry,CTIS 2024-514832-26-00,https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2024-514832-26-00
+NCT02950688,Registry,NCT02950688,https://clinicaltrials.gov/study/NCT02950688
+AE-13041,Repository,BioStudies • E-MTAB-13041 study description,https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-13041
+AE-15137,Repository,BioStudies • E-MTAB-15137 study description,https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-15137
+AE-12993,Repository,BioStudies • E-MTAB-12993 study description,https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-12993
+LAN-COLLECTION,Paper,Lan et al. • curated respiratory transcriptome collection (version 1),https://doi.org/10.12688/f1000research.162267.1
+EGA-ANC,Repository,EGA • ancillary study and dataset listing,https://ega-archive.org/studies/EGAS50000001677
+PMID24495909,Paper,Cao et al. • Pediatric TIV and LAIV,https://pubmed.ncbi.nlm.nih.gov/24495909/
+GSE52005,Repository,GSE52005 • Pediatric TIV and LAIV,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE52005
+PMID26755593,Paper,Nakaya et al. • Childhood TIV comparison,https://pubmed.ncbi.nlm.nih.gov/26755593/
+GSE74975,Repository,GSE74975 • Childhood TIV comparison,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE74975
+PMID38052824,Paper,Thwaites et al. • Adult LAIV response,https://pubmed.ncbi.nlm.nih.gov/38052824/
+GSE230494,Repository,GSE230494 • Adult LAIV response,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE230494
+NCT04110366,Registry,NCT04110366,https://clinicaltrials.gov/study/NCT04110366
+PMID36350017,Paper,Eiden et al. • M2SR immunogenicity,https://pubmed.ncbi.nlm.nih.gov/36350017/

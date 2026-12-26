@@ -4,8 +4,8 @@ ArrayExpress,E-GEOD-17156,Alias,GSE17156,GEO mirror. Count once.
 ArrayExpress,E-GEOD-21802,Screened out,,Critical clinical illness.
 ArrayExpress,E-GEOD-30550,Alias,GSE30550,GEO mirror. Count once.
 ArrayExpress,E-GEOD-38197,Screened out,,Non-human.
-ArrayExpress,E-GEOD-41080,Screened out,,Pre-vaccination blood expression.
-ArrayExpress,E-GEOD-47353,Screened out,,Vaccination response.
+ArrayExpress,E-GEOD-41080,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+ArrayExpress,E-GEOD-47353,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
 ArrayExpress,E-GEOD-52428,Alias,GSE52428,GEO mirror. Count once.
 ArrayExpress,E-GEOD-58741,Screened out,,In vitro research.
 ArrayExpress,E-GEOD-60572,Screened out,,No qualifying human challenge cohort identified.
@@ -43,9 +43,11 @@ DataCite,10.15482/usda.adc/27325716.v1,Screened out,,Nonhuman study or associate
 DataCite,10.15482/usda.adc/32025618,Screened out,,Nonhuman study or associated supplement.
 DataCite,10.15482/usda.adc/32025618.v1,Screened out,,Nonhuman study or associated supplement.
 DataCite,10.17615/vt2s-g134,Screened out,,Nonhuman study or associated supplement.
-DataCite,10.17863/cam.126036,Screened out,,"Article copy of Paterson, PMID 34256007. See P011 for the host assay release."
-DataCite,10.17863/cam.81042,Screened out,,Live attenuated influenza vaccine study in children.
+DataCite,10.17863/cam.126036,Screened out,,"Article copy of Paterson, PMID 34256007. See P0011 for the host assay release."
+DataCite,10.17863/cam.81042,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
 DataCite,10.21430/m3a995a0t1,Screened out,,Nonhuman study or associated supplement.
+DataCite,10.21430/m3cqyi1x4u,Screened out,,Mouse study according to the deposit title.
+DataCite,10.21430/m3qyg9mi3p,Screened out,,Ferret study according to the deposit description.
 DataCite,10.21430/m3se0evy36,Screened out,,Nonhuman study or associated supplement.
 DataCite,10.22004/ag.econ.33350,Screened out,,Industry presentation. No human host cohort.
 DataCite,10.25345/c51z41x5x,Screened out,,Nonhuman study or associated supplement.
@@ -60,8 +62,8 @@ DataCite,10.25418/crick.27647358,Screened out,,Workshop report. No primary cohor
 DataCite,10.25418/crick.27647358.v1,Screened out,,Workshop report. No primary cohort release.
 DataCite,10.25934/00000864,Screened out,,Treatment study. No controlled human exposure established by this record.
 DataCite,10.25934/00001126,Screened out,,Treatment study. No controlled human exposure established by this record.
-DataCite,10.25934/00001946,Screened out,,Vaccine comparison. No subsequent eligible challenge identified.
-DataCite,10.25934/00001947,Screened out,,Vaccine comparison. No subsequent eligible challenge identified.
+DataCite,10.25934/00001946,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+DataCite,10.25934/00001947,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
 DataCite,10.25934/00001955,Screened out,,Treatment study. No controlled human exposure established by this record.
 DataCite,10.25934/00001969,Catalogued,10.25934/00001969,See the curated release and its role.
 DataCite,10.25934/00001970,Catalogued,10.25934/00001970,See the curated release and its role.
@@ -88,20 +90,30 @@ DataCite,10.3886/e242791,Screened out,,Nonhuman study or associated supplement.
 DataCite,10.3886/e242791v1,Screened out,,Nonhuman study or associated supplement.
 DataCite,10.48350/168405,Screened out,,Nonhuman study or associated supplement.
 DataCite,10.5061/dryad.786b9q0,Screened out,,Patient and experimental cell studies. No qualifying human challenge identified.
+DataCite,10.5061/dryad.c866t1gjf,Screened out,,Maternal infection model. No controlled human volunteer study identified in the metadata.
+DataCite,10.5061/dryad.n4sc4,Screened out,,Ice Bucket Challenge analysis unrelated to influenza.
 DataCite,10.5061/dryad.rr4xgxdgt,Catalogued,10.5061/dryad.rr4xgxdgt,See the curated release and its role.
 DataCite,10.5281/zenodo.17654450,Alias,10.5281/zenodo.17654451,Zenodo parent DOI. Count the specific release once.
 DataCite,10.5281/zenodo.17654451,Catalogued,10.5281/zenodo.17654451,See the curated release and its role.
+DataCite,10.5281/zenodo.17880284,Screened out,,Software and version for a different co-infection design. No eligible host dataset established.
+DataCite,10.5281/zenodo.17880285,Screened out,,Software and version for a different co-infection design. No eligible host dataset established.
 DataCite,10.5281/zenodo.19682964,Alias,10.5281/zenodo.19682965,Zenodo parent DOI. Count the specific release once.
 DataCite,10.5281/zenodo.19682965,Catalogued,10.5281/zenodo.19682965,See the curated release and its role.
 DataCite,10.5281/zenodo.19698805,Alias,10.5281/zenodo.19698806,Zenodo parent DOI. Count the specific release once.
 DataCite,10.5281/zenodo.19698806,Catalogued,10.5281/zenodo.19698806,See the curated release and its role.
+DataCite,10.5281/zenodo.22102475,Unresolved,,"Concept DOI of poster 10.5281/zenodo.22102476. Retain for report follow-up, with no new dataset inferred."
+DataCite,10.5281/zenodo.22102476,Unresolved,,Conference poster. Check the proposed P0065 association separately. No host dataset identified.
+DataCite,10.5281/zenodo.3267316,Screened out,,Mouse study according to the deposit description.
+DataCite,10.5281/zenodo.3267317,Screened out,,Mouse study according to the deposit description.
+DataCite,10.5281/zenodo.3464942,Screened out,,Mouse study according to the deposit description.
+DataCite,10.5281/zenodo.3464943,Screened out,,Mouse study according to the deposit description.
 DataCite,10.57760/sciencedb.01ezu,Screened out,,No longitudinal human host measurements established for this release.
-DataCite,10.6082/2s5jy-7hh78,Screened out,,Dissertation on vaccine response. Compare GSE116500. No eligible exposure established.
-DataCite,10.6082/uchicago.1563,Screened out,,Dissertation on vaccine response. Compare GSE116500. No eligible exposure established.
-DataCite,10.6084/m9.figshare.14121714,Screened out,,"Diagnostic assay comparison supplements, PMID 33632249. See P019. No distinct host series established."
-DataCite,10.6084/m9.figshare.14121714.v1,Screened out,,"Diagnostic assay comparison supplements, PMID 33632249. See P019. No distinct host series established."
-DataCite,10.6084/m9.figshare.14121717,Screened out,,"Diagnostic assay comparison supplements, PMID 33632249. See P019. No distinct host series established."
-DataCite,10.6084/m9.figshare.14121717.v1,Screened out,,"Diagnostic assay comparison supplements, PMID 33632249. See P019. No distinct host series established."
+DataCite,10.6082/2s5jy-7hh78,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+DataCite,10.6082/uchicago.1563,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+DataCite,10.6084/m9.figshare.14121714,Screened out,,"Diagnostic assay comparison supplements, PMID 33632249. See P0019. No distinct host series established."
+DataCite,10.6084/m9.figshare.14121714.v1,Screened out,,"Diagnostic assay comparison supplements, PMID 33632249. See P0019. No distinct host series established."
+DataCite,10.6084/m9.figshare.14121717,Screened out,,"Diagnostic assay comparison supplements, PMID 33632249. See P0019. No distinct host series established."
+DataCite,10.6084/m9.figshare.14121717.v1,Screened out,,"Diagnostic assay comparison supplements, PMID 33632249. See P0019. No distinct host series established."
 DataCite,10.6084/m9.figshare.24804227,Screened out,,Nonhuman study or associated supplement.
 DataCite,10.6084/m9.figshare.24804227.v1,Screened out,,Nonhuman study or associated supplement.
 DataCite,10.6084/m9.figshare.24804784,Screened out,,Nonhuman study or associated supplement.
@@ -136,6 +148,10 @@ DataCite,10.6084/m9.figshare.4397888,Screened out,,Epidemic prediction competiti
 DataCite,10.6084/m9.figshare.4397888.v1,Screened out,,Epidemic prediction competition. Challenge refers to forecasting.
 DataCite,10.6084/m9.figshare.5096545,Alias,10.6084/m9.figshare.c.3799267,Muller collection version or constituent supplement. No separate cohort.
 DataCite,10.6084/m9.figshare.5096545.v1,Alias,10.6084/m9.figshare.c.3799267,Muller collection version or constituent supplement. No separate cohort.
+DataCite,10.6084/m9.figshare.6875012,Unresolved,,FLU-PRO paper supplement linked to PMID30055573. Check as a companion report.
+DataCite,10.6084/m9.figshare.6875012.v1,Unresolved,,FLU-PRO paper supplement linked to PMID30055573. Check as a companion report.
+DataCite,10.6084/m9.figshare.7110836,Screened out,,Search-engine forecasting data. The term challenge refers to prediction.
+DataCite,10.6084/m9.figshare.7110836.v1,Screened out,,Search-engine forecasting data. The term challenge refers to prediction.
 DataCite,10.6084/m9.figshare.7772921,Screened out,,Nonhuman study or associated supplement.
 DataCite,10.6084/m9.figshare.7772921.v1,Screened out,,Nonhuman study or associated supplement.
 DataCite,10.6084/m9.figshare.9884675,Screened out,,Nonhuman study or associated supplement.
@@ -168,87 +184,91 @@ DataCite,10.6084/m9.figshare.c.3799267_d8,Alias,10.6084/m9.figshare.c.3799267,Mu
 DataCite,10.6084/m9.figshare.c.3799267_d8.v1,Alias,10.6084/m9.figshare.c.3799267,Muller collection version or constituent supplement. No separate cohort.
 DataCite,10.6084/m9.figshare.c.3799267_d9,Alias,10.6084/m9.figshare.c.3799267,Muller collection version or constituent supplement. No separate cohort.
 DataCite,10.6084/m9.figshare.c.3799267_d9.v1,Alias,10.6084/m9.figshare.c.3799267,Muller collection version or constituent supplement. No separate cohort.
+DataCite,10.6084/m9.figshare.c.4181237,Unresolved,,"FLU-PRO supplement collection linked to PMID30055573. One item, figshare 6875012."
+DataCite,10.6084/m9.figshare.c.4181237.v1,Unresolved,,"FLU-PRO supplement collection linked to PMID30055573. One item, figshare 6875012."
 DataCite,10.6084/m9.figshare.c.6979910,Screened out,,Nonhuman study or associated supplement.
 DataCite,10.6084/m9.figshare.c.6979910.v1,Screened out,,Nonhuman study or associated supplement.
+DataCite,10.6084/m9.figshare.c.7265209,Alias,10.6084/m9.figshare.25954900,Collection contains the already listed item 25954900. Count the item once.
+DataCite,10.6084/m9.figshare.c.7265209.v1,Alias,10.6084/m9.figshare.25954900,Collection contains the already listed item 25954900. Count the item once.
 DataCite,10.7916/d8-ff60-9c21,Screened out,,Nonhuman study or associated supplement.
-DataCite,10.7924/r4g163n0s,Screened out,,Summary statistics from a separate cell-line analysis. Schott reports a PROMETHEUS validation group in the same article. See P007 and GSE205796.
+DataCite,10.7924/r4g163n0s,Screened out,,Summary statistics from a separate cell-line analysis. Schott reports a PROMETHEUS validation group in the same article. See P0007 and GSE205796.
 GEO DataSets,GSE100865,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
-GEO DataSets,GSE101589,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
-GEO DataSets,GSE101709,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE101710,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE102012,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE107990,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE109837,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
-GEO DataSets,GSE112293,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE101589,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE101709,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE101710,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE102012,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE107990,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE109837,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE112293,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
 GEO DataSets,GSE112958,Screened out,,Human typhoid challenge.
 GEO DataSets,GSE114033,Screened out,,Non-influenza challenge.
-GEO DataSets,GSE116500,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE117580,Screened out,,Pneumococcal study with influenza vaccination.
+GEO DataSets,GSE116500,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE117580,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
 GEO DataSets,GSE117827,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
 GEO DataSets,GSE118223,Catalogued,GSE118223,See the curated release and its role.
 GEO DataSets,GSE118773,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
 GEO DataSets,GSE11907,Screened out,,Clinical or observational series. No experimental human influenza group established.
 GEO DataSets,GSE11908,Screened out,,Clinical or observational series. No experimental human influenza group established.
-GEO DataSets,GSE119767,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
-GEO DataSets,GSE120717,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE120718,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE124533,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE124689,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE124719,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE127792,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE128224,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE132923,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE133478,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE134227,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE134416,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE119767,Screened out,,Experimental material or nonhuman study. No qualifying human trial observations established. Reassess any linked human data separately.
+GEO DataSets,GSE120717,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE120718,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE124533,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE124689,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE124719,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE127792,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE128224,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE132923,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE133478,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE134227,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE134416,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
 GEO DataSets,GSE138167,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
 GEO DataSets,GSE142499,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
 GEO DataSets,GSE142708,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
 GEO DataSets,GSE142709,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
-GEO DataSets,GSE144540,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE144540,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
 GEO DataSets,GSE147832,Screened out,,Animal model. Human material or terminology may also occur.
-GEO DataSets,GSE148633,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE151558,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE152563,Screened out,,Animal model. Human material or terminology may also occur.
-GEO DataSets,GSE153559,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
+GEO DataSets,GSE148633,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE151558,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE152563,Screened out,,Experimental material or nonhuman study. No qualifying human trial observations established. Reassess any linked human data separately.
+GEO DataSets,GSE153559,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
 GEO DataSets,GSE154386,Screened out,,Non-influenza challenge.
 GEO DataSets,GSE155237,Screened out,,RSV study.
-GEO DataSets,GSE155730,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE155730,Screened out,,Experimental material or nonhuman study. No qualifying human trial observations established. Reassess any linked human data separately.
 GEO DataSets,GSE156727,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
 GEO DataSets,GSE157609,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
 GEO DataSets,GSE158123,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
-GEO DataSets,GSE159884,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE159884,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
 GEO DataSets,GSE161731,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
 GEO DataSets,GSE162632,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
 GEO DataSets,GSE163959,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
-GEO DataSets,GSE163989,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE164649,Screened out,,Pneumococcal study with influenza vaccination.
-GEO DataSets,GSE165903,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE165904,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE165905,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE165906,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE165907,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE166063,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE163989,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE164649,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE165903,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE165904,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE165905,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE165906,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE165907,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE166063,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
 GEO DataSets,GSE166161,Screened out,,RSV study.
-GEO DataSets,GSE166180,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE166545,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE167309,Screened out,,Immune profiling. No human influenza challenge subgroup established.
-GEO DataSets,GSE167823,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE167893,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE166180,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE166545,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE167309,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE167823,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE167893,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
 GEO DataSets,GSE17156,Catalogued,GSE17156,See the curated release and its role.
-GEO DataSets,GSE175522,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE175523,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE175524,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE175522,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE175523,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE175524,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
 GEO DataSets,GSE175551,Catalogued,GSE175551,See the curated release and its role.
-GEO DataSets,GSE176447,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE176447,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
 GEO DataSets,GSE177862,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
-GEO DataSets,GSE178158,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE178670,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE179487,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE183721,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
+GEO DataSets,GSE178158,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE178670,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE179487,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE183721,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
 GEO DataSets,GSE183744,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
-GEO DataSets,GSE186006,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE186888,Screened out,,Immune profiling. No human influenza challenge subgroup established.
+GEO DataSets,GSE186006,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE186888,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
 GEO DataSets,GSE189120,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
 GEO DataSets,GSE189610,Screened out,,Clinical or observational series. No experimental human influenza group established.
 GEO DataSets,GSE190074,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
@@ -257,221 +277,266 @@ GEO DataSets,GSE190413,Screened out,,"Cell, tissue or organoid experiment. No qu
 GEO DataSets,GSE191238,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
 GEO DataSets,GSE193164,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
 GEO DataSets,GSE19392,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
-GEO DataSets,GSE194378,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE195793,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE194378,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE195793,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
 GEO DataSets,GSE196122,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
 GEO DataSets,GSE196192,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
-GEO DataSets,GSE196793,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE196793,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
 GEO DataSets,GSE196923,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
 GEO DataSets,GSE197125,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
 GEO DataSets,GSE197949,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
-GEO DataSets,GSE199668,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
-GEO DataSets,GSE202262,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
-GEO DataSets,GSE202380,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE202382,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE202383,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE202385,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE202387,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE202388,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE202389,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE202390,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE202392,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE203112,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE20346,Screened out,,Clinical or observational series. No experimental human influenza group established.
-GEO DataSets,GSE205796,Screened out,,Cell lines. The paper also reports a separate PROMETHEUS analysis. See P007 and PMID 36465279.
-GEO DataSets,GSE205964,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE206265,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE207750,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE199668,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE202262,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE202380,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE202382,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE202383,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE202385,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE202387,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE202388,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE202389,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE202390,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE202392,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE203112,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE20346,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE205796,Screened out,,Cell lines. The paper also reports a separate PROMETHEUS analysis. See P0007 and PMID 36465279.
+GEO DataSets,GSE205964,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE206265,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE207750,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
 GEO DataSets,GSE208612,Screened out,,Clinical or observational series. No experimental human influenza group established.
-GEO DataSets,GSE211368,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE211560,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE211865,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE211869,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE211368,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE211560,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE211865,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE211869,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
 GEO DataSets,GSE214586,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
 GEO DataSets,GSE215087,Screened out,,Human rhinovirus challenge.
-GEO DataSets,GSE215157,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE215157,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
 GEO DataSets,GSE217667,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
-GEO DataSets,GSE217770,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE217918,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE217770,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE217918,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
 GEO DataSets,GSE21802,Screened out,,Clinical or observational series. No experimental human influenza group established.
-GEO DataSets,GSE222128,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE222474,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE222476,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE222888,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE223316,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE222128,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE222474,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE222476,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE222888,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE223316,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
 GEO DataSets,GSE224094,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
-GEO DataSets,GSE226633,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE230494,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE230785,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
-GEO DataSets,GSE233315,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
-GEO DataSets,GSE235604,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
+GEO DataSets,GSE226633,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE230494,Catalogued,GSE230494,Trial-assigned influenza vaccination. Repeated host outcomes are described in the linked report. Confirm participant and visit linkage separately.
+GEO DataSets,GSE230785,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE233315,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE235604,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
 GEO DataSets,GSE236877,Screened out,,Clinical or observational series. No experimental human influenza group established.
 GEO DataSets,GSE238140,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
 GEO DataSets,GSE250377,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
 GEO DataSets,GSE252979,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
 GEO DataSets,GSE253685,Catalogued,GSE253685,See the curated release and its role.
 GEO DataSets,GSE253686,Catalogued,GSE253686,See the curated release and its role.
-GEO DataSets,GSE260836,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE260941,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE261277,Screened out,,Pneumococcal challenge.
-GEO DataSets,GSE261278,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
+GEO DataSets,GSE260836,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE260941,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE261277,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE261278,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
 GEO DataSets,GSE263298,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
-GEO DataSets,GSE263782,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE263782,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
 GEO DataSets,GSE266907,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
 GEO DataSets,GSE269194,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
 GEO DataSets,GSE270312,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
 GEO DataSets,GSE27131,Screened out,,Clinical or observational series. No experimental human influenza group established.
-GEO DataSets,GSE271520,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE271896,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE274606,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE271520,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE271896,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE274606,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
 GEO DataSets,GSE275240,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
 GEO DataSets,GSE275288,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
 GEO DataSets,GSE278045,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
 GEO DataSets,GSE279062,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
-GEO DataSets,GSE28166,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE28166,Screened out,,Experimental material or nonhuman study. No qualifying human trial observations established. Reassess any linked human data separately.
 GEO DataSets,GSE282132,Screened out,,Non-influenza challenge.
 GEO DataSets,GSE282172,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
-GEO DataSets,GSE283403,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE283403,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
 GEO DataSets,GSE285641,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
 GEO DataSets,GSE285642,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
 GEO DataSets,GSE285646,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
 GEO DataSets,GSE285647,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
-GEO DataSets,GSE286042,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE286979,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE286042,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE286979,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
 GEO DataSets,GSE287808,Screened out,,SARS-CoV-2 study. See PMID 39890933.
 GEO DataSets,GSE293078,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
-GEO DataSets,GSE294364,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
-GEO DataSets,GSE29614,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE29615,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE29617,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE29618,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE29619,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE294364,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE29614,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE29615,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE29617,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE29618,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE29619,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
 GEO DataSets,GSE299820,Catalogued,GSE299820,See the curated release and its role.
-GEO DataSets,GSE30059,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE30101,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE30059,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE30101,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
 GEO DataSets,GSE301133,Screened out,,Non-influenza challenge.
-GEO DataSets,GSE301348,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
-GEO DataSets,GSE303324,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
-GEO DataSets,GSE305372,Screened out,,Immune profiling. No human influenza challenge subgroup established.
+GEO DataSets,GSE301348,Screened out,,Experimental material or nonhuman study. No qualifying human trial observations established. Reassess any linked human data separately.
+GEO DataSets,GSE303324,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE305372,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
 GEO DataSets,GSE30550,Catalogued,GSE30550,See the curated release and its role.
-GEO DataSets,GSE306043,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE306043,Screened out,,Experimental material or nonhuman study. No qualifying human trial observations established. Reassess any linked human data separately.
 GEO DataSets,GSE306406,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
-GEO DataSets,GSE306525,Catalogued,GSE306525,Mixed release with an influenza subset. Compare access and overlap with the other P013 chromatin project.
-GEO DataSets,GSE307315,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE306525,Catalogued,GSE306525,Mixed release with an influenza subset. Compare access and overlap with the other P0013 chromatin project.
+GEO DataSets,GSE307315,Screened out,,Experimental material or nonhuman study. No qualifying human trial observations established. Reassess any linked human data separately.
 GEO DataSets,GSE307746,Screened out,,Natural influenza B in symptomatic participants.
-GEO DataSets,GSE309140,Screened out,,Vaccination comparison with hospital patients. No eligible challenge established.
-GEO DataSets,GSE309593,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
-GEO DataSets,GSE309595,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
-GEO DataSets,GSE310641,Screened out,,FluPRINT pediatric LAIV response. Keep distinct from the adult challenge subset in P025.
-GEO DataSets,GSE310898,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE309140,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE309593,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE309595,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE310641,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE310898,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
 GEO DataSets,GSE313156,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
-GEO DataSets,GSE314199,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE319406,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE319534,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE319537,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE314199,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE319406,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE319534,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE319537,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
 GEO DataSets,GSE32138,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
 GEO DataSets,GSE32139,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
 GEO DataSets,GSE32140,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
 GEO DataSets,GSE325835,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
-GEO DataSets,GSE325987,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
+GEO DataSets,GSE325987,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
 GEO DataSets,GSE327614,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
-GEO DataSets,GSE328165,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE328165,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
 GEO DataSets,GSE329962,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
-GEO DataSets,GSE33142,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE33142,Screened out,,Experimental material or nonhuman study. No qualifying human trial observations established. Reassess any linked human data separately.
 GEO DataSets,GSE333412,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
-GEO DataSets,GSE336590,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE336590,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
 GEO DataSets,GSE33687,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
-GEO DataSets,GSE338106,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE342810,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE338106,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE342810,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
 GEO DataSets,GSE351664,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
 GEO DataSets,GSE353571,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
 GEO DataSets,GSE356273,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
 GEO DataSets,GSE35713,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
-GEO DataSets,GSE37571,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
-GEO DataSets,GSE40844,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
-GEO DataSets,GSE41080,Screened out,,Pre-vaccination expression.
-GEO DataSets,GSE43203,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
-GEO DataSets,GSE43446,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE44452,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
-GEO DataSets,GSE44453,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
-GEO DataSets,GSE44455,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
-GEO DataSets,GSE44719,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
-GEO DataSets,GSE44720,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
-GEO DataSets,GSE44721,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
-GEO DataSets,GSE44722,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
-GEO DataSets,GSE45734,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE45735,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE45764,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE37571,Screened out,,Experimental material or nonhuman study. No qualifying human trial observations established. Reassess any linked human data separately.
+GEO DataSets,GSE40844,Screened out,,Experimental material or nonhuman study. No qualifying human trial observations established. Reassess any linked human data separately.
+GEO DataSets,GSE41080,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE43203,Screened out,,Experimental material or nonhuman study. No qualifying human trial observations established. Reassess any linked human data separately.
+GEO DataSets,GSE43446,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE44452,Screened out,,Experimental material or nonhuman study. No qualifying human trial observations established. Reassess any linked human data separately.
+GEO DataSets,GSE44453,Screened out,,Experimental material or nonhuman study. No qualifying human trial observations established. Reassess any linked human data separately.
+GEO DataSets,GSE44455,Screened out,,Experimental material or nonhuman study. No qualifying human trial observations established. Reassess any linked human data separately.
+GEO DataSets,GSE44719,Screened out,,Experimental material or nonhuman study. No qualifying human trial observations established. Reassess any linked human data separately.
+GEO DataSets,GSE44720,Screened out,,Experimental material or nonhuman study. No qualifying human trial observations established. Reassess any linked human data separately.
+GEO DataSets,GSE44721,Screened out,,Experimental material or nonhuman study. No qualifying human trial observations established. Reassess any linked human data separately.
+GEO DataSets,GSE44722,Screened out,,Experimental material or nonhuman study. No qualifying human trial observations established. Reassess any linked human data separately.
+GEO DataSets,GSE45734,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE45735,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE45764,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
 GEO DataSets,GSE46567,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
-GEO DataSets,GSE47353,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE47353,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
 GEO DataSets,GSE47960,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
 GEO DataSets,GSE47961,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
 GEO DataSets,GSE47962,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
 GEO DataSets,GSE47963,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
-GEO DataSets,GSE48018,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE48023,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE48024,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE48018,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE48023,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE48024,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
 GEO DataSets,GSE48466,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
 GEO DataSets,GSE48575,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
-GEO DataSets,GSE48762,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE49840,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
-GEO DataSets,GSE52005,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE48762,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE49840,Screened out,,Experimental material or nonhuman study. No qualifying human trial observations established. Reassess any linked human data separately.
+GEO DataSets,GSE52005,Catalogued,GSE52005,Trial-assigned influenza vaccination. Repeated host outcomes are described in the linked report. Confirm participant and visit linkage separately.
 GEO DataSets,GSE52428,Catalogued,GSE52428,See the curated release and its role.
-GEO DataSets,GSE56744,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
+GEO DataSets,GSE56744,Screened out,,Experimental material or nonhuman study. No qualifying human trial observations established. Reassess any linked human data separately.
 GEO DataSets,GSE58741,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
-GEO DataSets,GSE58898,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE58943,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE58970,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE59226,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
-GEO DataSets,GSE59635,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE59654,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE59743,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE60009,Screened out,,Animal model. Human material or terminology may also occur.
+GEO DataSets,GSE58898,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE58943,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE58970,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE59226,Screened out,,Experimental material or nonhuman study. No qualifying human trial observations established. Reassess any linked human data separately.
+GEO DataSets,GSE59635,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE59654,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE59743,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE60009,Screened out,,Experimental material or nonhuman study. No qualifying human trial observations established. Reassess any linked human data separately.
 GEO DataSets,GSE60572,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
 GEO DataSets,GSE60573,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
 GEO DataSets,GSE61754,Catalogued,GSE61754,See the curated release and its role.
-GEO DataSets,GSE62110,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE62110,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
 GEO DataSets,GSE63990,Screened out,,Clinical comparison in Poore. The separate challenge expression series is GSE73072.
-GEO DataSets,GSE64343,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE64343,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
 GEO DataSets,GSE64346,Unresolved,,The title and summary match Stanford SLVP022 outpatient research (ImmPort SDY395 and SDY406). No explicit protocol link in the GEO series. Do not include without confirmation.
-GEO DataSets,GSE64361,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE64514,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE64655,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE65440,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE65442,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE65575,Screened out,,The five listed subseries describe cell and animal studies of other exposures.
+GEO DataSets,GSE64361,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE64514,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE64655,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE65440,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE65442,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE65575,Screened out,,Experimental material or nonhuman study. No qualifying human trial observations established. Reassess any linked human data separately.
 GEO DataSets,GSE66486,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
 GEO DataSets,GSE66597,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
-GEO DataSets,GSE68245,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE68245,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
 GEO DataSets,GSE68310,Screened out,,Clinical or observational series. No experimental human influenza group established.
 GEO DataSets,GSE69026,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
 GEO DataSets,GSE69027,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
 GEO DataSets,GSE71766,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
 GEO DataSets,GSE73072,Catalogued,GSE73072,See the curated release and its role.
 GEO DataSets,GSE73942,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
-GEO DataSets,GSE74811,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE74813,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE74815,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE74816,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE74817,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE74975,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE74811,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE74813,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE74815,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE74816,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE74817,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE74975,Catalogued,GSE74975,Trial-assigned influenza vaccination. Repeated host outcomes are described in the linked report. Confirm participant and visit linkage separately.
 GEO DataSets,GSE76599,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
 GEO DataSets,GSE76600,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
 GEO DataSets,GSE80697,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
 GEO DataSets,GSE80698,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
-GEO DataSets,GSE81690,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE81691,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
-GEO DataSets,GSE81692,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE81690,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE81691,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
+GEO DataSets,GSE81692,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
 GEO DataSets,GSE82050,Screened out,,Clinical or observational series. No experimental human influenza group established.
 GEO DataSets,GSE83331,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
 GEO DataSets,GSE89514,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
 GEO DataSets,GSE89880,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
 GEO DataSets,GSE90732,Catalogued,GSE90732,See the curated release and its role.
 GEO DataSets,GSE92904,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
-GEO DataSets,GSE95584,Screened out,,Vaccine response or vaccine-related study. No subsequent eligible human challenge established.
+GEO DataSets,GSE95584,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
 GEO DataSets,GSE97668,Screened out,,Human rhinovirus challenge.
 GEO DataSets,GSE9834,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
 GEO DataSets,GSE9835,Screened out,,"Cell, tissue or organoid experiment. No qualifying human challenge group identified in this series."
-GEO DataSets,GSE99006,Screened out,,Other disease or exposure. No qualifying influenza challenge series identified.
+GEO DataSets,GSE99006,Unresolved,,"Reopened under protocol 1.1. Check trial-assigned influenza vaccination, repeat host observations in the same participants and separability from other exposures."
 PRIDE,PXD016122,Screened out,,Bacterial proteome. No human challenge host assay.
 PRIDE,PXD016214,Screened out,,Bacterial proteome. No human challenge host assay.
+GEO DataSets,GSE111166,Unresolved,,"Vaccine search. Check trial assignment, repeated host observations, population and related series."
+GEO DataSets,GSE14279,Unresolved,,"Vaccine search. Check trial assignment, repeated host observations, population and related series."
+GEO DataSets,GSE149327,Unresolved,,"Vaccine search. Check trial assignment, repeated host observations, population and related series."
+GEO DataSets,GSE158459,Unresolved,,"Vaccine search. Check trial assignment, repeated host observations, population and related series."
+GEO DataSets,GSE162281,Unresolved,,"Vaccine search. Check trial assignment, repeated host observations, population and related series."
+GEO DataSets,GSE165340,Unresolved,,"Vaccine search. Check trial assignment, repeated host observations, population and related series."
+GEO DataSets,GSE181827,Unresolved,,"Vaccine search. Check trial assignment, repeated host observations, population and related series."
+GEO DataSets,GSE185657,Unresolved,,"Vaccine search. Check trial assignment, repeated host observations, population and related series."
+GEO DataSets,GSE192528,Unresolved,,"Vaccine search. Check trial assignment, repeated host observations, population and related series."
+GEO DataSets,GSE192864,Unresolved,,"Vaccine search. Check trial assignment, repeated host observations, population and related series."
+GEO DataSets,GSE206134,Unresolved,,"Vaccine search. Check trial assignment, repeated host observations, population and related series."
+GEO DataSets,GSE211875,Unresolved,,"Vaccine search. Check trial assignment, repeated host observations, population and related series."
+GEO DataSets,GSE225108,Unresolved,,"Vaccine search. Check trial assignment, repeated host observations, population and related series."
+GEO DataSets,GSE226071,Unresolved,,"Vaccine search. Check trial assignment, repeated host observations, population and related series."
+GEO DataSets,GSE231977,Unresolved,,"Vaccine search. Check trial assignment, repeated host observations, population and related series."
+GEO DataSets,GSE235044,Unresolved,,"Vaccine search. Check trial assignment, repeated host observations, population and related series."
+GEO DataSets,GSE267327,Unresolved,,"Vaccine search. Check trial assignment, repeated host observations, population and related series."
+GEO DataSets,GSE267793,Unresolved,,"Vaccine search. Check trial assignment, repeated host observations, population and related series."
+GEO DataSets,GSE279824,Unresolved,,"Vaccine search. Check trial assignment, repeated host observations, population and related series."
+GEO DataSets,GSE281592,Unresolved,,"Vaccine search. Check trial assignment, repeated host observations, population and related series."
+GEO DataSets,GSE284495,Unresolved,,"Vaccine search. Check trial assignment, repeated host observations, population and related series."
+GEO DataSets,GSE294468,Unresolved,,"Vaccine search. Check trial assignment, repeated host observations, population and related series."
+GEO DataSets,GSE294626,Unresolved,,"Vaccine search. Check trial assignment, repeated host observations, population and related series."
+GEO DataSets,GSE294726,Unresolved,,"Vaccine search. Check trial assignment, repeated host observations, population and related series."
+GEO DataSets,GSE297740,Unresolved,,"Vaccine search. Check trial assignment, repeated host observations, population and related series."
+GEO DataSets,GSE303153,Unresolved,,"Vaccine search. Check trial assignment, repeated host observations, population and related series."
+GEO DataSets,GSE318332,Unresolved,,"Vaccine search. Check trial assignment, repeated host observations, population and related series."
+GEO DataSets,GSE334417,Unresolved,,"Vaccine search. Check trial assignment, repeated host observations, population and related series."
+GEO DataSets,GSE33899,Unresolved,,"Vaccine search. Check trial assignment, repeated host observations, population and related series."
+GEO DataSets,GSE346912,Unresolved,,"Vaccine search. Check trial assignment, repeated host observations, population and related series."
+GEO DataSets,GSE350314,Unresolved,,"Vaccine search. Check trial assignment, repeated host observations, population and related series."
+GEO DataSets,GSE350335,Unresolved,,"Vaccine search. Check trial assignment, repeated host observations, population and related series."
+GEO DataSets,GSE350336,Unresolved,,"Vaccine search. Check trial assignment, repeated host observations, population and related series."
+GEO DataSets,GSE351507,Unresolved,,"Vaccine search. Check trial assignment, repeated host observations, population and related series."
+GEO DataSets,GSE43184,Unresolved,,"Vaccine search. Check trial assignment, repeated host observations, population and related series."
+GEO DataSets,GSE59714,Unresolved,,"Vaccine search. Check trial assignment, repeated host observations, population and related series."
+GEO DataSets,GSE61517,Unresolved,,"Vaccine search. Check trial assignment, repeated host observations, population and related series."
+GEO DataSets,GSE65133,Unresolved,,"Vaccine search. Check trial assignment, repeated host observations, population and related series."
+GEO DataSets,GSE65136,Unresolved,,"Vaccine search. Check trial assignment, repeated host observations, population and related series."
+GEO DataSets,GSE65541,Unresolved,,"Vaccine search. Check trial assignment, repeated host observations, population and related series."
+GEO DataSets,GSE81951,Unresolved,,"Vaccine search. Check trial assignment, repeated host observations, population and related series."
+GEO DataSets,GSE83215,Unresolved,,"Vaccine search. Check trial assignment, repeated host observations, population and related series."
+GEO DataSets,GSE83285,Unresolved,,"Vaccine search. Check trial assignment, repeated host observations, population and related series."
+GEO DataSets,GSE93731,Unresolved,,"Vaccine search. Check trial assignment, repeated host observations, population and related series."
+GEO DataSets,GSE97485,Unresolved,,"Vaccine search. Check trial assignment, repeated host observations, population and related series."

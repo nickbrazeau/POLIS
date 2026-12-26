@@ -1,0 +1,352 @@
+database,identifier,checked_on,title_available,summary_available,title_terms,summary_terms
+PubMed,10204970,2026-12-22,1,1,Cytokines,Clinical|Cytokines|Symptoms
+PubMed,10353855,2026-12-22,1,1,Cytokines,Clinical|Cytokines|Symptoms
+PubMed,10359884,2026-12-22,1,1,,Cytokines|Symptoms
+PubMed,10390212,2026-12-22,1,1,,Clinical|H1N1|Serology|Symptoms
+PubMed,10438343,2026-12-22,1,1,Cytokines,Clinical|Cytokines|H1N1|Symptoms
+PubMed,10517426,2026-12-22,1,1,,Clinical|Cytokines|H1N1|Symptoms
+PubMed,10580204,2026-12-22,1,1,H1N1|H3N2,Symptoms
+PubMed,1083484,2026-12-22,1,1,Cellular immunity,Cellular immunity|Clinical|H3N2|Symptoms
+PubMed,10890787,2026-12-22,1,1,,Symptoms
+PubMed,10996490,2026-12-22,1,1,,
+PubMed,1107299,2026-12-22,1,0,,
+PubMed,11075941,2026-12-22,1,1,,
+PubMed,11130213,2026-12-22,1,1,,Symptoms
+PubMed,11170976,2026-12-22,1,1,,H1N1
+PubMed,1126573,2026-12-22,1,1,,H3N2
+PubMed,11424113,2026-12-22,1,1,Cytokines|Symptoms,Clinical|Cytokines|Symptoms
+PubMed,11686422,2026-12-22,1,1,,Symptoms
+PubMed,11770697,2026-12-22,1,1,,Serology
+PubMed,1202110,2026-12-22,1,1,H3N2,H3N2|Serology|Symptoms
+PubMed,1211921,2026-12-22,1,1,,
+PubMed,1221704,2026-12-22,1,1,,
+PubMed,12645994,2026-12-22,1,1,,
+PubMed,12731753,2026-12-22,1,1,,Clinical|Symptoms
+PubMed,13475045,2026-12-22,1,0,,
+PubMed,14295514,2026-12-22,1,0,,
+PubMed,14533659,2026-12-22,1,1,,Serology|Symptoms
+PubMed,14582815,2026-12-22,1,1,Cytokines|Symptoms,Cytokines|Serology|Symptoms
+PubMed,15088780,2026-12-22,1,1,,Serology|Symptoms
+PubMed,1522795,2026-12-22,1,1,,
+PubMed,1551982,2026-12-22,1,1,,H3N2
+PubMed,16430195,2026-12-22,1,1,,H1N1
+PubMed,16558116,2026-12-22,1,1,,Cellular immunity
+PubMed,17055218,2026-12-22,1,1,Cytokines,Cytokines
+PubMed,17101814,2026-12-22,1,1,,Symptoms
+PubMed,18230677,2026-12-22,1,1,,Clinical|H1N1|H3N2|Symptoms
+PubMed,18974084,2026-12-22,1,1,,Symptoms
+PubMed,19368793,2026-12-22,1,1,,Clinical|Serology|Symptoms
+PubMed,19664979,2026-12-22,1,1,Gene expression|Symptoms,Gene expression|Symptoms
+PubMed,2024815,2026-12-22,1,1,,H3N2
+PubMed,20643599,2026-12-22,1,1,Gene expression,Gene expression|H1N1|H3N2|Symptoms
+PubMed,20961438,2026-12-22,1,1,Gene expression,Gene expression|Microarray
+PubMed,21062443,2026-12-22,1,1,,
+PubMed,2153185,2026-12-22,1,1,,Clinical|Serology|Symptoms
+PubMed,21901105,2026-12-22,1,1,Symptoms,Gene expression|H3N2|Symptoms
+PubMed,22039424,2026-12-22,1,1,H3N2,H1N1|H3N2
+PubMed,22131338,2026-12-22,1,1,,H3N2|Serology|Symptoms
+PubMed,22286307,2026-12-22,1,1,Cellular immunity,Cellular immunity|H1N1|H3N2|Serology
+PubMed,22441650,2026-12-22,1,1,Cellular immunity,Cellular immunity|Serology|Symptoms
+PubMed,22531678,2026-12-22,1,1,,Clinical|H1N1|Symptoms
+PubMed,2310304,2026-12-22,1,1,,
+PubMed,231094,2026-12-22,1,1,,Cellular immunity|Serology
+PubMed,2324538,2026-12-22,1,1,,Serology
+PubMed,23326326,2026-12-22,1,1,H1N1|H3N2,Clinical|Gene expression|H1N1|H3N2|Symptoms
+PubMed,2353803,2026-12-22,1,1,Serology,Serology|Symptoms
+PubMed,23658773,2026-12-22,1,1,Cellular immunity,Cellular immunity
+PubMed,23669386,2026-12-22,1,1,,Clinical|Symptoms
+PubMed,23704802,2026-12-22,1,1,,Clinical|Gene expression|Microarray|Symptoms
+PubMed,24048524,2026-12-22,1,1,Gene expression,Clinical|Gene expression|H1N1|H3N2
+PubMed,24140015,2026-12-22,1,1,,Cellular immunity|H3N2|Symptoms
+PubMed,24415790,2026-12-22,1,1,Cellular immunity,Cellular immunity|H1N1|Serology
+PubMed,24678238,2026-12-22,1,0,,
+PubMed,25281755,2026-12-22,1,1,,Cytokines|H3N2|Symptoms
+PubMed,25345603,2026-12-22,1,1,Gene expression,Gene expression|H3N2|Symptoms
+PubMed,25416753,2026-12-22,1,1,H1N1,Clinical|H1N1|Symptoms
+PubMed,2559360,2026-12-22,1,1,,Clinical|Symptoms
+PubMed,25645025,2026-12-22,1,1,H1N1,Clinical|H1N1|Symptoms
+PubMed,2596839,2026-12-22,1,1,,
+PubMed,25994549,2026-12-22,1,1,Cellular immunity|Symptoms,Cellular immunity|Clinical|H3N2|Serology|Symptoms
+PubMed,26084515,2026-12-22,1,1,Cellular immunity,Clinical|Symptoms
+PubMed,26193668,2026-12-22,1,1,Gene expression,Gene expression|H1N1|H3N2|Symptoms
+PubMed,26506932,2026-12-22,1,1,Cytokines|Symptoms,Clinical|Cytokines|H3N2|Symptoms
+PubMed,26761707,2026-12-22,1,1,H3N2,H1N1|H3N2
+PubMed,26801061,2026-12-22,1,1,,Gene expression|H1N1|H3N2|Microarray
+PubMed,26933666,2026-12-22,1,1,,Clinical|Cytokines|Symptoms
+PubMed,27094330,2026-12-22,1,1,H1N1,H1N1|Serology|Symptoms
+PubMed,2712549,2026-12-22,1,1,,
+PubMed,27280602,2026-12-22,1,1,H3N2,
+PubMed,27354365,2026-12-22,1,1,,Clinical|H1N1|H3N2|Symptoms
+PubMed,28005959,2026-12-22,1,1,,Clinical|H3N2|Serology|Symptoms
+PubMed,28238698,2026-12-22,1,1,,H3N2|Proteomics
+PubMed,28567036,2026-12-22,1,1,,H1N1|Serology
+PubMed,28595644,2026-12-22,1,1,Clinical|Gene expression|Symptoms,Gene expression|Microarray|Symptoms
+PubMed,28639229,2026-12-22,1,1,,
+PubMed,28807912,2026-12-22,1,1,,Clinical|H3N2|Symptoms|Targeted RNA
+PubMed,2921600,2026-12-22,1,1,,Serology
+PubMed,29244026,2026-12-22,1,1,,Clinical|H1N1|H3N2|Symptoms
+PubMed,29362240,2026-12-22,1,1,,Clinical|H1N1|Serology|Symptoms
+PubMed,29567461,2026-12-22,1,1,,Clinical|H3N2|Serology|Symptoms
+PubMed,29898768,2026-12-22,1,1,,Symptoms
+PubMed,29927386,2026-12-22,1,1,,
+PubMed,30053042,2026-12-22,1,1,,H3N2|Symptoms
+PubMed,30055573,2026-12-22,1,1,Symptoms,Serology|Symptoms
+PubMed,300761,2026-12-22,1,1,,Cellular immunity|Serology
+PubMed,30356117,2026-12-22,1,1,,Gene expression|H1N1|H3N2|Symptoms
+PubMed,30445563,2026-12-22,1,1,Microbiome,H3N2|Microbiome|Symptoms
+PubMed,30619110,2026-12-22,1,1,Small RNA,Gene expression|H3N2|Small RNA
+PubMed,30726743,2026-12-22,1,1,,Bulk RNA-seq|Gene expression
+PubMed,30770534,2026-12-22,1,1,H3N2,H1N1|H3N2|Serology|Symptoms
+PubMed,30953061,2026-12-22,1,1,,Clinical|Gene expression|H1N1|Serology|Symptoms
+PubMed,31088926,2026-12-22,1,1,Gene expression,Clinical|Gene expression|H1N1|Serology|Symptoms
+PubMed,31978354,2026-12-22,1,1,,H1N1|Serology|Symptoms
+PubMed,3198936,2026-12-22,1,1,H1N1|H3N2,H1N1|H3N2
+PubMed,32151645,2026-12-22,1,1,,Cytokines|H1N1|Symptoms
+PubMed,32194999,2026-12-22,1,1,,Cellular immunity|H1N1|Symptoms
+PubMed,32542890,2026-12-22,1,1,,Symptoms
+PubMed,32658939,2026-12-22,1,1,H3N2,H3N2|Serology
+PubMed,32705798,2026-12-22,1,1,Symptoms,Clinical|H3N2|Symptoms
+PubMed,33044226,2026-12-22,1,1,H1N1,Cellular immunity|H1N1|Mass cytometry
+PubMed,33211860,2026-12-22,1,1,H1N1,H1N1|Symptoms
+PubMed,3336068,2026-12-22,1,1,,H3N2
+PubMed,33632249,2026-12-22,1,1,H1N1,H1N1
+PubMed,33732224,2026-12-22,1,1,,
+PubMed,342306,2026-12-22,1,1,,Clinical|Symptoms
+PubMed,34256007,2026-12-22,1,1,Cellular immunity|Gene expression,Cellular immunity|Cytokines|H1N1|Symptoms|Targeted RNA
+PubMed,34323977,2026-12-22,1,1,H3N2,Clinical|H3N2|Symptoms
+PubMed,3435099,2026-12-22,1,1,,H1N1
+PubMed,34423369,2026-12-22,1,1,,H1N1|Serology|Symptoms
+PubMed,34433834,2026-12-22,1,1,,Gene expression|H1N1|H3N2|Symptoms
+PubMed,34586364,2026-12-22,1,1,Symptoms|Wearables,H1N1|Serology|Symptoms|Wearables
+PubMed,34768722,2026-12-22,1,1,Symptoms,Symptoms|Wearables
+PubMed,34784508,2026-12-22,1,1,,Cellular immunity|H1N1|Mass cytometry
+PubMed,3531141,2026-12-22,1,1,,Clinical|H3N2|Symptoms
+PubMed,35759279,2026-12-22,1,1,Wearables,H3N2|Symptoms|Wearables
+PubMed,3598236,2026-12-22,1,0,,
+PubMed,36465279,2026-12-22,1,1,Host genetics,Clinical|Single-cell RNA
+PubMed,36702771,2026-12-22,1,1,H1N1,Clinical|Serology|Symptoms
+PubMed,3700611,2026-12-22,1,1,,Clinical|H1N1|H3N2
+PubMed,3711273,2026-12-22,1,1,H1N1|H3N2,H1N1|H3N2|Serology
+PubMed,3722363,2026-12-22,1,1,,H1N1|H3N2
+PubMed,38193710,2026-12-22,1,1,,Cellular immunity|Clinical|Serology|Symptoms
+PubMed,38729196,2026-12-22,1,1,Cellular immunity|H3N2,Cellular immunity|H3N2|Symptoms|Targeted RNA
+PubMed,38898278,2026-12-22,1,1,,Cellular immunity|Gene expression
+PubMed,39225561,2026-12-22,1,1,,Gene expression|H3N2
+PubMed,39541970,2026-12-22,1,1,,Symptoms
+PubMed,39589151,2026-12-22,1,1,,H3N2|Serology|Symptoms
+PubMed,39616162,2026-12-22,1,1,,Gene expression|Symptoms
+PubMed,39655168,2026-12-22,1,1,,
+PubMed,3973057,2026-12-22,1,1,,
+PubMed,3973422,2026-12-22,1,0,H1N1,
+PubMed,4031039,2026-12-22,1,1,,H3N2|Serology
+PubMed,40509995,2026-12-22,1,1,Symptoms,Clinical|H3N2|Symptoms
+PubMed,40542254,2026-12-22,1,1,,Gene expression|H3N2
+PubMed,4056002,2026-12-22,1,1,,H3N2|Serology
+PubMed,40593264,2026-12-22,1,1,,Symptoms
+PubMed,40657316,2026-12-22,1,1,,H1N1|H3N2|Serology
+PubMed,40768601,2026-12-22,1,1,,Cellular immunity|Gene expression|H1N1|Proteomics
+PubMed,40778160,2026-12-22,1,1,H3N2,H3N2|Serology|Symptoms
+PubMed,40964403,2026-12-22,1,1,,Cellular immunity|Chromatin|Cytokines|Gene expression|Methylation
+PubMed,40966076,2026-12-22,1,1,,Chromatin|Cytokines|Gene expression|H3N2|Methylation
+PubMed,41055343,2026-12-22,1,0,,
+PubMed,41060047,2026-12-22,1,1,H3N2,Clinical|H3N2|Symptoms|Targeted RNA
+PubMed,4112183,2026-12-22,1,0,,
+PubMed,4120640,2026-12-22,1,0,,
+PubMed,41259791,2026-12-22,1,1,,Clinical|H1N1|Symptoms
+PubMed,41282858,2026-12-22,1,1,,Clinical|Symptoms
+PubMed,41400368,2026-12-22,1,1,,H3N2|Serology|Symptoms
+PubMed,41499634,2026-12-22,1,1,,H1N1|H3N2|Serology
+PubMed,41593234,2026-12-22,1,1,,Chromatin|Methylation
+PubMed,41666202,2026-12-22,1,1,Symptoms,Symptoms
+PubMed,41861822,2026-12-22,1,1,,Clinical|Symptoms
+PubMed,41939909,2026-12-22,1,1,Proteomics,H1N1|Mass cytometry
+PubMed,422239,2026-12-22,1,1,,H3N2|Serology|Symptoms
+PubMed,422240,2026-12-22,1,1,,Clinical|H3N2|Symptoms
+PubMed,42277039,2026-12-22,1,1,,Clinical|Cytokines
+PubMed,42387215,2026-12-22,1,1,Cellular immunity|Symptoms,Cellular immunity|Clinical|H3N2|Symptoms
+PubMed,4286006,2026-12-22,1,0,,
+PubMed,42864130,2026-12-22,1,1,,Symptoms
+PubMed,43010566,2026-12-22,1,1,,H1N1
+PubMed,4475057,2026-12-22,1,0,,
+PubMed,4506997,2026-12-22,1,1,,Serology|Symptoms
+PubMed,4509641,2026-12-22,1,1,,
+PubMed,4554123,2026-12-22,1,0,,
+PubMed,4597726,2026-12-22,1,1,H3N2,
+PubMed,4664176,2026-12-22,1,0,,
+PubMed,479857,2026-12-22,1,1,,
+PubMed,4802537,2026-12-22,1,1,,H3N2
+PubMed,4868123,2026-12-22,1,0,,
+PubMed,4870515,2026-12-22,1,0,,
+PubMed,4915518,2026-12-22,1,0,,
+PubMed,5000515,2026-12-22,1,0,,
+PubMed,500204,2026-12-22,1,1,,Symptoms
+PubMed,5309454,2026-12-22,1,1,,Clinical|Serology
+PubMed,5441118,2026-12-22,1,0,,
+PubMed,5868,2026-12-22,1,1,Serology,Serology
+PubMed,5907488,2026-12-22,1,0,,
+PubMed,5918954,2026-12-22,1,0,,
+PubMed,6094684,2026-12-22,1,1,,Clinical|Serology
+PubMed,6143042,2026-12-22,1,1,H3N2,
+PubMed,6170850,2026-12-22,1,0,,
+PubMed,632564,2026-12-22,1,1,H3N2,
+PubMed,640733,2026-12-22,1,1,Cellular immunity,Cellular immunity|H3N2|Serology
+PubMed,6531960,2026-12-22,1,1,H1N1,Clinical|H1N1|H3N2
+PubMed,6602294,2026-12-22,1,1,Cellular immunity,Cellular immunity|Serology
+PubMed,669819,2026-12-22,1,1,,Clinical
+PubMed,6750006,2026-12-22,1,1,,Clinical|H1N1
+PubMed,6822725,2026-12-22,1,1,,Serology
+PubMed,6852910,2026-12-22,1,1,H3N2,Clinical|H3N2
+PubMed,6863910,2026-12-22,1,1,H1N1,H1N1|Serology
+PubMed,6965977,2026-12-22,1,1,,
+PubMed,7085075,2026-12-22,1,1,,
+PubMed,7137990,2026-12-22,1,1,,Clinical|H1N1
+PubMed,7141686,2026-12-22,1,1,H3N2,Clinical|H3N2|Serology
+PubMed,7216417,2026-12-22,1,1,H1N1,Clinical|H1N1|H3N2|Serology
+PubMed,723791,2026-12-22,1,1,Cellular immunity,Cellular immunity|H3N2|Serology
+PubMed,7251144,2026-12-22,1,1,H3N2,H3N2
+PubMed,730356,2026-12-22,1,1,,Clinical|H1N1|H3N2
+PubMed,7399693,2026-12-22,1,1,H1N1|H3N2,H1N1|H3N2|Symptoms
+PubMed,7425858,2026-12-22,1,1,H3N2,H3N2
+PubMed,7594675,2026-12-22,1,1,,
+PubMed,778306,2026-12-22,1,1,,Clinical|Symptoms
+PubMed,778307,2026-12-22,1,1,,Clinical|H3N2|Serology
+PubMed,7890365,2026-12-22,1,1,,Clinical|H1N1|Serology|Symptoms
+PubMed,8067760,2026-12-22,1,1,,H1N1
+PubMed,8163832,2026-12-22,1,1,,Clinical
+PubMed,8195389,2026-12-22,1,1,,Clinical|H1N1|Symptoms
+PubMed,8291861,2026-12-22,1,1,,H1N1|Serology|Symptoms
+PubMed,8335984,2026-12-22,1,1,,Serology|Symptoms
+PubMed,8544269,2026-12-22,1,1,,Clinical|H1N1|Serology|Symptoms
+PubMed,8635289,2026-12-22,1,1,Cellular immunity,Cellular immunity|H1N1
+PubMed,8739859,2026-12-22,1,1,,Clinical|H1N1|Symptoms
+PubMed,8810602,2026-12-22,1,1,,Symptoms
+PubMed,894078,2026-12-22,1,1,,H3N2
+PubMed,9119602,2026-12-22,1,1,,Serology
+PubMed,921245,2026-12-22,1,1,,Clinical|H3N2|Symptoms
+PubMed,925382,2026-12-22,1,1,H3N2,H3N2
+PubMed,9395349,2026-12-22,1,1,,H1N1
+PubMed,9449698,2026-12-22,1,1,Cytokines|Symptoms,Clinical|Cytokines|H1N1|Symptoms
+PubMed,9593010,2026-12-22,1,1,H1N1,H1N1|Symptoms
+PubMed,9726729,2026-12-22,1,1,,Clinical|H1N1|Symptoms
+PubMed,9729523,2026-12-22,1,1,Cytokines,Cytokines|H1N1|Symptoms
+ClinicalTrials.gov,NCT00307177,2026-12-22,1,1,Cellular immunity,
+ClinicalTrials.gov,NCT00313404,2026-12-22,1,1,,
+ClinicalTrials.gov,NCT00349037,2026-12-22,1,1,,Symptoms
+ClinicalTrials.gov,NCT00417560,2026-12-22,1,1,,
+ClinicalTrials.gov,NCT00428753,2026-12-22,1,1,,Clinical|Symptoms
+ClinicalTrials.gov,NCT00527865,2026-12-22,1,1,,
+ClinicalTrials.gov,NCT00674336,2026-12-22,1,1,,
+ClinicalTrials.gov,NCT00766285,2026-12-22,1,1,,
+ClinicalTrials.gov,NCT00830323,2026-12-22,1,1,,
+ClinicalTrials.gov,NCT00868218,2026-12-22,1,1,,Cellular immunity
+ClinicalTrials.gov,NCT00885105,2026-12-22,1,1,,
+ClinicalTrials.gov,NCT00947687,2026-12-22,1,1,,H3N2
+ClinicalTrials.gov,NCT00993083,2026-12-22,1,1,,
+ClinicalTrials.gov,NCT01003288,2026-12-22,1,1,H1N1,H1N1
+ClinicalTrials.gov,NCT01055990,2026-12-22,1,1,H1N1,H1N1|Symptoms
+ClinicalTrials.gov,NCT01072734,2026-12-22,1,1,,
+ClinicalTrials.gov,NCT01150149,2026-12-22,1,1,,Symptoms
+ClinicalTrials.gov,NCT01226758,2026-12-22,1,1,,
+ClinicalTrials.gov,NCT01264601,2026-12-22,1,1,,Symptoms
+ClinicalTrials.gov,NCT01386424,2026-12-22,1,1,,
+ClinicalTrials.gov,NCT01511744,2026-12-22,1,1,,
+ClinicalTrials.gov,NCT01561807,2026-12-22,1,1,,
+ClinicalTrials.gov,NCT01646138,2026-12-22,1,1,H1N1,H1N1
+ClinicalTrials.gov,NCT01698177,2026-12-22,1,1,,Serology
+ClinicalTrials.gov,NCT01710111,2026-12-22,1,1,,
+ClinicalTrials.gov,NCT01719874,2026-12-22,1,1,,
+ClinicalTrials.gov,NCT01769430,2026-12-22,1,1,,Clinical|Symptoms
+ClinicalTrials.gov,NCT01938352,2026-12-22,1,1,,H3N2
+ClinicalTrials.gov,NCT01971255,2026-12-22,1,1,,
+ClinicalTrials.gov,NCT01980966,2026-12-22,1,1,,
+ClinicalTrials.gov,NCT02014870,2026-12-22,1,1,H1N1,Clinical|H1N1|Symptoms
+ClinicalTrials.gov,NCT02071329,2026-12-22,1,1,,
+ClinicalTrials.gov,NCT02071914,2026-12-22,1,1,,Targeted RNA
+ClinicalTrials.gov,NCT02238353,2026-12-22,1,1,Symptoms,Symptoms
+ClinicalTrials.gov,NCT02371668,2026-12-22,1,1,H1N1,Symptoms
+ClinicalTrials.gov,NCT02415166,2026-12-22,1,1,,
+ClinicalTrials.gov,NCT02423577,2026-12-22,1,1,,
+ClinicalTrials.gov,NCT02468115,2026-12-22,1,1,,H1N1
+ClinicalTrials.gov,NCT02511002,2026-12-22,1,1,,Symptoms
+ClinicalTrials.gov,NCT02522754,2026-12-22,1,1,,
+ClinicalTrials.gov,NCT02525055,2026-12-22,1,1,H3N2,H3N2
+ClinicalTrials.gov,NCT02559505,2026-12-22,1,1,,
+ClinicalTrials.gov,NCT02588521,2026-12-22,1,1,,
+ClinicalTrials.gov,NCT02594189,2026-12-22,1,1,H3N2,Clinical|H3N2|Symptoms
+ClinicalTrials.gov,NCT02686320,2026-12-22,1,1,,
+ClinicalTrials.gov,NCT02746211,2026-12-22,1,1,,H1N1
+ClinicalTrials.gov,NCT02755948,2026-12-22,1,1,,Cellular immunity
+ClinicalTrials.gov,NCT02765126,2026-12-22,1,1,,
+ClinicalTrials.gov,NCT02918006,2026-12-22,1,1,H1N1,H1N1
+ClinicalTrials.gov,NCT02950688,2026-12-22,1,1,H1N1,
+ClinicalTrials.gov,NCT03160118,2026-12-22,1,1,Symptoms,
+ClinicalTrials.gov,NCT03180801,2026-12-22,1,1,H1N1,
+ClinicalTrials.gov,NCT03207152,2026-12-22,1,1,,
+ClinicalTrials.gov,NCT03220048,2026-12-22,1,1,,H3N2
+ClinicalTrials.gov,NCT03275389,2026-12-22,1,1,,
+ClinicalTrials.gov,NCT03300050,2026-12-22,1,1,,
+ClinicalTrials.gov,NCT03502291,2026-12-22,1,1,,
+ClinicalTrials.gov,NCT03630523,2026-12-22,1,1,,
+ClinicalTrials.gov,NCT03814720,2026-12-22,1,1,,Symptoms
+ClinicalTrials.gov,NCT03845231,2026-12-22,1,1,,Symptoms
+ClinicalTrials.gov,NCT03883113,2026-12-22,1,1,H3N2,H3N2
+ClinicalTrials.gov,NCT03903718,2026-12-22,1,1,,H1N1
+ClinicalTrials.gov,NCT03999554,2026-12-22,1,1,H3N2,H3N2
+ClinicalTrials.gov,NCT04044352,2026-12-22,1,1,,H1N1|Symptoms
+ClinicalTrials.gov,NCT04059991,2026-12-22,1,1,,
+ClinicalTrials.gov,NCT04106817,2026-12-22,1,1,,
+ClinicalTrials.gov,NCT04110366,2026-12-22,1,1,,Cellular immunity
+ClinicalTrials.gov,NCT04204993,2026-12-22,1,1,Wearables,H3N2|Symptoms|Wearables
+ClinicalTrials.gov,NCT04320862,2026-12-22,1,1,,Symptoms
+ClinicalTrials.gov,NCT04372719,2026-12-22,1,1,,H3N2
+ClinicalTrials.gov,NCT04433039,2026-12-22,1,1,H1N1,H1N1
+ClinicalTrials.gov,NCT04441047,2026-12-22,1,1,,
+ClinicalTrials.gov,NCT04761692,2026-12-22,1,1,,
+ClinicalTrials.gov,NCT04772170,2026-12-22,1,1,,Wearables
+ClinicalTrials.gov,NCT04850898,2026-12-22,1,1,,H1N1
+ClinicalTrials.gov,NCT04978454,2026-12-22,1,1,H3N2,Clinical|H3N2|Symptoms
+ClinicalTrials.gov,NCT05255822,2026-12-22,1,1,,
+ClinicalTrials.gov,NCT05266222,2026-12-22,1,1,,
+ClinicalTrials.gov,NCT05332899,2026-12-22,1,1,,H3N2|Symptoms
+ClinicalTrials.gov,NCT05436444,2026-12-22,1,1,,Clinical|Symptoms
+ClinicalTrials.gov,NCT05507567,2026-12-22,1,1,,
+ClinicalTrials.gov,NCT05523089,2026-12-22,1,1,,
+ClinicalTrials.gov,NCT05572450,2026-12-22,1,1,H1N1,H1N1
+ClinicalTrials.gov,NCT05642078,2026-12-22,1,1,,
+ClinicalTrials.gov,NCT05666245,2026-12-22,1,1,,
+ClinicalTrials.gov,NCT05765955,2026-12-22,1,1,,
+ClinicalTrials.gov,NCT05818124,2026-12-22,1,1,,
+ClinicalTrials.gov,NCT05945485,2026-12-22,1,1,,
+ClinicalTrials.gov,NCT06160531,2026-12-22,1,1,,
+ClinicalTrials.gov,NCT06254820,2026-12-22,1,1,,
+ClinicalTrials.gov,NCT06336317,2026-12-22,1,1,,
+ClinicalTrials.gov,NCT06476275,2026-12-22,1,1,H3N2,H3N2|Serology
+ClinicalTrials.gov,NCT06613737,2026-12-22,1,1,H3N2,H3N2
+ClinicalTrials.gov,NCT06620185,2026-12-22,1,1,,H3N2
+ClinicalTrials.gov,NCT06753474,2026-12-22,1,1,,H3N2|Symptoms
+ClinicalTrials.gov,NCT06972810,2026-12-22,1,1,H3N2,H3N2|Symptoms
+ClinicalTrials.gov,NCT07063849,2026-12-22,1,1,,H3N2|Symptoms
+ClinicalTrials.gov,NCT07110532,2026-12-22,1,1,,Clinical|Serology|Symptoms
+ClinicalTrials.gov,NCT07215858,2026-12-22,1,1,H1N1,Symptoms
+ClinicalTrials.gov,NCT07215871,2026-12-22,1,1,,Clinical|Symptoms
+ClinicalTrials.gov,NCT07305207,2026-12-22,1,1,H3N2,
+ClinicalTrials.gov,NCT07314905,2026-12-22,1,1,,Symptoms
+ClinicalTrials.gov,NCT07340047,2026-12-22,1,1,,
+ClinicalTrials.gov,NCT07342556,2026-12-22,1,1,,Symptoms
+ClinicalTrials.gov,NCT07352462,2026-12-22,1,1,,Microbiome
+ClinicalTrials.gov,NCT07358910,2026-12-22,1,1,,
+ClinicalTrials.gov,NCT07503405,2026-12-22,1,1,,H1N1
+ClinicalTrials.gov,NCT07678619,2026-12-22,1,1,,Clinical
+ClinicalTrials.gov,NCT07814495,2026-12-22,1,1,,
+GEO DataSets,GSE118223,2026-12-22,1,1,Gene expression,Gene expression
+GEO DataSets,GSE17156,2026-12-22,1,1,Gene expression|Symptoms,Clinical|Gene expression|H3N2|Microarray|Symptoms
+GEO DataSets,GSE175551,2026-12-22,1,1,,Cellular immunity
+GEO DataSets,GSE253685,2026-12-22,1,1,Gene expression,Gene expression
+GEO DataSets,GSE253686,2026-12-22,1,1,Gene expression,Gene expression
+GEO DataSets,GSE299820,2026-12-22,1,1,,Chromatin|Cytokines|Gene expression|H3N2
+GEO DataSets,GSE30550,2026-12-22,1,1,H3N2,Clinical|Cytokines|Gene expression|H3N2|Symptoms
+GEO DataSets,GSE306525,2026-12-22,1,1,,Cellular immunity|Chromatin|Cytokines|Gene expression|Methylation
+GEO DataSets,GSE52428,2026-12-22,1,1,Gene expression|H1N1|H3N2,Clinical|Gene expression|H1N1|H3N2|Microarray|Symptoms
+GEO DataSets,GSE61754,2026-12-22,1,1,Gene expression,Gene expression|H3N2|Symptoms
+GEO DataSets,GSE73072,2026-12-22,1,1,Gene expression|H1N1|H3N2,Gene expression|Microarray
+GEO DataSets,GSE90732,2026-12-22,1,1,Clinical|H1N1|Symptoms,Microarray|Symptoms

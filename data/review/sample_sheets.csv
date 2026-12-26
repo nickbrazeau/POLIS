@@ -1,0 +1,15 @@
+accession,person,visit,subset,reference,follow_up,arm_field,source_rows,samples,unlabelled,person_labels,distinct_pairs,repeated_labels,reference_plus_two,missing_arm,changing_arm,checked_on
+GSE73072,field subject,field time point,field virus = H1N1; H3N2,hour -30|hour -23|hour -21|hour 0,hour 10|hour 101|hour 106|hour 108|hour 114|hour 118|hour 12|hour 122|hour 125|hour 130|hour 132|hour 138|hour 142|hour 146|hour 162|hour 166|hour 170|hour 18|hour 2|hour 21|hour 22|hour 26|hour 29|hour 34|hour 36|hour 42|hour 45|hour 46|hour 5|hour 50|hour 53|hour 58|hour 60|hour 66|hour 680|hour 69|hour 70|hour 74|hour 77|hour 82|hour 84|hour 90|hour 93|hour 94|hour 98,field virus,2886,1700,0,81,1700,81,81,0,0,2026-12-25
+GSE90732,field subject id,field time point,,baseline,24 hrs|48 hrs|72 hrs|96 hrs,,108,108,0,21,105,21,21,0,0,2026-12-25
+GSE61754,title subject([A-Z]+)$,field timepoint,,Pre-challenge,12 hours post-challenge|24 hours post-challenge|48 hours post-challenge,field vaccination status,88,88,0,22,88,22,22,0,0,2026-12-25
+GSE118223,title ^([A-Z]+[0-9]+)_Day,field time p.i.,,Day 0,Day 1|Day 2|Day 4|Day 6,,414,414,0,83,406,83,83,0,0,2026-12-25
+E-MTAB-13038,field individual,field time,,0,1|10|14|2|3|7,,119,119,0,18,119,18,17,0,0,2026-12-25
+GSE253685,title ^(NOVA[0-9]+)_,field study date,,SD -1,SD1|SD3|SD5|SD7,field study group,339,339,0,74,336,69,69,4,0,2026-12-25
+GSE253686,title ^(NOVA[0-9]+)_,field study date,,SD -1,SD1|SD3|SD7,field study group,297,297,0,75,295,74,74,0,3,2026-12-25
+E-MTAB-13041,field individual,field day,,0,1|10|14|2|28|3|7,,146,146,0,19,146,19,19,0,0,2026-12-25
+GSE175551,description ^(FR[0-9]+)_,field time [days],,0,28|7,field infection status,135,135,0,12,35,12,11,0,0,2026-12-25
+GSE74975,field subject,field day,,0,29|31|35|56,field vaccine,230,230,0,82,230,81,67,0,0,2026-12-25
+GSE102012,field subject,field day post vacciantion,,Day0,Day1|Day21|Day22|Day24|Day28|Day3|Day7,field vaccine,384,384,0,50,384,50,49,0,0,2026-12-25
+GSE217770,title \[(P[0-9]+)-[0-9]+\]$,field time,field treatment = LAIV8-IIV5/AS03; IIV8/AS03-IIV5/AS03; LAIV8-IIV5,Day 0,Day 113|Day 29|Day 3|Day 7|Day 85|Day 92,field treatment,371,308,0,44,308,44,44,0,0,2026-12-25
+GSE52005,title ^N[CH]+-VK-([0-9]+),field time point,,D0,24h|D30|D7,field vaccine,140,140,0,37,140,37,33,0,0,2026-12-25
+GSE230494,title ^LAIV_([0-9]+)_,field time point,,Baseline,3d_post_vaccine,,60,60,0,39,60,21,0,0,0,2026-12-25

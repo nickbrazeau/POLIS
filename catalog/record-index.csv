@@ -1,0 +1,743 @@
+polis_id,type,name,url,source_records,included,unclear,unavailable,excluded,status
+P0001,catalog entry,DEE2,evidence.md#P0001,28,16,0,2,10,current
+P0002,catalog entry,DEE3,evidence.md#P0002,14,7,0,1,6,current
+P0003,catalog entry,DEE4,evidence.md#P0003,7,3,0,1,3,current
+P0004,catalog entry,DEE5,evidence.md#P0004,10,6,0,1,3,current
+P0005,catalog entry,Oxford MVA-NP+M1,evidence.md#P0005,10,5,1,1,3,current
+P0006,catalog entry,ITS symptom panel,evidence.md#P0006,33,4,5,3,21,current
+P0007,catalog entry,PROMETHEUS,evidence.md#P0007,4,3,1,0,0,current
+P0008,catalog entry,SIGMA Plus,evidence.md#P0008,5,5,0,0,0,current
+P0010,catalog entry,SIGMA PRISMM Family,evidence.md#P0010,1,1,0,0,0,current
+P0011,catalog entry,BioVacSafe influenza arm,evidence.md#P0011,5,3,1,0,1,current
+P0012,catalog entry,Imperial H3N2 combined analysis,evidence.md#P0012,15,9,4,0,2,current
+P0013,catalog entry,FLU010 · Barinthus / SGS,evidence.md#P0013,18,7,8,1,2,current
+P0014,catalog entry,NIH H1N1 initial cohort,evidence.md#P0014,7,3,2,1,1,current
+P0015,catalog entry,NIH antibody correlates,evidence.md#P0015,10,6,1,1,2,current
+P0016,catalog entry,NIH mucosal immunity · Walters,evidence.md#P0016,8,2,3,1,2,current
+P0017,catalog entry,NIH multicenter H1N1,evidence.md#P0017,2,2,0,0,0,current
+P0018,catalog entry,WCCT · Stanford,evidence.md#P0018,5,2,1,1,1,current
+P0019,catalog entry,VXA-CHAL-201,evidence.md#P0019,6,2,2,0,2,current
+P0020,catalog entry,FP-01.1,evidence.md#P0020,29,2,5,2,20,current
+P0021,catalog entry,EMIT · Nottingham,evidence.md#P0021,7,2,1,1,3,current
+P0022,catalog entry,EMIT pilot,evidence.md#P0022,1,0,0,1,0,current
+P0023,catalog entry,Oropharyngeal microbiome,evidence.md#P0023,2,1,0,0,1,current
+P0024,catalog entry,Emory H3N2,evidence.md#P0024,16,6,4,1,5,current
+P0025,catalog entry,FluPRINT · adult validation,evidence.md#P0025,3,1,0,0,2,current
+P0026,catalog entry,FLU-v · early trial,evidence.md#P0026,3,1,1,0,1,current
+P0027,catalog entry,FLU-v · phase IIb,evidence.md#P0027,4,2,1,1,0,current
+P0028,catalog entry,NIH H3N2,evidence.md#P0028,2,1,1,0,0,current
+P0029,catalog entry,CR6261,evidence.md#P0029,3,2,0,1,0,current
+P0030,catalog entry,Proteosome vaccine trials,evidence.md#P0030,2,1,1,0,0,current
+P0031,catalog entry,PowderMed · DNA vaccine,evidence.md#P0031,2,0,1,1,0,current
+P0032,catalog entry,VX-787 · pimodivir,evidence.md#P0032,3,1,2,0,0,current
+P0033,catalog entry,TCN-032,evidence.md#P0033,3,1,2,0,0,current
+P0034,catalog entry,MHAA4549A,evidence.md#P0034,5,2,2,1,0,current
+P0035,catalog entry,hVIVO H3N2 · 2014,evidence.md#P0035,3,1,1,0,1,current
+P0036,catalog entry,VIS410,evidence.md#P0036,2,1,1,0,0,current
+P0037,catalog entry,AL-794,evidence.md#P0037,2,0,1,1,0,current
+P0038,catalog entry,PrEP-001,evidence.md#P0038,2,2,0,0,0,current
+P0039,catalog entry,INNA-051,evidence.md#P0039,2,1,1,0,0,current
+P0040,catalog entry,Neumifil · HEX17,evidence.md#P0040,2,1,1,0,0,current
+P0041,catalog entry,CD388,evidence.md#P0041,4,1,3,0,0,current
+P0042,catalog entry,Molnupiravir,evidence.md#P0042,2,2,0,0,0,current
+P0043,catalog entry,M2SR vaccine · challenge,evidence.md#P0043,3,1,1,1,0,current
+P0044,catalog entry,modRNA vaccine · influenza A,evidence.md#P0044,2,1,1,0,0,current
+P0045,catalog entry,Wilkinson · CD4 analysis,evidence.md#P0045,1,1,0,0,0,current
+P0046,catalog entry,Huang · B-cell analysis,evidence.md#P0046,1,1,0,0,0,current
+P0047,catalog entry,hVIVO H1N1 · 2008,evidence.md#P0047,1,0,1,0,0,current
+P0048,catalog entry,PUR003,evidence.md#P0048,2,0,2,0,0,current
+P0049,catalog entry,CR8020,evidence.md#P0049,1,0,1,0,0,current
+P0050,catalog entry,CT-P27,evidence.md#P0050,3,0,2,0,1,current
+P0051,catalog entry,FF-3,evidence.md#P0051,1,0,0,0,1,current
+P0052,catalog entry,CHAMP-H3N2,evidence.md#P0052,1,0,1,0,0,current
+P0053,catalog entry,PRESAGE,evidence.md#P0053,4,2,2,0,0,current
+P0054,catalog entry,SAB-176,evidence.md#P0054,1,1,0,0,0,current
+P0055,catalog entry,DMID 20-0005,evidence.md#P0055,2,2,0,0,0,current
+P0056,catalog entry,hVIVO H1N1 · 2022,evidence.md#P0056,1,0,1,0,0,current
+P0057,catalog entry,CC-42344,evidence.md#P0057,3,0,2,0,1,current
+P0058,catalog entry,Duke · Pro00114712,evidence.md#P0058,1,0,1,0,0,current
+P0059,catalog entry,HRD-vCS-006,evidence.md#P0059,1,1,0,0,0,current
+P0060,catalog entry,FluCHIM,evidence.md#P0060,1,0,1,0,0,current
+P0061,catalog entry,NIH · other influenza A,evidence.md#P0061,1,0,0,0,1,current
+P0062,catalog entry,Emory · second registration,evidence.md#P0062,1,0,1,0,0,current
+P0063,catalog entry,GERMINATE,evidence.md#P0063,1,0,1,0,0,current
+P0064,catalog entry,SLU-25-001 pilot,evidence.md#P0064,1,0,1,0,0,current
+P0065,catalog entry,DMID 23-0011,evidence.md#P0065,1,0,1,0,0,current
+P0066,catalog entry,BPL-1357,evidence.md#P0066,1,0,1,0,0,current
+P0067,catalog entry,NIH · repeat cohort,evidence.md#P0067,1,0,0,0,1,current
+P0068,catalog entry,Dalhousie · CI2403,evidence.md#P0068,1,0,1,0,0,current
+P0069,catalog entry,TRX-100,evidence.md#P0069,1,0,1,0,0,current
+P0070,catalog entry,hVIVO influenza B,evidence.md#P0070,1,0,0,0,1,current
+P0071,catalog entry,modRNA vaccine · influenza B,evidence.md#P0071,1,0,1,0,0,current
+P0072,catalog entry,SPX-001,evidence.md#P0072,1,0,1,0,0,current
+P0073,catalog entry,ECLIPSE,evidence.md#P0073,2,0,2,0,0,current
+P0074,catalog entry,EMIT-2,evidence.md#P0074,3,0,0,0,3,current
+P0075,catalog entry,EMIT-2b,evidence.md#P0075,1,0,1,0,0,current
+P0076,catalog entry,NIH long-term antibodies,evidence.md#P0076,1,0,1,0,0,current
+P0077,catalog entry,NIH digital biomarkers,evidence.md#P0077,1,0,1,0,0,current
+P0078,catalog entry,Rhinovirus · Duke,evidence.md#P0078,1,1,0,0,0,current
+P0079,catalog entry,Rhinovirus · UVA,evidence.md#P0079,1,1,0,0,0,current
+P0080,catalog entry,RSV · DEE1,evidence.md#P0080,1,1,0,0,0,current
+P0081,catalog entry,Lindeboom · SARS-CoV-2,evidence.md#P0081,1,0,0,0,1,current
+P0082,catalog entry,CR9114 · F21-CLD-203,evidence.md#P0082,2,0,2,0,0,current
+P0083,catalog entry,Oseltamivir · influenza A,evidence.md#P0083,5,1,0,1,3,current
+P0084,catalog entry,Oseltamivir · influenza B,evidence.md#P0084,5,0,0,1,4,current
+P0085,catalog entry,Vivli · historical influenza A,evidence.md#P0085,4,0,0,4,0,current
+P0086,catalog entry,Vivli · historical influenza B,evidence.md#P0086,1,0,0,0,1,current
+P0087,catalog entry,Vivli · older clinical trials,evidence.md#P0087,3,0,0,2,1,current
+P0088,catalog entry,Pittsburgh Mind-Body Center,evidence.md#P0088,4,1,1,1,1,current
+P0089,catalog entry,Pittsburgh · stress and IL-6,evidence.md#P0089,1,1,0,0,0,current
+P0090,catalog entry,Pittsburgh · immune profiling,evidence.md#P0090,7,7,0,0,0,current
+P0091,catalog entry,McMichael · T-cell immunity,evidence.md#P0091,1,1,0,0,0,current
+P0092,catalog entry,Reichman · circulating cells,evidence.md#P0092,1,1,0,0,0,current
+P0093,catalog entry,Hayden · systemic and nasal cytokines,evidence.md#P0093,1,1,0,0,0,current
+P0094,catalog entry,Fritz · nasal cytokines,evidence.md#P0094,1,1,0,0,0,current
+P0095,catalog entry,Beare · 1977 and 1978 trials,evidence.md#P0095,1,1,0,0,0,current
+P0096,catalog entry,NIH · pooled sex analysis,evidence.md#P0096,5,4,0,1,0,current
+P0097,catalog entry,Pediatric TIV and LAIV,evidence.md#P0097,2,2,0,0,0,current
+P0098,catalog entry,Childhood TIV comparison,evidence.md#P0098,2,2,0,0,0,current
+P0099,catalog entry,Adult LAIV response,evidence.md#P0099,3,3,0,0,0,current
+P0100,catalog entry,M2SR immunogenicity,evidence.md#P0100,2,2,0,0,0,current
+P0101,shortlist source group,Adult · H5N1 vaccine trial,https://pubmed.ncbi.nlm.nih.gov/34174187/,3,3,0,0,0,current
+P0102,shortlist source group,Adult · chimeric vaccine trial,https://pubmed.ncbi.nlm.nih.gov/36496417/,3,3,0,0,0,current
+P0103,individual record,Safety Study of Pandemic Candidate Influenza Vaccines in the Elderly Population,https://clinicaltrials.gov/study/NCT00306995,1,1,0,0,0,current
+P0104,individual record,Safety Study of Four Candidate Influenza Vaccines to Prevent Influenza Disease in the Elderly Population,https://clinicaltrials.gov/study/NCT00318149,1,1,0,0,0,current
+P0105,individual record,Study to Evaluate the Safety and Immunogenicity of a Pandemic Influenza Vaccine in Adults Aged 18 Years and Above,https://clinicaltrials.gov/study/NCT00319098,1,1,0,0,0,current
+P0106,individual record,Study to Evaluate the Immunogenicity and Safety of 2 Formulations of GlaxoSmithKline (GSK) Biologicals' GSK1247446A Low Dose Influenza Vaccine Candidate,https://clinicaltrials.gov/study/NCT00374842,1,1,0,0,0,current
+P0107,individual record,"Immunogenicity, Safety of GSKs Tdap Vaccine Boostrix When Coadministered With GSKs Influenza Vaccine Fluarix in Adults",https://clinicaltrials.gov/study/NCT00385255,1,1,0,0,0,current
+P0108,individual record,Safety & Immunogenicity of an Alternative Immunization Schedule of GSK Bio's Pandemic Influenza Vaccine (GSK1119711A),https://clinicaltrials.gov/study/NCT00430521,1,1,0,0,0,current
+P0109,individual record,"Lot Consistency, Immuno, Safety of Meningococcal Vaccine GSK134612 Given With Fluarix™ to 18-55 Year-Old Adults",https://clinicaltrials.gov/study/NCT00453986,1,1,0,0,0,current
+P0110,individual record,Study Evaluating Safety and Immunogenicity of 13-Valent Pneumococcal Conjugate Vaccine With Influenza Vaccine in Adults,https://clinicaltrials.gov/study/NCT00492557,1,1,0,0,0,current
+P0111,individual record,Evaluate Reactogenicity & Immunogenicity of an Influenza Pandemic Candidate Vaccine (GSK1562902A) in Primed Adults,https://clinicaltrials.gov/study/NCT00506350,1,1,0,0,0,current
+P0112,individual record,Evaluate Safety & Immunogenicity of GSK Bio's Influenza Vaccine GSK576389A After Repeated Vaccination in Elderly Adults,https://clinicaltrials.gov/study/NCT00529516,1,1,0,0,0,current
+P0113,individual record,Non-Inferiority of Various GSK Bio's Influenza Vaccine Presentations in Adults Aged 65 Years and Over,https://clinicaltrials.gov/study/NCT00532298,1,1,0,0,0,current
+P0114,individual record,Evaluation of Safety and Immunogenicity of GSK Bio's Influenza Vaccine GSK576389A After Repeated Vaccination in Elderly Adults,https://clinicaltrials.gov/study/NCT00538213,1,1,0,0,0,current
+P0115,individual record,Evaluate Safety and Immunogenicity of GSK Bio's Influenza Vaccine GSK576389A After Repeated Vaccination in Elderly Adults,https://clinicaltrials.gov/study/NCT00538473,1,1,0,0,0,current
+P0116,individual record,Immunogenicity and Safety Study to Evaluate Different Formulations of GSK Biologicals' Influenza Vaccine GSK576389A,https://clinicaltrials.gov/study/NCT00540592,1,1,0,0,0,current
+P0117,individual record,Immunogenicity & Safety of GSK's Influenza Vaccine 1557484A Given to Adults Aged ≥18 Years,https://clinicaltrials.gov/study/NCT00616928,1,1,0,0,0,current
+P0118,individual record,Safety and Immunogenicity of Two Doses of a Tetravalent Influenza Vaccine in Adults Aged 18 Years and Above,https://clinicaltrials.gov/study/NCT00620815,1,1,0,0,0,current
+P0119,individual record,Non-inferiority Study of GSK Biologicals' Influenza Vaccine GSK576389A Using Different Formulations,https://clinicaltrials.gov/study/NCT00633074,1,1,0,0,0,current
+P0120,individual record,Immunogenicity of GSK Biologicals' Pandemic Influenza Vaccine (GSK1562902A) at Different Boosting Vaccination Schedules,https://clinicaltrials.gov/study/NCT00652743,1,1,0,0,0,current
+P0121,individual record,Immunogenicity and Safety Study of a GSK Influenza Vaccine Candidate in Adults.,https://clinicaltrials.gov/study/NCT00714285,1,1,0,0,0,current
+P0122,individual record,Immunogenicity & Safety of GSK's Avian Flu Vaccine 1557484A Given to Adults Aged ≥18 Years,https://clinicaltrials.gov/study/NCT00719043,1,1,0,0,0,current
+P0123,individual record,Immunogenicity and Safety of GSK Biologicals' (Pre-) Pandemic Influenza Candidate Vaccine,https://clinicaltrials.gov/study/NCT00742885,1,1,0,0,0,current
+P0124,individual record,Trial to Evaluate the Efficacy of GSK Biologicals' Influenza Vaccine GSK2186877A in Adults 65 Year of Age and Older,https://clinicaltrials.gov/study/NCT00753272,1,1,0,0,0,current
+P0125,individual record,Evaluation of Safety and Immunogenicity of GSK Biologicals' Influenza Vaccine GSK2186877A in Adults 65 Years and Older,https://clinicaltrials.gov/study/NCT00760617,1,1,0,0,0,current
+P0126,individual record,Clinical Study of the Immunogenicity of GSK Biologicals' Influenza Vaccine GSK2186877A in People Aged 65 Years or Older,https://clinicaltrials.gov/study/NCT00765076,1,1,0,0,0,current
+P0127,individual record,Immunogenicity & Safety of GSK's Avian Flu Vaccine 1557484A Given to Adults Aged 18-64 Years,https://clinicaltrials.gov/study/NCT00771615,1,1,0,0,0,current
+P0128,individual record,Evaluation of the Safety and Immunogenicity of the Influenza Vaccine GSK2186877A in the Elderly,https://clinicaltrials.gov/study/NCT00772889,1,1,0,0,0,current
+P0129,individual record,Study to Evaluate the Immunogenicity and Safety of an Investigational Influenza Vaccine for the Elderly,https://clinicaltrials.gov/study/NCT00938392,1,1,0,0,0,current
+P0130,individual record,Immunogenicity and Safety of Vaccine GSK2340272A (H1N1) and GSK Biologicals Fluarix™ Vaccine When Co-administered in Elderly,https://clinicaltrials.gov/study/NCT00968890,1,1,0,0,0,current
+P0131,individual record,Evaluation of the Immune Response and the Safety of a Pandemic Influenza Candidate Vaccine (H1N1),https://clinicaltrials.gov/study/NCT00971425,1,1,0,0,0,current
+P0132,individual record,Study to Evaluate the Immunogenicity and Safety of an Investigational Influenza Vaccine (H1N1) in Children,https://clinicaltrials.gov/study/NCT00972517,1,1,0,0,0,current
+P0133,individual record,Study to Assess the Immunogenicity and Safety of an Investigational Influenza Vaccine in Children,https://clinicaltrials.gov/study/NCT00980005,1,1,0,0,0,current
+P0134,individual record,Safety and Immunogenicity of H1N1 Vaccine With Trivalent Inactivated Seasonal Influenza Vaccine in Adults,https://clinicaltrials.gov/study/NCT00985673,1,1,0,0,0,current
+P0135,individual record,Study to Evaluate the Safety and Immunogenicity of GlaxoSmithKline Biologicals' Influenza Vaccine in Elderly People,https://clinicaltrials.gov/study/NCT00992784,1,1,0,0,0,current
+P0136,individual record,Study of GSK Biologicals' Pandemic Influenza (H1N1) Candidate Vaccine in Children Aged 10 to Less Than 18 Years,https://clinicaltrials.gov/study/NCT01035749,1,1,0,0,0,current
+P0137,individual record,Safety and Immune Response of Candidate H1N1 Influenza Vaccine GSK2340274A Following Seasonal Influenza Vaccination in Adults,https://clinicaltrials.gov/study/NCT01059617,1,1,0,0,0,current
+P0138,individual record,Trial to Evaluate the Safety and the Immunogenicity of GSK Biologicals' Influenza Vaccine GSK2186877A in Healthy Children,https://clinicaltrials.gov/study/NCT01096056,1,1,0,0,0,current
+P0139,individual record,Immunogenicity and Safety Study of Fluarix™ Vaccine in Children Who Have Previously Been Vaccinated With Pandemrix™,https://clinicaltrials.gov/study/NCT01196026,1,1,0,0,0,current
+P0140,individual record,Effect of Treatment With Fingolimod on the Immune Response Following Seasonal Flu Vaccination and Tetanus Booster Injection in Patients With Relapsing…,https://clinicaltrials.gov/study/NCT01199861,1,1,0,0,0,current
+P0141,individual record,Safety and Immunogenicity Study of GSK Biologicals' Seasonal Influenza Candidate Vaccine (GSK2321138A),https://clinicaltrials.gov/study/NCT01204671,1,1,0,0,0,current
+P0142,individual record,"Immunogenicity of Fluzone HD,A High Dose Influenza Vaccine, In Children With Cancer or HIV",https://clinicaltrials.gov/study/NCT01205581,1,1,0,0,0,current
+P0143,individual record,A Study to Evaluate the Efficacy of GSK Biologicals' Influenza Vaccine in Children,https://clinicaltrials.gov/study/NCT01218308,1,1,0,0,0,current
+P0144,individual record,Systems Biology of Trivalent Influenza Vaccine (TIV) in Young and Elderly,https://clinicaltrials.gov/study/NCT01232868,1,1,0,0,0,current
+P0145,individual record,Safe Administration of Flu Vaccine to Egg Allergic Children,https://clinicaltrials.gov/study/NCT01264601,1,1,0,0,0,current
+P0146,individual record,A Study to Evaluate the Safety and Immunogenicity of a Prime-boost Schedule of GSK Biologicals' Influenza Vaccine in Children,https://clinicaltrials.gov/study/NCT01379937,1,1,0,0,0,current
+P0147,individual record,An Efficacy Study of GlaxoSmithKline (GSK) Biologicals' Candidate Influenza Vaccine GSK2321138A in Children,https://clinicaltrials.gov/study/NCT01439360,1,1,0,0,0,current
+P0148,individual record,A Study of Immunogenicity and Safety of GSK Biologicals' Influenza Vaccine FLU-Q-QIV in Adults Aged 18 Years and Older,https://clinicaltrials.gov/study/NCT01440387,1,1,0,0,0,current
+P0149,individual record,Safety Trial of Monovalent Whole Virus Influenza (H1N1) Vaccine,https://clinicaltrials.gov/study/NCT01507779,1,1,0,0,0,current
+P0150,individual record,Immunogenicity and Safety Study of GlaxoSmithKline (GSK) Biologicals' Influenza Vaccine When Administered in Children Who Previously Participated in Study 115345,https://clinicaltrials.gov/study/NCT01702454,1,1,0,0,0,current
+P0151,individual record,Study to Evaluate Immunogenicity and Safety of GlaxoSmithKline (GSK) Biologicals' Quadrivalent Influenza Vaccine GSK2282512A When Administered to Children 6 to 35…,https://clinicaltrials.gov/study/NCT01711736,1,1,0,0,0,current
+P0152,individual record,Comparison of Immune Responses to Influenza Vaccine In Adults of Different Ages (SLVP015 2007-2017),https://clinicaltrials.gov/study/NCT01827462,1,1,0,0,0,current
+P0153,individual record,"Immunogenicity and Safety Study of GlaxoSmithKline (GSK) Biologicals' Quadrivalent Influenza Vaccine, Fluarix/Influsplit Tetra® (2013/2014 Season), in Adults 18 Years of Age…",https://clinicaltrials.gov/study/NCT01878812,1,1,0,0,0,current
+P0154,individual record,Immunogenicity and Safety Study of GlaxoSmithKline (GSK) Biologicals' Trivalent Split Virion Influenza Vaccine Fluviral™ (2013-2014 Season) in Adults Aged 18 Years…,https://clinicaltrials.gov/study/NCT01878825,1,1,0,0,0,current
+P0155,individual record,"Immunogenicity and Safety Study of GlaxoSmithKline (GSK) Biologicals' Influenza Vaccine, Fluarix®/Influsplit SSW® (2013/2014 Season), in Adults 18 Years of Age and…",https://clinicaltrials.gov/study/NCT01884519,1,1,0,0,0,current
+P0156,individual record,Study to Evaluate the Immunogenicity and Safety of GlaxoSmithKline (GSK) Biologicals' Herpes Zoster Vaccine GSK1437173A When Co-administered With GSK Biologicals' Seasonal…,https://clinicaltrials.gov/study/NCT01954251,1,1,0,0,0,current
+P0157,individual record,Study to Evaluate Immunogenicity and Safety of GlaxoSmithKline (GSK) Biologicals' Quadrivalent Influenza Vaccine GSK2282512A When Administered to Children From 6 to…,https://clinicaltrials.gov/study/NCT01974895,1,1,0,0,0,current
+P0158,individual record,Systems Biology of Flu Vaccine in Healthy Adults With and Without the Use of Antibiotics,https://clinicaltrials.gov/study/NCT02154061,1,1,0,0,0,current
+P0159,individual record,A Study to Evaluate the Safety and Immunogenicity of GlaxoSmithKline (GSK) Biologicals' Quadrivalent Influenza Candidate Vaccine (GSK2321138A) Manufactured Using a New…,https://clinicaltrials.gov/study/NCT02207413,1,1,0,0,0,current
+P0160,individual record,Evaluation of the Immunogenicity and Safety of GlaxoSmithKline (GSK) Biologicals' Quadrivalent Influenza Vaccine Influsplit™ Tetra (Fluarix™ Tetra) (GSK2321138A) When Co-administered With…,https://clinicaltrials.gov/study/NCT02218697,1,1,0,0,0,current
+P0161,individual record,Study to Evaluate the Immunogenicity and Safety of GlaxoSmithKline (GSK) Biologicals' Quadrivalent Influenza Vaccine (GSK2282512A) Compared to Fluzone® Quadrivalent in Children…,https://clinicaltrials.gov/study/NCT02242643,1,1,0,0,0,current
+P0162,individual record,Immunogenicity and Reactogenicity of GlaxoSmithKline (GSK) Biologicals' Quadrivalent Split Virion Influenza Vaccine Fluarix Tetra (2015 Season Southern Hemisphere) in Adults 18…,https://clinicaltrials.gov/study/NCT02369341,1,1,0,0,0,current
+P0163,individual record,Evaluation of Human Immune Responses to Influenza Virus Vaccination in Healthy Volunteers,https://clinicaltrials.gov/study/NCT02385123,1,1,0,0,0,current
+P0164,individual record,Analysis of Bone Marrow and Blood B Cell Immune Responses to Influenza Vaccination,https://clinicaltrials.gov/study/NCT02485639,1,1,0,0,0,current
+P0165,individual record,Influenza Immunity in Children,https://clinicaltrials.gov/study/NCT02559505,1,1,0,0,0,current
+P0166,individual record,Influenza Virus Vaccine Plus Vitamin A and D Supplements for Prevention of Respiratory Virus Infections in Children,https://clinicaltrials.gov/study/NCT02649192,1,1,0,0,0,current
+P0167,individual record,Impact of Metabolic Syndrome on Flu Vaccine Efficacy,https://clinicaltrials.gov/study/NCT02653495,1,1,0,0,0,current
+P0168,individual record,Study to Evaluate the Immunogenicity and Safety of 'IL-YANG Quadrivalent Influenza Vaccine Inj.',https://clinicaltrials.gov/study/NCT02677493,1,1,0,0,0,current
+P0169,individual record,"A Randomised, Double-blind, Placebo-controlled Phase IIb Trial to Test FLU-v Vaccine",https://clinicaltrials.gov/study/NCT02962908,1,1,0,0,0,current
+P0170,individual record,"A Study to Evaluate the Reactogenicity, Safety and Immunogenicity of GlaxoSmithKline (GSK) Biologicals' Investigational Supra-seasonal Universal Influenza Vaccines - Inactivated (SUIVs)…",https://clinicaltrials.gov/study/NCT03275389,1,1,0,0,0,current
+P0171,individual record,Evaluation of the Safety and Immunogenicity of a Recombinant Trivalent Nanoparticle Influenza Vaccine With Matrix M-1 Adjuvant (NanoFlu),https://clinicaltrials.gov/study/NCT03293498,1,1,0,0,0,current
+P0172,individual record,A Study to Evaluate the Safety and Immunogenicity of Seasonal Influenza Vaccine and an Adenovirus Serotype 26- Based Vaccine Encoding for…,https://clinicaltrials.gov/study/NCT03339713,1,1,0,0,0,current
+P0173,individual record,Gene Signatures of Influenza Vaccine Responses in Older Adults,https://clinicaltrials.gov/study/NCT03603509,1,1,0,0,0,current
+P0174,individual record,"A Study to Evaluate the Safety, Tolerability, and Immunogenicity of V114 When Administered Concomitantly With Influenza Vaccine in Healthy Adults 50…",https://clinicaltrials.gov/study/NCT03615482,1,1,0,0,0,current
+P0175,individual record,"The Impact of Imprinting and Repeated Influenza Vaccination on Adaptive Immunity, Transcriptomics, and Metabolomics",https://clinicaltrials.gov/study/NCT03686514,1,1,0,0,0,current
+P0176,individual record,Durability and Impact of the Seasonal Influenza Vaccine on H5 Induced B Cell Response,https://clinicaltrials.gov/study/NCT03701061,1,1,0,0,0,current
+P0177,individual record,"Dose, Safety, Tolerability and Immunogenicity of an Influenza H1 Stabilized Stem Ferritin Vaccine in Healthy Adults",https://clinicaltrials.gov/study/NCT03814720,1,1,0,0,0,current
+P0178,individual record,Study to Assess the Immune Response and the Safety Profile of a High-Dose Quadrivalent Influenza Vaccine (QIV-HD) Compared to a Standard-Dose…,https://clinicaltrials.gov/study/NCT04024228,1,1,0,0,0,current
+P0179,individual record,Systems Analyses of the Immune Response to the Seasonal Influenza Vaccine,https://clinicaltrials.gov/study/NCT04025580,1,1,0,0,0,current
+P0180,individual record,Study to Assess the Immune Response and the Safety Profile of a High-Dose Quadrivalent Influenza Vaccine (QIV-HD) Compared to a Standard-Dose…,https://clinicaltrials.gov/study/NCT04498832,1,1,0,0,0,current
+P0181,individual record,Study to Assess the Immune Response and the Safety Profile of a High-Dose Quadrivalent Influenza Vaccine (QIV-HD) Compared to a Standard-Dose…,https://clinicaltrials.gov/study/NCT04537234,1,1,0,0,0,current
+P0182,individual record,Adjuvanted Seasonal Recombinant Quadrivalent Virus-Like Particles (QVLP) Influenza Vaccine in Adults 65 Years of Age and Older,https://clinicaltrials.gov/study/NCT04622592,1,1,0,0,0,current
+P0183,individual record,A Study to Evaluate the Safety and Immunogenicity of GlaxoSmithKline Biologicals' Influenza Vaccine GSK3206641A Administered in Adults 18 to 64 Years…,https://clinicaltrials.gov/study/NCT04789577,1,1,0,0,0,current
+P0184,individual record,A Study on the Immune Response and Safety Elicited by a Vaccine Against Respiratory Syncytial Virus (RSV) When Given Alone and…,https://clinicaltrials.gov/study/NCT04841577,1,1,0,0,0,current
+P0185,individual record,Evaluation of the Safety and Immunogenicity of Influenza and COVID-19 Combination Vaccine,https://clinicaltrials.gov/study/NCT04961541,1,1,0,0,0,current
+P0186,individual record,Study of a Quadrivalent High-Dose Influenza Vaccine and a Moderna COVID-19 Vaccine Administered Either Concomitantly or Singly in Participants 65 Years…,https://clinicaltrials.gov/study/NCT04969276,1,1,0,0,0,current
+P0187,individual record,A Phase III Study to Assess the Lot-to-lot Consistency of GSK's Investigational RSV Maternal Vaccine and the Immune Response and Safety…,https://clinicaltrials.gov/study/NCT05045144,1,1,0,0,0,current
+P0188,individual record,A Study on the Immune Response and Safety of the Shingles Vaccine and the Influenza Vaccine When Either is Given to…,https://clinicaltrials.gov/study/NCT05047770,1,1,0,0,0,current
+P0189,individual record,Study Describing the Immunogenicity and Safety of Quadrivalent Recombinant Influenza Vaccine (RIV4) Versus a Licensed Quadrivalent-inactivated Influenza Vaccine (IIV4) (Fluarix® Quadrivalent)…,https://clinicaltrials.gov/study/NCT05144945,1,1,0,0,0,current
+P0190,individual record,A Safety and Immunogenicity of Intranasal Nanoemulsion Adjuvanted Recombinant Pandemic Flu Vaccine in Healthy Adults,https://clinicaltrials.gov/study/NCT05397119,1,1,0,0,0,current
+P0191,individual record,"A Study to Evaluate the Safety, Tolerability, and Immunogenicity of V116 When Administered Concomitantly With Influenza Vaccine in Adults 50 Years…",https://clinicaltrials.gov/study/NCT05526716,1,1,0,0,0,current
+P0192,individual record,A Study on the Immune Response and Safety Elicited by a Vaccine Against Respiratory Syncytial Virus (RSV) When Given Alone and…,https://clinicaltrials.gov/study/NCT05559476,1,1,0,0,0,current
+P0193,individual record,A Study on the Immune Response and Safety of a Vaccine Against Respiratory Syncytial Virus (RSV) When Given Alone or Co-administered…,https://clinicaltrials.gov/study/NCT05568797,1,1,0,0,0,current
+P0194,individual record,A Study to Assess the Safety and Immune Response of Quadrivalent Seasonal Influenza Vaccine (Fluarix Tetra) in Participants Aged 65 Years…,https://clinicaltrials.gov/study/NCT05648357,1,1,0,0,0,current
+P0195,individual record,Safety and Immunogenicity Study of Self-Amplifying RNA Pandemic Influenza Vaccine in Adults,https://clinicaltrials.gov/study/NCT06602531,1,1,0,0,0,current
+P0196,individual record,Innate-like Gene Expression of Lung-Resident Memory CD8+ T Cells during Experimental Human Influenza: A Clinical Study.,https://doi.org/10.17863/cam.126036,1,1,0,0,0,current
+P0197,individual record,Using the Influenza Patient-reported Outcome (FLU-PRO) diary to evaluate symptoms of influenza viral infection in a healthy human challenge model,https://doi.org/10.6084/m9.figshare.c.4181237,1,1,0,0,0,current
+P0198,individual record,"Gene expression profiles associated with humoral response to influenza vaccine, Vaxigrip, in young and elderly subjects of Chinese ethnicity in Singapore",https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE107990,1,1,0,0,0,current
+P0199,individual record,Expression data from different levels of anti-CD4 in HIV+ people,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE109837,1,1,0,0,0,current
+P0200,individual record,Characterization of innate immune responses to AS03 adjuvanted H5N1 vaccine compared to non-adjuvanted H5N1 vaccine.,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE112293,1,1,0,0,0,current
+P0201,individual record,Inflammation induced by influenza virus impairs innate control of human pneumococcal carriage,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE117580,1,1,0,0,0,current
+P0202,individual record,Perturbation of the metabolic phenotypes of vaccination by the gut microbiome in humans [phase I],https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE120717,1,1,0,0,0,current
+P0203,individual record,Perturbation of the metabolic phenotypes of vaccination by the gut microbiome in humans [phase II],https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE120718,1,1,0,0,0,current
+P0204,individual record,"Gene expression signatures after immunisation with a range of live, inactivated and adjuvanted vaccines (BIOVACSAFE protocols 305A, 305B and 305C)",https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE124533,1,1,0,0,0,current
+P0205,individual record,Gene expression signatures after immunisation with MF59C adjuvanted trivalent inactivated influenza vaccine for season 2014-2015 Northern hemisphere (BIOVACSAFE protocol 305D),https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE124689,1,1,0,0,0,current
+P0206,individual record,Gene expression signatures in blood and muscle biopsy after intramuscular immunization of healthy adult humans with adjuvanted vaccines (BIOVACSAFE protocol 305E),https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE124719,1,1,0,0,0,current
+P0207,individual record,Inflammatory Mediator Expression Associated With Antibody Response Induced by Live Attenuated vs Inactivated Influenza Virus Vaccine in Children.,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE127792,1,1,0,0,0,current
+P0208,individual record,Whole blood RNAseq following live attenuated influenza vaccine in Gambian children,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE128224,1,1,0,0,0,current
+P0209,individual record,Influenza Vaccination Primes Human Myeloid Cell Cytokine Secretion and Natural Killer Cell Function,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE133478,1,1,0,0,0,current
+P0210,individual record,The effect of H1N1 vaccination on serum miRNA expression in children: a tale of caution for microRNA microarray studies,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE134227,1,1,0,0,0,current
+P0211,individual record,Sex-Specific Differences of Humoral Immunity and Transcriptome Diversification in Older Adults Vaccinated with Inactivated Quadrivalent Influenza Vaccines,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE151558,1,1,0,0,0,current
+P0212,individual record,Pneumococcal colonization impairs nasal and lung mucosal immune responses to Live Attenuated Influenza Vaccination in adults,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE164649,1,1,0,0,0,current
+P0213,individual record,Single-cell analysis of the epigenomic and transcriptional landscape of innate immunity to seasonal and adjuvanted pandemic influenza vaccination in humans (H5N1_scRNA-seq),https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE165903,1,1,0,0,0,current
+P0214,individual record,Single-cell analysis of the epigenomic and transcriptional landscape of innate immunity to seasonal and adjuvanted pandemic influenza vaccination in humans (H5N1_scATAC-seq),https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE165904,1,1,0,0,0,current
+P0215,individual record,Single-cell analysis of the epigenomic and transcriptional landscape of innate immunity to seasonal and adjuvanted pandemic influenza vaccination in humans (TIV_scRNA-seq),https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE165905,1,1,0,0,0,current
+P0216,individual record,Single-cell analysis of the epigenomic and transcriptional landscape of innate immunity to seasonal and adjuvanted pandemic influenza vaccination in humans (TIV_scATAC-seq),https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE165906,1,1,0,0,0,current
+P0217,individual record,Single-cell analysis of the epigenomic and transcriptional landscape of innate immunity to seasonal and adjuvanted pandemic influenza vaccination in humans,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE165907,1,1,0,0,0,current
+P0218,individual record,Single-cell analysis of the epigenomic and transcriptional landscape of innate immunity to seasonal and adjuvanted pandemic influenza vaccination in humans,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE166063,1,1,0,0,0,current
+P0219,individual record,Single-cell analysis of the epigenomic and transcriptional landscape of innate immunity to seasonal and adjuvanted pandemic influenza vaccination in humans [ATAC-seq],https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE166180,1,1,0,0,0,current
+P0220,individual record,The memory B cell response to influenza vaccination is impaired in older persons,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE167823,1,1,0,0,0,current
+P0221,individual record,"Transcriptional and Immunologic Correlates of Response to Pandemic Influenza Vaccine in Aviremic, HIV-Infected Children",https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE167893,1,1,0,0,0,current
+P0222,individual record,RNA-sequencing of Influenza A.Cali09 specific CD4+ T cells from healthy UK adults,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE176447,1,1,0,0,0,current
+P0223,individual record,Differential gene expression in peripheral blood mononuclear cells from children immunized with inactivated influenza vaccine,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE186006,1,1,0,0,0,current
+P0224,individual record,Influenza vaccination reveals sex dimorphic imprints of prior mild COVID-19 [RNA-Seq],https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE194378,1,1,0,0,0,current
+P0225,individual record,Transcriptional profiles in human milk and whole blood after live attenuated and inactivated influenza vaccination,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE195793,1,1,0,0,0,current
+P0226,individual record,The antibody landscapes against Group 1 and 2 influenza virus hemagglutinin following AS03 and MF59 adjuvanted H5N1 vaccination (probing_1_iga),https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE202380,1,1,0,0,0,current
+P0227,individual record,The antibody landscapes against Group 1 and 2 influenza virus hemagglutinin following AS03 and MF59 adjuvanted H5N1 vaccination (probing_1_igg),https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE202382,1,1,0,0,0,current
+P0228,individual record,The antibody landscapes against Group 1 and 2 influenza virus hemagglutinin following AS03 and MF59 adjuvanted H5N1 vaccination (probing_2_iga),https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE202383,1,1,0,0,0,current
+P0229,individual record,The antibody landscapes against Group 1 and 2 influenza virus hemagglutinin following AS03 and MF59 adjuvanted H5N1 vaccination (probing_2_igg),https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE202385,1,1,0,0,0,current
+P0230,individual record,The antibody landscapes against Group 1 and 2 influenza virus hemagglutinin following AS03 and MF59 adjuvanted H5N1 vaccination (probing_3_iga),https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE202387,1,1,0,0,0,current
+P0231,individual record,The antibody landscapes against Group 1 and 2 influenza virus hemagglutinin following AS03 and MF59 adjuvanted H5N1 vaccination (probing_3_igg),https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE202388,1,1,0,0,0,current
+P0232,individual record,The antibody landscapes against Group 1 and 2 influenza virus hemagglutinin following AS03 and MF59 adjuvanted H5N1 vaccination (probing_4_iga),https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE202389,1,1,0,0,0,current
+P0233,individual record,The antibody landscapes against Group 1 and 2 influenza virus hemagglutinin following AS03 and MF59 adjuvanted H5N1 vaccination (probing_4_igg),https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE202390,1,1,0,0,0,current
+P0234,individual record,"Expression profiling of critically ill influenza and bacterial pneumonia patients, also influenza vaccination recipients",https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE20346,1,1,0,0,0,current
+P0235,individual record,Influenza vaccination reveals sex dimorphic imprints of prior mild COVID-19 [single-cell CITEseq],https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE206265,1,1,0,0,0,current
+P0236,individual record,Distinct immunological and molecular signatures predict influenza vaccine responsiveness in the elderly,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE211368,1,1,0,0,0,current
+P0237,individual record,Distinct immunological and molecular signatures predict influenza vaccine responsiveness in the elderly (scRNA Seq),https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE211560,1,1,0,0,0,current
+P0238,individual record,Affinity maturation broadens influenza vaccine-induced antibody responses in humans [gex],https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE211865,1,1,0,0,0,current
+P0239,individual record,Affinity maturation broadens influenza vaccine-induced antibody responses in humans [bcr],https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE211869,1,1,0,0,0,current
+P0240,individual record,Longitudinal Analysis of Influenza Vaccines on DNA methylation Identifies the RIG-I Signaling Pathway,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE215157,1,1,0,0,0,current
+P0241,individual record,Transcriptional profiling of immunity to the MF-59 – adjuvanted influenza vaccine in children,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE223316,1,1,0,0,0,current
+P0242,individual record,The response to influenza vaccination is associated with DNA methylation-driven regulation of T cell innate antiviral pathways,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE263782,1,1,0,0,0,current
+P0243,individual record,Deep longitudinal immune profiling reveals reprogramming of memory T cells that links to B cell dysregulation with age,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE271896,1,1,0,0,0,current
+P0244,individual record,Differential Induction of Interferon-Stimulated Genes by Cell-Based Versus Egg-Based Quadrivalent Influenza Vaccines in Children During the 2018-2019 Season,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE274606,1,1,0,0,0,current
+P0245,individual record,Transcriptome Analysis in Human Breast Milk and Blood in a Randomized Trial after Inactivated or Attenuated Influenza Immunization,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE281592,1,1,0,0,0,current
+P0246,individual record,Transcriptomic and Proteomic Signatures Following AS03-adjuvanted Influenza A/H7N9 Vaccine,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE286042,1,1,0,0,0,current
+P0247,individual record,Time Course of Young Adults Vaccinated with Influenza TIV Vaccine during 2007/08 Flu Season,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE29614,1,1,0,0,0,current
+P0248,individual record,Time Course of Young Adults Vaccinated with Influenza LAIV Vaccine during 2008/09 Flu Season,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE29615,1,1,0,0,0,current
+P0249,individual record,Time Course of Young Adults Vaccinated with Influenza TIV Vaccine during 2008/09 Flu Season,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE29617,1,1,0,0,0,current
+P0250,individual record,FACS-sorted cells from Young Adults Vaccinated with Influenza TIV or LAIV Vaccines during 2008/09 Flu Season,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE29618,1,1,0,0,0,current
+P0251,individual record,Systems biology of vaccination for seasonal influenza in humans,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE29619,1,1,0,0,0,current
+P0252,individual record,Genome-wide profiling of whole blood from healthy adult volunteers before and after receiving non-live vaccines including seasonal influenza or pneumococcal vaccine…,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE30059,1,1,0,0,0,current
+P0253,individual record,Genome-wide profiling of whole blood from healthy adult volunteers before and after receiving non-live vaccines including seasonal influenza or pneumococcal vaccine…,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE30101,1,1,0,0,0,current
+P0254,individual record,"Defining influenza-specific B cells in vaccine responders, non-responders and influenza breakthrough infections",https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE310898,1,1,0,0,0,current
+P0255,individual record,LiteVax-adjuvanted influenza vaccine induces interferon-driven innate activation and accelerates early IgG3 responses in older adults,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE336590,1,1,0,0,0,current
+P0256,individual record,LiteVax-adjuvanted influenza vaccine induces interferon-driven innate activation and accelerates early IgG3 responses in older adults,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE338106,1,1,0,0,0,current
+P0257,individual record,Changes in gene expression profiles of circulating B cells after influenza vaccination in healthy human subjects,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE45734,1,1,0,0,0,current
+P0258,individual record,Changes in PBMC gene expression profiles after influenza vaccination in healthy human subjects,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE45735,1,1,0,0,0,current
+P0259,individual record,Global Analyses of Human Immune Variation Reveal Baseline Predictors of Postvaccination Responses,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE47353,1,1,0,0,0,current
+P0260,individual record,Time series of global gene expression after trivalent influenza vaccination in humans (male cohort),https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE48018,1,1,0,0,0,current
+P0261,individual record,Time series of global gene expression after trivalent influenza vaccination in humans (female cohort),https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE48023,1,1,0,0,0,current
+P0262,individual record,Genome-wide profiling of whole blood from healthy adult volunteers before and after receiving non-live vaccines including seasonal influenza or pneumococcal vaccine…,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE48762,1,1,0,0,0,current
+P0263,individual record,A Cell-based Systems Biology Assessment of Human Blood to Monitor Immune Responses After Influenza Vaccination,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE64655,1,1,0,0,0,current
+P0264,individual record,Time Course of Adults Vaccinated with Influenza TIV Vaccine during 2009/10 Flu Season,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE74811,1,1,0,0,0,current
+P0265,individual record,Time Course of Adults Vaccinated with Influenza TIV Vaccine during 2010/11 Flu Season (HIPC cohort),https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE74813,1,1,0,0,0,current
+P0266,individual record,Time Course of Adults Vaccinated with Influenza TIV Vaccine during 2010/11 Flu Season (FluCenter cohort),https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE74815,1,1,0,0,0,current
+P0267,individual record,Time Course of Adults Vaccinated with Influenza TIV Vaccine during 2011/12 Flu Season,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE74816,1,1,0,0,0,current
+P0268,individual record,Time Course of Adults Vaccinated with Influenza TIV Vaccine 2009-2012,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE74817,1,1,0,0,0,current
+P0269,individual record,Influenza Vaccines Differentially Regulate the Interferon Response in Human Dendritic Cell Subsets [HumanWG-6 v3.0 Beadchip Experiments],https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE81690,1,1,0,0,0,current
+P0270,individual record,Influenza Vaccines Differentially Regulate the Interferon Response in Human Dendritic Cell Subsets,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE81692,1,1,0,0,0,current
+P0271,individual record,"Temperature-sensitive mutants of influenza A virus. XII. Safety, antigenicity, transmissibility, and efficacy of influenza A/Udorn/72-ts-1[E] recombinant viruses in human adults.",https://pubmed.ncbi.nlm.nih.gov/1003014/,1,1,0,0,0,current
+P0272,individual record,"[Clinical control, study of viral shedding and evaluation of circulating and local antibody response after administration of live and attenuated ""Alice""…",https://pubmed.ncbi.nlm.nih.gov/1021151/,1,1,0,0,0,current
+P0273,individual record,[Homologous and heterologous antibody response induced in man by anti-influenza vaccine containing A/England/42/72 and b/Massachusetts/71].,https://pubmed.ncbi.nlm.nih.gov/1021152/,1,1,0,0,0,current
+P0274,individual record,"Calcitriol (1,25-dihydroxy-vitamin D3) coadministered with influenza vaccine does not enhance humoral immunity in human volunteers.",https://pubmed.ncbi.nlm.nih.gov/10217585/,1,1,0,0,0,current
+P0275,individual record,Safety and efficacy of intravenous zanamivir in preventing experimental human influenza A virus infection.,https://pubmed.ncbi.nlm.nih.gov/10390212/,1,1,0,0,0,current
+P0276,individual record,Coadministration of orally inhaled zanamivir with inactivated trivalent influenza vaccine does not adversely affect the production of antihaemagglutinin antibodies in the…,https://pubmed.ncbi.nlm.nih.gov/10429840/,1,1,0,0,0,current
+P0277,individual record,The specificity of the anti-haemagglutinin antibody response induced in man by inactivated influenza vaccines and by natural infection.,https://pubmed.ncbi.nlm.nih.gov/105040/,1,1,0,0,0,current
+P0278,individual record,"Evaluation of trivalent, live, cold-adapted (CAIV-T) and inactivated (TIV) influenza vaccines in prevention of virus infection and illness following challenge of…",https://pubmed.ncbi.nlm.nih.gov/10580204/,1,1,0,0,0,current
+P0279,individual record,A new surface-antigen-adsorbed influenza virus vaccine. II. Studies in a volunteer group.,https://pubmed.ncbi.nlm.nih.gov/1059705/,1,1,0,0,0,current
+P0280,individual record,[The efficacy of influenza vaccine among geriatric inpatients].,https://pubmed.ncbi.nlm.nih.gov/10695290/,1,1,0,0,0,current
+P0281,individual record,Influenza: response of T-cell lymphopenia to thymosin.,https://pubmed.ncbi.nlm.nih.gov/1083484/,1,1,0,0,0,current
+P0282,individual record,"An attenuated influenza virus vaccine: reactogenicity, transmissibility, immunogenicity and protective efficacy.",https://pubmed.ncbi.nlm.nih.gov/1092576/,1,1,0,0,0,current
+P0283,individual record,Abnormal middle ear pressures during experimental influenza A virus infection--role of Eustachian tube function.,https://pubmed.ncbi.nlm.nih.gov/10996490/,1,1,0,0,0,current
+P0284,individual record,"A randomized, double blind study in young healthy adults comparing cell mediated and humoral immune responses induced by influenza ISCOM vaccines…",https://pubmed.ncbi.nlm.nih.gov/11137255/,1,1,0,0,0,current
+P0285,individual record,Changes in small airway function after live attenuated influenza vaccination.,https://pubmed.ncbi.nlm.nih.gov/1124885/,1,1,0,0,0,current
+P0286,individual record,Assessment of immunity to influenza using artifical challenge of normal volunteers with influenza virus.,https://pubmed.ncbi.nlm.nih.gov/1126573/,1,1,0,0,0,current
+P0287,individual record,Potency of influenza vaccines: mouse protection experiments in correlation to field studies in man.,https://pubmed.ncbi.nlm.nih.gov/1126577/,1,1,0,0,0,current
+P0288,individual record,The effect of zanamivir treatment on the early immune response to influenza vaccination.,https://pubmed.ncbi.nlm.nih.gov/11535325/,1,1,0,0,0,current
+P0289,individual record,Alice strain live attenuated influenza (H3N2) vaccin in an elderly population.,https://pubmed.ncbi.nlm.nih.gov/1168413/,1,1,0,0,0,current
+P0290,individual record,Induction of interferon in man by vaccines.,https://pubmed.ncbi.nlm.nih.gov/1170566/,1,1,0,0,0,current
+P0291,individual record,"Safety, vaccine virus shedding and immunogenicity of trivalent, cold-adapted, live attenuated influenza vaccine administered to human immunodeficiency virus-infected and noninfected children.",https://pubmed.ncbi.nlm.nih.gov/11740317/,1,1,0,0,0,current
+P0292,individual record,Safety and tolerability of cold-adapted influenza virus vaccine in children and adolescents with asthma.,https://pubmed.ncbi.nlm.nih.gov/11791098/,1,1,0,0,0,current
+P0293,individual record,"[On the antigenicity of influenza virus aluminum oxide adjuvant vaccine ""Alorbat"" in man (author's transl)].",https://pubmed.ncbi.nlm.nih.gov/1179878/,1,1,0,0,0,current
+P0294,individual record,"New live attenuated influenza A/England/42/72 (H3N2) vaccine (Alice): reactogenicity,, immunogenicity, and protection efficacy.",https://pubmed.ncbi.nlm.nih.gov/1202110/,1,1,0,0,0,current
+P0295,individual record,[Tolerance and immunogenicity of an attenuated live influenza virus vaccine in man (author's transl)].,https://pubmed.ncbi.nlm.nih.gov/1204500/,1,1,0,0,0,current
+P0296,individual record,Evaluation of a topical interferon inducer in experimental influenza infection in volunteers.,https://pubmed.ncbi.nlm.nih.gov/1211921/,1,1,0,0,0,current
+P0297,individual record,Three strains of influenza A virus (H3N2): interferon sensitivity in vitro and interferon production in volunteers.,https://pubmed.ncbi.nlm.nih.gov/1270590/,1,1,0,0,0,current
+P0298,individual record,Safety and efficacy of once daily intranasal zanamivir in preventing experimental human influenza A infection.,https://pubmed.ncbi.nlm.nih.gov/12731753/,1,1,0,0,0,current
+P0299,individual record,Antibody responses and HIV-1 viral load in HIV-1-seropositive subjects immunised with either the MF59-adjuvanted influenza vaccine or a conventional non-adjuvanted subunit…,https://pubmed.ncbi.nlm.nih.gov/12922092/,1,1,0,0,0,current
+P0300,individual record,Significant endogenous synthesis of nitrate does not appear to be a feature of influenza A virus infection.,https://pubmed.ncbi.nlm.nih.gov/1305469/,1,1,0,0,0,current
+P0301,individual record,Immunization of elderly volunteers with the 1988-89 inactivated whole influenza vaccine: assessment of antibody responses by haemagglutination inhibition and single radial…,https://pubmed.ncbi.nlm.nih.gov/1397214/,1,1,0,0,0,current
+P0302,individual record,Effect of physical activity on the production of specific antibody in response to the 1998-99 influenza virus vaccine in older adults.,https://pubmed.ncbi.nlm.nih.gov/14625524/,1,1,0,0,0,current
+P0303,individual record,The effect of exercise training on the kinetics of the antibody response to influenza vaccination.,https://pubmed.ncbi.nlm.nih.gov/14748456/,1,1,0,0,0,current
+P0304,individual record,Moderate exercise improves antibody response to influenza immunization in older adults.,https://pubmed.ncbi.nlm.nih.gov/15149789/,1,1,0,0,0,current
+P0305,individual record,The relationship between influenza vaccine-induced specific antibody responses and vaccine-induced nonspecific autoantibody responses in healthy older women.,https://pubmed.ncbi.nlm.nih.gov/1538066/,1,1,0,0,0,current
+P0306,individual record,Effect of influenza virus vaccine on the expression of human immunodeficiency virus co-receptor CCR5.,https://pubmed.ncbi.nlm.nih.gov/15478388/,1,1,0,0,0,current
+P0307,individual record,Immunogenicity and adverse reactions of influenza vaccination in elderly patients given acetaminophen or placebo.,https://pubmed.ncbi.nlm.nih.gov/15566726/,1,1,0,0,0,current
+P0308,individual record,Immune response to influenza vaccine in healthy adults and the elderly: association with nutritional status.,https://pubmed.ncbi.nlm.nih.gov/15670881/,1,1,0,0,0,current
+P0309,individual record,Immune response after influenza vaccination in children with cancer.,https://pubmed.ncbi.nlm.nih.gov/16007602/,1,1,0,0,0,current
+P0310,individual record,Acute stress exposure prior to influenza vaccination enhances antibody response in women.,https://pubmed.ncbi.nlm.nih.gov/16102936/,1,1,0,0,0,current
+P0311,individual record,Low-Temperature-Adapted Influenza A2/AA/6/60 Virus Vaccine in Man.,https://pubmed.ncbi.nlm.nih.gov/16558072/,1,1,0,0,0,current
+P0312,individual record,Immunosuppression during influenza virus infection.,https://pubmed.ncbi.nlm.nih.gov/16558116/,1,1,0,0,0,current
+P0313,individual record,"Phase I evaluation of intranasal trivalent inactivated influenza vaccine with nontoxigenic Escherichia coli enterotoxin and novel biovector as mucosal adjuvants, using…",https://pubmed.ncbi.nlm.nih.gov/16641287/,1,1,0,0,0,current
+P0314,individual record,"No effect of a traditional Chinese medicine, Hochu-ekki-to, on antibody titer after influenza vaccination in man: a randomized, placebo-controlled, double-blind trial.",https://pubmed.ncbi.nlm.nih.gov/16644196/,1,1,0,0,0,current
+P0315,individual record,Influenza vaccination in patients with breast cancer: a case-series analysis.,https://pubmed.ncbi.nlm.nih.gov/16865064/,1,1,0,0,0,current
+P0316,individual record,Influenza vaccine immunogenicity in 6- to 23-month-old children: are identical antigens necessary for priming?,https://pubmed.ncbi.nlm.nih.gov/16950948/,1,1,0,0,0,current
+P0317,individual record,Oral intake of Lactobacillus fermentum CECT5716 enhances the effects of influenza vaccination.,https://pubmed.ncbi.nlm.nih.gov/17352961/,1,1,0,0,0,current
+P0318,individual record,Reduced infectivity of cold-adapted influenza A H1N1 viruses in the elderly: correlation with serum and local antibodies.,https://pubmed.ncbi.nlm.nih.gov/1740601/,1,1,0,0,0,current
+P0319,individual record,Safety and immunogenicity of a baculovirus-expressed hemagglutinin influenza vaccine: a randomized controlled trial.,https://pubmed.ncbi.nlm.nih.gov/17426277/,1,1,0,0,0,current
+P0320,individual record,A dose-response evaluation of inactivated influenza vaccine given intranasally and intramuscularly to healthy young adults.,https://pubmed.ncbi.nlm.nih.gov/17559990/,1,1,0,0,0,current
+P0321,individual record,Residual adverse changes in arterial endothelial function and LDL oxidation after a mild systemic inflammation induced by influenza vaccination.,https://pubmed.ncbi.nlm.nih.gov/17701480/,1,1,0,0,0,current
+P0322,individual record,"Comparison of outpatient visits and hospitalisations, in patients with chronic obstructive pulmonary disease, before and after influenza vaccination.",https://pubmed.ncbi.nlm.nih.gov/18284444/,1,1,0,0,0,current
+P0323,individual record,Broad Clade 2 cross-reactive immunity induced by an adjuvanted clade 1 rH5N1 pandemic influenza vaccine.,https://pubmed.ncbi.nlm.nih.gov/18301743/,1,1,0,0,0,current
+P0324,individual record,Serial re-challenge with influenza vaccine as a tool to study individual immune responses.,https://pubmed.ncbi.nlm.nih.gov/18835393/,1,1,0,0,0,current
+P0325,individual record,[Study on the safety and immunogenicity of MF59-adjuvanted influenza subunit vaccine in Chinese elderly].,https://pubmed.ncbi.nlm.nih.gov/19040034/,1,1,0,0,0,current
+P0326,individual record,Virological investigation of four outbreaks of influenza B reassortants in the northern region of Taiwan from October 2006 to February 2007.,https://pubmed.ncbi.nlm.nih.gov/19426542/,1,1,0,0,0,current
+P0327,individual record,Local and systemic cytokine and chemokine responses after parenteral influenza vaccination.,https://pubmed.ncbi.nlm.nih.gov/19432630/,1,1,0,0,0,current
+P0328,individual record,Serum cross-reactive antibody response to a novel influenza A (H1N1) virus after vaccination with seasonal influenza vaccine.,https://pubmed.ncbi.nlm.nih.gov/19478718/,1,1,0,0,0,current
+P0329,individual record,Immunogenicity of trivalent subunit and split influenza vaccines (1989-90 winter season) in volunteers of different groups of age.,https://pubmed.ncbi.nlm.nih.gov/1950094/,1,1,0,0,0,current
+P0330,individual record,Contrasting effects of type I interferon as a mucosal adjuvant for influenza vaccine in mice and humans.,https://pubmed.ncbi.nlm.nih.gov/19607949/,1,1,0,0,0,current
+P0331,individual record,"Evaluation of the safety, reactogenicity and immunogenicity of FluBlok trivalent recombinant baculovirus-expressed hemagglutinin influenza vaccine administered intramuscularly to healthy children aged…",https://pubmed.ncbi.nlm.nih.gov/19716456/,1,1,0,0,0,current
+P0332,individual record,Humoral and cellular immune responses to split-virion H5N1 influenza vaccine in young and elderly adults.,https://pubmed.ncbi.nlm.nih.gov/19761837/,1,1,0,0,0,current
+P0333,individual record,THE ANTIBODY RESPONSE OF HUMAN SUBJECTS VACCINATED WITH THE VIRUS OF HUMAN INFLUENZA.,https://pubmed.ncbi.nlm.nih.gov/19870599/,1,1,0,0,0,current
+P0334,individual record,A COMPLEX VACCINE AGAINST INFLUENZA A VIRUS : QUANTITATIVE ANALYSIS OF THE ANTIBODY RESPONSE PRODUCED IN MAN.,https://pubmed.ncbi.nlm.nih.gov/19871082/,1,1,0,0,0,current
+P0335,individual record,Reduced expression of IRF7 in nasal epithelial cells from smokers after infection with influenza.,https://pubmed.ncbi.nlm.nih.gov/19880818/,1,1,0,0,0,current
+P0336,individual record,Immunogenicity of trivalent influenza vaccine in children with acute lymphoblastic leukemia during maintenance therapy.,https://pubmed.ncbi.nlm.nih.gov/20205258/,1,1,0,0,0,current
+P0337,individual record,Complement is activated in the upper respiratory tract during influenza virus infection.,https://pubmed.ncbi.nlm.nih.gov/2024815/,1,1,0,0,0,current
+P0338,individual record,"Enhanced lymphoproliferation to influenza A virus following vaccination of older, chronically ill adults with live-attenuated viruses.",https://pubmed.ncbi.nlm.nih.gov/2028230/,1,1,0,0,0,current
+P0339,individual record,In elderly persons live attenuated influenza A virus vaccines do not offer an advantage over inactivated virus vaccine in inducing serum…,https://pubmed.ncbi.nlm.nih.gov/2037667/,1,1,0,0,0,current
+P0340,individual record,Evaluation of non-inferiority of intradermal versus adjuvanted seasonal influenza vaccine using two serological techniques: a randomised comparative study.,https://pubmed.ncbi.nlm.nih.gov/20504306/,1,1,0,0,0,current
+P0341,individual record,Safety and immunogenicity of AS03B adjuvanted split virion versus non-adjuvanted whole virion H1N1 influenza vaccine in UK children aged 6 months-12…,https://pubmed.ncbi.nlm.nih.gov/20508026/,1,1,0,0,0,current
+P0342,individual record,Serological responses in volunteers to inactivated trivalent subunit influenza vaccine: antibody reactivity with epidemic influenza A and B strains and evidence…,https://pubmed.ncbi.nlm.nih.gov/2051142/,1,1,0,0,0,current
+P0343,individual record,Induction of cross-neutralizing antibody against H5N1 virus after vaccination with seasonal influenza vaccine in COPD patients.,https://pubmed.ncbi.nlm.nih.gov/20565296/,1,1,0,0,0,current
+P0344,individual record,Inflammation-related effects of adjuvant influenza A vaccination on platelet activation and cardiac autonomic function.,https://pubmed.ncbi.nlm.nih.gov/20964738/,1,1,0,0,0,current
+P0345,individual record,[Cross immunity study of two different influenza A3 virus vaccine strain].,https://pubmed.ncbi.nlm.nih.gov/21055127/,1,1,0,0,0,current
+P0346,individual record,"A phase II, open-label, multicentre study to evaluate the immunogenicity and safety of an adjuvanted prepandemic (H5N1) influenza vaccine in healthy…",https://pubmed.ncbi.nlm.nih.gov/21108818/,1,1,0,0,0,current
+P0347,individual record,Absence of cross-reactive antibodies to influenza A (H1N1) 2009 before and after vaccination with 2009 Southern Hemisphere seasonal trivalent influenza vaccine…,https://pubmed.ncbi.nlm.nih.gov/21138535/,1,1,0,0,0,current
+P0348,individual record,Immune protection induced on day 10 following administration of the 2009 A/H1N1 pandemic influenza vaccine.,https://pubmed.ncbi.nlm.nih.gov/21151563/,1,1,0,0,0,current
+P0349,individual record,Preclinical and clinical development of plant-made virus-like particle vaccine against avian H5N1 influenza.,https://pubmed.ncbi.nlm.nih.gov/21203523/,1,1,0,0,0,current
+P0350,individual record,Early patterns of gene expression correlate with the humoral immune response to influenza vaccination in humans.,https://pubmed.ncbi.nlm.nih.gov/21357945/,1,1,0,0,0,current
+P0351,individual record,Immune response to 2009 pandemic H1N1 influenza virus A monovalent vaccine in children with cancer.,https://pubmed.ncbi.nlm.nih.gov/21425448/,1,1,0,0,0,current
+P0352,individual record,Effects of selenium supplementation on selenoprotein gene expression and response to influenza vaccine challenge: a randomised controlled trial.,https://pubmed.ncbi.nlm.nih.gov/21445287/,1,1,0,0,0,current
+P0353,individual record,[Safety and immunogenicity on the formulation of trivalent split influenza vaccine among healthy people aged over 18 years].,https://pubmed.ncbi.nlm.nih.gov/21518617/,1,1,0,0,0,current
+P0354,individual record,"Cold recombinant influenza B/Texas/1/84 vaccine virus (CRB 87): attenuation, immunogenicity, and efficacy against homotypic challenge.",https://pubmed.ncbi.nlm.nih.gov/2153185/,1,1,0,0,0,current
+P0355,individual record,"Immunological priming induced by a two-dose series of H5N1 influenza antigen, administered alone or in combination with two different formulations of…",https://pubmed.ncbi.nlm.nih.gov/21554915/,1,1,0,0,0,current
+P0356,individual record,"Dose-sparing H5N1 A/Indonesia/05/2005 pre-pandemic influenza vaccine in adults and elderly adults: a phase III, placebo-controlled, randomized study.",https://pubmed.ncbi.nlm.nih.gov/21606531/,1,1,0,0,0,current
+P0357,individual record,Systems biology of vaccination for seasonal influenza in humans.,https://pubmed.ncbi.nlm.nih.gov/21743478/,1,1,0,0,0,current
+P0358,individual record,The responses of Aboriginal Canadians to adjuvanted pandemic (H1N1) 2009 influenza vaccine.,https://pubmed.ncbi.nlm.nih.gov/21788422/,1,1,0,0,0,current
+P0359,individual record,Long-term immunogenicity after one and two doses of a monovalent MF59-adjuvanted A/H1N1 Influenza virus vaccine coadministered with the seasonal 2009-2010 nonadjuvanted…,https://pubmed.ncbi.nlm.nih.gov/21795458/,1,1,0,0,0,current
+P0360,individual record,Live attenuated influenza vaccine (LAIV) impacts innate and adaptive immune responses.,https://pubmed.ncbi.nlm.nih.gov/21816194/,1,1,0,0,0,current
+P0361,individual record,Use of live cold-adapted influenza A H1N1 and H3N2 virus vaccines in seropositive adults.,https://pubmed.ncbi.nlm.nih.gov/2182673/,1,1,0,0,0,current
+P0362,individual record,Diesel exhaust exposure and nasal response to attenuated influenza in normal and allergic volunteers.,https://pubmed.ncbi.nlm.nih.gov/22071326/,1,1,0,0,0,current
+P0363,individual record,Changes in antigen-specific IgG1 Fc N-glycosylation upon influenza and tetanus vaccination.,https://pubmed.ncbi.nlm.nih.gov/22184099/,1,1,0,0,0,current
+P0364,individual record,"A randomized, controlled trial in children to assess the immunogenicity and safety of a thimerosal-free trivalent seasonal influenza vaccine.",https://pubmed.ncbi.nlm.nih.gov/22333695/,1,1,0,0,0,current
+P0365,individual record,A randomized clinical trial to identify the optimal antigen and MF59(®) adjuvant dose of a monovalent A/H1N1 pandemic influenza vaccine in…,https://pubmed.ncbi.nlm.nih.gov/22446638/,1,1,0,0,0,current
+P0366,individual record,Pandemic H1N1 influenza vaccine induces a recall response in humans that favors broadly cross-reactive memory B cells.,https://pubmed.ncbi.nlm.nih.gov/22615367/,1,1,0,0,0,current
+P0367,individual record,[Stimulation of homo- and heterologic T-cell immunological memory in volunteers inoculated with live influenza A (H5N2) reassortant vaccine].,https://pubmed.ncbi.nlm.nih.gov/22624472/,1,1,0,0,0,current
+P0368,individual record,The human potential of a recombinant pandemic influenza vaccine produced in tobacco plants.,https://pubmed.ncbi.nlm.nih.gov/22634440/,1,1,0,0,0,current
+P0369,individual record,"Development of VAX128, a recombinant hemagglutinin (HA) influenza-flagellin fusion vaccine with improved safety and immune response.",https://pubmed.ncbi.nlm.nih.gov/22796139/,1,1,0,0,0,current
+P0370,individual record,"Randomized, multicenter trial of a single dose of AS03-adjuvanted or unadjuvanted H1N1 2009 pandemic influenza vaccine in children 6 months to…",https://pubmed.ncbi.nlm.nih.gov/22801094/,1,1,0,0,0,current
+P0371,individual record,Assessment of efficacy and safety of pandemic A/H1N1/2009 influenza vaccine in a group of health care workers.,https://pubmed.ncbi.nlm.nih.gov/22838300/,1,1,0,0,0,current
+P0372,individual record,Safety and immunogenicity of an AS03-adjuvanted A(H1N1)pmd09 vaccine administered simultaneously or sequentially with a seasonal trivalent vaccine in adults 61 years…,https://pubmed.ncbi.nlm.nih.gov/22885014/,1,1,0,0,0,current
+P0373,individual record,Influenza A H1N1/2009 vaccine in juvenile dermatomyositis: reduced immunogenicity in patients under immunosuppressive therapy.,https://pubmed.ncbi.nlm.nih.gov/22931582/,1,1,0,0,0,current
+P0374,individual record,A(H1N1)pdm09 vaccination of health care workers: improved immune responses in low responders following revaccination.,https://pubmed.ncbi.nlm.nih.gov/22969149/,1,1,0,0,0,current
+P0375,individual record,Effective seroconversion and safety following the pandemic influenza vaccination (anti-H1N1) in patients with juvenile idiopathic arthritis.,https://pubmed.ncbi.nlm.nih.gov/22992045/,1,1,0,0,0,current
+P0376,individual record,Poor seroprotection but allosensitization after adjuvanted pandemic influenza H1N1 vaccine in kidney transplant recipients.,https://pubmed.ncbi.nlm.nih.gov/22999005/,1,1,0,0,0,current
+P0377,individual record,Cross-reactive antibody response to the pandemic A (H1N1) 2009 influenza virus induced by vaccination with a seasonal trivalent influenza vaccine: a…,https://pubmed.ncbi.nlm.nih.gov/23009167/,1,1,0,0,0,current
+P0378,individual record,Randomized comparative study of the serum antihemagglutinin and antineuraminidase antibody responses to six licensed trivalent influenza vaccines.,https://pubmed.ncbi.nlm.nih.gov/23107591/,1,1,0,0,0,current
+P0379,individual record,"A randomized, controlled non-inferiority trial comparing A(H1N1)pmd09 vaccine antigen, with and without AS03 adjuvant system, co-administered or sequentially administered with an…",https://pubmed.ncbi.nlm.nih.gov/23110320/,1,1,0,0,0,current
+P0380,individual record,A T cell-inducing influenza vaccine for the elderly: safety and immunogenicity of MVA-NP+M1 in adults aged over 50 years.,https://pubmed.ncbi.nlm.nih.gov/23118984/,1,1,0,0,0,current
+P0381,individual record,Pandemic unadjuvanted influenza A (H1N1) vaccine in dermatomyositis and polymyositis: immunogenicity independent of therapy and no harmful effect in disease.,https://pubmed.ncbi.nlm.nih.gov/23123020/,1,1,0,0,0,current
+P0382,individual record,"Evaluation of the infectivity, immunogenicity, and efficacy of live cold-adapted influenza B/Ann Arbor/1/86 reassortant virus vaccine in adult volunteers.",https://pubmed.ncbi.nlm.nih.gov/2324538/,1,1,0,0,0,current
+P0383,individual record,AS03-adjuvanted versus non-adjuvanted inactivated trivalent influenza vaccine against seasonal influenza in elderly people: a phase 3 randomised trial.,https://pubmed.ncbi.nlm.nih.gov/23518156/,1,1,0,0,0,current
+P0384,individual record,Apoptosis and other immune biomarkers predict influenza vaccine responsiveness.,https://pubmed.ncbi.nlm.nih.gov/23591775/,1,1,0,0,0,current
+P0385,individual record,Systems scale interactive exploration reveals quantitative and qualitative differences in response to influenza and pneumococcal vaccines.,https://pubmed.ncbi.nlm.nih.gov/23601689/,1,1,0,0,0,current
+P0386,individual record,Altered response to A(H1N1)pnd09 vaccination in pregnant women: a single blinded randomized controlled trial.,https://pubmed.ncbi.nlm.nih.gov/23637733/,1,1,0,0,0,current
+P0387,individual record,"Immunogenicity and safety of quadrivalent versus trivalent inactivated influenza vaccine: a randomized, controlled trial in adults.",https://pubmed.ncbi.nlm.nih.gov/23688546/,1,1,0,0,0,current
+P0388,individual record,Comparing influenza and RSV viral and disease dynamics in experimentally infected adults predicts clinical effectiveness of RSV antivirals.,https://pubmed.ncbi.nlm.nih.gov/23714753/,1,1,0,0,0,current
+P0389,individual record,Characterization of influenza vaccine immunogenicity using influenza antigen microarrays.,https://pubmed.ncbi.nlm.nih.gov/23734205/,1,1,0,0,0,current
+P0390,individual record,Control of humoral immunity and auto-immunity by the CXCR4/CXCL12 axis in lupus patients following influenza vaccine.,https://pubmed.ncbi.nlm.nih.gov/23764537/,1,1,0,0,0,current
+P0391,individual record,Serial influenza-vaccination reveals impaired maintenance of specific T-cell memory in patients with end-stage renal failure.,https://pubmed.ncbi.nlm.nih.gov/23845814/,1,1,0,0,0,current
+P0392,individual record,Integrative genomic analysis of the human immune response to influenza vaccination.,https://pubmed.ncbi.nlm.nih.gov/23878721/,1,1,0,0,0,current
+P0393,individual record,"Immunogenicity, reactogenicity and safety of an inactivated quadrivalent influenza vaccine candidate versus inactivated trivalent influenza vaccine: a phase III, randomized trial…",https://pubmed.ncbi.nlm.nih.gov/23883186/,1,1,0,0,0,current
+P0394,individual record,Selection of an adjuvant for seasonal influenza vaccine in elderly people: modelling immunogenicity from a randomized trial.,https://pubmed.ncbi.nlm.nih.gov/23890405/,1,1,0,0,0,current
+P0395,individual record,High-resolution temporal response patterns to influenza vaccine reveal a distinct human plasma cell gene signature.,https://pubmed.ncbi.nlm.nih.gov/23900141/,1,1,0,0,0,current
+P0396,individual record,IMGT/HighV QUEST paradigm for T cell receptor IMGT clonotype diversity and next generation repertoire immunoprofiling.,https://pubmed.ncbi.nlm.nih.gov/23995877/,1,1,0,0,0,current
+P0397,individual record,A comparative immunogenicity-reactogenicity dose-response study of influenza vaccine.,https://pubmed.ncbi.nlm.nih.gov/2403227/,1,1,0,0,0,current
+P0398,individual record,"A phase II study of an investigational tetravalent influenza vaccine formulation combining MF59®: adjuvanted, pre-pandemic, A/H5N1 vaccine and trivalent seasonal influenza…",https://pubmed.ncbi.nlm.nih.gov/24047817/,1,1,0,0,0,current
+P0399,individual record,Vaccine-induced boosting of influenza virus-specific CD4 T cells in younger and aged humans.,https://pubmed.ncbi.nlm.nih.gov/24155927/,1,1,0,0,0,current
+P0400,individual record,"Leptin and leptin-related gene polymorphisms, obesity, and influenza A/H1N1 vaccine-induced immune responses in older individuals.",https://pubmed.ncbi.nlm.nih.gov/24360890/,1,1,0,0,0,current
+P0401,individual record,Impact of immunosuppression on recall immune responses to influenza vaccination in stable renal transplant recipients.,https://pubmed.ncbi.nlm.nih.gov/24366008/,1,1,0,0,0,current
+P0402,individual record,"Immunogenicity of a 2009 pandemic influenza virus A H1N1 vaccine, administered simultaneously with the seasonal influenza vaccine, in children receiving chemotherapy.",https://pubmed.ncbi.nlm.nih.gov/24395342/,1,1,0,0,0,current
+P0403,individual record,A historically-controlled Phase III study in adults to characterize the acceptability of a process change for manufacturing inactivated quadrivalent influenza vaccine.,https://pubmed.ncbi.nlm.nih.gov/24606983/,1,1,0,0,0,current
+P0404,individual record,Long-term booster schedules with AS03A-adjuvanted heterologous H5N1 vaccines induces rapid and broad immune responses in Asian adults.,https://pubmed.ncbi.nlm.nih.gov/24628789/,1,1,0,0,0,current
+P0405,individual record,Influenza symptoms and their impact on elderly adults: randomised trial of AS03-adjuvanted or non-adjuvanted inactivated trivalent seasonal influenza vaccines.,https://pubmed.ncbi.nlm.nih.gov/24702710/,1,1,0,0,0,current
+P0406,individual record,Global analyses of human immune variation reveal baseline predictors of postvaccination responses.,https://pubmed.ncbi.nlm.nih.gov/24725414/,1,1,0,0,0,current
+P0407,individual record,"Serum IgG titres, but not avidity, correlates with neutralizing antibody response after H5N1 vaccination.",https://pubmed.ncbi.nlm.nih.gov/24950357/,1,1,0,0,0,current
+P0408,individual record,Factors associated with humoral immune response to pandemic A/H1N1(v) 2009 influenza vaccine in cystic fibrosis.,https://pubmed.ncbi.nlm.nih.gov/24950362/,1,1,0,0,0,current
+P0409,individual record,Transient humoral protection against H5N1 challenge after seasonal influenza vaccination of humans.,https://pubmed.ncbi.nlm.nih.gov/25075622/,1,1,0,0,0,current
+P0410,individual record,Superior antigen-specific CD4+ T-cell response with AS03-adjuvantation of a trivalent influenza vaccine in a randomised trial of adults aged 65 and…,https://pubmed.ncbi.nlm.nih.gov/25078387/,1,1,0,0,0,current
+P0411,individual record,"Intranasal seasonal influenza vaccine and a TLR-3 agonist, rintatolimod, induced cross-reactive IgA antibody formation against avian H5N1 and H7N9 influenza HA…",https://pubmed.ncbi.nlm.nih.gov/25128802/,1,1,0,0,0,current
+P0412,individual record,[Safety and immunogenicity of seasonal inactivated influenza vaccine (split virion) and cross-reactive antibody responses to the H7N9 avian influenza virus].,https://pubmed.ncbi.nlm.nih.gov/25376689/,1,1,0,0,0,current
+P0413,individual record,Matrix M(TM) adjuvanted virosomal H5N1 vaccine induces balanced Th1/Th2 CD4(+) T cell responses in man.,https://pubmed.ncbi.nlm.nih.gov/25424948/,1,1,0,0,0,current
+P0414,individual record,"Randomized, double-blind comparison of standard-dose vs. high-dose trivalent inactivated influenza vaccine in pediatric solid organ transplant patients.",https://pubmed.ncbi.nlm.nih.gov/25523718/,1,1,0,0,0,current
+P0415,individual record,Aging-dependent alterations in gene expression and a mitochondrial signature of responsiveness to human influenza vaccination.,https://pubmed.ncbi.nlm.nih.gov/25596819/,1,1,0,0,0,current
+P0416,individual record,A cell-based systems biology assessment of human blood to monitor immune responses after influenza vaccination.,https://pubmed.ncbi.nlm.nih.gov/25706537/,1,1,0,0,0,current
+P0417,individual record,Cytomegalovirus infection enhances the immune response to influenza.,https://pubmed.ncbi.nlm.nih.gov/25834109/,1,1,0,0,0,current
+P0418,individual record,Profiles of influenza A/H1N1 vaccine response using hemagglutination-inhibition titers.,https://pubmed.ncbi.nlm.nih.gov/25835513/,1,1,0,0,0,current
+P0419,individual record,Single dose vaccination of the ASO3-adjuvanted A(H1N1)pdm09 monovalent vaccine in health care workers elicits homologous and cross-reactive cellular and humoral responses…,https://pubmed.ncbi.nlm.nih.gov/26009966/,1,1,0,0,0,current
+P0420,individual record,"Immunogenicity and Safety of a Trivalent Inactivated Influenza Vaccine in Children 6 Months to 17 Years of Age, Previously Vaccinated with…",https://pubmed.ncbi.nlm.nih.gov/26069949/,1,1,0,0,0,current
+P0421,individual record,Boosted Influenza-Specific T Cell Responses after H5N1 Pandemic Live Attenuated Influenza Virus Vaccination.,https://pubmed.ncbi.nlm.nih.gov/26082783/,1,1,0,0,0,current
+P0422,individual record,Self-administration of intranasal influenza vaccine: Immunogenicity and volunteer acceptance.,https://pubmed.ncbi.nlm.nih.gov/26117150/,1,1,0,0,0,current
+P0423,individual record,Matrix M H5N1 Vaccine Induces Cross-H5 Clade Humoral Immune Responses in a Randomized Clinical Trial and Provides Protection from Highly Pathogenic…,https://pubmed.ncbi.nlm.nih.gov/26147369/,1,1,0,0,0,current
+P0424,individual record,The expression of B & T cell activation markers in children's tonsils following live attenuated influenza vaccine.,https://pubmed.ncbi.nlm.nih.gov/26148331/,1,1,0,0,0,current
+P0425,individual record,"Immunogenicity and safety of an inactivated quadrivalent influenza vaccine in healthy adults: a phase II, open-label, uncontrolled trial in Japan.",https://pubmed.ncbi.nlm.nih.gov/26272602/,1,1,0,0,0,current
+P0426,individual record,Influenza vaccination is safe and effective in patients suffering from fibromyalgia syndrome.,https://pubmed.ncbi.nlm.nih.gov/26492963/,1,1,0,0,0,current
+P0427,individual record,Assessment of Prime-boost Vaccination Using an AS03B-adjuvanted Influenza A (H5N1) Vaccine: A Randomized Trial in Children of Three to Less Than…,https://pubmed.ncbi.nlm.nih.gov/26551446/,1,1,0,0,0,current
+P0428,individual record,Baseline serum interleukin-6 to interleukin-2 ratio is associated with the response to seasonal trivalent influenza vaccine in solid organ transplant recipients.,https://pubmed.ncbi.nlm.nih.gov/26555352/,1,1,0,0,0,current
+P0429,individual record,Partial Protection Induced by 2011-2012 Influenza Vaccine Against Serologically Evidenced A(H3N2) Influenza Virus Infections in Elderly Institutionalized People.,https://pubmed.ncbi.nlm.nih.gov/26577530/,1,1,0,0,0,current
+P0430,individual record,Immunogenicity of Influenza Vaccine for Patients with Inflammatory Bowel Disease on Maintenance Infliximab Therapy: A Randomized Trial.,https://pubmed.ncbi.nlm.nih.gov/26595551/,1,1,0,0,0,current
+P0431,individual record,Immune history profoundly affects broadly protective B cell responses to influenza.,https://pubmed.ncbi.nlm.nih.gov/26631631/,1,1,0,0,0,current
+P0432,individual record,A shortened interval between vaccinations with the trivalent inactivated influenza vaccine increases responsiveness in the aged.,https://pubmed.ncbi.nlm.nih.gov/26637961/,1,1,0,0,0,current
+P0433,individual record,The response to inactivated influenza A (H3N2) vaccines: the development and effect of antibodies to the surface antigens.,https://pubmed.ncbi.nlm.nih.gov/266540/,1,1,0,0,0,current
+P0434,individual record,Evaluation of the Safety and Immunogenicity of a Candidate Pandemic Live Attenuated Influenza Vaccine (pLAIV) Against Influenza A(H7N9).,https://pubmed.ncbi.nlm.nih.gov/26655841/,1,1,0,0,0,current
+P0435,individual record,Systems Analysis of Immunity to Influenza Vaccination across Multiple Years and in Diverse Populations Reveals Shared Molecular Signatures.,https://pubmed.ncbi.nlm.nih.gov/26682988/,1,1,0,0,0,current
+P0436,individual record,Randomized Double-Blind Study of the Safety and Immunogenicity of Standard-Dose Trivalent Inactivated Influenza Vaccine versus High-Dose Trivalent Inactivated Influenza Vaccine in…,https://pubmed.ncbi.nlm.nih.gov/26705931/,1,1,0,0,0,current
+P0437,individual record,Age Dependence and Isotype Specificity of Influenza Virus Hemagglutinin Stalk-Reactive Antibodies in Humans.,https://pubmed.ncbi.nlm.nih.gov/26787832/,1,1,0,0,0,current
+P0438,individual record,"Safety, immunogenicity and cross-reactivity of a Northern hemisphere 2013-2014 seasonal trivalent inactivated split influenza virus vaccine, Anflu®.",https://pubmed.ncbi.nlm.nih.gov/26934750/,1,1,0,0,0,current
+P0439,individual record,"System-Wide Associations between DNA-Methylation, Gene Expression, and Humoral Immune Response to Influenza Vaccination.",https://pubmed.ncbi.nlm.nih.gov/27031986/,1,1,0,0,0,current
+P0440,individual record,"Immunity to attenuated influenza virus WRL 105 infection induced by heterologous, inactivated influenza A virus vaccines.",https://pubmed.ncbi.nlm.nih.gov/270523/,1,1,0,0,0,current
+P0441,individual record,Immunogenicity and safety of high-dose trivalent inactivated influenza vaccine compared to standard-dose vaccine in children and young adults with cancer or…,https://pubmed.ncbi.nlm.nih.gov/27129426/,1,1,0,0,0,current
+P0442,individual record,Diesel exposure suppresses natural killer cell function and resolution of eosinophil inflammation: a randomized controlled trial of exposure in allergic rhinitics.,https://pubmed.ncbi.nlm.nih.gov/27154411/,1,1,0,0,0,current
+P0443,individual record,Antibody response to pneumococcal and influenza vaccination in patients with rheumatoid arthritis receiving abatacept.,https://pubmed.ncbi.nlm.nih.gov/27229685/,1,1,0,0,0,current
+P0444,individual record,Statistical inference of a convergent antibody repertoire response to influenza vaccine.,https://pubmed.ncbi.nlm.nih.gov/27255379/,1,1,0,0,0,current
+P0445,individual record,Early Rise of Blood T Follicular Helper Cell Subsets and Baseline Immunity as Predictors of Persisting Late Functional Antibody Responses to…,https://pubmed.ncbi.nlm.nih.gov/27336786/,1,1,0,0,0,current
+P0446,individual record,What Lies Beneath: Antibody Dependent Natural Killer Cell Activation by Antibodies to Internal Influenza Virus Proteins.,https://pubmed.ncbi.nlm.nih.gov/27428437/,1,1,0,0,0,current
+P0447,individual record,Neutropenia as an Adverse Event following Vaccination: Results from Randomized Clinical Trials in Healthy Adults and Systematic Review.,https://pubmed.ncbi.nlm.nih.gov/27490698/,1,1,0,0,0,current
+P0448,individual record,Defining antigen-specific plasmablast and memory B cell subsets in human blood after viral infection or vaccination.,https://pubmed.ncbi.nlm.nih.gov/27525369/,1,1,0,0,0,current
+P0449,individual record,Gene signatures associated with adaptive humoral immunity following seasonal influenza A/H1N1 vaccination.,https://pubmed.ncbi.nlm.nih.gov/27534615/,1,1,0,0,0,current
+P0450,individual record,Race-related differences in antibody responses to the inactivated influenza vaccine are linked to distinct pre-vaccination gene expression profiles in blood.,https://pubmed.ncbi.nlm.nih.gov/27588486/,1,1,0,0,0,current
+P0451,individual record,Immunogenicity and Safety of an AS03-Adjuvanted H7N9 Pandemic Influenza Vaccine in a Randomized Trial in Healthy Adults.,https://pubmed.ncbi.nlm.nih.gov/27609809/,1,1,0,0,0,current
+P0452,individual record,"Immunogenicity of AS03-adjuvanted and non-adjuvanted trivalent inactivated influenza vaccines in elderly adults: A Phase 3, randomized trial and post-hoc correlate of…",https://pubmed.ncbi.nlm.nih.gov/27690762/,1,1,0,0,0,current
+P0453,individual record,Deep Sequencing of Influenza A Virus from a Human Challenge Study Reveals a Selective Bottleneck and Only Limited Intrahost Genetic Diversification.,https://pubmed.ncbi.nlm.nih.gov/27707932/,1,1,0,0,0,current
+P0454,individual record,Comparative analysis of influenza A(H3N2) virus hemagglutinin specific IgG subclass and IgA responses in children and adults after influenza vaccination.,https://pubmed.ncbi.nlm.nih.gov/27789145/,1,1,0,0,0,current
+P0455,individual record,Cytomegalovirus Seropositivity Predicts a Decline in the T Cell But Not the Antibody Response to Influenza in Vaccinated Older Adults Independent…,https://pubmed.ncbi.nlm.nih.gov/27789617/,1,1,0,0,0,current
+P0456,individual record,Molecular-level analysis of the serum antibody repertoire in young adults before and after seasonal influenza vaccination.,https://pubmed.ncbi.nlm.nih.gov/27820605/,1,1,0,0,0,current
+P0457,individual record,Cell-Based Systems Biology Analysis of Human AS03-Adjuvanted H5N1 Avian Influenza Vaccine Responses: A Phase I Randomized Controlled Trial.,https://pubmed.ncbi.nlm.nih.gov/28099485/,1,1,0,0,0,current
+P0458,individual record,Induction of IL21 in Peripheral T Follicular Helper Cells Is an Indicator of Influenza Vaccine Response in a Previously Vaccinated HIV-Infected…,https://pubmed.ncbi.nlm.nih.gov/28130496/,1,1,0,0,0,current
+P0459,individual record,A pilot randomized trial of adjuvanted influenza vaccine in adult allogeneic hematopoietic stem cell transplant recipients.,https://pubmed.ncbi.nlm.nih.gov/28263288/,1,1,0,0,0,current
+P0460,individual record,"Year-round influenza immunisation during pregnancy in Nepal: a phase 4, randomised, placebo-controlled trial.",https://pubmed.ncbi.nlm.nih.gov/28522338/,1,1,0,0,0,current
+P0461,individual record,The effect of timing of influenza vaccination and sample collection on antibody titers and responses in the aged.,https://pubmed.ncbi.nlm.nih.gov/28583307/,1,1,0,0,0,current
+P0462,individual record,"Cellular immune responses of older adults to four influenza vaccines: Results of a randomized, controlled comparison.",https://pubmed.ncbi.nlm.nih.gov/28635557/,1,1,0,0,0,current
+P0463,individual record,Immunologic response to vaccine challenge in pregnant PTPN22 R620W carriers and non-carriers.,https://pubmed.ncbi.nlm.nih.gov/28723925/,1,1,0,0,0,current
+P0464,individual record,"Rare, high-affinity anti-pathogen antibodies from human repertoires, discovered using microfluidics and molecular genomics.",https://pubmed.ncbi.nlm.nih.gov/28846502/,1,1,0,0,0,current
+P0465,individual record,Influenza A haemagglutinin specific IgG responses in children and adults after seasonal trivalent live attenuated influenza vaccination.,https://pubmed.ncbi.nlm.nih.gov/28899626/,1,1,0,0,0,current
+P0466,individual record,Influenza Virus Hemagglutinin Stalk-Specific Antibodies in Human Serum are a Surrogate Marker for In Vivo Protection in a Serum Transfer Mouse…,https://pubmed.ncbi.nlm.nih.gov/28928215/,1,1,0,0,0,current
+P0467,individual record,"Influenza vaccine-mediated protection in older adults: Impact of influenza infection, cytomegalovirus serostatus and vaccine dosage.",https://pubmed.ncbi.nlm.nih.gov/28958701/,1,1,0,0,0,current
+P0468,individual record,Immunogenicity and Safety of an Adjuvanted Herpes Zoster Subunit Vaccine Coadministered With Seasonal Influenza Vaccine in Adults Aged 50 Years or…,https://pubmed.ncbi.nlm.nih.gov/29029224/,1,1,0,0,0,current
+P0469,individual record,Differential effect of amantadine hydrochloride on the systemic and local immune response to influenza A.,https://pubmed.ncbi.nlm.nih.gov/2921600/,1,1,0,0,0,current
+P0470,individual record,Vaccination with a Recombinant H7 Hemagglutinin-Based Influenza Virus Vaccine Induces Broadly Reactive Antibodies in Humans.,https://pubmed.ncbi.nlm.nih.gov/29242836/,1,1,0,0,0,current
+P0471,individual record,Transcriptomic signatures of cellular and humoral immune responses in older adults after seasonal influenza vaccination identified by data-driven clustering.,https://pubmed.ncbi.nlm.nih.gov/29335477/,1,1,0,0,0,current
+P0472,individual record,Plasmablast antibody repertoires in elderly influenza vaccine responders exhibit restricted diversity but increased breadth of binding across influenza strains.,https://pubmed.ncbi.nlm.nih.gov/29410330/,1,1,0,0,0,current
+P0473,individual record,"Assessment of an optimized manufacturing process for inactivated quadrivalent influenza vaccine: a phase III, randomized, double-blind, safety and immunogenicity study in…",https://pubmed.ncbi.nlm.nih.gov/29669531/,1,1,0,0,0,current
+P0474,individual record,Responses to live attenuated influenza vaccine in children vaccinated previously with Pandemrix (ASO3(B) adjuvanted pandemic A/H1N1pdm09).,https://pubmed.ncbi.nlm.nih.gov/29680198/,1,1,0,0,0,current
+P0475,individual record,High Level Antibody Response to Pandemic Influenza H1N1/09 Virus Is Associated With Interferon-Induced Transmembrane Protein-3 rs12252-CC in Young Adults.,https://pubmed.ncbi.nlm.nih.gov/29868492/,1,1,0,0,0,current
+P0476,individual record,Antibody Responses to Influenza A/H1N1pdm09 Virus After Pandemic and Seasonal Influenza Vaccination in Healthcare Workers: A 5-Year Follow-up Study.,https://pubmed.ncbi.nlm.nih.gov/29893797/,1,1,0,0,0,current
+P0477,individual record,Altered immune cell follicular dynamics in HIV infection following influenza vaccination.,https://pubmed.ncbi.nlm.nih.gov/29911996/,1,1,0,0,0,current
+P0478,individual record,Cell-mediated immune responses in humans after induced infection with influenza A virus.,https://pubmed.ncbi.nlm.nih.gov/300761/,1,1,0,0,0,current
+P0479,individual record,Augmented CD4(+) T-cell and humoral responses after repeated annual influenza vaccination with the same vaccine component A/H1N1pdm09 over 5 years.,https://pubmed.ncbi.nlm.nih.gov/30131880/,1,1,0,0,0,current
+P0480,individual record,Anamnestic Immune Response and Safety of an Inactivated Quadrivalent Influenza Vaccine in Primed Versus Vaccine-Naïve Children.,https://pubmed.ncbi.nlm.nih.gov/30325891/,1,1,0,0,0,current
+P0481,individual record,Safety and immunogenicity of inactivated monovalent influenza A/H1N1 vaccine candidate manufactured in Vietnam.,https://pubmed.ncbi.nlm.nih.gov/30337172/,1,1,0,0,0,current
+P0482,individual record,Inflammation induced by influenza virus impairs human innate immune control of pneumococcus.,https://pubmed.ncbi.nlm.nih.gov/30374129/,1,1,0,0,0,current
+P0483,individual record,Influenza Vaccine-Induced Antibody Responses Are Not Impaired by Frailty in the Community-Dwelling Elderly With Natural Influenza Exposure.,https://pubmed.ncbi.nlm.nih.gov/30405641/,1,1,0,0,0,current
+P0484,individual record,Healthy elderly Singaporeans show no age-related humoral hyporesponsiveness nor diminished plasmablast generation in response to influenza vaccine.,https://pubmed.ncbi.nlm.nih.gov/30455722/,1,1,0,0,0,current
+P0485,individual record,AS03-Adjuvanted H5N1 Avian Influenza Vaccine Modulates Early Innate Immune Signatures in Human Peripheral Blood Mononuclear Cells.,https://pubmed.ncbi.nlm.nih.gov/30566602/,1,1,0,0,0,current
+P0486,individual record,Systemic translocation of Staphylococcus drives autoantibody production in HIV disease.,https://pubmed.ncbi.nlm.nih.gov/30764863/,1,1,0,0,0,current
+P0487,individual record,Susceptibility to virus infection with exposure to nitrogen dioxide.,https://pubmed.ncbi.nlm.nih.gov/3077322/,1,1,0,0,0,current
+P0488,individual record,Innate gene signature distinguishes humoral versus cytotoxic responses to influenza vaccination.,https://pubmed.ncbi.nlm.nih.gov/30843873/,1,1,0,0,0,current
+P0489,individual record,Sex Differences in Older Adults' Immune Responses to Seasonal Influenza Vaccination.,https://pubmed.ncbi.nlm.nih.gov/30873150/,1,1,0,0,0,current
+P0490,individual record,Prolonged evolution of the memory B cell response induced by a replicating adenovirus-influenza H5 vaccine.,https://pubmed.ncbi.nlm.nih.gov/31004012/,1,1,0,0,0,current
+P0491,individual record,Effect of a Russian-backbone live-attenuated influenza vaccine with an updated pandemic H1N1 strain on shedding and immunogenicity among children in The…,https://pubmed.ncbi.nlm.nih.gov/31235405/,1,1,0,0,0,current
+P0492,individual record,Interaction between the nasal microbiota and S. pneumoniae in the context of live-attenuated influenza vaccine.,https://pubmed.ncbi.nlm.nih.gov/31278315/,1,1,0,0,0,current
+P0493,individual record,Impact of age and pre-existing immunity on the induction of human antibody responses against influenza B viruses.,https://pubmed.ncbi.nlm.nih.gov/31291153/,1,1,0,0,0,current
+P0494,individual record,Age-associated changes in the impact of sex steroids on influenza vaccine responses in males and females.,https://pubmed.ncbi.nlm.nih.gov/31312529/,1,1,0,0,0,current
+P0495,individual record,Activation Dynamics and Immunoglobulin Evolution of Pre-existing and Newly Generated Human Memory B cell Responses to Influenza Hemagglutinin.,https://pubmed.ncbi.nlm.nih.gov/31350180/,1,1,0,0,0,current
+P0496,individual record,Influenza Vaccination Primes Human Myeloid Cell Cytokine Secretion and NK Cell Function.,https://pubmed.ncbi.nlm.nih.gov/31427444/,1,1,0,0,0,current
+P0497,individual record,The effect of H1N1 vaccination on serum miRNA expression in children: A tale of caution for microRNA microarray studies.,https://pubmed.ncbi.nlm.nih.gov/31430297/,1,1,0,0,0,current
+P0498,individual record,Antibiotics-Driven Gut Microbiome Perturbation Alters Immunity to Vaccines in Humans.,https://pubmed.ncbi.nlm.nih.gov/31491384/,1,1,0,0,0,current
+P0499,individual record,[Studies on sensitization after repeated topic application of live attenuated influenza vaccine (Gripovax) (author's transl)].,https://pubmed.ncbi.nlm.nih.gov/315676/,1,1,0,0,0,current
+P0500,individual record,"Immunogenicity of chimeric haemagglutinin-based, universal influenza virus vaccine candidates: interim results of a randomised, placebo-controlled, phase 1 clinical trial.",https://pubmed.ncbi.nlm.nih.gov/31630990/,1,1,0,0,0,current
+P0501,individual record,"The FluPRINT dataset, a multidimensional analysis of the influenza vaccine imprint on the immune system.",https://pubmed.ncbi.nlm.nih.gov/31636302/,1,1,0,0,0,current
+P0502,individual record,Antibody-dependent cell-mediated cytotoxicity antibody responses to inactivated and live-attenuated influenza vaccination in children during 2014-15.,https://pubmed.ncbi.nlm.nih.gov/31753674/,1,1,0,0,0,current
+P0503,individual record,Analysis of the vaccine-induced influenza B virus hemagglutinin-specific antibody dependent cellular cytotoxicity response.,https://pubmed.ncbi.nlm.nih.gov/31837382/,1,1,0,0,0,current
+P0504,individual record,Characterization of potential biomarkers of reactogenicity of licensed antiviral vaccines: randomized controlled clinical trials conducted by the BIOVACSAFE consortium.,https://pubmed.ncbi.nlm.nih.gov/31889148/,1,1,0,0,0,current
+P0505,individual record,Impaired Vaccine-Induced Antibody Response Against Clade 6B H1N1 Viruses in Individuals Before Viral Emergence.,https://pubmed.ncbi.nlm.nih.gov/31950072/,1,1,0,0,0,current
+P0506,individual record,"Comparison of live, attenuated H1N1 and H3N2 cold-adapted and avian-human influenza A reassortant viruses and inactivated virus vaccine in adults.",https://pubmed.ncbi.nlm.nih.gov/3198936/,1,1,0,0,0,current
+P0507,individual record,Assessment of enhanced influenza vaccination finds that FluAd conveys an advantage in mice and older adults.,https://pubmed.ncbi.nlm.nih.gov/32025302/,1,1,0,0,0,current
+P0508,individual record,Symptoms associated with influenza vaccination and experimental human pneumococcal colonisation of the nasopharynx.,https://pubmed.ncbi.nlm.nih.gov/32035708/,1,1,0,0,0,current
+P0509,individual record,Seasonal Variability and Shared Molecular Signatures of Inactivated Influenza Vaccination in Young and Older Adults.,https://pubmed.ncbi.nlm.nih.gov/32060136/,1,1,0,0,0,current
+P0510,individual record,"Immunogenicity, Safety, and Efficacy of a Standalone Universal Influenza Vaccine, FLU-v, in Healthy Adults: A Randomized Clinical Trial.",https://pubmed.ncbi.nlm.nih.gov/32150750/,1,1,0,0,0,current
+P0511,individual record,Small-scale trial of live-attenuated influenza vaccine (A/Hong Kong/68).,https://pubmed.ncbi.nlm.nih.gov/322827/,1,1,0,0,0,current
+P0512,individual record,"Immunogenicity and safety of a quadrivalent inactivated influenza vaccine in healthy subjects aged 3 to 17 years old: A phase III,…",https://pubmed.ncbi.nlm.nih.gov/32284272/,1,1,0,0,0,current
+P0513,individual record,Differential gene expression in peripheral blood mononuclear cells from children immunized with inactivated influenza vaccine.,https://pubmed.ncbi.nlm.nih.gov/32298194/,1,1,0,0,0,current
+P0514,individual record,Higher PIK3C2B gene expression of H1N1+ specific B-cells is associated with lower H1N1 immunogenicity after trivalent influenza vaccination in HIV infected…,https://pubmed.ncbi.nlm.nih.gov/32330555/,1,1,0,0,0,current
+P0515,individual record,Effects of Prior Influenza Exposure on Immunogenicity of Influenza Vaccine.,https://pubmed.ncbi.nlm.nih.gov/32818136/,1,1,0,0,0,current
+P0516,individual record,"Clinical trial with ""R-75"" strain live, attenuated, serum inhibitor-resistant intranasal influenza B vaccine.",https://pubmed.ncbi.nlm.nih.gov/328526/,1,1,0,0,0,current
+P0517,individual record,Human germinal centres engage memory and naive B cells after influenza vaccination.,https://pubmed.ncbi.nlm.nih.gov/32866963/,1,1,0,0,0,current
+P0518,individual record,Non-neutralizing antibody responses following A(H1N1)pdm09 influenza vaccination with or without AS03 adjuvant system.,https://pubmed.ncbi.nlm.nih.gov/32889792/,1,1,0,0,0,current
+P0519,individual record,Differences in Influenza-Specific CD4 T-Cell Mediated Immunity Following Acute Infection Versus Inactivated Vaccination in Children.,https://pubmed.ncbi.nlm.nih.gov/33074330/,1,1,0,0,0,current
+P0520,individual record,Artificial Intelligence Applied to in vitro Gene Expression Testing (IVIGET) to Predict Trivalent Inactivated Influenza Vaccine Immunogenicity in HIV Infected Children.,https://pubmed.ncbi.nlm.nih.gov/33123133/,1,1,0,0,0,current
+P0521,individual record,The Effects of Imprinting and Repeated Seasonal Influenza Vaccination on Adaptive Immunity after Influenza Vaccination.,https://pubmed.ncbi.nlm.nih.gov/33171854/,1,1,0,0,0,current
+P0522,individual record,Mass Cytometry Defines Virus-Specific CD4(+) T Cells in Influenza Vaccination.,https://pubmed.ncbi.nlm.nih.gov/33310880/,1,1,0,0,0,current
+P0523,individual record,Identifying Potential Candidate Hub Genes and Functionally Enriched Pathways in the Immune Responses to Quadrivalent Inactivated Influenza Vaccines in the Elderly…,https://pubmed.ncbi.nlm.nih.gov/33343577/,1,1,0,0,0,current
+P0524,individual record,"Safety, Reactogenicity, and Health-Related Quality of Life After Trivalent Adjuvanted vs Trivalent High-Dose Inactivated Influenza Vaccines in Older Adults: A Randomized…",https://pubmed.ncbi.nlm.nih.gov/33443580/,1,1,0,0,0,current
+P0525,individual record,Association between C-reactive protein response to influenza vaccine during pregnancy and birth outcomes.,https://pubmed.ncbi.nlm.nih.gov/33474785/,1,1,0,0,0,current
+P0526,individual record,Pneumococcal colonization impairs mucosal immune responses to live attenuated influenza vaccine.,https://pubmed.ncbi.nlm.nih.gov/33497364/,1,1,0,0,0,current
+P0527,individual record,"Systematic Evaluation of Kinetics and Distribution of Muscle and Lymph Node Activation Measured by (18)F-FDG- and (11)C-PBR28-PET/CT Imaging, and Whole Blood…",https://pubmed.ncbi.nlm.nih.gov/33613536/,1,1,0,0,0,current
+P0528,individual record,Convergent antibody evolution and clonotype expansion following influenza virus vaccination.,https://pubmed.ncbi.nlm.nih.gov/33617543/,1,1,0,0,0,current
+P0529,individual record,Comparison of Immunogenicity and Safety between a Single Dose and One Booster Trivalent Inactivated Influenza Vaccination in Patients with Chronic Kidney…,https://pubmed.ncbi.nlm.nih.gov/33669067/,1,1,0,0,0,current
+P0530,individual record,Sex-specific differences of humoral immunity and transcriptome diversification in older adults vaccinated with inactivated quadrivalent influenza vaccines.,https://pubmed.ncbi.nlm.nih.gov/33744852/,1,1,0,0,0,current
+P0531,individual record,"Transcriptional and Immunologic Correlates of Response to Pandemic Influenza Vaccine in Aviremic, HIV-Infected Children.",https://pubmed.ncbi.nlm.nih.gov/33868267/,1,1,0,0,0,current
+P0532,individual record,"Immunogenicity and safety of two quadrivalent influenza vaccines in healthy adult and elderly participants in India - A phase III, active-controlled,…",https://pubmed.ncbi.nlm.nih.gov/33957854/,1,1,0,0,0,current
+P0533,individual record,Vaccine-induced ICOS(+)CD38(+) circulating Tfh are sensitive biosensors of age-related changes in inflammatory pathways.,https://pubmed.ncbi.nlm.nih.gov/34095875/,1,1,0,0,0,current
+P0534,individual record,Early Changes in Interferon Gene Expression and Antibody Responses Following Influenza Vaccination in Pregnant Women.,https://pubmed.ncbi.nlm.nih.gov/34197595/,1,1,0,0,0,current
+P0535,individual record,An attenuated influenza virus vaccine: protection against homologous and heterologous strains of virus.,https://pubmed.ncbi.nlm.nih.gov/342305/,1,1,0,0,0,current
+P0536,individual record,Clinical trials with a new influenza subunit vaccine in adults and children.,https://pubmed.ncbi.nlm.nih.gov/342311/,1,1,0,0,0,current
+P0537,individual record,Serum SRH antibody level as a measure of the immunity against natural and artificial A/Victoria/3/75 infections.,https://pubmed.ncbi.nlm.nih.gov/342314/,1,1,0,0,0,current
+P0538,individual record,"Attenuation of influenza A/New Jersey/76 virus strain, preparation of live vaccine and vaccine reactogenicity in volunteers.",https://pubmed.ncbi.nlm.nih.gov/342318/,1,1,0,0,0,current
+P0539,individual record,HI antibody response in volunteers vaccinated with live influenza A/New Jersey/76 vaccine.,https://pubmed.ncbi.nlm.nih.gov/342319/,1,1,0,0,0,current
+P0540,individual record,Comparative study of reactogenicity and immunogenicity of influenza A/New Jersey/8/76 (Hsw1N1) virus vaccines in normal volunteers.,https://pubmed.ncbi.nlm.nih.gov/342619/,1,1,0,0,0,current
+P0541,individual record,Baseline CD3+CD56+ (NKT-like) Cells and the Outcome of Influenza Vaccination in Children Undergoing Chemotherapy.,https://pubmed.ncbi.nlm.nih.gov/34267757/,1,1,0,0,0,current
+P0542,individual record,"Immunogenicity and Safety of AS03-adjuvanted H5N1 Influenza Vaccine in Children 6-35 Months of Age: Results From a Phase 2, Randomized, Observer-blind,…",https://pubmed.ncbi.nlm.nih.gov/34285165/,1,1,0,0,0,current
+P0543,individual record,Exhaled breath biomarkers of influenza infection and influenza vaccination.,https://pubmed.ncbi.nlm.nih.gov/34343985/,1,1,0,0,0,current
+P0544,individual record,Protective efficacy of low-dose amantadine in adults challenged with wild-type influenza A virus.,https://pubmed.ncbi.nlm.nih.gov/3435099/,1,1,0,0,0,current
+P0545,individual record,Efficacy and Safety of a Modified Vaccinia Ankara-NP+M1 Vaccine Combined with QIV in People Aged 65 and Older: A Randomised Controlled…,https://pubmed.ncbi.nlm.nih.gov/34451976/,1,1,0,0,0,current
+P0546,individual record,Endoplasmic reticulum stress response and bile acid signatures associate with multi-strain seroresponsiveness during elderly influenza vaccination.,https://pubmed.ncbi.nlm.nih.gov/34471863/,1,1,0,0,0,current
+P0547,individual record,Impaired HA-specific T follicular helper cell and antibody responses to influenza vaccination are linked to inflammation in humans.,https://pubmed.ncbi.nlm.nih.gov/34726156/,1,1,0,0,0,current
+P0548,individual record,Effect of inactivated influenza vaccination on human coronavirus infection: Secondary analysis of a randomized trial in Hutterite colonies.,https://pubmed.ncbi.nlm.nih.gov/34756613/,1,1,0,0,0,current
+P0549,individual record,The effect of live attenuated influenza vaccine on pneumococcal colonisation densities among children aged 24-59 months in The Gambia: a phase…,https://pubmed.ncbi.nlm.nih.gov/34881370/,1,1,0,0,0,current
+P0550,individual record,Matrix M Adjuvanted H5N1 Vaccine Elicits Broadly Neutralizing Antibodies and Neuraminidase Inhibiting Antibodies in Humans That Correlate With In Vivo Protection.,https://pubmed.ncbi.nlm.nih.gov/34887855/,1,1,0,0,0,current
+P0551,individual record,Functional and Binding H1N1pdm09-Specific Antibody Responses in Occasionally and Repeatedly Vaccinated Healthcare Workers: A Five-Year Study (2009-2014).,https://pubmed.ncbi.nlm.nih.gov/34938285/,1,1,0,0,0,current
+P0552,individual record,Prior upregulation of interferon pathways in the nasopharynx impacts viral shedding following live attenuated influenza vaccine challenge in children.,https://pubmed.ncbi.nlm.nih.gov/35028607/,1,1,0,0,0,current
+P0553,individual record,Vaccine strain affects seroconversion after influenza vaccination in COPD patients and healthy older people.,https://pubmed.ncbi.nlm.nih.gov/35075113/,1,1,0,0,0,current
+P0554,individual record,Association Between Hemagglutination Inhibition Antibody Titers and Protection Against Reverse-Transcription Polymerase Chain Reaction-Confirmed Influenza Illness in Children 6-35 Months of Age:…,https://pubmed.ncbi.nlm.nih.gov/35083365/,1,1,0,0,0,current
+P0555,individual record,Safety and immunogenicity of a high-dose quadrivalent influenza vaccine administered concomitantly with a third dose of the mRNA-1273 SARS-CoV-2 vaccine in…,https://pubmed.ncbi.nlm.nih.gov/35114141/,1,1,0,0,0,current
+P0556,individual record,Key Determinants of Cell-Mediated Immune Responses: A Randomized Trial of High Dose Vs. Standard Dose Split-Virus Influenza Vaccine in Older Adults.,https://pubmed.ncbi.nlm.nih.gov/35128529/,1,1,0,0,0,current
+P0557,individual record,Streptococcus pneumoniae colonization associates with impaired adaptive immune responses against SARS-CoV-2.,https://pubmed.ncbi.nlm.nih.gov/35139037/,1,1,0,0,0,current
+P0558,individual record,"Prevention and treatment of experimental influenza A virus infection in volunteers with a new antiviral ICI 130,685.",https://pubmed.ncbi.nlm.nih.gov/3531141/,1,1,0,0,0,current
+P0559,individual record,"Reactogenicity, safety, and immunogenicity of chimeric haemagglutinin influenza split-virion vaccines, adjuvanted with AS01 or AS03 or non-adjuvanted: a phase 1-2 randomised…",https://pubmed.ncbi.nlm.nih.gov/35461522/,1,1,0,0,0,current
+P0560,individual record,The safety of co-administration of Bacille Calmette-Guérin (BCG) and influenza vaccines.,https://pubmed.ncbi.nlm.nih.gov/35657850/,1,1,0,0,0,current
+P0561,individual record,Molecular alterations in human milk in simulated maternal nasal mucosal infection with live attenuated influenza vaccination.,https://pubmed.ncbi.nlm.nih.gov/35739193/,1,1,0,0,0,current
+P0562,individual record,Inflammasome Activity in Response to Influenza Vaccination Is Maintained in Monocyte-Derived Peripheral Blood Macrophages in Older Adults.,https://pubmed.ncbi.nlm.nih.gov/35822051/,1,1,0,0,0,current
+P0563,individual record,Nutritional Supplementation to Increase Influenza Vaccine Response in Children Living With HIV: A Pilot Clinical Trial.,https://pubmed.ncbi.nlm.nih.gov/35928688/,1,1,0,0,0,current
+P0564,individual record,Live tissue culture influenza vaccine for oral administration. I. Specific immune response to monovaccine A (H3N2) in volunteers.,https://pubmed.ncbi.nlm.nih.gov/35960/,1,1,0,0,0,current
+P0565,individual record,Metabolomic and transcriptomic signatures of influenza vaccine response in healthy young and older adults.,https://pubmed.ncbi.nlm.nih.gov/35996998/,1,1,0,0,0,current
+P0566,individual record,The antibody landscapes following AS03 and MF59 adjuvanted H5N1 vaccination.,https://pubmed.ncbi.nlm.nih.gov/36042229/,1,1,0,0,0,current
+P0567,individual record,Age-dependent antibody response in mice and humans following oral influenza immunization.,https://pubmed.ncbi.nlm.nih.gov/3611299/,1,1,0,0,0,current
+P0568,individual record,Influenza vaccination features revealed by a single-cell transcriptome atlas.,https://pubmed.ncbi.nlm.nih.gov/36163452/,1,1,0,0,0,current
+P0569,individual record,"Immunogenicity and safety of high-dose quadrivalent influenza vaccine in older adults in Taiwan: A phase III, randomized, multi-center study.",https://pubmed.ncbi.nlm.nih.gov/36216650/,1,1,0,0,0,current
+P0570,individual record,The memory B cell response to influenza vaccination is impaired in older persons.,https://pubmed.ncbi.nlm.nih.gov/36351385/,1,1,0,0,0,current
+P0571,individual record,"Vaccination History, Body Mass Index, Age, and Baseline Gene Expression Predict Influenza Vaccination Outcomes.",https://pubmed.ncbi.nlm.nih.gov/36366544/,1,1,0,0,0,current
+P0572,individual record,Proteomic Signatures of the Serological Response to Influenza Vaccination in a Large Human Cohort Study.,https://pubmed.ncbi.nlm.nih.gov/36366577/,1,1,0,0,0,current
+P0573,individual record,Distinct immunological and molecular signatures underpinning influenza vaccine responsiveness in the elderly.,https://pubmed.ncbi.nlm.nih.gov/36371426/,1,1,0,0,0,current
+P0574,individual record,"Influenza vaccine to reduce adverse vascular events in patients with heart failure: a multinational randomised, double-blind, placebo-controlled trial.",https://pubmed.ncbi.nlm.nih.gov/36400089/,1,1,0,0,0,current
+P0575,individual record,Antigenic Landscape Analysis of Individuals Vaccinated with a Universal Influenza Virus Vaccine Candidate Reveals Induction of Cross-Subtype Immunity.,https://pubmed.ncbi.nlm.nih.gov/36533948/,1,1,0,0,0,current
+P0576,individual record,T Cell Transcriptional Signatures of Influenza A/H3N2 Antibody Response to High Dose Influenza and Adjuvanted Influenza Vaccine in Older Adults.,https://pubmed.ncbi.nlm.nih.gov/36560767/,1,1,0,0,0,current
+P0577,individual record,Influenza vaccination reveals sex dimorphic imprints of prior mild COVID-19.,https://pubmed.ncbi.nlm.nih.gov/36599369/,1,1,0,0,0,current
+P0578,individual record,Platelet response to influenza vaccination reflects effects of aging.,https://pubmed.ncbi.nlm.nih.gov/36656789/,1,1,0,0,0,current
+P0579,individual record,Safety and immunogenicity of Multimeric-001 (M-001) followed by seasonal quadrivalent inactivated influenza vaccine in young adults - A randomized clinical trial.,https://pubmed.ncbi.nlm.nih.gov/36941155/,1,1,0,0,0,current
+P0580,individual record,A transcriptionally distinct subset of influenza-specific effector memory B cells predicts long-lived antibody responses to vaccination in humans.,https://pubmed.ncbi.nlm.nih.gov/36958335/,1,1,0,0,0,current
+P0581,individual record,An influenza H1 hemagglutinin stem-only immunogen elicits a broadly cross-reactive B cell response in humans.,https://pubmed.ncbi.nlm.nih.gov/37075126/,1,1,0,0,0,current
+P0582,individual record,An influenza hemagglutinin stem nanoparticle vaccine induces cross-group 1 neutralizing antibodies in healthy adults.,https://pubmed.ncbi.nlm.nih.gov/37075129/,1,1,0,0,0,current
+P0583,individual record,Multiscale integration of human and single-cell variations reveals unadjuvanted vaccine high responders are naturally adjuvanted.,https://pubmed.ncbi.nlm.nih.gov/37090674/,1,1,0,0,0,current
+P0584,individual record,Evaluation of live avian-human reassortant influenza A H3N2 and H1N1 virus vaccines in seronegative adult volunteers.,https://pubmed.ncbi.nlm.nih.gov/3711273/,1,1,0,0,0,current
+P0585,individual record,"Immunity to influenza A virus infection in young children: a comparison of natural infection, live cold-adapted vaccine, and inactivated vaccine.",https://pubmed.ncbi.nlm.nih.gov/3711685/,1,1,0,0,0,current
+P0586,individual record,Neoadjuvant intratumoral influenza vaccine treatment in patients with proficient mismatch repair colorectal cancer leads to increased tumor infiltration of CD8+ T…,https://pubmed.ncbi.nlm.nih.gov/37172969/,1,1,0,0,0,current
+P0587,individual record,Streptococcus pyogenes Colonization in Children Aged 24-59 Months in the Gambia: Impact of Live Attenuated Influenza Vaccine and Associated Serological Responses.,https://pubmed.ncbi.nlm.nih.gov/37246259/,1,1,0,0,0,current
+P0588,individual record,A pilot metabolomic study of drug interaction with the immune response to seasonal influenza vaccination.,https://pubmed.ncbi.nlm.nih.gov/37308481/,1,1,0,0,0,current
+P0589,individual record,[Immunological reactions in the secretions of volunteers vaccinated against influenza by aerosol and intranasally].,https://pubmed.ncbi.nlm.nih.gov/373335/,1,1,0,0,0,current
+P0590,individual record,High-throughput single-cell profiling of B cell responses following inactivated influenza vaccination in young and older adults.,https://pubmed.ncbi.nlm.nih.gov/37367734/,1,1,0,0,0,current
+P0591,individual record,Genetics and Environment Distinctively Shape the Human Immune Cell Epigenome.,https://pubmed.ncbi.nlm.nih.gov/37425926/,1,1,0,0,0,current
+P0592,individual record,Memory-like innate response to booster vaccination with MF-59 adjuvanted influenza vaccine in children.,https://pubmed.ncbi.nlm.nih.gov/37443176/,1,1,0,0,0,current
+P0593,individual record,Characterizing the dynamics of BCR repertoire from repeated influenza vaccination.,https://pubmed.ncbi.nlm.nih.gov/37542407/,1,1,0,0,0,current
+P0594,individual record,Differential Induction of Interferon-Stimulated Genes by Cell-Based Versus Egg-Based Quadrivalent Influenza Vaccines in Children During the 2018-2019 Season.,https://pubmed.ncbi.nlm.nih.gov/37665976/,1,1,0,0,0,current
+P0595,individual record,Immune memory shapes human polyclonal antibody responses to H2N2 vaccination.,https://pubmed.ncbi.nlm.nih.gov/37781590/,1,1,0,0,0,current
+P0596,individual record,Antibodies elicited in humans upon chimeric hemagglutinin-based influenza virus vaccination confer FcγR-dependent protection in vivo.,https://pubmed.ncbi.nlm.nih.gov/37871218/,1,1,0,0,0,current
+P0597,individual record,Redirecting antibody responses from egg-adapted epitopes following repeat vaccination with recombinant or cell culture-based versus egg-based influenza vaccines.,https://pubmed.ncbi.nlm.nih.gov/38177116/,1,1,0,0,0,current
+P0598,individual record,Metabolomic Signatures Differentiate Immune Responses in Avian Influenza Vaccine Recipients.,https://pubmed.ncbi.nlm.nih.gov/38181048/,1,1,0,0,0,current
+P0599,individual record,Longitudinal analysis of influenza vaccination implicates regulation of RIG-I signaling by DNA methylation.,https://pubmed.ncbi.nlm.nih.gov/38228690/,1,1,0,0,0,current
+P0600,individual record,Psychosocial predictors of the innate immune response to influenza vaccination.,https://pubmed.ncbi.nlm.nih.gov/38354453/,1,1,0,0,0,current
+P0601,individual record,Transcriptomic Analysis Reveals Sixteen Potential Genes Associated with the Successful Differentiation of Antibody-Secreting Cells through the Utilization of Unfolded Protein Response…,https://pubmed.ncbi.nlm.nih.gov/38400120/,1,1,0,0,0,current
+P0602,individual record,No immunological interference or concerns about safety when seasonal quadrivalent influenza vaccine is co-administered with a COVID-19 mRNA-1273 booster vaccine in…,https://pubmed.ncbi.nlm.nih.gov/38513689/,1,1,0,0,0,current
+P0603,individual record,Comparison of the protective efficacies of the live vaccine RIT 4025 and an inactivated vaccine against a natural heterologous A/Victoria/3/75 infection.,https://pubmed.ncbi.nlm.nih.gov/385764/,1,1,0,0,0,current
+P0604,individual record,Immune memory shapes human polyclonal antibody responses to H2N2 vaccination.,https://pubmed.ncbi.nlm.nih.gov/38717904/,1,1,0,0,0,current
+P0605,individual record,The response to influenza vaccination is associated with DNA methylation-driven regulation of T cell innate antiviral pathways.,https://pubmed.ncbi.nlm.nih.gov/38826189/,1,1,0,0,0,current
+P0606,individual record,"Phase 1, randomized, rater and participant blinded placebo-controlled study of the safety, reactogenicity, tolerability and immunogenicity of H1N1 influenza vaccine delivered…",https://pubmed.ncbi.nlm.nih.gov/38843267/,1,1,0,0,0,current
+P0607,individual record,Maturation of germinal center B cells after influenza virus vaccination in humans.,https://pubmed.ncbi.nlm.nih.gov/38935072/,1,1,0,0,0,current
+P0608,individual record,"Phase 3 Study Assessing Lot-to-Lot Consistency of Respiratory Syncytial Virus Prefusion Protein F3 Vaccine and Its Immune Response, Safety, and Reactogenicity…",https://pubmed.ncbi.nlm.nih.gov/38970327/,1,1,0,0,0,current
+P0609,individual record,"Antibody response to sequential vaccination with cell culture, recombinant, or egg-based influenza vaccines among U.S. adults.",https://pubmed.ncbi.nlm.nih.gov/38982712/,1,1,0,0,0,current
+P0610,individual record,Use of influenza A virus vaccines in seronegative children: live cold-adapted versus inactivated whole virus.,https://pubmed.ncbi.nlm.nih.gov/3905983/,1,1,0,0,0,current
+P0611,individual record,Patient subtyping analysis of baseline multi-omic data reveals distinct pre-immune states associated with antibody response to seasonal influenza vaccination.,https://pubmed.ncbi.nlm.nih.gov/39089348/,1,1,0,0,0,current
+P0612,individual record,The response to influenza vaccination is associated with DNA methylation-driven regulation of T cell innate antiviral pathways.,https://pubmed.ncbi.nlm.nih.gov/39169387/,1,1,0,0,0,current
+P0613,individual record,Acute and persistent responses after H5N1 vaccination in humans.,https://pubmed.ncbi.nlm.nih.gov/39235945/,1,1,0,0,0,current
+P0614,individual record,Systemic dysregulation and molecular insights into poor influenza vaccine response in the aging population.,https://pubmed.ncbi.nlm.nih.gov/39331702/,1,1,0,0,0,current
+P0615,individual record,Safety and Immunogenicity of a Carbohydrate Fatty Acid Monosulphate Ester Adjuvant Combined with a Low-Dose Quadrivalent Split-Virion Inactivated Influenza Vaccine: A…,https://pubmed.ncbi.nlm.nih.gov/39340066/,1,1,0,0,0,current
+P0616,individual record,mRNA-based influenza vaccine expands breadth of B cell response in humans.,https://pubmed.ncbi.nlm.nih.gov/39416092/,1,1,0,0,0,current
+P0617,individual record,Similar humoral responses but distinct CD4(+) T cell transcriptomic profiles in older adults elicited by MF59 adjuvanted and high dose influenza…,https://pubmed.ncbi.nlm.nih.gov/39424894/,1,1,0,0,0,current
+P0618,individual record,"Molecular features of the serological IgG repertoire elicited by egg-based, cell-based, or recombinant haemagglutinin-based seasonal influenza vaccines: a comparative, prospective, observational…",https://pubmed.ncbi.nlm.nih.gov/39667375/,1,1,0,0,0,current
+P0619,individual record,Prophylactic amantadine dose and plasma concentration-effect relationships in healthy adults.,https://pubmed.ncbi.nlm.nih.gov/3967455/,1,1,0,0,0,current
+P0620,individual record,"Immunogenicity and Safety of AS03-Adjuvanted H7N9 Influenza Vaccine in Adults (18-64 and ≥65 Years): A Phase 1/2, Randomized, Placebo-Controlled Trial.",https://pubmed.ncbi.nlm.nih.gov/39702896/,1,1,0,0,0,current
+P0621,individual record,Acute phase response of serum amyloid A protein and C reactive protein to the common cold and influenza.,https://pubmed.ncbi.nlm.nih.gov/3973057/,1,1,0,0,0,current
+P0622,individual record,Antibody response and persistence in volunteers following immunization with varying dosages of a trivalent surface antigen influenza virus vaccine.,https://pubmed.ncbi.nlm.nih.gov/3973383/,1,1,0,0,0,current
+P0623,individual record,"Interactions between live attenuated influenza vaccine and nasopharyngeal microbiota among children aged 24-59 months in The Gambia: a phase 4, open-label,…",https://pubmed.ncbi.nlm.nih.gov/39832517/,1,1,0,0,0,current
+P0624,individual record,Early influenza virus exposure shapes the B cell response to influenza vaccination in individuals 50 years later.,https://pubmed.ncbi.nlm.nih.gov/40023164/,1,1,0,0,0,current
+P0625,individual record,Boosting effect of high-dose influenza vaccination on innate immunity among elderly.,https://pubmed.ncbi.nlm.nih.gov/40036077/,1,1,0,0,0,current
+P0626,individual record,The inflammaging microenvironment induces dysfunctional rewiring of Tfh cell differentiation.,https://pubmed.ncbi.nlm.nih.gov/40036082/,1,1,0,0,0,current
+P0627,individual record,Effect of lymphocyte miRNA expression on influenza vaccine-induced immunity.,https://pubmed.ncbi.nlm.nih.gov/40127573/,1,1,0,0,0,current
+P0628,individual record,Long-lasting B cell convergence to distinct broadly reactive epitopes following vaccination with chimeric influenza virus hemagglutinins.,https://pubmed.ncbi.nlm.nih.gov/40132593/,1,1,0,0,0,current
+P0629,individual record,Subclass distribution and molecular form of immunoglobulin A hemagglutinin antibodies in sera and nasal secretions after experimental secondary infection with influenza…,https://pubmed.ncbi.nlm.nih.gov/4031039/,1,1,0,0,0,current
+P0630,individual record,Evaluation of Humoral and Cell-Mediated Immunity Induced by Quadrivalent Influenza Vaccine in Pre-COVID-19 Japan.,https://pubmed.ncbi.nlm.nih.gov/40431637/,1,1,0,0,0,current
+P0631,individual record,Development of machine learning prediction models for systemic inflammatory response following controlled exposure to a live attenuated influenza vaccine in healthy…,https://pubmed.ncbi.nlm.nih.gov/40610361/,1,1,0,0,0,current
+P0632,individual record,Integrative mapping of preexisting influenza immune landscapes predicts vaccine response.,https://pubmed.ncbi.nlm.nih.gov/40663396/,1,1,0,0,0,current
+P0633,individual record,"Immunogenicity and safety of quadrivalent recombinant influenza vaccine in Korean adults: Phase III, randomized study.",https://pubmed.ncbi.nlm.nih.gov/40752250/,1,1,0,0,0,current
+P0634,individual record,Elevated NK and T cell-associated cytokines in plasma are associated with serological response to influenza vaccination.,https://pubmed.ncbi.nlm.nih.gov/40881708/,1,1,0,0,0,current
+P0635,individual record,"Reactogenicity, safety, and immunogenicity of a quadrivalent seasonal influenza vaccine in adults aged 65 years and older: Phase 4 study results…",https://pubmed.ncbi.nlm.nih.gov/41159757/,1,1,0,0,0,current
+P0636,individual record,"An intranasal adjuvanted, recombinant influenza A/H5 vaccine primes against diverse H5N1 clades: a phase I trial.",https://pubmed.ncbi.nlm.nih.gov/41198655/,1,1,0,0,0,current
+P0637,individual record,Early lymph node T follicular helper cell signalling hub drives influenza vaccine response in an ancestrally diverse cohort.,https://pubmed.ncbi.nlm.nih.gov/41317665/,1,1,0,0,0,current
+P0638,individual record,Clinical Serum-Anchored Computational Design Pipeline for a Broad-Spectrum Influenza Multi-Epitope mRNA Vaccine.,https://pubmed.ncbi.nlm.nih.gov/41744666/,1,1,0,0,0,current
+P0639,individual record,IFN-gene signatures in B cells following influenza A and B virus infection and influenza vaccination.,https://pubmed.ncbi.nlm.nih.gov/41803327/,1,1,0,0,0,current
+P0640,individual record,Human broadly neutralizing influenza B virus antibodies recognizing hemagglutinin computationally optimized broadly reactive antigens.,https://pubmed.ncbi.nlm.nih.gov/41958660/,1,1,0,0,0,current
+P0641,individual record,A group 1 hemagglutinin stem vaccine elicits broad humoral responses against influenza in phase 1/2a study.,https://pubmed.ncbi.nlm.nih.gov/41974675/,1,1,0,0,0,current
+P0642,individual record,Influenza vaccine response is predicted by chronotype and differentially associated with pre- and post-vaccination sleep.,https://pubmed.ncbi.nlm.nih.gov/42004493/,1,1,0,0,0,current
+P0643,individual record,Use of single radial immunodiffusion test for serological studies in volunteers inoculated with live attenuated influenza virus.,https://pubmed.ncbi.nlm.nih.gov/4214175/,1,1,0,0,0,current
+P0644,individual record,Temperature-sensitive mutants of influenza A virus: evaluation of the A/Victoria/75-ts-1A2 temperature-sensitive recombinant virus in seronegative adult volunteers.,https://pubmed.ncbi.nlm.nih.gov/422239/,1,1,0,0,0,current
+P0645,individual record,Cold-adapted variants of influenza A virus: evaluation in adult seronegative volunteers of A/Scotland/840/74 and A/Victoria/3/75 cold-adapted recombinants derived from the cold-adapted…,https://pubmed.ncbi.nlm.nih.gov/422240/,1,1,0,0,0,current
+P0646,individual record,mRNA-based influenza vaccine expands the B cell response breadth in humans.,https://pubmed.ncbi.nlm.nih.gov/42297975/,1,1,0,0,0,current
+P0647,individual record,Multiomic analysis identifies glutaminolysis-dependent metabolic enhancement of immune memory utilised for vaccine development.,https://pubmed.ncbi.nlm.nih.gov/42362565/,1,1,0,0,0,current
+P0648,individual record,PROTECTIVE-D-a feasibility randomised controlled trial examining the effect of a positive mood intervention and vitamin D supplementation on the immunological responses…,https://pubmed.ncbi.nlm.nih.gov/42443992/,1,1,0,0,0,current
+P0649,individual record,Transcriptomic and proteomic signatures following AS03-adjuvanted Influenza A/H7N9 vaccine.,https://pubmed.ncbi.nlm.nih.gov/42630599/,1,1,0,0,0,current
+P0650,individual record,Sex and age differences in antibody responses to seasonal influenza vaccination are mediated by estrogenic upregulation of NF-κB and TNF signaling…,https://pubmed.ncbi.nlm.nih.gov/42720319/,1,1,0,0,0,current
+P0651,individual record,Temporal and transcriptional programming of effector memory B cells shapes vaccine platform-dependent humoral immunity.,https://pubmed.ncbi.nlm.nih.gov/42835247/,1,1,0,0,0,current
+P0652,individual record,"Extended dosing intervals enhance the durability of a self-amplifying mRNA vaccine against pandemic H5N1 influenza: a randomized, observer-blind, dose-finding Phase I…",https://pubmed.ncbi.nlm.nih.gov/42928290/,1,1,0,0,0,current
+P0653,individual record,Patterns of the gut microbiota and metabolome as potential biomarkers associated with influenza vaccine immunogenicity in systemic lupus erythematosus: a cross-sectional…,https://pubmed.ncbi.nlm.nih.gov/42947258/,1,1,0,0,0,current
+P0654,individual record,Inflammatory biomarker trajectories after influenza vaccination in adults with stable coronary disease: A hypothesis-generating randomized study.,https://pubmed.ncbi.nlm.nih.gov/43078690/,1,1,0,0,0,current
+P0655,individual record,Antibody responses to vaccination with WRL 105 strain live influenza vaccine in previously vaccinated and unvaccinated volunteers.,https://pubmed.ncbi.nlm.nih.gov/448065/,1,1,0,0,0,current
+P0656,individual record,The sequential appearance of antibody and immunoglobins in nasal secretion after immunization of volunteers with live and inactivated influenza B virus…,https://pubmed.ncbi.nlm.nih.gov/4518342/,1,1,0,0,0,current
+P0657,individual record,Attenuated influenza produced by experimental intranasal inoculation.,https://pubmed.ncbi.nlm.nih.gov/479857/,1,1,0,0,0,current
+P0658,individual record,"Age-related response to 1000 CCA unit zonally purified, inactivated influenza vaccines in volunteers in the U.S.A.",https://pubmed.ncbi.nlm.nih.gov/4802389/,1,1,0,0,0,current
+P0659,individual record,Nasal and circulating antibody responses to influenza vaccination and their importance in resistance to infection.,https://pubmed.ncbi.nlm.nih.gov/4802537/,1,1,0,0,0,current
+P0660,individual record,Inactivated influenza vaccines. 2. Laboratory indices of protection.,https://pubmed.ncbi.nlm.nih.gov/4803439/,1,1,0,0,0,current
+P0661,individual record,A comparison of monovalent Hong Kong influenza virus vaccine with vaccines containing only pre-1968 Asian strains in adult volunteers. A report…,https://pubmed.ncbi.nlm.nih.gov/4917915/,1,1,0,0,0,current
+P0662,individual record,Live Victoria/75-ts-1[E] influenza A virus vaccines in adult volunteers: role of hemagglutinin immunity in protection against illness and infection caused by…,https://pubmed.ncbi.nlm.nih.gov/500204/,1,1,0,0,0,current
+P0663,individual record,Neuraminidase and resistance to vaccination with live influenza A2 Hong Kong vaccines.,https://pubmed.ncbi.nlm.nih.gov/5002644/,1,1,0,0,0,current
+P0664,individual record,The production of neutralizing activity in serum and nasal secretion following immunization with influenza B virus.,https://pubmed.ncbi.nlm.nih.gov/5270204/,1,1,0,0,0,current
+P0665,individual record,Experimental infection in man and horses with influenza A viruses.,https://pubmed.ncbi.nlm.nih.gov/5309454/,1,1,0,0,0,current
+P0666,individual record,Effect of dosage and route of inoculation upon antigenicity of inactivated influenza virus vaccine (Hong Kong strain) in man.,https://pubmed.ncbi.nlm.nih.gov/5309465/,1,1,0,0,0,current
+P0667,individual record,Serological responses and results of natural infectious challenge of recipients of zonal ultracentrifuged influenza A2-Aichi-2-68 vaccine.,https://pubmed.ncbi.nlm.nih.gov/5317012/,1,1,0,0,0,current
+P0668,individual record,Investigetion into the attenuation of influenza viruses by serial passage.,https://pubmed.ncbi.nlm.nih.gov/5697664/,1,1,0,0,0,current
+P0669,individual record,"WRL 105 strain (H3N2) live attenuated influenza vaccine: acceptability, reactivity, and antibody response in normal, bronchitic, and geriatric volunteers.",https://pubmed.ncbi.nlm.nih.gov/58306/,1,1,0,0,0,current
+P0670,individual record,Associated seroconversions to respiratory viruses in volunteers with experimental influenza infection.,https://pubmed.ncbi.nlm.nih.gov/5868/,1,1,0,0,0,current
+P0671,individual record,Studies of respiratory function in volunteers given live influenza virus vaccine.,https://pubmed.ncbi.nlm.nih.gov/604095/,1,1,0,0,0,current
+P0672,individual record,Antibody response of young adults to experimental influenza A/New Jersey/76 virus vaccines.,https://pubmed.ncbi.nlm.nih.gov/606766/,1,1,0,0,0,current
+P0673,individual record,Comparison of the hemagglutination-inhibiting and neutralizing antibody responses of volunteers given 400 chick cell-agglutinating units of influenza A/New Jersey/76 split-virus vaccine.,https://pubmed.ncbi.nlm.nih.gov/606769/,1,1,0,0,0,current
+P0674,individual record,Sequential immunization of laboratory personnel with influenza A/New Jersey/76 split- and whole-virus vaccines.,https://pubmed.ncbi.nlm.nih.gov/606772/,1,1,0,0,0,current
+P0675,individual record,"Intranasal lymphoblastoid interferon (""Wellferon"") prophylaxis against rhinovirus and influenza virus in volunteers.",https://pubmed.ncbi.nlm.nih.gov/6094684/,1,1,0,0,0,current
+P0676,individual record,Humoral and cellular immune responses of seronegative children vaccinated with a cold-adapted influenza A/HK/123/77 (H1N1) recombinant virus.,https://pubmed.ncbi.nlm.nih.gov/6155338/,1,1,0,0,0,current
+P0677,individual record,Interferon-induced 2-5A synthetase activity in human peripheral blood mononuclear cells after immunization with influenza virus and rubella virus vaccines.,https://pubmed.ncbi.nlm.nih.gov/6199512/,1,1,0,0,0,current
+P0678,individual record,Immunity to challenge in volunteers vaccinated with an inactivated current or earlier strain of influenza A(H3N2).,https://pubmed.ncbi.nlm.nih.gov/632564/,1,1,0,0,0,current
+P0679,individual record,The use of the single radial haemolysis test for assessing antibody response and protective antibody levels in an influenza B vaccine…,https://pubmed.ncbi.nlm.nih.gov/6358228/,1,1,0,0,0,current
+P0680,individual record,Lymphocyte blastogenic responses to influenza virus antigens after influenza infection and vaccination in humans.,https://pubmed.ncbi.nlm.nih.gov/640733/,1,1,0,0,0,current
+P0681,individual record,Inactivated influenza virus vaccines in man: a comparative study of subunit and split vaccines using two methods for assessment of antibody…,https://pubmed.ncbi.nlm.nih.gov/6531953/,1,1,0,0,0,current
+P0682,individual record,Characterization of the genotype and level of attenuation of an influenza A reassortant virus produced by mating the Xia-ts donor virus…,https://pubmed.ncbi.nlm.nih.gov/6531960/,1,1,0,0,0,current
+P0683,individual record,Increased sensitivity and reduced specificity of hemagglutination inhibition tests with ether-treated influenza B/Singapore/222/79.,https://pubmed.ncbi.nlm.nih.gov/6630472/,1,1,0,0,0,current
+P0684,individual record,"Serological evaluation of an influenza A virus cold-adapted reassortant live vaccine, CR-37 (H1N1), in Japanese adult volunteers.",https://pubmed.ncbi.nlm.nih.gov/6707472/,1,1,0,0,0,current
+P0685,individual record,Cold-recombinant influenza A/California/10/78 (H1N1) virus vaccine (CR-37) in seronegative children: infectivity and efficacy against investigational challenge.,https://pubmed.ncbi.nlm.nih.gov/6726003/,1,1,0,0,0,current
+P0686,individual record,"A one-year study of trivalent influenza vaccines in primed and unprimed volunteers: immunogenicity, clinical reactions and protection.",https://pubmed.ncbi.nlm.nih.gov/6736638/,1,1,0,0,0,current
+P0687,individual record,Bronchial reactivity in experimental infections with influenza virus.,https://pubmed.ncbi.nlm.nih.gov/6750006/,1,1,0,0,0,current
+P0688,individual record,"A graded-dose study of inactivated, surface antigen influenza B vaccine in volunteers: reactogenicity, antibody response and protection to challenge virus infection.",https://pubmed.ncbi.nlm.nih.gov/6822725/,1,1,0,0,0,current
+P0689,individual record,Dose response of A/Alaska/6/77 (H3N2) cold-adapted reassortant vaccine virus in adult volunteers: role of local antibody in resistance to infection with…,https://pubmed.ncbi.nlm.nih.gov/6852910/,1,1,0,0,0,current
+P0690,individual record,Secretory immunological response after intranasal inactivated influenza A virus vaccinations: evidence for immunoglobulin A memory.,https://pubmed.ncbi.nlm.nih.gov/6852914/,1,1,0,0,0,current
+P0691,individual record,A comparison of live and inactivated influenza A (H1N1) virus vaccines. 2. Long-term immunity.,https://pubmed.ncbi.nlm.nih.gov/6863910/,1,1,0,0,0,current
+P0692,individual record,The human cytotoxic T cell response to influenza A vaccination.,https://pubmed.ncbi.nlm.nih.gov/6974066/,1,1,0,0,0,current
+P0693,individual record,Use of the enzyme-linked immunosorbent assay to detect serum antibody responses of volunteers who received attenuated influenza A virus vaccines.,https://pubmed.ncbi.nlm.nih.gov/7011972/,1,1,0,0,0,current
+P0694,individual record,Studies in man with cold-recombinant influenza virus (H1N1) live vaccines.,https://pubmed.ncbi.nlm.nih.gov/7014783/,1,1,0,0,0,current
+P0695,individual record,Studies in man with a cold-recombinant live influenza B virus vaccine.,https://pubmed.ncbi.nlm.nih.gov/7061994/,1,1,0,0,0,current
+P0696,individual record,Reactogenicity and immunogenicity of whole and ether-Tween-split influenza A virus vaccines in volunteers.,https://pubmed.ncbi.nlm.nih.gov/712115/,1,1,0,0,0,current
+P0697,individual record,Comparison of the antigenicity and tolerance of an influenza aluminium oxide adsorbate vaccine with an aqueous vaccine.,https://pubmed.ncbi.nlm.nih.gov/7134227/,1,1,0,0,0,current
+P0698,individual record,Comparative therapeutic effect of aerosolized and oral rimantadine HCl in experimental human influenza A virus infection.,https://pubmed.ncbi.nlm.nih.gov/7137990/,1,1,0,0,0,current
+P0699,individual record,"Live influenza A/Victoria/75 (H3N2) virus vaccines: reactogenicity, immunogenicity, and protection against wild-type virus challenge.",https://pubmed.ncbi.nlm.nih.gov/7141686/,1,1,0,0,0,current
+P0700,individual record,Evaluation of influenza A/Hong Kong/123/77 (H1N1) ts-1A2 and cold-adapted recombinant viruses in seronegative adult volunteers.,https://pubmed.ncbi.nlm.nih.gov/7216417/,1,1,0,0,0,current
+P0701,individual record,A contribution of cellular immunity to protection against influenza in man.,https://pubmed.ncbi.nlm.nih.gov/723791/,1,1,0,0,0,current
+P0702,individual record,"Influenza B virus vaccines in children and adults: adverse reactions, immune response, and observations in the field.",https://pubmed.ncbi.nlm.nih.gov/7240807/,1,1,0,0,0,current
+P0703,individual record,Formation of antibody to matrix protein in experimental human influenza A virus infections.,https://pubmed.ncbi.nlm.nih.gov/730356/,1,1,0,0,0,current
+P0704,individual record,"Antibody response to influenza A/New Jersey and A/Victoria virus vaccines in 1976 and subsequent antibody levels after influenza A epidemics, 1977-1979.",https://pubmed.ncbi.nlm.nih.gov/7410896/,1,1,0,0,0,current
+P0705,individual record,Temperature-sensitive mutants of influenza A virus: evaluation of the Alaska/77-ts-1A2 temperature-sensitive recombinant virus in seronegative adult volunteers.,https://pubmed.ncbi.nlm.nih.gov/7425857/,1,1,0,0,0,current
+P0706,individual record,A study of live influenza virus vaccine in patients with chronic bronchitis. Report to Medical Research Council's Committee on Influenza and…,https://pubmed.ncbi.nlm.nih.gov/7426351/,1,1,0,0,0,current
+P0707,individual record,Influenza A virus--induced acute otitis media.,https://pubmed.ncbi.nlm.nih.gov/7594675/,1,1,0,0,0,current
+P0708,individual record,"Comparative clinical and laboratory evaluation of the prophylactic capacity of ribavirin, amantadine hydrochloride, and placebo in induced human influenza type A.",https://pubmed.ncbi.nlm.nih.gov/778307/,1,1,0,0,0,current
+P0709,individual record,Immunization of man and animals against influenza by oral and intranasal routes.,https://pubmed.ncbi.nlm.nih.gov/782965/,1,1,0,0,0,current
+P0710,individual record,Immune response to influenza vaccination of elderly people. A randomized double-blind placebo-controlled trial.,https://pubmed.ncbi.nlm.nih.gov/7839722/,1,1,0,0,0,current
+P0711,individual record,Placebo-controlled double-blind clinical studies on the efficacy of different influenza vaccines assessed by experimental and natural infection.,https://pubmed.ncbi.nlm.nih.gov/785426/,1,1,0,0,0,current
+P0712,individual record,Effect of experimental influenza A virus infection on isolation of Streptococcus pneumoniae and other aerobic bacteria from the oropharynges of allergic…,https://pubmed.ncbi.nlm.nih.gov/7890365/,1,1,0,0,0,current
+P0713,individual record,HI antibody kinetics in adult volunteers immunized repeatedly with inactivated trivalent influenza vaccine in 1990-1992.,https://pubmed.ncbi.nlm.nih.gov/7975836/,1,1,0,0,0,current
+P0714,individual record,Oral LY217896 for prevention of experimental influenza A virus infection and illness in humans.,https://pubmed.ncbi.nlm.nih.gov/8067760/,1,1,0,0,0,current
+P0715,individual record,Effect of simultaneous administration of cold-adapted and wild-type influenza A viruses on experimental wild-type influenza infection in humans.,https://pubmed.ncbi.nlm.nih.gov/8195389/,1,1,0,0,0,current
+P0716,individual record,Antibody response to whole-virus and split-virus influenza vaccines in successful ageing.,https://pubmed.ncbi.nlm.nih.gov/8212827/,1,1,0,0,0,current
+P0717,individual record,Nasal and otologic effects of experimental influenza A virus infection.,https://pubmed.ncbi.nlm.nih.gov/8291861/,1,1,0,0,0,current
+P0718,individual record,Evaluation of live attenuated cold-adapted influenza B/Yamagata/16/88 reassortant virus vaccine in healthy adults.,https://pubmed.ncbi.nlm.nih.gov/8335984/,1,1,0,0,0,current
+P0719,individual record,Safety and immunogenicity of a recombinant protein influenza A vaccine in adult human volunteers and protective efficacy against wild-type H1N1 virus…,https://pubmed.ncbi.nlm.nih.gov/8440931/,1,1,0,0,0,current
+P0720,individual record,"Dose-response relationship after immunization of volunteers with a new, surface-antigen-adsorbed influenza virus vaccine.",https://pubmed.ncbi.nlm.nih.gov/850080/,1,1,0,0,0,current
+P0721,individual record,[Influenza vaccination of children with hemophilia].,https://pubmed.ncbi.nlm.nih.gov/8525777/,1,1,0,0,0,current
+P0722,individual record,Safety and efficacy of the neuraminidase inhibitor GG167 in experimental human influenza.,https://pubmed.ncbi.nlm.nih.gov/8544269/,1,1,0,0,0,current
+P0723,individual record,Response to influenza immunisation in asymptomatic HIV infected men.,https://pubmed.ncbi.nlm.nih.gov/8566972/,1,1,0,0,0,current
+P0724,individual record,"Comparison of US inactivated split-virus and Russian live attenuated, cold-adapted trivalent influenza vaccines in Russian schoolchildren.",https://pubmed.ncbi.nlm.nih.gov/8568310/,1,1,0,0,0,current
+P0725,individual record,Cross-reaction but no avidity change of the serum antibody response after influenza vaccination.,https://pubmed.ncbi.nlm.nih.gov/8578836/,1,1,0,0,0,current
+P0726,individual record,Effect of influenza A virus infection on natural and adaptive cellular immunity.,https://pubmed.ncbi.nlm.nih.gov/8635289/,1,1,0,0,0,current
+P0727,individual record,An attenuated influenza virus vaccine: protection against homologous and heterologous strains of virus.,https://pubmed.ncbi.nlm.nih.gov/870566/,1,1,0,0,0,current
+P0728,individual record,Pattern of nasal secretions during experimental influenza virus infection.,https://pubmed.ncbi.nlm.nih.gov/8739859/,1,1,0,0,0,current
+P0729,individual record,Lower airway responses to influenza A virus in healthy allergic and nonallergic subjects.,https://pubmed.ncbi.nlm.nih.gov/8810602/,1,1,0,0,0,current
+P0730,individual record,Antibody responses in volunteers induced by nasal influenza vaccine combined with Escherichia coli heat-labile enterotoxin B subunit containing a trace amount…,https://pubmed.ncbi.nlm.nih.gov/8852406/,1,1,0,0,0,current
+P0731,individual record,Temperature-sensitive mutants of influenza A virus. XIV. Production and evaluation of influenza A/Georgia/74-ts-1[E] recombinant viruses in human adults.,https://pubmed.ncbi.nlm.nih.gov/894078/,1,1,0,0,0,current
+P0732,individual record,[Efficacy of nasal influenza vaccine combined with Escherichia coli heat-labile enterotoxin B subunit containing a trace amount of the holotoxin in…,https://pubmed.ncbi.nlm.nih.gov/9077073/,1,1,0,0,0,current
+P0733,individual record,Double-blind evaluation of oral ribavirin (Virazole) in experimental influenza A virus infection in volunteers.,https://pubmed.ncbi.nlm.nih.gov/921245/,1,1,0,0,0,current
+P0734,individual record,Efficacy of live attenuated influenza A/Scotland/74 (H3N2) virus vaccine against challenge with influenza A/Victoria/3/75 (H3N2) virus.,https://pubmed.ncbi.nlm.nih.gov/925382/,1,1,0,0,0,current
+P0735,individual record,Influenza vaccination following liver transplantation in children.,https://pubmed.ncbi.nlm.nih.gov/9346689/,1,1,0,0,0,current
+P0736,individual record,Effects of the neuraminidase inhibitor zanamavir on otologic manifestations of experimental human influenza.,https://pubmed.ncbi.nlm.nih.gov/9395349/,1,1,0,0,0,current
+P0737,individual record,"Clinical and serological responses to an inactivated influenza vaccine in adults with HIV infection, diabetes, obstructive airways disease, elderly adults and…",https://pubmed.ncbi.nlm.nih.gov/9433953/,1,1,0,0,0,current
+P0738,individual record,"Safety and efficacy of ""Alice"" influenza virus vaccine in normal healthy adults.",https://pubmed.ncbi.nlm.nih.gov/946973/,1,1,0,0,0,current
+P0739,individual record,Comparative trial of influenza vaccines. I. Immunogenicity of whole virus and split product vaccines in man.,https://pubmed.ncbi.nlm.nih.gov/947145/,1,1,0,0,0,current
+P0740,individual record,Effect of rimantadine treatment on clinical manifestations and otologic complications in adults experimentally infected with influenza A (H1N1) virus.,https://pubmed.ncbi.nlm.nih.gov/9593010/,1,1,0,0,0,current
+P0741,individual record,Randomised placebo-controlled crossover trial on effect of inactivated influenza vaccine on pulmonary function in asthma.,https://pubmed.ncbi.nlm.nih.gov/9652613/,1,1,0,0,0,current
+P0742,individual record,Respiratory nitric oxide levels in experimental human influenza.,https://pubmed.ncbi.nlm.nih.gov/9726729/,1,1,0,0,0,current
+P0743,individual record,The immune response induced by a split influenza vaccine. Studies on cellular immunity.,https://pubmed.ncbi.nlm.nih.gov/9745328/,1,1,0,0,0,current

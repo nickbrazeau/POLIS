@@ -1,0 +1,22 @@
+group_id,polis_id,group_kind,label,claim_ids,source_ids,locator
+G001,P0011,Arm,Influenza arm,C020|C021,PMID34256007|PATERSON,Figure 1 and manuscript pages 7 and 10
+G002,P0012,Combined analysis,Two-registration analysis,C022|C023|C024,PMID42387215,Main and Methods Transcriptional profiling
+G003,P0012,Combined analysis,Broader ancillary comparison,C025,PMID42277039,Results and Figure 1
+G004,P0015,Analysis,Primary report,C081|C082|C033,PMID27094330,Figure 1 and Table 1
+G005,P0015,Analysis,Diary analysis,C032|C083,PMID30055573,Sample and abstract Results
+G006,P0038,Arm,Sentinel group A,C085,NCT03220048,Results participant flow group A
+G007,P0038,Arm,Main comparison group B,C086|C055,NCT03220048|PMID29567461,Results participant flow group B and report section 3.1
+G008,P0083,Study,Prevention study,C092,PMID10517426|HAYDEN-A,Abstract Interventions
+G009,P0083,Study,Treatment study,C093,PMID10517426|HAYDEN-A,Abstract Interventions
+G010,P0084,Study,Treatment study A,C094,PMID11075941|HAYDEN-B,Abstract study A
+G011,P0084,Study,Treatment study B,C095,PMID11075941|HAYDEN-B,Abstract study B
+G012,P0084,Study,Prevention study C,C096,PMID11075941|HAYDEN-B,Abstract study C
+G013,P0088,Arm,Influenza subgroup,C066,CMU-PMBC|CCP-SCOPE,PMBC description and respiratory exposure row in the comparison table
+G014,P0088,Combined analysis,Analysis across both respiratory groups,C067,PMID17055218,Abstract opening description of the study population
+G015,P0097,Study,Pediatric vaccine comparison,C097|C098|C099,PMID24495909,"Methods, study population and Results, antibody response"
+G016,P0098,Study,Pediatric randomized study,C100,PMID26755593,"Figure 1A and caption, recruitment and randomized allocation"
+G017,P0099,Study,Registration total,C101,NCT04110366,"Design, actual enrollment"
+G018,P0099,Arm,Reported vaccine group,C102|C107,PMID38052824,Results on recruitment and Figure 4a–c on antibody measurements
+G019,P0100,Study,Vaccine-only trial,C103|C104|C105,NCT03999554|PMID36350017,"Design, enrollment and Results, study population"
+G020,P0092,Arm,Controlled infection group,C072,PMID231094,"Abstract, opening comparison"
+G021,P0092,Arm,Vaccination group. Assignment unresolved,C106,PMID231094,"Abstract, opening comparison"

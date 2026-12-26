@@ -1,0 +1,4 @@
+code,provider,model,role,stage,instructions,first_used
+AI-B1,OpenAI,gpt-6.3-astra,reader,appraisal,docs/host-source-check.md,2026-12-26
+AI-B2,OpenAI,gpt-6.3-astra,reader,appraisal,docs/host-source-check.md,2026-12-26
+AI-B3,OpenAI,gpt-6.3-astra,adjudicator,appraisal,docs/host-source-check.md,2026-12-26

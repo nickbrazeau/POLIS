@@ -1,0 +1,1489 @@
+database,identifier,study_ids,relationship,locator
+ArrayExpress,E-GEOD-17156,P0001,existing catalog link,P0001 catalog citation.
+ArrayExpress,E-GEOD-30550,P0001,existing catalog link,P0001 catalog citation.
+ArrayExpress,E-GEOD-41080,,no direct link,
+ArrayExpress,E-GEOD-47353,,no direct link,
+ArrayExpress,E-GEOD-52428,P0001|P0002,existing catalog link,P0001 catalog citation. P0002 catalog citation.
+ArrayExpress,E-GEOD-61754,P0005,existing catalog link,P0005 catalog citation.
+ArrayExpress,E-MTAB-13038,P0012,existing catalog link,P0012 catalog citation.
+ArrayExpress,E-MTAB-13041,P0008|P0012,existing catalog link,P0008 catalog citation. P0012 catalog citation.
+ArrayExpress,E-MTAB-15137,P0012,existing catalog link,P0012 catalog citation.
+BioProject,PRJEB62868,P0012,existing catalog link,P0012 catalog citation.
+BioProject,PRJNA1066768,P0016,existing catalog link,P0016 catalog citation.
+BioProject,PRJNA1066769,P0016,existing catalog link,P0016 catalog citation.
+BioProject,PRJNA1196946,,no direct link,
+BioProject,PRJNA1273890,P0013,existing catalog link,P0013 catalog citation.
+BioProject,PRJNA1276501,P0013,existing catalog link,P0013 catalog citation.
+BioProject,PRJNA1276569,P0013,existing catalog link,P0013 catalog citation.
+BioProject,PRJNA1281646,P0013,existing catalog link,P0013 catalog citation.
+BioProject,PRJNA1300956,P0013,existing catalog link,P0013 catalog citation.
+BioProject,PRJNA1367170,,no direct link,
+BioProject,PRJNA144467,P0001,existing catalog link,P0001 catalog citation.
+BioProject,PRJNA262041,P0005,existing catalog link,P0005 catalog citation.
+BioProject,PRJNA347853,,no direct link,
+BioProject,PRJNA355641,P0006,existing catalog link,P0006 catalog citation.
+BioProject,PRJNA473457,P0023,existing catalog link,P0023 catalog citation.
+BioProject,PRJNA484974,P0014|P0015,existing catalog link,P0014 catalog citation. P0015 catalog citation.
+BioProject,PRJNA528931,,no direct link,
+BioProject,PRJNA577644,,no direct link,
+BioProject,PRJNA732702,P0011,existing catalog link,P0011 catalog citation.
+BioProject,PRJNA934666,P0013,existing catalog link,P0013 catalog citation.
+CTIS,2023-505020-57-00,P0082,existing catalog link,"P0082 catalog citation, registration separate."
+CTIS,2024-514832-26-00,,no direct link,
+Cell Atlas,COVID19-CellAtlas,P0081,existing catalog link,P0081 catalog citation.
+ClinicalTrials.gov,NCT00192309,,no direct link,
+ClinicalTrials.gov,NCT00294788,,no direct link,
+ClinicalTrials.gov,NCT00306995,P0103,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT00307177,,no direct link,
+ClinicalTrials.gov,NCT00307710,,no direct link,
+ClinicalTrials.gov,NCT00318149,P0104,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT00319098,P0105,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT00328107,,no direct link,
+ClinicalTrials.gov,NCT00336453,,no direct link,
+ClinicalTrials.gov,NCT00349037,P0031,existing catalog link,"P0031 catalog citation, registration linked."
+ClinicalTrials.gov,NCT00374842,P0106,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT00385255,P0107,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT00385281,,no direct link,
+ClinicalTrials.gov,NCT00417560,,no direct link,
+ClinicalTrials.gov,NCT00430521,P0108,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT00453986,P0109,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT00492557,P0110,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT00506350,P0111,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT00529516,P0112,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT00532298,P0113,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT00538213,P0114,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT00538473,P0115,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT00540592,P0116,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT00616928,P0117,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT00617110,,no direct link,
+ClinicalTrials.gov,NCT00620815,P0118,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT00633074,P0119,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT00652743,P0120,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT00714285,P0121,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT00719043,P0122,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT00742885,P0123,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT00753272,P0124,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT00760617,P0125,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT00765076,P0126,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT00766285,,no direct link,
+ClinicalTrials.gov,NCT00771615,P0127,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT00772889,P0128,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT00868218,,no direct link,
+ClinicalTrials.gov,NCT00885105,,no direct link,
+ClinicalTrials.gov,NCT00938392,P0129,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT00947687,P0048,existing catalog link,"P0048 catalog citation, registration linked."
+ClinicalTrials.gov,NCT00968890,P0130,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT00971425,P0131,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT00972517,P0132,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT00980005,P0133,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT00985673,P0134,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT00992784,P0135,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT00993083,P0005,existing catalog link,"P0005 catalog citation, registration linked."
+ClinicalTrials.gov,NCT01003288,,no direct link,
+ClinicalTrials.gov,NCT01012557,,no direct link,
+ClinicalTrials.gov,NCT01035749,P0136,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT01055990,,no direct link,
+ClinicalTrials.gov,NCT01059617,P0137,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT01072734,,no direct link,
+ClinicalTrials.gov,NCT01096056,P0138,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT01150149,P0022,existing catalog link,"P0022 catalog citation, registration separate."
+ClinicalTrials.gov,NCT01195779,,no direct link,
+ClinicalTrials.gov,NCT01196026,P0139,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT01199861,P0140,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT01204671,P0141,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT01205581,P0142,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT01218308,P0143,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT01226758,P0026,existing catalog link,"P0026 catalog citation, registration linked."
+ClinicalTrials.gov,NCT01232868,P0144,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT01264601,P0145,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT01379937,P0146,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT01386424,,no direct link,
+ClinicalTrials.gov,NCT01439360,P0147,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT01440387,P0148,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT01499914,,no direct link,
+ClinicalTrials.gov,NCT01507779,P0149,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT01511744,,no direct link,
+ClinicalTrials.gov,NCT01518478,,no direct link,
+ClinicalTrials.gov,NCT01561807,P0032,existing catalog link,"P0032 catalog citation, registration linked."
+ClinicalTrials.gov,NCT01646138,P0014,existing catalog link,"P0014 catalog citation, registration linked."
+ClinicalTrials.gov,NCT01698177,,no direct link,
+ClinicalTrials.gov,NCT01702454,P0150,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT01710111,P0021,existing catalog link,"P0021 catalog citation, registration linked."
+ClinicalTrials.gov,NCT01711736,P0151,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT01719874,P0033,existing catalog link,"P0033 catalog citation, registration linked."
+ClinicalTrials.gov,NCT01771367,,no direct link,
+ClinicalTrials.gov,NCT01827462,P0152,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT01878812,P0153,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT01878825,P0154,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT01884519,P0155,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT01910519,P0101,shortlist source group,"PMID 34174187. Methods, H5N1 study participants and Data and Code Availability. The report identifies NCT01910519 and GSE102012."
+ClinicalTrials.gov,NCT01916759,,no direct link,
+ClinicalTrials.gov,NCT01938352,P0049,existing catalog link,"P0049 catalog citation, registration linked."
+ClinicalTrials.gov,NCT01954251,P0156,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT01971255,P0015|P0016,existing catalog link,"P0015 catalog citation, registration linked. P0016 catalog citation, registration conflict."
+ClinicalTrials.gov,NCT01974895,P0157,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT01980966,P0034,existing catalog link,"P0034 catalog citation, registration linked."
+ClinicalTrials.gov,NCT02014870,P0006,existing catalog link,"P0006 catalog citation, registration linked."
+ClinicalTrials.gov,NCT02062281,,no direct link,
+ClinicalTrials.gov,NCT02071329,P0020,existing catalog link,"P0020 catalog citation, registration linked."
+ClinicalTrials.gov,NCT02071914,P0050,existing catalog link,"P0050 catalog citation, registration linked."
+ClinicalTrials.gov,NCT02154061,P0158,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT02207413,P0159,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT02213432,,no direct link,
+ClinicalTrials.gov,NCT02218697,P0160,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT02242643,P0161,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT02369341,P0162,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT02371668,P0029,existing catalog link,"P0029 catalog citation, registration linked."
+ClinicalTrials.gov,NCT02385123,P0163,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT02415166,,no direct link,
+ClinicalTrials.gov,NCT02423577,P0051,existing catalog link,"P0051 catalog citation, registration linked."
+ClinicalTrials.gov,NCT02468115,P0036,existing catalog link,"P0036 catalog citation, registration linked."
+ClinicalTrials.gov,NCT02485639,P0164,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT02511002,P0076,existing catalog link,"P0076 catalog citation, registration linked."
+ClinicalTrials.gov,NCT02522754,P0030,existing catalog link,"P0030 catalog citation, registration linked."
+ClinicalTrials.gov,NCT02525055,P0035,existing catalog link,"P0035 catalog citation, registration linked."
+ClinicalTrials.gov,NCT02529904,,no direct link,
+ClinicalTrials.gov,NCT02559505,P0165,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT02588521,P0037,existing catalog link,"P0037 catalog citation, registration linked."
+ClinicalTrials.gov,NCT02594189,P0028,existing catalog link,"P0028 catalog citation, registration linked."
+ClinicalTrials.gov,NCT02649192,P0166,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT02653495,P0167,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT02677493,P0168,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT02746211,P0047,existing catalog link,"P0047 catalog citation, registration linked."
+ClinicalTrials.gov,NCT02755948,P0011|P0012,existing catalog link,"P0011 catalog citation, registration linked. P0012 catalog citation, registration linked."
+ClinicalTrials.gov,NCT02765126,,no direct link,
+ClinicalTrials.gov,NCT02918006,P0019,existing catalog link,"P0019 catalog citation, registration linked."
+ClinicalTrials.gov,NCT02950688,,no direct link,
+ClinicalTrials.gov,NCT02962908,P0169,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT02972957,,no direct link,
+ClinicalTrials.gov,NCT03160118,,no direct link,
+ClinicalTrials.gov,NCT03180801,P0027,existing catalog link,"P0027 catalog citation, registration linked."
+ClinicalTrials.gov,NCT03207152,P0053,existing catalog link,"P0053 catalog citation, registration linked."
+ClinicalTrials.gov,NCT03220048,P0038,existing catalog link,"P0038 catalog citation, registration linked."
+ClinicalTrials.gov,NCT03266237,,no direct link,
+ClinicalTrials.gov,NCT03275389,P0170,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT03293498,P0171,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT03300050,P0102,shortlist source group,"PMID 36496417. Study design, Figure 1 and Data availability. The report names NCT03300050 and GSE217770."
+ClinicalTrials.gov,NCT03339713,P0172,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT03502291,,no direct link,
+ClinicalTrials.gov,NCT03603509,P0173,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT03615482,P0174,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT03630523,,no direct link,
+ClinicalTrials.gov,NCT03686514,P0175,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT03701061,P0176,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT03814720,P0177,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT03845231,P0016,existing catalog link,"P0016 catalog citation, registration linked."
+ClinicalTrials.gov,NCT03883113,P0013,existing catalog link,"P0013 catalog citation, registration linked."
+ClinicalTrials.gov,NCT03903718,,no direct link,
+ClinicalTrials.gov,NCT03999554,P0043|P0100,existing catalog link,"P0043 catalog citation, registration separate. P0100 catalog citation, registration linked."
+ClinicalTrials.gov,NCT04024228,P0178,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT04025580,P0179,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT04044352,P0017,existing catalog link,"P0017 catalog citation, registration linked."
+ClinicalTrials.gov,NCT04059991,,no direct link,
+ClinicalTrials.gov,NCT04080245,,no direct link,
+ClinicalTrials.gov,NCT04106817,P0018,existing catalog link,"P0018 catalog citation, registration linked."
+ClinicalTrials.gov,NCT04110366,P0099,existing catalog link,"P0099 catalog citation, registration linked."
+ClinicalTrials.gov,NCT04204993,P0008|P0012,existing catalog link,"P0008 catalog citation, registration linked. P0012 catalog citation, registration linked."
+ClinicalTrials.gov,NCT04372719,P0052,existing catalog link,"P0052 catalog citation, registration linked."
+ClinicalTrials.gov,NCT04498832,P0180,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT04537234,P0181,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT04622592,P0182,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT04697576,,no direct link,
+ClinicalTrials.gov,NCT04772170,P0077,existing catalog link,"P0077 catalog citation, registration linked."
+ClinicalTrials.gov,NCT04789577,P0183,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT04841577,P0184,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT04850898,P0054,existing catalog link,"P0054 catalog citation, registration linked."
+ClinicalTrials.gov,NCT04901455,,no direct link,
+ClinicalTrials.gov,NCT04961541,P0185,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT04969276,P0186,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT04978454,P0055,existing catalog link,"P0055 catalog citation, registration linked."
+ClinicalTrials.gov,NCT05031663,,no direct link,
+ClinicalTrials.gov,NCT05045144,P0187,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT05047770,P0188,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT05082688,,no direct link,
+ClinicalTrials.gov,NCT05108818,,no direct link,
+ClinicalTrials.gov,NCT05144945,P0189,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT05154383,,no direct link,
+ClinicalTrials.gov,NCT05255822,P0039,existing catalog link,"P0039 catalog citation, registration linked."
+ClinicalTrials.gov,NCT05317767,,no direct link,
+ClinicalTrials.gov,NCT05332899,P0024,existing catalog link,"P0024 catalog citation, registration linked."
+ClinicalTrials.gov,NCT05397119,P0190,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT05436444,P0061|P0067,existing catalog link,"P0061 catalog citation, registration linked. P0067 catalog citation, registration related."
+ClinicalTrials.gov,NCT05457894,,no direct link,
+ClinicalTrials.gov,NCT05507567,P0040,existing catalog link,"P0040 catalog citation, registration linked."
+ClinicalTrials.gov,NCT05518500,,no direct link,
+ClinicalTrials.gov,NCT05519839,,no direct link,
+ClinicalTrials.gov,NCT05523089,P0041,existing catalog link,"P0041 catalog citation, registration linked."
+ClinicalTrials.gov,NCT05526716,P0191,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT05553301,,no direct link,
+ClinicalTrials.gov,NCT05559476,P0192,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT05568797,P0193,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT05572450,P0056,existing catalog link,"P0056 catalog citation, registration linked."
+ClinicalTrials.gov,NCT05624606,,no direct link,
+ClinicalTrials.gov,NCT05642078,,no direct link,
+ClinicalTrials.gov,NCT05648357,P0194,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT05650554,,no direct link,
+ClinicalTrials.gov,NCT05666245,P0074,existing catalog link,"P0074 catalog citation, registration linked."
+ClinicalTrials.gov,NCT05739474,,no direct link,
+ClinicalTrials.gov,NCT05818124,P0042,existing catalog link,"P0042 catalog citation, registration linked."
+ClinicalTrials.gov,NCT05829356,,no direct link,
+ClinicalTrials.gov,NCT05869201,,no direct link,
+ClinicalTrials.gov,NCT05909423,,no direct link,
+ClinicalTrials.gov,NCT05945485,,no direct link,
+ClinicalTrials.gov,NCT06118151,,no direct link,
+ClinicalTrials.gov,NCT06125691,,no direct link,
+ClinicalTrials.gov,NCT06160531,P0057,existing catalog link,"P0057 catalog citation, registration linked."
+ClinicalTrials.gov,NCT06254820,P0070,existing catalog link,"P0070 catalog citation, registration linked."
+ClinicalTrials.gov,NCT06291857,,no direct link,
+ClinicalTrials.gov,NCT06294262,,no direct link,
+ClinicalTrials.gov,NCT06336317,,no direct link,
+ClinicalTrials.gov,NCT06476275,P0058,existing catalog link,"P0058 catalog citation, registration linked."
+ClinicalTrials.gov,NCT06482359,,no direct link,
+ClinicalTrials.gov,NCT06485752,,no direct link,
+ClinicalTrials.gov,NCT06508437,,no direct link,
+ClinicalTrials.gov,NCT06602531,P0195,individual record,One database record. Study identity and related reports require separate checking.
+ClinicalTrials.gov,NCT06613737,P0059,existing catalog link,"P0059 catalog citation, registration linked."
+ClinicalTrials.gov,NCT06620185,P0063,existing catalog link,"P0063 catalog citation, registration linked."
+ClinicalTrials.gov,NCT06727058,,no direct link,
+ClinicalTrials.gov,NCT06753474,P0062,existing catalog link,"P0062 catalog citation, registration linked."
+ClinicalTrials.gov,NCT06824779,,no direct link,
+ClinicalTrials.gov,NCT06827873,,no direct link,
+ClinicalTrials.gov,NCT06972810,P0060,existing catalog link,"P0060 catalog citation, registration linked."
+ClinicalTrials.gov,NCT07063849,P0064,existing catalog link,"P0064 catalog citation, registration linked."
+ClinicalTrials.gov,NCT07110532,P0065,existing catalog link,"P0065 catalog citation, registration linked."
+ClinicalTrials.gov,NCT07215858,P0066,existing catalog link,"P0066 catalog citation, registration linked."
+ClinicalTrials.gov,NCT07215871,P0067,existing catalog link,"P0067 catalog citation, registration linked."
+ClinicalTrials.gov,NCT07232745,,no direct link,
+ClinicalTrials.gov,NCT07305207,P0068,existing catalog link,"P0068 catalog citation, registration linked."
+ClinicalTrials.gov,NCT07340047,,no direct link,
+ClinicalTrials.gov,NCT07342556,P0075,existing catalog link,"P0075 catalog citation, registration linked."
+ClinicalTrials.gov,NCT07485855,,no direct link,
+ClinicalTrials.gov,NCT07503405,P0069,existing catalog link,"P0069 catalog citation, registration linked."
+ClinicalTrials.gov,NCT07726862,,no direct link,
+ClinicalTrials.gov,NCT07814495,,no direct link,
+ClinicalTrials.gov,NCT07838298,,no direct link,
+ClinicalTrials.gov,NCT07971145,,no direct link,
+DOI,10.1038/s41541-026-01601-x,P0055,existing catalog link,P0055 catalog citation.
+DOI,10.1038/s41597-026-08752-5,,no direct link,
+DOI,10.12688/f1000research.162267.1,,no direct link,
+DOI,10.1371/journal.pone.0342676.s011,P0083|P0084,existing catalog link,P0083 catalog citation. P0084 catalog citation.
+DOI,10.17639/nott.7051,P0021,existing catalog link,P0021 catalog citation.
+DOI,10.21417/kaw2025stm,P0016,existing catalog link,P0016 catalog citation.
+DOI,10.5281/zenodo.17307293,P0013,existing catalog link,P0013 catalog citation.
+DataCite,10.13016/dbao-qi2i,P0021,existing catalog link,P0021 catalog citation.
+DataCite,10.17863/cam.126036,P0196,individual record,One database record. Study identity and related reports require separate checking.
+DataCite,10.17863/cam.81042,,no direct link,
+DataCite,10.25345/c5887d,,no direct link,
+DataCite,10.25345/c5gb1xx5c,,no direct link,
+DataCite,10.25934/00001946,,no direct link,
+DataCite,10.25934/00001947,,no direct link,
+DataCite,10.25934/00001969,P0085,existing catalog link,P0085 catalog citation.
+DataCite,10.25934/00001970,P0085,existing catalog link,P0085 catalog citation.
+DataCite,10.25934/00001971,P0085,existing catalog link,P0085 catalog citation.
+DataCite,10.25934/00001972,P0085,existing catalog link,P0085 catalog citation.
+DataCite,10.25934/00001973,P0086,existing catalog link,P0086 catalog citation.
+DataCite,10.25934/00005607,,no direct link,
+DataCite,10.25934/00005608,,no direct link,
+DataCite,10.25934/00005633,P0087,existing catalog link,P0087 catalog citation.
+DataCite,10.25934/00005634,P0087,existing catalog link,P0087 catalog citation.
+DataCite,10.5061/dryad.rr4xgxdgt,P0013,existing catalog link,P0013 catalog citation.
+DataCite,10.5281/zenodo.17654450,P0025,existing catalog link,P0025 catalog citation.
+DataCite,10.5281/zenodo.17654451,P0025,existing catalog link,P0025 catalog citation.
+DataCite,10.5281/zenodo.17880284,,no direct link,
+DataCite,10.5281/zenodo.17880285,,no direct link,
+DataCite,10.5281/zenodo.19472463,P0024,existing catalog link,P0024 catalog citation.
+DataCite,10.5281/zenodo.19682964,P0012,existing catalog link,P0012 catalog citation.
+DataCite,10.5281/zenodo.19682965,P0012,existing catalog link,P0012 catalog citation.
+DataCite,10.5281/zenodo.19698805,P0012,existing catalog link,P0012 catalog citation.
+DataCite,10.5281/zenodo.19698806,P0012,existing catalog link,P0012 catalog citation.
+DataCite,10.5281/zenodo.22102475,,no direct link,
+DataCite,10.5281/zenodo.22102476,,no direct link,
+DataCite,10.6082/2s5jy-7hh78,,no direct link,
+DataCite,10.6082/uchicago.1563,,no direct link,
+DataCite,10.6084/m9.figshare.14121714,,no direct link,
+DataCite,10.6084/m9.figshare.14121714.v1,,no direct link,
+DataCite,10.6084/m9.figshare.14121717,,no direct link,
+DataCite,10.6084/m9.figshare.14121717.v1,,no direct link,
+DataCite,10.6084/m9.figshare.25954900,P0024,existing catalog link,P0024 catalog citation.
+DataCite,10.6084/m9.figshare.25954900.v3,P0024,existing catalog link,P0024 catalog citation.
+DataCite,10.6084/m9.figshare.28204976,P0024,existing catalog link,P0024 catalog citation.
+DataCite,10.6084/m9.figshare.28204976.v1,P0024,existing catalog link,P0024 catalog citation.
+DataCite,10.6084/m9.figshare.29527262,P0024,existing catalog link,P0024 catalog citation.
+DataCite,10.6084/m9.figshare.29527262.v2,P0024,existing catalog link,P0024 catalog citation.
+DataCite,10.6084/m9.figshare.30801677,,no direct link,
+DataCite,10.6084/m9.figshare.30801677.v1,,no direct link,
+DataCite,10.6084/m9.figshare.5096545,P0006|P0020,existing catalog link,P0006 catalog citation. P0020 catalog citation.
+DataCite,10.6084/m9.figshare.5096545.v1,P0006|P0020,existing catalog link,P0006 catalog citation. P0020 catalog citation.
+DataCite,10.6084/m9.figshare.6875012,,no direct link,
+DataCite,10.6084/m9.figshare.6875012.v1,,no direct link,
+DataCite,10.6084/m9.figshare.c.3799267,P0006|P0020,existing catalog link,P0006 catalog citation. P0020 catalog citation.
+DataCite,10.6084/m9.figshare.c.3799267.v1,P0006|P0020,existing catalog link,P0006 catalog citation. P0020 catalog citation.
+DataCite,10.6084/m9.figshare.c.3799267_d1,P0006|P0020,existing catalog link,P0006 catalog citation. P0020 catalog citation.
+DataCite,10.6084/m9.figshare.c.3799267_d1.v1,P0006|P0020,existing catalog link,P0006 catalog citation. P0020 catalog citation.
+DataCite,10.6084/m9.figshare.c.3799267_d10,P0006|P0020,existing catalog link,P0006 catalog citation. P0020 catalog citation.
+DataCite,10.6084/m9.figshare.c.3799267_d10.v1,P0006|P0020,existing catalog link,P0006 catalog citation. P0020 catalog citation.
+DataCite,10.6084/m9.figshare.c.3799267_d11,P0006|P0020,existing catalog link,P0006 catalog citation. P0020 catalog citation.
+DataCite,10.6084/m9.figshare.c.3799267_d11.v1,P0006|P0020,existing catalog link,P0006 catalog citation. P0020 catalog citation.
+DataCite,10.6084/m9.figshare.c.3799267_d2,P0006|P0020,existing catalog link,P0006 catalog citation. P0020 catalog citation.
+DataCite,10.6084/m9.figshare.c.3799267_d2.v1,P0006|P0020,existing catalog link,P0006 catalog citation. P0020 catalog citation.
+DataCite,10.6084/m9.figshare.c.3799267_d3,P0006|P0020,existing catalog link,P0006 catalog citation. P0020 catalog citation.
+DataCite,10.6084/m9.figshare.c.3799267_d3.v1,P0006|P0020,existing catalog link,P0006 catalog citation. P0020 catalog citation.
+DataCite,10.6084/m9.figshare.c.3799267_d4,P0006|P0020,existing catalog link,P0006 catalog citation. P0020 catalog citation.
+DataCite,10.6084/m9.figshare.c.3799267_d4.v1,P0006|P0020,existing catalog link,P0006 catalog citation. P0020 catalog citation.
+DataCite,10.6084/m9.figshare.c.3799267_d5,P0006|P0020,existing catalog link,P0006 catalog citation. P0020 catalog citation.
+DataCite,10.6084/m9.figshare.c.3799267_d5.v1,P0006|P0020,existing catalog link,P0006 catalog citation. P0020 catalog citation.
+DataCite,10.6084/m9.figshare.c.3799267_d6,P0006|P0020,existing catalog link,P0006 catalog citation. P0020 catalog citation.
+DataCite,10.6084/m9.figshare.c.3799267_d6.v1,P0006|P0020,existing catalog link,P0006 catalog citation. P0020 catalog citation.
+DataCite,10.6084/m9.figshare.c.3799267_d7,P0006|P0020,existing catalog link,P0006 catalog citation. P0020 catalog citation.
+DataCite,10.6084/m9.figshare.c.3799267_d7.v1,P0006|P0020,existing catalog link,P0006 catalog citation. P0020 catalog citation.
+DataCite,10.6084/m9.figshare.c.3799267_d8,P0006|P0020,existing catalog link,P0006 catalog citation. P0020 catalog citation.
+DataCite,10.6084/m9.figshare.c.3799267_d8.v1,P0006|P0020,existing catalog link,P0006 catalog citation. P0020 catalog citation.
+DataCite,10.6084/m9.figshare.c.3799267_d9,P0006|P0020,existing catalog link,P0006 catalog citation. P0020 catalog citation.
+DataCite,10.6084/m9.figshare.c.3799267_d9.v1,P0006|P0020,existing catalog link,P0006 catalog citation. P0020 catalog citation.
+DataCite,10.6084/m9.figshare.c.4181237,P0197,individual record,One database record. Study identity and related reports require separate checking.
+DataCite,10.6084/m9.figshare.c.4181237.v1,,no direct link,
+DataCite,10.6084/m9.figshare.c.7265209,P0024,existing catalog link,P0024 catalog citation.
+DataCite,10.6084/m9.figshare.c.7265209.v1,P0024,existing catalog link,P0024 catalog citation.
+DataCite,10.7924/r4g163n0s,,no direct link,
+EGA,EGAD50000000956,P0012,existing catalog link,P0012 catalog citation.
+EGA,EGAD50000002407,P0012,existing catalog link,P0012 catalog citation.
+EudraCT,2007-004660-47,,no direct link,
+EudraCT,2011-005929-49,P0032,existing catalog link,"P0032 catalog citation, registration linked."
+EudraCT,2012-000854-73,P0033,existing catalog link,"P0033 catalog citation, registration linked."
+EudraCT,2013-001983-52,P0034,existing catalog link,"P0034 catalog citation, registration linked."
+EudraCT,2013-004544-32,P0050,existing catalog link,"P0050 catalog citation, registration linked."
+EudraCT,2016-002134-74,P0027,existing catalog link,"P0027 catalog citation, registration linked."
+EudraCT,2017-004971-30,P0043,existing catalog link,"P0043 catalog citation, registration linked."
+EudraCT,2018-004015-49,P0013,existing catalog link,"P0013 catalog citation, registration linked."
+EudraCT,2021-003463-97,,no direct link,
+FlowRepository,FR-FCM-Z2NZ,P0018,existing catalog link,P0018 catalog citation.
+GEO DataSets,GSE101709,,no direct link,
+GEO DataSets,GSE101710,,no direct link,
+GEO DataSets,GSE102012,P0101,shortlist source group,"PMID 34174187. Methods, H5N1 study participants and Data and Code Availability. The report identifies NCT01910519 and GSE102012."
+GEO DataSets,GSE107990,P0198,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE109837,P0199,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE112293,P0200,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE116500,,no direct link,
+GEO DataSets,GSE117580,P0201,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE118223,P0014|P0015,existing catalog link,P0014 catalog citation. P0015 catalog citation.
+GEO DataSets,GSE11908,,no direct link,
+GEO DataSets,GSE120717,P0202,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE120718,P0203,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE124533,P0204,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE124689,P0205,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE124719,P0206,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE127792,P0207,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE128224,P0208,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE132923,,no direct link,
+GEO DataSets,GSE133478,P0209,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE134227,P0210,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE134416,,no direct link,
+GEO DataSets,GSE148633,,no direct link,
+GEO DataSets,GSE151558,P0211,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE155730,,no direct link,
+GEO DataSets,GSE159884,,no direct link,
+GEO DataSets,GSE163989,,no direct link,
+GEO DataSets,GSE164649,P0212,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE165903,P0213,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE165904,P0214,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE165905,P0215,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE165906,P0216,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE165907,P0217,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE166063,P0218,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE166180,P0219,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE166545,,no direct link,
+GEO DataSets,GSE167309,,no direct link,
+GEO DataSets,GSE167823,P0220,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE167893,P0221,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE17156,P0001,existing catalog link,P0001 catalog citation.
+GEO DataSets,GSE175522,,no direct link,
+GEO DataSets,GSE175523,,no direct link,
+GEO DataSets,GSE175524,,no direct link,
+GEO DataSets,GSE175551,P0011,existing catalog link,P0011 catalog citation.
+GEO DataSets,GSE176447,P0222,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE178158,,no direct link,
+GEO DataSets,GSE178670,,no direct link,
+GEO DataSets,GSE179487,,no direct link,
+GEO DataSets,GSE186006,P0223,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE186888,,no direct link,
+GEO DataSets,GSE190413,,no direct link,
+GEO DataSets,GSE194378,P0224,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE195793,P0225,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE196793,,no direct link,
+GEO DataSets,GSE202380,P0226,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE202382,P0227,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE202383,P0228,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE202385,P0229,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE202387,P0230,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE202388,P0231,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE202389,P0232,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE202390,P0233,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE202392,,no direct link,
+GEO DataSets,GSE203112,,no direct link,
+GEO DataSets,GSE20346,P0234,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE205796,,no direct link,
+GEO DataSets,GSE206265,P0235,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE207750,,no direct link,
+GEO DataSets,GSE211368,P0236,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE211560,P0237,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE211865,P0238,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE211869,P0239,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE211875,,no direct link,
+GEO DataSets,GSE215157,P0240,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE217770,P0102,shortlist source group,"PMID 36496417. Study design, Figure 1 and Data availability. The report names NCT03300050 and GSE217770."
+GEO DataSets,GSE222128,,no direct link,
+GEO DataSets,GSE222474,,no direct link,
+GEO DataSets,GSE222476,,no direct link,
+GEO DataSets,GSE222888,,no direct link,
+GEO DataSets,GSE223316,P0241,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE226633,,no direct link,
+GEO DataSets,GSE230494,P0099,existing catalog link,P0099 catalog citation.
+GEO DataSets,GSE253685,P0016,existing catalog link,P0016 catalog citation.
+GEO DataSets,GSE253686,P0016,existing catalog link,P0016 catalog citation.
+GEO DataSets,GSE260836,,no direct link,
+GEO DataSets,GSE260941,,no direct link,
+GEO DataSets,GSE263782,P0242,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE271520,,no direct link,
+GEO DataSets,GSE271896,P0243,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE274606,P0244,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE281592,P0245,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE283403,,no direct link,
+GEO DataSets,GSE286042,P0246,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE286979,,no direct link,
+GEO DataSets,GSE29614,P0247,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE29615,P0248,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE29617,P0249,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE29618,P0250,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE29619,P0251,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE299820,P0013,existing catalog link,P0013 catalog citation.
+GEO DataSets,GSE30059,P0252,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE30101,P0253,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE30550,P0001,existing catalog link,P0001 catalog citation.
+GEO DataSets,GSE306043,,no direct link,
+GEO DataSets,GSE306525,P0013,existing catalog link,P0013 catalog citation.
+GEO DataSets,GSE309140,,no direct link,
+GEO DataSets,GSE310641,,no direct link,
+GEO DataSets,GSE310898,P0254,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE314199,,no direct link,
+GEO DataSets,GSE319406,,no direct link,
+GEO DataSets,GSE319534,,no direct link,
+GEO DataSets,GSE319537,,no direct link,
+GEO DataSets,GSE328165,,no direct link,
+GEO DataSets,GSE336590,P0255,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE338106,P0256,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE33899,,no direct link,
+GEO DataSets,GSE342810,,no direct link,
+GEO DataSets,GSE41080,,no direct link,
+GEO DataSets,GSE43446,,no direct link,
+GEO DataSets,GSE44722,,no direct link,
+GEO DataSets,GSE45734,P0257,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE45735,P0258,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE45764,,no direct link,
+GEO DataSets,GSE47353,P0259,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE48018,P0260,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE48023,P0261,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE48024,,no direct link,
+GEO DataSets,GSE48762,P0262,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE52005,P0097,existing catalog link,P0097 catalog citation.
+GEO DataSets,GSE52428,P0001|P0002,existing catalog link,P0001 catalog citation. P0002 catalog citation.
+GEO DataSets,GSE56744,,no direct link,
+GEO DataSets,GSE58898,,no direct link,
+GEO DataSets,GSE58943,,no direct link,
+GEO DataSets,GSE58970,,no direct link,
+GEO DataSets,GSE59635,,no direct link,
+GEO DataSets,GSE59654,,no direct link,
+GEO DataSets,GSE59714,,no direct link,
+GEO DataSets,GSE59743,,no direct link,
+GEO DataSets,GSE61754,P0005,existing catalog link,P0005 catalog citation.
+GEO DataSets,GSE62110,,no direct link,
+GEO DataSets,GSE64343,,no direct link,
+GEO DataSets,GSE64361,,no direct link,
+GEO DataSets,GSE64514,,no direct link,
+GEO DataSets,GSE64655,P0263,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE65136,,no direct link,
+GEO DataSets,GSE65440,,no direct link,
+GEO DataSets,GSE65442,,no direct link,
+GEO DataSets,GSE65575,,no direct link,
+GEO DataSets,GSE68245,,no direct link,
+GEO DataSets,GSE73072,P0001|P0002|P0003|P0004,existing catalog link,P0001 catalog citation. P0002 catalog citation. P0003 catalog citation. P0004 catalog citation.
+GEO DataSets,GSE74811,P0264,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE74813,P0265,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE74815,P0266,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE74816,P0267,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE74817,P0268,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE74975,P0098,existing catalog link,P0098 catalog citation.
+GEO DataSets,GSE81690,P0269,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE81691,,no direct link,
+GEO DataSets,GSE81692,P0270,individual record,One database record. Study identity and related reports require separate checking.
+GEO DataSets,GSE90732,P0006,existing catalog link,P0006 catalog citation.
+GEO DataSets,GSE95584,,no direct link,
+GitHub,Flu-Day-Prediction,P0018|P0019,existing catalog link,P0018 catalog citation. P0019 catalog citation.
+Hugging Face,HR-VILAGE-3K3M,P0001|P0002|P0003|P0004|P0005|P0006,existing catalog link,P0001 catalog citation. P0002 catalog citation. P0003 catalog citation. P0004 catalog citation. P0005 catalog citation. P0006 catalog citation.
+ISRCTN,ISRCTN13284643,P0073,existing catalog link,"P0073 catalog citation, registration linked."
+ISRCTN,ISRCTN13559330,P0071,existing catalog link,"P0071 catalog citation, registration linked."
+ISRCTN,ISRCTN13789612,P0044,existing catalog link,"P0044 catalog citation, registration linked."
+ISRCTN,ISRCTN14841526,P0041,existing catalog link,"P0041 catalog citation, registration linked."
+ISRCTN,ISRCTN52435761,P0072,existing catalog link,"P0072 catalog citation, registration linked."
+ISRCTN,ISRCTN85449588,P0082,existing catalog link,"P0082 catalog citation, registration linked."
+Institution,CCP-SCOPE,P0088,existing catalog link,P0088 catalog citation.
+Institution,CMU-PMBC,P0088,existing catalog link,P0088 catalog citation.
+Institution,DUKE,P0001|P0002|P0003|P0004|P0007|P0010,existing catalog link,P0001 catalog citation. P0002 catalog citation. P0003 catalog citation. P0004 catalog citation. P0007 catalog citation. P0010 catalog citation.
+Institution,TOMIC,P0025,existing catalog link,P0025 catalog citation.
+PubMed,1003014,P0271,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,10204970,P0089,existing catalog link,"P0089 Linked report, catalog citation."
+PubMed,1021151,P0272,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,1021152,P0273,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,10217585,P0274,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,10353855,P0090,existing catalog link,"P0090 Provisional report link, catalog citation."
+PubMed,10359884,P0090,existing catalog link,"P0090 Provisional report link, catalog citation."
+PubMed,10390212,P0275,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,10429840,P0276,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,10438343,P0094,existing catalog link,"P0094 Linked report, catalog citation."
+PubMed,10454345,,no direct link,
+PubMed,105040,P0277,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,10517426,P0083,existing catalog link,"P0083 Linked report, catalog citation."
+PubMed,10580204,P0278,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,1059705,P0279,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,10614856,,no direct link,
+PubMed,10695290,P0280,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,10720541,,no direct link,
+PubMed,10745239,,no direct link,
+PubMed,1083484,P0281,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,10890787,,no direct link,
+PubMed,1092576,P0282,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,10996490,P0283,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,1107299,,no direct link,
+PubMed,11075941,P0084,existing catalog link,"P0084 Linked report, catalog citation."
+PubMed,11130213,,no direct link,
+PubMed,11137255,P0284,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,11170976,,no direct link,
+PubMed,11234217,,no direct link,
+PubMed,1124885,P0285,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,1126569,,no direct link,
+PubMed,1126573,P0286,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,1126577,P0287,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,1126581,,no direct link,
+PubMed,1126961,,no direct link,
+PubMed,1127259,,no direct link,
+PubMed,11535325,P0288,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,1168413,P0289,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,11686422,P0090,existing catalog link,"P0090 Provisional report link, catalog citation."
+PubMed,1170566,P0290,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,11740317,P0291,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,11764950,,no direct link,
+PubMed,11770697,P0090,existing catalog link,"P0090 Provisional report link, catalog citation."
+PubMed,11791098,P0292,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,1179878,P0293,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,1184119,,no direct link,
+PubMed,11865415,,no direct link,
+PubMed,1202110,P0294,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,1204500,P0295,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,1211921,P0296,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,1221704,,no direct link,
+PubMed,12552434,,no direct link,
+PubMed,12637648,,no direct link,
+PubMed,12645994,,no direct link,
+PubMed,1270590,P0297,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,12731753,P0298,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,12922092,P0299,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,12980136,,no direct link,
+PubMed,1305469,P0300,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,13073616,,no direct link,
+PubMed,13136267,,no direct link,
+PubMed,13196631,,no direct link,
+PubMed,13199956,,no direct link,
+PubMed,13422952,,no direct link,
+PubMed,13430401,,no direct link,
+PubMed,13449324,,no direct link,
+PubMed,13475045,,no direct link,
+PubMed,13513330,,no direct link,
+PubMed,13514080,,no direct link,
+PubMed,13516888,,no direct link,
+PubMed,13530870,,no direct link,
+PubMed,13545067,,no direct link,
+PubMed,13601787,,no direct link,
+PubMed,13666175,,no direct link,
+PubMed,13709448,,no direct link,
+PubMed,13714760,,no direct link,
+PubMed,13787771,,no direct link,
+PubMed,13851585,,no direct link,
+PubMed,13853871,,no direct link,
+PubMed,13856150,,no direct link,
+PubMed,13885579,,no direct link,
+PubMed,13885580,,no direct link,
+PubMed,13947383,,no direct link,
+PubMed,13956814,,no direct link,
+PubMed,1397214,P0301,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,14040409,,no direct link,
+PubMed,14110339,,no direct link,
+PubMed,14160207,,no direct link,
+PubMed,14172458,,no direct link,
+PubMed,14198038,,no direct link,
+PubMed,14236770,,no direct link,
+PubMed,14249894,,no direct link,
+PubMed,14274988,,no direct link,
+PubMed,14334358,,no direct link,
+PubMed,14364347,,no direct link,
+PubMed,14505915,,no direct link,
+PubMed,14533659,P0090,existing catalog link,"P0090 Provisional report link, catalog citation."
+PubMed,14557146,,no direct link,
+PubMed,14625524,P0302,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,14748456,P0303,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,14791723,,no direct link,
+PubMed,14795034,,no direct link,
+PubMed,14824670,,no direct link,
+PubMed,14894156,,no direct link,
+PubMed,15149789,P0304,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,15163508,,no direct link,
+PubMed,15364265,,no direct link,
+PubMed,1538066,P0305,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,15420099,,no direct link,
+PubMed,15478388,P0306,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,1551982,,no direct link,
+PubMed,15566726,P0307,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,15670881,P0308,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,15980884,,no direct link,
+PubMed,16007602,P0309,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,16102936,P0310,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,16430195,,no direct link,
+PubMed,16558072,P0311,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,16558116,P0312,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,16641287,P0313,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,16644196,P0314,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,166929,,no direct link,
+PubMed,16840338,,no direct link,
+PubMed,16842889,,no direct link,
+PubMed,16865064,P0315,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,16950948,P0316,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,17055218,P0088,existing catalog link,"P0088 Linked report, catalog citation, related report."
+PubMed,17101814,P0088,existing catalog link,"P0088 Linked report, catalog citation."
+PubMed,17352961,P0317,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,1740601,P0318,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,17426277,P0319,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,17559990,P0320,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,17701480,P0321,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,1785182,,no direct link,
+PubMed,17975317,,no direct link,
+PubMed,18230677,,no direct link,
+PubMed,18284444,P0322,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,18301743,P0323,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,18377146,,no direct link,
+PubMed,18407382,,no direct link,
+PubMed,18563620,,no direct link,
+PubMed,18614638,,no direct link,
+PubMed,1863223,,no direct link,
+PubMed,18645488,,no direct link,
+PubMed,18746448,,no direct link,
+PubMed,18835393,P0324,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,18858464,,no direct link,
+PubMed,18974084,,no direct link,
+PubMed,19040034,P0325,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,19079604,,no direct link,
+PubMed,19368793,P0031,existing catalog link,"P0031 Linked report, catalog citation."
+PubMed,19426542,P0326,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,19432630,P0327,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,19478718,P0328,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,1950094,P0329,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,19607949,P0330,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,19664979,P0001,existing catalog link,P0001 catalog citation.
+PubMed,19716456,P0331,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,19761837,P0332,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,19799131,,no direct link,
+PubMed,19870491,,no direct link,
+PubMed,19870599,P0333,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,19871082,P0334,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,19880818,P0335,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,20100933,,no direct link,
+PubMed,20205258,P0336,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,2024815,P0337,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,20272338,,no direct link,
+PubMed,2028230,P0338,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,2037035,,no direct link,
+PubMed,2037667,P0339,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,20504306,P0340,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,20508026,P0341,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,2051142,P0342,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,20565296,P0343,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,20643599,P0001,existing catalog link,P0001 catalog citation.
+PubMed,20961438,P0001,existing catalog link,"P0001 catalog citation, related report."
+PubMed,20964738,P0344,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,21034828,,no direct link,
+PubMed,21055127,P0345,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,21062443,P0001,existing catalog link,"P0001 catalog citation, related report."
+PubMed,21108818,P0346,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,21138535,P0347,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,21151563,P0348,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,21191031,,no direct link,
+PubMed,21203523,P0349,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,21289685,,no direct link,
+PubMed,21352792,,no direct link,
+PubMed,21356129,,no direct link,
+PubMed,21357945,P0350,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,21425448,P0351,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,21438900,,no direct link,
+PubMed,21445287,P0352,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,21518617,P0353,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,2153185,P0354,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,21554915,P0355,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,21606531,P0356,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,21624411,,no direct link,
+PubMed,21743478,P0357,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,21788422,P0358,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,21795458,P0359,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,21816194,P0360,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,2182673,P0361,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,21864624,,no direct link,
+PubMed,21901105,P0001,existing catalog link,P0001 catalog citation.
+PubMed,2197335,,no direct link,
+PubMed,21977924,,no direct link,
+PubMed,22039424,P0001,existing catalog link,P0001 catalog citation.
+PubMed,22071326,P0362,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,22078059,,no direct link,
+PubMed,22131338,P0022,existing catalog link,P0022 catalog citation.
+PubMed,22184099,P0363,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,22233,,no direct link,
+PubMed,22245606,,no direct link,
+PubMed,22284946,,no direct link,
+PubMed,22286307,P0045,existing catalog link,"P0045 Linked report, catalog citation."
+PubMed,22333695,P0364,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,22441650,P0005,existing catalog link,P0005 catalog citation.
+PubMed,22446638,P0365,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,22495226,,no direct link,
+PubMed,22531678,P0005,existing catalog link,"P0005 Linked report, catalog citation."
+PubMed,22551811,,no direct link,
+PubMed,22615367,P0366,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,22624472,P0367,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,22634440,P0368,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,22709952,,no direct link,
+PubMed,22732975,,no direct link,
+PubMed,22796139,P0369,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,22801094,P0370,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,22838300,P0371,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,22885014,P0372,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,22931582,P0373,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,22969149,P0374,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,22992045,P0375,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,22999005,P0376,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,23009167,P0377,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,23017359,,no direct link,
+PubMed,2310304,,no direct link,
+PubMed,23107591,P0378,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,231094,P0092,existing catalog link,"P0092 Linked report, catalog citation."
+PubMed,23110320,P0379,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,23118984,P0380,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,23123020,P0381,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,2324538,P0382,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,23326326,P0001|P0002,existing catalog link,P0001 catalog citation. P0002 catalog citation.
+PubMed,23506672,,no direct link,
+PubMed,23518156,P0383,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,2353803,,no direct link,
+PubMed,23591775,P0384,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,23601689,P0385,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,23617891,,no direct link,
+PubMed,23637733,P0386,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,23658773,P0005,existing catalog link,P0005 catalog citation.
+PubMed,23669386,P0083|P0084|P0087,existing catalog link,"P0083 catalog citation, related report. P0084 catalog citation, related report. P0087 catalog citation, related report."
+PubMed,23688546,P0387,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,23704802,P0001|P0002,existing catalog link,"P0001 catalog citation, related report. P0002 catalog citation, related report."
+PubMed,23714753,P0388,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,23734205,P0389,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,23764537,P0390,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,23845814,P0391,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,23878721,P0392,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,23883186,P0393,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,23890405,P0394,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,23900141,P0395,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,23995877,P0396,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,2403227,P0397,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,24047817,P0398,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,24048524,P0001|P0002,existing catalog link,P0001 catalog citation. P0002 catalog citation.
+PubMed,24084262,,no direct link,
+PubMed,2408526,,no direct link,
+PubMed,24136404,,no direct link,
+PubMed,24140015,P0001,existing catalog link,P0001 catalog citation.
+PubMed,24155927,P0399,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,24328444,,no direct link,
+PubMed,24360890,P0400,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,24366008,P0401,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,24367114,,no direct link,
+PubMed,24395342,P0402,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,24415790,P0046,existing catalog link,P0046 catalog citation.
+PubMed,24495909,P0097,existing catalog link,P0097 catalog citation.
+PubMed,24544488,,no direct link,
+PubMed,24606983,P0403,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,24628789,P0404,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,24639495,,no direct link,
+PubMed,24678238,P0001|P0002,existing catalog link,P0001 catalog citation. P0002 catalog citation.
+PubMed,24702710,P0405,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,24725414,P0406,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,24795717,,no direct link,
+PubMed,24928790,,no direct link,
+PubMed,24950357,P0407,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,24950362,P0408,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,25015847,,no direct link,
+PubMed,25075622,P0409,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,25078387,P0410,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,25128802,P0411,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,25210189,,no direct link,
+PubMed,25281755,P0033,existing catalog link,"P0033 Linked report, catalog citation."
+PubMed,25335753,,no direct link,
+PubMed,25345603,P0005,existing catalog link,P0005 catalog citation.
+PubMed,25359684,,no direct link,
+PubMed,25376689,P0412,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,25400928,,no direct link,
+PubMed,25416753,P0014|P0096,existing catalog link,P0014 catalog citation. P0096 catalog citation.
+PubMed,25424948,P0413,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,25523718,P0414,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,2559360,,no direct link,
+PubMed,25596819,P0415,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,25645025,P0006,existing catalog link,"P0006 Linked report, catalog citation."
+PubMed,25692378,,no direct link,
+PubMed,25706537,P0416,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,25834109,P0417,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,25835513,P0418,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,2596839,,no direct link,
+PubMed,25994549,P0026,existing catalog link,P0026 catalog citation.
+PubMed,26009966,P0419,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,26019295,,no direct link,
+PubMed,26057137,,no direct link,
+PubMed,26069949,P0420,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,26082783,P0421,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,26084515,P0026,existing catalog link,"P0026 catalog citation, related report."
+PubMed,26117150,P0422,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,26147369,P0423,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,26148331,P0424,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,26193668,P0001|P0002,existing catalog link,P0001 catalog citation. P0002 catalog citation.
+PubMed,26272602,P0425,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,26492963,P0426,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,26506932,P0001,existing catalog link,"P0001 Linked report, catalog citation."
+PubMed,26529074,,no direct link,
+PubMed,26551446,P0427,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,26555352,P0428,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,26577530,P0429,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,26595551,P0430,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,26631631,P0431,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,26637961,P0432,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,266540,P0433,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,26655841,P0434,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,26667497,,no direct link,
+PubMed,26682988,P0435,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,26682989,,no direct link,
+PubMed,26705931,P0436,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,26755593,P0098,existing catalog link,P0098 catalog citation.
+PubMed,26761707,P0035,existing catalog link,"P0035 Linked report, catalog citation."
+PubMed,26787832,P0437,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,26801061,P0001|P0002|P0003|P0004|P0078|P0079|P0080,existing catalog link,"P0001 catalog citation, citation alias. P0002 catalog citation, citation alias. P0003 catalog citation, citation alias. P0004 catalog citation, citation alias. P0078 catalog citation. P0079 catalog citation. P0080 catalog citation."
+PubMed,26842838,,no direct link,
+PubMed,26933666,P0004,existing catalog link,P0004 catalog citation.
+PubMed,26934750,P0438,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,26950424,,no direct link,
+PubMed,27031986,P0439,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,270523,P0440,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,27094330,P0015|P0096,existing catalog link,"P0015 Linked report, catalog citation. P0096 catalog citation."
+PubMed,2712549,,no direct link,
+PubMed,27129426,P0441,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,27154411,P0442,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,27229685,P0443,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,27255379,P0444,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,27280602,P0035,existing catalog link,P0035 catalog citation.
+PubMed,27332704,,no direct link,
+PubMed,27336786,P0445,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,27354365,P0034,existing catalog link,P0034 catalog citation.
+PubMed,27367230,,no direct link,
+PubMed,27428437,P0446,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,27490698,P0447,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,27525369,P0448,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,27534615,P0449,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,27588486,P0450,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,27609809,P0451,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,27679462,,no direct link,
+PubMed,27690762,P0452,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,27707932,P0453,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,27789145,P0454,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,27789617,P0455,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,27820605,P0456,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,28005959,P0030,existing catalog link,"P0030 Linked report, catalog citation."
+PubMed,28007925,,no direct link,
+PubMed,28096374,,no direct link,
+PubMed,28099485,P0457,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,28130496,P0458,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,28170438,,no direct link,
+PubMed,28176362,,no direct link,
+PubMed,28238698,P0001|P0004,existing catalog link,P0001 catalog citation. P0004 catalog citation.
+PubMed,28263288,P0459,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,28369198,,no direct link,
+PubMed,28369230,,no direct link,
+PubMed,28484452,,no direct link,
+PubMed,28522338,P0460,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,28549970,,no direct link,
+PubMed,28567036,P0006|P0020,existing catalog link,P0006 catalog citation. P0020 catalog citation.
+PubMed,28583307,P0461,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,28584098,,no direct link,
+PubMed,28595644,P0006|P0020,existing catalog link,P0006 catalog citation. P0020 catalog citation.
+PubMed,28635557,P0462,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,28639229,P0034,existing catalog link,P0034 catalog citation.
+PubMed,28655451,,no direct link,
+PubMed,28693586,,no direct link,
+PubMed,28723925,P0463,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,28807912,P0034,existing catalog link,"P0034 Linked report, catalog citation."
+PubMed,28846502,P0464,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,28888340,,no direct link,
+PubMed,28899626,P0465,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,28928215,P0466,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,28958701,P0467,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,28987445,,no direct link,
+PubMed,29029224,P0468,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,29132989,,no direct link,
+PubMed,2921600,P0469,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,29242836,P0470,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,29244026,P0032,existing catalog link,P0032 catalog citation.
+PubMed,29269430,,no direct link,
+PubMed,29335477,P0471,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,29362240,P0015,existing catalog link,"P0015 catalog citation, related report."
+PubMed,29410330,P0472,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,29465480,,no direct link,
+PubMed,29567461,P0038,existing catalog link,"P0038 Linked report, catalog citation."
+PubMed,29625056,,no direct link,
+PubMed,29669531,P0473,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,29680198,P0474,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,29868492,P0475,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,29893797,P0476,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,29898768,P0001|P0002|P0003|P0004|P0005,existing catalog link,"P0001 catalog citation, related report. P0002 catalog citation, related report. P0003 catalog citation, related report. P0004 catalog citation, related report. P0005 catalog citation, related report."
+PubMed,29911996,P0477,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,29928719,,no direct link,
+PubMed,30053042,P0037,existing catalog link,P0037 catalog citation.
+PubMed,30055573,P0015,existing catalog link,P0015 catalog citation.
+PubMed,300761,P0478,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,30131880,P0479,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,30202120,,no direct link,
+PubMed,30325891,P0480,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,30337172,P0481,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,30356117,P0001|P0002|P0003|P0004,existing catalog link,P0001 catalog citation. P0002 catalog citation. P0003 catalog citation. P0004 catalog citation.
+PubMed,30374129,P0482,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,30405641,P0483,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,30445563,P0023,existing catalog link,P0023 catalog citation.
+PubMed,30455722,P0484,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,30457979,,no direct link,
+PubMed,30515427,,no direct link,
+PubMed,30566602,P0485,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,30619110,P0004,existing catalog link,P0004 catalog citation.
+PubMed,30764863,P0486,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,30770534,P0028,existing catalog link,P0028 catalog citation.
+PubMed,3077322,P0487,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,30843873,P0488,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,30873150,P0489,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,30875727,,no direct link,
+PubMed,30953061,P0014|P0015,existing catalog link,P0014 catalog citation. P0015 catalog citation.
+PubMed,31004012,P0490,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,31044512,,no direct link,
+PubMed,31070266,,no direct link,
+PubMed,31088926,P0014|P0015,existing catalog link,P0014 catalog citation. P0015 catalog citation.
+PubMed,31100267,,no direct link,
+PubMed,31120522,,no direct link,
+PubMed,31226666,,no direct link,
+PubMed,31231515,,no direct link,
+PubMed,31235405,P0491,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,31278315,P0492,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,31291153,P0493,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,31306399,,no direct link,
+PubMed,31312529,P0494,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,31350180,P0495,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,31427444,P0496,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,31430297,P0497,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,31491384,P0498,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,315676,P0499,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,31630990,P0500,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,31636302,P0501,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,3171556,,no direct link,
+PubMed,31725115,,no direct link,
+PubMed,31753674,P0502,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,31787983,,no direct link,
+PubMed,3183640,,no direct link,
+PubMed,31837382,P0503,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,31879122,,no direct link,
+PubMed,31889148,P0504,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,31950072,P0505,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,31978354,P0019,existing catalog link,P0019 catalog citation.
+PubMed,3198936,P0506,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,32014095,,no direct link,
+PubMed,32025302,P0507,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,32035708,P0508,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,32060136,P0509,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,32150750,P0510,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,32151645,P0036,existing catalog link,P0036 catalog citation.
+PubMed,32194999,P0027|P0096,existing catalog link,"P0027 Linked report, catalog citation. P0096 catalog citation."
+PubMed,322827,P0511,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,32284272,P0512,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,32298194,P0513,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,32330555,P0514,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,32358456,,no direct link,
+PubMed,32542890,P0021,existing catalog link,P0021 catalog citation.
+PubMed,32601336,,no direct link,
+PubMed,32658939,P0021,existing catalog link,"P0021 Linked report, catalog citation."
+PubMed,32705798,P0021,existing catalog link,"P0021 catalog citation, related report."
+PubMed,32792250,,no direct link,
+PubMed,32818136,P0515,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,32842958,,no direct link,
+PubMed,32851411,,no direct link,
+PubMed,328526,P0516,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,32866963,P0517,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,32889792,P0518,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,32917696,,no direct link,
+PubMed,33044226,P0018,existing catalog link,P0018 catalog citation.
+PubMed,33050014,,no direct link,
+PubMed,33055462,,no direct link,
+PubMed,33074330,P0519,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,33123133,P0520,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,33159465,,no direct link,
+PubMed,33171854,P0521,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,33201806,,no direct link,
+PubMed,33211860,P0029|P0096,existing catalog link,P0029 catalog citation. P0096 catalog citation.
+PubMed,33288923,,no direct link,
+PubMed,33310880,P0522,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,33343577,P0523,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,33347425,,no direct link,
+PubMed,3336068,,no direct link,
+PubMed,33443580,P0524,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,33474785,P0525,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,33497364,P0526,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,33613536,P0527,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,33617543,P0528,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,33632249,P0019,existing catalog link,"P0019 catalog citation, related report."
+PubMed,33669067,P0529,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,33722237,,no direct link,
+PubMed,33732224,P0083|P0084,existing catalog link,P0083 catalog citation. P0084 catalog citation.
+PubMed,33744852,P0530,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,33868267,P0531,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,33957854,P0532,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,34051754,,no direct link,
+PubMed,34095875,P0533,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,34160143,,no direct link,
+PubMed,34174187,P0101,shortlist source group,"PMID 34174187. Methods, H5N1 study participants and Data and Code Availability. The report identifies NCT01910519 and GSE102012."
+PubMed,34197595,P0534,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,342305,P0535,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,342306,,no direct link,
+PubMed,342311,P0536,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,342314,P0537,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,342318,P0538,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,342319,P0539,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,34256007,P0011,existing catalog link,P0011 catalog citation.
+PubMed,342619,P0540,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,342632,,no direct link,
+PubMed,34267757,P0541,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,34285165,P0542,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,34323977,P0043,existing catalog link,P0043 catalog citation.
+PubMed,34343985,P0543,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,3435099,P0544,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,34423369,P0014|P0015|P0027|P0029|P0096,existing catalog link,"P0014 catalog citation, related report. P0015 catalog citation, related report. P0027 catalog citation, related report. P0029 catalog citation, related report. P0096 catalog citation, citation alias, related report."
+PubMed,34433834,P0001|P0002|P0003|P0004,existing catalog link,"P0001 catalog citation, related report. P0002 catalog citation, related report. P0003 catalog citation, related report. P0004 catalog citation, related report."
+PubMed,34451976,P0545,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,34471863,P0546,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,34586364,P0007|P0053,existing catalog link,P0007 catalog citation. P0053 catalog citation.
+PubMed,34675324,,no direct link,
+PubMed,34726156,P0547,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,34756613,P0548,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,34768722,P0013,existing catalog link,P0013 catalog citation.
+PubMed,34784508,P0019,existing catalog link,P0019 catalog citation.
+PubMed,34787567,,no direct link,
+PubMed,34842142,,no direct link,
+PubMed,34870443,,no direct link,
+PubMed,34881370,P0549,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,34887855,P0550,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,3492528,,no direct link,
+PubMed,34938285,P0551,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,35028607,P0552,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,35075113,P0553,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,35083365,P0554,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,35114141,P0555,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,35128529,P0556,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,35139037,P0557,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,35305317,,no direct link,
+PubMed,3531141,P0558,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,35461522,P0559,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,35657850,P0560,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,35739193,P0561,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,35759279,P0008,existing catalog link,P0008 catalog citation.
+PubMed,35822051,P0562,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,35902637,,no direct link,
+PubMed,35928688,P0563,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,35960,P0564,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,35981330,,no direct link,
+PubMed,3598236,,no direct link,
+PubMed,35996998,P0565,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,36042229,P0566,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,3611299,P0567,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,36163452,P0568,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,36216650,P0569,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,36274727,,no direct link,
+PubMed,36275736,,no direct link,
+PubMed,36314798,,no direct link,
+PubMed,36350017,P0100,existing catalog link,P0100 catalog citation.
+PubMed,36351385,P0570,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,36366544,P0571,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,36366577,P0572,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,36371426,P0573,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,36400089,P0574,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,36465279,P0007|P0053,existing catalog link,"P0007 catalog citation, citation alias, related report. P0053 catalog citation."
+PubMed,36496417,P0102,shortlist source group,"PMID 36496417. Study design, Figure 1 and Data availability. The report names NCT03300050 and GSE217770."
+PubMed,36528702,,no direct link,
+PubMed,36533948,P0575,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,36560767,P0576,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,36599369,P0577,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,36655976,,no direct link,
+PubMed,36656789,P0578,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,36680282,,no direct link,
+PubMed,36702771,P0017,existing catalog link,P0017 catalog citation.
+PubMed,367490,,no direct link,
+PubMed,36941155,P0579,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,36958335,P0580,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,37005391,,no direct link,
+PubMed,3700611,,no direct link,
+PubMed,37063867,,no direct link,
+PubMed,37075126,P0581,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,37075129,P0582,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,37090674,P0583,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,3711273,P0584,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,3711685,P0585,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,37147083,,no direct link,
+PubMed,37172969,P0586,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,3722363,,no direct link,
+PubMed,3722365,,no direct link,
+PubMed,37246259,P0587,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,37308481,P0588,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,373335,P0589,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,37367734,P0590,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,37404475,,no direct link,
+PubMed,37425926,P0591,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,37443176,P0592,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,37542407,P0593,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,37665976,P0594,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,37781590,P0595,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,37871218,P0596,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,38052824,P0099,existing catalog link,P0099 catalog citation.
+PubMed,38157776,,no direct link,
+PubMed,38177116,P0597,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,38181048,P0598,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,38193710,P0016,existing catalog link,P0016 catalog citation.
+PubMed,38228690,P0599,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,38354453,P0600,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,38384303,,no direct link,
+PubMed,38400120,P0601,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,38513689,P0602,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,38565538,,no direct link,
+PubMed,385764,P0603,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,38717904,P0604,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,38729196,P0013,existing catalog link,P0013 catalog citation.
+PubMed,38826189,P0605,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,38843267,P0606,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,38935072,P0607,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,38970327,P0608,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,38982712,P0609,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,39052734,,no direct link,
+PubMed,3905983,P0610,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,39089348,P0611,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,39169387,P0612,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,39181950,,no direct link,
+PubMed,39225561,P0013,existing catalog link,"P0013 catalog citation, citation alias, related report."
+PubMed,39235945,P0613,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,39268057,,no direct link,
+PubMed,39331702,P0614,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,39340066,P0615,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,39416092,P0616,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,39424894,P0617,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,395158,,no direct link,
+PubMed,39539030,,no direct link,
+PubMed,39589151,P0024,existing catalog link,P0024 catalog citation.
+PubMed,39616162,P0012,existing catalog link,"P0012 catalog citation, citation alias."
+PubMed,39655168,P0039,existing catalog link,P0039 catalog citation.
+PubMed,39667375,P0618,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,3967455,P0619,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,39702896,P0620,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,3973057,P0621,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,3973383,P0622,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,3973422,,no direct link,
+PubMed,39832517,P0623,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,39855249,,no direct link,
+PubMed,39869726,,no direct link,
+PubMed,40023164,P0624,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,40036077,P0625,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,40036082,P0626,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,4008629,,no direct link,
+PubMed,40127573,P0627,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,40132593,P0628,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,4031039,P0629,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,40332395,,no direct link,
+PubMed,40431637,P0630,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,40486504,,no direct link,
+PubMed,40509995,P0021,existing catalog link,P0021 catalog citation.
+PubMed,40542254,P0008,existing catalog link,P0008 catalog citation.
+PubMed,40548708,,no direct link,
+PubMed,4056002,,no direct link,
+PubMed,40593264,P0040,existing catalog link,P0040 catalog citation.
+PubMed,40610361,P0631,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,40654992,,no direct link,
+PubMed,40657316,P0074,existing catalog link,"P0074 catalog citation, related report."
+PubMed,40663396,P0632,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,40713886,,no direct link,
+PubMed,40714528,,no direct link,
+PubMed,40752250,P0633,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,40768601,P0015|P0016,existing catalog link,"P0015 catalog citation. P0016 catalog citation, citation alias."
+PubMed,40771164,,no direct link,
+PubMed,40778160,P0024,existing catalog link,P0024 catalog citation.
+PubMed,40812785,,no direct link,
+PubMed,40881708,P0634,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,40964403,P0013,existing catalog link,"P0013 catalog citation, related report."
+PubMed,40966076,P0013,existing catalog link,P0013 catalog citation.
+PubMed,40983023,,no direct link,
+PubMed,41055343,P0024,existing catalog link,P0024 catalog citation.
+PubMed,41060047,P0041,existing catalog link,P0041 catalog citation.
+PubMed,4112183,,no direct link,
+PubMed,4114028,,no direct link,
+PubMed,41159757,P0635,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,41198655,P0636,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,4120640,,no direct link,
+PubMed,4122998,,no direct link,
+PubMed,4124081,,no direct link,
+PubMed,41259791,P0044,existing catalog link,P0044 catalog citation.
+PubMed,41282650,,no direct link,
+PubMed,41282858,P0024,existing catalog link,"P0024 catalog citation, citation alias."
+PubMed,41317665,P0637,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,41400368,P0024,existing catalog link,P0024 catalog citation.
+PubMed,41499634,P0074,existing catalog link,P0074 catalog citation.
+PubMed,41542446,,no direct link,
+PubMed,41593234,P0013,existing catalog link,"P0013 catalog citation, related report."
+PubMed,41593342,,no direct link,
+PubMed,41600928,,no direct link,
+PubMed,4164554,,no direct link,
+PubMed,4165887,,no direct link,
+PubMed,41666202,P0083|P0084,existing catalog link,P0083 catalog citation. P0084 catalog citation.
+PubMed,41744666,P0638,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,41803327,P0639,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,41861822,P0024,existing catalog link,P0024 catalog citation.
+PubMed,41895293,,no direct link,
+PubMed,41939909,P0018|P0019,existing catalog link,P0018 catalog citation. P0019 catalog citation.
+PubMed,41958660,P0640,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,41974675,P0641,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,41998201,,no direct link,
+PubMed,42004493,P0642,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,4206835,,no direct link,
+PubMed,42091589,,no direct link,
+PubMed,42099629,,no direct link,
+PubMed,4214175,P0643,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,422239,P0644,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,422240,P0645,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,42277039,P0012,existing catalog link,P0012 catalog citation.
+PubMed,42297975,P0646,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,42362565,P0647,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,42387215,P0008|P0011|P0012,existing catalog link,"P0008 catalog citation. P0011 catalog citation. P0012 catalog citation, citation alias."
+PubMed,42420291,,no direct link,
+PubMed,42443992,P0648,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,42630599,P0649,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,42670157,,no direct link,
+PubMed,42720319,P0650,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,42797563,,no direct link,
+PubMed,42835247,P0651,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,4286006,,no direct link,
+PubMed,42864130,P0073,existing catalog link,P0073 catalog citation.
+PubMed,42928290,P0652,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,42947258,P0653,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,43010566,P0042,existing catalog link,P0042 catalog citation.
+PubMed,43078690,P0654,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,43134218,,no direct link,
+PubMed,4325348,,no direct link,
+PubMed,4453729,,no direct link,
+PubMed,4475057,,no direct link,
+PubMed,448065,P0655,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,4506997,,no direct link,
+PubMed,4509641,,no direct link,
+PubMed,4518342,P0656,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,4554123,,no direct link,
+PubMed,4597726,,no direct link,
+PubMed,461278,,no direct link,
+PubMed,4664176,,no direct link,
+PubMed,4684066,,no direct link,
+PubMed,4743544,,no direct link,
+PubMed,4743681,,no direct link,
+PubMed,4786164,,no direct link,
+PubMed,4790204,,no direct link,
+PubMed,479857,P0657,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,4802389,P0658,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,4802501,,no direct link,
+PubMed,4802537,P0659,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,4803439,P0660,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,4808070,,no direct link,
+PubMed,4842334,,no direct link,
+PubMed,4868123,,no direct link,
+PubMed,4870515,,no direct link,
+PubMed,4915518,,no direct link,
+PubMed,4917915,P0661,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,491992,,no direct link,
+PubMed,4924975,,no direct link,
+PubMed,4951557,,no direct link,
+PubMed,5000515,,no direct link,
+PubMed,500204,P0662,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,5002644,P0663,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,5002693,,no direct link,
+PubMed,5027388,,no direct link,
+PubMed,512423,,no direct link,
+PubMed,5270204,P0664,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,52768,,no direct link,
+PubMed,5278156,,no direct link,
+PubMed,5309454,P0665,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,5309458,,no direct link,
+PubMed,5309465,P0666,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,5309483,,no direct link,
+PubMed,5309492,,no direct link,
+PubMed,5317012,P0667,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,5441118,,no direct link,
+PubMed,5458217,,no direct link,
+PubMed,5467151,,no direct link,
+PubMed,5493220,,no direct link,
+PubMed,5504431,,no direct link,
+PubMed,5536877,,no direct link,
+PubMed,5643539,,no direct link,
+PubMed,5645216,,no direct link,
+PubMed,5648476,,no direct link,
+PubMed,5681050,,no direct link,
+PubMed,5697664,P0668,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,5723531,,no direct link,
+PubMed,5787131,,no direct link,
+PubMed,5818213,,no direct link,
+PubMed,5823443,,no direct link,
+PubMed,5823444,,no direct link,
+PubMed,58306,P0669,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,5868,P0670,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,5907488,,no direct link,
+PubMed,59086,,no direct link,
+PubMed,59094,,no direct link,
+PubMed,5918954,,no direct link,
+PubMed,5921312,,no direct link,
+PubMed,59252,,no direct link,
+PubMed,5982901,,no direct link,
+PubMed,604095,P0671,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,604109,,no direct link,
+PubMed,604115,,no direct link,
+PubMed,604138,,no direct link,
+PubMed,606766,P0672,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,606769,P0673,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,606772,P0674,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,6069928,,no direct link,
+PubMed,6084061,,no direct link,
+PubMed,6094684,P0675,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,6143042,,no direct link,
+PubMed,6155338,P0676,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,6170850,,no direct link,
+PubMed,6171099,,no direct link,
+PubMed,6199512,P0677,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,6255042,,no direct link,
+PubMed,628492,,no direct link,
+PubMed,632564,P0678,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,6358228,P0679,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,640733,P0680,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,6449941,,no direct link,
+PubMed,6531953,P0681,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,6531960,P0682,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,6602294,P0091,existing catalog link,"P0091 Linked report, catalog citation."
+PubMed,6605395,,no direct link,
+PubMed,6630472,P0683,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,669819,,no direct link,
+PubMed,6699431,,no direct link,
+PubMed,6707472,P0684,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,6726003,P0685,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,6736638,P0686,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,6750006,P0687,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,6797135,,no direct link,
+PubMed,6822725,P0688,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,683260,,no direct link,
+PubMed,6834013,,no direct link,
+PubMed,6852910,P0689,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,6852914,P0690,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,6863909,,no direct link,
+PubMed,6863910,P0691,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,6965977,,no direct link,
+PubMed,6974066,P0692,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,6991090,,no direct link,
+PubMed,7007488,,no direct link,
+PubMed,7011972,P0693,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,7014783,P0694,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,7019320,,no direct link,
+PubMed,7061994,P0695,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,7085075,,no direct link,
+PubMed,7096364,,no direct link,
+PubMed,712115,P0696,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,7123907,,no direct link,
+PubMed,7134227,P0697,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,7137990,P0698,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,7141686,P0699,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,7216417,P0700,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,723791,P0701,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,723793,,no direct link,
+PubMed,7240807,P0702,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,7251144,,no direct link,
+PubMed,7293275,,no direct link,
+PubMed,730356,P0703,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,7380562,,no direct link,
+PubMed,7381437,,no direct link,
+PubMed,7399693,P0095,existing catalog link,"P0095 Linked report, catalog citation."
+PubMed,7410896,P0704,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,7425857,P0705,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,7426351,P0706,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,7439982,,no direct link,
+PubMed,7471704,,no direct link,
+PubMed,7594675,P0707,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,778306,,no direct link,
+PubMed,778307,P0708,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,782965,P0709,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,782966,,no direct link,
+PubMed,7839722,P0710,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,785426,P0711,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,785427,,no direct link,
+PubMed,7856295,,no direct link,
+PubMed,7890365,P0712,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,7975836,P0713,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,8067760,P0714,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,8163832,,no direct link,
+PubMed,8195389,P0715,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,8212827,P0716,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,8248895,,no direct link,
+PubMed,8291861,P0717,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,8335984,P0718,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,8427034,,no direct link,
+PubMed,8440931,P0719,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,850080,P0720,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,8525777,P0721,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,8544269,P0722,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,8566972,P0723,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,8568310,P0724,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,8578836,P0725,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,8635289,P0726,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,870566,P0727,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,8739859,P0728,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,8782353,,no direct link,
+PubMed,8810602,P0729,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,8852406,P0730,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,894078,P0731,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,9077073,P0732,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,9119602,P0090,existing catalog link,"P0090 Provisional report link, catalog citation."
+PubMed,921245,P0733,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,925382,P0734,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,9346689,P0735,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,9395349,P0736,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,9433953,P0737,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,9449698,P0093,existing catalog link,"P0093 Linked report, catalog citation."
+PubMed,946973,P0738,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,947145,P0739,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,9593010,P0740,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,9652613,P0741,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,9726729,P0742,individual record,One database record. Study identity and related reports require separate checking.
+PubMed,9729523,P0090,existing catalog link,"P0090 Provisional report link, catalog citation."
+PubMed,9745328,P0743,individual record,One database record. Study identity and related reports require separate checking.
+PubMed Central,PMC6810285,P0043,existing catalog link,P0043 Provisional report link.
+Sponsor,CC-R,P0057,existing catalog link,P0057 catalog citation.
+Synapse,syn5647810,,no direct link,
+UK HRA,HRA-CC,P0057,existing catalog link,P0057 catalog citation.
+UK HRA,HRA-CD,P0041,existing catalog link,P0041 catalog citation.
+UK HRA,HRA-CR,P0082,existing catalog link,P0082 catalog citation.
+UK HRA,HRA-CT,P0050,existing catalog link,P0050 catalog citation.
+UK HRA,HRA-P,P0007|P0053,existing catalog link,P0007 catalog citation. P0053 catalog citation.
+UK HRA,HRA-PUR,P0048,existing catalog link,P0048 catalog citation.
+arXiv,2505.14725,,no direct link,
