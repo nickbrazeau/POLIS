@@ -723,4 +723,20 @@ def catalog(folder=DATA, *, unread=False):
     local_fields = folder / field_history.relative_to(DATA)
     if local_fields.is_dir():
         data['field_checks'], data['appraisals'] = check_fields(data, local_fields)
+    if not unread and data.get('title_screen'):
+        import record_index
+        import review_results
+
+        archive = folder / review_results.FOLDER.relative_to(DATA)
+        edition = data['snapshot'].get('assessment_version')
+        if archive.is_dir() or edition:
+            require(edition == review_results.EDITION and archive.is_dir(), 'Missing or changed evidence archive')
+            assessments, data['assessment_files'] = review_results.published(data, archive)
+            data['assessments'] = record_index.released(data, assessments, archive)
+            data['record_index'] = record_index.inventory(data, data['assessments'])
+            # The original sheet and release imports predate these source groups. Preserve both as entered.
+            for paper in data['reading_list']:
+                if paper['pmid'] in record_index.FOCUS:
+                    require(not paper['study_ids'], 'Shortlist now has two sources for one paper link')
+                    paper['study_ids'] = [record_index.FOCUS[paper['pmid']]]
     return data

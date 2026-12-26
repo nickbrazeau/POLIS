@@ -298,7 +298,9 @@ def reconcile(d, decisions=None, *, as_of=None):
                     f'Full review predates screening for {key}',
                 )
             status = consensus(full, key)
-            if status[0] == 'unreviewed' and groups.get(key) == LATER:
+            # Only the original first round deferred conventional vaccine records. Once that
+            # extension is released, a reopened record in either round needs new readings.
+            if status[0] == 'unreviewed' and groups.get(key) == LATER and not d['snapshot'].get('assessment_version'):
                 status = ('later', '', '', '')
         else:
             require(not full, f'Full review without resolved advancement for {key}')

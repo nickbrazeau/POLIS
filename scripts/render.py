@@ -157,8 +157,10 @@ def who_decided(d):
     people = d.get('human_readings', 0)
     if not agents_vote(d):
         return 'Nobody has decided on a record yet.' if not d['decisions'] else 'People made the decisions.'
-    checked = f'People have read {fmt(people)} records.' if people else 'No person has checked them.'
-    return f'AI agents made the decisions. {checked}'
+    if people:
+        unit = 'reading' if people == 1 else 'readings'
+        return f'AI agents reviewed the records. People have contributed {fmt(people)} {unit}.'
+    return 'AI agents made the decisions. No person has checked them.'
 
 
 def full_status(d):
@@ -377,8 +379,8 @@ def review_panel(d):
 
 
 def compact(d):
-    """The catalog without the two long vote tables. They stay in their own CSV files."""
-    return {k: v for k, v in d.items() if k not in ('decisions', 'title_screen')}
+    """The votes and per-file digests stay in separate CSV files."""
+    return {k: v for k, v in d.items() if k not in ('decisions', 'title_screen', 'assessment_files')}
 
 
 def render_html(d, figure):
@@ -681,6 +683,8 @@ def main_catalog(d):
         '## Where to start',
         '[13 reports with repeated host data](shortlist.md) · [CSV with sources and decisions](shortlist.csv) · '
         '[Decision on every record](screening.csv). ' + who_decided(d),
+        '[Decisions and agreement](review-findings.md) · [All POLIS IDs](record-index.csv) · '
+        '[Fields by record](assessments.csv) · [Unresolved evidence](follow-up.csv)',
         '## What can be collated first',
         '**Managed** means controlled access. The public record describes restricted files. '
         'A custodian must authorize the proposed use. '
@@ -709,7 +713,7 @@ def main_catalog(d):
             [[k, fmt(v)] for k, v in metrics['database_hits'].items()],
         ),
         f'Independent review has resolved {fmt(flow["included"])} inclusions and {fmt(flow["excluded"])} exclusions at the record level. '
-        f'{fmt(flow["pending"])} records still require a decision. Curated leads and preliminary archive or registry decisions remain separate from formal screening.',
+        f'{fmt(flow["pending"])} records remain open, including unclear and unavailable evidence. Curated leads and preliminary archive or registry decisions remain separate from formal screening.',
         '[Screening progress](review-progress.md) · [Exact queries](../data/review/queries.csv) · [Identifier ledger](../data/review/hits.csv) · '
         '[Search log](../data/review/run.json) · [Trial triage](../data/review/trials.csv) · [Repository triage](../data/review/repository_screen.csv)',
         '[Release appraisals](appraisals.md) · [AI source checks](population-checks.md) · [Population definitions](populations.md) · [Population locators](../data/counts.csv) · [Corrections](../data/review/corrections.csv) · '
@@ -1002,6 +1006,14 @@ def screening_results(d):
             [[r, fmt(reasons.get('screen_' + r, 0)), fmt(reasons.get('full_' + r, 0))] for r in REASONS],
         ),
     ]
+    if d.get('assessments'):
+        lines += [
+            '### Full-evidence findings',
+            '[Decisions and agreement](review-findings.md) · [All assessed records](assessments.csv) · '
+            '[Unresolved records and withheld fields](follow-up.csv) · [Evidence record index](record-index.csv)',
+            'The vote counts below refer to eligibility. The [structured readings](../data/review/history/2026-12-26.6/assessments/readings.csv) '
+            'also preserve third opinions on facts alone. A record may be open because of missing evidence even after all votes were cast.',
+        ]
     if subjects:
         lines += [
             '### What the advanced records are about',
@@ -1209,7 +1221,10 @@ def shortlist_page(d, queue):
     def detail(row):
         order = f'{row["reading_order"]}. ' if row['reading_order'] else ''
         links = [link('PMID ' + row['pmid'], row['report_url'])]
-        links += [link(p, 'evidence.md#' + p) for p in row['study_ids']] or ['New lead']
+        links += [
+            link(p, ('evidence.md#' if p in studies else 'review-findings.md#') + p)
+            for p in row['study_ids']
+        ] or ['New lead']
         links += [link(row['accession'], row['source_url'])]
         if row['trial']:
             links.append(link(row['trial'], row['trial_url']))
@@ -1261,7 +1276,9 @@ def shortlist_page(d, queue):
         'Never add these numbers or read them as enrollment.',
         'Every report with a coverage figure has at least 10 labels, and at least 80% of its labels, with that full '
         'set of visits. We set this preference after inspecting the data. It decides neither eligibility nor risk of bias.',
-        'A decision applies only to its PMID. It does not settle shared participants or permission to reuse the data.',
+        'A decision applies only to its PMID. It does not settle shared participants or permission to reuse the data. '
+        'In the [ID index](record-index.csv), P0101 and P0102 are report groups. Their trial and series links '
+        'are described in the [review findings](review-findings.md).',
         '## Notes on each report',
         'C numbers refer to [reported population claims](../data/counts.csv). They can describe other groups than '
         'those in the series. A public listing does not grant permission to reuse the data.',

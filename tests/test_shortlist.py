@@ -35,7 +35,7 @@ SOURCE = D['snapshot']['search_version']
 RUN = ai_record(DATA, SOURCE)
 QUEUE, _ = s.reconcile(D)
 ACTIVE = sl.active_keys(D)
-TO_READ = [r for r in catalog()['title_screen'] if r['group'] and r['group'] != 'vaccine_other']
+TO_READ = [r for r in catalog()['title_screen'] if r['result'] == 'advance']
 
 
 def edited(table, index, **changes):
@@ -344,8 +344,8 @@ class HumanReview(unittest.TestCase):
         pages = build.products(published)
         used = len(votes) + published['snapshot']['other_reads']
         self.assertIn(f'People have used {used} of the 50 readings', pages['catalog/review-progress.md'])
-        self.assertIn(f'3 of {len(TO_READ)} records read. 1 included', pages['README.md'])
-        self.assertIn(f'People have read {used} records', pages['README.md'])
+        self.assertIn(f'3 of {len(TO_READ):,} records read. 1 included', pages['README.md'])
+        self.assertIn(f'People have contributed {used} readings', pages['README.md'])
         listed = list(csv.DictReader(io.StringIO(pages['catalog/shortlist.csv'])))
         self.assertEqual([r['status'] for r in listed[:4]], ['one_review', 'conflict', 'include', 'unreviewed'])
 

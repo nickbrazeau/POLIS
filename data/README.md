@@ -1,6 +1,6 @@
 # The POLIS data tables
 
-Start with [studies.csv](studies.csv). Each `polis_id` identifies one evidence record. All sources share a single sequence, for example `P0001`, `P0015` and `P0100`. IDs do not rank the evidence or guarantee unique cohorts. A paper can report several arms. A later paper can reuse the same people.
+Start with the [index of POLIS IDs](../catalog/record-index.csv). [studies.csv](studies.csv) describes the 99 initial records with more extensive manual links. [The expanded index](../catalog/review-findings.md#what-does-an-identifier-mean) also includes new report groups and single records. Each `polis_id` identifies one evidence record. All sources share a single sequence, for example `P0001`, `P0015` and `P0100`. IDs do not rank the evidence or guarantee unique cohorts. A paper can report several arms. A later paper can reuse the same people.
 
 The tables here describe the evidence. The [review folder](review/README.md) shows how POLIS found and checked it. The [catalog](../catalog/README.md) is generated from these tables. No participant files, private dashboards, credentials or individual assay values are included.
 

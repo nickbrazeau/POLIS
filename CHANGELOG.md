@@ -1,5 +1,12 @@
 # Release history
 
+## 2026-12-26.6 · Complete both rounds of the record review
+
+- Reconcile two AI readings for each of 1,488 advanced records, including all 591 deferred vaccine records. A third agent examined differences in eligibility and extraction. See [decisions and agreement](catalog/review-findings.md), [unresolved evidence](catalog/follow-up.csv) and [public reading history](data/review/history/2026-12-26.6/assessments/readings.csv).
+- Preserve the interrupted submissions that passed the checks. Replace only invalid or missing readings. Never count a provider stop as a judgment.
+- Give each included report or resource a POLIS ID. Preserve the original 99 entries, add two linked groups and give unmatched records individual addresses. A shared identifier suggests a relationship to check.
+- Add searchable citations, reviewer provenance, extracted fields and filtered CSV export to the offline [catalog](catalog/index.html). Reopening a vote withdraws the associated extraction.
+
 ## 2026-12-26.5 · Audit the initial catalog and its links
 
 - Record two independent AI readings of 99 catalog entries, 21 groups and 71 proposed study and release pairings. A third agent assessed all 104 differing judgments. The [audit](catalog/appraisals.md) preserves each question, reading and public source location.

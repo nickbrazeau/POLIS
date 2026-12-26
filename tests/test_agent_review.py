@@ -236,9 +236,10 @@ class Votes(unittest.TestCase):
 
     def test_records_left_for_later_are_neither_read_nor_waiting(self):
         key = pick('vaccine_other')
-        _, before = s.reconcile(D, [])
+        first_round = {**D, 'snapshot': {k:v for k,v in D['snapshot'].items() if k!='assessment_version'}}
+        _, before = s.reconcile(first_round, [])
         self.assertEqual(before['by_status']['full_later'], before['stages']['later'])
-        _, after = s.reconcile(D, [vote(key, 'AI-E1'), vote(key, 'AI-E2')])
+        _, after = s.reconcile(first_round, [vote(key, 'AI-E1'), vote(key, 'AI-E2')])
         self.assertEqual(after['stages']['later'], before['stages']['later'] - 1)
         self.assertEqual(after['workload']['full']['readings'], before['workload']['full']['readings'])
 

@@ -4,6 +4,13 @@ const db = JSON.parse(el('catalog-data').textContent);
 const stats = db.metrics;
 const index = (rows, key) => Object.fromEntries(rows.map(r => [r[key], r]));
 const studies = index(db.studies, 'polis_id');
+const recordsByID = index(db.record_index || [],'polis_id');
+const assessed = db.assessments || [];
+const activeInclusions = assessed.filter(r=>r.active==='yes' && r.outcome==='include').length;
+const reviewerNote = db.human_readings?
+  `AI agents reviewed the records. People contributed ${db.human_readings} reading(s).`:
+  'AI agents are the reviewers. No person has checked their decisions.';
+const recordsFor = pid => assessed.filter(x=>x.study_ids.includes(pid));
 const aliases = new Map(db.legacy_ids.map(r => [r.previous_id, r.polis_id]));
 const canonical = value => aliases.get(value.toUpperCase()) ?? value;
 const refs = index(db.sources, 'source_id');
@@ -59,10 +66,10 @@ function paperLink(key) {
   return cite(key)+(p?sub(p.short_title)+sub([p.journal,p.published,p.doi].filter(Boolean).join(' · ')):'');
 }
 const cites = ids => `<span class="links">${ids.map(cite).join('')}</span>`;
-const links = ids => ids.map(k => `<button class="idlink" data-open="${e(k)}" title="${e(studies[k].name)}">${e(k)}</button>`).join('');
+const links = ids => ids.map(k => `<button class="idlink" data-open="${e(k)}" title="${e(studies[k]?.name || recordsByID[k]?.name)}">${e(k)}</button>`).join('');
 const tag = name => {
-  const style = ['Documented','Open','Catalogued','Read first'].includes(name) ? 'good'
-    : ['Watch','Candidate','Check terms','Request','Hold','Unresolved','Check linkage','Check labels'].includes(name) ? 'warn'
+  const style = ['Documented','Open','Catalogued','Read first','Included'].includes(name) ? 'good'
+    : ['Watch','Candidate','Check terms','Request','Hold','Unresolved','Check linkage','Check labels','Unclear','Insufficient evidence'].includes(name) ? 'warn'
     : ['Managed','Combined','Pipeline','Registration','Alias','Assigned vaccine'].includes(name) ? 'cool' : 'soft';
   return `<span class="tag ${style}">${e(name)}</span>`;
 };
@@ -91,7 +98,7 @@ const recordText = row => {
   }
   if (row.access==='Managed') strings.push('controlled access');
   if (row.accession) strings.push(geo[row.accession]?.bioproject, geo[row.accession]?.platform);
-  for (const pid of row.study_ids || []) strings.push(studies[pid].name, studies[pid].programme);
+  for (const pid of row.study_ids || []) strings.push(studies[pid]?.name || recordsByID[pid]?.name, studies[pid]?.programme);
   return strings.filter(x => x != null).map(clean).join(' ');
 };
 const searched = new Map();
@@ -105,7 +112,7 @@ const primaryStatus = r => mapped(r.polis_id).length
 const currentReports = db.reading_list.filter(r => r.reading_order);
 const challenges = currentReports.filter(r => r.exposure === 'Challenge').length;
 const stages = {screen:'First screen', full:'Full evidence'};
-const strains = r => [...new Set(r.study_ids.flatMap(k => studies[k].subtype))].sort(byText);
+const strains = r => [...new Set(r.study_ids.flatMap(k => studies[k]?.subtype || []))].sort(byText);
 const auditFields = Object.freeze({
   identity:'Identity', longitudinal_coverage:'Coverage', selection_missingness:'Selection and missingness',
   assay_provenance:'Assay provenance', reporting_consistency:'Reporting consistency', access_provenance:'Access provenance'
@@ -127,6 +134,43 @@ function fieldTrace(row){
 function pairing(row){
   const readings = fieldChecks.get(row.polis_id).filter(x=>x.kind==='link' && x.entity===row.accession);
   return `<details><summary>Evidence · ${fmt(row.disagreements)} adjudicated</summary>${readings.map(fieldTrace).join('')}</details>`;
+}
+const paths = {infection:'Controlled infection',vaccine_then_infection:'Vaccine then infection',vaccine:'Assigned vaccine'};
+const outcomes = {include:'Included',exclude:'Excluded',unclear:'Unclear',unavailable:'Insufficient evidence'};
+const plain = value => String(value || '').replaceAll('_',' ').replaceAll('|',', ');
+const outcomeName = row => row.active==='yes'?outcomes[row.outcome]:'Superseded';
+const uncertainty = r => r.active!=='yes'?'Reopened or changed':
+  ['withheld','inconsistent'].includes(r.extraction)?'Facts withheld':
+  ['unavailable','unclear'].includes(r.outcome)?'Unresolved eligibility':
+  r.outcome==='include'?'With extracted fields':'Excluded';
+function citationLabel(r){
+  return external(r.url,r.database+' '+r.identifier)+sub([r.journal,r.published].filter(Boolean).join(' · '));
+}
+function traceReview(r){
+  const note = [r.seat_1+' · '+outcomes[r.decision_1],r.seat_2+' · '+outcomes[r.decision_2]];
+  if(r.adjudication)note.push('Third reading · '+r.adjudication+' · '+plain(r.settle));
+  return `<details class="evidence-trace"><summary>Readings and sources</summary>
+    ${note.map(n=>sub(n)).join('')}${sub(r.sources)}${sub(r.locator)}
+    ${r.article_id?external('https://pmc.ncbi.nlm.nih.gov/articles/'+r.article_id+'/',r.article_id):''}
+    ${r.doi?external('https://doi.org/'+r.doi,'DOI '+r.doi):''}</details>`;
+}
+function extraction(r){
+  if(r.active!=='yes')return sub('Earlier assessment superseded. Check the current queue.');
+  if(r.outcome!=='include')return e(plain(r.reason) || (r.outcome==='unclear'?'Eligibility needs clarification':'More source material needed'))+(r.duplicate_identifier?sub('Same item as '+r.duplicate_database+' '+r.duplicate_identifier):'');
+  if(['withheld','inconsistent'].includes(r.extraction))return '<b>Facts withheld</b>'+sub('Verify the third opinion before use.');
+  const counts=[r.exposed?'Exposed '+r.exposed:'',r.measured?'Repeated measurements '+r.measured:'',r.visits?r.visits+' visits':''].filter(Boolean);
+  const data=[plain(r.data_access),plain(r.registrations),plain(r.accessions)].filter(Boolean);
+  return e(paths[r.pathway])+sub(plain(r.measures))+sub(counts.join(' · '))+
+    `<details><summary>Reported fields</summary>${sub(plain(r.specimens))}${sub(plain(r.assignment))}${sub(data.join(' · '))}
+    ${r.profile_repeated?sub('Repeated profile · '+plain(r.profile_repeated)):''}
+    ${sub('Extraction · '+r.extraction)}</details>`;
+}
+const linkCaution = r => /registration (conflict|separate|related)|provisional report link/i.test(r.locator)?
+  sub('Check link · '+r.locator):'';
+function reportCard(r) {
+  return `<div class="note">${citationLabel(r)}<p>${e(r.short_title)}</p>${tag(outcomeName(r))} · ${e(r.level)}
+    <div>${extraction(r)}</div>${linkCaution(r)}${traceReview(r)}
+    ${r.related_ids.length?'<p>Shared identifiers · confirm overlap</p>'+links(r.related_ids):''}</div>`;
 }
 const views = {
   shortlist: {
@@ -154,6 +198,19 @@ const views = {
         sub('Subject key · '+r.label_basis),
       e(r.question)+sub(r.population_context)+`<details><summary>Evidence</summary>${e(r.locator)}</details>`
     ],
+  },
+  review: {
+    label:'Full review', rows:assessed, noun:'records', pageSize:50,
+    help:`<strong>One row per advanced record.</strong> AI agents used the best available evidence, sometimes a title or abstract. Reports can describe the same people. CSV export includes all filtered pages. ${external('screening.csv','Current decisions')} include any replacements. ${external('review-findings.md','Methods and findings')}`,
+    placeholder:'Search by POLIS ID, trial, PMID, title, journal or measurement',
+    filters:[filter('All decisions',outcomeName), filter('All exposures',r=>paths[r.pathway]),
+      filter('All source types',r=>r.database),filter('All evidence levels',r=>r.level),
+      filter('All review rounds',r=>'Round '+r.round),filter('All field statuses',uncertainty)],
+    heads:['Source','Title or resource','Review decision','Eligibility and fields','POLIS IDs'],
+    keys:['identifier','short_title',outcomeName,'pathway','study_ids'],
+    cells:r=>[citationLabel(r)+sub('Round '+r.round),e(r.short_title || 'Title unavailable')+sub(r.level)+traceReview(r),
+      tag(outcomeName(r))+sub(r.agreement),extraction(r),links(r.study_ids)+linkCaution(r)+
+      (r.related_ids.length?' <details><summary>Shared IDs</summary>'+sub('Check overlap')+links(r.related_ids)+'</details>':'') || '—']
   },
   studies: {
     label:'Studies', rows:db.studies, noun:'records',
@@ -286,7 +343,7 @@ function linkedStudies(sid) {
     ...db.historical.filter(r=>r.source_id===sid).flatMap(r=>r.study_ids),
   ])].sort();
 }
-let view = 'shortlist', filtered = [], direction = 1, sortKey = null;
+let view = 'shortlist', filtered = [], direction = 1, sortKey = null, pageStart = 0;
 const optionsHTML = (opt) => opt.map(v=>`<option value="${e(v)}">${e(v)}</option>`).join('');
 function table(heads, rows, opts={}) {
   const header = heads.map((h,i)=>{
@@ -302,7 +359,8 @@ function table(heads, rows, opts={}) {
   }).join('');
   return `<div class="tablebox"><table><thead><tr>${header}</tr></thead><tbody>${body}</tbody></table></div>`;
 }
-function filterView(){
+function filterView(keepPage=false){
+  if(keepPage!==true)pageStart=0;
   const v=views[view];
   const term=el('search').value;
   const selected=v.filters.map((_,i)=>el('filter'+i).value);
@@ -319,8 +377,20 @@ function filterView(){
   el('export').disabled=!filtered.length;
   el('counter').innerHTML=`<span role="status" aria-live="polite"><b>${filtered.length}</b> of ${v.rows.length} ${v.noun}</span>`+
     (view==='studies'?'<span>Dataset counts exclude mirrors and companions. Year basis is shown below each year.</span>':'');
+  const visible=v.pageSize?filtered.slice(pageStart,pageStart+v.pageSize):filtered;
+  if(v.pageSize && filtered.length>v.pageSize) {
+    el('counter').innerHTML+=`<span class="paging"><button id="earlier" ${pageStart?'':'disabled'} aria-label="Previous page">←</button>
+      ${fmt(pageStart+1)}–${fmt(pageStart+visible.length)} <button id="later" ${pageStart+visible.length<filtered.length?'':'disabled'} aria-label="Next page">→</button></span>`;
+    for(const [id,sign] of [['earlier',-1],['later',1]]){
+      el(id).onclick=()=>{
+        pageStart+=sign*v.pageSize;
+        filterView(true);
+        el(el(id).disabled?(sign>0?'earlier':'later'):id).focus({preventScroll:true});
+      };
+    }
+  }
   el('results').innerHTML=filtered.length?
-    table(v.heads,filtered.map(v.cells),{sortable:true,studies:view==='studies'}):
+    table(v.heads,visible.map(v.cells),{sortable:true,studies:view==='studies'}):
     `<div class="empty"><b>No matching records</b><button class="linkbutton" data-tab="${view}">Clear filters</button></div>`;
 }
 function buildFilters(v) {
@@ -343,13 +413,24 @@ const narrow = matchMedia('(max-width:520px)');
 function setPlaceholder(){
   if(!el('search')) return;
   const short = {shortlist:'Study, ID or profile',studies:'Study or ID',counts:'Study, group or claim',releases:'Study or accession',sources:'Name or DOI',
-    appraisals:'Study, ID or judgment',collation:'Accession or next step',history:'Author or title',trials:'Trial ID or reason',archive:'DOI or accession'};
+    review:'ID, trial, title or assay',appraisals:'Study, ID or judgment',collation:'Accession or next step',history:'Author or title',trials:'Trial ID or reason',archive:'DOI or accession'};
   el('search').placeholder = narrow.matches && short[view] ? short[view] : views[view].placeholder;
 }
 narrow.addEventListener('change',setPlaceholder);
 function showStudy(pid){
   const r=studies[pid];
-  if (!r) return;
+  if (!r) {
+    const entry=recordsByID[pid];
+    if(!entry)return;
+    el('drawerid').textContent=pid+'   /   '+entry.type;
+    el('detailBody').innerHTML=`<h2 id="detailHeading">${e(entry.name)}</h2>
+      <p class="help">AI readings of records. A shared identifier alone cannot establish a common arm or a unique person.</p>
+      ${recordsFor(pid).map(reportCard).join('')}`;
+    if(!inspector.open)inspector.showModal();
+    inspector.scrollTop=0;
+    el('close').focus({preventScroll:true});
+    return;
+  }
   const counts=claims.filter(x=>x.study_ids.includes(pid)), related=byStudy('overlaps',pid), files=resources(pid);
   const reqs=byStudy('requests',pid), trials=byStudy('trials',pid);
   const h=hr[pid], pr=protocols[pid];
@@ -378,6 +459,8 @@ function showStudy(pid){
     if(appraised.length)content+='<details><summary>Study and release links ('+appraised.length+')</summary>'+notes(appraised,x=>
       keyLink(x)+pairs(Object.fromEntries(Object.entries(auditFields).map(([k,label])=>[label,judgement(x[k])])))+pairing(x))+'</details>';
   }
+  const reviewed = recordsFor(pid);
+  if(reviewed.length)content+=`<details><summary>Reviewed sources (${reviewed.length})</summary><p class="help">A catalog citation can refer to several groups. Check each source.</p>${reviewed.map(reportCard).join('')}</details>`;
   const check=vaccineEvidence[pid];
   if(check)content+='<h3>Assigned vaccination</h3>'+pairs({
     'Assignment':e(check.assignment_locator),'Repeated measure':e(check.repeated_measure),
@@ -453,10 +536,11 @@ function showMethods(){
     <p>${external(reviewURL('docs/protocol.md'),'Review protocol')} · ${external(reviewURL('docs/ai-and-governance.md'),'AI and responsibilities')} · ${external(reviewURL('catalog/screening.csv'),'Screening queue')} · ${external(reviewURL('docs/update.md'),'Reproduction guide')}</p>
     <h3>What screening involves</h3>
     <p>${fmt(stats.raw_search_hits)} query matches reduce to ${fmt(stats.distinct_hits)} distinct database identifiers. Other routes add ${fmt(db.review_status.supplemental)}. The ${fmt(db.review_status.records)} records include citations, registrations and repository listings. A study can have several records.</p>
-    <p><strong>AI agents are the reviewers. No person has checked their decisions.</strong>
-    Two agents judged each available title and summary. Records that either agent kept went on. Two other agents judge the full evidence separately, and a third settles disagreements.
-    So far ${fmt(db.review_status.stages.screening_excluded)} records were excluded on title and summary, and ${fmt(db.review_status.stages.full_attempt_recorded)} were read on full evidence.
-    ${fmt(db.review_status.included)} are included. ${fmt(db.review_status.stages.later)} vaccine trials with conventional outcomes are not assessed in this round. Sensitivity is unknown.</p>
+    <p><strong>${reviewerNote}</strong>
+    Two readers assessed available titles and summaries. Records retained after screening received two full-evidence readings and a third opinion on differences. A full-evidence reading can rely on partial text.
+    ${fmt(db.review_status.stages.screening_excluded)} records were excluded on title and summary, and ${fmt(db.review_status.stages.full_attempt_recorded)} were read on full evidence.
+    ${fmt(db.review_status.included)} are included. ${fmt(db.review_status.stages.unclear)} are unclear and ${fmt(db.review_status.stages.unavailable)} lack enough evidence. Sensitivity is unknown.</p>
+    <p><button class="linkbutton" data-tab="review">Browse the full review</button> · ${external('review-findings.md','Evidence and agreement')} · ${external('record-index.csv','Index of all POLIS IDs')}</p>
     <p>The <button class="linkbutton" data-tab="shortlist">${currentReports.length} shortlisted reports</button> are a starting point. They have the best-labeled open series that we know.</p>
     <p>The screening CSV gives the decision for every record. The ${external(reviewURL('data/review/README.md'),'review folder guide')} explains the columns and the vote ledger. Trial and repository notes are preliminary. See the ${external(reviewURL('docs/vaccination.md'),'vaccine screening examples')} and ${external(reviewURL('data/README.md'),'data and access definitions')}.</p>
     <h3>Repository decisions</h3>${pairs(stats.repository_decisions)}
@@ -547,10 +631,10 @@ const catalogStats=[
 const shortlistStats=[
   [challenges,'challenge reports','shortlist','challenge'],
   [currentReports.length-challenges,'vaccine reports','shortlist','vaccine'],
-  [db.review_status.included,'records included','methods','']
+  [activeInclusions,'active AI inclusions','review','included']
 ];
 const presets={
-  open:{0:'Dataset',1:'Open'}, documented:{0:'Documented'},
+  included:{0:'Included'}, open:{0:'Dataset',1:'Open'}, documented:{0:'Documented'},
   challenge:{1:'Challenge'}, vaccine:{1:'Vaccine'}
 };
 function showStats(name) {
@@ -594,8 +678,9 @@ function openLocation(){
   const fragment=canonical(location.hash.slice(1));
   if(fragment==='main')return;
   if(inspector.open)inspector.close();
-  changeView(Object.hasOwn(views,fragment)?fragment:Object.hasOwn(studies,fragment)?'studies':'shortlist');
-  if(Object.hasOwn(studies,fragment))showStudy(fragment);
+  const isRecord=Object.hasOwn(recordsByID,fragment);
+  changeView(Object.hasOwn(views,fragment)?fragment:Object.hasOwn(studies,fragment)?'studies':isRecord?'review':'shortlist');
+  if(Object.hasOwn(studies,fragment)||isRecord)showStudy(fragment);
 }
 window.addEventListener('hashchange',openLocation);
 openLocation();

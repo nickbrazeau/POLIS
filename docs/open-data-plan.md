@@ -1,6 +1,6 @@
 # Collating public influenza host data
 
-The first deliverable is **a reproducible manifest for the four influenza subsets of GSE73072**. A reviewer should be able to explain every retained or excluded record using public evidence, identify the permitted uses of the source, and reproduce the aggregate totals. A person-level pooled dataset is a later deliverable.
+The first deliverable was **a reproducible manifest for the four influenza subsets of GSE73072**. A reviewer should be able to explain every retained or excluded record using public evidence, identify the permitted uses of the source, and reproduce the aggregate totals. The [host data companion](host-data-protocol.md) now builds a local matrix from 13 series. It preserves source scales and within-series labels. There is no cross-study participant census, comparable effect estimate or public redistribution of measurements.
 
 [Prioritized worklist](../catalog/collation.csv) · [Full release ledger](../data/releases.csv) · [Study evidence](../catalog/evidence.md) · [Screening progress](../catalog/review-progress.md)
 

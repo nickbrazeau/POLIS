@@ -64,6 +64,12 @@ main:focus {outline:none}
 #reset {padding:9px 5px; color:var(--teal); font-size:14px; font-weight:600}
 #reset:disabled {cursor:default; color:#687973; font-weight:400}
 #counter {margin:16px 0 11px; font-size:13px; color:var(--dim)}
+.paging {display:inline-flex; align-items:center; gap:9px; white-space:nowrap; font-variant-numeric:tabular-nums}
+.paging button {background:white; border:1px solid var(--line); padding:3px 12px; border-radius:7px; color:var(--teal); font-size:18px}
+.paging button:disabled {color:var(--dim); opacity:.55; cursor:default}
+#counter:has(.paging) {flex-wrap:wrap; justify-content:space-between}
+.evidence-trace a {display:block; overflow-wrap:anywhere}
+.inner,.note {overflow-wrap:anywhere}
 #counter:empty {display:none}
 #counter b {color:var(--ink)}
 .tablebox {border:1px solid var(--line); border-radius:12px; overflow:hidden; background:#fff}
@@ -237,7 +243,9 @@ footer span:first-child {font-family:var(--mono)}
   select {padding-right:6px}
   #explanation {font-size:13px; margin-bottom:12px}
   #counter {margin-top:8px}
-  #counter span+span {display:none}
+  #counter span+span:not(.paging) {display:none}
+  #counter .paging {width:100%; gap:12px; justify-content:space-between; margin-top:6px}
+  #counter .paging button {min-width:42px; min-height:40px}
   #reset {padding:6px 4px}
   .filterbar:has(#filter5) #reset {grid-column:2; justify-self:end}
   .filterbar:has(#filter5) {margin-bottom:-41px}

@@ -179,7 +179,8 @@ def verify(page, width, deep=False):
             selected = list(csv.DictReader(handle))
         assert [r['pmid'] for r in selected] == [r['pmid'] for r in active]
     numbers = page.locator('.stats b').all_inner_texts()
-    assert numbers == [str(n) for n in (kinds['Challenge'], kinds['Vaccine'], DATA['review_status']['included'])]
+    live = sum(r['active']=='yes' and r['outcome']=='include' for r in DATA['assessments'])
+    assert numbers == [str(n) for n in (kinds['Challenge'], kinds['Vaccine'], live)]
     page.locator('[data-preset="vaccine"]').click()
     assert rows() == kinds['Vaccine'] and page.locator('#filter0').input_value() == 'Current list'
     page.locator('[data-preset="challenge"]').click()
@@ -192,7 +193,12 @@ def verify(page, width, deep=False):
     layout()
     page.locator('#reset').click()
     search('NCT01910519')
-    assert rows() == 1 and 'New lead' in page.locator('#results').inner_text()
+    assert rows() == 1 and 'P0101' in page.locator('#results').inner_text()
+    page.locator('#results [data-open="P0101"]').click()
+    assert page.locator('#detailBody .note').count() == 3
+    assert 'GSE102012' in page.locator('#detailBody').inner_text()
+    layout()
+    page.keyboard.press('Escape')
     page.locator('#results details summary').click()
     assert 'Data and Code' in page.locator('#results').inner_text()
     assert page.locator('#results a[href*="NCT01910519"]').count() == 1
@@ -207,6 +213,39 @@ def verify(page, width, deep=False):
     page.locator('#results [data-open="P0002"]').click()
     assert page.locator('#detail').is_visible()
     page.keyboard.press('Escape')
+    page.locator('[data-preset="included"]').click()
+    assert page.locator('#filter0').input_value() == 'Included' and rows() == 50
+    included = [r for r in DATA['assessments'] if r['active'] == 'yes' and r['outcome'] == 'include']
+    assert int(page.locator('#counter b').inner_text()) == len(included)
+    first = page.locator('#results tbody tr').first.inner_text()
+    page.locator('#later').click()
+    assert '51–100' in page.locator('.paging').inner_text()
+    assert page.locator('#results tbody tr').first.inner_text() != first
+    if deep:
+        with save('#export').open(encoding='utf-8-sig', newline='') as handle:
+            entries = list(csv.DictReader(handle))
+        assert [(r['database'], r['identifier']) for r in entries] == [
+            (r['database'], r['identifier']) for r in included
+        ]
+    layout()
+    page.locator('#earlier').click()
+    assert page.locator('#results tbody tr').first.inner_text() == first
+    page.locator('#filter5').select_option('Facts withheld')
+    assert rows() == sum(r['extraction'] in ('withheld', 'inconsistent') for r in included)
+    page.locator('#reset').click()
+    assert int(page.locator('#counter b').inner_text()) == len(DATA['assessments'])
+    page.locator('#later').click()
+    page.locator('#filter2').select_option('PubMed')
+    assert '1–50' in page.locator('.paging').inner_text()
+    search('36496417')
+    assert rows() == 1 and 'P0102' in page.locator('#results').inner_text()
+    page.locator('#results .evidence-trace summary').click()
+    detail = page.locator('#results .evidence-trace').inner_text()
+    assert 'AI-' in detail and 'undefined' not in detail and 'DOI' in detail
+    layout()
+    tab('review')
+    page.locator('#filter0').select_option('Unclear')
+    assert int(page.locator('#counter b').inner_text()) == DATA['review_status']['stages']['unclear']
     tab('studies')
     assert rows() == len(DATA['studies'])
     if width > 900:
@@ -419,6 +458,12 @@ def verify(page, width, deep=False):
         assert queries == [{**r, 'hits': str(r['hits'])} for r in DATA['queries']]
         page.locator('#results [data-tab="archive"]').click()
         assert rows() == len(DATA['repository_screen'])
+    page.goto(CATALOG + '#P0103')
+    page.locator('#detail[open]').wait_for()
+    assert page.locator('#drawerid').inner_text().startswith('P0103')
+    assert page.locator('#detailBody .note').count() == 1
+    layout()
+    page.locator('#close').click()
     page.goto(CATALOG + '#P007')
     page.locator('#detail[open]').wait_for()
     assert page.locator('#drawerid').inner_text().startswith('P0007')

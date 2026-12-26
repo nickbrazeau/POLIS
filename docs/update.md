@@ -29,6 +29,17 @@ The catalog version may advance without a new search. Preserve the archived [sou
 
 Run `python3 scripts/sample_sheets.py` for live aggregate comparisons, or pass selected accessions. Check changed totals, new visits, missing group labels and series overlap before revising a preference. Keep all published and retired votes traceable. A new queue needs separate routing and evidence checks before assigning new work. List a report only if both first AI readers advanced it, because a listed report skips the human first screen. Do not copy a previous routing result onto changed keys. Archive the previous prioritization and document changes in the [release history](../CHANGELOG.md).
 
+### Preserve a full-evidence edition
+
+The [reading history](../data/review/history/2026-12-26.6/assessments/readings.csv) captures both rounds. Keep `assessment_version` in the snapshot when reopening an assessed record. It pins this archive and prevents second-round vaccine records from returning to historical deferral. A clean checkout can replay the selection and extraction rules without any model access. The public [file index](../data/review/history/2026-12-26.6/assessments/files.csv) provides digests. Only the custodian with the private submissions and evidence can rerun the quotation and material checks. From the original release checkout, use a new staging path under `.work` for each run.
+
+```sh
+python3 scripts/collect_reviews.py .work/agent-review .work/continuation .work/recheck
+python3 scripts/record_index.py .work/recheck .work/reviewer/review-2026-12-23.1/materials.csv
+```
+
+The second command refreshes PubMed citations and their capture times. Compare the results with the [released citation table](../data/review/history/2026-12-26.6/assessments/citations.csv) before promotion. Do not renumber published IDs. For a new frame, save a new source archive, retire outdated votes explicitly and carry forward the existing assignments before allocating new IDs. Keep the previously frozen frame for historical replays. Recompute the outputs, review the differences and run all checks in a separate checkout. [Reopen a record](../CONTRIBUTING.md#check-or-overturn-a-decision) to remove a current decision while retaining its history.
+
 ## 2. Capture the next search
 
 The proposed schedule is quarterly and event-driven. Start from a passing checkout. Record the prior commit, reason for the run, protocol version, UTC date and responsible reviewer. Run all searches even when looking for changes since a given date. Indexes can add older papers or revise existing records.

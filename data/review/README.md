@@ -7,10 +7,16 @@ This folder is the **audit trail** for the public [study catalog](../studies.csv
 AI agents do, under [protocol 1.4](../../docs/protocol.md#independent-screening). **No person has checked their decisions.** [reviewers.csv](reviewers.csv) lists each agent with its provider, model, settings, role and instructions.
 
 1. **Titles and summaries.** Two agents read every record with text. Two agents read the 1,999 that were left a second time. [title_screen.csv](title_screen.csv) holds all four answers and the outcome. A record is excluded only when both agents of one reading rule it out.
-2. **Full evidence.** Two agents judge each remaining record separately, and a third settles disagreements. Each vote is one row in [decisions.csv](decisions.csv).
-3. **Second round.** Records initially tagged as assigned vaccination with conventional outcomes stay `later` until a full-evidence vote is received. The [extension](../../docs/review-extension.md) uses the same eligibility criteria.
+2. **Full evidence.** Two agents assessed each of the 1,488 remaining records separately. A third agent settled differences. Each eligibility vote is one row in [decisions.csv](decisions.csv).
+3. **Second round.** All 591 records initially tagged as assigned vaccination with conventional outcomes received the [same review](../../docs/review-extension.md) as the first 897. The `later` code describes the historical first round only. After publication of both rounds, a reopened vaccine record reappears in the active worksheet.
 
 A decision applies to one database record. A study can have a paper, a registration and several deposits. People can [check or overturn any decision](../../CONTRIBUTING.md#check-or-overturn-a-decision).
+
+## Reading the evidence behind a decision
+
+[Findings and agreement](../../catalog/review-findings.md) reports the basis of each reading, including unavailable text. For one record, filter the [assessments](../../catalog/assessments.csv) by `database` and `identifier`. Use the same two fields in the [historical structured readings](history/2026-12-26.6/assessments/readings.csv) and [file index](history/2026-12-26.6/assessments/files.csv). A third opinion on facts alone has no eligibility vote. An included record can have its facts withheld. The [follow-up list](../../catalog/follow-up.csv) includes all such records, ambiguous decisions and missing evidence.
+
+[Source links](history/2026-12-26.6/assessments/records.csv) keep the existing assignments and identify new report groups and individual sources. See [how identifiers work](../../catalog/review-findings.md#what-does-an-identifier-mean). The [field dictionary](../../docs/data-dictionary.md#full-evidence-records) describes the public columns.
 
 ## What screening.csv does
 

@@ -7,17 +7,17 @@ These citations were known during development and some were added directly. The 
 
 | Source | Year | Citations | General | Vaccine only¹ | Targeted only | Other only | Missing | Included at review |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Carrat | Before 1990 | 41 | 27 | 0 | 3 | 11 | 0 | 0 |
-| Carrat | 1990–2009 | 31 | 25 | 0 | 4 | 2 | 0 | 0 |
-| Carrat | All years | 72 | 52 | 0 | 7 | 13 | 0 | 0 |
-| Adams-Phipps | Before 1990 | 25 | 22 | 0 | 0 | 3 | 0 | 0 |
-| Adams-Phipps | 1990–2009 | 18 | 17 | 0 | 0 | 1 | 0 | 0 |
-| Adams-Phipps | 2010 onward | 13 | 11 | 0 | 0 | 2 | 0 | 0 |
-| Adams-Phipps | All years | 56 | 50 | 0 | 0 | 6 | 0 | 0 |
-| Combined | Before 1990 | 52 | 36 | 0 | 3 | 13 | 0 | 0 |
-| Combined | 1990–2009 | 38 | 31 | 0 | 4 | 3 | 0 | 0 |
-| Combined | 2010 onward | 13 | 11 | 0 | 0 | 2 | 0 | 0 |
-| Combined | All years | 103 | 78 | 0 | 7 | 18 | 0 | 0 |
+| Carrat | Before 1990 | 41 | 27 | 0 | 3 | 11 | 0 | 19 |
+| Carrat | 1990–2009 | 31 | 25 | 0 | 4 | 2 | 0 | 25 |
+| Carrat | All years | 72 | 52 | 0 | 7 | 13 | 0 | 44 |
+| Adams-Phipps | Before 1990 | 25 | 22 | 0 | 0 | 3 | 0 | 18 |
+| Adams-Phipps | 1990–2009 | 18 | 17 | 0 | 0 | 1 | 0 | 13 |
+| Adams-Phipps | 2010 onward | 13 | 11 | 0 | 0 | 2 | 0 | 12 |
+| Adams-Phipps | All years | 56 | 50 | 0 | 0 | 6 | 0 | 43 |
+| Combined | Before 1990 | 52 | 36 | 0 | 3 | 13 | 0 | 28 |
+| Combined | 1990–2009 | 38 | 31 | 0 | 4 | 3 | 0 | 28 |
+| Combined | 2010 onward | 13 | 11 | 0 | 0 | 2 | 0 | 12 |
+| Combined | All years | 103 | 78 | 0 | 7 | 18 | 0 | 68 |
 
 ¹ Each citation enters the first matching route from left to right. General means pm1–pm6, vaccine means vp1 or vp2 without a general hit, targeted means pm7 or pm8 without either discovery route, and other includes manually cited sources. Included is a separate decision column. Citations indexed only outside PubMed stay in the denominator.
 
@@ -25,23 +25,23 @@ These citations were known during development and some were added directly. The 
 
 | Record | Year | Source set | Route | Decision |
 | --- | --- | --- | --- | --- |
-| [PMID5918954](https://pubmed.ncbi.nlm.nih.gov/5918954/) | 1966 | Carrat | other route only | unreviewed |
-| [PMID4286006](https://pubmed.ncbi.nlm.nih.gov/4286006/) | 1966 | Carrat | other route only | unreviewed |
-| [PMID5907488](https://pubmed.ncbi.nlm.nih.gov/5907488/) | 1966 | Carrat | other route only | unreviewed |
-| [PMID4915518](https://pubmed.ncbi.nlm.nih.gov/4915518/) | 1970 | Carrat | other route only | unreviewed |
-| [PMID4120640](https://pubmed.ncbi.nlm.nih.gov/4120640/) | 1973 | Carrat | other route only | unreviewed |
-| [PMID4475057](https://pubmed.ncbi.nlm.nih.gov/4475057/) | 1974 | Carrat | other route only | later |
-| [PMID7216417](https://pubmed.ncbi.nlm.nih.gov/7216417/) | 1980 | Carrat | other route only | unreviewed |
+| [PMID5918954](https://pubmed.ncbi.nlm.nih.gov/5918954/) | 1966 | Carrat | other route only | unavailable |
+| [PMID4286006](https://pubmed.ncbi.nlm.nih.gov/4286006/) | 1966 | Carrat | other route only | unavailable |
+| [PMID5907488](https://pubmed.ncbi.nlm.nih.gov/5907488/) | 1966 | Carrat | other route only | unavailable |
+| [PMID4915518](https://pubmed.ncbi.nlm.nih.gov/4915518/) | 1970 | Carrat | other route only | unavailable |
+| [PMID4120640](https://pubmed.ncbi.nlm.nih.gov/4120640/) | 1973 | Carrat | other route only | unavailable |
+| [PMID4475057](https://pubmed.ncbi.nlm.nih.gov/4475057/) | 1974 | Carrat | other route only | unavailable |
+| [PMID7216417](https://pubmed.ncbi.nlm.nih.gov/7216417/) | 1980 | Carrat | other route only | include |
 | [PMID7425858](https://pubmed.ncbi.nlm.nih.gov/7425858/) | 1980 | Carrat | other route only | exclude |
-| [PMID7251144](https://pubmed.ncbi.nlm.nih.gov/7251144/) | 1981 | Carrat and Adams-Phipps | other route only | later |
-| [PMID7085075](https://pubmed.ncbi.nlm.nih.gov/7085075/) | 1982 | Carrat | other route only | unreviewed |
-| [PMID6531960](https://pubmed.ncbi.nlm.nih.gov/6531960/) | 1984 | Adams-Phipps | other route only | unreviewed |
-| [PMID3973422](https://pubmed.ncbi.nlm.nih.gov/3973422/) | 1985 | Carrat | other route only | unreviewed |
-| [PMID4056002](https://pubmed.ncbi.nlm.nih.gov/4056002/) | 1985 | Adams-Phipps | other route only | later |
-| [PMID1551982](https://pubmed.ncbi.nlm.nih.gov/1551982/) | 1992 | Carrat | other route only | unreviewed |
-| [PMID8335984](https://pubmed.ncbi.nlm.nih.gov/8335984/) | 1993 | Carrat | other route only | unreviewed |
-| [PMID8163832](https://pubmed.ncbi.nlm.nih.gov/8163832/) | 1994 | Adams-Phipps | other route only | unreviewed |
-| [PMID29567461](https://pubmed.ncbi.nlm.nih.gov/29567461/) | 2018 | Adams-Phipps | other route only | unreviewed |
-| [PMC6810285](https://pmc.ncbi.nlm.nih.gov/articles/PMC6810285/) | 2019 | Adams-Phipps | other route only | unreviewed |
+| [PMID7251144](https://pubmed.ncbi.nlm.nih.gov/7251144/) | 1981 | Carrat and Adams-Phipps | other route only | unavailable |
+| [PMID7085075](https://pubmed.ncbi.nlm.nih.gov/7085075/) | 1982 | Carrat | other route only | unavailable |
+| [PMID6531960](https://pubmed.ncbi.nlm.nih.gov/6531960/) | 1984 | Adams-Phipps | other route only | include |
+| [PMID3973422](https://pubmed.ncbi.nlm.nih.gov/3973422/) | 1985 | Carrat | other route only | unavailable |
+| [PMID4056002](https://pubmed.ncbi.nlm.nih.gov/4056002/) | 1985 | Adams-Phipps | other route only | unavailable |
+| [PMID1551982](https://pubmed.ncbi.nlm.nih.gov/1551982/) | 1992 | Carrat | other route only | unavailable |
+| [PMID8335984](https://pubmed.ncbi.nlm.nih.gov/8335984/) | 1993 | Carrat | other route only | include |
+| [PMID8163832](https://pubmed.ncbi.nlm.nih.gov/8163832/) | 1994 | Adams-Phipps | other route only | exclude |
+| [PMID29567461](https://pubmed.ncbi.nlm.nih.gov/29567461/) | 2018 | Adams-Phipps | other route only | include |
+| [PMC6810285](https://pmc.ncbi.nlm.nih.gov/articles/PMC6810285/) | 2019 | Adams-Phipps | other route only | unavailable |
 
 [Search validation](../docs/search-validation.md) · [Earlier reviews and links](../data/historical.csv) · [Review progress](review-progress.md)

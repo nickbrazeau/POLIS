@@ -2,6 +2,8 @@
 
 **Draft · revised 25 December 2026**
 
+This document preserves the proposal as of 25 December. Use [protocol 1.4](protocol.md), the [continuation rules](review-continuation.md) and the [published findings](../catalog/review-findings.md) to interpret the completed AI readings. Only the dated decisions in force apply to this edition.
+
 The owner amended the exposure criterion on 23 December. The [current protocol](protocol.md) retains that exposure rule and adopts a focused reading list. The proposed review procedures below await review, approval and registration of prospective work. The [public review log](../catalog/review-progress.md) starts with a retrospectively assembled evidence map. No person is named by inference. The owner will provide consenting names and roles.
 
 ## Decision record

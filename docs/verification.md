@@ -1,8 +1,15 @@
 # Verification and maintenance record
 
-**Edition 2026-12-25.1 · 25 December 2026 UTC** · [Changes](../CHANGELOG.md) · [Reporting gaps](reporting.md) · [Running the checks](update.md)
+**Edition 2026-12-26.6 · 26 December 2026 UTC** · [Changes](../CHANGELOG.md) · [Reporting gaps](reporting.md) · [Running the checks](update.md)
 
-The edition is a proposed amendment to a public evidence map. A clean rebuild establishes that the files agree. It does not verify every factual judgment in them. No scheduled maintenance cycles, formal votes, protocol registration, consented appointments, release DOI or permissions for reuse are claimed.
+The edition is a proposed amendment to a public evidence map. A clean rebuild establishes that the files agree. It does not verify every factual judgment in them. Only AI agents have voted. There is no prospective registration, human sign-off, release DOI or blanket permission for reuse.
+
+## Checks added on 26 December
+
+- Rerun the [searches](../data/review/run.json), compare identifier sets, and preserve supplementary occurrences. [Historical coverage](../catalog/historical-coverage.md) describes the sources used during search design.
+- Replay two full-evidence readings per advanced record and every required third reading from the [structured archive](../data/review/history/2026-12-26.6/assessments/readings.csv). Check active decisions against eligible roles, source keys, dates, locators and eligibility consensus. Reject altered votes, duplicate chains, missing citations and stale assignments. An active vote change withdraws the original extraction. Reopened records in either round reappear in reviewer worksheets. See [results and limitations](../catalog/review-findings.md).
+- Replay the [population checks](../catalog/population-checks.md) and [study and release appraisals](../catalog/appraisals.md), including third readings. Separately verify the [host matrix and source manifests](host-data-protocol.md). Only aggregate checks run in a clean public checkout.
+- The browser test covers pagination, filtered export across pages, record links, reading details, provisional groups, label checks and unresolved decisions. The earlier verification notes below retain their original scope.
 
 ## Reproduce the evidence
 

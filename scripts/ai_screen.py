@@ -438,8 +438,13 @@ def known_records(d):
     """Queue records that preliminary curation ties to a catalog entry.
 
     Two exclusions never set one aside. Their routes are a development check, never validation."""
-    frame = candidates(d)
     documented = {s['polis_id'] for s in d['studies'] if s['disposition'] == 'Documented'}
+    return {k: 'documented' if v & documented else 'other' for k, v in sorted(linked_studies(d).items())}
+
+
+def linked_studies(d):
+    """Direct inventory links used by title screening. Citations do not prove study identity."""
+    frame = candidates(d)
     cited, linked = {}, {}
 
     def link(key, studies):
@@ -470,7 +475,7 @@ def known_records(d):
             link((row['database'], row['identifier']), releases[row['accession']])
     for row in d['additional']:
         link((row['database'], row['identifier']), cited.get(row['source_id'], ()))
-    return {k: 'documented' if v & documented else 'other' for k, v in sorted(linked.items())}
+    return linked
 
 
 def check_flags(d, rows, cache=None):

@@ -346,6 +346,6 @@ def published(d, folder=FOLDER):
     # Reopening is allowed, but changing a historical AI vote in place is not.
     allowed = {tuple(v[k] for k in screen.FIELDS) for v in original}
     for v in d['decisions']:
-        if v['reviewer'] in {code for seats in a.READERS for code in seats} | {a.THIRD}:
+        if not screen.human_code(v['reviewer']):
             require(tuple(v[k] for k in screen.FIELDS) in allowed, 'Unrecognized or altered agent vote')
     return current_rows(rows, original, d['decisions']), files

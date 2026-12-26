@@ -14,7 +14,7 @@ Two pairs of AI agents read the titles and summaries of the queue on 23 and 25 D
 | Excluded in the second reading | 516 | Both models found no exposure given by a study (493), or both called the record a review (23). |
 | Advanced | 1,488 | 461 on controlled infection, 868 on assigned vaccines, 154 with an unclear exposure and 5 without text. |
 
-All counts are **source records**. A report, registration, deposit, mirror and reanalysis can concern the same people. Of the 868 vaccine records, 591 mention only conventional outcomes and wait for a later round.
+All counts are **source records**. A report, registration, deposit, mirror and reanalysis can concern the same people. Of the 868 vaccine records, 591 appeared to mention only conventional outcomes. They received two separate readings in the [second round](review-extension.md). The [full review](../catalog/review-findings.md) uses evidence beyond the title whenever available.
 
 ### First reading
 
@@ -42,9 +42,9 @@ The list is a **curated selection** from these leads. We set the preferences aft
 4. **Serial coverage.** Require at least 10 distinct labels with a reference visit and at least two different later visits, representing at least 80% of usable labels in that series. The denominator includes people appearing only once. Reference and later visits use separate lists of source values. A reference value does not guarantee a pre-intervention measurement. Verify its timing against the report.
 5. **Study identity.** Start with the Duke, ITS and Oxford reports, where the groups are clearest. Next come four reports with returning volunteers, mixed protocols, a registration discrepancy or a patient number that restarts in each group. Keep companion series separate. Resolve missing or changing group labels, overlap and the identity of the exposure before collation.
 6. **Missing keys.** Two challenge reports have open data but no confirmed public key to people and visits. We list them without a coverage figure. Both reports describe repeated measurements, and one profiled 114 people, more than any other report on the list. A later check should look for the key.
-7. **Assigned vaccine.** Four trials follow. They are examples from a much larger group, not a complete set. Two are new leads without a POLIS ID. A nasal vaccine trial stays in reserve, because its expression series has only two visits.
+7. **Assigned vaccine.** Four trials follow. They are examples from a much larger group, not a complete set. The two that originally lacked IDs now have [P0101 and P0102](../catalog/review-findings.md#P0101) for their linked reports, trials and series. A nasal vaccine trial stays in reserve, because its expression series has only two visits.
 
-**Other influenza vaccines count.** The two new leads test an H5N1 vaccine and a chimeric vaccine. Protocol 1.2 left open whether such vaccines qualify. Protocol 1.4 includes any influenza vaccine that a study gives, labeled by type.
+**Other influenza vaccines count.** The two additional reports concern an H5N1 vaccine and a chimeric vaccine. Protocol 1.2 left open whether such vaccines qualify. Protocol 1.4 includes any influenza vaccine that a study gives, labeled by type.
 
 A public sheet makes verification feasible. It cannot establish low risk of bias, complete follow-up, comparability across groups or permission to pool data. The [appraisal domains](protocol.md#extraction-appraisal-and-synthesis) still apply. A study with two visits or restricted data can remain eligible. Labels may identify people imperfectly, and one label can represent an episode instead of a person. Keep raw row counts, person–visit pairs, label counts and enrollment distinct.
 
