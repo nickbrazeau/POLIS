@@ -106,6 +106,31 @@ class Benchmark(unittest.TestCase):
             with self.assertRaises(ValueError):
                 b.confirmed([record(1), invalid], TRAIN, DAY)
 
+    def test_vaccine_search_hits_count_once_and_unknown_routes_fail(self):
+        primary = [r for r in D['hits'] if r['database'] == 'PubMed']
+        only = [r for r in primary if set(r['query_ids']) <= {'vp1', 'vp2'}]
+        self.assertEqual(len(only), 314)
+        self.assertEqual(sum(len(r['query_ids']) == 2 for r in only), 3)
+        cases = [record(i, pmid=r['identifier']) for i, r in enumerate(only)]
+        report = b.evaluate(D, cases, [], set(), DAY)
+        stats = report['summary']['overall']
+        for field in ('discovery', 'all_pubmed', 'combined'):
+            self.assertEqual(stats[field]['found'], len(only))
+        self.assertEqual(stats['unique_targeted'], 0)
+        for actual, hit in zip(report['by_report'], only):
+            self.assertEqual(actual['routes'], sorted(hit['query_ids']))
+        mixed = {**only[0], 'query_ids': ['vp1', next(q['query_id'] for q in D['queries']
+                 if q['database'] == 'PubMed' and q['purpose'] == 'targeted follow-up')]}
+        check = b.evaluate({**D, 'hits': [mixed]}, cases[:1], [], set(), DAY)
+        self.assertEqual(check['by_report'][0]['routes'], sorted(mixed['query_ids']))
+        self.assertEqual(check['summary']['overall']['unique_targeted'], 0)
+        with self.assertRaisesRegex(ValueError, 'indexability'):
+            b.evaluate(D, [{**cases[0], 'pubmed_indexed': 'no'}], [], set(), DAY)
+        for change in [dict(queries=[*D['queries'], dict(query_id='new', database='PubMed', purpose='unexpected')]),
+                       dict(hits=[{**only[0], 'query_ids': ['wrong']}])]:
+            with self.assertRaisesRegex(ValueError, 'Unrecognized PubMed'):
+                b.evaluate({**D, **change}, cases, [], set(), DAY)
+
     def test_separate_denominators_and_alias_checks(self):
         d = dict(
             queries=[

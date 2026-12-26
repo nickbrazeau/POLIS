@@ -1,10 +1,12 @@
 # What POLIS can report
 
-**Edition 2026-12-26.11 · 26 December 2026** · [Protocol in force](protocol.md) · [Record flow](../catalog/selection-flow.svg) · [Contributors and review status](ai-and-governance.md)
+**Edition 2026-12-26.12 · 26 December 2026** · [Protocol in force](protocol.md) · [Record flow](../catalog/selection-flow.svg) · [Contributors and review status](ai-and-governance.md)
 
 POLIS is a public evidence map. AI agents act as its reviewers, and no person has checked their decisions. Its current outputs describe records and public metadata. The right-hand column below lists the gaps a future review must address. A filled row does not establish compliance. The checklist numbers refer to the cited guidance. The descriptions and judgments are POLIS's own.
 
 A [post hoc eligibility check](../catalog/rechecks.md) addresses 109 records selected for conflicting evidence. Its results affect the [filtered export](../catalog/retained-records.csv). The original flow retains every vote, including two inclusions disputed on follow-up. No estimate of sensitivity follows from the selected cases.
+
+The [subsequent comparison](../catalog/confirmation.md) checks study assignment, repeated observations and direct evidence across the earlier filtered set. It also shows the effect of each restriction on the linked human expression samples. Both checks are retrospective. They leave the full screening flow intact.
 
 ## Current evidence map
 

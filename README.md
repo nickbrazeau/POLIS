@@ -6,9 +6,9 @@ POLIS maps public evidence on longitudinal human responses to controlled influen
 
 **Public evidence map** · AI agents searched, screened and wrote this edition, and they also act as its reviewers. **No person has checked their decisions.** This repository contains aggregate metadata and review tools. Participant-level values remain outside the repository.
 
-**[Start with the challenge studies](catalog/shortlist.md)** · [Full review findings](catalog/review-findings.md) · [All screening decisions](catalog/screening.csv) · [Open the offline catalog](catalog/index.html)
+**[Start with the supported records](catalog/confirmation.md)** · [Challenge studies with public data](catalog/shortlist.md) · [Full review findings](catalog/review-findings.md) · [All screening decisions](catalog/screening.csv) · [Open the offline catalog](catalog/index.html)
 
-The list holds 13 reports. Nine concern controlled infection, and four concern vaccination that a trial assigned. Start with the Duke, ITS and Oxford reports. Eleven of the 13 have a public sample sheet with repeated visits under the same label. Nobody has confirmed that each label is one person. The other two still need a confirmed key to people and visits.
+The public data list holds 13 reports. Nine concern controlled infection, and four concern vaccination that a trial assigned. The list is broader than the records meeting all three additional criteria. Eleven of the 13 have a public sample sheet with repeated visits under the same label. Nobody has confirmed that each label is one person. The other two still need a confirmed key to people and visits.
 
 <!-- review status -->
 **Last search 2026-12-26 UTC · 3,969 records · 771 included · 2,737 excluded · 461 open**
@@ -17,20 +17,20 @@ The list holds 13 reports. Nine concern controlled infection, and four concern v
 | --- | --- |
 | Who decided | AI agents made the decisions. No person has checked them. |
 | Titles and summaries | 2,481 records excluded, 1,488 advanced, 0 open. |
-| Full evidence | 1,488 of 1,488 records read. 771 included, 256 excluded, 223 unclear, 238 without enough evidence. The separate eligibility check leaves 754 records with usable fields. |
+| Full evidence | 1,488 of 1,488 records read. 771 included, 256 excluded, 223 unclear, 238 without enough evidence. The initial eligibility recheck retained fields for 754 records. The stricter comparison supports 358 of them. |
 | Search validation | Known items checked. Independent validation and specialist review pending. |
 | Extraction | Two AI agents checked 107 population claims. 94 supported initially, 9 supported on follow-up, 3 reclassified, 1 unresolved. |
 | Study and release appraisal | Two AI agents assessed six domains for 71 pairings. 29 have identity support. 4 have conflicting reports. Permissions require separate review. Current metadata unconfirmed for FR-FCM-Z2NZ. |
 | Registration and sign-off | No prospective registration. No person has signed off on this edition. |
 <!-- end review status -->
 
-**For descriptive summaries, use the [filtered records](catalog/retained-records.csv).** The [eligibility recheck](catalog/rechecks.md) set aside two disputed and 14 unresolved inclusions. One further record has no reliable extraction. A possible missed vaccine report remains separate. The headline counts preserve the original vote ledger.
+**For descriptive summaries, use the [358 supported records](catalog/confirmed-records.csv).** Two further AI readings per record and a separate adjudicator checked study assignment, repeated observations and direct evidence. The [comparison](catalog/confirmation.md) retains 90 controlled infection records, 20 vaccination followed by controlled infection and 248 vaccination alone. Several records can describe one study. The [earlier filtered set](catalog/rechecks.md) and the full vote ledger remain available.
 
 [AI use and responsibilities](docs/ai-and-governance.md) · [Assessment of the work plan](docs/plan-review.md) · [Protocol v2 draft](docs/protocol-v2-draft.md) · [AI screening and priorities](docs/ai-screening.md)
 
 [Browse all POLIS IDs](catalog/record-index.csv) · [See the collation plan](docs/open-data-plan.md) · [Check review progress](catalog/review-progress.md) · [Read the protocol](docs/protocol.md)
 
-**Local host data** · [Reproduce the checked collation](docs/host-data-protocol.md) of 4,275 sample rows across 13 public series. The [source comparison](catalog/host-sources.md) shows which sample rows have consistent evidence across sources. See the [technical checks](data/review/history/2026-12-26.3/host/series.csv) for missing matches, repeat visits and feature loss. The public repository contains only the code and aggregate results for this companion.
+**Local host data** · [Reproduce the checked collation](docs/host-data-protocol.md) of 4,275 sample rows across 13 public series. The [source comparison](catalog/host-sources.md) finds 1,671 rows with consistent evidence. Requiring [support in both report and deposit](catalog/confirmation.md#link-to-the-expression-file) leaves 507 rows in three series. These are sample counts, and reuse conditions are unresolved. See the [technical checks](data/review/history/2026-12-26.3/host/series.csv) for missing matches, repeat visits and feature loss. The public repository contains only the code and aggregate results for this companion.
 
 ## Which studies qualify?
 
@@ -40,6 +40,7 @@ The list holds 13 reports. Nine concern controlled infection, and four concern v
 
 | If you want to… | Open |
 | --- | --- |
+| Check study assignment and repeated observations | [Criteria and results](catalog/confirmation.md), [all codes and reasons](catalog/confirmation.csv) and [the narrower export](catalog/confirmed-records.csv) |
 | Examine decisions and extracted fields | [Findings and agreement](catalog/review-findings.md), [all assessments](catalog/assessments.csv) and [unresolved evidence](catalog/follow-up.csv) |
 | Check whether the registry posted outcome values | [ClinicalTrials.gov checks](catalog/trial-results.md) and [all 232 trial records](catalog/trial-results.csv) |
 | Check which references might overlap | [All identifiers](catalog/record-index.csv) and [shared trial or resource identifiers](catalog/shared-identifiers.csv) |

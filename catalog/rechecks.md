@@ -3,7 +3,7 @@
 
 [All follow-up decisions](rechecks.csv) · [Filtered record fields](retained-records.csv) · [Original assessments](assessments.csv) · [Title check](title-audit.md)
 
-**754 active records have fields available for descriptive summaries after this check.** They cover 129 controlled infection records, 35 vaccination followed by infection and 590 assigned vaccine alone. The same study can contribute several records. The screen does not establish permission to reuse data or comparability of measurements.
+For descriptive summaries use the subsequent [independent confirmation](confirmation.md). **754 active records have fields available after this initial check.** They cover 129 controlled infection records, 35 vaccination followed by infection and 590 assigned vaccine alone. The same study can contribute several records. The screen does not establish permission to reuse data or comparability of measurements.
 
 ## What changed in the analysis set?
 

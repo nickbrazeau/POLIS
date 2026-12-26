@@ -767,6 +767,7 @@ def check_published(data=None, folder=FROZEN):
 
 
 def assemble(raw, output):
+    import confirmation
     import host_links
 
     require(not output.exists(), 'Output already exists. Select a new private directory.')
@@ -801,6 +802,14 @@ def assemble(raw, output):
         current = catalog()
         selection = host_links.sample_flags(obs, current['host_sources'])
         (working / 'selection.csv').write_text(as_csv(host_links.LOCAL, selection), encoding='utf-8')
+        checks = current['host_confirmation']
+        selected = confirmation.sample_flags(selection, checks)
+        (working / 'confirm-selection.csv').write_text(
+            as_csv(confirmation.LOCAL, selected), encoding='utf-8'
+        )
+        (working / 'host-confirmation.csv').write_text(
+            as_csv(confirmation.HOST, checks), encoding='utf-8'
+        )
         for key, value in host_links.products(current).items():
             if key.endswith('.csv'):
                 (working / Path(key).name).write_text(value, encoding='utf-8')
@@ -821,6 +830,10 @@ def assemble(raw, output):
             '(confirmed assignment to a single group and support for identity, visits and assay), consistent '
             '(also agreement across sources), and complete (also selection and access provenance). These are '
             'post hoc limits on interpreting the file. None grants permission to reuse or share it. '
+            'For the narrower comparison join confirm-selection.csv by sample_key. The confirmed flag '
+            'requires consistent evidence and independent support for assignment, repeated measures '
+            'and original evidence in both sources. The complete flag adds selection and access. '
+            'See host-confirmation.csv for the totals and docs/confirmation.md for the rules. '
             'See host-sources.csv, host-appraisals.csv and host-fields.csv for counts and the individual '
             'domain findings. The build version is in edition.txt. Read docs/host-source-check.md for scope.\n',
             encoding='utf-8',

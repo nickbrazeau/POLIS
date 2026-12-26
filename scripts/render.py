@@ -174,7 +174,10 @@ def full_status(d):
         )
     if d.get('rechecks'):
         retained = sum(r['retained_fields'] == 'yes' for r in d['assessments'])
-        parts.append(f'The separate eligibility check leaves {fmt(retained)} records with usable fields.')
+        parts.append(f'The initial eligibility recheck retained fields for {fmt(retained)} records.')
+    if d.get('confirmation'):
+        confirmed = sum(r['confirmed_fields'] == 'yes' for r in d['assessments'])
+        parts.append(f'The stricter comparison supports {fmt(confirmed)} of them.')
     if s['later']:
         parts.append(f'{fmt(s["later"])} vaccine trials with conventional outcomes are not assessed in this round.')
     return ' '.join(parts)

@@ -1,5 +1,12 @@
 # Release history
 
+## 2026-12-26.12 · Check the evidence for assignment, repeat measurements and direct observations
+
+- Apply the [rules fixed before these readings](docs/confirmation.md) to 754 records and six additional cases. Replay 1,520 readings and 80 adjudications of 83 differences. Preserve the earlier screening decisions and all diagnostic cases separately.
+- Add the [narrower export](catalog/confirmed-records.csv) and offline filter. Of 358 supported records, 110 involve controlled infection. Unclear assignment is the most frequent reason for withholding support.
+- Add a second private sample filter that reconciles to [both source decisions](catalog/host-confirmation.csv). The comparison leaves 507 rows. None has affirmative support for all six appraisal domains.
+- Correct the [prospective benchmark](scripts/benchmark.py) to include vaccine discovery queries. Confirm retrieval of all 314 PubMed IDs found only by those queries. Preserve the historical development results and the date of original link tracing.
+
 ## 2026-12-26.11 · Distinguish submitted registry results from numeric observations
 
 - Check every [advanced ClinicalTrials.gov record](catalog/trial-results.md) twice against the live study API. Both projections matched for all 232 records. Preserve UTC capture dates, last update, outcome counts, ordinal positions and SHA-256.

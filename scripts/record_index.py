@@ -18,6 +18,7 @@ MAPPING = (*review.KEY, 'study_ids', 'relationship', 'locator')
 OUT = (
     *review.RESULT, *CITATION[2:-1], 'study_ids', 'relationship', 'locator', 'related_ids',
     'archived_extraction', 'eligibility_check', 'retained_fields',
+    'confirmation', 'confirmation_reasons', 'confirmed_fields',
 )
 INDEX = (
     'polis_id',

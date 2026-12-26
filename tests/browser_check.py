@@ -248,6 +248,24 @@ def verify(page, width, deep=False):
         assert [(r['database'], r['identifier']) for r in exported] == [
             (r['database'], r['identifier']) for r in kept
         ]
+    page.locator('#filter8').select_option('Supported records')
+    supported = [r for r in kept if r['confirmed_fields'] == 'yes']
+    assert 0 < len(supported) < len(kept)
+    assert int(page.locator('#counter b').inner_text()) == len(supported)
+    assert 'Supported in the stricter check' in page.locator('#results').inner_text()
+    if deep:
+        with save('#export').open(encoding='utf-8-sig', newline='') as handle:
+            downloaded = list(csv.DictReader(handle))
+        with (ROOT / 'catalog/confirmed-records.csv').open(encoding='utf-8', newline='') as handle:
+            archived = list(csv.DictReader(handle))
+        assert [(r['database'], r['identifier']) for r in downloaded] == [
+            (r['database'], r['identifier']) for r in archived
+        ]
+    page.locator('#filter8').select_option('Set aside after confirmation')
+    assert int(page.locator('#counter b').inner_text()) == len(kept) - len(supported)
+    assert 'Set aside after confirmation' in page.locator('#results').inner_text()
+    assert 'Reported fields' not in page.locator('#results').inner_text()
+    layout()
     page.locator('#reset').click()
     page.locator('#later').click()
     page.locator('#filter2').select_option('PubMed')

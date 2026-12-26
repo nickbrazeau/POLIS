@@ -68,12 +68,14 @@ python3 scripts/supplement.py --verify data/review/history/2026-12-22.2/suppleme
 For a live comparison use new output paths. The live supplement repeats the dated probe parameters including the original date bounds. Prespecify any new date windows before the next capture. Inspect incomplete attempts and changes independently of the frozen build.
 
 ```sh
-python3 scripts/audit_identifiers.py .work/new-aliases.csv --compare data/review/history/2026-12-22.2/supplement/aliases.csv
+python3 scripts/audit_identifiers.py .work/new-aliases.csv --compare data/review/history/2026-12-23.1/pubmed-aliases.csv
 python3 scripts/supplement.py .work/new-probes --aliases .work/new-aliases.csv
 python3 scripts/supplement.py --verify .work/new-probes
 ```
 
 ## How to measure independent performance
+
+The benchmark counts both general and vaccine-specific PubMed discovery queries. In the 23 December frame, 314 of 2,918 direct PubMed hits appeared only in `vp1` or `vp2`, including three in both. The earlier scorer omitted both queries. This affected the prospective scoring code only. All hits were already in the screening queue. No independent score has been reported. The [vaccine links](../data/review/vaccine_links.csv) were traced on 23 December. The 26 December rerun covered the primary strategies and supplementary probes.
 
 1. Obtain approved scope and a team separate from query tuning. Independently identify possible reports through multiple review bibliographies, registry evidence, public collections and expert nomination. Do not distribute the search results, this exercise or example lists to the assemblers. Record the sampling design and exclusions. Preserve independence of all related reports in a study family.
 2. Use `python3 scripts/benchmark.py prepare .work/validation`. Complete `plan.json` with the approved protocol version, sampling frame, PubMed index cutoff, documented independence check, strategy reference and any prespecified supplemental route descriptions. The cutoff is the UTC search date. Allowed route keys are `second_index`, `registry_link`, `backward`, `forward`, `data_link`, `preprint` and `other_prespecified`. Exclude control lookups. Keep the panel, family crosswalk and source evidence in approved local storage.

@@ -1,0 +1,10 @@
+code,provider,model,seat,block,instructions,first_used
+AI-Q1,OpenAI,gpt-6.3-astra,1,1,docs/confirmation.md,2026-12-26
+AI-Q2,OpenAI,gpt-6.3-astra,1,2,docs/confirmation.md,2026-12-26
+AI-Q3,OpenAI,gpt-6.3-astra,1,3,docs/confirmation.md,2026-12-26
+AI-Q4,OpenAI,gpt-6.3-astra,1,4,docs/confirmation.md,2026-12-26
+AI-Q5,OpenAI,gpt-6.3-astra,2,1,docs/confirmation.md,2026-12-26
+AI-Q6,OpenAI,gpt-6.3-astra,2,2,docs/confirmation.md,2026-12-26
+AI-Q7,OpenAI,gpt-6.3-astra,2,3,docs/confirmation.md,2026-12-26
+AI-Q8,OpenAI,gpt-6.3-astra,2,4,docs/confirmation.md,2026-12-26
+AI-Q9,OpenAI,gpt-6.3-astra,adjudication,,docs/confirmation.md,2026-12-26

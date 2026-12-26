@@ -341,7 +341,7 @@ def findings(sources, pairs, fields):
     n = sum(r['consistent'] > 0 for r in sources)
     rows = [
         GENERATED + '# Which expression records have a matching study and deposit?',
-        '[Source counts](host-sources.csv) · [Evidence for each pairing](host-appraisals.csv) · [Additional fields](host-fields.csv) · [Rules](../docs/host-source-check.md) · [Reproduce the file](../docs/host-data-protocol.md)',
+        '[Further confirmation of both sources](confirmation.md) · [Source counts](host-sources.csv) · [Evidence for each pairing](host-appraisals.csv) · [Additional fields](host-fields.csv) · [Rules](../docs/host-source-check.md) · [Reproduce the file](../docs/host-data-protocol.md)',
         f'Of **{fmt(total)} sample rows** in the local file, **{fmt(core)} from {n} series** meet the stricter visit rule and have supporting evidence for identity, repeated measurements, assay provenance and reporting consistency. '
         'These are sample rows. Multiple samples can come from one person or several cell fractions. No count of distinct participants follows from this table.',
         'AI agents reviewed the evidence. No human has verified the judgments. The restrictions are a post hoc comparison. '

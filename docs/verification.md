@@ -1,14 +1,14 @@
 # Verification and maintenance record
 
-**Edition 2026-12-26.11 · 26 December 2026 UTC** · [Changes](../CHANGELOG.md) · [Reporting gaps](reporting.md) · [Running the checks](update.md)
+**Edition 2026-12-26.12 · 26 December 2026 UTC** · [Changes](../CHANGELOG.md) · [Reporting gaps](reporting.md) · [Running the checks](update.md)
 
 The edition is a proposed amendment to a public evidence map. A clean rebuild establishes that the files agree. It does not verify every factual judgment in them. Only AI agents have voted. There is no prospective registration, human sign-off, release DOI or blanket permission for reuse.
 
 ## Checks added on 26 December
 
+- Replay both readings of 760 records and 80 anonymous adjudications for the [additional confirmation](../catalog/confirmation.md). Check all 8,426 line references against the source inventories and all 1,048 results-table annotations against the registry projection. The [private collector](../scripts/collect_confirmation.py) verifies every assigned position, file digest and anonymous comparison. The [public replay](../scripts/confirmation.py) rejects unassigned votes, changes to agreed codes and mismatched sources.
 - Replay both follow-up assignments, all seven differences and the [filtered export](../catalog/retained-records.csv). Reject out-of-range passages, extra readings and mismatched digests. The [private collector](../scripts/collect_rechecks.py) also matches supporting text and anonymized opinions. All five offline browser sizes passed the new filters and export checks.
 - Verify the two new links in the host file and compare all 163,420,425 cells, including missing values, against the prior local build. The source correspondence, measurements, labels, genes and gene coverage are identical. Only the catalog link field on 685 sample rows changed.
-
 - Reconcile sample flags with the [source comparison](../catalog/host-sources.md) and exercise failures involving duplicated candidates, repeated sample keys, altered study links, withdrawn votes and partial support across the four Duke groups. Keep all rows of the technical file even when another filter sets them aside.
 - Compare the 232 [registry result tables](../catalog/trial-results.md) against a second live extraction on 26 December. All projected record digests matched. Tests include a zero measurement, absent values, denominator-only responses, inconsistent status, extra pages, changed content and an omitted study.
 - Rerun the [searches](../data/review/run.json), compare identifier sets, and preserve supplementary occurrences. [Historical coverage](../catalog/historical-coverage.md) describes the sources used during search design.

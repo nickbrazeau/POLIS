@@ -33,7 +33,7 @@ These are examples selected during the amendment. Formal eligibility and complet
 
 ## Search and reassessment
 
-On 23 December, POLIS reran the 42 previous strategies and four new searches with no publication date limit on the four additions. Preflight counts and repeated captures are excluded from the totals. The [first complete run](../data/review/run.json) and [replication](../data/review/history/2026-12-23.1/replication.json) agreed on all 46 query and identifier digests. The [exact strategies](../data/review/queries.csv), [changes](../data/review/history/2026-12-22.2/strategy-to-2026-12-23.1.csv) and [identifier differences](../data/review/history/2026-12-22.2/to-2026-12-23.1.csv) are saved.
+On 23 December, POLIS reran the 42 previous strategies and four new searches with no publication date limit on the four additions. Preflight counts and repeated captures are excluded from the totals. The [first complete run](../data/review/history/2026-12-23.1/run.json) and [replication](../data/review/history/2026-12-23.1/replication.json) agreed on all 46 query and identifier digests. The [exact strategies](../data/review/queries.csv), [changes](../data/review/history/2026-12-22.2/strategy-to-2026-12-23.1.csv) and [identifier differences](../data/review/history/2026-12-22.2/to-2026-12-23.1.csv) are saved.
 
 | Query | Source and approach | Matches before deduplication |
 | --- | --- | ---: |

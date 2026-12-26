@@ -28,6 +28,8 @@
 
 The retained record does not establish all model versions, settings or prompts used for the earlier work. Reproduction here means rebuilding the catalog from the published inputs and auditing the stated checks. It does not guarantee regeneration of a model's judgments. Scripts for retrieval, normalization, linking candidates and checking counts are distinct from eligibility decisions. A record missing from an automated search remains a potential source of selection bias.
 
+Eight further Codex sessions, AI-Q1 through AI-Q8, gave two readings to each of 760 bounded files. AI-Q9 read 80 files with differences before reviewing anonymous answers. The [additional confirmation](../catalog/confirmation.md) covers all 754 earlier retained records and six diagnostic cases. The [register](../data/review/history/2026-12-26.12/confirmation/reviewers.csv) identifies each session's block. Shared models, prior selection and limited passages constrain this check.
+
 ## Who does what
 
 The repository owner chose the scope, the AI-assisted process and the AI reviewers. That is not a scientific approval of the results. Agents fill the working roles. Nobody fills the roles that need a person.

@@ -237,15 +237,15 @@ def evaluate(d, eligible, events, methods, as_of):
         {r['method'] for r in events} == set(methods),
         'Missing prespecified method. Document zero and unavailable routes.',
     )
-    discovery = {
-        q['query_id'] for q in d['queries'] if q['database'] == 'PubMed' and q['purpose'] == 'discovery'
-    }
-    targeted = {
-        q['query_id']
-        for q in d['queries']
-        if q['database'] == 'PubMed' and q['purpose'] == 'targeted follow-up'
-    }
+    purposes = {q['query_id']: q['purpose'] for q in d['queries'] if q['database'] == 'PubMed'}
+    broad_routes = {'discovery', 'vaccine discovery'}
+    require(set(purposes.values()) <= broad_routes | {'targeted follow-up', 'reference check'},
+            'Unrecognized PubMed search purpose')
+    discovery = {qid for qid, purpose in purposes.items() if purpose in broad_routes}
+    targeted = {qid for qid, purpose in purposes.items() if purpose == 'targeted follow-up'}
     hits = {r['identifier']: set(r['query_ids']) for r in d['hits'] if r['database'] == 'PubMed'}
+    require(all(routes and routes <= purposes.keys() for routes in hits.values()),
+            'Unrecognized PubMed search route')
     result = []
     for r in eligible:
         queries = hits.get(r['pmid'], set())

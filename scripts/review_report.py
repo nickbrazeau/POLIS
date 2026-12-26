@@ -164,7 +164,7 @@ def findings(d):
         'Use the [active queue](screening.csv) for current decisions. Unclear means the eligibility evidence was ambiguous. '
         'Insufficient evidence means the available material could not settle the question. Both remain open, even when their readings are complete.',
         '## Which evidence should I start with?',
-        'Use the [filtered fields](retained-records.csv) for descriptive summaries. The [additional eligibility check](rechecks.md) '
+        'Use the [narrower comparison](confirmation.md) for descriptive summaries. The [earlier eligibility check](rechecks.md) '
         'sets aside disputed and unresolved inclusions and keeps every previously withheld extraction out. '
         'The tables on this page describe the earlier review so that the original votes and their consequences remain visible.',
         'The [challenge-first list](shortlist.md) connects reports to sample sheets and access routes. '

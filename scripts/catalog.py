@@ -759,4 +759,13 @@ def catalog(folder=DATA, *, unread=False):
                 data['host_fields'], data['host_appraisals'], data['host_sources'] = host_links.published(
                     data, links, raw
                 )
+            if data['snapshot'].get('confirmation_version'):
+                import confirmation
+
+                require(data['snapshot']['confirmation_version'] == confirmation.BASE.parent.name
+                        and data.get('host_sources'), 'Missing confirmation evidence')
+                records = folder / confirmation.BASE.relative_to(DATA)
+                data['confirmation'] = confirmation.published(data, records)
+                data['assessments'] = confirmation.annotate(data['assessments'], data['confirmation'])
+                data['host_confirmation'] = confirmation.source_checks(data)
     return data
