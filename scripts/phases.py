@@ -653,6 +653,8 @@ def report(rows, votes):
         f'and a repeated-observation count for {sum(r["repeat_count_available"] == YES for r in retained)} of these records. '
         f'Of {sum(r["design"] == "B" for r in retained)} sequential records, {sum(r["design"] == "B" and r["repeat_count_available"] == YES for r in retained)} have a retained repeated-observation count. '
         'Support for repeated observations need not establish how many people were measured. Even a retained number can cover more than one period.',
+        'The [later reading](repeat-evidence.md) asks the narrower question of whether the same measure can be traced to the same people. '
+        'The [ID index](controlled-index.md) groups related records while retaining separate source links.',
         '## Why records leave the conservative set',
         f'The [earlier comparison](confirmation.md) supported {len(earlier)} controlled infection or sequential records. '
         f'The [population audit](denominator-checks.md) agreed with the pathway for {len(same)}. The phase check starts with {len(main)} files including earlier disagreements and set-asides. '

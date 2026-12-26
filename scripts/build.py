@@ -22,6 +22,7 @@ import reference_coverage
 import supplementary_records
 import supplementary_review
 import phases
+import repetition
 import registry_audit
 import confirmation
 import denominators
@@ -98,6 +99,10 @@ def products(d):
         phase_rows, phase_votes = phases.published(d, state, readings)
         supplement.update(phases.products(phase_rows, phase_votes))
         d['phase_review'] = phase_rows
+        if d['snapshot'].get('repetition_version') != repetition.BASE.parent.name:
+            raise ValueError('Missing within-person evidence version')
+        d['repeat_review'] = repetition.published(phase_rows)
+        supplement.update(repetition.products(d, d['repeat_review'], phase_rows))
         supplement.update(supplementary_review.products(d, readings, batches))
         if d['snapshot'].get('collection_version') != host_collection.BASE.parent.name:
             raise ValueError('Missing collection archive version')

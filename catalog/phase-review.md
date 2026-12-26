@@ -16,6 +16,8 @@ The 178 files use 176 distinct selected texts by SHA-256. The conservative set h
 
 The earlier [count checks](denominator-checks.md) released a receipt count for 15 and a repeated-observation count for 11 of these records. Of 10 sequential records, 0 have a retained repeated-observation count. Support for repeated observations need not establish how many people were measured. Even a retained number can cover more than one period.
 
+The [later reading](repeat-evidence.md) asks the narrower question of whether the same measure can be traced to the same people. The [ID index](controlled-index.md) groups related records while retaining separate source links.
+
 ## Why records leave the conservative set
 
 The [earlier comparison](confirmation.md) supported 110 controlled infection or sequential records. The [population audit](denominator-checks.md) agreed with the pathway for 78. The phase check starts with 171 files including earlier disagreements and set-asides. The first two numbers in each row apply the checks in order. The final column counts that reason anywhere in the main phase review, including cases already set aside. Those reasons overlap.

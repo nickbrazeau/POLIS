@@ -1,0 +1,25 @@
+case_id,database,identifier,url,study_ids,study_link,level,main_status,same_text_as,conservative,exclude_multi_registration,repeat_count_available,infection_support,design,first,first_lines,second,second_lines,adjudication,adjudication_lines,result,evidence_basis,both_readers_explicit,explicit_repeat,conservative_and_explicit
+H0006,PubMed,41282858,https://pubmed.ncbi.nlm.nih.gov/41282858/,P0024,catalog link,article excerpts,include,,yes,yes,no,yes,I,D,1|2|5|10,G,1|2|5|10,D,1|2|5|10,D,Individual follow-up,no,yes,yes
+H0008,PubMed,342314,https://pubmed.ncbi.nlm.nih.gov/342314/,P0537,provisional record,abstract,include,,yes,yes,no,yes,B,P,2|5|6,P,2|5|6,,,P,Paired comparison,yes,yes,yes
+H0016,PubMed,27428437,https://pubmed.ncbi.nlm.nih.gov/27428437/,P0446,provisional record,article excerpts,include,,yes,yes,no,yes,I,P,3|7|10|11,P,7|10|11,,,P,Paired comparison,yes,yes,yes
+H0027,PubMed,26933666,https://pubmed.ncbi.nlm.nih.gov/26933666/,P0004,catalog link,article text,include,,yes,yes,yes,yes,I,D,5|6|7|8,G,6|7|8,D,5|6|7|8,D,Individual follow-up,no,yes,yes
+H0050,PubMed,26761707,https://pubmed.ncbi.nlm.nih.gov/26761707/,P0035,catalog link,article excerpts,include,,yes,yes,no,yes,I,D,3|6|8|11,D,6|7|8|11,,,D,Individual follow-up,yes,yes,yes
+H0056,PubMed,29362240,https://pubmed.ncbi.nlm.nih.gov/29362240/,P0015,catalog link,article excerpts,include,,yes,yes,yes,yes,I,D,2|9|11|14,D,2|9|11|14,,,D,Individual follow-up,yes,yes,yes
+H0068,PubMed,30619110,https://pubmed.ncbi.nlm.nih.gov/30619110/,P0004,catalog link,article excerpts,include,,yes,yes,yes,yes,I,D,1|3|5|13,D,1|3|5|13,,,D,Individual follow-up,yes,yes,yes
+H0073,GEO DataSets,GSE90732,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE90732,P0006,catalog link,repository record,include,,yes,yes,no,yes,I,D,5|7|13|14,D,5|7|13|14,,,D,Individual follow-up,yes,yes,yes
+H0077,PubMed,10996490,https://pubmed.ncbi.nlm.nih.gov/10996490/,P0283,provisional record,abstract,include,,yes,yes,no,yes,I,P,3|5|6|7,P,3|5|6|7,,,P,Paired comparison,yes,yes,yes
+H0088,PubMed,23658773,https://pubmed.ncbi.nlm.nih.gov/23658773/,P0005,catalog link,article excerpts,include,,yes,yes,no,yes,B,P,3|6|8|11,P,2|6|8|11,,,P,Paired comparison,yes,yes,yes
+H0096,PubMed,9119602,https://pubmed.ncbi.nlm.nih.gov/9119602/,P0090,catalog link,abstract,include,,yes,yes,no,yes,I,P,3|5|6|7,P,3|5|6|7,,,P,Paired comparison,yes,yes,yes
+H0098,PubMed,730356,https://pubmed.ncbi.nlm.nih.gov/730356/,P0703,provisional record,abstract,include,,yes,yes,no,yes,I,D,1|3|6,P,3|6,P,3|6,P,Paired comparison,yes,yes,yes
+H0107,PubMed,39589151,https://pubmed.ncbi.nlm.nih.gov/39589151/,P0024,catalog link,article excerpts,include,,yes,yes,yes,yes,I,D,1|6|7|8,D,1|7|8|9,,,D,Individual follow-up,yes,yes,yes
+H0114,PubMed,9726729,https://pubmed.ncbi.nlm.nih.gov/9726729/,P0742,provisional record,abstract,include,,yes,yes,no,yes,I,D,2|3|4|6,G,2|4|5|6,D,2|3|4|6,D,Individual follow-up,no,yes,yes
+H0122,PubMed,21062443,https://pubmed.ncbi.nlm.nih.gov/21062443/,P0001,catalog link,article excerpts,include,,yes,yes,no,yes,I,D,5|6|9|11,D,4|5|6|11,,,D,Individual follow-up,yes,yes,yes
+H0125,ClinicalTrials.gov,NCT04978454,https://clinicaltrials.gov/study/NCT04978454,P0055,catalog link,registry record,include,,yes,yes,no,yes,I,P,7|16|17|18,P,7|16|17,,,P,Paired comparison,yes,yes,yes
+H0128,PubMed,37425926,https://pubmed.ncbi.nlm.nih.gov/37425926/,P0591,provisional record,article excerpts,include,,yes,yes,yes,yes,I,D,3|5|8,G,3|8|12,D,3|8|12,D,Individual follow-up,no,yes,yes
+H0134,PubMed,21901105,https://pubmed.ncbi.nlm.nih.gov/21901105/,P0001,catalog link,article excerpts,include,,yes,yes,yes,yes,I,D,2|3|8|15,D,2|3|15,,,D,Individual follow-up,yes,yes,yes
+H0137,PubMed,40778160,https://pubmed.ncbi.nlm.nih.gov/40778160/,P0024,catalog link,article excerpts,include,,yes,yes,no,yes,I,D,1|4|12|13,D,1|3|4|13,,,D,Individual follow-up,yes,yes,yes
+H0140,PubMed,10359884,https://pubmed.ncbi.nlm.nih.gov/10359884/,P0090,catalog link,abstract,include,,yes,yes,no,yes,I,D,3|4|5|6,G,3|4|5,D,3|4|5,D,Individual follow-up,no,yes,yes
+H0141,PubMed,30770534,https://pubmed.ncbi.nlm.nih.gov/30770534/,P0028,catalog link,abstract,include,,yes,yes,no,yes,I,P,2|3|5,P,2|3|5,,,P,Paired comparison,yes,yes,yes
+H0143,PubMed,25645025,https://pubmed.ncbi.nlm.nih.gov/25645025/,P0006,catalog link,article excerpts,include,,yes,yes,no,yes,I,D,1|3|11|12,D,3|9|11|12,,,D,Individual follow-up,yes,yes,yes
+H0155,PubMed,34768722,https://pubmed.ncbi.nlm.nih.gov/34768722/,P0013,catalog link,article excerpts,include,,yes,no,no,yes,B,P,2|3|10|13,P,2|3|10|13,,,P,Paired comparison,yes,yes,yes
+H0175,ClinicalTrials.gov,NCT04044352,https://clinicaltrials.gov/study/NCT04044352,P0017,catalog link,registry record,include,,yes,yes,no,yes,I,P,8|9|10|17,P,8|9|10|17,,,P,Paired comparison,yes,yes,yes

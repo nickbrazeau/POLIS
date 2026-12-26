@@ -1,5 +1,10 @@
 # Release history
 
+## 2026-12-26.25 · Distinguish individual follow-up from serial group observations
+
+- Read the same 178 files against a [narrower question](docs/repeat-evidence.md). Two AI agents judged each file separately and a third resolved the 16 differences. [Of 55 conservative records](catalog/repeat-evidence.md), 14 document individual follow-up and ten a paired comparison. Both initial readers supported 19 of the 24. Six of the 24 also have a retained repeated-participant count.
+- Group the conservative records under [40 POLIS IDs](catalog/controlled-index.md) and the 24 with explicit repetition under 18 of them. Add filters for the supporting evidence and agreement between the first two readers. Explain [five overlapping reports](docs/reconciliation.md). Preserve all previous decisions and identical text flags.
+
 ## 2026-12-26.24 · Start with the conservative selection and test the correction process
 
 - Open the offline catalog on the [infection evidence](catalog/phase-review.md). Label the initial inventory and link [every POLIS ID](catalog/all-records.csv). Show how much material was available at the second stage. The separate phase check supports P0780 and sets P1052 aside. Both initial readings remain visible.

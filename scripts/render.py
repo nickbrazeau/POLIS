@@ -384,6 +384,7 @@ def evidence_summary(d):
     established = [r for r in phase if r['study_link']=='catalog link']
     addresses = {key for r in established for key in r['study_ids']}
     stats = d.get('host_collection')
+    explicit = [r for r in d.get('repeat_review', ()) if r['conservative_and_explicit'] == 'yes']
     from supplementary_review import phase_summary
     return '\n\n'.join([
         *([f"**[Controlled infection](catalog/phase-review.md)** · {fmt(len(phase))} records meet the conservative "
@@ -392,6 +393,11 @@ def evidence_summary(d):
            f"Excluding every address with several linked registrations leaves "
            f"{fmt(sum(r['exclude_multi_registration']=='yes' for r in phase))} records. "
            "Several can describe the same participants."] if phase else []),
+        *([f"**[Explicit within-person follow-up](catalog/repeat-evidence.md)** · "
+           f"{fmt(len(explicit))} of the {fmt(len(phase))} selected records document the same measure in at least some of the same people in a retrospective AI check. "
+           f"Both initial readers supported {fmt(sum(r['both_readers_explicit']=='yes' for r in explicit))} of these. "
+           f"Among the {fmt(len(explicit))}, {fmt(sum(r['repeat_count_available']=='yes' for r in explicit))} also have a retained count of people assessed repeatedly. "
+           "[Find related records by POLIS ID](catalog/controlled-index.md)."] if phase and 'repeat_review' in d else []),
         f"**[Search coverage is limited](catalog/reference-coverage.md).** The original search and its supplementary routes found "
         f"{located} of {total} eligible reports in a retrospective comparison. All indexed examples concerned vaccination. "
         "The comparison cannot establish coverage for controlled infection. "

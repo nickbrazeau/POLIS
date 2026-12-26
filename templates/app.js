@@ -11,6 +11,9 @@ const phaseRows = db.phase_review || [];
 const phasesByRecord = new Map(phaseRows.map(r=>[r.database+'|'+r.identifier,r]));
 const phaseFor = (database,identifier) => phasesByRecord.get(database+'|'+identifier);
 const selectedPhases = phaseRows.filter(r=>r.conservative==='yes');
+const repeatByCase = index(db.repeat_review || [],'case_id');
+const repeatGroup = r => repeatByCase[r.case_id]?.explicit_repeat==='yes'?'Explicit follow-up':'Other evidence';
+const explicitPhases = selectedPhases.filter(r=>repeatGroup(r)==='Explicit follow-up');
 const defaultView = phaseRows.length?'phases':'shortlist';
 const phaseGroup = r => r.conservative==='yes'?'Conservative set':
   r.conservative==='no'?'Main record set aside':r.main_status?'Earlier comparison only':'Outside main review';
@@ -383,7 +386,8 @@ const views = {
   phases: {
     label:'Infection evidence', rows:phaseRows, noun:'records', pageSize:50,
     preset:{0:'Conservative set'},
-    help:`<strong>Which records show repeated observations after controlled infection?</strong> The initial view requires agreement on the population and design, direct evidence in the infection period and no unresolved publication or registration conflict. Some IDs identify only one report. Multiple reports may describe the same study. Check both periods separately. Use the registration filter to set aside records with more than one linked registration number.
+    help:`<strong>Which records show repeated observations after controlled infection?</strong> The initial view requires agreement on the population and design, direct evidence in the infection period and no unresolved publication or registration conflict. Some IDs identify only one report. Multiple reports may describe the same study. Check both periods separately. A retrospective AI reading found explicit repetition of the same measure in at least some of the same people for ${fmt(explicitPhases.length)} of ${fmt(selectedPhases.length)} selected records.
+      <button class="linkbutton" data-preset="explicit" data-tab="phases">Show explicit follow-up</button> · ${external('repeat-evidence.md','How repetition was checked')} · ${external('explicit-repeats.csv','Explicit records')} · ${external('controlled-index.md','Group by ID')} ·
       ${external('phase-review.md','Methods and exclusions')} · ${external('phase-review.csv','Every assessment')} · ${external(reviewURL('docs/phase-reading.md'),'Four-code key')} · ${external(reviewURL('data/review/history/2026-12-26.22/phases/readings.csv'),'All readings')}`,
     placeholder:'Find a POLIS ID, trial, PMID, phase file or reason',
     filters:[filter('All records',phaseGroup),filter('All link types',phaseLevel),
@@ -393,13 +397,16 @@ const views = {
       filter('Registration sensitivity',r=>r.exclude_multi_registration==='yes'?'Retained after multi-ID check':
          r.exclude_multi_registration==='no'?'Outside stricter set':'Not assessed'),
       filter('Count of people measured repeatedly',r=>r.repeat_count_available==='yes'?'Count available':
-         r.repeat_count_available==='no'?'No retained count':'Not assessed')],
+         r.repeat_count_available==='no'?'No retained count':'Not assessed'),
+      filter('Within-person evidence',repeatGroup),filter('Basis for repetition',r=>repeatByCase[r.case_id]?.evidence_basis),
+      filter('Initial readers',r=>repeatByCase[r.case_id]?.both_readers_explicit==='yes'?'Both support repetition':'Fewer than two support repetition')],
     heads:['Record','Assignment','Vaccination period','Infection period','Evidence decision'],
     keys:['identifier',r=>phaseDesign[r.design],'vaccine_support','infection_support',phaseGroup],
     cells:r=>[
       external(r.url,r.identifier)+sub(r.database+' · '+r.level)+links(r.study_ids)+sub(phaseLevel(r)),
       e(phaseDesign[r.design])+sub(phaseContribution[r.contribution])+phaseEarlier(r),
-      phaseLabel(r,'vaccine'),phaseLabel(r,'infection'),
+      phaseLabel(r,'vaccine'),phaseLabel(r,'infection')+
+        (repeatByCase[r.case_id]?sub('Later reading · '+repeatByCase[r.case_id].evidence_basis):''),
       tag(phaseGroup(r))+(r.first_barrier?sub(r.first_barrier):'')+
         (r.publication_check!=='no listed flag'?sub('Publication · '+r.publication_check):'')+
         (r.shared_registrations.length?sub('Check shared registration'):'')+phaseChecks(r)]
@@ -914,6 +921,7 @@ const phaseStats=[
   [phaseRows.length,'all files checked','phases','allPhases']
 ];
 const presets={
+    explicit:{0:'Conservative set',10:'Explicit follow-up'},
   conservative:{0:'Conservative set'},priorLinks:{0:'Conservative set',1:'Existing catalog link'},allPhases:{0:''},
   added:{0:'Additional reports'},compared:{0:'Earlier overlaps'},recheck:{0:'Earlier overlaps',5:'Recheck'},
   firstFile:{0:'First file'},extraFile:{0:'Vaccine supplement'},noFile:{0:'No local rows'},

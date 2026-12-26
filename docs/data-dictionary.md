@@ -171,6 +171,14 @@ The [19 contributing series](../catalog/host-collection.csv) form a subset of th
 - `conservative` applies to the main phase evidence. `first_barrier` records the first failed check in order. `all_barriers` retains every reason. `exclude_multi_registration` is a later sensitivity analysis. A `yes` means the record passes the conservative criteria and its address has at most one linked registration. Zero linked registrations can meet this rule.
 - `additional_support` is assessed only for publications outside the main ledger. `bibliography_agreement` requires the same controlled or sequential design in the final bibliographic decision and support after infection. Both can use the same text. `received_count_available` and `repeat_count_available` indicate earlier retained record-level numbers. They do not indicate which period a count describes.
 
+## Explicit within-person evidence
+
+[Every file](../catalog/repeat-evidence.csv) and [the narrower subset](../catalog/explicit-repeats.csv) join the phase table by `case_id`. The original title and full-stage decisions are unchanged.
+
+- `first`, `second`, `adjudication` and `result` refer to the separate [seven-code question](repeat-evidence.md#reading-instructions). D means individual follow-up and P a paired comparison. These letters have different meanings in other reviews. Each `*_lines` field refers to positions in the corresponding H file. The [vote ledger](../data/review/history/2026-12-26.25/repetition/readings.csv) also gives the assignment position, file hash and reader.
+- `explicit_repeat` requires D or P after adjudication. `both_readers_explicit` requires D or P from each initial reviewer. `conservative_and_explicit` requires the first flag and the earlier conservative selection. A retained count may refer to a wider population or another period.
+- The [ID index](../catalog/controlled-index.csv) groups the conservative set by its single selected `polis_id`. `cases`, `identifiers` and `databases` are parallel lists separated by pipes. `explicit_cases` lists the narrower subset. `after_registration_check` lists all selected cases remaining when IDs with several linked registrations are set aside. `explicit_after_registration_check` and `explicit_with_repeated_count` are separate restrictions of `explicit_cases`. The registration mentions, potential links, identical texts and directly reviewed deposits are lists for the ID as a whole. They cannot establish whether two reports describe the same people.
+
 ## Additional bibliography and publication updates
 
 The [combined publications](../catalog/additional-sources.csv) join two new query lists to the independently assembled external bibliography by exact publication identifiers. The [field guide](additional-records.md) explains query routes, reference keys, material classes, dates and masked assignments. A U number identifies a reading file. It is separate from a POLIS evidence address.

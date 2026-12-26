@@ -411,6 +411,26 @@ def verify(page, width, deep=False):
             download = list(csv.DictReader(handle))
         with (ROOT/'catalog/controlled-records.csv').open(encoding='utf-8',newline='') as handle:
             assert download==list(csv.DictReader(handle))
+    page.locator('[data-preset="explicit"]').click()
+    assert page.locator('#filter10').input_value()=='Explicit follow-up'
+    assert int(page.locator('#counter b').inner_text()) == 24
+    assert 'Later reading' in page.locator('#results').inner_text()
+    if deep:
+        with save('#export').open(encoding='utf-8-sig',newline='') as handle:
+            explicit_rows = list(csv.DictReader(handle))
+        with (ROOT/'catalog/explicit-repeats.csv').open(encoding='utf-8',newline='') as handle:
+            assert [r['case_id'] for r in explicit_rows]==[r['case_id'] for r in csv.DictReader(handle)]
+    page.locator('#filter12').select_option('Both support repetition')
+    assert int(page.locator('#counter b').inner_text()) == 19
+    page.locator('#filter12').select_option(index=0)
+    page.locator('#filter8').select_option('Retained after multi-ID check')
+    assert int(page.locator('#counter b').inner_text()) == 23
+    page.locator('#filter9').select_option('Count available')
+    assert int(page.locator('#counter b').inner_text()) == 6
+    page.locator('#filter12').select_option('Both support repetition')
+    assert int(page.locator('#counter b').inner_text()) == 4
+    layout()
+    page.locator('#reset').click()
     page.locator('#filter8').select_option('Retained after multi-ID check')
     assert int(page.locator('#counter b').inner_text()) == 51
     page.locator('#reset').click()

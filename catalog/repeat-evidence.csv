@@ -1,0 +1,179 @@
+case_id,database,identifier,url,study_ids,study_link,level,main_status,same_text_as,conservative,exclude_multi_registration,repeat_count_available,infection_support,design,first,first_lines,second,second_lines,adjudication,adjudication_lines,result,evidence_basis,both_readers_explicit,explicit_repeat,conservative_and_explicit
+H0001,PubMed,40966076,https://pubmed.ncbi.nlm.nih.gov/40966076/,P0013,catalog link,abstract,include,,no,no,no,no,I,G,3|4|5,G,3|4|5,,,G,Serial group observations,no,no,no
+H0002,PubMed,41060047,https://pubmed.ncbi.nlm.nih.gov/41060047/,P0041,catalog link,article excerpts,include,,yes,no,no,yes,I,G,1|6|8|11,G,1|6|8|11,,,G,Serial group observations,no,no,no
+H0003,PubMed,19664979,https://pubmed.ncbi.nlm.nih.gov/19664979/,P0001,catalog link,article excerpts,include,,no,no,no,yes,I,G,1|9|10|12,G,9|10|12|14,,,G,Serial group observations,no,no,no
+H0004,PubMed,27094330,https://pubmed.ncbi.nlm.nih.gov/27094330/,P0015|P0096,multiple links,article excerpts,include,,no,no,no,yes,I,D,4|8|9|11,D,4|9|10|11,,,D,Individual follow-up,yes,yes,no
+H0005,PubMed,25416753,https://pubmed.ncbi.nlm.nih.gov/25416753/,P0014|P0096,multiple links,abstract,include,,no,no,no,yes,I,G,2|3|4|5,G,2|4|5,,,G,Serial group observations,no,no,no
+H0006,PubMed,41282858,https://pubmed.ncbi.nlm.nih.gov/41282858/,P0024,catalog link,article excerpts,include,,yes,yes,no,yes,I,D,1|2|5|10,G,1|2|5|10,D,1|2|5|10,D,Individual follow-up,no,yes,yes
+H0007,PubMed,8440931,https://pubmed.ncbi.nlm.nih.gov/8440931/,P0719,provisional record,abstract,include,,no,no,no,no,V,M,1|3|4,M,1|3|4,,,M,Different measures or periods,no,no,no
+H0008,PubMed,342314,https://pubmed.ncbi.nlm.nih.gov/342314/,P0537,provisional record,abstract,include,,yes,yes,no,yes,B,P,2|5|6,P,2|5|6,,,P,Paired comparison,yes,yes,yes
+H0009,PubMed,300761,https://pubmed.ncbi.nlm.nih.gov/300761/,P0478,provisional record,abstract,include,,yes,yes,no,yes,I,G,2|3|4|5,G,1|3|4|5,,,G,Serial group observations,no,no,no
+H0010,PubMed,921245,https://pubmed.ncbi.nlm.nih.gov/921245/,P0733,provisional record,abstract,include,,no,no,no,no,I,P,2|4|5,P,2|4|5,,,P,Paired comparison,yes,yes,no
+H0011,PubMed,31978354,https://pubmed.ncbi.nlm.nih.gov/31978354/,P0019,catalog link,abstract,include,,no,no,no,no,B,M,4|9|11|12,M,4|9|11|12,,,M,Different measures or periods,no,no,no
+H0012,PubMed,4031039,https://pubmed.ncbi.nlm.nih.gov/4031039/,P0629,provisional record,abstract,include,,no,no,no,no,I,G,2|4,G,2|4,,,G,Serial group observations,no,no,no
+H0013,PubMed,17101814,https://pubmed.ncbi.nlm.nih.gov/17101814/,P0088,catalog link,abstract,include,,no,no,no,yes,I,M,2|3|4|5,M,2|3|4|5,,,M,Different measures or periods,no,no,no
+H0014,PubMed,32194999,https://pubmed.ncbi.nlm.nih.gov/32194999/,P0027|P0096,multiple links,article excerpts,include,,no,no,no,yes,B,G,1|4|6|10,G,1|7|10,,,G,Serial group observations,no,no,no
+H0015,PubMed,24048524,https://pubmed.ncbi.nlm.nih.gov/24048524/,P0001|P0002,multiple links,article excerpts,include,,no,no,no,yes,I,D,1|2|4|12,D,1|2|12,,,D,Individual follow-up,yes,yes,no
+H0016,PubMed,27428437,https://pubmed.ncbi.nlm.nih.gov/27428437/,P0446,provisional record,article excerpts,include,,yes,yes,no,yes,I,P,3|7|10|11,P,7|10|11,,,P,Paired comparison,yes,yes,yes
+H0017,PubMed,1083484,https://pubmed.ncbi.nlm.nih.gov/1083484/,P0281,provisional record,abstract,include,,yes,yes,yes,yes,I,G,2|3|4|5,G,2|3|4|5,,,G,Serial group observations,no,no,no
+H0018,PubMed,34323977,https://pubmed.ncbi.nlm.nih.gov/34323977/,P0043,catalog link,article excerpts,include,,yes,yes,no,yes,B,G,2|8|9|10,G,2|8|9|10,,,G,Serial group observations,no,no,no
+H0019,PubMed,925382,https://pubmed.ncbi.nlm.nih.gov/925382/,P0734,provisional record,abstract,include,,no,no,no,no,B,M,1|2|3|4,M,1|2|3|5,,,M,Different measures or periods,no,no,no
+H0020,ClinicalTrials.gov,NCT06613737,https://clinicaltrials.gov/study/NCT06613737,P0059,catalog link,registry record,include,,yes,yes,no,yes,I,G,9|11|13|15,G,10|11|13|15,,,G,Serial group observations,no,no,no
+H0021,PubMed,23326326,https://pubmed.ncbi.nlm.nih.gov/23326326/,P0001|P0002,multiple links,article excerpts,include,,no,no,no,yes,I,D,1|7|8|13,G,1|7|8|14,D,1|7|8|13,D,Individual follow-up,no,yes,no
+H0022,PubMed,36702771,https://pubmed.ncbi.nlm.nih.gov/36702771/,P0017,catalog link,abstract,include,,yes,yes,no,yes,I,M,2|3|4|5,M,2|3|4|5,,,M,Different measures or periods,no,no,no
+H0023,PubMed,9729523,https://pubmed.ncbi.nlm.nih.gov/9729523/,P0090,catalog link,abstract,include,,yes,yes,no,yes,I,G,3|4|5,G,1|3|4|5,,,G,Serial group observations,no,no,no
+H0024,PubMed,3531141,https://pubmed.ncbi.nlm.nih.gov/3531141/,P0558,provisional record,abstract,include,,no,no,no,no,U,G,1|4|5,G,1|4|5,,,G,Serial group observations,no,no,no
+H0025,PubMed,23714753,https://pubmed.ncbi.nlm.nih.gov/23714753/,P0388,provisional record,abstract,include,,no,no,no,yes,I,D,1|2|3|4,D,1|2|3|4,,,D,Individual follow-up,yes,yes,no
+H0026,PubMed,8195389,https://pubmed.ncbi.nlm.nih.gov/8195389/,P0715,provisional record,abstract,include,,no,no,no,yes,I,G,1|2|3,G,1|2|3,,,G,Serial group observations,no,no,no
+H0027,PubMed,26933666,https://pubmed.ncbi.nlm.nih.gov/26933666/,P0004,catalog link,article text,include,,yes,yes,yes,yes,I,D,5|6|7|8,G,6|7|8,D,5|6|7|8,D,Individual follow-up,no,yes,yes
+H0028,PubMed,32151645,https://pubmed.ncbi.nlm.nih.gov/32151645/,P0036,catalog link,abstract,include,,no,no,no,no,U,G,1|4|7|8,G,1|4|7|8,,,G,Serial group observations,no,no,no
+H0029,ClinicalTrials.gov,NCT03883113,https://clinicaltrials.gov/study/NCT03883113,P0013,catalog link,registry record,include,,yes,no,no,yes,B,G,1|7|13|14,G,1|13|14,,,G,Serial group observations,no,no,no
+H0030,PubMed,9449698,https://pubmed.ncbi.nlm.nih.gov/9449698/,P0093,catalog link,abstract,include,,yes,yes,yes,yes,I,G,2|4|5,G,2|4|5,,,G,Serial group observations,no,no,no
+H0031,PubMed,41400368,https://pubmed.ncbi.nlm.nih.gov/41400368/,P0024,catalog link,abstract,include,,no,no,no,no,U,U,1|3|4,U,1|3|4,,,U,Insufficient evidence,no,no,no
+H0032,PubMed,40768601,https://pubmed.ncbi.nlm.nih.gov/40768601/,P0015|P0016,multiple links,article text,include,,no,no,no,yes,I,G,2|3|9|10,G,2|3|9|10,,,G,Serial group observations,no,no,no
+H0033,PubMed,10517426,https://pubmed.ncbi.nlm.nih.gov/10517426/,P0083,catalog link,abstract,include,,no,no,no,yes,I,G,2|5|6,G,2|6,,,G,Serial group observations,no,no,no
+H0034,PubMed,11770697,https://pubmed.ncbi.nlm.nih.gov/11770697/,P0090,catalog link,abstract,include,,yes,yes,no,yes,I,G,4|5|6,G,4|5|6,,,G,Serial group observations,no,no,no
+H0035,PubMed,1270590,https://pubmed.ncbi.nlm.nih.gov/1270590/,P0297,provisional record,abstract,include,,no,no,no,no,I,G,2|3|4,G,2|3|4,,,G,Serial group observations,no,no,no
+H0036,PubMed,5309454,https://pubmed.ncbi.nlm.nih.gov/5309454/,P0665,provisional record,abstract,include,,yes,yes,no,yes,I,M,2|3|4,M,2|3|4,,,M,Different measures or periods,no,no,no
+H0037,ClinicalTrials.gov,NCT02755948,https://clinicaltrials.gov/study/NCT02755948,P0011|P0012,multiple links,registry record,include,,no,no,no,no,I,T,8|14|18|19,T,8|14|18|19,,,T,Schedule only,no,no,no
+H0038,PubMed,5697664,https://pubmed.ncbi.nlm.nih.gov/5697664/,P0668,provisional record,abstract,include,,no,no,no,no,I,U,1|3,U,1|3,,,U,Insufficient evidence,no,no,no
+H0039,PubMed,33044226,https://pubmed.ncbi.nlm.nih.gov/33044226/,P0018,catalog link,abstract,include,,yes,yes,yes,yes,I,G,3|4,G,3|4,,,G,Serial group observations,no,no,no
+H0040,PubMed,8739859,https://pubmed.ncbi.nlm.nih.gov/8739859/,P0728,provisional record,abstract,include,,yes,yes,no,yes,I,G,2|3|4|8,G,2|3|4|5,,,G,Serial group observations,no,no,no
+H0041,PubMed,42387215,https://pubmed.ncbi.nlm.nih.gov/42387215/,P0008|P0011|P0012,multiple links,article text,include,,no,no,no,yes,I,D,2|7|10|11,D,2|10|11,,,D,Individual follow-up,yes,yes,no
+H0042,PubMed,946973,https://pubmed.ncbi.nlm.nih.gov/946973/,P0738,provisional record,abstract,include,,yes,yes,no,yes,B,M,2|3|6,M,2|3|6,,,M,Different measures or periods,no,no,no
+H0043,PubMed,6630472,https://pubmed.ncbi.nlm.nih.gov/6630472/,P0683,provisional record,abstract,include,,no,no,no,yes,I,P,6,P,6,,,P,Paired comparison,yes,yes,no
+H0044,PubMed,7890365,https://pubmed.ncbi.nlm.nih.gov/7890365/,P0712,provisional record,abstract,include,,yes,yes,no,yes,I,G,1|2|3,G,1|3|4,,,G,Serial group observations,no,no,no
+H0045,PubMed,22039424,https://pubmed.ncbi.nlm.nih.gov/22039424/,P0001,catalog link,article excerpts,include,,no,no,no,yes,I,D,2|8|9|10,D,2|9|10|14,,,D,Individual follow-up,yes,yes,no
+H0046,ClinicalTrials.gov,NCT02371668,https://clinicaltrials.gov/study/NCT02371668,P0029,catalog link,registry record,include,,yes,yes,no,yes,I,G,1|11|14|17,G,1|11|14|17,,,G,Serial group observations,no,no,no
+H0047,PubMed,8067760,https://pubmed.ncbi.nlm.nih.gov/8067760/,P0714,provisional record,abstract,include,,no,no,no,no,I,G,1|2|3,G,1|3,,,G,Serial group observations,no,no,no
+H0048,PubMed,39225561,https://pubmed.ncbi.nlm.nih.gov/39225561/,P0013,catalog link,article excerpts,include,,no,no,no,no,I,G,9|13,G,9|13,,,G,Serial group observations,no,no,no
+H0049,GEO DataSets,GSE253685,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE253685,P0016,catalog link,repository record,unclear,,no,no,no,no,I,G,1|2|4|11,G,1|2|4|11,,,G,Serial group observations,no,no,no
+H0050,PubMed,26761707,https://pubmed.ncbi.nlm.nih.gov/26761707/,P0035,catalog link,article excerpts,include,,yes,yes,no,yes,I,D,3|6|8|11,D,6|7|8|11,,,D,Individual follow-up,yes,yes,yes
+H0051,GEO DataSets,GSE73072,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE73072,P0001|P0002|P0003|P0004,multiple links,repository record,include,,no,no,no,yes,I,D,4|10|12|13,D,4|10|12|13,,,D,Individual follow-up,yes,yes,no
+H0052,PubMed,1202110,https://pubmed.ncbi.nlm.nih.gov/1202110/,P0294,provisional record,abstract,include,,no,no,no,no,B,M,2|3,M,2|3,,,M,Different measures or periods,no,no,no
+H0053,PubMed,34586364,https://pubmed.ncbi.nlm.nih.gov/34586364/,P0007|P0053,multiple links,article excerpts,include,,no,no,no,yes,I,D,2|3|7|10,G,2|3|7|10,D,2|3|7|10,D,Individual follow-up,no,yes,no
+H0054,GEO DataSets,GSE52428,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE52428,P0001|P0002,multiple links,repository record,include,,no,no,no,no,U,U,5|6|9|11,U,5|6|9|10,,,U,Insufficient evidence,no,no,no
+H0055,PubMed,30055573,https://pubmed.ncbi.nlm.nih.gov/30055573/,P0015,catalog link,abstract,exclude,,,,,yes,I,D,4|5|6|7,D,4|5|6|7,,,D,Individual follow-up,yes,yes,no
+H0056,PubMed,29362240,https://pubmed.ncbi.nlm.nih.gov/29362240/,P0015,catalog link,article excerpts,include,,yes,yes,yes,yes,I,D,2|9|11|14,D,2|9|11|14,,,D,Individual follow-up,yes,yes,yes
+H0057,PubMed,231094,https://pubmed.ncbi.nlm.nih.gov/231094/,P0092,catalog link,abstract,include,,no,no,no,yes,I,G,2|3|4|5,G,2|3|4,,,G,Serial group observations,no,no,no
+H0058,PubMed,32658939,https://pubmed.ncbi.nlm.nih.gov/32658939/,P0021,catalog link,article excerpts,include,,no,no,no,yes,I,D,3|7|9|11,D,3|7|11|12,,,D,Individual follow-up,yes,yes,no
+H0059,PubMed,10353855,https://pubmed.ncbi.nlm.nih.gov/10353855/,P0090,catalog link,abstract,include,,no,no,no,no,U,G,1|2|3,G,1|2|3,,,G,Serial group observations,no,no,no
+H0060,PubMed,1126573,https://pubmed.ncbi.nlm.nih.gov/1126573/,P0286,provisional record,abstract,include,,no,no,no,yes,B,M,1|3|4,M,1|3|4,,,M,Different measures or periods,no,no,no
+H0061,PubMed,9593010,https://pubmed.ncbi.nlm.nih.gov/9593010/,P0740,provisional record,abstract,include,,no,no,no,no,I,U,2|3|5|6,U,2|3|5|6,,,U,Insufficient evidence,no,no,no
+H0062,PubMed,33211860,https://pubmed.ncbi.nlm.nih.gov/33211860/,P0029|P0096,multiple links,abstract,include,,no,no,no,no,I,U,2|3,U,2|3,,,U,Insufficient evidence,no,no,no
+H0063,PubMed,24415790,https://pubmed.ncbi.nlm.nih.gov/24415790/,P0046,catalog link,abstract,include,,yes,yes,no,yes,I,G,4|5|6|7,G,4|5|6|7,,,G,Serial group observations,no,no,no
+H0064,PubMed,25345603,https://pubmed.ncbi.nlm.nih.gov/25345603/,P0005,catalog link,article text,include,,no,no,no,yes,I,D,3|8|11|13,G,3|8|13,D,3|8|11|13,D,Individual follow-up,no,yes,no
+H0065,PubMed,500204,https://pubmed.ncbi.nlm.nih.gov/500204/,P0662,provisional record,abstract,include,,no,no,no,no,B,U,2|3,M,2|3,U,2|3,U,Insufficient evidence,no,no,no
+H0066,PubMed,24140015,https://pubmed.ncbi.nlm.nih.gov/24140015/,P0001,catalog link,abstract,include,,no,no,no,yes,I,G,5|6|8|9,G,5|6|8|9,,,G,Serial group observations,no,no,no
+H0067,PubMed,29244026,https://pubmed.ncbi.nlm.nih.gov/29244026/,P0032,catalog link,abstract,include,,no,no,no,no,I,U,3|4|5,U,3|4|5,,,U,Insufficient evidence,no,no,no
+H0068,PubMed,30619110,https://pubmed.ncbi.nlm.nih.gov/30619110/,P0004,catalog link,article excerpts,include,,yes,yes,yes,yes,I,D,1|3|5|13,D,1|3|5|13,,,D,Individual follow-up,yes,yes,yes
+H0069,PubMed,39655168,https://pubmed.ncbi.nlm.nih.gov/39655168/,P0039,catalog link,article excerpts,include,,no,no,no,yes,I,G,4|6|7|8,G,4|6|7|9,,,G,Serial group observations,no,no,no
+H0070,PubMed,28595644,https://pubmed.ncbi.nlm.nih.gov/28595644/,P0006|P0020,multiple links,article text,include,,no,no,no,yes,I,D,2|5|10|12,G,2|5|10|12,D,2|5|10|12,D,Individual follow-up,no,yes,no
+H0071,PubMed,34784508,https://pubmed.ncbi.nlm.nih.gov/34784508/,P0019,catalog link,article excerpts,include,,yes,yes,no,yes,B,G,1|6|7|8,G,6|7|8,,,G,Serial group observations,no,no,no
+H0072,DataCite,10.6084/m9.figshare.c.7265209,https://doi.org/10.6084/m9.figshare.c.7265209,P0024,catalog link,repository record,include,H0124,yes,yes,no,yes,I,G,1|2|5,G,1|2|5,,,G,Serial group observations,no,no,no
+H0073,GEO DataSets,GSE90732,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE90732,P0006,catalog link,repository record,include,,yes,yes,no,yes,I,D,5|7|13|14,D,5|7|13|14,,,D,Individual follow-up,yes,yes,yes
+H0074,PubMed,29567461,https://pubmed.ncbi.nlm.nih.gov/29567461/,P0038,catalog link,article excerpts,include,,no,no,no,yes,I,P,4|6|10|12,P,4|6|10|12,,,P,Paired comparison,yes,yes,no
+H0075,PubMed,16558116,https://pubmed.ncbi.nlm.nih.gov/16558116/,P0312,provisional record,abstract,include,,no,no,no,no,B,M,2|3|4,M,2|3|4,,,M,Different measures or periods,no,no,no
+H0076,ClinicalTrials.gov,NCT04106817,https://clinicaltrials.gov/study/NCT04106817,P0018,catalog link,registry record,include,,no,no,no,no,U,U,2|7|8|9,U,2|7|8|9,,,U,Insufficient evidence,no,no,no
+H0077,PubMed,10996490,https://pubmed.ncbi.nlm.nih.gov/10996490/,P0283,provisional record,abstract,include,,yes,yes,no,yes,I,P,3|5|6|7,P,3|5|6|7,,,P,Paired comparison,yes,yes,yes
+H0078,PubMed,6602294,https://pubmed.ncbi.nlm.nih.gov/6602294/,P0091,catalog link,abstract,include,,no,no,no,no,U,U,2|3|4|5,U,2|3|5,,,U,Insufficient evidence,no,no,no
+H0079,PubMed,7594675,https://pubmed.ncbi.nlm.nih.gov/7594675/,P0707,provisional record,abstract,include,,no,no,no,no,I,U,2|3|4|5,U,2|3|4,,,U,Insufficient evidence,no,no,no
+H0080,GEO DataSets,GSE118223,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE118223,P0014|P0015,multiple links,repository record,unclear,,no,no,no,no,I,G,1|5|7|8,G,2|5|7|8,,,G,Serial group observations,no,no,no
+H0081,PubMed,8810602,https://pubmed.ncbi.nlm.nih.gov/8810602/,P0729,provisional record,abstract,include,,yes,yes,no,yes,I,G,2|3|4|6,G,2|3|4|6,,,G,Serial group observations,no,no,no
+H0082,PubMed,10204970,https://pubmed.ncbi.nlm.nih.gov/10204970/,P0089,catalog link,abstract,include,,yes,yes,no,yes,I,G,3|4|5,G,3|4|5,,,G,Serial group observations,no,no,no
+H0083,PubMed,34256007,https://pubmed.ncbi.nlm.nih.gov/34256007/,P0011,catalog link,abstract,include,,no,no,no,yes,I,G,4|7|8|10,G,4|6|7|10,,,G,Serial group observations,no,no,no
+H0084,PubMed,43010566,https://pubmed.ncbi.nlm.nih.gov/43010566/,P0042,catalog link,article excerpts,include,,no,no,no,yes,I,M,3|7|8|10,M,5|8|10|13,,,M,Different measures or periods,no,no,no
+H0085,PubMed,1003014,https://pubmed.ncbi.nlm.nih.gov/1003014/,P0271,provisional record,abstract,include,,no,no,no,no,U,X,1,X,1,,,X,Different design,no,no,no
+H0086,DOI,10.1038/s41541-026-01601-x,https://doi.org/10.1038/s41541-026-01601-x,P0055,catalog link,abstract,include,,no,no,no,no,U,U,1|2,U,1|2,,,U,Insufficient evidence,no,no,no
+H0087,PubMed,3722363,https://pubmed.ncbi.nlm.nih.gov/3722363/,,unlinked,abstract,unavailable,,,,,yes,B,M,2|3,M,2|3,,,M,Different measures or periods,no,no,no
+H0088,PubMed,23658773,https://pubmed.ncbi.nlm.nih.gov/23658773/,P0005,catalog link,article excerpts,include,,yes,yes,no,yes,B,P,3|6|8|11,P,2|6|8|11,,,P,Paired comparison,yes,yes,yes
+H0089,PubMed,40542254,https://pubmed.ncbi.nlm.nih.gov/40542254/,P0008,catalog link,article excerpts,include,,no,no,no,yes,I,D,2|3|8|11,D,2|3|11,,,D,Individual follow-up,yes,yes,no
+H0090,PubMed,28005959,https://pubmed.ncbi.nlm.nih.gov/28005959/,P0030,catalog link,article excerpts,include,,no,no,no,yes,B,P,3|5|9|10,P,3|5|9|10,,,P,Paired comparison,yes,yes,no
+H0091,PubMed,22531678,https://pubmed.ncbi.nlm.nih.gov/22531678/,P0005,catalog link,article excerpts,include,,no,no,no,yes,I,D,7|8|9|13,D,7|8|9|13,,,D,Individual follow-up,yes,yes,no
+H0092,PubMed,40593264,https://pubmed.ncbi.nlm.nih.gov/40593264/,P0040,catalog link,article excerpts,include,,no,no,no,yes,I,D,3|4|6|15,G,3|4|15,D,3|4|6|15,D,Individual follow-up,no,yes,no
+H0093,ClinicalTrials.gov,NCT05818124,https://clinicaltrials.gov/study/NCT05818124,P0042,catalog link,registry record,include,,no,no,no,no,I,U,8|10|11|13,U,8|10|12|13,,,U,Insufficient evidence,no,no,no
+H0094,PubMed,1092576,https://pubmed.ncbi.nlm.nih.gov/1092576/,P0282,provisional record,abstract,include,,no,no,no,no,B,M,3|5|6,M,3|5|6,,,M,Different measures or periods,no,no,no
+H0095,PubMed,35759279,https://pubmed.ncbi.nlm.nih.gov/35759279/,P0008,catalog link,abstract,include,,no,no,no,yes,I,D,3|4|6,D,3|4|6,,,D,Individual follow-up,yes,yes,no
+H0096,PubMed,9119602,https://pubmed.ncbi.nlm.nih.gov/9119602/,P0090,catalog link,abstract,include,,yes,yes,no,yes,I,P,3|5|6|7,P,3|5|6|7,,,P,Paired comparison,yes,yes,yes
+H0097,ClinicalTrials.gov,NCT04204993,https://clinicaltrials.gov/study/NCT04204993,P0008|P0012,multiple links,registry record,include,,no,no,no,no,I,G,6|10|11|12,G,8|10|11,,,G,Serial group observations,no,no,no
+H0098,PubMed,730356,https://pubmed.ncbi.nlm.nih.gov/730356/,P0703,provisional record,abstract,include,,yes,yes,no,yes,I,D,1|3|6,P,3|6,P,3|6,P,Paired comparison,yes,yes,yes
+H0099,PubMed,2182673,https://pubmed.ncbi.nlm.nih.gov/2182673/,P0361,provisional record,abstract,include,,no,no,no,no,B,M,1|2|3,M,2|3,,,M,Different measures or periods,no,no,no
+H0100,PubMed,479857,https://pubmed.ncbi.nlm.nih.gov/479857/,P0657,provisional record,abstract,include,,no,no,no,no,I,U,1|2|3,U,1|2|3,,,U,Insufficient evidence,no,no,no
+H0101,PubMed Central,PMC6810285,https://pmc.ncbi.nlm.nih.gov/articles/PMC6810285/,P0043,catalog link,abstract,unavailable,,,,,yes,B,M,3|5|6|7,M,3|5|7,,,M,Different measures or periods,no,no,no
+H0102,PubMed,36465279,https://pubmed.ncbi.nlm.nih.gov/36465279/,P0007|P0053,multiple links,article excerpts,include,,no,no,no,yes,I,G,2|5|6|8,G,5|6|8,,,G,Serial group observations,no,no,no
+H0103,PubMed,11686422,https://pubmed.ncbi.nlm.nih.gov/11686422/,P0090,catalog link,abstract,include,,no,no,no,yes,I,G,1|3|5|6,G,1|3|5|6,,,G,Serial group observations,no,no,no
+H0104,PubMed,38729196,https://pubmed.ncbi.nlm.nih.gov/38729196/,P0013,catalog link,abstract,include,,no,no,no,yes,B,G,3|4|7,G,3|4|7,,,G,Serial group observations,no,no,no
+H0105,PubMed,1059705,https://pubmed.ncbi.nlm.nih.gov/1059705/,P0279,provisional record,abstract,include,,no,no,no,no,B,M,3|4|5,M,3|4|5,,,M,Different measures or periods,no,no,no
+H0106,PubMed,10438343,https://pubmed.ncbi.nlm.nih.gov/10438343/,P0094,catalog link,abstract,include,,yes,yes,yes,yes,I,G,1|2,G,1|2,,,G,Serial group observations,no,no,no
+H0107,PubMed,39589151,https://pubmed.ncbi.nlm.nih.gov/39589151/,P0024,catalog link,article excerpts,include,,yes,yes,yes,yes,I,D,1|6|7|8,D,1|7|8|9,,,D,Individual follow-up,yes,yes,yes
+H0108,DOI,10.4049/jimmunol.46.3.163,https://doi.org/10.4049/jimmunol.46.3.163,P0780,additional report,abstract,,,,,,yes,I,M,1|3|4|5,M,1|3|4,,,M,Different measures or periods,no,no,no
+H0109,PubMed,3711273,https://pubmed.ncbi.nlm.nih.gov/3711273/,P0584,provisional record,abstract,include,H0163,no,no,no,no,U,U,1,U,1,,,U,Insufficient evidence,no,no,no
+H0110,ClinicalTrials.gov,NCT04850898,https://clinicaltrials.gov/study/NCT04850898,P0054,catalog link,registry record,include,,no,no,no,no,U,U,3|9|20|21,U,3|9|13|21,,,U,Insufficient evidence,no,no,no
+H0111,PubMed,8544269,https://pubmed.ncbi.nlm.nih.gov/8544269/,P0722,provisional record,abstract,include,,no,no,no,no,U,U,1|2|3|4,U,1|3|4,,,U,Insufficient evidence,no,no,no
+H0112,ArrayExpress,E-MTAB-15137,https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-15137,P0012,catalog link,repository record,include,,no,no,no,yes,I,D,1|2|3,D,2|3,,,D,Individual follow-up,yes,yes,no
+H0113,PubMed,19368793,https://pubmed.ncbi.nlm.nih.gov/19368793/,P0031,catalog link,abstract,unavailable,,,,,no,B,M,3|4|5,M,3|4|5,,,M,Different measures or periods,no,no,no
+H0114,PubMed,9726729,https://pubmed.ncbi.nlm.nih.gov/9726729/,P0742,provisional record,abstract,include,,yes,yes,no,yes,I,D,2|3|4|6,G,2|4|5|6,D,2|3|4|6,D,Individual follow-up,no,yes,yes
+H0115,ClinicalTrials.gov,NCT01971255,https://clinicaltrials.gov/study/NCT01971255,P0015,catalog link,registry record,include,,no,no,no,no,I,T,8|10|19|21,T,8|10|19|21,,,T,Schedule only,no,no,no
+H0116,PubMed,10580204,https://pubmed.ncbi.nlm.nih.gov/10580204/,P0278,provisional record,abstract,include,,no,no,no,no,B,U,1|3,U,1|3,,,U,Insufficient evidence,no,no,no
+H0117,ClinicalTrials.gov,NCT03180801,https://clinicaltrials.gov/study/NCT03180801,P0027,catalog link,registry record,include,,yes,no,no,yes,B,D,1|12|13|14,G,8|13|14|16,G,12|13|14|16,G,Serial group observations,no,no,no
+H0118,ArrayExpress,E-MTAB-13041,https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-13041,P0008|P0012,multiple links,repository record,include,,no,no,no,no,I,G,2|3|6,G,2|3|6,,,G,Serial group observations,no,no,no
+H0119,PubMed,2324538,https://pubmed.ncbi.nlm.nih.gov/2324538/,P0382,provisional record,abstract,include,,no,no,no,no,U,U,1,U,1,,,U,Insufficient evidence,no,no,no
+H0120,PubMed,30445563,https://pubmed.ncbi.nlm.nih.gov/30445563/,P0023,catalog link,article excerpts,include,,yes,yes,no,yes,I,G,4|8|14,G,4|8|14,,,G,Serial group observations,no,no,no
+H0121,PubMed,23704802,https://pubmed.ncbi.nlm.nih.gov/23704802/,P0001|P0002,multiple links,article excerpts,include,,no,no,no,yes,I,D,2|5|8|12,D,5|7|8|12,,,D,Individual follow-up,yes,yes,no
+H0122,PubMed,21062443,https://pubmed.ncbi.nlm.nih.gov/21062443/,P0001,catalog link,article excerpts,include,,yes,yes,no,yes,I,D,5|6|9|11,D,4|5|6|11,,,D,Individual follow-up,yes,yes,yes
+H0123,DataCite,10.6084/m9.figshare.c.4181237,https://doi.org/10.6084/m9.figshare.c.4181237,P0197,provisional record,repository record,include,,no,no,no,yes,I,D,3|4|5|6,D,3|4|5|6,,,D,Individual follow-up,yes,yes,no
+H0124,DataCite,10.6084/m9.figshare.25954900,https://doi.org/10.6084/m9.figshare.25954900,P0024,catalog link,repository record,include,H0072,yes,yes,no,yes,I,G,1|2|5,G,1|2|5,,,G,Serial group observations,no,no,no
+H0125,ClinicalTrials.gov,NCT04978454,https://clinicaltrials.gov/study/NCT04978454,P0055,catalog link,registry record,include,,yes,yes,no,yes,I,P,7|16|17|18,P,7|16|17,,,P,Paired comparison,yes,yes,yes
+H0126,PubMed,22286307,https://pubmed.ncbi.nlm.nih.gov/22286307/,P0045,catalog link,abstract,include,,yes,yes,no,yes,I,G,3|4|5,G,3|4|5,,,G,Serial group observations,no,no,no
+H0127,PubMed,640733,https://pubmed.ncbi.nlm.nih.gov/640733/,P0680,provisional record,abstract,include,,no,no,no,no,I,U,2|3|4,G,2|3|4,U,2|3|4,U,Insufficient evidence,no,no,no
+H0128,PubMed,37425926,https://pubmed.ncbi.nlm.nih.gov/37425926/,P0591,provisional record,article excerpts,include,,yes,yes,yes,yes,I,D,3|5|8,G,3|8|12,D,3|8|12,D,Individual follow-up,no,yes,yes
+H0129,PubMed,778307,https://pubmed.ncbi.nlm.nih.gov/778307/,P0708,provisional record,abstract,include,,no,no,no,no,I,U,1|2|3|4,U,1|2|4,,,U,Insufficient evidence,no,no,no
+H0130,PubMed,8635289,https://pubmed.ncbi.nlm.nih.gov/8635289/,P0726,provisional record,abstract,include,,no,no,no,yes,I,G,3|4|5|8,G,1|3|4|5,,,G,Serial group observations,no,no,no
+H0131,PubMed,7425857,https://pubmed.ncbi.nlm.nih.gov/7425857/,P0705,provisional record,abstract,include,,no,no,no,yes,I,P,1|3|4,P,1|3|4,,,P,Paired comparison,yes,yes,no
+H0132,PubMed,2921600,https://pubmed.ncbi.nlm.nih.gov/2921600/,P0469,provisional record,abstract,include,,no,no,no,no,U,U,1|2|3,U,1|2|3,,,U,Insufficient evidence,no,no,no
+H0133,PubMed,6750006,https://pubmed.ncbi.nlm.nih.gov/6750006/,P0687,provisional record,abstract,include,,no,no,no,yes,I,G,2|4|6,G,2|4|6,,,G,Serial group observations,no,no,no
+H0134,PubMed,21901105,https://pubmed.ncbi.nlm.nih.gov/21901105/,P0001,catalog link,article excerpts,include,,yes,yes,yes,yes,I,D,2|3|8|15,D,2|3|15,,,D,Individual follow-up,yes,yes,yes
+H0135,PubMed,6094684,https://pubmed.ncbi.nlm.nih.gov/6094684/,P0675,provisional record,abstract,include,,no,no,no,no,I,G,5|6|8,G,5|6|8,,,G,Serial group observations,no,no,no
+H0136,PubMed,28238698,https://pubmed.ncbi.nlm.nih.gov/28238698/,P0001|P0004,multiple links,article excerpts,include,,no,no,no,yes,I,D,2|5|9|12,D,2|5|9|12,,,D,Individual follow-up,yes,yes,no
+H0137,PubMed,40778160,https://pubmed.ncbi.nlm.nih.gov/40778160/,P0024,catalog link,article excerpts,include,,yes,yes,no,yes,I,D,1|4|12|13,D,1|3|4|13,,,D,Individual follow-up,yes,yes,yes
+H0138,PubMed,42277039,https://pubmed.ncbi.nlm.nih.gov/42277039/,P0012,catalog link,article excerpts,include,,no,no,no,yes,I,D,2|4|5|7,D,4|5|7,,,D,Individual follow-up,yes,yes,no
+H0139,GEO DataSets,GSE299820,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE299820,P0013,catalog link,repository record,include,,no,no,no,yes,B,D,7|8|10|11,D,7|8|10|11,,,D,Individual follow-up,yes,yes,no
+H0140,PubMed,10359884,https://pubmed.ncbi.nlm.nih.gov/10359884/,P0090,catalog link,abstract,include,,yes,yes,no,yes,I,D,3|4|5|6,G,3|4|5,D,3|4|5,D,Individual follow-up,no,yes,yes
+H0141,PubMed,30770534,https://pubmed.ncbi.nlm.nih.gov/30770534/,P0028,catalog link,abstract,include,,yes,yes,no,yes,I,P,2|3|5,P,2|3|5,,,P,Paired comparison,yes,yes,yes
+H0142,PubMed,3952374,https://pubmed.ncbi.nlm.nih.gov/3952374/,P1052,additional report,abstract,,,,,,no,O,G,3|4,G,3|4,,,G,Serial group observations,no,no,no
+H0143,PubMed,25645025,https://pubmed.ncbi.nlm.nih.gov/25645025/,P0006,catalog link,article excerpts,include,,yes,yes,no,yes,I,D,1|3|11|12,D,3|9|11|12,,,D,Individual follow-up,yes,yes,yes
+H0144,PubMed,32705798,https://pubmed.ncbi.nlm.nih.gov/32705798/,P0021,catalog link,article excerpts,include,,no,no,no,yes,I,G,1|2|5|9,G,1|2|5|9,,,G,Serial group observations,no,no,no
+H0145,PubMed,25281755,https://pubmed.ncbi.nlm.nih.gov/25281755/,P0033,catalog link,abstract,include,,no,no,no,no,I,U,1|2|4|5,U,2|3|4|5,,,U,Insufficient evidence,no,no,no
+H0146,PubMed,28807912,https://pubmed.ncbi.nlm.nih.gov/28807912/,P0034,catalog link,abstract,include,,no,no,no,no,I,U,4|5|6,U,4|5|6,,,U,Insufficient evidence,no,no,no
+H0147,PubMed,14533659,https://pubmed.ncbi.nlm.nih.gov/14533659/,P0090,catalog link,abstract,include,,no,no,no,yes,I,G,2|3|4|6,G,2|3|4|6,,,G,Serial group observations,no,no,no
+H0148,PubMed,27354365,https://pubmed.ncbi.nlm.nih.gov/27354365/,P0034,catalog link,abstract,include,,no,no,no,yes,I,G,4|5|6,G,4|5|6,,,G,Serial group observations,no,no,no
+H0149,PubMed,30953061,https://pubmed.ncbi.nlm.nih.gov/30953061/,P0014|P0015,multiple links,abstract,include,,no,no,no,yes,I,D,1|2|3|4,D,2|3|4,,,D,Individual follow-up,yes,yes,no
+H0150,PubMed,26801061,https://pubmed.ncbi.nlm.nih.gov/26801061/,P0001|P0002|P0003|P0004|P0078|P0079|P0080,multiple links,article text,include,,no,no,no,no,U,U,1|3|4,U,1|3|4,,,U,Insufficient evidence,no,no,no
+H0151,DataCite,10.5061/dryad.rr4xgxdgt,https://doi.org/10.5061/dryad.rr4xgxdgt,P0013,catalog link,repository record,include,,no,no,no,yes,B,G,3|4|5|7,G,3|4|7,,,G,Serial group observations,no,no,no
+H0152,GEO DataSets,GSE61754,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE61754,P0005,catalog link,repository record,include,,no,no,no,yes,B,D,5|11|20|27,D,5|11|20|27,,,D,Individual follow-up,yes,yes,no
+H0153,PubMed,28567036,https://pubmed.ncbi.nlm.nih.gov/28567036/,P0006|P0020,multiple links,article excerpts,include,,no,no,no,yes,I,D,2|9|12|13,D,2|9|12|13,,,D,Individual follow-up,yes,yes,no
+H0154,PubMed,22441650,https://pubmed.ncbi.nlm.nih.gov/22441650/,P0005,catalog link,article excerpts,include,,yes,yes,no,yes,B,G,11|12|13|14,G,11|12|14|15,,,G,Serial group observations,no,no,no
+H0155,PubMed,34768722,https://pubmed.ncbi.nlm.nih.gov/34768722/,P0013,catalog link,article excerpts,include,,yes,no,no,yes,B,P,2|3|10|13,P,2|3|10|13,,,P,Paired comparison,yes,yes,yes
+H0156,PubMed,2024815,https://pubmed.ncbi.nlm.nih.gov/2024815/,P0337,provisional record,abstract,include,,no,no,no,no,I,U,2|3,U,2|3,,,U,Insufficient evidence,no,no,no
+H0157,GEO DataSets,GSE17156,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE17156,P0001,catalog link,repository record,include,,no,no,no,no,U,U,5|6|8|10,U,5|6|8|10,,,U,Insufficient evidence,no,no,no
+H0158,PubMed,3973057,https://pubmed.ncbi.nlm.nih.gov/3973057/,P0621,provisional record,abstract,include,,no,no,yes,no,I,G,2|3|4,G,2|3|4,,,G,Serial group observations,no,no,no
+H0159,GEO DataSets,GSE253686,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE253686,P0016,catalog link,repository record,unclear,,no,no,no,no,I,G,1|2|4|11,G,1|2|4|11,,,G,Serial group observations,no,no,no
+H0160,PubMed,38193710,https://pubmed.ncbi.nlm.nih.gov/38193710/,P0016,catalog link,article excerpts,include,,no,no,no,yes,B,D,3|4|6|7,G,3|4|6|7,G,3|4|6|7,G,Serial group observations,no,no,no
+H0161,PubMed,39616162,https://pubmed.ncbi.nlm.nih.gov/39616162/,P0012,catalog link,article excerpts,include,,no,no,no,no,O,X,2|5|6,X,1|2|5|6,,,X,Different design,no,no,no
+H0162,DataCite,10.17863/cam.126036,https://doi.org/10.17863/cam.126036,P0196,provisional record,repository record,include,,no,no,no,yes,I,G,4|7|8|10,G,4|6|7|10,,,G,Serial group observations,no,no,no
+H0163,PubMed,10390212,https://pubmed.ncbi.nlm.nih.gov/10390212/,P0275,provisional record,abstract,include,H0109,no,no,no,no,U,U,1,U,1,,,U,Insufficient evidence,no,no,no
+H0164,EGA,EGAD50000000956,https://ega-archive.org/datasets/EGAD50000000956,P0012,catalog link,web page,include,,no,no,no,yes,I,G,3|5,G,3|5,,,G,Serial group observations,no,no,no
+H0165,PubMed,7141686,https://pubmed.ncbi.nlm.nih.gov/7141686/,P0699,provisional record,abstract,include,,yes,yes,no,yes,B,M,2|3|4,M,2|3|4,,,M,Different measures or periods,no,no,no
+H0166,PubMed,8291861,https://pubmed.ncbi.nlm.nih.gov/8291861/,P0717,provisional record,abstract,include,,yes,yes,no,yes,I,G,3|4|5,G,3|4|5,,,G,Serial group observations,no,no,no
+H0167,Institution,DUKE,https://medicine.duke.edu/divisions/infectious-diseases/research/institutes-and-labs/center-infectious-disease-diagnostics-1,P0001|P0002|P0003|P0004|P0007|P0010,multiple links,web page,include,,no,no,no,yes,I,U,2|11|12,G,11|12,U,2|11|12,U,Insufficient evidence,no,no,no
+H0168,GEO DataSets,GSE30550,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE30550,P0001,catalog link,repository record,include,,yes,yes,no,yes,I,G,1|3|6|13,G,1|6|9|13,,,G,Serial group observations,no,no,no
+H0169,ArrayExpress,E-MTAB-13038,https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-13038,P0012,catalog link,repository record,include,,no,no,no,no,I,G,2|3|4|5,G,2|3|4|5,,,G,Serial group observations,no,no,no
+H0170,PubMed,6358228,https://pubmed.ncbi.nlm.nih.gov/6358228/,P0679,provisional record,abstract,include,,no,no,no,no,V,X,1|2|3,X,1|2|3,,,X,Different design,no,no,no
+H0171,PubMed,31088926,https://pubmed.ncbi.nlm.nih.gov/31088926/,P0014|P0015,multiple links,article text,include,,no,no,no,yes,I,D,2|6|9,D,2|6|9,,,D,Individual follow-up,yes,yes,no
+H0172,GEO DataSets,GSE175551,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE175551,P0011,catalog link,repository record,unclear,,no,no,no,yes,I,D,4|8|9|18,D,4|8|9|18,,,D,Individual follow-up,yes,yes,no
+H0173,PubMed,25994549,https://pubmed.ncbi.nlm.nih.gov/25994549/,P0026,catalog link,abstract,include,,no,no,no,yes,B,M,5|6|7|9,M,5|6|7|10,,,M,Different measures or periods,no,no,no
+H0174,ClinicalTrials.gov,NCT03220048,https://clinicaltrials.gov/study/NCT03220048,P0038,catalog link,registry record,include,,no,no,no,yes,I,P,7|8|11|16,P,8|11|16|19,,,P,Paired comparison,yes,yes,no
+H0175,ClinicalTrials.gov,NCT04044352,https://clinicaltrials.gov/study/NCT04044352,P0017,catalog link,registry record,include,,yes,yes,no,yes,I,P,8|9|10|17,P,8|9|10|17,,,P,Paired comparison,yes,yes,yes
+H0176,PubMed,2353803,https://pubmed.ncbi.nlm.nih.gov/2353803/,,unlinked,abstract,unavailable,,,,,yes,I,M,3|4|6|7,M,3|4|5|6,,,M,Different measures or periods,no,no,no
+H0177,PubMed,7399693,https://pubmed.ncbi.nlm.nih.gov/7399693/,P0095,catalog link,abstract,include,,no,no,no,yes,I,P,2|3|4,P,2|3|4,,,P,Paired comparison,yes,yes,no
+H0178,PubMed,26506932,https://pubmed.ncbi.nlm.nih.gov/26506932/,P0001,catalog link,abstract,include,,yes,yes,yes,yes,I,G,3|4|5|8,G,3|5|6|8,,,G,Serial group observations,no,no,no

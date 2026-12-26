@@ -1,6 +1,6 @@
 # What POLIS can report
 
-**Edition 2026-12-26.24 · 26 December 2026** · [Protocol in force](protocol.md) · [Record flow](../catalog/selection-flow.svg) · [Contributors and review status](ai-and-governance.md)
+**Edition 2026-12-26.25 · 26 December 2026** · [Protocol in force](protocol.md) · [Record flow](../catalog/selection-flow.svg) · [Contributors and review status](ai-and-governance.md)
 
 POLIS is a public evidence map. AI agents act as its reviewers, and no person has checked their decisions. Its current outputs describe records and public metadata. The right-hand column below lists the gaps a future review must address. A filled row does not establish compliance. The checklist numbers refer to the cited guidance. The descriptions and judgments are POLIS's own.
 
@@ -13,6 +13,8 @@ The [record-level population audit](../catalog/denominator-checks.md) checks bot
 The [additional bibliography](../catalog/additional-sources.md) contains 11,409 publications after matching between sources. The [additional assessment](../catalog/additional-review.md) distinguishes earlier decisions, previously locked external pairs and new readings. Earlier decisions and bibliographic excerpt readings use different material and can diverge. The [expanded publication check](../catalog/publication-status.md) flags retractions and corrections. P0348 is suspended. The effects of six corrections on original inclusions and four on additional eligible reports remain unresolved.
 
 The [controlled infection review](../catalog/phase-review.md) treats the two exposure periods separately. The initial comparison, the subsequent population assessment and the phase assessment use shared evidence. Identical text is flagged. The 55 records passing the conservative criteria cannot be counted as 55 trials. The [separate sensitivity analysis](../catalog/phase-review.md#how-much-does-the-registration-rule-matter) holds every multi-registration address.
+
+A [retrospective check](../catalog/repeat-evidence.md) on the same 178 files required explicit evidence of the same measure in at least some of the same people. Of the 55, 24 met that standard after adjudication and 23 remained after the registration restriction. Six had a retained repeated-participant count. Applying an additional requirement for support by both initial readers leaves 19 of the 24 and four of those six. The [index](../catalog/controlled-index.md) lists 40 POLIS IDs for the 55, including provisional record IDs. The [overlap notes](reconciliation.md) explain how the later readings relate to earlier decisions.
 
 The [external bibliography](reference-sources.md) is a separate retrospective test. Its 492 selected references and 73 eligible reports outside prior material stay separate from the main screening counts. Selection was independent of the search results. The coordinator had already worked on the map. There is no controlled infection report in its indexed denominator. The original search found [7 of 73](../catalog/reference-coverage.md) eligible external reports. The [subsequent searches](../catalog/reference-recovery.md) recovered 65 of the missed 66 by PMID after the team saw the result. The latter comparison cannot establish sensitivity.
 

@@ -6,7 +6,7 @@ POLIS maps public evidence on longitudinal human responses to controlled influen
 
 **Public evidence map** · AI agents searched, screened and wrote this edition, and they also act as its reviewers. **No person has checked their decisions.** This repository contains aggregate metadata and review tools. Participant-level values remain outside the repository.
 
-**[Controlled infection evidence](catalog/phase-review.md)** · [All supported records](catalog/confirmation.md) · [Challenge studies with public data](catalog/shortlist.md) · [Search gaps](catalog/reference-coverage.md) · [Additional literature](catalog/additional-review.md) · [Publication notices](catalog/publication-status.md) · [Full review findings](catalog/review-findings.md) · [All screening decisions](catalog/screening.csv) · [Build the host collection](docs/host-collection.md) · [Compare source coverage](catalog/host-inventory.csv) · [Open the offline catalog](catalog/index.html)
+**[Evidence by POLIS ID](catalog/controlled-index.md)** · [Within-person evidence](catalog/repeat-evidence.md) · **[Controlled infection evidence](catalog/phase-review.md)** · [All supported records](catalog/confirmation.md) · [Challenge studies with public data](catalog/shortlist.md) · [Search gaps](catalog/reference-coverage.md) · [Additional literature](catalog/additional-review.md) · [Publication notices](catalog/publication-status.md) · [Full review findings](catalog/review-findings.md) · [All screening decisions](catalog/screening.csv) · [Build the host collection](docs/host-collection.md) · [Compare source coverage](catalog/host-inventory.csv) · [Open the offline catalog](catalog/index.html)
 
 For controlled infection, start with [the conservative selection](catalog/controlled-records.csv). Each row is a publication, registration or repository record. The [complete assessment](catalog/phase-review.csv) includes earlier disagreements and reasons for setting records aside.
 
@@ -26,6 +26,8 @@ The public data list holds 13 reports. Nine concern controlled infection, and fo
 | Registration and sign-off | No prospective registration. No person has signed off on this edition. |
 
 **[Controlled infection](catalog/phase-review.md)** · 55 records meet the conservative criteria for repeated observations after controlled infection. Of these, 40 link to 25 existing POLIS IDs and 15 have provisional record IDs. Excluding every address with several linked registrations leaves 51 records. Several can describe the same participants.
+
+**[Explicit within-person follow-up](catalog/repeat-evidence.md)** · 24 of the 55 selected records document the same measure in at least some of the same people in a retrospective AI check. Both initial readers supported 19 of these. Among the 24, 6 also have a retained count of people assessed repeatedly. [Find related records by POLIS ID](catalog/controlled-index.md).
 
 **[Search coverage is limited](catalog/reference-coverage.md).** The original search and its supplementary routes found 7 of 73 eligible reports in a retrospective comparison. All indexed examples concerned vaccination. The comparison cannot establish coverage for controlled infection. The [follow-up search](catalog/reference-recovery.md) used the known gaps to revise the terms.
 

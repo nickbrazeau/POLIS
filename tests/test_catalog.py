@@ -370,6 +370,7 @@ class Output(unittest.TestCase):
             'additional_publications': 'additional-inclusions',
             'additional_comparison': 'additional-comparison',
             'phase_review': 'phase-review',
+            'repeat_review': 'repeat-evidence',
         }
         for prop, name in exports.items():
             rows = embedded.pop(prop)
