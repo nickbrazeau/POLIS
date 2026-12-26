@@ -839,8 +839,11 @@ def assemble(raw, output):
             '(also agreement across sources), and complete (also selection and access provenance). These are '
             'post hoc limits on interpreting the file. None grants permission to reuse or share it. '
             'For the narrower comparison join confirm-selection.csv by sample_key. The confirmed flag '
-            'requires consistent evidence and independent support for assignment, repeated measures '
-            'and original evidence in both sources. The complete flag adds selection and access. '
+            'requires consistent evidence and matching decisions on assignment, repeated observations '
+            'and original evidence. Deposit review also used the linked paper and can share readers '
+            'with paper review. This comparison cannot establish independent corroboration, resolve '
+            'a mixed parent study or establish a participant identity. See the parent_status and '
+            'trial_checks fields. The complete flag adds selection and access. '
             'See host-confirmation.csv for the totals and docs/confirmation.md for the rules. '
             'See host-sources.csv, host-appraisals.csv and host-fields.csv for counts and the individual '
             'domain findings. The build version is in edition.txt. Read docs/host-source-check.md for scope.\n',

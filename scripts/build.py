@@ -17,6 +17,7 @@ import recheck_report
 import host_links
 import host_extension
 import host_inventory
+import reference_coverage
 import registry_audit
 import confirmation
 import denominators
@@ -112,6 +113,7 @@ def products(d):
         out.update(denominators.products(d))
         out.update(host_extension.products(d))
         out.update(host_inventory.products(d))
+        out.update(reference_coverage.products(d, queue))
     out['catalog/SHA256SUMS'] = checksums(out)
     return out
 

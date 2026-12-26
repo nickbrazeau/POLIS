@@ -139,7 +139,9 @@ def review_steps(d):
         ('Full evidence', full_status(d)),
         (
             'Search validation',
-            'Known items checked. Independent validation and specialist review pending.',
+            ('The original search located {}/{} external reports, mostly vaccine studies. '
+             'No prospective validation or specialist review.').format(*comparison_totals())
+            if d.get('assessments') else 'Development checks only.',
         ),
         ('Extraction', extraction),
         ('Study and release appraisal', appraisal + caution),
@@ -351,6 +353,13 @@ def ai_reading(d):
     return lines
 
 
+def comparison_totals():
+    """Read only the frozen report flags here. The build separately replays all search routes."""
+    path = ROOT / 'data/review/history/2026-12-26.19/reference-result/comparison.json'
+    observed = json.loads(path.read_text(encoding='utf-8'))['by_report']
+    return sum(row['combined'] for row in observed), len(observed)
+
+
 def evidence_summary(d):
     """Recompute decision-sensitive totals from the current assessment and source records."""
     if not d.get('denominators'):
@@ -363,7 +372,12 @@ def evidence_summary(d):
     both = sum(bool(r['exposed'] and r['measured']) for r in supported)
     technical = [r for r in d['host_sources'] if r['retained']]
     linked = [r for r in d['host_confirmation'] if r['confirmed']]
+    located, total = comparison_totals()
     return '\n\n'.join([
+        f"**[Search coverage is limited](catalog/reference-coverage.md).** The original search and its supplementary routes found "
+        f"{located} of {total} eligible reports in a retrospective comparison. All indexed examples concerned vaccination. "
+        "The comparison cannot establish coverage for controlled infection. "
+        "The [follow-up search](catalog/reference-recovery.md) used the known gaps to revise the terms.",
         f"**[The {fmt(len(supported))} supported records](catalog/confirmed-records.csv)** include "
         f"{fmt(paths['infection'])} on controlled infection, {fmt(paths['vaccine_then_infection'])} on vaccination "
         f"followed by controlled infection and {fmt(paths['vaccine'])} on assigned vaccination alone. "

@@ -1,5 +1,11 @@
 # Release history
 
+## 2026-12-26.19 · Report the frozen comparison and preserve the follow-up searches separately
+
+- The original [combined search](catalog/reference-coverage.md) located 7 of 73 eligible comparison reports. All seven were screened and included. No era reached the proposed target. There is no indexed controlled infection report in this comparison.
+- Preserve the [66 misses](catalog/reference-misses.csv), every search route with a usable publication identifier and the effect of source concentration. Replay the dated comparison against the digest saved before scoring.
+- Record a [retrospective addition](docs/supplementary-screen.md) and two [matching search captures](catalog/reference-recovery.md) of 11,122 unique PMIDs. The revised terms located 65 known misses. No inference about independent performance follows. Keep the original panel, score, screening and participant data unchanged.
+
 ## 2026-12-26.18 · Show the later evidence on the shortlist and lock the reference panel
 
 - After a further independent review, [withhold two subset counts and two fields in a report with conflicting registry IDs](docs/count-scope.md#checks-against-earlier-claims). Of 358 supported records, 50 retain a receipt count, 31 a repeated-measurement count and 22 both. Show provisional IDs and shared registrations.

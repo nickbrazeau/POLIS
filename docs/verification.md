@@ -1,10 +1,12 @@
 # Verification and maintenance record
 
-**Edition 2026-12-26.18 · 26 December 2026 UTC** · [Changes](../CHANGELOG.md) · [Reporting gaps](reporting.md) · [Running the checks](update.md)
+**Edition 2026-12-26.19 · 26 December 2026 UTC** · [Changes](../CHANGELOG.md) · [Reporting gaps](reporting.md) · [Running the checks](update.md)
 
 The edition is a proposed amendment to a public evidence map. A clean rebuild establishes that the files agree. It does not verify every factual judgment in them. Only AI agents have voted. There is no prospective registration, human sign-off, release DOI or blanket permission for reuse.
 
 ## Checks added on 26 December
+
+- Recalculate the [external comparison](../catalog/reference-coverage.md) from the locked readings, development exclusions, primary searches and 3,925 additional publication events. Compare both runs of the [revised searches](../catalog/reference-recovery.md) by exact PMID, route, translation and date. Preserve the earlier result when checking known misses.
 
 - Replay the [external panel](reference-sources.md) from publication identifiers, two selection frames, source blocks, trial links, earlier material and 1,036 eligibility readings. Check the lock against the plan, selection, vote positions, times, lines and digests. A nested citation in PubMed XML must never supply the article’s own identifiers.
 - Compare [registration and analysis counts](count-scope.md#checks-against-earlier-claims) with earlier evidence. Flag provisional IDs and shared registrations. Verify the [shortlist](../catalog/shortlist.csv) against both record checks and the [paired rows](../catalog/host-confirmation.csv), including two sources with no sample comparison. Test the new filters and CSV downloads on desktop and mobile.

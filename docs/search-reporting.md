@@ -2,7 +2,7 @@
 
 **26 December 2026 · Public evidence map**
 
-The [search results and methods](search-validation.md) separate production searches, supplementary feasibility work and a prospective independent test. This record follows the [PRISMA-S items](https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/). An [independent AI session](search-peer-check.md) examined the completed searches. No human specialist has reviewed them. A later review cannot be presented as prospective peer review of those searches.
+The [search results and methods](search-validation.md) separate the main search, [retrospective external test](../catalog/reference-coverage.md), [follow-up searches](../catalog/reference-recovery.md) and future independent validation. This record follows the [PRISMA-S items](https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/). An [independent AI session](search-peer-check.md) examined the completed searches. No human specialist has reviewed them. A later review cannot be presented as prospective peer review of those searches.
 
 ## Supplementary title and abstract review
 

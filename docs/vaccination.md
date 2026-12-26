@@ -50,6 +50,8 @@ The [reassessment list](../data/review/reassessment.csv) starts with the provisi
 
 ## What the search can miss
 
+The [external comparison](../catalog/reference-coverage.md) found that the original PubMed searches retrieved 7 of 72 eligible indexed reports, all about trial-assigned vaccination. None of the other routes added a matching publication. The [two broader searches](../catalog/reference-recovery.md) were designed after that result. They recover the 65 known indexed misses and bring many other citations into a separate eligibility screen. The expanded searches have no independent sensitivity estimate.
+
 This was a targeted first pass. The title restrictions, English terminology, indexing, profiling terms and dependence on registry or repository links can miss eligible work, including older single-group trials, studies reporting conventional serology only and studies without an open deposit. Two of the four example articles were found through linked records without a direct PubMed query hit. They were already known during development. These examples cannot estimate sensitivity.
 
 Before a formal synthesis, independently review the amended vocabulary, test broader non-omics and historical searches, include other vaccine-trial indexes and registries, and validate against separately identified studies. Inspect family and version relationships, all flagged exposures and relevant full texts. Re-run the [update checks](update.md) for later editions. The [22 December development analysis](search-validation.md) addressed the earlier question and remains historical.

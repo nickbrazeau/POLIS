@@ -75,7 +75,7 @@ python3 scripts/supplement.py --verify .work/new-probes
 
 ## How to measure independent performance
 
-The benchmark counts both general and vaccine-specific PubMed discovery queries. In the 23 December frame, 314 of 2,918 direct PubMed hits appeared only in `vp1` or `vp2`, including three in both. The earlier scorer omitted both queries. This affected the prospective scoring code only. All hits were already in the screening queue. No independent score has been reported. The [vaccine links](../data/review/vaccine_links.csv) were traced on 23 December. The 26 December rerun covered the primary strategies and supplementary probes.
+The benchmark counts both general and vaccine-specific PubMed discovery queries. In the 23 December frame, 314 of 2,918 direct PubMed hits appeared only in `vp1` or `vp2`, including three in both. The earlier scorer omitted both queries. This affected the prospective scoring code only. All hits were already in the screening queue. The subsequent retrospective comparison included both vaccine queries. The [vaccine links](../data/review/vaccine_links.csv) were traced on 23 December. The 26 December rerun covered the primary strategies and supplementary probes.
 
 1. Obtain approved scope and a team separate from query tuning. Independently identify possible reports through multiple review bibliographies, registry evidence, public collections and expert nomination. Do not distribute the search results, this exercise or example lists to the assemblers. Record the sampling design and exclusions. Preserve independence of all related reports in a study family.
 2. Use `python3 scripts/benchmark.py prepare .work/validation`. Complete `plan.json` with the approved protocol version, sampling frame, PubMed index cutoff, documented independence check, strategy reference and any prespecified supplemental route descriptions. The cutoff is the UTC search date. Keep the prepared strategy digest with the plan. The query identifiers, databases, roles and exact terms must match the proposed search at freezing and scoring. Allowed route keys are `second_index`, `registry_link`, `backward`, `forward`, `data_link`, `preprint` and `other_prespecified`. Exclude control lookups. Keep the panel, family crosswalk and source evidence in approved local storage.
@@ -85,4 +85,23 @@ The benchmark counts both general and vaccine-specific PubMed discovery queries.
 6. Use `python3 scripts/benchmark.py score .work/validation --digest "$FROZEN_DIGEST"` with the previously recorded digest. Inspect `comparison.json`, the full report-level decisions and every miss. Report discovery and discovery plus targeted follow-up among indexable reports. Combined coverage uses all eligible held-out reports. An unavailable route makes the assessment incomplete. Count families represented by any report separately. Human reviewers must verify cutoff, dates, actual query provenance and aliases.
 7. Interpret the 90% discovery, 95% combined and 90% per-era combined targets as proposed operating goals. Include uncertainty and sample composition. The program provides two-sided exact binomial reference intervals. A purposive set or correlated reports do not satisfy that sampling model. Report family-level results and repeat with a new holdout after any tuning.
 
-No independent panel or agreement result exists yet. The [search reporting record](search-reporting.md) identifies outstanding source and peer-review work.
+The [source selection record](reference-sources.md) reports agreement and the [results](../catalog/reference-coverage.md) give retrospective coverage. A new prospective panel and specialist review remain outstanding. The [search reporting record](search-reporting.md) describes the other limitations.
+
+## Replay the frozen comparison
+
+The original comparison uses the 26 December search, the retained publication links and the [panel frozen in edition 2026-12-26.18](../data/review/history/2026-12-26.18/reference/freeze.json). All seven hits in the 73 eligible external reports were in PubMed. The [later recovery analysis](../catalog/reference-recovery.md) is separate. No person reviewed the panel or verified completeness.
+
+Run the first three commands for offline checks. The remaining commands create a fresh, ignored directory and exercise the original benchmark interface. Choose an unused path on each run.
+
+```sh
+python3 scripts/reference_review.py
+python3 scripts/reference_coverage.py
+python3 scripts/supplementary_search.py data/review/history/2026-12-26.19/supplemental/repeat --verify --compare data/review/history/2026-12-26.19/supplemental/first
+python3 scripts/reference_coverage.py --export .work/comparison-replay
+python3 scripts/benchmark.py freeze .work/comparison-replay
+python3 scripts/benchmark.py score .work/comparison-replay --digest bee93e22133d4237abb507022a93e60f8fef3d337b27cd9f85c45a4360d9f8a1
+```
+
+The benchmark records the running edition in its output. The replay checker uses the original edition label, reproduces the discrete fields and permits machine-level differences in interval calculations. Inspect [the saved result](../data/review/history/2026-12-26.19/reference-result/comparison.json) for the original machine-readable output.
+
+To collect the follow-up again, run `python3 scripts/supplementary_search.py .work/new-follow-up --compare data/review/history/2026-12-26.19/supplemental/first` from the same checkout. The command requires a new directory. It stops on warnings, truncated results or a count above the supported retrieval limit. Preserve any change in translations, added or lost identifiers and the capture time. If a query needs splitting, define and record a new version before collecting. Do not replace the two archived runs or treat a later result as validation of the strategy.

@@ -92,7 +92,7 @@ The [six edits](../data/review/history/2026-12-22.1/strategy-to-2026-12-22.2.csv
 
 The [development items](../data/review/history/2026-12-22.2/development-items.csv) contain the 103 distinct PMIDs and publication years from the December AI audit's 108-row known-item list. Four IDs recur across the source lists. Verify retrieval from the archived queries and hits, independently of the old list's status labels. The list was available during query design and includes off-scope material. It is unsuitable for formal validation. All three incremental matches were published before 1990.
 
-See the [coverage analysis](search-validation.md) for the separate supplementary replay, known-item development checks and prospective independent panel. The [reporting record](search-reporting.md) tracks method gaps and outstanding peer review.
+See the [coverage analysis](search-validation.md) for the separate supplementary replay, known-item development checks and later external comparison. The [replay instructions](search-validation.md#replay-the-frozen-comparison) keep the follow-up terms separate from both the original result and any future validation. The [reporting record](search-reporting.md) tracks method gaps and outstanding peer review.
 
 ### Retrieval limits
 
