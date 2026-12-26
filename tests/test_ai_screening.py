@@ -31,6 +31,7 @@ import screening as s
 D = catalog(unread=True)
 # Keep the synthetic timeline fixed, including when a later edition is released.
 D['snapshot'] = dict(D['snapshot'], version='2026-12-25.1', reviewed_utc='2026-12-25')
+D['search_run'] = json.loads((ROOT / 'data/review/history/2026-12-23.1/run.json').read_text())
 EDITION = D['snapshot']['version']
 FRAME = s.candidates(D)
 KEYS = sorted(FRAME)

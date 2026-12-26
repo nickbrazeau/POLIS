@@ -16,6 +16,7 @@ from unittest.mock import patch
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 
+from audit_search import compare_runs
 import ai_focus as focus
 import ai_screen
 import build
@@ -620,7 +621,10 @@ class ReadingAudit(unittest.TestCase):
         self.assertEqual(prior['version'], SOURCE)
         self.assertEqual(prior['protocol_version'], D['snapshot']['scope_version'])
         self.assertEqual(prior['scope'], D['snapshot']['scope'])
-        self.assertEqual((archived / 'run.json').read_bytes(), (public / 'run.json').read_bytes())
+        original = json.loads((archived / 'run.json').read_text())
+        repeat = json.loads((public / 'run.json').read_text())
+        self.assertEqual(original['finished_utc'][:10], prior['reviewed_utc'])
+        compare_runs(original, repeat)
         schema = json.loads((DATA / 'schema.json').read_text())
         for update in [
             dict(search_version='../../bad'),

@@ -314,8 +314,13 @@ class Output(unittest.TestCase):
         cls.files = build.products(DATA)
 
     def test_checked_in_products_are_current(self):
-        self.assertEqual(len(self.files), 17)
-        self.assertTrue({'catalog/shortlist.md', 'catalog/shortlist.csv'} <= self.files.keys())
+        # Require every catalog product to be generated and keep the expected core explicit.
+        public = {f.relative_to(ROOT).as_posix() for f in (ROOT / 'catalog').iterdir()
+                  if f.is_file() and not f.name.startswith('.')}
+        self.assertEqual(public | {'README.md'}, self.files.keys())
+        self.assertTrue({'catalog/shortlist.md', 'catalog/shortlist.csv', 'catalog/historical-coverage.csv',
+                         'catalog/historical-coverage.md', 'catalog/index.html', 'catalog/polis.json',
+                         'catalog/selection-flow.svg', 'catalog/screening.csv'} <= self.files.keys())
         self.assertFalse(build.write(self.files, check=True))
         self.assertEqual(build.products(catalog()), self.files)
 
