@@ -121,6 +121,21 @@ def prior_rechecks(previous, current):
     return selected
 
 
+def original_labels(current):
+    """Undo only independently documented relabelings for the 22–23 December identity comparison."""
+    from population_checks import CHANGES, reconcile
+
+    if 'population_checks' not in current:
+        return current
+    checks = {r['claim_id']: r for r in reconcile(current) if r['finding'] == 'reclassified'}
+    require(checks.keys() == CHANGES.keys(), 'Incomplete historical population relabeling')
+    counts = [
+        dict(r, population=checks[r['claim_id']]['original_population']) if r['claim_id'] in checks else r
+        for r in current['counts']
+    ]
+    return {**current, 'counts': counts}
+
+
 def check_transition(previous, current):
     from screening import candidates, record_key
     from vaccine_links import CITATIONS
@@ -135,9 +150,10 @@ def check_transition(previous, current):
         set(aliases) == {r['polis_id'] for r in previous['studies']},
         'Incomplete previous study lookup',
     )
+    comparison = original_labels(current)
     for table in IDENTITY:
         before = identity_rows(previous, table, aliases)
-        after = identity_rows(current, table, {})
+        after = identity_rows(comparison, table, {})
         require(
             len(before) == len(previous[table]) and before <= after,
             f'Check changed or missing {table} identities: {sorted(before - after)[:2]}',

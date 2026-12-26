@@ -23,7 +23,7 @@ from unittest.mock import patch
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 import ai_screen as ai
-from catalog import ai_record, catalog, validate
+from catalog import ai_record, catalog, indexed, read_table, validate
 import materials
 import render
 import screening as s
@@ -32,6 +32,12 @@ D = catalog(unread=True)
 # Keep the synthetic timeline fixed, including when a later edition is released.
 D['snapshot'] = dict(D['snapshot'], version='2026-12-25.1', reviewed_utc='2026-12-25')
 D['search_run'] = json.loads((ROOT / 'data/review/history/2026-12-23.1/run.json').read_text())
+# Restore the five group definitions amended on the 26th. Validate the synthetic day with its own locators.
+prior = indexed(read_table(ROOT / 'data/review/history/2026-12-26.4/populations/before.csv'), 'claim_id')
+D['counts'] = [prior.get(r['claim_id'], r) for r in D['counts']]
+D['populations'] = [r for r in D['populations'] if r['population'] != 'Study cohort']
+D['corrections'] = [r for r in D['corrections'] if r['checked_on'] <= D['snapshot']['reviewed_utc']]
+D.pop('population_checks', None)
 EDITION = D['snapshot']['version']
 FRAME = s.candidates(D)
 KEYS = sorted(FRAME)

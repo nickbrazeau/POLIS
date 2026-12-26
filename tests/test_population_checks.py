@@ -90,6 +90,22 @@ class PopulationChecks(unittest.TestCase):
             with self.subTest(update=update):
                 self.bad('votes.csv', audit.VOTES, lambda r: r[0].update(update))
 
+    def test_identity_migration_accepts_only_documented_changes(self):
+        from audit_frame import original_labels, frozen
+
+        # The standalone snapshot has count identifiers and amounts but no group labels.
+        previous = {r['claim_id']: r['people'] for r in frozen()['counts']}
+        self.assertEqual(
+            previous, {r['claim_id']: r['people'] for r in self.data['counts'] if r['claim_id'] in previous}
+        )
+        restored = indexed(original_labels(self.data)['counts'], 'claim_id')
+        self.assertEqual(restored['C019']['population'], 'Analyzed')
+        self.assertEqual(restored['C053']['population'], 'Challenged')
+        edited = {**self.data, 'counts': deepcopy(self.data['counts'])}
+        indexed(edited['counts'], 'claim_id')['C053']['population'] = 'Enrolled'
+        with self.assertRaisesRegex(ValueError, 'changed population'):
+            original_labels(edited)
+
     def test_packet_integrity(self):
         for update in (
             dict(sha256='short'),
