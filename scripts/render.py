@@ -1010,12 +1010,12 @@ def selection_flow(d):
             [('Excluded on title and summary', 'screening_excluded'), ('Not screened', 'screening_pending')],
         ),
         (
-            'Advanced to full evidence',
+            'Advanced to second stage',
             'advanced',
             [('Vaccine trials left for a later round', 'later'), ('Not read yet', 'awaiting_first_attempt')],
         ),
         (
-            'Read on full evidence',
+            'Assessed on available evidence',
             'full_attempt_recorded',
             [
                 ('Excluded', 'full_excluded'),
@@ -1092,10 +1092,10 @@ def screening_results(d):
         '![Selection of records](selection-flow.svg)',
         who_decided(d) + ' [Rules](../docs/protocol.md#independent-screening) · '
         '[Result for every record](screening.csv) · [Title and summary answers](../data/review/title_screen.csv) · '
-        '[Votes on full evidence](../data/review/decisions.csv)',
+        '[Second-stage votes](../data/review/decisions.csv)',
         full_status(d),
         table(
-            ['State', 'Titles and summaries', 'Full evidence'],
+            ['State', 'Titles and summaries', 'Second stage'],
             [
                 [label, fmt(n.get('screen_' + key, 0)), fmt(n.get('full_' + key, 0))]
                 for key, label in states
@@ -1105,7 +1105,7 @@ def screening_results(d):
         'Each record appears once, at its latest stage.',
         '### Reasons for exclusion',
         table(
-            ['Reason', 'Titles and summaries', 'Full evidence'],
+            ['Reason', 'Titles and summaries', 'Second stage'],
             [[r, fmt(reasons.get('screen_' + r, 0)), fmt(reasons.get('full_' + r, 0))] for r in REASONS],
         ),
     ]

@@ -294,7 +294,10 @@ class FlowAndGroups(unittest.TestCase):
                 duplicates_among_exclusions=1,
             ),
         )
-        ET.fromstring(selection_flow({**d, 'review_status': flow}))
+        diagram = ET.fromstring(selection_flow({**d, 'review_status': flow}))
+        labels = set(diagram.itertext())
+        self.assertIn('Advanced to second stage', labels)
+        self.assertIn('Assessed on available evidence', labels)
         for stage, n in (('screen', 6), ('full', 4)):
             retained, retired, event = s.reopen(d, keys[0], stage, 'CC', 'Corrected report', DAY)
             self.assertEqual(len(retired), n)

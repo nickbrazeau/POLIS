@@ -4,6 +4,7 @@
 
 - Link the [executive summary](catalog/overview.md) to the current record decisions, trace all six explicit follow-up records with a reproduced denominator and report the [status of the seven work packages](docs/work-packages.md).
 - Preserve the [second retrieval](catalog/availability.md#did-the-same-requests-return-the-same-evidence) and strict comparison failure. Twelve positions changed in seven Crossref searches. No selected source or citation changed. Check each capture separately and preserve the original eligibility votes.
+- Label the [second stage](catalog/selection-flow.svg) by the evidence available. Distinguish assessed sample rows from the additional vaccine rows that lack an appraisal.
 - Rebuild both components of the [local collection](docs/host-collection.md) and verify the full combined file twice. Only the software, public metadata and aggregate checks are in the repository.
 
 ## 2026-12-26.27 · Trace additional evidence for the unresolved records

@@ -9,11 +9,11 @@ All counts here are database records. One study can have a paper, a registration
 
 ![Selection of records](selection-flow.svg)
 
-AI agents made the decisions. No person has checked them. [Rules](../docs/protocol.md#independent-screening) · [Result for every record](screening.csv) · [Title and summary answers](../data/review/title_screen.csv) · [Votes on full evidence](../data/review/decisions.csv)
+AI agents made the decisions. No person has checked them. [Rules](../docs/protocol.md#independent-screening) · [Result for every record](screening.csv) · [Title and summary answers](../data/review/title_screen.csv) · [Second-stage votes](../data/review/decisions.csv)
 
 1,488 of 1,488 records read. 771 included, 256 excluded, 223 unclear, 238 without enough evidence. Of 1,488 archived files, 12 supplied article text, 334 excerpts, 489 abstracts, 121 titles only and 1 no text. The others were repository, registry or web records. The initial eligibility recheck retained fields for 754 records. The stricter comparison supports 358 of them.
 
-| State | Titles and summaries | Full evidence |
+| State | Titles and summaries | Second stage |
 | --- | --- | --- |
 | Included | 0 | 771 |
 | Excluded | 2,481 | 256 |
@@ -24,7 +24,7 @@ Each record appears once, at its latest stage.
 
 ### Reasons for exclusion
 
-| Reason | Titles and summaries | Full evidence |
+| Reason | Titles and summaries | Second stage |
 | --- | --- | --- |
 | duplicate | 0 | 36 |
 | nonhuman | 1,270 | 10 |

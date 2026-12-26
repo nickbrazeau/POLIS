@@ -748,9 +748,9 @@ def verify(page, width, deep=False):
             page.keyboard.press('Escape')
 
 
-def verify_figure_spacing(page):
-    """Check text widths after font selection, including the vaccine study names."""
-    page.goto((ROOT / 'catalog/figure-1.svg').as_uri())
+def verify_figure_spacing(page, filename):
+    """Check neighboring labels and counts, allowing a one-pixel baseline offset."""
+    page.goto((ROOT / 'catalog' / filename).as_uri())
     collisions = page.evaluate("""() => {
         const all = [...document.querySelectorAll('text')];
         const labels = all.map(el => ({
@@ -759,7 +759,7 @@ def verify_figure_spacing(page):
         return labels.slice(1).flatMap((b, i) => {
             const a = labels[i];
             const gap = b.box.x - a.box.x - a.box.width;
-            return a.line === b.line && gap < 3 ? [[a.label, b.label, gap]] : [];
+            return Math.abs(a.line - b.line) <= 1 && gap < 3 ? [[a.label, b.label, gap]] : [];
         });
     }""")
     assert not collisions, collisions
@@ -796,7 +796,8 @@ def main():
                 if w in (1390, 320):
                     verify_reader(page)
                 if w == 1390:
-                    verify_figure_spacing(page)
+                    verify_figure_spacing(page, 'figure-1.svg')
+                    verify_figure_spacing(page, 'selection-flow.svg')
                 verify(page, w, deep=w == 1390)
             assert not issues, issues
             print(f'Passed offline browser checks at {w} × {h}.', flush=True)
