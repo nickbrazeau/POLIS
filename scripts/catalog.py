@@ -718,4 +718,9 @@ def catalog(folder=DATA, *, unread=False):
     local_history = folder / population_history.relative_to(DATA)
     if local_history.is_dir():
         data['population_checks'] = check_populations(data, local_history)
+    from field_audit import BASE as field_history, reconcile as check_fields
+
+    local_fields = folder / field_history.relative_to(DATA)
+    if local_fields.is_dir():
+        data['field_checks'], data['appraisals'] = check_fields(data, local_fields)
     return data

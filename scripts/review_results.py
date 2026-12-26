@@ -14,7 +14,7 @@ from title_screen import LATER
 
 
 # This is a historical reading of one title frame. It survives later reopenings of the active decisions.
-EDITION = '2026-12-26.5'
+EDITION = '2026-12-26.6'
 FOLDER = DATA / 'review/history' / EDITION / 'assessments'
 KEY = ('database', 'identifier')
 FACTS = (*a.FACTS, 'wild_type', *a.NAMED)

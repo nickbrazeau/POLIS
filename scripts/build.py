@@ -9,6 +9,7 @@ import sys
 from catalog import ROOT, BASE, REVIEW, catalog
 import discovery
 import population_checks
+import field_audit
 from figure import render_figure
 from render import (
     compact,
@@ -89,6 +90,7 @@ def products(d):
     }
     out.update(discovery.products(d, queue))
     out.update(population_checks.products(d))
+    out.update(field_audit.products(d))
     out['catalog/SHA256SUMS'] = checksums(out)
     return out
 

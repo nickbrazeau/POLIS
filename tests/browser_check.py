@@ -292,6 +292,26 @@ def verify(page, width, deep=False):
     page.locator('#results [data-open="P0006"]').click()
     assert 'Data collation' in page.locator('#detailBody').text_content()
     page.locator('#close').click()
+    tab('appraisals')
+    assert rows() == len(DATA['appraisals']) == 71
+    page.locator('#filter4').select_option('conflicting')
+    assert rows() == 4
+    search('GSE253685')
+    assert rows() == 1
+    page.locator('#results summary').click()
+    assert page.locator('#results .trace').count() == 6
+    assert 'Adjudicated after' in page.locator('#results').inner_text()
+    layout()
+    if deep:
+        with save('#export').open(encoding='utf-8-sig', newline='') as handle:
+            exported = list(csv.DictReader(handle))
+        assert len(exported) == 1 and exported[0]['reporting_consistency'] == 'conflicting'
+    page.locator('#results button[data-open="P0016"]').click()
+    assert 'Conflicting evidence' in page.locator('#detailBody').inner_text()
+    page.locator('#detailBody summary', has_text='Record evidence').click()
+    assert 'conflicting identity' in page.locator('#detailBody').inner_text()
+    layout()
+    page.keyboard.press('Escape')
     tab('coverage')
     assert page.locator('#figure svg').is_visible()
     if deep:

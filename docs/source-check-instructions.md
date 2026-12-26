@@ -38,6 +38,26 @@ Use only the assigned public evidence and the indicated source lines. Assess the
 
 Give a locator for every conclusion. No overall quality score. Do not infer common participants from a matching count, reverse an eligibility vote or contact a custodian. Record a remaining uncertainty even when the reviewers agree that the evidence is insufficient.
 
+## Reading the coded ledgers
+
+[The field ledger](../data/review/history/2026-12-26.5/appraisals/votes.csv) contains one line per reader and question. The assigned record, group or pairing determines which field is being judged. Each answer cites one to five locations in that record’s packet. Every assessment of a pairing must cite the proposed release itself. An explicit conflict requires at least two locations. Use the [line index](../data/review/history/2026-12-26.5/appraisals/pointers.csv) to map each `polis_id` and `L` number to a public URL and evidence category. `P` numbers refer to passages within the corresponding private evidence file. They are not page numbers.
+
+| Field | Codes |
+| --- | --- |
+| `report_identity` | `D` direct identification, `R` registration only, `M` ambiguous parent or multiple studies, `C` conflicting identity, `U` unclear, `X` unavailable |
+| `arm_and_scope` | `I` controlled infection, `V` assigned vaccine, `B` vaccine then infection, `M` mixed groups or studies, `O` other exposure, `U` unclear, `X` unavailable |
+| `enrolment_and_dates` | `A` observed count and dates, `N` observed count only, `D` study dates only, `P` planned count, `U` unclear, `X` unavailable |
+| `repeated_host_measures` | `Y` observed repeats, `P` planned only, `N` single visit or no host measurements, `U` unclear, `X` unavailable |
+| `visits_and_missingness` | `B` visits and quantified losses, `V` visits without loss account, `P` planned only, `U` unclear, `X` unavailable |
+| `measurement_units` | `B` measurement and scale, `A` measurement only, `U` unclear, `X` unavailable |
+| `available_data_and_terms` | `T` open with stated terms, `O` open listing, terms incomplete, `C` controlled, `R` on request, `M` mixed routes, `N` explicitly unavailable, `U` unclear, `X` unavailable |
+| `overlap` | `R` reported overlap or reuse, `P` possible overlap, `D` explicitly disjoint, `U` unclear, `X` unavailable |
+| `population_and_episode` | `D` explicit population or subset, `P` planned group, `M` combined or inseparable, `U` unclear, `X` unavailable |
+| `longitudinal_host_evidence` | `Y` observed repeats, `P` planned only, `N` single visit or no host measurements, `U` unclear, `X` unavailable |
+| All six pairing domains | `S` supported, `U` uncertain, `C` conflicting, `X` unavailable |
+
+[The population ledger](../data/review/history/2026-12-26.4/populations/votes.csv) separates the initial check from additional follow-up. The AI-C reviewers first saw a proposed group and locator without the catalog count. The questions on follow-up after comparison could identify a narrower population or reveal the reported totals. A question about an analysis subset can elicit a different answer from one about the whole cohort. Preserve the first reading even if a later check clarifies the intended group. The [result table](../catalog/population-checks.csv) reports both rounds.
+
 ## Limits
 
 The source packets are bounded. They can omit a table, figure, inaccessible supplement, correction or registration amendment. The choice of source and selected passages can reflect earlier curation. Independent extraction within these packets cannot certify the search, study identity, consent or legal authority. The public audit releases structured assessments and source locators only. Any human follow-up is subject to the existing reading budget.

@@ -18,6 +18,8 @@
 
 **Continuation on 26 December.** OpenAI Codex took over after the first two Anthropic readers stopped partway through the full-evidence review. Codex agents read assigned files in separate contexts and another agent adjudicates. The [continuation rules](review-continuation.md) distinguish retained, missing and invalid submissions. No model instance serves as two voters on a record. Shared training, source gaps and shared instructions can still correlate errors.
 
+**Source checks on 26 December.** The [separate reader register](../data/review/history/2026-12-26.5/appraisals/reviewers.csv) covers AI-C1 and AI-C2 for the population questions and AI-A1 and AI-A2 for the record, group and release checks. AI-C3 and AI-A3 saw only disagreements in their assignments. Each role used a separate Codex session with persistent reasoning. Reviewers could see the assigned sources but no preliminary verdicts in the first round. Thirteen count checks subsequently received narrower questions or additional evidence after comparison against the catalog. See [population checks](../catalog/population-checks.md) and [release appraisals](../catalog/appraisals.md). No human source review took place.
+
 The retained record does not establish all model versions, settings or prompts used for the earlier work. Reproduction here means rebuilding the catalog from the published inputs and auditing the stated checks. It does not guarantee regeneration of a model's judgments. Scripts for retrieval, normalization, linking candidates and checking counts are distinct from eligibility decisions. A record missing from an automated search remains a potential source of selection bias.
 
 ## Who does what

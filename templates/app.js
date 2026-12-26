@@ -85,7 +85,8 @@ const recordText = row => {
   }
   if (row.polis_id) {
     const pid = row.polis_id;
-    strings.push(...resources(pid).flatMap(r => [r.accession, r.repository, geo[r.accession]?.bioproject]),
+    if (row.identity) strings.push(studies[pid]?.name, studies[pid]?.programme);
+    else strings.push(...resources(pid).flatMap(r => [r.accession, r.repository, geo[r.accession]?.bioproject]),
       hr[pid]?.hr_id, protocols[pid]?.duke_irb);
   }
   if (row.access==='Managed') strings.push('controlled access');
@@ -105,6 +106,28 @@ const currentReports = db.reading_list.filter(r => r.reading_order);
 const challenges = currentReports.filter(r => r.exposure === 'Challenge').length;
 const stages = {screen:'First screen', full:'Full evidence'};
 const strains = r => [...new Set(r.study_ids.flatMap(k => studies[k].subtype))].sort(byText);
+const auditFields = Object.freeze({
+  identity:'Identity', longitudinal_coverage:'Coverage', selection_missingness:'Selection and missingness',
+  assay_provenance:'Assay provenance', reporting_consistency:'Reporting consistency', access_provenance:'Access provenance'
+});
+const fieldName = key => auditFields[key] || key.replaceAll('_',' ').replace(/^./,letter=>letter.toUpperCase());
+const fieldChecks = new Map();
+for (const row of db.field_checks || []) {
+  if (!fieldChecks.has(row.polis_id)) fieldChecks.set(row.polis_id,[]);
+  fieldChecks.get(row.polis_id).push(row);
+}
+const judgement = result => `<span class="judgement" data-result="${e(result)}">${e(result)}</span>`;
+function fieldTrace(row){
+  const urls = row.source_urls.split('|');
+  return `<div class="trace"><b>${e(fieldName(row.field))}</b> · ${judgement(row.conclusion)}
+    ${sub(row.adjudicator?'Adjudicated after “'+row.first+'” and “'+row.second+'”':'Readers agreed')}
+    ${sub('Lines '+row.lines.replaceAll('|',', ')+' · '+row.sources.replaceAll('|',', '))}
+    ${urls.map((url,i)=>external(url,urls.length>1?'Source '+(i+1):'Source')).join(' · ')}</div>`;
+}
+function pairing(row){
+  const readings = fieldChecks.get(row.polis_id).filter(x=>x.kind==='link' && x.entity===row.accession);
+  return `<details><summary>Evidence · ${fmt(row.disagreements)} adjudicated</summary>${readings.map(fieldTrace).join('')}</details>`;
+}
 const views = {
   shortlist: {
     label:'Shortlist', rows:db.reading_list, noun:'reports', preset:{0:'Current list'},
@@ -154,6 +177,16 @@ const views = {
         `<button data-open="${e(r.polis_id)}" class="name" aria-haspopup="dialog">${e(r.name)}</button>${sub(r.programme)}`,
         tag(r.disposition)+sub(r.pathway),join(r.subtype),join(r.modalities),badge,e(r.year ?? '—')+sub(r.year_basis)];
     },
+  },
+  appraisals: {
+    label:'Appraisals', rows:db.appraisals || [], noun:'pairings',
+    help:'<strong>Read each domain separately.</strong> AI agents assessed evidence for each proposed study and release link. Open Evidence for the readings and sources. A supported access route cannot grant permission to reuse data.',
+    placeholder:'Find a study ID, series, resource or judgment',
+    filters:Object.entries(auditFields).map(([field,label])=>filter(label,r=>r[field])),
+    heads:['Study and release','Identity','Coverage','Selection and missingness','Assay','Consistency','Access'],
+    keys:['polis_id',...Object.keys(auditFields)],
+    cells:r=>[links([r.polis_id])+'<br>'+keyLink(r)+sub(r.role+' · '+r.access)+pairing(r),
+      ...Object.keys(auditFields).map(k=>judgement(r[k]))],
   },
   counts: {
     label:'Populations', rows:claims, noun:'claims',
@@ -244,7 +277,7 @@ const views = {
     keys:['source_id','label','type',r=>linkedStudies(r.source_id).length],
     cells:r=>[`<span class="mono">${e(r.source_id)}</span>`,paperLink(r.source_id),e(r.type),links(linkedStudies(r.source_id))||'—'],
   },
-  methods: {label:'Methods',help:'<strong>How to read these results.</strong> This public evidence map is the starting point for a living systematic review. Independent screening is pending.'},
+  methods: {label:'Methods',help:'<strong>How to read these results.</strong> This public evidence map uses AI reviewers. Findings have no human sign-off.'},
 };
 function linkedStudies(sid) {
   return [...new Set([
@@ -310,7 +343,7 @@ const narrow = matchMedia('(max-width:520px)');
 function setPlaceholder(){
   if(!el('search')) return;
   const short = {shortlist:'Study, ID or profile',studies:'Study or ID',counts:'Study, group or claim',releases:'Study or accession',sources:'Name or DOI',
-    collation:'Accession or next step',history:'Author or title',trials:'Trial ID or reason',archive:'DOI or accession'};
+    appraisals:'Study, ID or judgment',collation:'Accession or next step',history:'Author or title',trials:'Trial ID or reason',archive:'DOI or accession'};
   el('search').placeholder = narrow.matches && short[view] ? short[view] : views[view].placeholder;
 }
 narrow.addEventListener('change',setPlaceholder);
@@ -320,7 +353,7 @@ function showStudy(pid){
   const counts=claims.filter(x=>x.study_ids.includes(pid)), related=byStudy('overlaps',pid), files=resources(pid);
   const reqs=byStudy('requests',pid), trials=byStudy('trials',pid);
   const h=hr[pid], pr=protocols[pid];
-  const prior=filtered.findIndex(x=>x.polis_id===pid);
+  const prior=view==='studies'?filtered.findIndex(x=>x.polis_id===pid):-1;
   el('drawerid').textContent=pid+'   /   '+r.pathway;
   const notes=(items,fn)=>items.map(x=>`<div class="note">${fn(x)}</div>`).join('');
   let content=`<h2 id="detailHeading">${e(r.name)}</h2>
@@ -329,6 +362,22 @@ function showStudy(pid){
   content+=pairs({'Year':e(r.year ?? '—')+' · '+e(r.year_basis),'Design':e(r.design),
     'Specimens':join(r.specimens),'Measurements':join(r.modalities),'Scope check':e(r.scope_check)});
   content+=`<p class="help">${e(db.definitions.dispositions[r.disposition])} ${e(db.definitions.pathways[r.pathway])}</p>`;
+  const audit = fieldChecks.get(pid) || [];
+  if(audit.length){
+    const records=audit.filter(x=>x.kind==='record');
+    const groups=audit.filter(x=>x.kind==='group');
+    const appraised=(db.appraisals || []).filter(x=>x.polis_id===pid);
+    content+='<h3>AI source checks</h3><p class="help">These findings apply to the selected source passages. No person has checked them.</p>';
+    const conflicts=audit.filter(x=>x.conclusion.startsWith('conflicting'));
+    if(conflicts.length)content+=`<p class="audit-warning">Conflicting evidence for ${conflicts.map(x=>e(x.entity)+' · '+e(fieldName(x.field))).join(', ')}.</p>`;
+    content+='<details><summary>Record evidence · '+e(records.find(r=>r.field==='repeated_host_measures')?.conclusion)+'</summary>'+records.map(fieldTrace).join('')+'</details>';
+    for(const group of new Set(groups.map(r=>r.entity))){
+      const title=db.groups.find(x=>x.group_id===group)?.label;
+      content+='<details><summary>'+e(group)+' · '+e(title)+'</summary>'+groups.filter(x=>x.entity===group).map(fieldTrace).join('')+'</details>';
+    }
+    if(appraised.length)content+='<details><summary>Study and release links ('+appraised.length+')</summary>'+notes(appraised,x=>
+      keyLink(x)+pairs(Object.fromEntries(Object.entries(auditFields).map(([k,label])=>[label,judgement(x[k])])))+pairing(x))+'</details>';
+  }
   const check=vaccineEvidence[pid];
   if(check)content+='<h3>Assigned vaccination</h3>'+pairs({
     'Assignment':e(check.assignment_locator),'Repeated measure':e(check.repeated_measure),
@@ -405,7 +454,7 @@ function showMethods(){
     <h3>What screening involves</h3>
     <p>${fmt(stats.raw_search_hits)} query matches reduce to ${fmt(stats.distinct_hits)} distinct database identifiers. Other routes add ${fmt(db.review_status.supplemental)}. The ${fmt(db.review_status.records)} records include citations, registrations and repository listings. A study can have several records.</p>
     <p><strong>AI agents are the reviewers. No person has checked their decisions.</strong>
-    Two agents judged each title and summary. Records that either agent kept went on. Two other agents judge the full evidence separately, and a third settles disagreements.
+    Two agents judged each available title and summary. Records that either agent kept went on. Two other agents judge the full evidence separately, and a third settles disagreements.
     So far ${fmt(db.review_status.stages.screening_excluded)} records were excluded on title and summary, and ${fmt(db.review_status.stages.full_attempt_recorded)} were read on full evidence.
     ${fmt(db.review_status.included)} are included. ${fmt(db.review_status.stages.later)} vaccine trials with conventional outcomes are not assessed in this round. Sensitivity is unknown.</p>
     <p>The <button class="linkbutton" data-tab="shortlist">${currentReports.length} shortlisted reports</button> are a starting point. They have the best-labeled open series that we know.</p>
@@ -415,12 +464,14 @@ function showMethods(){
     <p>The historical register contains ${stats.historical_references} citation leads, including ${stats.historical_linked} with a study link. The review also tracks ${stats.related_reports} supplementary report mappings, including reuse of existing study participants.</p>
     <h3>Counting rules</h3><p>${stats.catalog_records} records include ${stats.dispositions.Documented} documented study records. A record can span multiple cohorts or reuse participants. No unique-person total is reported.</p>
     <p><button class="linkbutton" data-tab="counts">Explore population claims and definitions</button> or <button class="linkbutton" id="savePopulations">save the glossary as CSV ↓</button>.</p>
+    <h3>Study and release links</h3>
+    <p>Two AI agents checked each proposed pairing and a third settled differing judgments. ${external(reviewURL('catalog/appraisals.md'),'Appraisal methods and conflicts')} · ${external(reviewURL('catalog/field-checks.csv'),'Full field checks')} · ${external(reviewURL('data/review/history/2026-12-26.5/appraisals/pointers.csv'),'Source lines')}</p>
     <h3>Outstanding checks on documented records</h3>
     ${pairs(stats.documented_by_scope)}
     <p>Wild-type wording refers to a report. Registry wording describes a registration. Neither settles arm eligibility. Verify each arm independently. Definition review flags ambiguous terminology such as a report using both recombinant and wild-type descriptions.</p>
     <h3>Record categories</h3>
     ${definitions('dispositions')}
-    <h3>Dataset access</h3><p>The public listing count includes previously reported listings with role Dataset and access Open. Check the date and source. Redistribution rights require a separate check. A candidate release can be public before its parent trial is established. No assay data have been pooled.</p>
+    <h3>Dataset access</h3><p>The public listing count includes previously reported listings with role Dataset and access Open. Check the date and source. Redistribution rights require a separate check. A candidate release can be public before its parent trial is established. The local host-data companion retains separate assay scales. No individual measurements are in this catalog.</p>
     ${definitions('access')}
     <p>Managed records comprise ${stats.managed_roles.Dataset} primary datasets, ${stats.managed_roles.Ancillary} ancillary resources and ${stats.managed_roles.Index} index. An index can point to an existing dataset.</p>
     <h3>How each resource is used</h3>${definitions('roles')}

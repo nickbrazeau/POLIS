@@ -1,5 +1,10 @@
 # Release history
 
+## 2026-12-26.5 · Audit the initial catalog and its links
+
+- Record two independent AI readings of 99 catalog entries, 21 groups and 71 proposed study and release pairings. A third agent assessed all 104 differing judgments. The [audit](catalog/appraisals.md) preserves each question, reading and public source location.
+- Flag two conflicting identities and four conflicting comparisons. None of the packets could fully account for both selection and missingness relative to the proposed parent cohort.
+
 ## 2026-12-26.4 · Check 107 population claims
 
 - Preserve the [initial and follow-up readings](catalog/population-checks.md) separately. Two AI readers matched 94 claims initially. A third reviewer settled two disagreements. Both readers revisited 13 claims after comparison with the original catalog.

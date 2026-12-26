@@ -115,6 +115,14 @@ def review_steps(d):
         f'{checks["reclassified"]} reclassified, {checks["unresolved"]} unresolved.'
         if checks else 'Population checks pending.'
     )
+    pairings = d.get('appraisals', [])
+    appraisal = (
+        f'Two AI agents assessed six domains for {len(pairings)} pairings. '
+        f'{sum(r["identity"] == "supported" for r in pairings)} have identity support. '
+        f'{sum(r["reporting_consistency"] == "conflicting" for r in pairings)} have conflicting reports. '
+        'Permissions require separate review.'
+        if pairings else 'Study and release checks pending.'
+    )
     pending_metadata = d['metrics']['open_without_current_metadata']
     caution = (
         ' Current metadata unconfirmed for ' + ', '.join(pending_metadata) + '.'
@@ -134,7 +142,7 @@ def review_steps(d):
             'Known items checked. Independent validation and specialist review pending.',
         ),
         ('Extraction', extraction),
-        ('Study and release appraisal', 'Linkage, bias and permission assessments pending.' + caution),
+        ('Study and release appraisal', appraisal + caution),
         ('Registration and sign-off', 'No prospective registration. No person has signed off on this edition.'),
     ]
 
@@ -482,6 +490,8 @@ def detailed_records(d):
         'See the [correction ledger](../data/review/corrections.csv) and [use decisions](../data/review/access.csv).',
     ]
     previous = {r['polis_id']: r['previous_id'] for r in d['legacy_ids']}
+    from field_audit import LABELS
+
     for s in sorted(d['studies'], key=lambda r: r['polis_id']):
         k = s['polis_id']
         alias = f'<a id="{previous[k]}"></a>\n' if k in previous else ''
@@ -493,6 +503,15 @@ def detailed_records(d):
             s['evidence_note'],
             f'**{s["scope_check"]}** · {cite(s["scope_sources"])}',
         ]
+        checked = [r for r in d.get('field_checks', ()) if r['polis_id'] == k and r['kind'] == 'record']
+        if checked:
+            observations = {r['field']:r['conclusion'] for r in checked}
+            out.append(
+                '**[AI source checks](appraisals.md)** · '
+                + ' · '.join(f'{LABELS[key]} — {observations[key]}' for key in
+                             ('report_identity','repeated_host_measures','visits_and_missingness','overlap'))
+                + '. [All fields and source pointers](field-checks.csv)'
+            )
         if k in protocols:
             pr = protocols[k]
             out.append(
@@ -693,7 +712,7 @@ def main_catalog(d):
         f'{fmt(flow["pending"])} records still require a decision. Curated leads and preliminary archive or registry decisions remain separate from formal screening.',
         '[Screening progress](review-progress.md) · [Exact queries](../data/review/queries.csv) · [Identifier ledger](../data/review/hits.csv) · '
         '[Search log](../data/review/run.json) · [Trial triage](../data/review/trials.csv) · [Repository triage](../data/review/repository_screen.csv)',
-        '[AI source checks](population-checks.md) · [Population definitions](populations.md) · [Population locators](../data/counts.csv) · [Corrections](../data/review/corrections.csv) · '
+        '[Release appraisals](appraisals.md) · [AI source checks](population-checks.md) · [Population definitions](populations.md) · [Population locators](../data/counts.csv) · [Corrections](../data/review/corrections.csv) · '
         '[Publication updates](../data/review/notices.csv) · [Release permissions](../data/review/access.csv) · '
         '[Aggregate metadata checks](../data/review/metadata_audit.json)',
         '## Public host measurements',

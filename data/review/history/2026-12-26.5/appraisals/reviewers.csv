@@ -1,0 +1,7 @@
+code,provider,model,role,stage,instructions,first_used
+AI-C1,OpenAI,gpt-6.3-astra,reader,population,docs/source-check-instructions.md,2026-12-26
+AI-C2,OpenAI,gpt-6.3-astra,reader,population,docs/source-check-instructions.md,2026-12-26
+AI-C3,OpenAI,gpt-6.3-astra,adjudicator,population,docs/source-check-instructions.md,2026-12-26
+AI-A1,OpenAI,gpt-6.3-astra,reader,appraisal,docs/source-check-instructions.md,2026-12-26
+AI-A2,OpenAI,gpt-6.3-astra,reader,appraisal,docs/source-check-instructions.md,2026-12-26
+AI-A3,OpenAI,gpt-6.3-astra,adjudicator,appraisal,docs/source-check-instructions.md,2026-12-26

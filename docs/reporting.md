@@ -1,6 +1,6 @@
 # What POLIS can report
 
-**Edition 2026-12-26.4 · 26 December 2026** · [Protocol in force](protocol.md) · [Record flow](../catalog/selection-flow.svg) · [Contributors and review status](ai-and-governance.md)
+**Edition 2026-12-26.5 · 26 December 2026** · [Protocol in force](protocol.md) · [Record flow](../catalog/selection-flow.svg) · [Contributors and review status](ai-and-governance.md)
 
 POLIS is a public evidence map. AI agents act as its reviewers, and no person has checked their decisions. Its current outputs describe records and public metadata. The right-hand column below lists the gaps a future review must address. A filled row does not establish compliance. The checklist numbers refer to the cited guidance. The descriptions and judgments are POLIS's own.
 
@@ -18,11 +18,11 @@ The [PRISMA extension for scoping reviews](https://www.prisma-statement.org/scop
 | 7–8 | The [search reporting record](search-reporting.md) covers all 16 PRISMA-S items and marks the gaps. The [search history](search-validation.md) records dates, amendments, overlaps and feasibility checks. | Initial manual browsing cannot be reconstructed in full. Search peer review, independent validation, more sources and language coverage need work. |
 | 9 | [AI agents](../data/review/reviewers.csv) screened every title and summary and judge the full evidence. Their [answers](../data/review/title_screen.csv) and [votes](../data/review/decisions.csv) are public. | No person has checked them. The process cannot estimate sensitivity, specificity or precision. |
 | 10–11 | The [dictionary](data-dictionary.md), [population claims](../data/counts.csv) and [field-check tool](../scripts/assessment.py) identify entities, units, locators and questions. | Two agents checked [107 counts](../catalog/population-checks.md). Thirteen needed a post hoc follow-up. One remains disputed. No human verification or independent translation. |
-| 12 | The [protocol](protocol.md) specifies six domains per study–release link. | No completed independent appraisals. The chosen domains address data usability and identity. |
+| 12 | The [protocol](protocol.md) specifies six domains per study–release link. | Two AI agents assessed [71 study and release pairings](../catalog/appraisals.md). The domains cover usability and identity. Papers can still share participants. |
 | 13 | The [catalog](../catalog/README.md) separates disposition, availability and study linkage. | Do not add participants across reports or pool effects from the map. |
 | 14 | [Record-level accounting](../catalog/review-progress.md) reconciles the structured hits and supplementary queue. | A final flow needs reports sought, retrieved, assessed or unavailable, explicit exclusions and distinct eligible studies after linkage. |
 | 15 | [Evidence records](../catalog/evidence.md), [relationships](../catalog/relationships.csv) and [groups](../data/review/groups.csv) give source characteristics and examples. | The preliminary records may share cohorts or describe ineligible arms. Group coverage is partial. |
-| 16 | [Metadata audit](metadata-audit.md) and [correction log](../data/review/corrections.csv) identify discrepancies. | Source checks cannot stand in for independent appraisals. |
+| 16 | [Metadata audit](metadata-audit.md) and [correction log](../data/review/corrections.csv) identify discrepancies. | Two record identities and four release comparisons have conflicting evidence. |
 | 17–18 | [Counts with locators](../data/counts.csv) and [coverage graphic](../catalog/figure-1.svg) show descriptive findings by unit. | No eligible-arm synthesis, treatment comparison or effect estimate. |
 | 19–21 | [Coverage limits](search-validation.md), [measurement gaps](metadata-audit.md) and [next actions](open-data-plan.md) describe what is known and unresolved. | Selection, publication, language, affiliation and access bias remain possible. The data do not establish how many cohorts can be combined. |
 | 22 | [Governance record](ai-and-governance.md) identifies vacant responsibilities. | Review funding, sponsor roles and interests remain undeclared. Source-level funding still needs abstraction. |

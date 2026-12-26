@@ -20,7 +20,7 @@ The list holds 13 reports. Nine concern controlled infection, and four concern v
 | Full evidence | 0 of 897 records read. 591 vaccine trials with conventional outcomes are not assessed in this round. |
 | Search validation | Known items checked. Independent validation and specialist review pending. |
 | Extraction | Two AI agents checked 107 population claims. 94 supported initially, 9 supported on follow-up, 3 reclassified, 1 unresolved. |
-| Study and release appraisal | Linkage, bias and permission assessments pending. Current metadata unconfirmed for FR-FCM-Z2NZ. |
+| Study and release appraisal | Two AI agents assessed six domains for 71 pairings. 29 have identity support. 4 have conflicting reports. Permissions require separate review. Current metadata unconfirmed for FR-FCM-Z2NZ. |
 | Registration and sign-off | No prospective registration. No person has signed off on this edition. |
 <!-- end review status -->
 
@@ -40,6 +40,7 @@ The list holds 13 reports. Nine concern controlled infection, and four concern v
 | --- | --- |
 | Find a study and follow the evidence | [Study index](catalog/study-index.csv) or [evidence by study ID](catalog/evidence.md) |
 | See what is available and what still needs checking | [Release ledger](data/releases.csv), [priority worklist](catalog/collation.csv) and [coverage figure](catalog/figure-1.svg) |
+| Check coverage, selection, assay details and access | [Study and release appraisals](catalog/appraisals.md), [pairings](catalog/appraisals.csv) and [record and group checks](catalog/field-checks.csv) |
 | Understand which participants were counted | [AI source checks](catalog/population-checks.md), [population definitions](catalog/populations.md), [claims](data/counts.csv) and [machine-readable glossary](data/populations.csv) |
 | Learn what the review folder contains | [Data guide](data/README.md) and [review audit trail](data/review/README.md) |
 | Check or overturn a decision | [How to replace an AI decision](CONTRIBUTING.md#check-or-overturn-a-decision) and [how votes are counted](data/review/README.md) |

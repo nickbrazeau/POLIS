@@ -20,6 +20,8 @@ The published DEE2 series contributes 17 profiled people. Earlier GEO series may
 
 **Verify wild type** · [Liu et al. • Table 1, years and IRB protocols](https://pmc.ncbi.nlm.nih.gov/articles/PMC4722633/#Tab1) · [Liu TY (2016)](https://pubmed.ncbi.nlm.nih.gov/26801061/) · [HR-VILAGE-3K3M • study metadata](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/blob/c68349578b97af04d1102eac5ad9f30f85362c53/study_meta.csv)
 
+**[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — observed repeats · Visit accounting — visits without loss account · Participant overlap — reported overlap or reuse. [All fields and source pointers](field-checks.csv)
+
 Published Duke protocol **Pro00006750** · 17 people. [Liu et al. • Table 1, years and IRB protocols](https://pmc.ncbi.nlm.nih.gov/articles/PMC4722633/#Tab1) · [Liu TY (2016)](https://pubmed.ncbi.nlm.nih.gov/26801061/)
 
 HR-VILAGE `GSE73072_H3N2_DEE2` has 17 subject entries and 355 observations. [HR-VILAGE-3K3M • study metadata](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/blob/c68349578b97af04d1102eac5ad9f30f85362c53/study_meta.csv)
@@ -96,6 +98,8 @@ The public expression subset has 24 participants. The H1N1 group in Woods has a 
 
 **Verify wild type** · [Liu et al. • Table 1, years and IRB protocols](https://pmc.ncbi.nlm.nih.gov/articles/PMC4722633/#Tab1) · [Liu TY (2016)](https://pubmed.ncbi.nlm.nih.gov/26801061/) · [HR-VILAGE-3K3M • study metadata](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/blob/c68349578b97af04d1102eac5ad9f30f85362c53/study_meta.csv)
 
+**[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — observed repeats · Visit accounting — visits without loss account · Participant overlap — reported overlap or reuse. [All fields and source pointers](field-checks.csv)
+
 Published Duke protocol **Pro00018132** · 24 people. [Liu et al. • Table 1, years and IRB protocols](https://pmc.ncbi.nlm.nih.gov/articles/PMC4722633/#Tab1) · [Liu TY (2016)](https://pubmed.ncbi.nlm.nih.gov/26801061/)
 
 HR-VILAGE `GSE73072_H1N1_DEE3` has 24 subject entries and 477 observations. [HR-VILAGE-3K3M • study metadata](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/blob/c68349578b97af04d1102eac5ad9f30f85362c53/study_meta.csv)
@@ -155,6 +159,8 @@ Liu lists 19 profiled participants in DEE4. Do not assign the older combined H1N
 
 **Verify wild type** · [Liu et al. • Table 1, years and IRB protocols](https://pmc.ncbi.nlm.nih.gov/articles/PMC4722633/#Tab1) · [Liu TY (2016)](https://pubmed.ncbi.nlm.nih.gov/26801061/) · [HR-VILAGE-3K3M • study metadata](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/blob/c68349578b97af04d1102eac5ad9f30f85362c53/study_meta.csv)
 
+**[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — observed repeats · Visit accounting — visits without loss account · Participant overlap — reported overlap or reuse. [All fields and source pointers](field-checks.csv)
+
 Published Duke protocol **Pro00019238** · 19 people. [Liu et al. • Table 1, years and IRB protocols](https://pmc.ncbi.nlm.nih.gov/articles/PMC4722633/#Tab1) · [Liu TY (2016)](https://pubmed.ncbi.nlm.nih.gov/26801061/)
 
 HR-VILAGE `GSE73072_H1N1_DEE4` has 19 subject entries and 386 observations. [HR-VILAGE-3K3M • study metadata](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/blob/c68349578b97af04d1102eac5ad9f30f85362c53/study_meta.csv)
@@ -198,6 +204,8 @@ Aminian uses GSE73072, including non-influenza groups. A prediction split adds n
 The DEE5 profile count agrees with the treatment report. The separate nasal protein and small-RNA analyses require subset confirmation.
 
 **Verify wild type** · [Liu et al. • Table 1, years and IRB protocols](https://pmc.ncbi.nlm.nih.gov/articles/PMC4722633/#Tab1) · [Liu TY (2016)](https://pubmed.ncbi.nlm.nih.gov/26801061/) · [HR-VILAGE-3K3M • study metadata](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/blob/c68349578b97af04d1102eac5ad9f30f85362c53/study_meta.csv)
+
+**[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — observed repeats · Visit accounting — visits without loss account · Participant overlap — reported overlap or reuse. [All fields and source pointers](field-checks.csv)
 
 Published Duke protocol **Pro00029521** · 21 people. [Liu et al. • Table 1, years and IRB protocols](https://pmc.ncbi.nlm.nih.gov/articles/PMC4722633/#Tab1) · [Liu TY (2016)](https://pubmed.ncbi.nlm.nih.gov/26801061/)
 
@@ -253,6 +261,8 @@ Retain vaccination status. The HR extract has 22 participants. Distinguish the m
 
 **Verify wild type** · [NCT00993083](https://clinicaltrials.gov/study/NCT00993083)
 
+**[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — observed repeats · Visit accounting — visits without loss account · Participant overlap — possible overlap. [All fields and source pointers](field-checks.csv)
+
 HR-VILAGE `GSE61754` has 22 subject entries and 88 observations. [HR-VILAGE-3K3M • study metadata](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/blob/c68349578b97af04d1102eac5ad9f30f85362c53/study_meta.csv)
 
 | Claim | Population | People | Subset of | Applies to | Definition | Sources | Trace |
@@ -299,6 +309,8 @@ The 19-gene model was developed in this programme. Its 108 GEO samples occupy 10
 
 **Wild-type wording** · [Watson JM (2015)](https://pubmed.ncbi.nlm.nih.gov/25645025/)
 
+**[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — observed repeats · Visit accounting — visits without loss account · Participant overlap — reported overlap or reuse. [All fields and source pointers](field-checks.csv)
+
 HR-VILAGE `GSE90732` has 21 subject entries and 108 observations. [HR-VILAGE-3K3M • study metadata](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/blob/c68349578b97af04d1102eac5ad9f30f85362c53/study_meta.csv)
 
 | Claim | Population | People | Subset of | Applies to | Definition | Sources | Trace |
@@ -342,6 +354,8 @@ Schott identifies the PROMETHEUS study and cites UK REC 17/LO/0965. Its 38-perso
 
 **Verify wild type** · [Duke CIDDI BioBank](https://medicine.duke.edu/divisions/infectious-diseases/research/institutes-and-labs/center-infectious-disease-diagnostics-1) · [Grzesiak E (2021)](https://pubmed.ncbi.nlm.nih.gov/34586364/) · [Schott et al. • PROMETHEUS analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC9718543/)
 
+**[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — unclear · Visit accounting — unclear · Participant overlap — reported overlap or reuse. [All fields and source pointers](field-checks.csv)
+
 | Claim | Population | People | Subset of | Applies to | Definition | Sources | Trace |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | C017 | Analyzed · Observed | 31 | — | P0007, P0053 | Wearable influenza analysis, after exclusions. The exact programme crosswalk is provisional. | [Grzesiak E (2021)](https://pubmed.ncbi.nlm.nih.gov/34586364/) | [Grzesiak E (2021)](https://pubmed.ncbi.nlm.nih.gov/34586364/) · Results, Study Summary, influenza models after preprocessing |
@@ -371,6 +385,8 @@ Schott names PROMETHEUS and cites the Grzesiak wearable paper. The linked GSE205
 The trial registry names Sigma Plus. Temple and Mehta describe wearable and metabolite analyses. Keep the later combined Imperial data separate until the two registrations can be distinguished.
 
 **Verify wild type** · [NCT04204993](https://clinicaltrials.gov/study/NCT04204993) · [Temple DS (2023)](https://pubmed.ncbi.nlm.nih.gov/35759279/)
+
+**[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — observed repeats · Visit accounting — visits without loss account · Participant overlap — reported overlap or reuse. [All fields and source pointers](field-checks.csv)
 
 | Claim | Population | People | Subset of | Applies to | Definition | Sources | Trace |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -413,6 +429,8 @@ The Duke study description concerns families observed after potential community 
 
 **Outside scope** · [Duke CIDDI BioBank](https://medicine.duke.edu/divisions/infectious-diseases/research/institutes-and-labs/center-infectious-disease-diagnostics-1)
 
+**[AI source checks](appraisals.md)** · Report identity — unclear · Repeated host measurements — unclear · Visit accounting — unclear · Participant overlap — unclear. [All fields and source pointers](field-checks.csv)
+
 No separate population claim recorded.
 
 **Sources**<br>
@@ -432,6 +450,8 @@ No separate population claim recorded.
 The report distinguishes 42 enrolled and 12 in the paired CD8 analysis. In GEO the patient number restarts in the infected and uninfected groups, so 7 labels cover 12 people. The 12 sample description codes tell them apart.
 
 **Verify wild type** · [NCT02755948](https://clinicaltrials.gov/study/NCT02755948)
+
+**[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — observed repeats · Visit accounting — visits and quantified losses · Participant overlap — possible overlap. [All fields and source pointers](field-checks.csv)
 
 | Claim | Population | People | Subset of | Applies to | Definition | Sources | Trace |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -470,6 +490,8 @@ Papargyris combines participants from NCT02755948 and NCT04204993. The former al
 Papargyris combines two sequential studies. This record holds shared releases until the allocation of participants to each study is known.
 
 **Resolve parent** · [NCT02755948](https://clinicaltrials.gov/study/NCT02755948) · [NCT04204993](https://clinicaltrials.gov/study/NCT04204993) · [Papargyris L (2026)](https://pubmed.ncbi.nlm.nih.gov/42387215/) · [Rosenheim J (2024)](https://pubmed.ncbi.nlm.nih.gov/39616162/) · [Rosenheim et al. • H3N2 analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC11608262/) · [Papargyris et al. • access statement](https://pmc.ncbi.nlm.nih.gov/articles/PMC13375583/)
+
+**[AI source checks](appraisals.md)** · Report identity — ambiguous parent or multiple studies · Repeated host measurements — observed repeats · Visit accounting — visits and quantified losses · Participant overlap — reported overlap or reuse. [All fields and source pointers](field-checks.csv)
 
 | Claim | Population | People | Subset of | Applies to | Definition | Sources | Trace |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -528,6 +550,8 @@ Mehta cites the Temple H3N2 study for a targeted plasma metabolite analysis. Ros
 The 145 randomized, 118 entering challenge and 114 bulk contributors differ. Wang and Schuetter name FLU010. The linked chromatin, methylation and small-RNA subsets may overlap. A crosswalk between visits, Dryad and assay files is needed.
 
 **Verify wild type** · [NCT03883113](https://clinicaltrials.gov/study/NCT03883113)
+
+**[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — observed repeats · Visit accounting — visits without loss account · Participant overlap — reported overlap or reuse. [All fields and source pointers](field-checks.csv)
 
 | Claim | Population | People | Subset of | Applies to | Definition | Sources | Trace |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -599,6 +623,8 @@ One of two protocols contributing leukocyte expression. Seven people later took 
 
 **Wild-type wording** · [Memoli MJ (2015)](https://pubmed.ncbi.nlm.nih.gov/25416753/)
 
+**[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — observed repeats · Visit accounting — visits without loss account · Participant overlap — reported overlap or reuse. [All fields and source pointers](field-checks.csv)
+
 | Claim | Population | People | Subset of | Applies to | Definition | Sources | Trace |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | C029 | Challenged · Observed | 46 | — | P0014 | Participants in the initial H1N1 study. | [Memoli MJ (2015)](https://pubmed.ncbi.nlm.nih.gov/25416753/) · [Memoli MJ (2020)](https://pubmed.ncbi.nlm.nih.gov/30953061/) | [Memoli MJ (2020)](https://pubmed.ncbi.nlm.nih.gov/30953061/) · Sequential study, Table 1 and preceding text on returnees from the first cohort |
@@ -646,6 +672,8 @@ Chakraborty identifies NCT01646138 for the experimental influenza samples. Keep 
 The primary report distinguishes 74 enrolled, 71 challenged and 65 in the main analysis. The diary report describes symptoms in 61 of 65. Some volunteers returned from P0014. Later P0016 reports cite this registration in conflict with their study dates.
 
 **Wild-type wording** · [Memoli MJ (2016)](https://pubmed.ncbi.nlm.nih.gov/27094330/)
+
+**[AI source checks](appraisals.md)** · Report identity — conflicting identity · Repeated host measurements — observed repeats · Visit accounting — visits and quantified losses · Participant overlap — reported overlap or reuse. [All fields and source pointers](field-checks.csv)
 
 | Claim | Population | People | Subset of | Applies to | Definition | Sources | Trace |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -702,6 +730,8 @@ The study dates and protocol 19-I-0058 favor NCT03845231. Both papers cite NCT01
 
 **Verify wild type** · [NCT03845231](https://clinicaltrials.gov/study/NCT03845231)
 
+**[AI source checks](appraisals.md)** · Report identity — conflicting identity · Repeated host measurements — observed repeats · Visit accounting — visits and quantified losses · Participant overlap — possible overlap. [All fields and source pointers](field-checks.csv)
+
 | Claim | Population | People | Subset of | Applies to | Definition | Sources | Trace |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | C034 | Challenged · Observed | 74 | — | P0016 | Mucosal study population in the publications. Protocol-to-registry link under review. | [Bean R (2024)](https://pubmed.ncbi.nlm.nih.gov/38193710/) · [Walters KA (2025)](https://pubmed.ncbi.nlm.nih.gov/40768601/) | [Bean R (2024)](https://pubmed.ncbi.nlm.nih.gov/38193710/) · Results, Study Population, s2-1 paragraph 1 and Study design, s4-1 paragraph 2 |
@@ -745,6 +775,8 @@ Ortiz reports 76 challenged across sites. No site-specific denominator is inferr
 
 **Definition review** · [NCT04044352](https://clinicaltrials.gov/study/NCT04044352)
 
+**[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — observed repeats · Visit accounting — visits without loss account · Participant overlap — unclear. [All fields and source pointers](field-checks.csv)
+
 | Claim | Population | People | Subset of | Applies to | Definition | Sources | Trace |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | C035 | Challenged · Observed | 76 | — | P0017 | Multicenter total. Duke’s site-specific number remains unknown. | [Ortiz JR (2023)](https://pubmed.ncbi.nlm.nih.gov/36702771/) | [Ortiz JR (2023)](https://pubmed.ncbi.nlm.nih.gov/36702771/) · Abstract Results, challenged participants |
@@ -774,6 +806,8 @@ Ortiz reports 76 challenged across sites. No site-specific denominator is inferr
 Rahil reports 35 volunteers and 381 profiles. Study A in the later two-study analysis reuses this cohort.
 
 **Registry wording** · [NCT04106817](https://clinicaltrials.gov/study/NCT04106817)
+
+**[AI source checks](appraisals.md)** · Report identity — ambiguous parent or multiple studies · Repeated host measurements — observed repeats · Visit accounting — visits without loss account · Participant overlap — reported overlap or reuse. [All fields and source pointers](field-checks.csv)
 
 | Claim | Population | People | Subset of | Applies to | Definition | Sources | Trace |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -813,6 +847,8 @@ Rizzo Nervo uses previously described cytometry from two distinct trials. Derive
 Liebowitz reports 143 challenged from 179 randomized. The 31-person Study B is a selected reuse of this trial.
 
 **Registry wording** · [NCT02918006](https://clinicaltrials.gov/study/NCT02918006)
+
+**[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — observed repeats · Visit accounting — visits and quantified losses · Participant overlap — reported overlap or reuse. [All fields and source pointers](field-checks.csv)
 
 | Claim | Population | People | Subset of | Applies to | Definition | Sources | Trace |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -858,6 +894,8 @@ Muller’s abstract describes 33 people in the second validation set. Methods de
 
 **Registry wording** · [NCT02071329](https://clinicaltrials.gov/study/NCT02071329)
 
+**[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — observed repeats · Visit accounting — visits without loss account · Participant overlap — reported overlap or reuse. [All fields and source pointers](field-checks.csv)
+
 | Claim | Population | People | Subset of | Applies to | Definition | Sources | Trace |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | C041 | Analyzed · Observed | 33 | — | P0020 | Disputed. The abstract reports 33 people in the second validation set. Methods describes 30 adult volunteers. Retain the abstract value for traceability and withhold it from confirmed denominators. | [Muller J (2017)](https://pubmed.ncbi.nlm.nih.gov/28595644/) | [Muller J (2017)](https://pubmed.ncbi.nlm.nih.gov/28595644/) · Abstract Methods and Methods, second independent test set |
@@ -894,6 +932,8 @@ Muller reuses the Woods comparison and a separate trial subset. The printed GSE5
 Only the challenged donors meet the exposure criterion. The trial and its later analyses include contacts or natural comparators. Separate these before any linkage.
 
 **Verify wild type** · [NCT01710111](https://clinicaltrials.gov/study/NCT01710111)
+
+**[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — observed repeats · Visit accounting — visits and quantified losses · Participant overlap — reported overlap or reuse. [All fields and source pointers](field-checks.csv)
 
 | Claim | Population | People | Subset of | Applies to | Definition | Sources | Trace |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -936,6 +976,8 @@ Count the challenged donors separately from contacts. A withdrawn registration w
 
 **Verify wild type** · [Killingley B (2012)](https://pubmed.ncbi.nlm.nih.gov/22131338/)
 
+**[AI source checks](appraisals.md)** · Report identity — ambiguous parent or multiple studies · Repeated host measurements — unclear · Visit accounting — visits without loss account · Participant overlap — unclear. [All fields and source pointers](field-checks.csv)
+
 | Claim | Population | People | Subset of | Applies to | Definition | Sources | Trace |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | C043 | Challenged · Observed | 9 | — | P0022 | Pilot donors. | [Killingley B (2012)](https://pubmed.ncbi.nlm.nih.gov/22131338/) | [Killingley B (2012)](https://pubmed.ncbi.nlm.nih.gov/22131338/) · Abstract Results, donors |
@@ -961,6 +1003,8 @@ Count the challenged donors separately from contacts. A withdrawn registration w
 The paper describes 52 challenged adults and 35 controls. Confirm the parent cohort and data availability before counting this as independent.
 
 **Resolve identity** · [Ramos-Sevillano E (2019)](https://pubmed.ncbi.nlm.nih.gov/30445563/)
+
+**[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — unclear · Visit accounting — visits and quantified losses · Participant overlap — unclear. [All fields and source pointers](field-checks.csv)
 
 | Claim | Population | People | Subset of | Applies to | Definition | Sources | Trace |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -990,6 +1034,8 @@ The programme, investigators and counts are consistent with a subset of EMIT. Th
 Distinct subreports share STUDY00000083. Pair each Rouphael and Vargas-Maldonado preprint with its article and read the Shetty correction. Resolve sample overlap within the registry before counting participants. The restricted Emory deposit is an unresolved lead. Figshare collection 7265209 contains an already indexed item.
 
 **Verify wild type** · [NCT05332899](https://clinicaltrials.gov/study/NCT05332899)
+
+**[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — observed repeats · Visit accounting — visits without loss account · Participant overlap — possible overlap. [All fields and source pointers](field-checks.csv)
 
 | Claim | Population | People | Subset of | Applies to | Definition | Sources | Trace |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1029,6 +1075,8 @@ Adult challenge validation in a preprint. Assess the paediatric vaccine study se
 
 **Resolve identity** · [ATomic Laboratory • FluPRINT and adult validation](https://atomic-lab.org/fluprint-preprint-influenza-t-cell-memory/) · [Zenodo • influenza CHIM mass cytometry](https://zenodo.org/records/17654451)
 
+**[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — single visit or no host measurements · Visit accounting — visits without loss account · Participant overlap — explicitly disjoint. [All fields and source pointers](field-checks.csv)
+
 | Claim | Population | People | Subset of | Applies to | Definition | Sources | Trace |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | C046 | Profiled · Observed | 9 | — | P0025 | Adult challenge validation set. | [Zenodo • influenza CHIM mass cytometry](https://zenodo.org/records/17654451) | [Zenodo • influenza CHIM mass cytometry](https://zenodo.org/records/17654451) · Record description, CHIM validation cohort |
@@ -1054,6 +1102,8 @@ Adult challenge validation in a preprint. Assess the paediatric vaccine study se
 The publication reports the challenged analysis by assignment. Preserve the placebo group.
 
 **Verify wild type** · [NCT01226758](https://clinicaltrials.gov/study/NCT01226758)
+
+**[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — observed repeats · Visit accounting — visits and quantified losses · Participant overlap — possible overlap. [All fields and source pointers](field-checks.csv)
 
 | Claim | Population | People | Subset of | Applies to | Definition | Sources | Trace |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1087,6 +1137,8 @@ Uses the early FLU-v trial and comparison groups. NCT01226758 identifies one con
 Separate from the earlier H3N2 FLU-v study. The efficacy denominator differs from registry enrollment.
 
 **Verify wild type** · [NCT03180801](https://clinicaltrials.gov/study/NCT03180801)
+
+**[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — unclear · Visit accounting — visits without loss account · Participant overlap — unclear. [All fields and source pointers](field-checks.csv)
 
 | Claim | Population | People | Subset of | Applies to | Definition | Sources | Trace |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1125,6 +1177,8 @@ Clinical and immune endpoints are reported. Do not infer an omics deposit from t
 
 **Wild-type wording** · [Han A (2019)](https://pubmed.ncbi.nlm.nih.gov/30770534/)
 
+**[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — observed repeats · Visit accounting — visits without loss account · Participant overlap — unclear. [All fields and source pointers](field-checks.csv)
+
 | Claim | Population | People | Subset of | Applies to | Definition | Sources | Trace |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | C049 | Challenged · Observed | 37 | — | P0028 | Reported by Han and colleagues. | [Han A (2019)](https://pubmed.ncbi.nlm.nih.gov/30770534/) | [Han A (2019)](https://pubmed.ncbi.nlm.nih.gov/30770534/) · Abstract Results, challenged participants |
@@ -1154,6 +1208,8 @@ Clinical and immune endpoints are reported. Do not infer an omics deposit from t
 Preserve intervention assignment and check for prior participation in other NIH protocols.
 
 **Verify wild type** · [NCT02371668](https://clinicaltrials.gov/study/NCT02371668)
+
+**[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — planned only · Visit accounting — visits without loss account · Participant overlap — unclear. [All fields and source pointers](field-checks.csv)
 
 | Claim | Population | People | Subset of | Applies to | Definition | Sources | Trace |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1191,6 +1247,8 @@ The report combines two studies under one registration. Retain as a study family
 
 **Verify wild type** · [NCT02522754](https://clinicaltrials.gov/study/NCT02522754)
 
+**[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — observed repeats · Visit accounting — visits without loss account · Participant overlap — unclear. [All fields and source pointers](field-checks.csv)
+
 | Claim | Population | People | Subset of | Applies to | Definition | Sources | Trace |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | C051 | Completed challenge · Observed | 145 | — | P0030 | Combined challenge phase completion across two trials. | [Lambkin-Williams R (2016)](https://pubmed.ncbi.nlm.nih.gov/28005959/) | [Lambkin-Williams R (2016)](https://pubmed.ncbi.nlm.nih.gov/28005959/) · Results, Study Population, challenge phase completers |
@@ -1221,6 +1279,8 @@ Jones reports a compatible vaccine study. Match to PM FLS-002 is provisional. Do
 
 **Resolve identity** · [NCT00349037](https://clinicaltrials.gov/study/NCT00349037)
 
+**[AI source checks](appraisals.md)** · Report identity — ambiguous parent or multiple studies · Repeated host measurements — unclear · Visit accounting — visits without loss account · Participant overlap — unclear. [All fields and source pointers](field-checks.csv)
+
 No separate population claim recorded.
 
 | Registration | Link | Evidence field |
@@ -1248,6 +1308,8 @@ No separate population claim recorded.
 The agent and design link the publication and trial. Confirm linkage before attaching data. Registry enrollment exceeds the published challenged denominator.
 
 **Verify wild type** · [NCT01561807](https://clinicaltrials.gov/study/NCT01561807)
+
+**[AI source checks](appraisals.md)** · Report identity — ambiguous parent or multiple studies · Repeated host measurements — unclear · Visit accounting — visits without loss account · Participant overlap — unclear. [All fields and source pointers](field-checks.csv)
 
 | Claim | Population | People | Subset of | Applies to | Definition | Sources | Trace |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1280,6 +1342,8 @@ The article reports the trial. The registry status is stale and enrollment is es
 
 **Verify wild type** · [NCT01719874](https://clinicaltrials.gov/study/NCT01719874)
 
+**[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — observed repeats · Visit accounting — visits without loss account · Participant overlap — unclear. [All fields and source pointers](field-checks.csv)
+
 No separate population claim recorded.
 
 | Registration | Link | Evidence field |
@@ -1308,6 +1372,8 @@ No separate population claim recorded.
 The clinical, pharmacokinetic and ADCC publications reuse this registration. Extract only the challenge subset of the mixed immunology paper.
 
 **Verify wild type** · [NCT01980966](https://clinicaltrials.gov/study/NCT01980966)
+
+**[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — planned only · Visit accounting — visits without loss account · Participant overlap — possible overlap. [All fields and source pointers](field-checks.csv)
 
 | Claim | Population | People | Subset of | Applies to | Definition | Sources | Trace |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1340,6 +1406,8 @@ Use the primary report together with its correction. Distinguish from subsequent
 
 **Registry wording** · [NCT02525055](https://clinicaltrials.gov/study/NCT02525055)
 
+**[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — observed repeats · Visit accounting — visits without loss account · Participant overlap — unclear. [All fields and source pointers](field-checks.csv)
+
 No separate population claim recorded.
 
 | Registration | Link | Evidence field |
@@ -1370,6 +1438,8 @@ Report and registry identify the trial. A host omics release remains unconfirmed
 
 **Verify wild type** · [NCT02468115](https://clinicaltrials.gov/study/NCT02468115)
 
+**[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — planned only · Visit accounting — planned only · Participant overlap — unclear. [All fields and source pointers](field-checks.csv)
+
 No separate population claim recorded.
 
 | Registration | Link | Evidence field |
@@ -1397,6 +1467,8 @@ No separate population claim recorded.
 Registry enrollment spans multiple parts. Select only the challenged group in the efficacy publication.
 
 **Verify wild type** · [NCT02588521](https://clinicaltrials.gov/study/NCT02588521)
+
+**[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — unclear · Visit accounting — visits without loss account · Participant overlap — unclear. [All fields and source pointers](field-checks.csv)
 
 | Claim | Population | People | Subset of | Applies to | Definition | Sources | Trace |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1427,6 +1499,8 @@ Registry enrollment spans multiple parts. Select only the challenged group in th
 Study 2 reports 55 enrolled and 52 challenged. The registration includes 11 additional sentinel participants in cohort A. Keep that denominator separate. The publication explicitly uses wild-type wording for the influenza arm. Eligibility still requires review.
 
 **Wild-type wording** · [Malcolm BA (2018)](https://pubmed.ncbi.nlm.nih.gov/29567461/)
+
+**[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — observed repeats · Visit accounting — visits and quantified losses · Participant overlap — unclear. [All fields and source pointers](field-checks.csv)
 
 | Claim | Population | People | Subset of | Applies to | Definition | Sources | Trace |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1461,6 +1535,8 @@ Nasal immune gene expression was assessed. Confirm the platform, matrix release 
 
 **Verify wild type** · [NCT05255822](https://clinicaltrials.gov/study/NCT05255822)
 
+**[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — planned only · Visit accounting — visits without loss account · Participant overlap — unclear. [All fields and source pointers](field-checks.csv)
+
 | Claim | Population | People | Subset of | Applies to | Definition | Sources | Trace |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | C056 | Randomized · Observed | 123 | — | P0039 | Participants randomized to three groups. | [Mercuri FA (2024)](https://pubmed.ncbi.nlm.nih.gov/39655168/) | [Mercuri FA (2024)](https://pubmed.ncbi.nlm.nih.gov/39655168/) · Results, influenza challenge study population |
@@ -1491,6 +1567,8 @@ Nasal immune gene expression was assessed. Confirm the platform, matrix release 
 Registry participant flow shows 104 started, 101 entered the second period and 99 completed it. The paper reports 99 per protocol. The matching totals alone cannot establish identical membership.
 
 **Verify wild type** · [NCT05507567](https://clinicaltrials.gov/study/NCT05507567)
+
+**[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — observed repeats · Visit accounting — visits without loss account · Participant overlap — unclear. [All fields and source pointers](field-checks.csv)
 
 | Claim | Population | People | Subset of | Applies to | Definition | Sources | Trace |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1524,6 +1602,8 @@ The UK ethics summary also gives an ISRCTN identifier. Treat both listings as on
 
 **Verify wild type** · [NCT05523089](https://clinicaltrials.gov/study/NCT05523089)
 
+**[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — planned only · Visit accounting — visits and quantified losses · Participant overlap — unclear. [All fields and source pointers](field-checks.csv)
+
 | Claim | Population | People | Subset of | Applies to | Definition | Sources | Trace |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | C059 | Randomized · Observed | 59 | — | P0041 | Randomized and treated population. | [Rojas RE (2025)](https://pubmed.ncbi.nlm.nih.gov/41060047/) | [Rojas RE (2025)](https://pubmed.ncbi.nlm.nih.gov/41060047/) · Results, Participant Disposition, Figure 1 and Table 1 |
@@ -1556,6 +1636,8 @@ Registry and 2026 publication agree on identity. No separate host assay release 
 
 **Verify wild type** · [NCT05818124](https://clinicaltrials.gov/study/NCT05818124)
 
+**[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — unclear · Visit accounting — visits without loss account · Participant overlap — unclear. [All fields and source pointers](field-checks.csv)
+
 | Claim | Population | People | Subset of | Applies to | Definition | Sources | Trace |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | C061 | Challenged · Observed | 161 | — | P0042 | Two study parts, 20 and 141 participants. | [Nussbaum J (2026)](https://pubmed.ncbi.nlm.nih.gov/43010566/) | [Nussbaum J (2026)](https://pubmed.ncbi.nlm.nih.gov/43010566/) · Results, Participants, parts 1 and 2 |
@@ -1586,6 +1668,8 @@ EU results identify the challenge study. The vaccine-only immunogenicity trial N
 
 **Verify wild type** · [EudraCT 2017-004971-30 • results](https://www.clinicaltrialsregister.eu/ctr-search/trial/2017-004971-30/results)
 
+**[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — observed repeats · Visit accounting — visits without loss account · Participant overlap — possible overlap. [All fields and source pointers](field-checks.csv)
+
 | Claim | Population | People | Subset of | Applies to | Definition | Sources | Trace |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | C062 | Randomized · Observed | 108 | — | P0043 | Initial vaccine and control allocation. | [Eiden J (2022)](https://pubmed.ncbi.nlm.nih.gov/34323977/) | [Eiden J (2022)](https://pubmed.ncbi.nlm.nih.gov/34323977/) · Results, Vaccine Safety, randomized participants |
@@ -1614,6 +1698,8 @@ The registry reports 285 finally enrolled. The published analysis covers a narro
 
 **Verify wild type** · [ISRCTN13789612](https://www.isrctn.com/ISRCTN13789612)
 
+**[AI source checks](appraisals.md)** · Report identity — ambiguous parent or multiple studies · Repeated host measurements — unclear · Visit accounting — visits without loss account · Participant overlap — reported overlap or reuse. [All fields and source pointers](field-checks.csv)
+
 | Claim | Population | People | Subset of | Applies to | Definition | Sources | Trace |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | C064 | Per protocol · Observed | 155 | — | P0044 | Sum of 55, 48 and 52 per-protocol participants across three groups. | [Lindert KA (2025)](https://pubmed.ncbi.nlm.nih.gov/41259791/) | [Lindert KA (2025)](https://pubmed.ncbi.nlm.nih.gov/41259791/) · Abstract Results, three per-protocol groups of 55, 48 and 52 |
@@ -1641,6 +1727,8 @@ The label follows the first author’s Southampton affiliation. It does not assi
 
 **Resolve parent** · [Wilkinson TM (2012)](https://pubmed.ncbi.nlm.nih.gov/22286307/)
 
+**[AI source checks](appraisals.md)** · Report identity — ambiguous parent or multiple studies · Repeated host measurements — observed repeats · Visit accounting — visits without loss account · Participant overlap — unclear. [All fields and source pointers](field-checks.csv)
+
 No separate population claim recorded.
 
 **Possible reuse · P0001, P0002, P0045**<br>
@@ -1664,6 +1752,8 @@ Clinical challenge is reported. Determine the original programme and whether thi
 
 **Resolve identity** · [Huang KY (2014)](https://pubmed.ncbi.nlm.nih.gov/24415790/)
 
+**[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — unclear · Visit accounting — unclear · Participant overlap — unclear. [All fields and source pointers](field-checks.csv)
+
 No separate population claim recorded.
 
 **Sources**<br>
@@ -1683,6 +1773,8 @@ No separate population claim recorded.
 Retrospective registration. Look for earlier linked publications and any reusable host measurements.
 
 **Verify cohort** · [NCT02746211](https://clinicaltrials.gov/study/NCT02746211)
+
+**[AI source checks](appraisals.md)** · Report identity — registration only · Repeated host measurements — unclear · Visit accounting — visits without loss account · Participant overlap — unclear. [All fields and source pointers](field-checks.csv)
 
 No separate population claim recorded.
 
@@ -1712,6 +1804,8 @@ The UK ethics summary provides a subtype clue. Verify that it covers this regist
 
 **Verify cohort** · [NCT00947687](https://clinicaltrials.gov/study/NCT00947687)
 
+**[AI source checks](appraisals.md)** · Report identity — registration only · Repeated host measurements — planned only · Visit accounting — planned only · Participant overlap — unclear. [All fields and source pointers](field-checks.csv)
+
 No separate population claim recorded.
 
 | Registration | Link | Evidence field |
@@ -1740,6 +1834,8 @@ The registry also lists 2013-002185-39. Distinguish this study from the CR6261 t
 
 **Verify cohort** · [NCT01938352](https://clinicaltrials.gov/study/NCT01938352)
 
+**[AI source checks](appraisals.md)** · Report identity — registration only · Repeated host measurements — unclear · Visit accounting — planned only · Participant overlap — unclear. [All fields and source pointers](field-checks.csv)
+
 No separate population claim recorded.
 
 | Registration | Link | Evidence field |
@@ -1767,6 +1863,8 @@ No separate population claim recorded.
 UK ethics summary supports the subtype. Check the clinical report against CT-P27 2.1.
 
 **Verify cohort** · [NCT02071914](https://clinicaltrials.gov/study/NCT02071914)
+
+**[AI source checks](appraisals.md)** · Report identity — registration only · Repeated host measurements — unclear · Visit accounting — planned only · Participant overlap — unclear. [All fields and source pointers](field-checks.csv)
 
 No separate population claim recorded.
 
@@ -1797,6 +1895,8 @@ DMID 14-0052 and 2015-001103-31 are aliases. Specific subtype and host assay ava
 
 **Verify cohort** · [NCT02423577](https://clinicaltrials.gov/study/NCT02423577)
 
+**[AI source checks](appraisals.md)** · Report identity — registration only · Repeated host measurements — unclear · Visit accounting — planned only · Participant overlap — unclear. [All fields and source pointers](field-checks.csv)
+
 No separate population claim recorded.
 
 | Registration | Link | Evidence field |
@@ -1825,6 +1925,8 @@ A 2016 cohort with a later registration. Do not attach FLU010 releases on the ba
 
 **Registry wording** · [NCT04372719](https://clinicaltrials.gov/study/NCT04372719)
 
+**[AI source checks](appraisals.md)** · Report identity — registration only · Repeated host measurements — unclear · Visit accounting — planned only · Participant overlap — unclear. [All fields and source pointers](field-checks.csv)
+
 No separate population claim recorded.
 
 | Registration | Link | Evidence field |
@@ -1852,6 +1954,8 @@ No separate population claim recorded.
 ClinicalTrials.gov lists Duke University as sponsor and the US Department of Defense and Imperial College London as collaborators. UK ethics lists Imperial as sponsor. The full title matches the PROMETHEUS ethics entry. Subtype and assays are registered or reported, subject to arm confirmation.
 
 **Resolve identity** · [NCT03207152](https://clinicaltrials.gov/study/NCT03207152)
+
+**[AI source checks](appraisals.md)** · Report identity — ambiguous parent or multiple studies · Repeated host measurements — planned only · Visit accounting — planned only · Participant overlap — possible overlap. [All fields and source pointers](field-checks.csv)
 
 | Claim | Population | People | Subset of | Applies to | Definition | Sources | Trace |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1886,6 +1990,8 @@ Results are posted in the trial register. Check for a linked host-response datas
 
 **Verify cohort** · [NCT04850898](https://clinicaltrials.gov/study/NCT04850898)
 
+**[AI source checks](appraisals.md)** · Report identity — registration only · Repeated host measurements — unclear · Visit accounting — planned only · Participant overlap — unclear. [All fields and source pointers](field-checks.csv)
+
 No separate population claim recorded.
 
 | Registration | Link | Evidence field |
@@ -1913,6 +2019,8 @@ No separate population claim recorded.
 The primary report identifies DMID 20-0005 and reports systemic and mucosal antibody measures including IgG and IgA. Keep exposure classification under review. No public assay matrix is inferred.
 
 **Definition review** · [NCT04978454](https://clinicaltrials.gov/study/NCT04978454)
+
+**[AI source checks](appraisals.md)** · Report identity — registration only · Repeated host measurements — planned only · Visit accounting — planned only · Participant overlap — unclear. [All fields and source pointers](field-checks.csv)
 
 No separate population claim recorded.
 
@@ -1942,6 +2050,8 @@ Completed clinical registry entry. Check for papers and shared participants acro
 
 **Verify cohort** · [NCT05572450](https://clinicaltrials.gov/study/NCT05572450)
 
+**[AI source checks](appraisals.md)** · Report identity — registration only · Repeated host measurements — unclear · Visit accounting — unclear · Participant overlap — unclear. [All fields and source pointers](field-checks.csv)
+
 No separate population claim recorded.
 
 | Registration | Link | Evidence field |
@@ -1969,6 +2079,8 @@ No separate population claim recorded.
 A sponsor update describes the H3N2 programme. The registry and UK ethics summary share CC-42344-P2-001. Sponsor terminology varies. Confirm the subtype in the primary report.
 
 **Verify cohort** · [NCT06160531](https://clinicaltrials.gov/study/NCT06160531)
+
+**[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — unclear · Visit accounting — planned only · Participant overlap — unclear. [All fields and source pointers](field-checks.csv)
 
 No separate population claim recorded.
 
@@ -1998,6 +2110,8 @@ The public trial record lists 33 participants. Enrollment does not identify a ho
 
 **Definition review** · [NCT06476275](https://clinicaltrials.gov/study/NCT06476275)
 
+**[AI source checks](appraisals.md)** · Report identity — registration only · Repeated host measurements — planned only · Visit accounting — planned only · Participant overlap — unclear. [All fields and source pointers](field-checks.csv)
+
 No separate population claim recorded.
 
 | Registration | Link | Evidence field |
@@ -2025,6 +2139,8 @@ No separate population claim recorded.
 Registry results posted. The 33-person total also appears in a different Duke registration. Keep these apart.
 
 **Verify cohort** · [NCT06613737](https://clinicaltrials.gov/study/NCT06613737)
+
+**[AI source checks](appraisals.md)** · Report identity — registration only · Repeated host measurements — unclear · Visit accounting — planned only · Participant overlap — unclear. [All fields and source pointers](field-checks.csv)
 
 No separate population claim recorded.
 
@@ -2054,6 +2170,8 @@ Australian registration describes a recombinant challenge. Hold for the scope de
 
 **Definition review** · [NCT06972810](https://clinicaltrials.gov/study/NCT06972810)
 
+**[AI source checks](appraisals.md)** · Report identity — registration only · Repeated host measurements — planned only · Visit accounting — planned only · Participant overlap — unclear. [All fields and source pointers](field-checks.csv)
+
 No separate population claim recorded.
 
 | Registration | Link | Evidence field |
@@ -2081,6 +2199,8 @@ No separate population claim recorded.
 Separate subtype outside the seasonal comparison. Retain for scope review only.
 
 **Other subtype** · [NCT05436444](https://clinicaltrials.gov/study/NCT05436444)
+
+**[AI source checks](appraisals.md)** · Report identity — registration only · Repeated host measurements — planned only · Visit accounting — planned only · Participant overlap — unclear. [All fields and source pointers](field-checks.csv)
 
 No separate population claim recorded.
 
@@ -2113,6 +2233,8 @@ Distinct protocol from the earlier Emory cohort. Review recombinant eligibility 
 
 **Definition review** · [NCT06753474](https://clinicaltrials.gov/study/NCT06753474)
 
+**[AI source checks](appraisals.md)** · Report identity — registration only · Repeated host measurements — unclear · Visit accounting — planned only · Participant overlap — unclear. [All fields and source pointers](field-checks.csv)
+
 No separate population claim recorded.
 
 | Registration | Link | Evidence field |
@@ -2140,6 +2262,8 @@ No separate population claim recorded.
 Assess the infection and assigned LAIV groups separately. Verify repeated host measurements, other exposures and available results in each group.
 
 **Await results** · [NCT06620185](https://clinicaltrials.gov/study/NCT06620185)
+
+**[AI source checks](appraisals.md)** · Report identity — registration only · Repeated host measurements — planned only · Visit accounting — planned only · Participant overlap — unclear. [All fields and source pointers](field-checks.csv)
 
 No separate population claim recorded.
 
@@ -2169,6 +2293,8 @@ Ongoing follow-up at the registry snapshot. Require challenge and sampling denom
 
 **Definition review** · [NCT07063849](https://clinicaltrials.gov/study/NCT07063849)
 
+**[AI source checks](appraisals.md)** · Report identity — registration only · Repeated host measurements — planned only · Visit accounting — planned only · Participant overlap — unclear. [All fields and source pointers](field-checks.csv)
+
 No separate population claim recorded.
 
 | Registration | Link | Evidence field |
@@ -2196,6 +2322,8 @@ No separate population claim recorded.
 Confirm study-arm eligibility before extracting any future clinical or assay reports. The registered exposure requires definition review. Results and actual participation remain under follow-up.
 
 **Definition review** · [NCT07110532](https://clinicaltrials.gov/study/NCT07110532)
+
+**[AI source checks](appraisals.md)** · Report identity — registration only · Repeated host measurements — unclear · Visit accounting — unclear · Participant overlap — unclear. [All fields and source pointers](field-checks.csv)
 
 No separate population claim recorded.
 
@@ -2225,6 +2353,8 @@ Assess any earlier vaccine-only trial separately. Confirm repeated host observat
 
 **Await results** · [NCT07215858](https://clinicaltrials.gov/study/NCT07215858)
 
+**[AI source checks](appraisals.md)** · Report identity — registration only · Repeated host measurements — planned only · Visit accounting — planned only · Participant overlap — unclear. [All fields and source pointers](field-checks.csv)
+
 No separate population claim recorded.
 
 | Registration | Link | Evidence field |
@@ -2252,6 +2382,8 @@ No separate population claim recorded.
 Registration describes repeat participation. Keep with the other nonseasonal subtype decision.
 
 **Other subtype** · [NCT07215871](https://clinicaltrials.gov/study/NCT07215871)
+
+**[AI source checks](appraisals.md)** · Report identity — registration only · Repeated host measurements — planned only · Visit accounting — planned only · Participant overlap — possible overlap. [All fields and source pointers](field-checks.csv)
 
 No separate population claim recorded.
 
@@ -2285,6 +2417,8 @@ Canadian registration. Require observed flow and results before counting any coh
 
 **Definition review** · [NCT07305207](https://clinicaltrials.gov/study/NCT07305207)
 
+**[AI source checks](appraisals.md)** · Report identity — registration only · Repeated host measurements — planned only · Visit accounting — planned only · Participant overlap — unclear. [All fields and source pointers](field-checks.csv)
+
 No separate population claim recorded.
 
 | Registration | Link | Evidence field |
@@ -2312,6 +2446,8 @@ No separate population claim recorded.
 Planned trial at the registry snapshot. Keep estimated enrollment out of observed totals.
 
 **Await results** · [NCT07503405](https://clinicaltrials.gov/study/NCT07503405)
+
+**[AI source checks](appraisals.md)** · Report identity — registration only · Repeated host measurements — unclear · Visit accounting — planned only · Participant overlap — unclear. [All fields and source pointers](field-checks.csv)
 
 No separate population claim recorded.
 
@@ -2341,6 +2477,8 @@ A decision about influenza B is pending. The registry has no reliable current re
 
 **Type B decision** · [NCT06254820](https://clinicaltrials.gov/study/NCT06254820)
 
+**[AI source checks](appraisals.md)** · Report identity — registration only · Repeated host measurements — unclear · Visit accounting — planned only · Participant overlap — unclear. [All fields and source pointers](field-checks.csv)
+
 No separate population claim recorded.
 
 | Registration | Link | Evidence field |
@@ -2369,6 +2507,8 @@ A separate registration from the A trial and the hVIVO B cohort. Determine scope
 
 **Type B decision** · [ISRCTN13559330](https://www.isrctn.com/ISRCTN13559330)
 
+**[AI source checks](appraisals.md)** · Report identity — registration only · Repeated host measurements — unclear · Visit accounting — planned only · Participant overlap — unclear. [All fields and source pointers](field-checks.csv)
+
 No separate population claim recorded.
 
 | Registration | Link | Evidence field |
@@ -2393,6 +2533,8 @@ The registration names H3N2 as planned. The trial was stopped. There is no infer
 
 **Stopped** · [ISRCTN52435761](https://www.isrctn.com/ISRCTN52435761)
 
+**[AI source checks](appraisals.md)** · Report identity — registration only · Repeated host measurements — unclear · Visit accounting — planned only · Participant overlap — unclear. [All fields and source pointers](field-checks.csv)
+
 No separate population claim recorded.
 
 | Registration | Link | Evidence field |
@@ -2416,6 +2558,8 @@ No separate population claim recorded.
 The registry names Oxford as sponsor and records 65 enrolled, with final recruitment on 20 February 2026. The protocol includes adults aged 55–80 and younger controls aged 18–49. Single-cell work is exploratory. The exposure is LAIV. Check for observed repeated host measurements after the assigned vaccine and whether other exposures can be separated.
 
 **Await results** · [Jackson RI (2026)](https://pubmed.ncbi.nlm.nih.gov/42864130/)
+
+**[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — unclear · Visit accounting — planned only · Participant overlap — unclear. [All fields and source pointers](field-checks.csv)
 
 | Claim | Population | People | Subset of | Applies to | Definition | Sources | Trace |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2442,6 +2586,8 @@ The registry names Oxford as sponsor and records 65 enrolled, with final recruit
 The source population acquired influenza naturally. Retain as an exclusion to distinguish it from the original EMIT.
 
 **Outside scope** · [NCT05666245](https://clinicaltrials.gov/study/NCT05666245)
+
+**[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — observed repeats · Visit accounting — visits without loss account · Participant overlap — possible overlap. [All fields and source pointers](field-checks.csv)
 
 No separate population claim recorded.
 
@@ -2476,6 +2622,8 @@ The study uses community-acquired influenza in donors. It falls outside the expe
 
 **Outside scope** · [NCT07342556](https://clinicaltrials.gov/study/NCT07342556)
 
+**[AI source checks](appraisals.md)** · Report identity — registration only · Repeated host measurements — planned only · Visit accounting — planned only · Participant overlap — unclear. [All fields and source pointers](field-checks.csv)
+
 No separate population claim recorded.
 
 | Registration | Link | Evidence field |
@@ -2503,6 +2651,8 @@ No separate population claim recorded.
 Long-term observation after earlier participation. Link to original episodes if a crosswalk becomes available.
 
 **Resolve parent** · [NCT02511002](https://clinicaltrials.gov/study/NCT02511002)
+
+**[AI source checks](appraisals.md)** · Report identity — registration only · Repeated host measurements — planned only · Visit accounting — planned only · Participant overlap — possible overlap. [All fields and source pointers](field-checks.csv)
 
 No separate population claim recorded.
 
@@ -2532,6 +2682,8 @@ Ancillary digital measures across respiratory studies. Requires parent-study ide
 
 **Resolve parent** · [NCT04772170](https://clinicaltrials.gov/study/NCT04772170)
 
+**[AI source checks](appraisals.md)** · Report identity — registration only · Repeated host measurements — planned only · Visit accounting — planned only · Participant overlap — possible overlap. [All fields and source pointers](field-checks.csv)
+
 No separate population claim recorded.
 
 | Registration | Link | Evidence field |
@@ -2560,6 +2712,8 @@ GSE73072_HRV_DUKE is a non-influenza subset of the same GEO series. Use as an op
 
 **Outside scope** · [GEO • GSE73072 study design](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE73072)
 
+**[AI source checks](appraisals.md)** · Report identity — ambiguous parent or multiple studies · Repeated host measurements — unclear · Visit accounting — unclear · Participant overlap — unclear. [All fields and source pointers](field-checks.csv)
+
 No separate population claim recorded.
 
 **Sources**<br>
@@ -2579,6 +2733,8 @@ No separate population claim recorded.
 GSE73072_HRV_UVA is a non-influenza subset of the same GEO series. Use as an optional specificity check only.
 
 **Outside scope** · [GEO • GSE73072 study design](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE73072)
+
+**[AI source checks](appraisals.md)** · Report identity — ambiguous parent or multiple studies · Repeated host measurements — unclear · Visit accounting — unclear · Participant overlap — unclear. [All fields and source pointers](field-checks.csv)
 
 No separate population claim recorded.
 
@@ -2600,6 +2756,8 @@ GSE73072_RSV_DEE1 is a non-influenza subset of the same GEO series. Use as an op
 
 **Outside scope** · [GEO • GSE73072 study design](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE73072)
 
+**[AI source checks](appraisals.md)** · Report identity — ambiguous parent or multiple studies · Repeated host measurements — unclear · Visit accounting — unclear · Participant overlap — unclear. [All fields and source pointers](field-checks.csv)
+
 No separate population claim recorded.
 
 **Sources**<br>
@@ -2619,6 +2777,8 @@ No separate population claim recorded.
 Outside the influenza synthesis. The data availability statement distinguishes controlled raw data, processed bulk data and single-cell count matrices. Verify terms at each location before any use.
 
 **Outside scope** · [HR-VILAGE-3K3M • study metadata](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/blob/c68349578b97af04d1102eac5ad9f30f85362c53/study_meta.csv)
+
+**[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — observed repeats · Visit accounting — visits without loss account · Participant overlap — unclear. [All fields and source pointers](field-checks.csv)
 
 No separate population claim recorded.
 
@@ -2648,6 +2808,8 @@ The UK ethics summary identifies Part B of F21-CLD-203. A separate EU record for
 
 **Await results** · [ISRCTN85449588](https://www.isrctn.com/ISRCTN85449588)
 
+**[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — unclear · Visit accounting — planned only · Participant overlap — unclear. [All fields and source pointers](field-checks.csv)
+
 No separate population claim recorded.
 
 | Registration | Link | Evidence field |
@@ -2672,6 +2834,8 @@ No separate population claim recorded.
 The publication covers prevention and treatment studies. The later reanalysis covers the treatment study. Distinguish trial arms and keep nasal measurements separate from blood.
 
 **Verify wild type** · [Hayden FG (1999)](https://pubmed.ncbi.nlm.nih.gov/10517426/)
+
+**[AI source checks](appraisals.md)** · Report identity — ambiguous parent or multiple studies · Repeated host measurements — unclear · Visit accounting — visits without loss account · Participant overlap — reported overlap or reuse. [All fields and source pointers](field-checks.csv)
 
 | Claim | Population | People | Subset of | Applies to | Definition | Sources | Trace |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2711,6 +2875,8 @@ The primary report describes treatment studies A and B and prevention study C. T
 
 **Type B decision** · [Hayden FG (2000)](https://pubmed.ncbi.nlm.nih.gov/11075941/)
 
+**[AI source checks](appraisals.md)** · Report identity — ambiguous parent or multiple studies · Repeated host measurements — unclear · Visit accounting — visits without loss account · Participant overlap — reported overlap or reuse. [All fields and source pointers](field-checks.csv)
+
 | Claim | Population | People | Subset of | Applies to | Definition | Sources | Trace |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | C094 | Treatment · Observed | 60 | — | P0084 | Influenza B treatment study A only. | [Hayden FG (2000)](https://pubmed.ncbi.nlm.nih.gov/11075941/) · [Hayden et al. • influenza B report](https://doi.org/10.1177/135965350000500305) | [Hayden FG (2000)](https://pubmed.ncbi.nlm.nih.gov/11075941/) · Abstract, treatment study A |
@@ -2749,6 +2915,8 @@ Four catalogue entries describe older experimental influenza A studies. Identify
 
 **Resolve identity** · [Vivli • 00001969](https://doi.org/10.25934/00001969)
 
+**[AI source checks](appraisals.md)** · Report identity — unclear · Repeated host measurements — unclear · Visit accounting — unclear · Participant overlap — unclear. [All fields and source pointers](field-checks.csv)
+
 No separate population claim recorded.
 
 | Record | Role and access | Recorded measurement | Selection rule | Analysis / redistribution |
@@ -2779,6 +2947,8 @@ This record predates the recent B registrations. Resolve publication identity if
 
 **Type B decision** · [Vivli • 00001973](https://doi.org/10.25934/00001973)
 
+**[AI source checks](appraisals.md)** · Report identity — unclear · Repeated host measurements — unclear · Visit accounting — unclear · Participant overlap — unclear. [All fields and source pointers](field-checks.csv)
+
 No separate population claim recorded.
 
 | Record | Role and access | Recorded measurement | Selection rule | Analysis / redistribution |
@@ -2802,6 +2972,8 @@ No separate population claim recorded.
 Two older clinical records cover prevention and treatment. Confirm subtypes and possible overlap with previously published trials.
 
 **Resolve identity** · [Vivli • 00005633](https://doi.org/10.25934/00005633)
+
+**[AI source checks](appraisals.md)** · Report identity — ambiguous parent or multiple studies · Repeated host measurements — unclear · Visit accounting — unclear · Participant overlap — possible overlap. [All fields and source pointers](field-checks.csv)
 
 No separate population claim recorded.
 
@@ -2833,6 +3005,8 @@ Two earlier oseltamivir study populations contribute. The trial-to-archive map i
 The 193-person PMBC cohort includes 38 influenza A and 155 rhinovirus participants. Keep the separate earlier Pittsburgh reports apart. The public codebook documents serial nasal measurements. Check actual field coverage and registration terms before use.
 
 **Verify wild type** · [Carnegie Mellon • Mind-Body Center Study](https://www.cmu.edu/common-cold-project/mind-body-center/index.html) · [Cohen S (2006)](https://pubmed.ncbi.nlm.nih.gov/17101814/)
+
+**[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — observed repeats · Visit accounting — visits without loss account · Participant overlap — reported overlap or reuse. [All fields and source pointers](field-checks.csv)
 
 | Claim | Population | People | Subset of | Applies to | Definition | Sources | Trace |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2871,6 +3045,8 @@ The study enrolled 75 adults and analyzed 55 with complete data. The earlier rep
 
 **Verify wild type** · [Cohen S (1999)](https://pubmed.ncbi.nlm.nih.gov/10204970/) · [Cohen et al. • enrollment and analyzed subset, Methods p. 176](https://doi.org/10.1097/00006842-199903000-00009)
 
+**[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — unclear · Visit accounting — visits without loss account · Participant overlap — unclear. [All fields and source pointers](field-checks.csv)
+
 | Claim | Population | People | Subset of | Applies to | Definition | Sources | Trace |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | C068 | Enrolled · Observed | 75 | — | P0089 | Enrolled adults in the earlier Pittsburgh stress and cytokine study. | [Cohen S (1999)](https://pubmed.ncbi.nlm.nih.gov/10204970/) · [Cohen et al. • enrollment and analyzed subset, Methods p. 176](https://doi.org/10.1097/00006842-199903000-00009) | [Cohen et al. • enrollment and analyzed subset, Methods p. 176](https://doi.org/10.1097/00006842-199903000-00009) · Methods, Subjects, page 176 |
@@ -2897,6 +3073,8 @@ These reports describe nasal, circulating or urinary host measurements. Map thei
 
 **Resolve identity** · [Gentile D (1998)](https://pubmed.ncbi.nlm.nih.gov/9729523/) · [Gentile DA (2001)](https://pubmed.ncbi.nlm.nih.gov/11770697/)
 
+**[AI source checks](appraisals.md)** · Report identity — ambiguous parent or multiple studies · Repeated host measurements — observed repeats · Visit accounting — visits without loss account · Participant overlap — unclear. [All fields and source pointers](field-checks.csv)
+
 | Claim | Population | People | Subset of | Applies to | Definition | Sources | Trace |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | C070 | Analyzed · Observed | 25 | — | P0090 | IL-10 assessment with 11 allergic and 14 nonallergic participants. Confirm the overlap with other Pittsburgh reports. | [Gentile DA (1999)](https://pubmed.ncbi.nlm.nih.gov/10359884/) | [Gentile DA (1999)](https://pubmed.ncbi.nlm.nih.gov/10359884/) · Abstract Methods, allergy groups of 11 and 14 |
@@ -2922,6 +3100,8 @@ The primary paper describes 63 volunteers and uses the term unattenuated. A late
 
 **Verify wild type** · [McMichael AJ (1983)](https://pubmed.ncbi.nlm.nih.gov/6602294/)
 
+**[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — unclear · Visit accounting — unclear · Participant overlap — unclear. [All fields and source pointers](field-checks.csv)
+
 | Claim | Population | People | Subset of | Applies to | Definition | Sources | Trace |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | C071 | Challenged · Observed | 63 | — | P0091 | McMichael clinical study with a T-cell immunity comparison. | [McMichael AJ (1983)](https://pubmed.ncbi.nlm.nih.gov/6602294/) | [McMichael AJ (1983)](https://pubmed.ncbi.nlm.nih.gov/6602294/) · Abstract, volunteer count |
@@ -2943,6 +3123,8 @@ The primary paper describes 63 volunteers and uses the term unattenuated. A late
 The challenge group and the separate vaccination group have different exposures. No narrower subtype is assigned from the abbreviated study label. Verify the parent study and eligibility.
 
 **Verify wild type** · [Reichman RC (1979)](https://pubmed.ncbi.nlm.nih.gov/231094/)
+
+**[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — observed repeats · Visit accounting — visits without loss account · Participant overlap — unclear. [All fields and source pointers](field-checks.csv)
 
 | Claim | Population | People | Subset of | Applies to | Definition | Sources | Trace |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2966,6 +3148,8 @@ The challenge group and the separate vaccination group have different exposures.
 The publication describes nasal, plasma and serum measurements in 19 volunteers. Confirm any overlap with antiviral study cohorts before counting individuals.
 
 **Verify wild type** · [Hayden FG (1998)](https://pubmed.ncbi.nlm.nih.gov/9449698/)
+
+**[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — observed repeats · Visit accounting — visits without loss account · Participant overlap — unclear. [All fields and source pointers](field-checks.csv)
 
 | Claim | Population | People | Subset of | Applies to | Definition | Sources | Trace |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2992,6 +3176,8 @@ Serial nasal measurements in 15 volunteers. Resolve the parent trial and overlap
 
 **Verify wild type** · [Fritz RS (1999)](https://pubmed.ncbi.nlm.nih.gov/10438343/)
 
+**[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — observed repeats · Visit accounting — visits without loss account · Participant overlap — unclear. [All fields and source pointers](field-checks.csv)
+
 | Claim | Population | People | Subset of | Applies to | Definition | Sources | Trace |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | C074 | Profiled · Observed | 15 | — | P0094 | Fritz nasal immune substudy. | [Fritz RS (1999)](https://pubmed.ncbi.nlm.nih.gov/10438343/) | [Fritz RS (1999)](https://pubmed.ncbi.nlm.nih.gov/10438343/) · Abstract, serial sample cohort |
@@ -3017,6 +3203,8 @@ The paper includes more than one exposure definition. Identify the eligible H1N1
 
 **Wild-type wording** · [Beare AS (1980)](https://pubmed.ncbi.nlm.nih.gov/7399693/)
 
+**[AI source checks](appraisals.md)** · Report identity — ambiguous parent or multiple studies · Repeated host measurements — unclear · Visit accounting — unclear · Participant overlap — unclear. [All fields and source pointers](field-checks.csv)
+
 No separate population claim recorded.
 
 **Sources**<br>
@@ -3036,6 +3224,8 @@ No separate population claim recorded.
 Giurgea analyzes 164 selected participants from four published trials. The trial map follows references 19 and 23 to 25 in the paper. This analysis adds no separate enrollment population.
 
 **Resolve parent** · [Giurgea • pooled study table](https://pmc.ncbi.nlm.nih.gov/articles/PMC8844587/) · [Giurgea • references 19 and 23 to 25](https://api.crossref.org/works/10.1093/infdis/jiab422)
+
+**[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — observed repeats · Visit accounting — visits without loss account · Participant overlap — possible overlap. [All fields and source pointers](field-checks.csv)
 
 | Claim | Population | People | Subset of | Applies to | Definition | Sources | Trace |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3063,6 +3253,8 @@ The analysis includes selected participants from four earlier NIH trials. See th
 The report describes 40 initial assignments with exceptions to randomization, 37 analyzed children and 34 with antibody measurements. The deposit describes 37 as randomized. Use the report for participant flow and reconcile the discrepancy.
 
 **Verify vaccination** · [Cao et al. • Pediatric TIV and LAIV](https://pubmed.ncbi.nlm.nih.gov/24495909/) · [GSE52005 • Pediatric TIV and LAIV](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE52005)
+
+**[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — observed repeats · Visit accounting — visits and quantified losses · Participant overlap — unclear. [All fields and source pointers](field-checks.csv)
 
 **Assignment** Methods, study design and participants. Protocol assigned the two vaccine groups with age and health exceptions.
 
@@ -3097,6 +3289,8 @@ Figure 1A reports 90 children recruited and randomized. The GEO series contains 
 
 **Verify vaccination** · [Nakaya et al. • Childhood TIV comparison](https://pubmed.ncbi.nlm.nih.gov/26755593/) · [GSE74975 • Childhood TIV comparison](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE74975)
 
+**[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — observed repeats · Visit accounting — visits and quantified losses · Participant overlap — unclear. [All fields and source pointers](field-checks.csv)
+
 **Assignment** Figure 1A and caption, study design and sample prioritization. The 90 children were recruited and randomized across two vaccine groups.
 
 **Repeated host observations (Microarray)** Figure 3A and the corresponding Results. The authors use paired comparisons of blood gene expression after vaccination with each child’s earlier measurement. The visit schedule varies by group.
@@ -3127,6 +3321,8 @@ Figure 1A reports 90 children recruited and randomized. The GEO series contains 
 The registry lists 48 enrolled. The article describes 40 vaccine recipients and a separate control assessment involving eight people. Verify the group relationships before treating any counts as additive. The nasal expression records cover a subset.
 
 **Verify vaccination** · [Thwaites et al. • Adult LAIV response](https://pubmed.ncbi.nlm.nih.gov/38052824/) · [GSE230494 • Adult LAIV response](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE230494) · [NCT04110366](https://clinicaltrials.gov/study/NCT04110366)
+
+**[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — observed repeats · Visit accounting — visits and quantified losses · Participant overlap — unclear. [All fields and source pointers](field-checks.csv)
 
 **Assignment** Registry, interventional design and groups. Report, study design and registration. The influenza vaccine was a study intervention.
 
@@ -3168,6 +3364,8 @@ The registry lists 48 enrolled. The article describes 40 vaccine recipients and 
 The publication links this vaccine-only trial to NCT03999554. The 206 randomized and 185 evaluable participants have different definitions. Keep the separate infection trial in P0043 distinct. No primary participant-level release has been verified here.
 
 **Verify vaccination** · [Eiden et al. • M2SR immunogenicity](https://pubmed.ncbi.nlm.nih.gov/36350017/) · [NCT03999554](https://clinicaltrials.gov/study/NCT03999554)
+
+**[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — observed repeats · Visit accounting — visits without loss account · Participant overlap — unclear. [All fields and source pointers](field-checks.csv)
 
 **Assignment** Registry, study design. Report, trial registration and randomized groups. The assigned intervention was vaccine or placebo.
 
