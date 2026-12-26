@@ -45,6 +45,9 @@ class HostMetadata(unittest.TestCase):
         self.assertEqual(studies['GSE217770']['study_ids'], ['P0102'])
         self.assertEqual(studies['GSE118223']['study_ids'], ['P0014', 'P0015'])
         self.assertIs(studies['GSE253685'], studies['GSE253686'])
+        self.assertIsNot(studies['E-MTAB-13038'], studies['E-MTAB-13041'])
+        self.assertEqual(studies['E-MTAB-13038']['study_ids'], ['P0012'])
+        self.assertEqual(studies['E-MTAB-13041']['study_ids'], ['P0008', 'P0012'])
         rows = list({r['pmid']: r for r in studies.values()}.values())
         for bad in [rows + [rows[0]], [{**r, 'study_ids': []} for r in rows]]:
             with self.assertRaises(ValueError):
