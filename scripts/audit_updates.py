@@ -59,6 +59,7 @@ def retrieve(dois, fetch=request):
         try:
             item = fetch(WORKS + '/' + quote(key, safe='/'), {})['message']
         except HTTPError as error:
+            error.close()
             if error.code != 404:
                 raise
             output[key] = dict(route='lookup returned 404', links=[])

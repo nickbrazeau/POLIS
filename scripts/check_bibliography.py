@@ -38,8 +38,10 @@ def request(url):
                 body = f.read()
             return body
         except OSError as error:
-            if isinstance(error, HTTPError) and error.code not in (408, 500, 502, 503, 504):
-                raise
+            if isinstance(error, HTTPError):
+                error.close()
+                if error.code not in (408, 500, 502, 503, 504):
+                    raise
             if attempt == 2:
                 raise
     raise ValueError('Could not retrieve the publication batch')

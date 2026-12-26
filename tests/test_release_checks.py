@@ -20,6 +20,9 @@ import audit_resources
 import audit_links
 import audit_versions
 import audit_updates
+import availability_sources
+import check_bibliography
+import evidence
 import verify_manifest
 import fault_audit
 from fault_cases import DEVELOPMENT_SEED, sampled_cases
@@ -144,6 +147,7 @@ class DatedEvidence(unittest.TestCase):
             check(changed)
 
     def test_crossref_omissions_are_retried_and_not_treated_as_negative(self):
+        missing_body = BytesIO(b'missing')
         def reply(url, params):
             if url == audit_updates.WORKS:
                 item = {
@@ -151,10 +155,11 @@ class DatedEvidence(unittest.TestCase):
                     'updated-by': [{'type': 'erratum', 'DOI': '10.1/c', 'source': 'publisher'}],
                 }
                 return {'message': {'total-results': 1, 'items': [item]}}
-            raise HTTPError(url, 404, 'No record', {}, None)
+            raise HTTPError(url, 404, 'No record', {}, missing_body)
 
         sample = {'10.1/a', '10.1/b'}
         result = audit_updates.retrieve(sample, reply)
+        self.assertTrue(missing_body.closed)
         self.assertEqual(result['10.1/b']['route'], 'lookup returned 404')
         self.assertEqual(result['10.1/a']['links'][0]['direction'], 'updated-by')
         self.assertEqual(result['10.1/a']['links'][0]['doi'], '10.1/c')
@@ -371,6 +376,39 @@ class ServiceBoundaries(unittest.TestCase):
 
         with patch.object(audit_citations, 'request', side_effect=reply):
             self.assertEqual([r['pmid'] for r in audit_citations.live(ids)], ids)
+
+    def test_http_errors_release_responses_before_retry_or_return(self):
+        base = 'https://example.org/'
+        pmids = check_bibliography.status.request_url(['1'])
+        readers = [
+            (replay, lambda: replay.request(base, {})),
+            (check_bibliography, lambda: check_bibliography.request(pmids)),
+            (availability_sources, lambda: availability_sources.fetch(base)),
+            (evidence, lambda: evidence.fetch(base)),
+        ]
+        for module, read in readers:
+            for code, expected in [(404, 1), (503, 3)]:
+                bodies = []
+
+                def respond(*args, **kwargs):
+                    self.assertTrue(all(b.closed for b in bodies))
+                    body = BytesIO(b'error response')
+                    bodies.append(body)
+                    raise HTTPError(base, code, 'Unavailable', {}, body)
+
+                with (
+                    self.subTest(module=module.__name__, code=code),
+                    patch.object(module, 'urlopen', side_effect=respond),
+                    patch.object(module.time, 'sleep'),
+                ):
+                    if module is availability_sources and code == 404:
+                        self.assertEqual(read(), (404, b''))
+                    else:
+                        with self.assertRaises(HTTPError) as err:
+                            read()
+                        self.assertEqual(err.exception.code, code)
+                    self.assertEqual(len(bodies), expected)
+                    self.assertTrue(all(b.closed for b in bodies))
 
     @patch.object(replay.time, 'sleep')
     def test_failed_requests_cannot_be_an_empty_capture(self, _):

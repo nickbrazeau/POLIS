@@ -37,8 +37,10 @@ def request(base, params, *, with_headers=False):
                 data = json.load(response)
                 return (data, response.headers) if with_headers else data
         except (OSError, ValueError) as exc:
-            if isinstance(exc, HTTPError) and exc.code not in (408, 429, 500, 502, 503, 504):
-                raise
+            if isinstance(exc, HTTPError):
+                exc.close()
+                if exc.code not in (408, 429, 500, 502, 503, 504):
+                    raise
             if attempt == 2:
                 raise
             time.sleep(2 ** (attempt + 1))

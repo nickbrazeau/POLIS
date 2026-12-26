@@ -50,8 +50,11 @@ def fetch(url, *, attempts=3):
             with urlopen(Request(url, headers=AGENT), timeout=90) as response:
                 return response.read()
         except OSError as error:
-            permanent = isinstance(error, HTTPError) and error.code not in (408, 429, 500, 502, 503, 504)
-            if permanent or attempt == attempts - 1:
+            if isinstance(error, HTTPError):
+                error.close()
+                if error.code not in (408, 429, 500, 502, 503, 504):
+                    raise
+            if attempt == attempts - 1:
                 raise
             time.sleep(2 ** (attempt + 1))
 

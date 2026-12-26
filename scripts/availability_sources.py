@@ -216,13 +216,13 @@ def fetch(url):
                 require(0 < len(body) <= 12 * 1024 * 1024, 'Unexpected response size')
                 return reply.status, body
         except OSError as error:
-            if isinstance(error, HTTPError) and error.code == 404:
-                return 404, b''
-            if (
-                attempt == 2
-                or isinstance(error, HTTPError)
-                and error.code not in (408, 429, 500, 502, 503, 504)
-            ):
+            if isinstance(error, HTTPError):
+                error.close()
+                if error.code == 404:
+                    return 404, b''
+                if error.code not in (408, 429, 500, 502, 503, 504):
+                    raise
+            if attempt == 2:
                 raise
             time.sleep(2 ** (attempt + 1))
 
