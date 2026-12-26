@@ -1,0 +1,14 @@
+{
+  "series": 6,
+  "samples": 1266,
+  "union_genes": 37055,
+  "shared_genes": 15302,
+  "genes_by_number_of_series": {
+    "1": 14103,
+    "2": 1911,
+    "3": 1523,
+    "4": 1822,
+    "5": 2394,
+    "6": 15302
+  }
+}

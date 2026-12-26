@@ -777,4 +777,14 @@ def catalog(folder=DATA, *, unread=False):
                         and data.get('confirmation'), 'Missing population audit evidence')
                 data['denominators'] = denominators.published(data, archive)
                 data['assessments'] = denominators.annotate(data['assessments'], data['denominators'])
+            import host_extension
+
+            extension = folder / host_extension.FROZEN.relative_to(DATA)
+            version = data['snapshot'].get('host_extension_version')
+            if extension.is_dir() or version:
+                require(version == host_extension.FROZEN.parent.name and extension.is_dir()
+                        and data.get('denominators'), 'Missing supplementary host evidence')
+                extra, coverage = host_extension.check_published(extension)
+                data['host_extension'], data['extension_links'] = host_extension.links(data, extra)
+                data['extension_coverage'] = coverage
     return data

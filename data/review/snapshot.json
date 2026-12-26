@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-26.15",
+  "version": "2026-12-26.16",
   "reviewed_utc": "2026-12-26",
   "title": "POLIS influenza challenge and vaccination catalog",
   "scope": "Longitudinal human host response to controlled influenza infection or trial-assigned influenza vaccination",
@@ -15,5 +15,6 @@
   "host_links_version": "2026-12-26.10",
   "confirmation_version": "2026-12-26.12",
   "denominator_version": "2026-12-26.14",
+  "host_extension_version": "2026-12-26.16",
   "other_reads": 0
 }

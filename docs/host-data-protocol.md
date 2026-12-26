@@ -4,6 +4,8 @@
 
 This companion to the review checks whether existing public human expression measurements can be organized by sample and nominal visit. It is a retrospective engineering exercise. File exploration and an earlier unfinished draft preceded this plan. It does not test an effect, link people across studies, infer clinical risk or provide experimental instructions.
 
+The [additional vaccine file](host-extension.md) applies separate sample and visit rules to nine further public releases. Its records and totals are outside the first collation below.
+
 ## Inputs and scope
 
 Start with the 14 source series for which POLIS already has aggregate visit counts. Use only public host expression matrices, sample annotations, platform annotations and a versioned human gene lookup. Use the listed influenza subset of a mixed release and keep assigned vaccination distinct from infection. Preserve study, series, specimen, cell fraction and assay context. A listed series, a gene matrix and an eligible study are three distinct units. Keep technical checks separate from eligibility and from a decision about the rights to reuse data.

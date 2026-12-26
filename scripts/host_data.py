@@ -163,8 +163,8 @@ def check_source(path, expected):
     )
 
 
-def acquire(root):
-    for row in manifest():
+def acquire(root, *, files=None):
+    for row in (manifest() if files is None else files):
         target = root / row['directory'] / row['file']
         if target.exists():
             check_source(target, row)
@@ -413,7 +413,7 @@ def distinct_mapping(items):
     return {key: next(iter(ids)) for key, ids in associations.items() if len(ids) == 1}
 
 
-def gene_maps(root):
+def gene_maps(root, *, annotations=ANNOTATIONS):
     human, ensembl = {}, []
     with gzip.open(root / GENES, 'rt', encoding='utf-8') as f:
         for record in csv.DictReader(f, delimiter='\t'):
@@ -425,7 +425,7 @@ def gene_maps(root):
             for key in re.findall(r'(?:^|\|)Ensembl:(ENSG[0-9]+)(?=\||$)', record['dbXrefs']):
                 ensembl.append((key, gene))
     mappings = {'Ensembl': distinct_mapping(ensembl), 'GPL14604': {k + '_at': k for k in human}}
-    for platform in ANNOTATIONS:
+    for platform in annotations:
         with gzip.open(root / f'{platform}.annot.gz', 'rt', encoding='utf-8') as f:
             rows = csv.DictReader((s for s in f if not s.startswith(('^', '!', '#'))), delimiter='\t')
             pairs = distinct_mapping((r['ID'], r['Gene ID']) for r in rows)
@@ -633,7 +633,7 @@ def coverage(frames):
     }
 
 
-def write_matrix(path, obs, frames, human, genes):
+def write_matrix(path, obs, frames, human, genes, *, manifest_path=FROZEN / 'files.csv'):
     import anndata as ad
     import numpy as np
     import pandas as pd
@@ -661,12 +661,12 @@ def write_matrix(path, obs, frames, human, genes):
         'Different native scales. Subset by accession, group and specimen. '
         'Missing values are NaN. Label codes apply only within accession.'
     )
-    obj.uns['source_manifest_sha256'] = digest(FROZEN / 'files.csv')
+    obj.uns['source_manifest_sha256'] = digest(manifest_path)
     ad.settings.allow_write_nullable_strings = True
     obj.write_h5ad(path, compression='gzip')
 
 
-def verify_matrix(path, obs, frames, human, genes):
+def verify_matrix(path, obs, frames, human, genes, *, manifest_path=FROZEN / 'files.csv'):
     """Compare every stored sample, value, measured-feature flag and absent cell after re-opening."""
     import anndata as ad
     import numpy as np
@@ -679,7 +679,7 @@ def verify_matrix(path, obs, frames, human, genes):
             obj.obs_names.equals(metadata.index) and list(obj.var_names) == genes, 'Index changed on disk'
         )
         require(obj.var.symbol.tolist() == [human[g] for g in genes], 'Gene names changed on disk')
-        require(obj.uns['source_manifest_sha256'] == digest(FROZEN / 'files.csv'), 'Source manifest changed')
+        require(obj.uns['source_manifest_sha256'] == digest(manifest_path), 'Source manifest changed')
         for field in metadata:
             pd.testing.assert_series_equal(
                 obj.obs[field].astype(object),
@@ -749,7 +749,8 @@ def validate_audit(rows, stats, rules):
                 and counts['genes'] + counts['all_missing_genes']
                 <= counts['mapped_features']
                 <= counts['native_features']
-                and 0 <= counts['missing_cells'] < counts['retained'] * counts['genes'],
+                and 0 <= counts['missing_cells'] <= counts['retained'] * counts['genes'] - max(counts['retained'], counts['genes'])
+                and (SPECS[acc][0] != 'Ensembl' or counts['mapped_features'] == counts['genes'] + counts['all_missing_genes']),
                 f'{acc} inconsistent feature totals',
             )
     hist = stats['genes_by_number_of_series']

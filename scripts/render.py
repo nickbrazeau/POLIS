@@ -380,7 +380,15 @@ def evidence_summary(d):
         "with evidence of agreement between the named paper and deposit. Also requiring "
         "[eligibility support for both](catalog/confirmation.md#link-to-the-expression-file) leaves "
         f"{fmt(sum(r['confirmed'] for r in linked))} rows in {len(linked)} series. These are sample counts. Reuse conditions remain unresolved.",
-    ]) + '\n\n'
+    ]) + ('\n\n' + extension_summary(d) if d.get('host_extension') else '') + '\n\n'
+
+
+def extension_summary(d):
+    coverage = d['extension_coverage']
+    return (f"**[Additional vaccine series](catalog/host-extension.md)** · The separate local file contains "
+            f"{fmt(coverage['samples'])} rows from {coverage['series']} further series. "
+            "Study-level linkage remains unverified. The [source checks](catalog/host-extension-links.csv) "
+            "separate title matches and shared identifiers from actual citations.")
 
 
 def front_page(d, original):

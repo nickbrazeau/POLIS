@@ -1,0 +1,15 @@
+directory,file,url,bytes,sha256
+GSE107990,GSE107990_series_matrix.txt.gz,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE107nnn/GSE107990/matrix/GSE107990_series_matrix.txt.gz,232968874,a9682f08c43fd72ce6d0d7baf077bd5b17ce650d55dce3d1cf3398e59f3ebb5e
+GSE117580,GSE117580_series_matrix.txt.gz,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE117nnn/GSE117580/matrix/GSE117580_series_matrix.txt.gz,6833,da450b76c2f8595f5a5b33c3c7dec2749ed7ccb34a2822e148515ee0fc1e1bc1
+GSE117580,GSE117580_counts_correct.csv.gz,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE117nnn/GSE117580/suppl/GSE117580_counts_correct.csv.gz,4231876,874f7081072ddd6dfa4c4ba23ebffeae2f23a8661da957c81a865d0fd9a294ec
+GSE120717,GSE120717_series_matrix.txt.gz,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE120nnn/GSE120717/matrix/GSE120717_series_matrix.txt.gz,31583845,d79a331e833eae52ce374cb868c7f33e7cdfab48e838359abab67fdbe635f445
+GSE120718,GSE120718_series_matrix.txt.gz,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE120nnn/GSE120718/matrix/GSE120718_series_matrix.txt.gz,16274475,87ea778d7019b6bb4884b6808113855117baa88fd0d67a0ece3875c71f08c8b3
+GSE165904,GSE165904_series_matrix.txt.gz,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE165nnn/GSE165904/matrix/GSE165904_series_matrix.txt.gz,7030,76b05c359e4842e240c4173c4bd032a14fbe053ab2b2a2c9173e743a41ff68fb
+GSE195793,GSE195793_series_matrix.txt.gz,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE195nnn/GSE195793/matrix/GSE195793_series_matrix.txt.gz,43299302,9d2400f1f3f412e43713f189e2163629422d4c633d72db11a9db4d49cb4f979e
+GSE211368,GSE211368_series_matrix.txt.gz,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE211nnn/GSE211368/matrix/GSE211368_series_matrix.txt.gz,7072,b0ff8763e9ca098573a0e1a13f61f8ca2bd49277d015a81d78a8d8c861a1cfe7
+GSE211368,GSE211368_TMM_NormCPM_Annotated_Genes.xlsx,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE211nnn/GSE211368/suppl/GSE211368_TMM_NormCPM_Annotated_Genes.xlsx,24970479,fa0fc50ec8e17ffe51dc7e77073cc3303d2862723f421a970b6106054cae4e93
+GSE223316,GSE223316_series_matrix.txt.gz,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE223nnn/GSE223316/matrix/GSE223316_series_matrix.txt.gz,67157795,29b06b3519cebd66a25ac511537abdf7a267588f7551782eb24a00ce3e14c987
+GSE274606,GSE274606_series_matrix.txt.gz,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE274nnn/GSE274606/matrix/GSE274606_series_matrix.txt.gz,6729,356b742d338ca015ca901d0f3fac38ca4f1c0e1f87612590c0eae9386a35a0e8
+platforms,GPL10558.annot.gz,https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPL10nnn/GPL10558/annot/GPL10558.annot.gz,7290886,c914fdbe1130906ce3b9c97f5a75280591c89c617c168fb687c641f683e76b45
+platforms,GPL13158.annot.gz,https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPL13nnn/GPL13158/annot/GPL13158.annot.gz,8313277,d9eddd653c200c9ac1b282b441079a19e890914929b35792a4e99ce4eba3b0d0
+platforms,Homo_sapiens.gene_info.gz,https://ftp.ncbi.nlm.nih.gov/gene/DATA/GENE_INFO/Mammalia/Homo_sapiens.gene_info.gz,5186561,901d7a9308d5f1f04dc1eafd3f4c25371eaad7b07a6568afadb1a4a63c7944a4

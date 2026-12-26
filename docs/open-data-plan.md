@@ -8,6 +8,8 @@ The first deliverable was **a reproducible manifest for the four influenza subse
 
 The [host matrix protocol](host-data-protocol.md) and [source comparison](../catalog/host-sources.md) report which parts of the first work order now have reproducible sample matches. The [per-series counts](../catalog/host-sources.csv) distinguish technical coverage from evidence supporting interpretation. The comparison keeps conflicting and unavailable sources visible. No restricted files, individual keys, expression values or contact details are distributed.
 
+A [separate supplement](host-extension.md) checks nine further public vaccine deposits identified by the review. Six supply a second local file. Its [source links](../catalog/host-extension-links.csv) distinguish citations from identifiers and title leads. Keep the two inventories distinct until their study and release links have comparable assessments.
+
 ## Decisions for this edition
 
 - Use public Woods evidence from the [Duke study directory](https://medicine.duke.edu/divisions/infectious-diseases/research/institutes-and-labs/center-infectious-disease-diagnostics-1), [Liu et al., Table 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC4722633/#Tab1), trial registrations, publications and public repository records. Keep protocol numbers and publication names traceable to those sources.

@@ -55,7 +55,7 @@
     }
   },
   "snapshot": {
-    "version": "2026-12-26.15",
+    "version": "2026-12-26.16",
     "reviewed_utc": "2026-12-26",
     "title": "POLIS influenza challenge and vaccination catalog",
     "scope": "Longitudinal human host response to controlled influenza infection or trial-assigned influenza vaccination",
@@ -71,6 +71,7 @@
     "host_links_version": "2026-12-26.10",
     "confirmation_version": "2026-12-26.12",
     "denominator_version": "2026-12-26.14",
+    "host_extension_version": "2026-12-26.16",
     "other_reads": 0
   },
   "ai_reading": null,
@@ -218904,5 +218905,721 @@
       "repeated_result": "count unclear",
       "released_measured": ""
     }
-  ]
+  ],
+  "host_extension": [
+    {
+      "accession": "GSE107990",
+      "polis_id": "P0198",
+      "status": "linked",
+      "platform": "GPL10558",
+      "sheet_rows": 671,
+      "held": 0,
+      "no_repeat": 0,
+      "retained": 671,
+      "labels": 172,
+      "distinct_visits": 671,
+      "strict_labels": 167,
+      "strict_samples": 660,
+      "native_features": 47320,
+      "unsupported_ids": 0,
+      "mapped_features": 31164,
+      "all_missing_genes": 0,
+      "genes": 20674,
+      "missing_cells": 0,
+      "assay_units": "normalized log2 array",
+      "note": "Subject ID and day. Treatment changes at baseline and does not designate a study arm.",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE107990",
+      "record_check": "supported",
+      "group_check": "same pathway",
+      "cited_pmids": [
+        "30405641",
+        "30726743",
+        "34471863"
+      ],
+      "supported_citations": [
+        "30405641",
+        "34471863"
+      ],
+      "report_names_accession": [
+        "30405641",
+        "34471863"
+      ],
+      "other_record_links": [
+        "30455722"
+      ],
+      "terms_url": "https://www.ncbi.nlm.nih.gov/geo/info/disclaimer.html",
+      "reuse": "Undetermined"
+    },
+    {
+      "accession": "GSE117580",
+      "polis_id": "P0201",
+      "status": "linked",
+      "platform": "GPL20301",
+      "sheet_rows": 96,
+      "held": 0,
+      "no_repeat": 0,
+      "retained": 96,
+      "labels": 35,
+      "distinct_visits": 96,
+      "strict_labels": 26,
+      "strict_samples": 78,
+      "native_features": 60554,
+      "unsupported_ids": 0,
+      "mapped_features": 35165,
+      "all_missing_genes": 0,
+      "genes": 35165,
+      "missing_cells": 0,
+      "assay_units": "submitted gene counts",
+      "note": "Subject ID and day. Title suffix must match a distinct count column.",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE117580",
+      "record_check": "supported",
+      "group_check": "same pathway",
+      "cited_pmids": [
+        "30374129"
+      ],
+      "supported_citations": [],
+      "report_names_accession": [],
+      "other_record_links": [],
+      "terms_url": "https://www.ncbi.nlm.nih.gov/geo/info/disclaimer.html",
+      "reuse": "Undetermined"
+    },
+    {
+      "accession": "GSE120717",
+      "polis_id": "P0202",
+      "status": "linked",
+      "platform": "GPL13158",
+      "sheet_rows": 106,
+      "held": 0,
+      "no_repeat": 1,
+      "retained": 105,
+      "labels": 21,
+      "distinct_visits": 105,
+      "strict_labels": 21,
+      "strict_samples": 105,
+      "native_features": 54715,
+      "unsupported_ids": 0,
+      "mapped_features": 42297,
+      "all_missing_genes": 0,
+      "genes": 20368,
+      "missing_cells": 0,
+      "assay_units": "RMA log2 array",
+      "note": "Subject and day in the title checked against the description and day field. Keep phases separate.",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE120717",
+      "record_check": "supported",
+      "group_check": "same pathway",
+      "cited_pmids": [
+        "31491384"
+      ],
+      "supported_citations": [
+        "31491384"
+      ],
+      "report_names_accession": [],
+      "other_record_links": [
+        "GSE120718"
+      ],
+      "terms_url": "https://www.ncbi.nlm.nih.gov/geo/info/disclaimer.html",
+      "reuse": "Undetermined"
+    },
+    {
+      "accession": "GSE120718",
+      "polis_id": "P0203",
+      "status": "linked",
+      "platform": "GPL13158",
+      "sheet_rows": 54,
+      "held": 0,
+      "no_repeat": 0,
+      "retained": 54,
+      "labels": 11,
+      "distinct_visits": 54,
+      "strict_labels": 11,
+      "strict_samples": 54,
+      "native_features": 54715,
+      "unsupported_ids": 0,
+      "mapped_features": 42297,
+      "all_missing_genes": 0,
+      "genes": 20368,
+      "missing_cells": 0,
+      "assay_units": "RMA log2 array",
+      "note": "Subject and day in the title checked against the description and day field. Keep phases separate.",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE120718",
+      "record_check": "supported",
+      "group_check": "same pathway",
+      "cited_pmids": [
+        "31491384"
+      ],
+      "supported_citations": [
+        "31491384"
+      ],
+      "report_names_accession": [],
+      "other_record_links": [
+        "GSE120717"
+      ],
+      "terms_url": "https://www.ncbi.nlm.nih.gov/geo/info/disclaimer.html",
+      "reuse": "Undetermined"
+    },
+    {
+      "accession": "GSE165904",
+      "polis_id": "P0214",
+      "status": "held",
+      "platform": "GPL24676",
+      "sheet_rows": 96,
+      "held": 96,
+      "no_repeat": 0,
+      "retained": 0,
+      "labels": 0,
+      "distinct_visits": 0,
+      "strict_labels": 0,
+      "strict_samples": 0,
+      "native_features": 0,
+      "unsupported_ids": 0,
+      "mapped_features": 0,
+      "all_missing_genes": 0,
+      "genes": 0,
+      "missing_cells": 0,
+      "assay_units": "",
+      "note": "Different measurement type. No comparable gene-expression table.",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE165904",
+      "record_check": "supported",
+      "group_check": "same pathway",
+      "cited_pmids": [
+        "34174187"
+      ],
+      "supported_citations": [
+        "34174187"
+      ],
+      "report_names_accession": [],
+      "other_record_links": [
+        "GSE165903",
+        "GSE165905",
+        "GSE165906",
+        "GSE165907"
+      ],
+      "terms_url": "https://www.ncbi.nlm.nih.gov/geo/info/disclaimer.html",
+      "reuse": "Undetermined"
+    },
+    {
+      "accession": "GSE195793",
+      "polis_id": "P0225",
+      "status": "held",
+      "platform": "GPL5175",
+      "sheet_rows": 361,
+      "held": 361,
+      "no_repeat": 0,
+      "retained": 0,
+      "labels": 0,
+      "distinct_visits": 0,
+      "strict_labels": 0,
+      "strict_samples": 0,
+      "native_features": 0,
+      "unsupported_ids": 0,
+      "mapped_features": 0,
+      "all_missing_genes": 0,
+      "genes": 0,
+      "missing_cells": 0,
+      "assay_units": "",
+      "note": "Later review could not resolve the group. A shared code across specimens cannot establish a participant key.",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE195793",
+      "record_check": "supported",
+      "group_check": "unclear population",
+      "cited_pmids": [
+        "35739193"
+      ],
+      "supported_citations": [
+        "35739193"
+      ],
+      "report_names_accession": [
+        "35739193"
+      ],
+      "other_record_links": [],
+      "terms_url": "https://www.ncbi.nlm.nih.gov/geo/info/disclaimer.html",
+      "reuse": "Undetermined"
+    },
+    {
+      "accession": "GSE211368",
+      "polis_id": "P0236",
+      "status": "linked",
+      "platform": "GPL24676",
+      "sheet_rows": 100,
+      "held": 0,
+      "no_repeat": 0,
+      "retained": 100,
+      "labels": 20,
+      "distinct_visits": 100,
+      "strict_labels": 0,
+      "strict_samples": 0,
+      "native_features": 17803,
+      "unsupported_ids": 1182,
+      "mapped_features": 16621,
+      "all_missing_genes": 0,
+      "genes": 16621,
+      "missing_cells": 0,
+      "assay_units": "submitted TMM log2 CPM",
+      "note": "Donor and visit. No inferred days or reference. Only jointly supported gene IDs.",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE211368",
+      "record_check": "supported",
+      "group_check": "same pathway",
+      "cited_pmids": [
+        "36371426",
+        "39331702"
+      ],
+      "supported_citations": [],
+      "report_names_accession": [
+        "39331702"
+      ],
+      "other_record_links": [
+        "GSE211560"
+      ],
+      "terms_url": "https://www.ncbi.nlm.nih.gov/geo/info/disclaimer.html",
+      "reuse": "Undetermined"
+    },
+    {
+      "accession": "GSE223316",
+      "polis_id": "P0241",
+      "status": "linked",
+      "platform": "GPL13158",
+      "sheet_rows": 252,
+      "held": 0,
+      "no_repeat": 12,
+      "retained": 240,
+      "labels": 106,
+      "distinct_visits": 240,
+      "strict_labels": 28,
+      "strict_samples": 84,
+      "native_features": 54715,
+      "unsupported_ids": 0,
+      "mapped_features": 42297,
+      "all_missing_genes": 0,
+      "genes": 20368,
+      "missing_cells": 0,
+      "assay_units": "RMA array",
+      "note": "Subject, cohort and visit. References are specific to the cohort.",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE223316",
+      "record_check": "supported",
+      "group_check": "same pathway",
+      "cited_pmids": [
+        "37443176"
+      ],
+      "supported_citations": [
+        "37443176"
+      ],
+      "report_names_accession": [],
+      "other_record_links": [],
+      "terms_url": "https://www.ncbi.nlm.nih.gov/geo/info/disclaimer.html",
+      "reuse": "Undetermined"
+    },
+    {
+      "accession": "GSE274606",
+      "polis_id": "P0244",
+      "status": "held",
+      "platform": "GPL24676",
+      "sheet_rows": 103,
+      "held": 103,
+      "no_repeat": 0,
+      "retained": 0,
+      "labels": 0,
+      "distinct_visits": 0,
+      "strict_labels": 0,
+      "strict_samples": 0,
+      "native_features": 0,
+      "unsupported_ids": 0,
+      "mapped_features": 0,
+      "all_missing_genes": 0,
+      "genes": 0,
+      "missing_cells": 0,
+      "assay_units": "",
+      "note": "No explicit subject field or documented subject crosswalk. Sample title suffixes alone are insufficient.",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE274606",
+      "record_check": "supported",
+      "group_check": "same pathway",
+      "cited_pmids": [],
+      "supported_citations": [],
+      "report_names_accession": [],
+      "other_record_links": [
+        "37665976"
+      ],
+      "terms_url": "https://www.ncbi.nlm.nih.gov/geo/info/disclaimer.html",
+      "reuse": "Undetermined"
+    }
+  ],
+  "extension_links": [
+    {
+      "accession": "GSE107990",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE107990",
+      "target_type": "PubMed",
+      "target_id": "30405641",
+      "target_url": "https://pubmed.ncbi.nlm.nih.gov/30405641/",
+      "target_ids": [
+        "P0483"
+      ],
+      "target_check": "supported",
+      "group_check": "same pathway",
+      "citation": "yes",
+      "accession_in_report": "yes",
+      "shared_accessions": [
+        "GSE107990"
+      ],
+      "shared_registrations": [
+        "NCT03266237"
+      ],
+      "title_match": ""
+    },
+    {
+      "accession": "GSE107990",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE107990",
+      "target_type": "PubMed",
+      "target_id": "30455722",
+      "target_url": "https://pubmed.ncbi.nlm.nih.gov/30455722/",
+      "target_ids": [
+        "P0484"
+      ],
+      "target_check": "set aside",
+      "group_check": "",
+      "citation": "no",
+      "accession_in_report": "no retained match",
+      "shared_accessions": [],
+      "shared_registrations": [
+        "NCT03266237"
+      ],
+      "title_match": ""
+    },
+    {
+      "accession": "GSE107990",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE107990",
+      "target_type": "PubMed",
+      "target_id": "30726743",
+      "target_url": "https://pubmed.ncbi.nlm.nih.gov/30726743/",
+      "target_ids": [],
+      "target_check": "outside full review",
+      "group_check": "",
+      "citation": "yes",
+      "accession_in_report": "not assessed",
+      "shared_accessions": [],
+      "shared_registrations": [],
+      "title_match": ""
+    },
+    {
+      "accession": "GSE107990",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE107990",
+      "target_type": "PubMed",
+      "target_id": "34471863",
+      "target_url": "https://pubmed.ncbi.nlm.nih.gov/34471863/",
+      "target_ids": [
+        "P0546"
+      ],
+      "target_check": "supported",
+      "group_check": "same pathway",
+      "citation": "yes",
+      "accession_in_report": "yes",
+      "shared_accessions": [
+        "GSE107990"
+      ],
+      "shared_registrations": [
+        "NCT03266237"
+      ],
+      "title_match": ""
+    },
+    {
+      "accession": "GSE117580",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE117580",
+      "target_type": "PubMed",
+      "target_id": "30374129",
+      "target_url": "https://pubmed.ncbi.nlm.nih.gov/30374129/",
+      "target_ids": [
+        "P0482"
+      ],
+      "target_check": "unresolved inclusion",
+      "group_check": "",
+      "citation": "yes",
+      "accession_in_report": "not assessed",
+      "shared_accessions": [],
+      "shared_registrations": [],
+      "title_match": ""
+    },
+    {
+      "accession": "GSE120717",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE120717",
+      "target_type": "GEO DataSets",
+      "target_id": "GSE120718",
+      "target_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE120718",
+      "target_ids": [
+        "P0203"
+      ],
+      "target_check": "supported",
+      "group_check": "same pathway",
+      "citation": "no",
+      "accession_in_report": "",
+      "shared_accessions": [
+        "GSE120719"
+      ],
+      "shared_registrations": [],
+      "title_match": ""
+    },
+    {
+      "accession": "GSE120717",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE120717",
+      "target_type": "PubMed",
+      "target_id": "31491384",
+      "target_url": "https://pubmed.ncbi.nlm.nih.gov/31491384/",
+      "target_ids": [
+        "P0498"
+      ],
+      "target_check": "supported",
+      "group_check": "same pathway",
+      "citation": "yes",
+      "accession_in_report": "no retained match",
+      "shared_accessions": [],
+      "shared_registrations": [],
+      "title_match": ""
+    },
+    {
+      "accession": "GSE120718",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE120718",
+      "target_type": "GEO DataSets",
+      "target_id": "GSE120717",
+      "target_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE120717",
+      "target_ids": [
+        "P0202"
+      ],
+      "target_check": "supported",
+      "group_check": "same pathway",
+      "citation": "no",
+      "accession_in_report": "",
+      "shared_accessions": [
+        "GSE120719"
+      ],
+      "shared_registrations": [],
+      "title_match": ""
+    },
+    {
+      "accession": "GSE120718",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE120718",
+      "target_type": "PubMed",
+      "target_id": "31491384",
+      "target_url": "https://pubmed.ncbi.nlm.nih.gov/31491384/",
+      "target_ids": [
+        "P0498"
+      ],
+      "target_check": "supported",
+      "group_check": "same pathway",
+      "citation": "yes",
+      "accession_in_report": "no retained match",
+      "shared_accessions": [],
+      "shared_registrations": [],
+      "title_match": ""
+    },
+    {
+      "accession": "GSE165904",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE165904",
+      "target_type": "GEO DataSets",
+      "target_id": "GSE165903",
+      "target_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE165903",
+      "target_ids": [
+        "P0213"
+      ],
+      "target_check": "set aside",
+      "group_check": "",
+      "citation": "no",
+      "accession_in_report": "",
+      "shared_accessions": [
+        "GSE165907"
+      ],
+      "shared_registrations": [],
+      "title_match": ""
+    },
+    {
+      "accession": "GSE165904",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE165904",
+      "target_type": "GEO DataSets",
+      "target_id": "GSE165905",
+      "target_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE165905",
+      "target_ids": [
+        "P0215"
+      ],
+      "target_check": "set aside",
+      "group_check": "",
+      "citation": "no",
+      "accession_in_report": "",
+      "shared_accessions": [
+        "GSE165907"
+      ],
+      "shared_registrations": [],
+      "title_match": ""
+    },
+    {
+      "accession": "GSE165904",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE165904",
+      "target_type": "GEO DataSets",
+      "target_id": "GSE165906",
+      "target_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE165906",
+      "target_ids": [
+        "P0216"
+      ],
+      "target_check": "set aside",
+      "group_check": "",
+      "citation": "no",
+      "accession_in_report": "",
+      "shared_accessions": [
+        "GSE165907"
+      ],
+      "shared_registrations": [],
+      "title_match": ""
+    },
+    {
+      "accession": "GSE165904",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE165904",
+      "target_type": "GEO DataSets",
+      "target_id": "GSE165907",
+      "target_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE165907",
+      "target_ids": [
+        "P0217"
+      ],
+      "target_check": "set aside",
+      "group_check": "",
+      "citation": "no",
+      "accession_in_report": "",
+      "shared_accessions": [
+        "GSE165904",
+        "GSE165907"
+      ],
+      "shared_registrations": [],
+      "title_match": ""
+    },
+    {
+      "accession": "GSE165904",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE165904",
+      "target_type": "PubMed",
+      "target_id": "34174187",
+      "target_url": "https://pubmed.ncbi.nlm.nih.gov/34174187/",
+      "target_ids": [
+        "P0101"
+      ],
+      "target_check": "supported",
+      "group_check": "mixed population",
+      "citation": "yes",
+      "accession_in_report": "no retained match",
+      "shared_accessions": [],
+      "shared_registrations": [],
+      "title_match": ""
+    },
+    {
+      "accession": "GSE195793",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE195793",
+      "target_type": "PubMed",
+      "target_id": "35739193",
+      "target_url": "https://pubmed.ncbi.nlm.nih.gov/35739193/",
+      "target_ids": [
+        "P0561"
+      ],
+      "target_check": "supported",
+      "group_check": "same pathway",
+      "citation": "yes",
+      "accession_in_report": "yes",
+      "shared_accessions": [
+        "GSE195793"
+      ],
+      "shared_registrations": [],
+      "title_match": ""
+    },
+    {
+      "accession": "GSE211368",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE211368",
+      "target_type": "GEO DataSets",
+      "target_id": "GSE211560",
+      "target_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE211560",
+      "target_ids": [
+        "P0237"
+      ],
+      "target_check": "set aside",
+      "group_check": "",
+      "citation": "no",
+      "accession_in_report": "",
+      "shared_accessions": [],
+      "shared_registrations": [],
+      "title_match": "title with suffix"
+    },
+    {
+      "accession": "GSE211368",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE211368",
+      "target_type": "PubMed",
+      "target_id": "36371426",
+      "target_url": "https://pubmed.ncbi.nlm.nih.gov/36371426/",
+      "target_ids": [
+        "P0573"
+      ],
+      "target_check": "set aside",
+      "group_check": "",
+      "citation": "yes",
+      "accession_in_report": "no retained match",
+      "shared_accessions": [],
+      "shared_registrations": [],
+      "title_match": ""
+    },
+    {
+      "accession": "GSE211368",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE211368",
+      "target_type": "PubMed",
+      "target_id": "39331702",
+      "target_url": "https://pubmed.ncbi.nlm.nih.gov/39331702/",
+      "target_ids": [
+        "P0614"
+      ],
+      "target_check": "set aside",
+      "group_check": "",
+      "citation": "yes",
+      "accession_in_report": "yes",
+      "shared_accessions": [
+        "GSE211368"
+      ],
+      "shared_registrations": [],
+      "title_match": ""
+    },
+    {
+      "accession": "GSE223316",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE223316",
+      "target_type": "PubMed",
+      "target_id": "37443176",
+      "target_url": "https://pubmed.ncbi.nlm.nih.gov/37443176/",
+      "target_ids": [
+        "P0592"
+      ],
+      "target_check": "supported",
+      "group_check": "same pathway",
+      "citation": "yes",
+      "accession_in_report": "no retained match",
+      "shared_accessions": [],
+      "shared_registrations": [],
+      "title_match": ""
+    },
+    {
+      "accession": "GSE274606",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE274606",
+      "target_type": "PubMed",
+      "target_id": "37665976",
+      "target_url": "https://pubmed.ncbi.nlm.nih.gov/37665976/",
+      "target_ids": [
+        "P0594"
+      ],
+      "target_check": "supported",
+      "group_check": "same pathway",
+      "citation": "no",
+      "accession_in_report": "no retained match",
+      "shared_accessions": [],
+      "shared_registrations": [],
+      "title_match": "matching title"
+    }
+  ],
+  "extension_coverage": {
+    "series": 6,
+    "samples": 1266,
+    "union_genes": 37055,
+    "shared_genes": 15302,
+    "genes_by_number_of_series": {
+      "1": 14103,
+      "2": 1911,
+      "3": 1523,
+      "4": 1822,
+      "5": 2394,
+      "6": 15302
+    }
+  }
 }

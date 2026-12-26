@@ -29,6 +29,8 @@ The public data list holds 13 reports. Nine concern controlled infection, and fo
 
 **Local host data** · [Reproduce the first collation](docs/host-data-protocol.md) of 4,275 sample rows in 13 series. The [source comparison](catalog/host-sources.md) finds 1,581 rows with evidence of agreement between the named paper and deposit. Also requiring [eligibility support for both](catalog/confirmation.md#link-to-the-expression-file) leaves 417 rows in 2 series. These are sample counts. Reuse conditions remain unresolved.
 
+**[Additional vaccine series](catalog/host-extension.md)** · The separate local file contains 1,266 rows from 6 further series. Study-level linkage remains unverified. The [source checks](catalog/host-extension-links.csv) separate title matches and shared identifiers from actual citations.
+
 <!-- end review status -->
 
 [AI use and responsibilities](docs/ai-and-governance.md) · [Assessment of the work plan](docs/plan-review.md) · [Protocol v2 draft](docs/protocol-v2-draft.md) · [AI screening and priorities](docs/ai-screening.md)

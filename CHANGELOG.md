@@ -1,5 +1,11 @@
 # Release history
 
+## 2026-12-26.16 · Check additional vaccine releases and document the limits of their links
+
+- Audit all nine supported vaccine GEO records outside the first source inventory. Keep [1,266 rows from six series](catalog/host-extension.md) in a separate private file. The public manifest covers 14 inputs. Withhold three series and 13 other rows without a repeat.
+- Preserve distinct [citation, accession, registration and title evidence](catalog/host-extension-links.csv). No assignment to a report follows from those links.
+- Check column keys, unit and time handling, gene mappings, workbook dimensions and complete read-back. Independent AI reviews of the public links and technical checks resulted in two more title leads, numerical bounds, corrected visit handling and clearer distinctions for unassessed evidence.
+
 ## 2026-12-26.15 · Withhold counts with unresolved population scope
 
 - An independent AI review of the [count audit](catalog/denominator-checks.md) found that the same number can describe different groups. Withhold 14 additional records with ambiguous study or registration links or unresolved deposit coverage. The [export rule](docs/count-scope.md) retains 53 records with a received count, 32 with a repeated count and 24 with both.
