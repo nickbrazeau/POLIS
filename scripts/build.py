@@ -7,6 +7,7 @@ import json
 import sys
 
 from catalog import ROOT, BASE, REVIEW, catalog
+import discovery
 from figure import render_figure
 from render import (
     compact,
@@ -84,6 +85,7 @@ def products(d):
         'catalog/shortlist.md': shortlist_page(d, queue),
         'catalog/review-progress.md': review_progress(d, queue),
     }
+    out.update(discovery.products(d, queue))
     out['catalog/SHA256SUMS'] = checksums(out)
     return out
 

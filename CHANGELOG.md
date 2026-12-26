@@ -1,5 +1,11 @@
 # Release history
 
+## 2026-12-26.2 · Search repeat and second-round plan
+
+- The [repeat](data/review/run.json) matched all 46 strategies and 3,709 database identifiers. Preserve the original 23 December search, the unsuccessful certificate check, the successful comparison and a new [supplementary capture](data/review/history/2026-12-26.1/supplement/run.json).
+- Extend review to the [591 records reserved for a second round](docs/review-extension.md). No changes to eligibility, the challenge-first reading order or the search denominator. Remove two obsolete scope questions.
+- Define the [local host-data collation](docs/host-data-protocol.md) separately from the public evidence map. Participant data stay local.
+
 ## 2026-12-26.1 · Resume the interrupted AI review
 
 - Record [protocol 1.4](docs/protocol.md) and the [handoff rules](docs/review-continuation.md) before replacement readings. Keep the same scope, evidence files and decision rules. The original run stopped with 1,116 submitted answers. An attempted or invalid submission cannot count as an eligibility decision.

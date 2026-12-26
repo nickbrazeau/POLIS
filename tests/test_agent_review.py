@@ -1,6 +1,7 @@
 """AI reviewers: answer checks, the title rule and how votes count. All evidence text here is synthetic."""
 
 from copy import deepcopy
+from datetime import datetime, timezone
 import json
 from pathlib import Path
 import sys
@@ -124,6 +125,21 @@ class Answers(unittest.TestCase):
             with self.subTest(changes=changes):
                 self.assertIn(expected, ' '.join(review.problems(answer(**changes), self.passages)))
         self.assertIn('Unknown', review.problems({**answer(), 'score': 5}, self.passages)[0])
+
+    def test_unknown_vaccine_type_is_explicit(self):
+        item = answer(pathway='vaccine', vaccine='not_stated', virus='', wild_type='')
+        self.assertEqual(review.problems(item, self.passages), [])
+        self.assertTrue(review.problems(dict(item, vaccine=''), self.passages))
+
+    def test_ballot_exposes_section_names_only(self):
+        key = next(k for k in QUEUE if k[0] == 'PubMed')
+        row = dict(QUEUE[key], basis='full text')
+        ballot = review.ballot(answer(), 'AI-R1', 'reviewer', row, self.passages,
+                               datetime(2026, 12, 26, tzinfo=timezone.utc), QUEUE)
+        self.assertEqual(ballot['locator'], 'Abstract (P1); Methods › Blood (P2)')
+        self.assertEqual(ballot['source_url'], row['url'])
+        self.assertEqual(ballot['decided_on'], '2026-12-26')
+        self.assertNotIn('adults', str(ballot))
 
     def test_quotes_are_local_and_match_whole_words_in_the_body(self):
         for name, phrase in [('web', 'A quote from some page'), ('P1', 'Abstract Twelve invented adults'),

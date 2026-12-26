@@ -1,5 +1,5 @@
 {
-  "started_utc": "2026-12-23T16:29:26Z",
+  "started_utc": "2026-12-26T01:13:59Z",
   "queries": {
     "pm1": {
       "database": "PubMed",
@@ -9,8 +9,8 @@
       "hits": 685,
       "identifiers_sha256": "81fc87d47f84a55c40751c324b5efd07ebc3c8bfb60ec86dae2876838b9d0282",
       "translation": "((\"influenza\"[Title/Abstract] OR \"H1N1\"[Title/Abstract] OR \"H3N2\"[Title/Abstract]) AND (\"influenza challenge\"[Title/Abstract] OR \"human challenge\"[Title/Abstract] OR \"challenge study\"[Title/Abstract] OR \"challenge studies\"[Title/Abstract] OR \"challenge trial\"[Title/Abstract] OR \"influenza virus challenge\"[Title/Abstract] OR \"controlled human infection\"[Title/Abstract] OR \"experimental influenza\"[Title/Abstract] OR \"human infection model\"[Title/Abstract] OR \"experimentally infected humans\"[Title/Abstract] OR \"experimentally induced influenza\"[Title/Abstract] OR \"controlled human influenza\"[Title/Abstract] OR \"human viral challenge\"[Title/Abstract] OR \"human influenza virus challenge\"[Title/Abstract:~0] OR \"human infection study\"[Title/Abstract] OR \"human infection studies\"[Title/Abstract] OR \"influenza A challenge\"[Title/Abstract:~0] OR \"influenza B challenge\"[Title/Abstract:~0] OR \"human influenza infection model\"[Title/Abstract] OR \"challenge model\"[Title/Abstract] OR \"CHIM\"[Title/Abstract])) NOT (\"animals\"[MeSH Terms] NOT \"humans\"[MeSH Terms])",
-      "started_utc": "2026-12-23T16:29:26Z",
-      "finished_utc": "2026-12-23T16:29:27Z"
+      "started_utc": "2026-12-26T01:13:59Z",
+      "finished_utc": "2026-12-26T01:14:00Z"
     },
     "pm2": {
       "database": "PubMed",
@@ -20,8 +20,8 @@
       "hits": 215,
       "identifiers_sha256": "9bc3876099cab48a642fcc802e486ed04ca91e014e8382bac01179f3b88e8b50",
       "translation": "((\"influenza\"[Title/Abstract] OR \"H1N1\"[Title/Abstract] OR \"H3N2\"[Title/Abstract]) AND (\"volunteer*\"[Title/Abstract] OR \"participant*\"[Title/Abstract] OR \"human*\"[Title/Abstract] OR \"adult*\"[Title/Abstract] OR \"subject*\"[Title/Abstract]) AND (\"challenged\"[Title/Abstract] OR \"challenge\"[Title/Abstract] OR \"inoculated\"[Title/Abstract] OR \"experimental infection\"[Title/Abstract] OR \"experimentally infected\"[Title/Abstract]) AND (\"transcriptom*\"[Title/Abstract] OR \"proteom*\"[Title/Abstract] OR \"metabolom*\"[Title/Abstract] OR \"gene expression\"[Title/Abstract] OR \"epigen*\"[Title/Abstract] OR \"wearable*\"[Title/Abstract] OR \"systems biology\"[Title/Abstract] OR \"single-cell\"[Title/Abstract] OR \"microarray*\"[Title/Abstract] OR \"RNA-seq\"[Title/Abstract] OR \"repertoire*\"[Title/Abstract] OR \"microbiome*\"[Title/Abstract] OR \"lipidom*\"[Title/Abstract] OR \"methylation\"[Title/Abstract] OR \"gene signature\"[Title/Abstract] OR \"immune profiling\"[Title/Abstract])) NOT (\"animals\"[MeSH Terms] NOT \"humans\"[MeSH Terms])",
-      "started_utc": "2026-12-23T16:29:27Z",
-      "finished_utc": "2026-12-23T16:29:28Z"
+      "started_utc": "2026-12-26T01:14:00Z",
+      "finished_utc": "2026-12-26T01:14:01Z"
     },
     "pm3": {
       "database": "PubMed",
@@ -31,8 +31,8 @@
       "hits": 272,
       "identifiers_sha256": "67b6614a98cf9dc6babbb105f7e6a0f6423af017f504a4932071be9a9d538971",
       "translation": "((\"influenza\"[Title] OR \"H1N1\"[Title] OR \"H3N2\"[Title] OR \"influenza a virus\"[MeSH Terms]) AND (\"volunteers\"[Title/Abstract] OR \"volunteer\"[Title/Abstract] OR \"healthy adults\"[Title/Abstract]) AND (\"challenge\"[Title/Abstract] OR \"challenged\"[Title/Abstract] OR \"inoculated\"[Title/Abstract] OR \"experimentally\"[Title/Abstract] OR \"induced\"[Title])) NOT (\"animals\"[MeSH Terms] NOT \"humans\"[MeSH Terms])",
-      "started_utc": "2026-12-23T16:29:28Z",
-      "finished_utc": "2026-12-23T16:29:29Z"
+      "started_utc": "2026-12-26T01:14:01Z",
+      "finished_utc": "2026-12-26T01:14:01Z"
     },
     "pm4": {
       "database": "PubMed",
@@ -42,8 +42,8 @@
       "hits": 802,
       "identifiers_sha256": "1cbcd99f84b136412e9c249d307d1b12656091fc7a48dafd177555b2d11ac927",
       "translation": "((\"influenza\"[Title/Abstract] OR \"h1n1\"[Title/Abstract] OR \"h3n2\"[Title/Abstract]) AND (\"human viral challenge\"[Title/Abstract] OR \"challenge in humans\"[Title/Abstract:~0] OR \"influenza-inoculated\"[Title/Abstract] OR \"challenge in healthy\"[Title/Abstract:~0] OR \"challenged volunteers\"[Title/Abstract] OR \"challenge in volunteers\"[Title/Abstract:~0] OR \"infected volunteers\"[Title/Abstract] OR \"healthy human challenge\"[Title/Abstract:~0] OR \"controlled human\"[Title/Abstract] OR \"virus challenge study\"[Title/Abstract] OR \"human infection\"[Title/Abstract] OR \"CHIVIM\"[Title/Abstract]) AND (\"transcriptom*\"[Title/Abstract] OR \"gene expression\"[Title/Abstract] OR \"signatures\"[Title/Abstract] OR \"metabolom*\"[Title/Abstract] OR \"proteom*\"[Title/Abstract] OR \"epigenom*\"[Title/Abstract] OR \"cytometry\"[Title/Abstract] OR \"trial\"[Title/Abstract] OR \"clinical\"[Title/Abstract] OR \"influenza\"[Title])) NOT (\"animals\"[MeSH Terms] NOT \"humans\"[MeSH Terms])",
-      "started_utc": "2026-12-23T16:29:29Z",
-      "finished_utc": "2026-12-23T16:29:29Z"
+      "started_utc": "2026-12-26T01:14:01Z",
+      "finished_utc": "2026-12-26T01:14:02Z"
     },
     "pm5": {
       "database": "PubMed",
@@ -53,8 +53,8 @@
       "hits": 194,
       "identifiers_sha256": "6c82f7c12ed6cedca5f86bd5a46e2cc34a6699af0949a6bae10122eb22aea416",
       "translation": "((\"influenza\"[Title/Abstract] OR \"H1N1\"[Title/Abstract] OR \"H3N2\"[Title/Abstract]) AND (\"study of volunteers\"[Title/Abstract:~0] OR \"in man\"[Title] OR \"in volunteers\"[Title:~0] OR \"in human volunteers\"[Title:~0] OR \"experimental infection in humans\"[Title/Abstract] OR \"challenge of volunteers\"[Title/Abstract:~0] OR \"experimental human influenza\"[Title/Abstract] OR (\"human volunteers\"[Title/Abstract] AND (\"inoculat*\"[Title/Abstract] OR \"induced\"[Title] OR \"infect*\"[Title]))) AND 1900/01/01:2007/12/31[Date - Publication]) NOT (\"animals\"[MeSH Terms] NOT \"humans\"[MeSH Terms])",
-      "started_utc": "2026-12-23T16:29:29Z",
-      "finished_utc": "2026-12-23T16:29:30Z"
+      "started_utc": "2026-12-26T01:14:02Z",
+      "finished_utc": "2026-12-26T01:14:03Z"
     },
     "pm6": {
       "database": "PubMed",
@@ -64,8 +64,8 @@
       "hits": 751,
       "identifiers_sha256": "374301aa3de897fda2c95491e3382a6cb8e68e09022b221ffc7d05ca88f4207f",
       "translation": "((\"influenza\"[Title/Abstract] OR \"H1N1\"[Title/Abstract] OR \"H3N2\"[Title/Abstract] OR \"respiratory viral\"[Title/Abstract]) AND (\"human challenge\"[Title/Abstract] OR \"viral challenge\"[Title/Abstract] OR \"challenge studies\"[Title/Abstract] OR \"challenge cohort\"[Title/Abstract] OR \"viral exposure\"[Title/Abstract] OR \"controlled exposure\"[Title/Abstract] OR \"experimental infection\"[Title/Abstract] OR \"controlled infection\"[Title/Abstract] OR \"experimental challenge\"[Title/Abstract] OR \"experimental inoculation\"[Title/Abstract] OR \"challenged with influenza\"[Title/Abstract:~0] OR \"influenza exposure\"[Title/Abstract] OR \"influenza inoculation\"[Title/Abstract] OR \"respiratory virus challenge\"[Title/Abstract] OR ((woods, cw[Author] OR woods cw[Author] OR (memoli, mj[Author] OR memoli mj[Author]) OR chiu c[Author] OR (zaas, ak[Author] OR zaas ak[Author])) AND (\"challenge\"[Title/Abstract] OR \"inoculated\"[Title/Abstract] OR \"symptom*\"[Title/Abstract] OR \"inoculation\"[Title/Abstract] OR \"transcriptom*\"[Title/Abstract])))) NOT (\"animals\"[MeSH Terms] NOT \"humans\"[MeSH Terms])",
-      "started_utc": "2026-12-23T16:29:30Z",
-      "finished_utc": "2026-12-23T16:29:31Z"
+      "started_utc": "2026-12-26T01:14:03Z",
+      "finished_utc": "2026-12-26T01:14:04Z"
     },
     "geo1": {
       "database": "GEO DataSets",
@@ -75,8 +75,8 @@
       "hits": 225,
       "identifiers_sha256": "d3748e164fa2b6362baa00da5ff8f94d7b1714307d24e379431266f7c8fe324a",
       "translation": "GSE[ETYP] AND \"Homo sapiens\"[Organism] AND ((\"influenza, human\"[MeSH Terms] OR influenza[All Fields]) OR (\"influenza a virus, h1n1 subtype\"[MeSH Terms] OR \"H1N1 subtype\"[Organism] OR H1N1[All Fields]) OR (\"influenza a virus, h3n2 subtype\"[MeSH Terms] OR \"H3N2 subtype\"[Organism] OR H3N2[All Fields])) AND (challenge[All Fields] OR challenged[All Fields] OR (\"vaccination\"[MeSH Terms] OR inoculation[All Fields]) OR inoculated[All Fields] OR CHIM[All Fields] OR \"experimental infection\"[All Fields] OR \"controlled human\"[All Fields] OR \"experimental human\"[All Fields] OR \"experimental influenza\"[All Fields] OR \"experimentally infected\"[All Fields])",
-      "started_utc": "2026-12-23T16:29:31Z",
-      "finished_utc": "2026-12-23T16:29:38Z"
+      "started_utc": "2026-12-26T01:14:04Z",
+      "finished_utc": "2026-12-26T01:14:10Z"
     },
     "geo2": {
       "database": "GEO DataSets",
@@ -86,8 +86,8 @@
       "hits": 120,
       "identifiers_sha256": "30cb1f6a2c6297281c5f12bc1d0efe8175815f3a065606e25ea49701f5d41f8a",
       "translation": "GSE[ETYP] AND \"Homo sapiens\"[Organism] AND (\"influenza\"[All Fields] OR \"H1N1\"[All Fields] OR \"H3N2\"[All Fields]) AND (longitudinal[All Fields] OR volunteers[All Fields] OR \"human infection\"[All Fields] OR \"symptomatic\"[All Fields] OR \"baseline\"[All Fields] OR \"time course\"[All Fields])",
-      "started_utc": "2026-12-23T16:29:38Z",
-      "finished_utc": "2026-12-23T16:29:42Z"
+      "started_utc": "2026-12-26T01:14:10Z",
+      "finished_utc": "2026-12-26T01:14:15Z"
     },
     "geo3": {
       "database": "GEO DataSets",
@@ -97,8 +97,8 @@
       "hits": 49,
       "identifiers_sha256": "7885530c8ef6521a24dbfd64cb08407d9805390240fa8cbbcf215ec59bd87863",
       "translation": "\"Homo sapiens\"[Organism] AND GSE[ETYP] AND (\"viral challenge\"[All Fields] OR \"challenge studies\"[All Fields] OR \"controlled human infection\"[All Fields] OR \"viral inoculation\"[All Fields] OR \"human challenge\"[All Fields] OR \"respiratory virus challenge\"[All Fields] OR \"experimental influenza\"[All Fields] OR \"viral respiratory infection\"[All Fields])",
-      "started_utc": "2026-12-23T16:29:42Z",
-      "finished_utc": "2026-12-23T16:29:44Z"
+      "started_utc": "2026-12-26T01:14:15Z",
+      "finished_utc": "2026-12-26T01:14:17Z"
     },
     "ct2": {
       "database": "ClinicalTrials.gov",
@@ -107,8 +107,8 @@
       "query_sha256": "f8659dce4d652e4096df448e8e5a1aefcfdee7a87091867a47d5f8ddf4abd86f",
       "hits": 60,
       "identifiers_sha256": "e6ed91b5cdd138cfdec8fd3d219868b92f5af7af64f6643e59511b2371b34538",
-      "started_utc": "2026-12-23T16:29:44Z",
-      "finished_utc": "2026-12-23T16:29:44Z"
+      "started_utc": "2026-12-26T01:14:17Z",
+      "finished_utc": "2026-12-26T01:14:17Z"
     },
     "ct3": {
       "database": "ClinicalTrials.gov",
@@ -117,8 +117,8 @@
       "query_sha256": "04d14224e1b0efad4b7223025e322f7eed73799de67aa48e74e2b875848a95d3",
       "hits": 44,
       "identifiers_sha256": "66c32f546e55dd3f96e4bd1e782c190d3cea927a06b3bf812ef49cffce13052c",
-      "started_utc": "2026-12-23T16:29:44Z",
-      "finished_utc": "2026-12-23T16:29:44Z"
+      "started_utc": "2026-12-26T01:14:17Z",
+      "finished_utc": "2026-12-26T01:14:17Z"
     },
     "ct4": {
       "database": "ClinicalTrials.gov",
@@ -127,8 +127,8 @@
       "query_sha256": "9df2910a7b2f2b341d886275343691d94314693d4f8247f87f8860cc78b89934",
       "hits": 86,
       "identifiers_sha256": "3c99de9fc5e5aa00a8631a090f902be3fbcf216aabdb297e4b795cc4bdf5c071",
-      "started_utc": "2026-12-23T16:29:44Z",
-      "finished_utc": "2026-12-23T16:29:44Z"
+      "started_utc": "2026-12-26T01:14:17Z",
+      "finished_utc": "2026-12-26T01:14:18Z"
     },
     "ct5": {
       "database": "ClinicalTrials.gov",
@@ -137,8 +137,8 @@
       "query_sha256": "5f5060106d518339d2d1147798d452ebcb47737826d43d1f43ca05365c543533",
       "hits": 20,
       "identifiers_sha256": "0b514f5e429384fa871072afc7fbcf654551f91fdbbeb3c721ff0d8b0b8b0f94",
-      "started_utc": "2026-12-23T16:29:44Z",
-      "finished_utc": "2026-12-23T16:29:45Z"
+      "started_utc": "2026-12-26T01:14:18Z",
+      "finished_utc": "2026-12-26T01:14:18Z"
     },
     "ct6": {
       "database": "ClinicalTrials.gov",
@@ -147,8 +147,8 @@
       "query_sha256": "5311fd7c8ba49ac9ed35c46473bf08db59ca5621b2b1faa41e3a6c7a01a37d9d",
       "hits": 68,
       "identifiers_sha256": "565fb0330a3c4b5ffecc3c339329058b3cbed914c64fa77397510b104024885d",
-      "started_utc": "2026-12-23T16:29:45Z",
-      "finished_utc": "2026-12-23T16:29:45Z"
+      "started_utc": "2026-12-26T01:14:18Z",
+      "finished_utc": "2026-12-26T01:14:18Z"
     },
     "ct7": {
       "database": "ClinicalTrials.gov",
@@ -157,8 +157,8 @@
       "query_sha256": "1df6578b4bdb0e1c65279f63aec6882a61a5416171e7635f79a7f7b86b543d60",
       "hits": 59,
       "identifiers_sha256": "d96b468a7662e511659c4365116d29ab7e88953b3deda2c9ac7410ecd1b7c35d",
-      "started_utc": "2026-12-23T16:29:45Z",
-      "finished_utc": "2026-12-23T16:29:45Z"
+      "started_utc": "2026-12-26T01:14:18Z",
+      "finished_utc": "2026-12-26T01:14:19Z"
     },
     "ct9": {
       "database": "ClinicalTrials.gov",
@@ -167,8 +167,8 @@
       "query_sha256": "56b67eae8cc2f965f5117b6aa0e6ec8e1cfbbd8f6ebf6250ae9958557a43b360",
       "hits": 44,
       "identifiers_sha256": "f47b92061b926d36fdd12c379ac81885686d770e5780c5dfaadd04f64335a7e8",
-      "started_utc": "2026-12-23T16:29:45Z",
-      "finished_utc": "2026-12-23T16:29:46Z"
+      "started_utc": "2026-12-26T01:14:19Z",
+      "finished_utc": "2026-12-26T01:14:20Z"
     },
     "ct12": {
       "database": "ClinicalTrials.gov",
@@ -177,8 +177,8 @@
       "query_sha256": "3be57c6b06a888ccd6995770d360b7330ecc20f8054982399bd698046d25840f",
       "hits": 3,
       "identifiers_sha256": "1ebba545f5bb3c614b763201f8f1b64ba4951385814b3104508ba12fb9d63f3c",
-      "started_utc": "2026-12-23T16:29:46Z",
-      "finished_utc": "2026-12-23T16:29:46Z"
+      "started_utc": "2026-12-26T01:14:20Z",
+      "finished_utc": "2026-12-26T01:14:20Z"
     },
     "ct11": {
       "database": "ClinicalTrials.gov",
@@ -187,8 +187,8 @@
       "query_sha256": "dca3827b3640e20b5b4d21dcd8975840304288cdb8ba326c20e590de07d72b7f",
       "hits": 6,
       "identifiers_sha256": "dae9981d5cc02bef31e508ad4190783a1cc02386513f106fad5a8dbccbaa54f8",
-      "started_utc": "2026-12-23T16:29:46Z",
-      "finished_utc": "2026-12-23T16:29:46Z"
+      "started_utc": "2026-12-26T01:14:20Z",
+      "finished_utc": "2026-12-26T01:14:21Z"
     },
     "ae1": {
       "database": "ArrayExpress",
@@ -197,8 +197,8 @@
       "query_sha256": "48e1ca60ff31f419e0ad2eb8b53590c696065205c47b4acc96dd1b292f997abd",
       "hits": 5,
       "identifiers_sha256": "999470936c0985245e25bd0d0c85ce2036083ee7299d81055f7c9b38066d9bc1",
-      "started_utc": "2026-12-23T16:29:46Z",
-      "finished_utc": "2026-12-23T16:29:47Z"
+      "started_utc": "2026-12-26T01:14:21Z",
+      "finished_utc": "2026-12-26T01:14:21Z"
     },
     "ae2": {
       "database": "ArrayExpress",
@@ -207,8 +207,8 @@
       "query_sha256": "da8a07c43a0d1ad709dc956dd1b71d67b24b0713be6959a3b848444e89d1e706",
       "hits": 4,
       "identifiers_sha256": "2daa046dc38e5fd16e61df9d8629d368cb80ad79b6af95e1a770d82a16533d34",
-      "started_utc": "2026-12-23T16:29:47Z",
-      "finished_utc": "2026-12-23T16:29:48Z"
+      "started_utc": "2026-12-26T01:14:21Z",
+      "finished_utc": "2026-12-26T01:14:23Z"
     },
     "ae3": {
       "database": "ArrayExpress",
@@ -217,8 +217,8 @@
       "query_sha256": "a795c37c850d7da3696970c8c07b2c65f455d1889d784124cba2ec16e36693cf",
       "hits": 8,
       "identifiers_sha256": "2cdeea9ecdef17c880afbad43d01ea913e069a5edbe6dcca4430755ff178834c",
-      "started_utc": "2026-12-23T16:29:48Z",
-      "finished_utc": "2026-12-23T16:29:49Z"
+      "started_utc": "2026-12-26T01:14:23Z",
+      "finished_utc": "2026-12-26T01:14:23Z"
     },
     "ae4": {
       "database": "ArrayExpress",
@@ -227,8 +227,8 @@
       "query_sha256": "721c4027c876cdd9417f134961585a95e9a67c87f2316b0018e84cfd43fca591",
       "hits": 14,
       "identifiers_sha256": "8e2f8562d0d94af230bc8c8d0cbe1fa30a73bf1f8e972ddd08ac75ceaa29ba31",
-      "started_utc": "2026-12-23T16:29:49Z",
-      "finished_utc": "2026-12-23T16:29:49Z"
+      "started_utc": "2026-12-26T01:14:23Z",
+      "finished_utc": "2026-12-26T01:14:24Z"
     },
     "pr1": {
       "database": "PRIDE",
@@ -237,8 +237,8 @@
       "query_sha256": "59ca20860787fe5144ec3e876e2dd41d121ddc0d6cd9d04dc4b3d1349705bfe6",
       "hits": 0,
       "identifiers_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-      "started_utc": "2026-12-23T16:29:49Z",
-      "finished_utc": "2026-12-23T16:29:50Z"
+      "started_utc": "2026-12-26T01:14:24Z",
+      "finished_utc": "2026-12-26T01:14:25Z"
     },
     "pr2": {
       "database": "PRIDE",
@@ -247,8 +247,8 @@
       "query_sha256": "efc2f65466e7f31be3f787f0bfc67c171439c07aa848c4970d331a3fccda846d",
       "hits": 0,
       "identifiers_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-      "started_utc": "2026-12-23T16:29:50Z",
-      "finished_utc": "2026-12-23T16:29:51Z"
+      "started_utc": "2026-12-26T01:14:25Z",
+      "finished_utc": "2026-12-26T01:14:25Z"
     },
     "pr3": {
       "database": "PRIDE",
@@ -257,8 +257,8 @@
       "query_sha256": "6a0055ae2d6a1514f8a3ce68686b5b383bad4260e34cee85f044026c68514c71",
       "hits": 2,
       "identifiers_sha256": "388f892c60b71b0dfe8cf071d92a7128954a0262e2387927c5ba0362bf763bd7",
-      "started_utc": "2026-12-23T16:29:51Z",
-      "finished_utc": "2026-12-23T16:29:51Z"
+      "started_utc": "2026-12-26T01:14:25Z",
+      "finished_utc": "2026-12-26T01:14:26Z"
     },
     "pr4": {
       "database": "PRIDE",
@@ -267,8 +267,8 @@
       "query_sha256": "66c64f64081e02dd2000276b601bc3aeed55f268c20c3f49d91620bee99e117f",
       "hits": 0,
       "identifiers_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-      "started_utc": "2026-12-23T16:29:51Z",
-      "finished_utc": "2026-12-23T16:29:52Z"
+      "started_utc": "2026-12-26T01:14:26Z",
+      "finished_utc": "2026-12-26T01:14:27Z"
     },
     "pr5": {
       "database": "PRIDE",
@@ -277,8 +277,8 @@
       "query_sha256": "8bb9a87c4b6d164a643de75ebc0062796265f61ed3306735afec4d22be58b8ec",
       "hits": 0,
       "identifiers_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-      "started_utc": "2026-12-23T16:29:52Z",
-      "finished_utc": "2026-12-23T16:29:53Z"
+      "started_utc": "2026-12-26T01:14:27Z",
+      "finished_utc": "2026-12-26T01:14:27Z"
     },
     "bp1": {
       "database": "BioProject",
@@ -288,8 +288,8 @@
       "hits": 19,
       "identifiers_sha256": "4d02a7b4bf53eb512364a0b3611cffec9263da80452adb3307035ab21dcae8ee",
       "translation": "(influenza[title] OR H1N1[title] OR H3N2[title]) AND (\"challenge\"[title] OR \"challenged\"[title] OR \"controlled\"[title] OR \"experimental\"[title]) AND (human[title] OR (volunteer[title] OR volunteer's[title] OR volunteered[title] OR volunteers[title] OR volunteers'[title]) OR \"Homo sapiens\"[organism])",
-      "started_utc": "2026-12-23T16:29:53Z",
-      "finished_utc": "2026-12-23T16:29:54Z"
+      "started_utc": "2026-12-26T01:14:27Z",
+      "finished_utc": "2026-12-26T01:14:28Z"
     },
     "dc1": {
       "database": "DataCite",
@@ -298,8 +298,8 @@
       "query_sha256": "9a1c0562f9c57e0dee4a6ffa5b819a96d22d02887f333fbca28c0a3bd35e0090",
       "hits": 68,
       "identifiers_sha256": "f9c5ef9686f49527e988c6cb5641d8fa2c015b13fa37a5af4b0ad7f735ca0197",
-      "started_utc": "2026-12-23T16:29:54Z",
-      "finished_utc": "2026-12-23T16:30:04Z"
+      "started_utc": "2026-12-26T01:14:28Z",
+      "finished_utc": "2026-12-26T01:14:32Z"
     },
     "dc2": {
       "database": "DataCite",
@@ -308,8 +308,8 @@
       "query_sha256": "3b26ead19e064d72f9fb2995f39a94eb0e516e1f5480e078ff69df930ae6527b",
       "hits": 50,
       "identifiers_sha256": "27b0d95effbf5906b13b81040e4a7d97065ee55b654f9946376fa40e70e50d5e",
-      "started_utc": "2026-12-23T16:30:04Z",
-      "finished_utc": "2026-12-23T16:30:05Z"
+      "started_utc": "2026-12-26T01:14:32Z",
+      "finished_utc": "2026-12-26T01:14:34Z"
     },
     "dc3": {
       "database": "DataCite",
@@ -318,8 +318,8 @@
       "query_sha256": "d68982c93f2716151d72e552a7b3bbc0621dc2746daa795db3dfdf9f66f9f91f",
       "hits": 14,
       "identifiers_sha256": "99a8af317da3e5a9f3383f07a805f1e9e554f5294e62ef5c74c1eeceab6b3022",
-      "started_utc": "2026-12-23T16:30:05Z",
-      "finished_utc": "2026-12-23T16:30:06Z"
+      "started_utc": "2026-12-26T01:14:34Z",
+      "finished_utc": "2026-12-26T01:14:35Z"
     },
     "dc4": {
       "database": "DataCite",
@@ -328,8 +328,8 @@
       "query_sha256": "66082e4f50859b43651f9a97180a63c114d5923fe3fe94ba41eeadfcce3849b4",
       "hits": 28,
       "identifiers_sha256": "ff349050354d14e9b80421baad0bfd634ff947197d35fc5b6ef24aba151ea8b5",
-      "started_utc": "2026-12-23T16:30:06Z",
-      "finished_utc": "2026-12-23T16:30:07Z"
+      "started_utc": "2026-12-26T01:14:35Z",
+      "finished_utc": "2026-12-26T01:14:50Z"
     },
     "dc5": {
       "database": "DataCite",
@@ -338,8 +338,8 @@
       "query_sha256": "fa3fbcf7916b2036e943990d483477656166f10b602cb9f518046ee6b1a5eee7",
       "hits": 11,
       "identifiers_sha256": "17a85433f4750e1391fe729bb418510d8c638a7d5ae8f6a2a31cf688041bb684",
-      "started_utc": "2026-12-23T16:30:07Z",
-      "finished_utc": "2026-12-23T16:30:15Z"
+      "started_utc": "2026-12-26T01:14:50Z",
+      "finished_utc": "2026-12-26T01:14:56Z"
     },
     "dc6": {
       "database": "DataCite",
@@ -348,8 +348,8 @@
       "query_sha256": "7fe2e610c5b685484c596bbd3f58a5b234f501b745520738b444e95e42843376",
       "hits": 39,
       "identifiers_sha256": "d41d98d6b0282edbe751e2a4a574513920252d65813796969a1140e47293fe96",
-      "started_utc": "2026-12-23T16:30:15Z",
-      "finished_utc": "2026-12-23T16:30:24Z"
+      "started_utc": "2026-12-26T01:14:56Z",
+      "finished_utc": "2026-12-26T01:15:02Z"
     },
     "dc7": {
       "database": "DataCite",
@@ -358,8 +358,8 @@
       "query_sha256": "fc0053d84d1af93a2681b3f661cce60fdca62aa50b6fe038c1f0b848fb435efe",
       "hits": 5,
       "identifiers_sha256": "54af968d38434bd76e1dbf0e34b946e3f2ab290b999be845f76a1c6b6b993e12",
-      "started_utc": "2026-12-23T16:30:24Z",
-      "finished_utc": "2026-12-23T16:30:31Z"
+      "started_utc": "2026-12-26T01:15:02Z",
+      "finished_utc": "2026-12-26T01:15:12Z"
     },
     "dc8": {
       "database": "DataCite",
@@ -368,8 +368,8 @@
       "query_sha256": "ad00ea016ef24f7783c6fc2ad47c54b14657dadbee0dec33bb27c5960f4fd896",
       "hits": 17,
       "identifiers_sha256": "e5e9e5f5ff528e2c1ddf2cfd626cac7a06852974fc44f6ab9e65e1dbba7054e4",
-      "started_utc": "2026-12-23T16:30:31Z",
-      "finished_utc": "2026-12-23T16:30:33Z"
+      "started_utc": "2026-12-26T01:15:12Z",
+      "finished_utc": "2026-12-26T01:15:22Z"
     },
     "dc9": {
       "database": "DataCite",
@@ -378,8 +378,8 @@
       "query_sha256": "03262ffa8c055274dc2403194d1cbedf4b9bca9c47516b98bc6df325252e6040",
       "hits": 23,
       "identifiers_sha256": "a651aa623dac4b50c9876a0001b16af5d4effd4063135902cb8c7260e05baaae",
-      "started_utc": "2026-12-23T16:30:33Z",
-      "finished_utc": "2026-12-23T16:30:39Z"
+      "started_utc": "2026-12-26T01:15:22Z",
+      "finished_utc": "2026-12-26T01:15:34Z"
     },
     "dc10": {
       "database": "DataCite",
@@ -388,8 +388,8 @@
       "query_sha256": "34d0ed842631d460af72105848dc1a8a55750ca7e6c63c01932a5ba1a060ddad",
       "hits": 22,
       "identifiers_sha256": "e50fa329202933628e8bac7c5ccf15273aabdea1fe9d946efefa6387497809ea",
-      "started_utc": "2026-12-23T16:30:39Z",
-      "finished_utc": "2026-12-23T16:30:43Z"
+      "started_utc": "2026-12-26T01:15:34Z",
+      "finished_utc": "2026-12-26T01:15:51Z"
     },
     "dc11": {
       "database": "DataCite",
@@ -398,8 +398,8 @@
       "query_sha256": "ba82e6e267ac68d6a9b5c01f5065c7b919f4c8d064a841cd266ddd3b5182092d",
       "hits": 21,
       "identifiers_sha256": "a15780e0747278b48d71f763876c6322e4a5d980c848a2552d2aed2a43534d28",
-      "started_utc": "2026-12-23T16:30:43Z",
-      "finished_utc": "2026-12-23T16:30:44Z"
+      "started_utc": "2026-12-26T01:15:51Z",
+      "finished_utc": "2026-12-26T01:15:53Z"
     },
     "dc12": {
       "database": "DataCite",
@@ -408,8 +408,8 @@
       "query_sha256": "7d5a972c88e2ee6a4b94b54374decd99a0b28613d74a8bbce15a08021cd9f7f3",
       "hits": 21,
       "identifiers_sha256": "669e4414a70658d9fd374a8e517c787beefe0c85a1d4b391bf01ada1ad8308df",
-      "started_utc": "2026-12-23T16:30:44Z",
-      "finished_utc": "2026-12-23T16:30:46Z"
+      "started_utc": "2026-12-26T01:15:53Z",
+      "finished_utc": "2026-12-26T01:15:54Z"
     },
     "pm7": {
       "database": "PubMed",
@@ -419,8 +419,8 @@
       "hits": 62,
       "identifiers_sha256": "06a75c20ae395c7313f624c18da7d6a6bfeb2c7a95cff15f9555ec80a796cec6",
       "translation": "((\"influenza\"[Title/Abstract] OR \"H1N1\"[Title/Abstract] OR \"H3N2\"[Title/Abstract] OR \"respiratory virus\"[Title/Abstract] OR \"rhinovirus\"[Title/Abstract]) AND (cohen s[Author] OR (doyle, wj[Author] OR doyle wj[Author]) OR (skoner, dp[Author] OR skoner dp[Author]) OR (gentile, da[Author] OR gentile da[Author]) OR \"Pittsburgh Mind-Body\"[Title/Abstract] OR \"Common Cold Project\"[Title/Abstract]) AND (\"challenge\"[Title/Abstract] OR \"volunteers\"[Title/Abstract] OR \"challenged\"[Title/Abstract] OR \"participants\"[Title/Abstract] OR \"exposed\"[Title/Abstract] OR \"experimental\"[Title/Abstract] OR \"experiment*\"[Title/Abstract] OR \"cytokines\"[Title/Abstract])) NOT (\"animals\"[MeSH Terms] NOT \"humans\"[MeSH Terms])",
-      "started_utc": "2026-12-23T16:30:46Z",
-      "finished_utc": "2026-12-23T16:30:46Z"
+      "started_utc": "2026-12-26T01:15:54Z",
+      "finished_utc": "2026-12-26T01:15:54Z"
     },
     "pm8": {
       "database": "PubMed",
@@ -430,8 +430,8 @@
       "hits": 249,
       "identifiers_sha256": "d9f094c693d21986c92ea444ffe3ed7c694d214bfc608180373f967165d068a5",
       "translation": "(\"influenza\"[Title] AND (\"humans\"[MeSH Terms] OR \"volunteers\"[Title/Abstract] OR \"humans\"[Title/Abstract]) AND (\"challenge\"[Title/Abstract] OR \"challenged\"[Title/Abstract] OR \"experimentally infected\"[Title/Abstract] OR \"experimental\"[Title] OR \"volunteers\"[Title] OR \"volunteer studies\"[Title/Abstract]) AND (\"cytokines\"[Title/Abstract] OR \"T-cell\"[Title/Abstract] OR \"T-cell\"[Title/Abstract] OR \"cell-mediated\"[Title/Abstract] OR \"cytotoxic\"[Title/Abstract] OR \"interleukin\"[Title/Abstract] OR \"antibody\"[Title/Abstract] OR \"lymphocytes\"[Title/Abstract] OR \"serologic\"[Title/Abstract]) AND 1900/01/01:2008/12/31[Date - Publication]) NOT (\"animals\"[MeSH Terms] NOT \"humans\"[MeSH Terms])",
-      "started_utc": "2026-12-23T16:30:46Z",
-      "finished_utc": "2026-12-23T16:30:47Z"
+      "started_utc": "2026-12-26T01:15:54Z",
+      "finished_utc": "2026-12-26T01:15:55Z"
     },
     "vp1": {
       "database": "PubMed",
@@ -441,8 +441,8 @@
       "hits": 165,
       "identifiers_sha256": "110c6a371425427e93ce7508f1defba702b747a1209c6f132f877ed8d0ffd2db",
       "translation": "((\"influenza\"[Title] OR \"flu\"[Title]) AND (\"vaccin*\"[Title] OR \"immuniz*\"[Title] OR \"immunis*\"[Title] OR \"LAIV\"[Title]) AND (\"clinical trial\"[Publication Type] OR \"random*\"[Title/Abstract] OR \"interventional\"[Title/Abstract]) AND (\"longitudinal\"[Title/Abstract] OR \"paired\"[Title/Abstract] OR \"serial\"[Title/Abstract] OR \"before and after\"[Title/Abstract] OR \"time course\"[Title/Abstract] OR \"pre and post\"[Title/Abstract])) NOT (\"animals\"[MeSH Terms] NOT \"humans\"[MeSH Terms])",
-      "started_utc": "2026-12-23T16:30:47Z",
-      "finished_utc": "2026-12-23T16:30:48Z"
+      "started_utc": "2026-12-26T01:15:55Z",
+      "finished_utc": "2026-12-26T01:15:55Z"
     },
     "vp2": {
       "database": "PubMed",
@@ -452,8 +452,8 @@
       "hits": 178,
       "identifiers_sha256": "3f491d90ad13f2a538a992c456a11cf1a9323486d39b0f92728ed3bd6aba48c4",
       "translation": "(\"influenza\"[Title] OR \"flu\"[Title]) AND (\"vaccin*\"[Title] OR \"immuniz*\"[Title] OR \"immunis*\"[Title] OR \"LAIV\"[Title]) AND (\"transcriptom*\"[Title/Abstract] OR \"gene expression\"[Title/Abstract] OR \"systems biology\"[Title/Abstract] OR \"systems vaccinology\"[Title/Abstract] OR \"single cell\"[Title/Abstract] OR \"proteom*\"[Title/Abstract] OR \"metabolom*\"[Title/Abstract]) AND (\"humans\"[MeSH Terms] OR \"volunteer*\"[Title/Abstract] OR \"participant*\"[Title/Abstract] OR \"adult*\"[Title/Abstract] OR \"children\"[Title/Abstract])",
-      "started_utc": "2026-12-23T16:30:48Z",
-      "finished_utc": "2026-12-23T16:30:48Z"
+      "started_utc": "2026-12-26T01:15:55Z",
+      "finished_utc": "2026-12-26T01:15:56Z"
     },
     "vg1": {
       "database": "GEO DataSets",
@@ -463,8 +463,8 @@
       "hits": 230,
       "identifiers_sha256": "fdc78b475cf85a1fb24be624a747a8ae1010e4106ad579c1c668ee2b88b85bb6",
       "translation": "GSE[ETYP] AND \"Homo sapiens\"[Organism] AND ((\"influenza, human\"[MeSH Terms] OR influenza[All Fields]) OR (\"influenza a virus, h1n1 subtype\"[MeSH Terms] OR \"H1N1 subtype\"[Organism] OR H1N1[All Fields]) OR (\"influenza a virus, h3n2 subtype\"[MeSH Terms] OR \"H3N2 subtype\"[Organism] OR H3N2[All Fields])) AND ((\"vaccines\"[All Fields] OR \"vaccines\"[MeSH Terms] OR vaccine[All Fields]) OR (\"vaccination\"[MeSH Terms] OR vaccination[All Fields]) OR LAIV[All Fields] OR (\"vaccination\"[MeSH Terms] OR \"immunization\"[MeSH Terms] OR immunization[All Fields]) OR (\"vaccination\"[MeSH Terms] OR \"immunization\"[MeSH Terms] OR immunisation[All Fields]))",
-      "started_utc": "2026-12-23T16:30:48Z",
-      "finished_utc": "2026-12-23T16:30:54Z"
+      "started_utc": "2026-12-26T01:15:56Z",
+      "finished_utc": "2026-12-26T01:16:02Z"
     },
     "vc1": {
       "database": "ClinicalTrials.gov",
@@ -473,10 +473,10 @@
       "query_sha256": "0b7881a0c6bb92d0e5762fb95b057c263926f643f92a9a0b280768418a31da30",
       "hits": 149,
       "identifiers_sha256": "1f9bba3818a9fcbe1c136891f6c0a889281f37967359ece0701e25d45f383cd7",
-      "started_utc": "2026-12-23T16:30:54Z",
-      "finished_utc": "2026-12-23T16:30:54Z"
+      "started_utc": "2026-12-26T01:16:02Z",
+      "finished_utc": "2026-12-26T01:16:03Z"
     }
   },
   "complete": true,
-  "finished_utc": "2026-12-23T16:30:54Z"
+  "finished_utc": "2026-12-26T01:16:03Z"
 }

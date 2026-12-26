@@ -4,7 +4,6 @@
 import argparse
 from collections import Counter
 import csv
-from datetime import date
 import json
 from pathlib import Path
 import sys

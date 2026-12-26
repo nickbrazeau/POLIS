@@ -19,7 +19,7 @@ from urllib.parse import quote, urlencode
 from urllib.request import Request, urlopen
 from xml.etree import ElementTree as ET
 
-from catalog import DATA, catalog, require
+from catalog import catalog, require
 from materials import clean, private, read_cache, xml_text
 from recheck_searches import DATACITE, EBI, NCBI, TRIALS, request
 from screening import as_csv, candidates

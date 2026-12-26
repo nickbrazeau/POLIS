@@ -7,7 +7,7 @@ from pathlib import Path
 
 import ai_focus as focus
 import ai_screen as first
-from catalog import DATA, catalog, require
+from catalog import DATA, require
 from screening import REASONS, as_csv, record_key
 
 FIELDS = (

@@ -92,7 +92,7 @@ def verify_history():
 
 
 def compare_runs(first, replay):
-    """A same-day replication must match every recorded field except timestamps."""
+    """A no-change repeat must match every recorded query field except timestamps."""
     for item in (first, replay):
         require(item['complete'] is True, 'Incomplete replication')
     require(
@@ -144,15 +144,18 @@ def verify_vaccine_search(previous):
         require(indexed(queries, 'query_id') == indexed(read_table(directory / 'queries.csv'), 'query_id'),
                 'Vaccine strategies differ from the active edition')
         require(after == flatten(read_table(directory / 'hits.csv')), 'Vaccine search changes disagree')
-        first_path = directory / 'run.json'
+        current = json.loads((directory / 'run.json').read_text())
     else:
-        first_path = history / 'run.json'
-        snapshot = dict(reviewed_utc=version.split('.')[0])
-    first = json.loads(first_path.read_text())
+        current = None
+    first = json.loads((history / 'run.json').read_text())
     replay = json.loads((history / 'replication.json').read_text())
     for run in (first, replay):
-        validate_run(dict(queries=queries, hits=hits, snapshot=snapshot, search_run=run))
+        validate_run(dict(queries=queries, hits=hits, snapshot={'reviewed_utc': version[:10]}, search_run=run))
     compare_runs(first, replay)
+    if current is not None:
+        validate_run(dict(queries=queries, hits=hits, snapshot=snapshot, search_run=current))
+        if current != first:
+            compare_runs(replay, current)
     return queries, after
 
 

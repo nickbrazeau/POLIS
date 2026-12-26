@@ -1077,6 +1077,7 @@ def review_progress(d, queue):
         f'{fmt(flow["supplemental"])} records for a queue of **{fmt(flow["records"])}**. '
         'These records can refer to the same publication, study or release. Historical and cited references that already matched a search are counted once.',
         '## Which known records needed other routes?',
+        'See [recovery by historical review and era](historical-coverage.md) and the [citation ledger](historical-coverage.csv).',
         'These are checks against the curated map. It helped shape the search, so the fractions cannot estimate sensitivity in the wider literature.',
         table(
             ['Known set', 'Direct match', 'What was checked'],

@@ -11,7 +11,7 @@ POLIS maps public evidence on longitudinal human responses to controlled influen
 The list holds 13 reports. Nine concern controlled infection, and four concern vaccination that a trial assigned. Start with the Duke, ITS and Oxford reports. Eleven of the 13 have a public sample sheet with repeated visits under the same label. Nobody has confirmed that each label is one person. The other two still need a confirmed key to people and visits.
 
 <!-- review status -->
-**Last search 2026-12-23 UTC · 3,969 records · 0 included · 2,481 excluded · 1,488 open**
+**Last search 2026-12-26 UTC · 3,969 records · 0 included · 2,481 excluded · 1,488 open**
 
 | Review step | Current evidence |
 | --- | --- |

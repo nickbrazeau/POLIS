@@ -8,6 +8,14 @@ The [vaccination amendment](vaccination.md) added four targeted searches, reran 
 
 The [primary search](../data/review/history/2026-12-22.2/run.json) yielded 3,208 database–identifier pairs. The [queue at that time](../data/review/history/2026-12-22.2/supplement/frame.csv) had 81 additional identifiers. Leads from a separate feasibility exercise are preserved outside the screening denominator. A search hit, a record in a queue and an independently eligible report are three different observations.
 
+## Repeat on 26 December
+
+All 46 primary strategies in the [new run](../data/review/run.json) reproduced the [23 December search](../data/review/history/2026-12-23.1/run.json) and its [same-day repeat](../data/review/history/2026-12-23.1/replication.json). The 3,709 identifiers, query memberships, recorded translations and both input tables were unchanged. The search version still identifies the 23 December frame on which the title readings were made. The most recent search date is 26 December UTC. An [earlier attempt that day](../data/review/history/2026-12-26.1/attempt.json) failed certificate verification and contributed no hits. This comparison covers several days. It cannot establish stability over a quarter.
+
+A separate [repeat of 13 supplementary routes](../data/review/history/2026-12-26.1/supplement/run.json) used the current queue and its 3,125 PubMed aliases. Relative to 22 December, one identifier was added on each of three routes (Europe PMC body text, OpenAlex and citations of Carrat). Three identifiers entered and three left the two ranked resource and collection probes combined. Other returned sets were unchanged. The [occurrence ledger](../data/review/history/2026-12-26.1/supplement/occurrences.csv) separates a changed index from a changed queue match. The Europe PMC title and abstract route returned 309 items, of which 138 lacked an identifier match. These are [coverage checks](review-extension.md), outside the primary denominator. The Crossref ranked searches retain the original date limits.
+
+The [citation ledger and summary](../catalog/historical-coverage.md) distinguish discovery from supplementary recovery in the two earlier reviews.
+
 ## What changed in the existing search
 
 Six [grouping amendments](update.md#december-grouping-amendment) kept term vocabulary and query IDs stable. We compared the initial and amended searches on the same exposed [103 references](../data/review/history/2026-12-22.2/development-items.csv). Those references include off-scope material. The [plan review](plan-review.md) explains the baseline limitations.
@@ -53,6 +61,7 @@ The three [Crossref](https://www.crossref.org/documentation/retrieve-metadata/re
 
 ```sh
 python3 scripts/audit_search.py
+python3 scripts/supplement.py --verify data/review/history/2026-12-26.1/supplement
 python3 scripts/supplement.py --verify data/review/history/2026-12-22.2/supplement
 ```
 

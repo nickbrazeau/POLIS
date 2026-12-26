@@ -8,7 +8,7 @@ AI agents do, under [protocol 1.4](../../docs/protocol.md#independent-screening)
 
 1. **Titles and summaries.** Two agents read every record with text. Two agents read the 1,999 that were left a second time. [title_screen.csv](title_screen.csv) holds all four answers and the outcome. A record is excluded only when both agents of one reading rule it out.
 2. **Full evidence.** Two agents judge each remaining record separately, and a third settles disagreements. Each vote is one row in [decisions.csv](decisions.csv).
-3. **Later round.** Trials of assigned vaccines that mention only conventional outcomes are listed as `later`.
+3. **Second round.** Records initially tagged as assigned vaccination with conventional outcomes stay `later` until a full-evidence vote is received. The [extension](../../docs/review-extension.md) uses the same eligibility criteria.
 
 A decision applies to one database record. A study can have a paper, a registration and several deposits. People can [check or overturn any decision](../../CONTRIBUTING.md#check-or-overturn-a-decision).
 

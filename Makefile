@@ -7,6 +7,7 @@ check:
 
 verify: check
 	$(PYTHON) scripts/audit_search.py
+	$(PYTHON) scripts/supplement.py data/review/history/2026-12-26.1/supplement --verify
 	$(PYTHON) scripts/supplement.py data/review/history/2026-12-22.2/supplement --verify
 	$(PYTHON) scripts/verify_manifest.py
 

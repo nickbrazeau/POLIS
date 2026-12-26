@@ -5,7 +5,6 @@ Evidence, answers and quotations stay in .work/. Only decisions, facts and secti
 """
 
 import argparse
-from collections import Counter
 from hashlib import sha256
 import json
 from pathlib import Path
@@ -15,7 +14,7 @@ import unicodedata
 from catalog import ROOT, require
 from materials import private
 from screening import FIELDS as VOTE
-from screening import REASONS
+from screening import REASONS, record_key
 
 INSTRUCTIONS = ROOT / 'docs/agent-review-instructions.md'
 SEED = 'POLIS-agent-review-v1'
@@ -27,7 +26,7 @@ CHOICES = {
     'pathway': (*INFECTION, 'vaccine', 'none', 'unclear'),
     'virus': ('', 'H1N1', 'H3N2', 'H1N1_and_H3N2', 'other_A', 'A_unknown', 'B', 'A_and_B', 'unclear'),
     'wild_type': ('', 'stated', 'weakened', 'not_stated'),
-    'vaccine': ('', 'seasonal_inactivated', 'seasonal_live', 'pandemic_or_avian', 'other_candidate', 'several'),
+    'vaccine': ('', 'seasonal_inactivated', 'seasonal_live', 'pandemic_or_avian', 'other_candidate', 'several', 'not_stated'),
     'assignment': ('randomized', 'not_randomized', 'single_group', 'not_stated'),
     'repeated': ('yes', 'no', 'not_stated'),
     'profile_repeated': ('', 'yes', 'single', 'not_stated'),

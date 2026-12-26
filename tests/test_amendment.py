@@ -166,7 +166,7 @@ class ReviewQueue(unittest.TestCase):
             folder.mkdir(parents=True)
             (review / 'snapshot.json').write_text(json.dumps({'version': '2027-01-01.1'}))
             for file, src in [
-                ('run.json', DATA / 'review/run.json'),
+                ('run.json', audit_search.HISTORY / folder.name / 'run.json'),
                 ('replication.json', audit_search.HISTORY / folder.name / 'replication.json'),
             ]:
                 (folder / file).write_bytes(src.read_bytes())
