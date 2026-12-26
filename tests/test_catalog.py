@@ -391,6 +391,11 @@ class Output(unittest.TestCase):
                 if u.fragment:
                     text = dest.read_text(encoding='utf-8')
                     anchors = set(re.findall('<a id="([^"]+)"', text))
+                    if dest == ROOT / 'catalog/index.html':
+                        # The offline catalog also routes fragment links to registered views.
+                        views = text.split('const views = {', 1)[1].split('\n};', 1)[0]
+                        self.assertIn('Object.hasOwn(views,fragment)?fragment:', text)
+                        anchors.update(re.findall(r'^  ([a-zA-Z]+): \{$', views, re.M))
                     anchors.update(
                         re.sub(r'[^\w -]', '', s.lower()).replace(' ', '-')
                         for s in re.findall(r'^#+ (.+)$', text, re.M)
