@@ -1,5 +1,11 @@
 # Release history
 
+## 2026-12-26.27 · Trace additional evidence for the unresolved records
+
+- Check alternate identifiers and public text for 251 PubMed and four DOI records. Reconcile three exact preprint links and two DOI aliases. Check 247 ranked or DOI candidates against six citation fields and preserve partial matches separately.
+- Reconstruct [39 AI readings](catalog/availability.md) on 18 files across two batches. Two records supported all three questions. One registration already shares a POLIS ID with a selected paper. The 1936 paper remains unlinked. Preserve all original decisions and [show the remaining checks](catalog/unresolved-evidence.csv) for all 461 unresolved records.
+- Make the later evidence visible in the offline catalog and provide [replay and repeat commands](docs/update.md#verify-the-availability-review). No source text, outcome values or participant details are included.
+
 ## 2026-12-26.26 · Verify the P0024 symptom workbook and resolve a collection overlap
 
 - Trace the [two Figshare citations](catalog/symptom-coverage.md) to one workbook and reproduce the structural counts using its original bytes and a second live retrieval. Keep the unversioned citations and versioned source links, publication correction, estimated trial enrollment and paper subset distinct. Distinguish the DOI license fields from the empty API fields.

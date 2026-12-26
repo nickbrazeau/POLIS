@@ -1,6 +1,6 @@
 # What POLIS can report
 
-**Edition 2026-12-26.26 · 26 December 2026** · [Protocol in force](protocol.md) · [Record flow](../catalog/selection-flow.svg) · [Contributors and review status](ai-and-governance.md)
+**Edition 2026-12-26.27 · 26 December 2026** · [Protocol in force](protocol.md) · [Record flow](../catalog/selection-flow.svg) · [Contributors and review status](ai-and-governance.md)
 
 POLIS is a public evidence map. AI agents act as its reviewers, and no person has checked their decisions. Its current outputs describe records and public metadata. The right-hand column below lists the gaps a future review must address. A filled row does not establish compliance. The checklist numbers refer to the cited guidance. The descriptions and judgments are POLIS's own.
 
@@ -21,6 +21,8 @@ The [external bibliography](reference-sources.md) is a separate retrospective te
 The [local expression collection](host-collection.md) organizes 5,541 observations without combining assays statistically or establishing how many people contributed. The public [source table](../catalog/host-collection.csv) gives feature coverage, missingness, comparison and permission status. Eligibility for the evidence map cannot establish the suitability of a measurement for analysis.
 
 The [workbook check](../catalog/symptom-coverage.md) was targeted after the repetition review because two listings had identical extracts. The public file shows repeated entries under eight labels. This later check does not change any review vote, infer a participant crosswalk or add a denominator. The [source register](../data/review/history/2026-12-26.26/symptoms/verification.json) retains aggregate coverage and file identification.
+
+A [targeted availability review](../catalog/availability.md) checked other sources for the unresolved records. Two of the first 14 entries received support on all three reporting questions. None of the four later entries did. The positive registration overlaps P0041. The other positive is a 1936 paper without an established study link. Original decisions, newly discovered information and candidate publication matches remain separate. The [worklist](../catalog/unresolved-evidence.csv) preserves the original and current statuses.
 
 ## Current evidence map
 

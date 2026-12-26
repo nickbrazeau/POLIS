@@ -1,0 +1,285 @@
+case_id,line,origin,pointer,section
+Y0001,1,original,header-6,Registration
+Y0001,2,original,header-8,Registration
+Y0001,3,original,header-9,Registration
+Y0001,4,original,header-12,Registration
+Y0001,5,later,table,Result count
+Y0001,6,later,1,Outcome title
+Y0001,7,later,1,Result timeframe
+Y0001,8,later,2,Outcome title
+Y0001,9,later,2,Result timeframe
+Y0001,10,later,3,Outcome title
+Y0001,11,later,3,Result timeframe
+Y0001,12,original,P1,Earlier summary
+Y0001,13,original,P1,Earlier summary
+Y0001,14,original,P1,Earlier summary
+Y0002,1,original,title,Title
+Y0002,2,original,header-6,Registration
+Y0002,3,original,header-8,Registration
+Y0002,4,original,header-9,Registration
+Y0002,5,original,header-12,Registration
+Y0002,6,later,table,Result count
+Y0002,7,later,1,Outcome title
+Y0002,8,later,1,Result timeframe
+Y0002,9,later,2,Outcome title
+Y0002,10,later,2,Result timeframe
+Y0002,11,later,3,Outcome title
+Y0002,12,later,3,Result timeframe
+Y0002,13,later,4,Outcome title
+Y0002,14,later,4,Result timeframe
+Y0002,15,later,5,Outcome title
+Y0002,16,later,5,Result timeframe
+Y0002,17,later,6,Outcome title
+Y0002,18,later,6,Result timeframe
+Y0002,19,later,3,Outcome definition
+Y0002,20,original,P1,Earlier summary
+Y0002,21,original,P1,Earlier summary
+Y0002,22,original,P1,Earlier summary
+Y0002,23,original,P1,Earlier summary
+Y0002,24,original,P2,Earlier summary
+Y0003,1,original,title,Title
+Y0003,2,original,header-6,Registration
+Y0003,3,original,header-8,Registration
+Y0003,4,original,header-9,Registration
+Y0003,5,original,header-12,Registration
+Y0003,6,later,table,Result count
+Y0003,7,later,1,Outcome title
+Y0003,8,later,1,Result timeframe
+Y0003,9,later,2,Outcome title
+Y0003,10,later,2,Result timeframe
+Y0003,11,original,P1,Earlier summary
+Y0003,12,original,P2,Earlier summary
+Y0004,1,original,title,Title
+Y0004,2,original,header-6,Registration
+Y0004,3,original,header-8,Registration
+Y0004,4,original,header-9,Registration
+Y0004,5,original,header-12,Registration
+Y0004,6,later,table,Result count
+Y0004,7,later,8,Outcome title
+Y0004,8,later,8,Result timeframe
+Y0004,9,later,11,Outcome title
+Y0004,10,later,11,Result timeframe
+Y0004,11,original,P1,Earlier summary
+Y0005,1,original,title,Title
+Y0005,2,original,header-6,Registration
+Y0005,3,original,header-8,Registration
+Y0005,4,original,header-9,Registration
+Y0005,5,original,header-12,Registration
+Y0005,6,later,table,Result count
+Y0005,7,later,1,Outcome title
+Y0005,8,original,P1,Earlier summary
+Y0005,9,original,P1,Earlier summary
+Y0005,10,original,P1,Earlier summary
+Y0005,11,original,P1,Earlier summary
+Y0005,12,original,P1,Earlier summary
+Y0005,13,original,P1,Earlier summary
+Y0005,14,original,P1,Earlier summary
+Y0005,15,original,P1,Earlier summary
+Y0005,16,original,P1,Earlier summary
+Y0005,17,original,P1,Earlier summary
+Y0005,18,original,P2,Earlier summary
+Y0006,1,original,title,Title
+Y0006,2,original,header-6,Registration
+Y0006,3,original,header-8,Registration
+Y0006,4,original,header-12,Registration
+Y0006,5,later,table,Result count
+Y0006,6,later,1,Outcome title
+Y0006,7,original,P1,Earlier summary
+Y0006,8,original,P1,Earlier summary
+Y0006,9,original,P1,Earlier summary
+Y0006,10,original,P1,Earlier summary
+Y0006,11,original,P2,Earlier summary
+Y0006,12,original,P2,Earlier summary
+Y0007,1,original,header-6,Registration
+Y0007,2,original,header-8,Registration
+Y0007,3,original,header-9,Registration
+Y0007,4,original,header-12,Registration
+Y0007,5,later,table,Result count
+Y0007,6,original,P1,Earlier summary
+Y0007,7,original,P1,Earlier summary
+Y0007,8,original,P2,Earlier summary
+Y0007,9,original,P2,Earlier summary
+Y0007,10,original,P2,Earlier summary
+Y0007,11,original,P2,Earlier summary
+Y0007,12,original,P2,Earlier summary
+Y0007,13,original,P2,Earlier summary
+Y0007,14,original,P2,Earlier summary
+Y0007,15,original,P2,Earlier summary
+Y0007,16,original,P2,Earlier summary
+Y0007,17,original,P2,Earlier summary
+Y0007,18,original,P2,Earlier summary
+Y0007,19,original,P2,Earlier summary
+Y0007,20,original,P2,Earlier summary
+Y0007,21,original,P2,Earlier summary
+Y0008,1,original,title,Title
+Y0008,2,original,header-6,Registration
+Y0008,3,original,header-8,Registration
+Y0008,4,original,header-9,Registration
+Y0008,5,original,header-12,Registration
+Y0008,6,later,table,Result count
+Y0008,7,later,1,Outcome title
+Y0008,8,later,1,Result timeframe
+Y0008,9,later,2,Result timeframe
+Y0008,10,later,3,Outcome title
+Y0008,11,later,3,Result timeframe
+Y0008,12,later,4,Result timeframe
+Y0008,13,later,5,Result timeframe
+Y0008,14,later,6,Outcome title
+Y0008,15,later,6,Result timeframe
+Y0008,16,later,7,Outcome title
+Y0008,17,later,7,Result timeframe
+Y0008,18,later,8,Outcome title
+Y0008,19,later,9,Outcome title
+Y0008,20,later,6,Outcome definition
+Y0008,21,later,6,Outcome definition
+Y0008,22,later,7,Outcome definition
+Y0008,23,later,8,Outcome definition
+Y0008,24,later,9,Outcome definition
+Y0008,25,original,P2,Earlier summary
+Y0008,26,original,P2,Earlier summary
+Y0008,27,original,P2,Earlier summary
+Y0008,28,original,P2,Earlier summary
+Y0009,1,original,title,Title
+Y0009,2,original,header-6,Registration
+Y0009,3,original,header-8,Registration
+Y0009,4,original,header-9,Registration
+Y0009,5,original,header-12,Registration
+Y0009,6,later,table,Result count
+Y0009,7,later,1,Outcome title
+Y0009,8,later,1,Result timeframe
+Y0009,9,later,2,Outcome title
+Y0009,10,later,2,Result timeframe
+Y0009,11,later,3,Outcome title
+Y0009,12,later,3,Result timeframe
+Y0009,13,later,4,Outcome title
+Y0009,14,later,4,Result timeframe
+Y0009,15,later,5,Outcome title
+Y0009,16,later,5,Result timeframe
+Y0009,17,later,6,Result timeframe
+Y0009,18,later,7,Result timeframe
+Y0009,19,later,8,Result timeframe
+Y0009,20,later,9,Result timeframe
+Y0009,21,later,10,Result timeframe
+Y0009,22,later,11,Outcome title
+Y0009,23,later,11,Result timeframe
+Y0009,24,later,12,Outcome title
+Y0009,25,later,12,Result timeframe
+Y0009,26,later,13,Outcome title
+Y0009,27,later,13,Result timeframe
+Y0009,28,later,14,Outcome title
+Y0009,29,later,14,Result timeframe
+Y0009,30,later,15,Outcome title
+Y0009,31,later,15,Result timeframe
+Y0009,32,later,16,Outcome title
+Y0009,33,later,16,Result timeframe
+Y0009,34,later,17,Outcome title
+Y0009,35,later,17,Result timeframe
+Y0009,36,later,18,Outcome title
+Y0009,37,later,18,Result timeframe
+Y0009,38,later,19,Outcome title
+Y0009,39,later,19,Result timeframe
+Y0009,40,later,20,Result timeframe
+Y0009,41,later,21,Result timeframe
+Y0009,42,later,22,Outcome title
+Y0009,43,later,22,Result timeframe
+Y0009,44,later,23,Outcome title
+Y0009,45,later,23,Result timeframe
+Y0009,46,later,24,Outcome title
+Y0009,47,later,24,Result timeframe
+Y0009,48,later,25,Outcome title
+Y0009,49,later,25,Result timeframe
+Y0009,50,later,28,Outcome title
+Y0009,51,later,28,Result timeframe
+Y0009,52,later,29,Outcome title
+Y0009,53,later,29,Result timeframe
+Y0009,54,later,30,Outcome title
+Y0009,55,later,30,Result timeframe
+Y0009,56,later,31,Outcome title
+Y0009,57,later,31,Result timeframe
+Y0009,58,later,32,Outcome title
+Y0009,59,later,32,Result timeframe
+Y0009,60,later,33,Outcome title
+Y0009,61,later,33,Result timeframe
+Y0009,62,later,11,Outcome definition
+Y0009,63,later,11,Outcome definition
+Y0009,64,later,12,Outcome definition
+Y0009,65,later,13,Outcome definition
+Y0009,66,later,14,Outcome definition
+Y0009,67,later,15,Outcome definition
+Y0009,68,later,16,Outcome definition
+Y0009,69,later,17,Outcome definition
+Y0009,70,later,18,Outcome definition
+Y0009,71,later,19,Outcome definition
+Y0009,72,later,28,Outcome definition
+Y0009,73,later,30,Outcome definition
+Y0009,74,original,P2,Earlier summary
+Y0009,75,original,P2,Earlier summary
+Y0009,76,original,P2,Earlier summary
+Y0010,1,original,title,Title
+Y0010,2,later,1,Abstract
+Y0011,1,original,title,Title
+Y0011,2,later,1,Page
+Y0011,3,later,1,Page
+Y0011,4,later,2,Page
+Y0011,5,later,3,Page
+Y0011,6,later,4,Page
+Y0011,7,later,4,Page
+Y0011,8,later,4,Page
+Y0011,9,later,4,Page
+Y0011,10,later,5,Page
+Y0011,11,later,5,Page
+Y0011,12,later,5,Page
+Y0011,13,later,6,Page
+Y0011,14,later,7,Page
+Y0011,15,later,8,Page
+Y0011,16,later,8,Page
+Y0011,17,later,9,Page
+Y0011,18,later,9,Page
+Y0011,19,later,10,Page
+Y0011,20,later,11,Page
+Y0011,21,later,11,Page
+Y0011,22,later,13,Page
+Y0011,23,later,13,Page
+Y0012,1,original,title,Title
+Y0012,2,later,6,Page
+Y0012,3,later,6,Page
+Y0012,4,later,6,Page
+Y0012,5,later,6,Page
+Y0012,6,later,9,Page
+Y0012,7,later,15,Page
+Y0012,8,later,15,Page
+Y0012,9,later,18,Page
+Y0012,10,later,18,Page
+Y0012,11,later,18,Page
+Y0012,12,later,24,Page
+Y0012,13,later,25,Page
+Y0012,14,later,25,Page
+Y0012,15,later,26,Page
+Y0012,16,later,28,Page
+Y0012,17,later,28,Page
+Y0012,18,later,28,Page
+Y0012,19,later,28,Page
+Y0012,20,later,28,Page
+Y0012,21,later,29,Page
+Y0012,22,later,31,Page
+Y0012,23,later,45,Page
+Y0013,1,original,title,Title
+Y0013,2,later,1,Abstract
+Y0013,3,later,1,Abstract
+Y0014,1,original,title,Title
+Y0014,2,later,1,Page
+Y0014,3,later,2,Page
+Y0014,4,later,2,Page
+Y0014,5,later,2,Page
+Y0014,6,later,5,Page
+Y0014,7,later,6,Page
+Y0014,8,later,7,Page
+Y0014,9,later,8,Page
+Y0014,10,later,8,Page
+Y0014,11,later,10,Page
+Y0014,12,later,10,Page
+Y0014,13,later,10,Page
+Y0014,14,later,11,Page
+Y0014,15,later,11,Page
+Y0014,16,later,12,Page
+Y0014,17,original,P1,Earlier summary

@@ -329,6 +329,16 @@ def verify(page, width, deep=False):
         assert deposit in record.locator('.evidence-trace').inner_text()
     layout()
     tab('review')
+    page.locator('#filter12').select_option('New evidence lead')
+    assert rows()==2
+    assert 'NCT05523089' in page.locator('#results').inner_text()
+    assert '19870491' in page.locator('#results').inner_text()
+    page.locator('#results details summary').filter(has_text='Later evidence').first.click()
+    assert 'AI readings' in page.locator('#results').inner_text()
+    layout()
+    page.locator('#filter12').select_option('Still uncertain after rereading')
+    assert int(page.locator('#counter b').inner_text()) == 16
+    page.locator('#filter12').select_option(index=0)
     page.locator('#filter0').select_option('Unclear')
     assert int(page.locator('#counter b').inner_text()) == DATA['review_status']['stages']['unclear']
     tab('studies')

@@ -24,6 +24,7 @@ import supplementary_review
 import phases
 import repetition
 import symptom_coverage
+import availability
 import registry_audit
 import confirmation
 import denominators
@@ -105,6 +106,8 @@ def products(d):
         d['repeat_review'] = repetition.published(phase_rows)
         supplement.update(repetition.products(d, d['repeat_review'], phase_rows))
         supplement.update(symptom_coverage.products(d))
+        d['later_readings'], available = availability.products(d, queue)
+        supplement.update(available)
         supplement.update(supplementary_review.products(d, readings, batches))
         if d['snapshot'].get('collection_version') != host_collection.BASE.parent.name:
             raise ValueError('Missing collection archive version')

@@ -63,6 +63,7 @@ The public data list holds 13 reports. Nine concern controlled infection, and fo
 | Check study assignment and repeated observations | [Criteria and results](catalog/confirmation.md), [all codes and reasons](catalog/confirmation.csv) and [the narrower export](catalog/confirmed-records.csv) |
 | Inspect additional publications | [Findings](catalog/additional-review.md), [supported reports](catalog/additional-inclusions.csv), [publication alerts](catalog/additional-alerts.csv) and [all decisions](catalog/additional-screening.csv) |
 | Examine decisions and extracted fields | [Findings and agreement](catalog/review-findings.md), [all assessments](catalog/assessments.csv) and [unresolved evidence](catalog/follow-up.csv) |
+| Follow up the unresolved records | [What became available](catalog/availability.md), [worklist](catalog/unresolved-evidence.csv) and [separate readings](catalog/later-readings.csv) |
 | Check whether the registry posted outcome values | [ClinicalTrials.gov checks](catalog/trial-results.md) and [all 232 trial records](catalog/trial-results.csv) |
 | Check which references might overlap | [All identifiers](catalog/all-records.csv) and [shared trial or resource identifiers](catalog/shared-identifiers.csv) and [explicit publication citations](catalog/publication-links.csv) |
 | Find a study and follow the evidence | [Study index](catalog/study-index.csv) or [evidence by study ID](catalog/evidence.md) |

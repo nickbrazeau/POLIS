@@ -1,10 +1,12 @@
 # Verification and maintenance record
 
-**Edition 2026-12-26.26 · 26 December 2026 UTC** · [Changes](../CHANGELOG.md) · [Reporting gaps](reporting.md) · [Running the checks](update.md)
+**Edition 2026-12-26.27 · 26 December 2026 UTC** · [Changes](../CHANGELOG.md) · [Reporting gaps](reporting.md) · [Running the checks](update.md)
 
 The edition is a proposed amendment to a public evidence map. A clean rebuild establishes that the files agree. It does not verify every factual judgment in them. Only AI agents have voted. There is no prospective registration, human sign-off, release DOI or blanket permission for reuse.
 
 ## Checks added on 26 December
+
+- Trace [the unresolved records](../catalog/availability.md) across 197 requests and nine earlier registry checks with numeric results. Verify all 247 candidate positions and match fields, archived digests, 39 readings across two groups and 461 worklist records. A separate AI agent checked the totals and identified missing collision checks across alias sources, ambiguous titles and stale status after withdrawals. Test those cases, a changed document, wrong order, missing passages and a summary statistic used without substantive evidence. The eligibility criteria are unchanged.
 
 - Reproduce [P0024 workbook coverage](../catalog/symptom-coverage.md) twice, first using the seven original responses checked against their digests and then by retrieving the six public metadata records and one file again. Compare its SHA-256 digest before parsing. Check the eight blocks, eight category labels, eight day columns and 512 numeric cells. The comparison checks structure only. Neither the source labels nor the scores are part of this edition.
 

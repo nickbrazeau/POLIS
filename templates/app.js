@@ -14,6 +14,24 @@ const selectedPhases = phaseRows.filter(r=>r.conservative==='yes');
 const repeatByCase = index(db.repeat_review || [],'case_id');
 const repeatGroup = r => repeatByCase[r.case_id]?.explicit_repeat==='yes'?'Explicit follow-up':'Other evidence';
 const explicitPhases = selectedPhases.filter(r=>repeatGroup(r)==='Explicit follow-up');
+const laterByKey = new Map((db.later_readings||[]).map(r=>[r.database+'|'+r.identifier,r]));
+const laterFor = r => laterByKey.get(r.database+'|'+r.identifier);
+const laterResult = r => {
+  const v=laterFor(r);
+  if(!v)return '';
+  if(v.original_current!=='yes')return 'Earlier decision changed';
+  if(v.supported==='yes' && v.current_lead!=='yes')return 'Review publication status';
+  return v.current_lead==='yes'?'New evidence lead':'Still uncertain after rereading';
+};
+const laterDetails = r => {
+  const v=laterFor(r);
+  if(!v)return '';
+  return sub(laterResult(r))+'<details><summary>Later evidence · '+e(v.case_id)+'</summary>'+
+    external(v.later_source,v.later_material)+sub('Assignment · '+phaseDesign[v.result[0]])+
+    sub('Repeated observations · '+phaseObserved[v.result[1]])+sub(phaseContribution[v.result[2]])+
+    sub('AI readings · '+v.first+' and '+v.second+(v.adjudication?' · decision '+v.result:''))+
+    sub('The original decision remains visible. This evidence alone cannot add a study.')+'</details>';
+};
 const defaultView = phaseRows.length?'phases':'shortlist';
 const phaseGroup = r => r.conservative==='yes'?'Conservative set':
   r.conservative==='no'?'Main record set aside':r.main_status?'Earlier comparison only':'Outside main review';
@@ -436,18 +454,19 @@ const views = {
   },
   review: {
     label:'Full review', rows:assessed, noun:'records', pageSize:50,
-    help:`<strong>One row per advanced record.</strong> AI agents used the best available evidence, sometimes a title or abstract. Reports can describe the same people. CSV export includes all filtered pages. ${external('screening.csv','Current decisions')} include any replacements. ${external('review-findings.md','Methods and findings')} · ${external('rechecks.md','Eligibility checks')} · ${external('retained-records.csv',fmt(retained)+' earlier extractions')} · ${external('confirmation.md','Stricter evidence rules')} · ${external('confirmed-records.csv',fmt(confirmed)+' supported records')}. Filter to Supported records, then choose “same pathway” to require agreement in the later population check. Other rows preserve earlier decisions. ${external('denominator-checks.md','How participant counts were checked')} · ${external('publication-status.md','Publication notices')}`,
+    help:`<strong>One row per advanced record.</strong> AI agents used the best available evidence, sometimes a title or abstract. Reports can describe the same people. CSV export includes all filtered pages. ${external('screening.csv','Current decisions')} include any replacements. ${external('review-findings.md','Methods and findings')} · ${external('availability.md','Later evidence')} · ${external('unresolved-evidence.csv','Unresolved records')} · ${external('rechecks.md','Eligibility checks')} · ${external('retained-records.csv',fmt(retained)+' earlier extractions')} · ${external('confirmation.md','Stricter evidence rules')} · ${external('confirmed-records.csv',fmt(confirmed)+' supported records')}. Filter to Supported records, then choose “same pathway” to require agreement in the later population check. Other rows preserve earlier decisions. ${external('denominator-checks.md','How participant counts were checked')} · ${external('publication-status.md','Publication notices')}`,
     placeholder:'Search by POLIS ID, trial, PMID, title, journal or measurement',
     filters:[filter('All decisions',outcomeName), filter('All exposures',r=>paths[r.pathway]),
       filter('All source types',r=>r.database),filter('All evidence levels',r=>r.level),
       filter('All review rounds',r=>'Round '+r.round),filter('All field statuses',uncertainty),
       filter('All follow-up results',checkLabel),filter('All records',fieldSet),
       filter('All confirmation results',evidenceSet),filter('Later population check',r=>r.group_check),
-      filter('All count scopes',r=>r.number_scope),filter('All publication checks',r=>r.publication_check)],
+      filter('All count scopes',r=>r.number_scope),filter('All publication checks',r=>r.publication_check),
+      filter('Later evidence on unresolved records',laterResult)],
     heads:['Source','Title or resource','Review decision','Eligibility and fields','POLIS IDs'],
     keys:['identifier','short_title',outcomeName,'pathway','study_ids'],
     cells:r=>[citationLabel(r)+sub('Round '+r.round),e(r.short_title || 'Title unavailable')+sub(r.level)+traceReview(r),
-      tag(outcomeName(r))+sub(r.agreement)+evidencePhase(r.database,r.identifier)+(r.eligibility_check?sub('Recheck · '+r.eligibility_check):''),publicationNotice(r)+extraction(r),links(r.study_ids)+linkCaution(r)+
+      tag(outcomeName(r))+sub(r.agreement)+laterDetails(r)+evidencePhase(r.database,r.identifier)+(r.eligibility_check?sub('Recheck · '+r.eligibility_check):''),publicationNotice(r)+extraction(r),links(r.study_ids)+linkCaution(r)+
       (r.related_ids.length?' <details><summary>Shared IDs</summary>'+sub('Check overlap')+links(r.related_ids)+'</details>':'') || '—']
   },
   additional: {

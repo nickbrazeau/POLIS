@@ -77,6 +77,25 @@ The first command verifies only the published summary and input list. The second
 
 If the file, terms or version changed, retain the old record. Review the changed source separately before publishing a new comparison. Keep copies of original files and API responses out of Git. The original vote files and count definitions remain fixed.
 
+### Verify the availability review
+
+[The follow-up](../catalog/availability.md) starts from the original 461 unresolved records. The first [plan](availability.md) covers 14 selected cases. The [later addition](additional-abstracts.md) covers four more. All commands run from the repository root.
+
+```sh
+python3 scripts/availability.py --check
+python3 scripts/availability.py --repeat .work/availability-repeat
+```
+
+The first command is offline. It checks the frozen source selection against the [request register](../data/review/history/2026-12-26.27/availability/responses.csv), reconstructs decisions, validates file assignments and references, and recomputes which match patterns qualified. It cannot recover source wording, validate the original fields against a passage, or substitute for independent interpretation.
+
+The second command reruns the 197 public bibliographic requests in a **new private directory**. It uses Europe PMC, the [PMC Cloud Service](https://pmc.ncbi.nlm.nih.gov/tools/cloud/), Crossref, DataCite and DOI handles. It does not repeat the ClinicalTrials.gov capture. Use the [trial results check](#check-the-trial-results-inventory) for that. Expect several minutes. Keep the responses outside Git.
+
+- The dated index records the SHA-256 of each exact request URL, including the query, and the byte count and SHA-256 of each successful response. The first Europe PMC request has only a completion time. Four DOI registry responses returned 404 and have no body in the archive. Lookup failures do not demonstrate absence of an underlying report.
+- A new run writes `retrievals.jsonl` with result codes or failures, timestamps and digests, plus the received replies. The code compares reduced fields, ranked candidates, public versions, file digests for the PDFs and the absence of article-body paragraphs in the XML. Dynamic metadata responses may change bytes. Reassess the record if any fields or ranks differ. Preserve successful and failed attempts separately. Do not update a frozen record in place.
+- To check the original capture byte for byte, use `python3 scripts/availability.py --source DIRECTORY` with the files in the dated register. The original public archive contains the metadata and digests only. Keep these raw inputs and any excerpts private. Public visibility alone does not establish reuse permission.
+
+The initial PDF check used pdftotext 26.07.0 with UTF-8, splitting at page breaks. Short extracts focused on reported assignment, observed visits and contribution. Technical details, individual information and unrelated content were omitted. Some type names and durations were masked. At most 22 ranked sentences were added to each file along with selected headings and results-table labels. Y0015 had no usable passage after selection. The public line index identifies source locations. Public metadata alone cannot reproduce private sentence selection or the generative reading process.
+
 ## 2. Capture the next search
 
 The proposed schedule is quarterly and event-driven. Start from a passing checkout. Record the prior commit, reason for the run, protocol version, UTC date and responsible reviewer. Run all searches even when looking for changes since a given date. Indexes can add older papers or revise existing records.
