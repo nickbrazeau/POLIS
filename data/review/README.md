@@ -12,6 +12,10 @@ AI agents do, under [protocol 1.4](../../docs/protocol.md#independent-screening)
 
 4. **Post hoc eligibility checks.** The [separate archive](history/2026-12-26.9/checks/readings.csv) covers 109 selected records, with two readers and an adjudicator for the seven differences. These additional readers are listed [separately](history/2026-12-26.9/checks/reviewers.csv). Use the [filtered records](../../catalog/retained-records.csv) for descriptive summaries and the [comparison](../../catalog/rechecks.md) to see why the original totals differ.
 
+5. **Stricter evidence and population checks.** [Confirmation](../../catalog/confirmation.md) and [denominator readings](../../catalog/denominator-checks.md) test the available support for particular statements. A later reading can restrict what the catalog displays. The original decisions remain available for audit.
+
+6. **Additional bibliography.** [Earlier reference pairs](history/2026-12-26.18/reference/readings.csv) and [new pairs and adjudications](history/2026-12-26.21/supplementary/readings.csv) are separate from the main ledger. The [crosswalk](../../catalog/additional-screening.csv) preserves both assessments of any publication with two sources. See [how to read a result](../../docs/additional-records.md#reading-the-decisions).
+
 A decision applies to one database record. A study can have a paper, a registration and several deposits. People can [check or overturn any decision](../../CONTRIBUTING.md#check-or-overturn-a-decision).
 
 ## Reading the evidence behind a decision

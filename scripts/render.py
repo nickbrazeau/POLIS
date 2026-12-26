@@ -378,6 +378,13 @@ def evidence_summary(d):
         f"{located} of {total} eligible reports in a retrospective comparison. All indexed examples concerned vaccination. "
         "The comparison cannot establish coverage for controlled infection. "
         "The [follow-up search](catalog/reference-recovery.md) used the known gaps to revise the terms.",
+        *(["**[Additional literature](catalog/additional-review.md)** · After publication holds, "
+           f"{fmt(len(d['additional_publications']))} [provisional reports](catalog/additional-inclusions.csv) "
+           "have support from selected excerpts, including "
+           f"{fmt(sum(r['code']=='V' for r in d['additional_publications']))} on assigned vaccination and "
+           f"{fmt(sum(r['code']=='I' for r in d['additional_publications']))} on controlled infection. "
+           "A paper can reuse a study or appear in more than one version. Keep these findings separate "
+           "from the main review."] if 'additional_publications' in d else []),
         f"**[The {fmt(len(supported))} supported records](catalog/confirmed-records.csv)** include "
         f"{fmt(paths['infection'])} on controlled infection, {fmt(paths['vaccine_then_infection'])} on vaccination "
         f"followed by controlled infection and {fmt(paths['vaccine'])} on assigned vaccination alone. "
@@ -749,7 +756,7 @@ def main_catalog(d):
         '## Where to start',
         '[13 reports and their latest checks](shortlist.md) · [CSV with sources and decisions](shortlist.csv) · '
         '[Decision on every record](screening.csv). ' + who_decided(d),
-        '[Decisions and agreement](review-findings.md) · [All POLIS IDs](record-index.csv) · '
+        '[Decisions and agreement](review-findings.md) · [All POLIS IDs](all-records.csv) · [Additional publications](additional-review.md) · '
         '[Fields by record](assessments.csv) · [Eligibility rechecks](rechecks.md) · [Unresolved evidence](follow-up.csv)',
         '## What can be collated first',
         '**Managed** means controlled access. The public record describes restricted files. '

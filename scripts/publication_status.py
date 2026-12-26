@@ -418,36 +418,81 @@ FIELDS = ('publication_check', 'publication_reasons', 'notice_pmids', 'notice_ef
 CLAIM = ('notice_pmid', 'notice_effect', 'notice_action')
 
 
-def load_effects(folder, articles):
+def notice_pairs(articles, links, labels):
+    """Allow any number of distinct notices on one paper, including an incoming link only."""
+    pairs = {}
+    for row in links:
+        left, kind, right = row['pmid'], row['relationship'], row['other_pmid']
+        if kind.endswith(('Of', 'For')):
+            left, right = right, left
+            kind = kind.removesuffix('Of').removesuffix('For') + 'In'
+        if left in articles and kind in SUSPEND | CORRECTED:
+            key = (left, right)
+            pairs[key] = pairs.get(key, False) or kind in SUSPEND
+    # An indexed publication type can require a hold even without a linked notice.
+    for key in articles:
+        flag = status(labels.get(key, set()))
+        if flag in ('check correction', 'suspended'):
+            hold = flag == 'suspended'
+            if not any(k == key and decision == hold for (k, _), decision in pairs.items()):
+                pairs[key, ''] = hold
+    return pairs
+
+
+def strongest(rows):
+    """Keep the most restrictive effect for the compact views and the complete history for audit."""
+    order = ['suspend', 'unresolved', 'analysis', 'interpretation', 'editorial', 'administrative']
+    grouped = defaultdict(list)
+    for r in rows:
+        grouped[r['pmid']].append(r)
+    result = {}
+    for article, group in grouped.items():
+        checks = sorted(group, key=lambda r: (order.index(r['effect']), r['notice_pmid']))
+        primary = checks[0]
+        if len(checks) > 1:
+            primary = dict(
+                primary,
+                action=' '.join(
+                    ('PMID ' + r['notice_pmid'] if r['notice_pmid'] else 'Indexed status')
+                    + ' · '
+                    + r['action']
+                    for r in checks
+                ),
+            )
+        result[article] = primary
+    return result
+
+
+def load_effects(folder, articles, links, labels):
     """The historical decisions stay available even when a notice prevents use."""
     from catalog import public_url
 
     rows = b.rows(folder / 'impact.csv', IMPACT)
-    effects = indexed(rows, 'pmid')
-    expected = {r['pmid']: r for r in articles if r['relationship'] in ('ErratumIn', 'ExpressionOfConcernIn')}
+    expected = notice_pairs(articles, links, labels)
+    keys = {(r['pmid'], r['notice_pmid']) for r in rows}
     require(
-        len({r['notice_pmid'] for r in rows}) == len(rows) and effects.keys() == expected.keys(),
+        len(rows) == len(keys) and keys == expected.keys(),
         'Unreviewed or repeated inclusion notice',
     )
     for r in rows:
-        key = r['pmid']
-        source = expected[key]
+        hold = expected[r['pmid'], r['notice_pmid']]
         kind = r['effect']
         evidence = r['evidence']
         require(
-            source['other_pmid'] == r['notice_pmid']
+            (not r['notice_pmid'] or re.fullmatch('[1-9][0-9]*', r['notice_pmid']))
             and public_url(r['url'])
             and r['action']
             and r['locator']
             and b.identifiers(r)
-            and r['doi']
+            and (r['doi'] or evidence == 'PubMed metadata')
             and r['checked_on'] == CUTOFF.isoformat(),
             'Invalid notice source',
         )
         require(
             kind in ('administrative', 'editorial', 'analysis', 'interpretation', 'suspend', 'unresolved')
-            and (kind == 'suspend') == (source['relationship'] == 'ExpressionOfConcernIn')
-            and (kind == 'unresolved') == (evidence == 'PubMed metadata'),
+            and (kind == 'suspend') == hold
+            and (kind != 'unresolved' or evidence == 'PubMed metadata')
+            and (evidence != 'PubMed metadata' or kind in ('unresolved', 'suspend')),
             'Invalid notice effect',
         )
         require(
@@ -460,7 +505,7 @@ def load_effects(folder, articles):
             )
         else:
             require(ref.sha(r['response_sha256']) and public_url(r['response_url']), 'Missing notice capture')
-    return effects
+    return rows
 
 
 def attach(d, root):
@@ -472,8 +517,8 @@ def attach(d, root):
     articles = {
         x['identifier'] for x in d['assessments'] if x['database'] == 'PubMed' and x['outcome'] == 'include'
     }
-    effects = load_effects(folder, [r for r in prior if r['pmid'] in articles])
-    for x in prior + b.rows(root / 'reading-list/relations.csv', RELATIONS):
+    links = prior + b.rows(root / 'reading-list/relations.csv', RELATIONS)
+    for x in links:
         k = x['pmid']
         field = x['relationship']
         labels[k].add(field)
@@ -485,6 +530,8 @@ def attach(d, root):
                 related[x['other_pmid']].add(k)
     for x in b.rows(folder / 'classifications.csv', CATEGORIES):
         labels[x['pmid']].add(x['classification'])
+    assessments = load_effects(folder, articles, links, labels)
+    effects = strongest(assessments)
     for row in d['assessments']:
         pmid = row['identifier'] if row['database'] == 'PubMed' else ''
         item = effects.get(pmid, {})
@@ -520,7 +567,7 @@ def attach(d, root):
         reasons = list(dict.fromkeys(warnings[k] for k in r['claim_ids'] if k in warnings))
         if reasons:
             r['population_context'] += ' · ' + ' '.join(reasons).rstrip('.')
-    d['publication_effects'] = list(effects.values())
+    d['publication_effects'] = assessments
 
 
 def impact_report(d):
@@ -530,7 +577,7 @@ def impact_report(d):
         [
             [
                 f'[{r["pmid"]}](https://pubmed.ncbi.nlm.nih.gov/{r["pmid"]}/)',
-                f'[{r["notice_pmid"]}]({r["url"]})',
+                f'[{r["notice_pmid"] or "Indexed status"}]({r["url"]})',
                 r['evidence'],
                 r['effect'],
                 r['action'],

@@ -6,7 +6,7 @@ POLIS maps public evidence on longitudinal human responses to controlled influen
 
 **Public evidence map** · AI agents searched, screened and wrote this edition, and they also act as its reviewers. **No person has checked their decisions.** This repository contains aggregate metadata and review tools. Participant-level values remain outside the repository.
 
-**[Start with the supported records](catalog/confirmation.md)** · [Challenge studies with public data](catalog/shortlist.md) · [Search gaps](catalog/reference-coverage.md) · [Additional records](catalog/additional-sources.md) · [Publication notices](catalog/publication-status.md) · [Full review findings](catalog/review-findings.md) · [All screening decisions](catalog/screening.csv) · [Compare source coverage](catalog/host-inventory.csv) · [Open the offline catalog](catalog/index.html)
+**[Start with the supported records](catalog/confirmation.md)** · [Challenge studies with public data](catalog/shortlist.md) · [Search gaps](catalog/reference-coverage.md) · [Additional literature](catalog/additional-review.md) · [Publication notices](catalog/publication-status.md) · [Full review findings](catalog/review-findings.md) · [All screening decisions](catalog/screening.csv) · [Compare source coverage](catalog/host-inventory.csv) · [Open the offline catalog](catalog/index.html)
 
 The public data list holds 13 reports. Nine concern controlled infection, and four concern assigned vaccination. The [later checks](catalog/shortlist.md) set aside six reports. Two series have any sample rows supported by both the report and the deposit decisions. Eleven of the 13 have a public sample sheet with repeated visits under the same label. Nobody has confirmed that each label is one person. The other two still need a confirmed key to people and visits.
 
@@ -25,6 +25,8 @@ The public data list holds 13 reports. Nine concern controlled infection, and fo
 
 **[Search coverage is limited](catalog/reference-coverage.md).** The original search and its supplementary routes found 7 of 73 eligible reports in a retrospective comparison. All indexed examples concerned vaccination. The comparison cannot establish coverage for controlled infection. The [follow-up search](catalog/reference-recovery.md) used the known gaps to revise the terms.
 
+**[Additional literature](catalog/additional-review.md)** · After publication holds, 473 [provisional reports](catalog/additional-inclusions.csv) have support from selected excerpts, including 471 on assigned vaccination and 2 on controlled infection. A paper can reuse a study or appear in more than one version. Keep these findings separate from the main review.
+
 **[The 358 supported records](catalog/confirmed-records.csv)** include 90 on controlled infection, 20 on vaccination followed by controlled infection and 248 on assigned vaccination alone. Two additional AI readings and an adjudicator checked study assignment, repeated observations and direct evidence. A [later population check](catalog/denominator-checks.md) found the same pathway in 302 records. Use the `group_check` column to identify discordant or mixed groups.
 
 **[Check the population counts](docs/count-scope.md) before using a number.** Of the supported records, 50 have a retained count of people who received the intervention, 31 have a count of people measured repeatedly and 22 have both. Blank fields indicate unresolved evidence or scope. Several records can describe the same people.
@@ -39,7 +41,7 @@ The public data list holds 13 reports. Nine concern controlled infection, and fo
 
 [AI use and responsibilities](docs/ai-and-governance.md) · [Assessment of the work plan](docs/plan-review.md) · [Protocol v2 draft](docs/protocol-v2-draft.md) · [AI screening and priorities](docs/ai-screening.md)
 
-[Browse all POLIS IDs](catalog/record-index.csv) · [See the collation plan](docs/open-data-plan.md) · [Check review progress](catalog/review-progress.md) · [Read the protocol](docs/protocol.md)
+[Browse all POLIS IDs](catalog/all-records.csv) · [See the collation plan](docs/open-data-plan.md) · [Check review progress](catalog/review-progress.md) · [Read the protocol](docs/protocol.md)
 
 ## Which studies qualify?
 
@@ -51,9 +53,10 @@ The public data list holds 13 reports. Nine concern controlled infection, and fo
 | --- | --- |
 | Distinguish recorded enrollment from people measured repeatedly | [Who was counted](catalog/denominator-checks.md), [individual audit results](catalog/denominator-checks.csv) and [study-level definitions](catalog/populations.md) |
 | Check study assignment and repeated observations | [Criteria and results](catalog/confirmation.md), [all codes and reasons](catalog/confirmation.csv) and [the narrower export](catalog/confirmed-records.csv) |
+| Inspect additional publications | [Findings](catalog/additional-review.md), [supported reports](catalog/additional-inclusions.csv), [publication alerts](catalog/additional-alerts.csv) and [all decisions](catalog/additional-screening.csv) |
 | Examine decisions and extracted fields | [Findings and agreement](catalog/review-findings.md), [all assessments](catalog/assessments.csv) and [unresolved evidence](catalog/follow-up.csv) |
 | Check whether the registry posted outcome values | [ClinicalTrials.gov checks](catalog/trial-results.md) and [all 232 trial records](catalog/trial-results.csv) |
-| Check which references might overlap | [All identifiers](catalog/record-index.csv) and [shared trial or resource identifiers](catalog/shared-identifiers.csv) and [explicit publication citations](catalog/publication-links.csv) |
+| Check which references might overlap | [All identifiers](catalog/all-records.csv) and [shared trial or resource identifiers](catalog/shared-identifiers.csv) and [explicit publication citations](catalog/publication-links.csv) |
 | Find a study and follow the evidence | [Study index](catalog/study-index.csv) or [evidence by study ID](catalog/evidence.md) |
 | See what is available and what still needs checking | [Release ledger](data/releases.csv), [priority worklist](catalog/collation.csv) and [coverage figure](catalog/figure-1.svg) |
 | Check coverage, selection, assay details and access | [Study and release appraisals](catalog/appraisals.md), [pairings](catalog/appraisals.csv) and [record and group checks](catalog/field-checks.csv) |

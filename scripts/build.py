@@ -19,6 +19,7 @@ import host_extension
 import host_inventory
 import reference_coverage
 import supplementary_records
+import supplementary_review
 import registry_audit
 import confirmation
 import denominators
@@ -82,6 +83,15 @@ def checksums(outputs):
 def products(d):
     svg = render_figure(d)
     queue, _ = reconcile(d)
+    supplement = {}
+    if d.get('assessments'):
+        state = supplementary_records.verify(d, queue)
+        supplement.update(supplementary_records.products(d, queue, state))
+        if d['snapshot'].get('supplementary_version') != supplementary_review.BASE.parent.name:
+            raise ValueError('Missing supplementary reading archive version')
+        readings, batches = supplementary_review.published(d, state)
+        supplement.update(supplementary_review.products(d, readings, batches))
+        d = {**d, **supplementary_review.display(readings)}
     out = {
         'README.md': front_page(d, (ROOT / 'README.md').read_text(encoding='utf-8')),
         'catalog/figure-1.svg': svg,
@@ -115,7 +125,7 @@ def products(d):
         out.update(host_extension.products(d))
         out.update(host_inventory.products(d))
         out.update(reference_coverage.products(d, queue))
-        out.update(supplementary_records.products(d, queue))
+        out.update(supplement)
     out['catalog/SHA256SUMS'] = checksums(out)
     return out
 

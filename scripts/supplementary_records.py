@@ -139,12 +139,12 @@ def versions(items, edges):
         if len(keys) < 2:
             continue
         require(len(keys) == 2 and all(items[k]['pmid'] for k in keys), 'Unresolved DOI collision')
-        a, c = sorted(keys, key=int)
-        require(
-            any((x, 'UpdateIn', y) in links and (y, 'UpdateOf', x) in links for x, y in ((a, c), (c, a))),
-            'Unexplained shared DOI',
-        )
-        shared[doi] = (a, c)
+        a, c = keys
+        directed = [
+            (x, y) for x, y in ((a, c), (c, a)) if (x, 'UpdateIn', y) in links and (y, 'UpdateOf', x) in links
+        ]
+        require(len(directed) == 1, 'Unexplained shared DOI or ambiguous version order')
+        shared[doi] = directed[0]
     return shared
 
 

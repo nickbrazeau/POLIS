@@ -3,7 +3,7 @@
 
 [All source listings](host-inventory.csv) · [First file](host-sources.md) · [Supplement](host-extension.md) · [Pairing checks](host-appraisals.csv)
 
-**2026-12-26.20** · [Download the list](shortlist.csv) · [Sample counts](../data/review/sample_sheets.csv) · [How the list was made](../docs/ai-screening.md) · [All records](screening.csv)
+**2026-12-26.21** · [Download the list](shortlist.csv) · [Sample counts](../data/review/sample_sheets.csv) · [How the list was made](../docs/ai-screening.md) · [All records](screening.csv)
 
 This list prioritizes visit coverage. The original reading order predates the later checks. AI agents made the decisions. No person has checked them.
 

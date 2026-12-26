@@ -112,6 +112,23 @@ def pointers(value, total):
     )
 
 
+def evidence_locations(lines):
+    locations = defaultdict(dict)
+    for row in lines:
+        locations[row['report_id']][row['line']] = row['locator']
+    return locations
+
+
+def check_positive(row, locations):
+    # The two claims may share a line. An index label or an availability note supports neither.
+    for field in ('lines', 'repeat_lines'):
+        evidence = [locations.get(k, '') for k in row[field].split('|')]
+        require(
+            any('sentence' in location or (field == 'lines' and location == 'Title') for location in evidence),
+            'Positive reading lacks substantive evidence for ' + field,
+        )
+
+
 def reconcile(articles, occurrences, files, readings, assigned):
     """Masking and chronology can be checked. A digest alone cannot prove independence."""
     selected = {k for k, v in articles.items() if v['selected'] == 'yes'}
@@ -361,10 +378,15 @@ def verify(folder=BASE):
     )
     articles, occurrences = verify_sources(folder, start)
     files = indexed(b.rows(folder / 'files.csv', FILES), 'report_id')
-    verify_material(files, b.rows(folder / 'lines.csv', POINTERS), start)
+    lines = b.rows(folder / 'lines.csv', POINTERS)
+    verify_material(files, lines, start)
     votes = b.rows(folder / 'readings.csv', READINGS)
     require(all(read_time(row['submitted_utc']) <= end for row in votes), 'Late reading after freeze')
     panel = reconcile(articles, occurrences, files, votes, start)
+    locations = evidence_locations(lines)
+    for row in votes:
+        if decision(row['code']) == 'eligible':
+            check_positive(row, locations[row['report_id']])
     require(
         panel == b.rows(folder / 'panel.csv', b.PANEL) and b.fingerprint(folder) == lock['reference_digest'],
         'Bibliography decisions do not match the locked panel',

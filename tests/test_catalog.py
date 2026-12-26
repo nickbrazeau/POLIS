@@ -365,7 +365,16 @@ class Output(unittest.TestCase):
             r'<script type="application/json" id="catalog-data">(.*?)</script>', page, re.S
         )[1]
         self.assertEqual(json.loads(literal), json.loads(self.files['catalog/polis.json']))
-        self.assertEqual(json.loads(literal), compact(DATA))
+        embedded = json.loads(literal)
+        exports = {
+            'additional_publications': 'additional-inclusions',
+            'additional_comparison': 'additional-comparison',
+        }
+        for prop, name in exports.items():
+            rows = embedded.pop(prop)
+            self.assertTrue(rows)
+            self.assertEqual(build.as_csv(tuple(rows[0]), rows), self.files[f'catalog/{name}.csv'])
+        self.assertEqual(embedded, compact(DATA))
         self.assertNotRegex(page, r'<(?:link|script|img)\s+[^>]*(?:src|href)="https?://')
         self.assertNotRegex(page, r'@@[A-Z]+@@')
 

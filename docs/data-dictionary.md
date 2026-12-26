@@ -6,6 +6,10 @@ The [main tables](../data/README.md) hold the curated records. The [review folde
 
 ## Keys and relationships
 
+Use [all-records.csv](../catalog/all-records.csv) for the complete POLIS ID list. Its `review` column separates main records from supplemental publication addresses. The earlier [record-index.csv](../catalog/record-index.csv) keeps its original membership. Supplementary reports can share a trial with each other or with an earlier address. The additional addresses start at P0744. They cannot supply main inclusion counts, which remain blank on these rows.
+
+`address_status` describes the ID. `publication_status` lists the indexed status of its active sources. `flagged_publications` identifies affected PMIDs and `suspended_pmids` specifies the subset withheld from reuse. For example, P0348 is still an address for locating historical evidence and its publication remains suspended. The [supplementary column guide](additional-records.md#reading-the-decisions) explains the distinctions between publication mentions, extracted registrations, candidate links and actual earlier study IDs.
+
 | File | Unit and primary key | Interpretation |
 | --- | --- | --- |
 | [Studies](../data/studies.csv) | Evidence record, `polis_id` | A persistent ID such as `P0001`. It can refer to a study, study family, combined analysis or lead. Gaps are intentional. `year_basis` identifies the origin of the year. `scope_check` and `scope_sources` track remaining eligibility questions. |

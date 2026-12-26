@@ -18,6 +18,7 @@ from materials import private
 import publication_status as status
 from screening import reconcile, as_csv
 import supplementary_records as records
+from supplementary_review import abstract_status
 
 ALERTS = ('pmid', 'change')
 OUTPUT = ('url', 'fetched_utc', 'sha256', 'archived_sha256', 'items')
@@ -75,6 +76,7 @@ def group(rows, fields):
 
 def changes(state, folder, live=False, fetch=request):
     source = state['integrity']
+    availability = abstract_status(state)
     logs = {x['url']: x for x in source['receipts'].values()}
     links = group(source['links'], ('relationship', 'other_pmid'))
     tags = group(source['claims'], ('classification',))
@@ -102,6 +104,8 @@ def changes(state, folder, live=False, fetch=request):
             if key in files:
                 expected = files[key]
                 captured = state['records'][key]
+                if bool(record['abstract']) != (availability[key] != 'no source abstract'):
+                    delta.append('abstract availability')
                 if (
                     status.selected_digest(record) != captured['selected_fields_sha256']
                     or '|'.join(record['registry']) != captured['registries']

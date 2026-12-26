@@ -52,6 +52,17 @@ class AdditionalBibliography(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'collision'):
             s.versions({**items, 'other': items[keys[0]]}, links)
 
+    def test_version_labels_follow_corrected_links_not_numeric_order(self):
+        items = {pmid: dict(pmid=pmid, doi='same') for pmid in ('2', '16')}
+        links = [
+            dict(pmid='16', relationship='UpdateIn', other_pmid='2'),
+            dict(pmid='2', relationship='UpdateOf', other_pmid='16'),
+        ]
+        self.assertEqual(s.versions(items, links), {'same': ('16', '2')})
+        both = links + [dict(x, pmid=x['other_pmid'], other_pmid=x['pmid']) for x in links]
+        with self.assertRaisesRegex(ValueError, 'ambiguous version order'):
+            s.versions(items, both)
+
     def test_identical_dates_not_required_for_coverage(self):
         future = [r for r in self.rows if int(r['year']) > 2026]
         self.assertEqual(len(future), 16)

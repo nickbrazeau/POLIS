@@ -394,6 +394,50 @@ def verify(page, width, deep=False):
     page.locator('#results [data-open="P0001"]').first.click()
     assert 'Pro00006750' in page.locator('#detailBody').text_content()
     page.locator('#close').click()
+    tab('additional')
+    newly = DATA['additional_publications']
+    comparisons = DATA['additional_comparison']
+    assert rows() == 50 and page.locator('#filter0').input_value() == 'Additional reports'
+    assert int(page.locator('#counter b').inner_text()) == len(newly)
+    assert len({r['polis_id'] for r in newly}) == len(newly)
+    reference = newly[0]
+    if deep:
+        with save('#export').open(encoding='utf-8-sig', newline='') as handle:
+            selected = list(csv.DictReader(handle))
+        with (ROOT / 'catalog/additional-inclusions.csv').open(encoding='utf-8', newline='') as handle:
+            assert selected == list(csv.DictReader(handle))
+    page.locator('#later').click()
+    assert newly[50]['polis_id'] in page.locator('#results tbody tr').first.inner_text()
+    search(reference['file_id'])
+    assert rows() == 1
+    page.locator(f'#results [data-open="{reference["polis_id"]}"]').first.click()
+    assert reference['file_id'] in page.locator('#detailBody').inner_text()
+    assert page.locator('#detailBody a').first.get_attribute('href') == reference['url']
+    assert 'provisional ID' in page.locator('#detailBody').inner_text()
+    layout()
+    page.keyboard.press('Escape')
+    page.locator('#reset').click()
+    page.locator('#filter4').select_option('check correction')
+    assert int(page.locator('#counter b').inner_text()) == sum(
+        r['publication_status']=='check correction' for r in newly
+    )
+    page.locator('[data-preset="recheck"]').click()
+    assert rows() == sum(r['decision']=='eligible' and r['main_status']!='include' for r in comparisons) == 4
+    assert 'E0009' in page.locator('#results').inner_text()
+    page.locator('#results details summary').first.click()
+    assert 'First ·' in page.locator('#results').inner_text()
+    layout()
+    page.locator('[data-preset="compared"]').click()
+    assert int(page.locator('#counter b').inner_text()) == len(comparisons)
+    assert '119 comparable decisions and 30 unavailable' in page.locator('body').inner_text()
+    if deep:
+        with save('#export').open(encoding='utf-8-sig', newline='') as handle:
+            selected = list(csv.DictReader(handle))
+        with (ROOT / 'catalog/additional-comparison.csv').open(encoding='utf-8', newline='') as handle:
+            assert selected == list(csv.DictReader(handle))
+        page.goto(CATALOG+'#'+reference['polis_id'])
+        assert page.locator('#drawerid').inner_text().startswith(reference['polis_id'])
+        page.keyboard.press('Escape')
     tab('files')
     inventory = DATA['host_inventory']
     def totals():

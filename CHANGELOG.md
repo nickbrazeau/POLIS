@@ -1,5 +1,11 @@
 # Release history
 
+## 2026-12-26.21 · Complete the additional bibliography and retain the original decisions
+
+- Reconcile [20,925 new readings](catalog/additional-review.md) on 10,149 publications, including 627 adjudications. Retain the 343 earlier external pairs outside the main ledger. Of 474 eligible publications across those two groups, one was retracted. The 473 [provisional addresses](catalog/additional-inclusions.csv) comprise 471 vaccine reports and two controlled infection reports.
+- Separate [149 earlier overlaps](catalog/additional-comparison.csv) into 119 comparable decisions and 30 unavailable originals. Preserve the [7 of 73 search result](catalog/reference-coverage.md), all later corrections and the original screening flow.
+- Flag the 338 new PubMed records with no source abstract separately from the 1,515 where the passage selector retained no sentence. Verify the [source files and readings](docs/additional-records.md) and publish the [phase assessment plan](docs/challenge-phases.md) separately from results.
+
 ## 2026-12-26.20 · Reconcile additional publications and check retractions, corrections and versions
 
 - Identify [11,409 publications](catalog/additional-sources.md) across the two follow-up searches and earlier bibliographies. Preserve 917 main matches, 343 earlier external pairs and 10,149 new assignments. Reproduce both the original 492 files and all new masked files from local source responses.

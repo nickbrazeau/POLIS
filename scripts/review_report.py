@@ -151,7 +151,7 @@ def findings(d):
     sources = Counter(r['database'] for r in rows)
     body = [
         GENERATED + '# What the full-evidence review found',
-        '[All assessments](assessments.csv) · [Open questions](follow-up.csv) · [Every POLIS ID](record-index.csv) · [Shared identifiers](shared-identifiers.csv) · [Registry result tables](trial-results.md) · [Selection flow](review-progress.md)',
+        '[All assessments](assessments.csv) · [Open questions](follow-up.csv) · [Every POLIS ID](all-records.csv) · [Shared identifiers](shared-identifiers.csv) · [Registry result tables](trial-results.md) · [Selection flow](review-progress.md)',
         f'**Each of the {fmt(len(rows))} advanced records received two AI readings. No person checked the decisions.** '
         f'Their work covers {fmt(sources["PubMed"])} PubMed records, {fmt(sources["ClinicalTrials.gov"])} ClinicalTrials.gov records and '
         f'{fmt(len(rows) - sources["PubMed"] - sources["ClinicalTrials.gov"])} other reports, registrations and deposits. '

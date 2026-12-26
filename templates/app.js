@@ -5,6 +5,13 @@ const stats = db.metrics;
 const index = (rows, key) => Object.fromEntries(rows.map(r => [r[key], r]));
 const studies = index(db.studies, 'polis_id');
 const recordsByID = index(db.record_index || [],'polis_id');
+const newReports = db.additional_publications || [];
+const comparedReports = db.additional_comparison || [];
+const noComparison = comparedReports.filter(r=>r.comparison==='not comparable').length;
+const reportsByID = index(newReports,'polis_id');
+const needsReview = r => r.category==='main' && r.decision==='eligible' && r.main_status!=='include';
+const reportGroup = r => r.polis_id?'Additional reports':'Earlier overlaps';
+const reportTitle = r => r.pmid?'PMID '+r.pmid:'DOI '+r.doi;
 const assessed = db.assessments || [];
 const retained = assessed.filter(r=>r.retained_fields==='yes').length;
 const confirmed = assessed.filter(r=>r.confirmed_fields==='yes').length;
@@ -75,7 +82,7 @@ function paperLink(key) {
   return cite(key)+(p?sub(p.short_title)+sub([p.journal,p.published,p.doi].filter(Boolean).join(' · ')):'');
 }
 const cites = ids => `<span class="links">${ids.map(cite).join('')}</span>`;
-const links = ids => ids.map(k => `<button class="idlink" data-open="${e(k)}" title="${e(studies[k]?.name || recordsByID[k]?.name)}">${e(k)}</button>`).join('');
+const links = ids => ids.map(k => `<button class="idlink" data-open="${e(k)}" title="${e(studies[k]?.name || recordsByID[k]?.name || (reportsByID[k]?reportTitle(reportsByID[k]):k))}">${e(k)}</button>`).join('');
 const tag = name => {
   const style = ['Documented','Open','Catalogued','Read first','Included'].includes(name) ? 'good'
     : ['Watch','Candidate','Check terms','Request','Hold','Unresolved','Check linkage','Check labels','Unclear','Insufficient evidence'].includes(name) ? 'warn'
@@ -178,9 +185,9 @@ function publicationNotice(r){
     external('publication-status.md','Notice history')+'</div>';
 }
 function populationNotice(r) {
-  if(!r.notice_pmid)return '';
-  return '<div class="publication-alert"><strong>'+e(r.notice_effect==='unresolved'?'Provisional count':'Correction reviewed')+'</strong>'+
-    sub(r.notice_action)+external('https://pubmed.ncbi.nlm.nih.gov/'+r.notice_pmid+'/','Notice '+r.notice_pmid)+'</div>';
+  if(!r.notice_effect)return '';
+  return '<div class="publication-alert"><strong>'+e(r.notice_effect==='suspend'?'Suspend reuse':r.notice_effect==='unresolved'?'Provisional count':'Correction reviewed')+'</strong>'+
+    sub(r.notice_action)+(r.notice_pmid?external('https://pubmed.ncbi.nlm.nih.gov/'+r.notice_pmid+'/','Notice '+r.notice_pmid):external('publication-status.md','Indexed status'))+'</div>';
 }
 function extraction(r){
   if(r.active!=='yes')return sub('Earlier assessment superseded. Check the current queue.');
@@ -253,6 +260,39 @@ const qualification = r =>
   (r.shared_material?sub('The deposit review also used this report.'):'')+
   (r.parent_status?.length?sub(r.parent_status.join(' · ')):'')+
   (r.trial_checks?.length?sub(r.trial_checks.join(' · ')):'');
+const reportRoute = r => [...r.queries,...r.sources];
+const reportSource = r => r.category==='pair'?'New reading pair':'Earlier external pair';
+const reportVotes = r => ['first','second','adjudication'].filter(k=>r[k]).map(k=>
+  sub(fieldName(k)+' · '+r[k]+' · lines '+r[k+'_lines'])).join('');
+const reportCheck = r => (r.publication_status==='no listed flag'?e(r.publication_status):
+  '<strong>'+e(r.publication_status)+'</strong>')+
+  (r.notice_action?sub(r.notice_action)+external(r.notice_url,r.notice_pmid?'Notice '+r.notice_pmid:'Indexed status'):'')+
+  r.other_versions.map(pmid=>'<br>'+external('https://pubmed.ncbi.nlm.nih.gov/'+pmid+'/','Related version '+pmid)).join('')+
+  (r.related_notices.length?'<details><summary>Index links</summary>'+r.related_notices.map(value=>sub(value)).join('')+'</details>':'');
+const reportOverlap = r => (!r.registries.length?sub('No listed registration'):'')+
+  (r.publication_registries.length?sub('Citation')+join(r.publication_registries):'')+
+  (r.assessment_registrations.length?sub('Earlier extraction')+join(r.assessment_registrations):'')+
+  (r.possible_links.length?sub('Shared registration · verify groups')+links(r.possible_links):'');
+const reportEarlier = r => r.category==='main'?
+  (needsReview(r)?tag('Recheck')+'<br>':'')+'Main · '+e(r.main_status)+
+    sub(r.comparison)+links(r.main_ids):links([r.polis_id])+sub('Provisional report ID');
+const reportFiles = r => r.file_id.startsWith('E')?'2026-12-26.18/reference':'2026-12-26.20/reading-list';
+function showReport(r) {
+  el('drawerid').textContent=r.polis_id+'   /   individual publication';
+  el('detailBody').innerHTML=`<h2 id="detailHeading">${e(reportTitle(r))}</h2>
+    <p>${external(r.url,'Open publication')} · ${e(r.year)} · ${e(r.year_basis)}</p>
+    <p class="help">This provisional ID identifies one report. A positive reading establishes bibliographic support only. It cannot confirm a distinct study, population or data release.</p>
+    ${pairs({'DOI':e(r.doi||'—'),'Reported design':e(r.pathway),'Publication check':reportCheck(r),
+      'Routes':join(reportRoute(r)),'Possible overlap':reportOverlap(r)})}
+    <h3>${e(reportSource(r))}</h3>
+    <p>${e(r.file_id)} · ${e(r.material)} · ${e(r.basis)}</p>${reportVotes(r)}
+    <p>A slash separates assignment and repeat observation citations. Vertical bars separate numbered lines.</p>
+    <p>${external(reviewURL('data/review/history/'+reportFiles(r)+'/lines.csv'),'Line locations')} ·
+      ${external(reviewURL('docs/reference-reading.md'),'Reading criteria')} · ${external('additional-review.md','Results and limits')}</p>`;
+  if(!inspector.open)inspector.showModal();
+  inspector.scrollTop=0;
+  el('close').focus({preventScroll:true});
+}
 const views = {
   shortlist: {
     label:'Shortlist', rows:db.reading_list, noun:'reports', preset:{0:'Current list'},
@@ -324,6 +364,26 @@ const views = {
     cells:r=>[citationLabel(r)+sub('Round '+r.round),e(r.short_title || 'Title unavailable')+sub(r.level)+traceReview(r),
       tag(outcomeName(r))+sub(r.agreement)+(r.eligibility_check?sub('Recheck · '+r.eligibility_check):''),publicationNotice(r)+extraction(r),links(r.study_ids)+linkCaution(r)+
       (r.related_ids.length?' <details><summary>Shared IDs</summary>'+sub('Check overlap')+links(r.related_ids)+'</details>':'') || '—']
+  },
+  additional: {
+    label:'More papers', rows:[...newReports,...comparedReports], noun:'publications', pageSize:50,
+    preset:{0:'Additional reports'},
+    help:`<strong>Separate bibliographic screen.</strong> Additional reports have support in limited excerpts. IDs are provisional. Earlier overlaps include ${comparedReports.length-noComparison} comparable decisions and ${noComparison} unavailable earlier records. Shared trial references are leads only. Retractions and other publication holds are excluded from the new IDs.
+      ${external('additional-review.md','Methods and agreement')} · ${external('additional-screening.csv','All decisions')} · ${external('additional-alerts.csv','Notices and unchecked sources')} · ${external('all-records.csv','All POLIS IDs')}`,
+    placeholder:'Find a POLIS ID, PMID, DOI, trial or reading file',
+    filters:[filter('Both groups',reportGroup),filter('All reported designs',r=>r.pathway||'No supported design'),
+      filter('Reading source',reportSource),filter('All routes',reportRoute),filter('Publication check',r=>r.publication_status),
+      filter('Compare decisions',r=>[r.comparison,needsReview(r)?'Recheck':'']),filter('Trial overlap',r=>r.possible_links.length?'Shared registration':'No identified overlap'),
+      filter('All years',r=>r.year)],
+    heads:['Report ID or earlier decision','Publication','Bibliographic reading','Publication check','Possible overlap'],
+    keys:[r=>r.polis_id||r.main_status,'year',r=>r.pathway||r.decision,'publication_status','registries'],
+    cells:r=>[reportEarlier(r),
+      external(r.url,reportTitle(r))+sub([r.year,r.year_basis].filter(Boolean).join(' · '))+
+        (r.doi && r.pmid?sub(r.doi):'')+sub('Routes · '+reportRoute(r).join(' · ')),
+      tag(r.decision)+' '+e(r.pathway)+sub(reportSource(r)+' · '+r.file_id)+sub(r.material==='abstract'?'Selected abstract text':r.material)+
+        '<details><summary>Readings</summary>'+e(r.basis)+reportVotes(r)+
+        sub('Assignment / repeat observation lines for eligible readings')+'</details>',
+      reportCheck(r),reportOverlap(r)]
   },
   studies: {
     label:'Studies', rows:db.studies, noun:'records',
@@ -536,11 +596,12 @@ const narrow = matchMedia('(max-width:520px)');
 function setPlaceholder(){
   if(!el('search')) return;
   const short = {shortlist:'Study, ID or profile',studies:'Study or ID',counts:'Study, group or claim',releases:'Study or accession',sources:'Name or DOI',
-    files:'Series, ID or report',review:'ID, trial, title or assay',appraisals:'Study, ID or judgment',collation:'Accession or next step',history:'Author or title',trials:'Trial ID or reason',archive:'DOI or accession'};
+    files:'Series, ID or report',additional:'ID, DOI or trial',review:'ID, trial, title or assay',appraisals:'Study, ID or judgment',collation:'Accession or next step',history:'Author or title',trials:'Trial ID or reason',archive:'DOI or accession'};
   el('search').placeholder = narrow.matches && short[view] ? short[view] : views[view].placeholder;
 }
 narrow.addEventListener('change',setPlaceholder);
 function showStudy(pid){
+  if(Object.hasOwn(reportsByID,pid))return showReport(reportsByID[pid]);
   const r=studies[pid];
   if (!r) {
     const entry=recordsByID[pid];
@@ -663,7 +724,8 @@ function showMethods(){
     Two readers assessed available titles and summaries. Records retained after screening received two full-evidence readings and a third opinion on differences. A full-evidence reading can rely on partial text.
     ${fmt(db.review_status.stages.screening_excluded)} records were excluded on title and summary, and ${fmt(db.review_status.stages.full_attempt_recorded)} were read on full evidence.
     ${fmt(db.review_status.included)} are included. ${fmt(db.review_status.stages.unclear)} are unclear and ${fmt(db.review_status.stages.unavailable)} lack enough evidence. Sensitivity is unknown.</p>
-    <p><button class="linkbutton" data-tab="review">Browse the full review</button> · ${external('review-findings.md','Evidence and agreement')} · ${external('record-index.csv','Index of all POLIS IDs')} · ${external('rechecks.md','Eligibility rechecks')}</p>
+    <p><button class="linkbutton" data-tab="review">Browse the full review</button> · ${external('review-findings.md','Evidence and agreement')} · ${external('all-records.csv','Index of all POLIS IDs')} · ${external('rechecks.md','Eligibility rechecks')}</p>
+    <p>The original search found 7 of 73 eligible reports in an external comparison. Its sensitivity for the wider literature is unknown. The separate <button class="linkbutton" data-tab="additional">bibliographic screen</button> identified ${fmt(newReports.length)} additional reports after publication holds. ${external('reference-coverage.md','Retrieval test')} · ${external('additional-review.md','Additional findings')}</p>
     <p>The <button class="linkbutton" data-tab="shortlist">${currentReports.length} shortlisted reports</button> are a starting point. They have the best-labeled open series that we know.</p>
     <p>The screening CSV gives the decision for every record. The ${external(reviewURL('data/review/README.md'),'review folder guide')} explains the columns and the vote ledger. Trial and repository notes are preliminary. See the ${external(reviewURL('docs/vaccination.md'),'vaccine screening examples')} and ${external(reviewURL('data/README.md'),'data and access definitions')}.</p>
     <h3>Repository decisions</h3>${pairs(stats.repository_decisions)}
@@ -760,16 +822,22 @@ const fileStats=['First file','Vaccine supplement','No local rows'].map((label,i
   hostSources.filter(r=>r.local_file===label).length,['first file sources','supplement sources','without rows'][i],
   'files',['firstFile','extraFile','noFile'][i]
 ]);
+const additionalStats=[
+  [newReports.length,'additional reports','additional','added'],
+  [comparedReports.length,'earlier overlaps','additional','compared'],
+  [comparedReports.filter(needsReview).length,'for recheck','additional','recheck']
+];
 const presets={
+  added:{0:'Additional reports'},compared:{0:'Earlier overlaps'},recheck:{0:'Earlier overlaps',5:'Recheck'},
   firstFile:{0:'First file'},extraFile:{0:'Vaccine supplement'},noFile:{0:'No local rows'},
   included:{0:'Included'}, open:{0:'Dataset',1:'Open'}, documented:{0:'Documented'},
   challenge:{1:'Challenge'}, vaccine:{1:'Vaccine'}
 };
 function showStats(name) {
-  const group=['shortlist','files'].includes(name)?name:'catalog';
+  const group=['shortlist','files','additional'].includes(name)?name:'catalog';
   if(el('stats').dataset.group===group)return;
   el('stats').dataset.group=group;
-  const values=group==='shortlist'?shortlistStats:group==='files'?fileStats:catalogStats;
+  const values=group==='shortlist'?shortlistStats:group==='files'?fileStats:group==='additional'?additionalStats:catalogStats;
   el('stats').innerHTML=values.map(([n,label,tab,preset])=>
     `<button data-tab="${tab}" data-preset="${preset}"><b>${n}</b><span>${label}</span></button>`).join('');
 }
@@ -806,6 +874,11 @@ function openLocation(){
   const fragment=canonical(location.hash.slice(1));
   if(fragment==='main')return;
   if(inspector.open)inspector.close();
+  if(Object.hasOwn(reportsByID,fragment)){
+    changeView('additional');
+    showStudy(fragment);
+    return;
+  }
   const isRecord=Object.hasOwn(recordsByID,fragment);
   changeView(Object.hasOwn(views,fragment)?fragment:Object.hasOwn(studies,fragment)?'studies':isRecord?'review':'shortlist');
   if(Object.hasOwn(studies,fragment)||isRecord)showStudy(fragment);
