@@ -64,6 +64,19 @@ The public digest cannot establish that a quotation was interpreted correctly. P
 
 Run `python3 scripts/registry_audit.py` to compare all 232 archived projections with ClinicalTrials.gov. The command uses ten identifiers per request, rejects missing or extra responses and reports changed records. `--out .work/trial-check.csv` saves a new dated capture with no measurement values. The [offline index](../data/review/history/2026-12-26.11/registries/index.csv) records field counts and digests. Treat later changes as a new comparison and retain the original projection. See the [result rules](../catalog/trial-results.md).
 
+### Verify the symptom workbook
+
+The [P0024 workbook check](../catalog/symptom-coverage.md) has a [dated source register](../data/review/history/2026-12-26.26/symptoms/verification.json). The collection and item are separate citations to one public workbook. The script checks both versions, their relationship and the terms shown in their metadata. It checks the workbook bytes before reading the grid and reports no participant labels or values.
+
+```sh
+python3 scripts/symptom_coverage.py --check
+python3 scripts/symptom_coverage.py --replay
+```
+
+The first command verifies only the published summary and input list. The second reads six public metadata records and one workbook into memory. It compares the reviewed fields, checks the pinned SHA-256 digest, verifies the block layout and counts finite numeric observations. This does not verify the original data collection or the meaning of zeros. A change to an API counter can alter the response digest without changing the reviewed fields. For an exact byte comparison against the original capture, use `--cache DIRECTORY` with the seven filenames listed in the register.
+
+If the file, terms or version changed, retain the old record. Review the changed source separately before publishing a new comparison. Keep copies of original files and API responses out of Git. The original vote files and count definitions remain fixed.
+
 ## 2. Capture the next search
 
 The proposed schedule is quarterly and event-driven. Start from a passing checkout. Record the prior commit, reason for the run, protocol version, UTC date and responsible reviewer. Run all searches even when looking for changes since a given date. Indexes can add older papers or revise existing records.

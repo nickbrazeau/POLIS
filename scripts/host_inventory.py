@@ -3,6 +3,7 @@
 from catalog import indexed, require
 import denominators
 import host_data as host
+import symptom_coverage as symptoms
 from host_extension import decision
 from screening import as_csv
 
@@ -58,7 +59,7 @@ COLUMNS = (
 OTHER = {
     '10.17863/cam.126036': 'Unresolved study population. Review possible overlap with the other linked records before attributing rows.',
     '10.6084/m9.figshare.c.4181237': 'Collection record with unclear population. Check the individual files and contributors separately.',
-    '10.6084/m9.figshare.c.7265209': 'Collection and individual listing both point to P0024. Check for overlapping files before counting observations.',
+    symptoms.PARENT: 'One member, the P0024 version 3 item. The collection adds no separate workbook. See symptom-coverage.md.',
 }
 
 
@@ -122,6 +123,9 @@ def build(d, base=host.FROZEN):
         )
         if acc == 'FR-FCM-Z2NZ':
             note = 'Current metadata unconfirmed. ' + note
+        if acc == symptoms.ITEM:
+            note = ('One daily symptom workbook checked separately. Eight labels over eight days. '
+                    'No individual crosswalk established. Collection links the same file. See symptom-coverage.md for terms.')
         if acc == 'GSE30550':
             note = 'Overlaps a subset already represented in GSE73072. Never count the two releases together.'
         if not kept:
@@ -135,6 +139,8 @@ def build(d, base=host.FROZEN):
             details = 'Public file checked' if data else 'Review record only'
         if acc == 'FR-FCM-Z2NZ':
             details = 'Metadata unconfirmed'
+        if acc in (symptoms.PARENT, symptoms.ITEM):
+            details = 'Public symptom file checked' if acc == symptoms.ITEM else 'Collection membership checked'
         totals = {
             k: int(data[k]) if data and data['status'] == 'linked' else None
             for k in ('labels', 'strict_samples', 'strict_labels', 'genes')

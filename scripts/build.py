@@ -23,6 +23,7 @@ import supplementary_records
 import supplementary_review
 import phases
 import repetition
+import symptom_coverage
 import registry_audit
 import confirmation
 import denominators
@@ -103,6 +104,7 @@ def products(d):
             raise ValueError('Missing within-person evidence version')
         d['repeat_review'] = repetition.published(phase_rows)
         supplement.update(repetition.products(d, d['repeat_review'], phase_rows))
+        supplement.update(symptom_coverage.products(d))
         supplement.update(supplementary_review.products(d, readings, batches))
         if d['snapshot'].get('collection_version') != host_collection.BASE.parent.name:
             raise ValueError('Missing collection archive version')

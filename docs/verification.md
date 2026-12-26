@@ -1,10 +1,12 @@
 # Verification and maintenance record
 
-**Edition 2026-12-26.25 · 26 December 2026 UTC** · [Changes](../CHANGELOG.md) · [Reporting gaps](reporting.md) · [Running the checks](update.md)
+**Edition 2026-12-26.26 · 26 December 2026 UTC** · [Changes](../CHANGELOG.md) · [Reporting gaps](reporting.md) · [Running the checks](update.md)
 
 The edition is a proposed amendment to a public evidence map. A clean rebuild establishes that the files agree. It does not verify every factual judgment in them. Only AI agents have voted. There is no prospective registration, human sign-off, release DOI or blanket permission for reuse.
 
 ## Checks added on 26 December
+
+- Reproduce [P0024 workbook coverage](../catalog/symptom-coverage.md) twice, first using the seven original responses checked against their digests and then by retrieving the six public metadata records and one file again. Compare its SHA-256 digest before parsing. Check the eight blocks, eight category labels, eight day columns and 512 numeric cells. The comparison checks structure only. Neither the source labels nor the scores are part of this edition.
 
 - Rebuild [explicit repetition evidence](../catalog/repeat-evidence.md) from 372 readings. Verify the local plan, the earlier inputs, time order, digests, required adjudication and source lines. An independent AI check reproduced the 24 of 55 selections, the 19 supported by both readers and the six with counts. Removing the underlying full-stage decisions removed entries from both the [index](../catalog/controlled-index.csv) and the explicit subset while preserving the 178 historical readings per initial reader. Test the filters for 24, 23, 19, six and four records, including the downloaded case keys. Review [five overlaps](reconciliation.md) separately.
 

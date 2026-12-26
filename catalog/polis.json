@@ -55,7 +55,7 @@
     }
   },
   "snapshot": {
-    "version": "2026-12-26.25",
+    "version": "2026-12-26.26",
     "reviewed_utc": "2026-12-26",
     "title": "POLIS influenza challenge and vaccination catalog",
     "scope": "Longitudinal human host response to controlled influenza infection or trial-assigned influenza vaccination",
@@ -78,6 +78,7 @@
     "publication_check_version": "2026-12-26.22",
     "collection_version": "2026-12-26.23",
     "repetition_version": "2026-12-26.25",
+    "workbook_version": "2026-12-26.26",
     "other_reads": 0
   },
   "ai_reading": null,
@@ -241926,7 +241927,7 @@
       ],
       "role": "Companion",
       "listed_access": "Open",
-      "access_evidence": "Metadata checked",
+      "access_evidence": "Public symptom file checked",
       "analysis": "Undetermined",
       "redistribution": "Undetermined",
       "terms_url": "https://doi.org/10.6084/m9.figshare.25954900",
@@ -241959,7 +241960,7 @@
       "parent_status": [],
       "trial_checks": [],
       "plan_status": "",
-      "note": "Version 3 includes a daily symptom score workbook. Check the correction and the subset against the registry."
+      "note": "One daily symptom workbook checked separately. Eight labels over eight days. No individual crosswalk established. Collection links the same file. See symptom-coverage.md for terms."
     },
     {
       "accession": "10.6084/m9.figshare.c.4181237",
@@ -242014,7 +242015,7 @@
       ],
       "role": "Review record",
       "listed_access": "Unconfirmed",
-      "access_evidence": "Review record only",
+      "access_evidence": "Collection membership checked",
       "analysis": "Undetermined",
       "redistribution": "Undetermined",
       "terms_url": "",
@@ -242047,7 +242048,7 @@
       "parent_status": [],
       "trial_checks": [],
       "plan_status": "",
-      "note": "Collection and individual listing both point to P0024. Check for overlapping files before counting observations."
+      "note": "One member, the P0024 version 3 item. The collection adds no separate workbook. See symptom-coverage.md."
     },
     {
       "accession": "E-MTAB-13041",

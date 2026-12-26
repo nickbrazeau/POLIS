@@ -1,5 +1,10 @@
 # Release history
 
+## 2026-12-26.26 · Verify the P0024 symptom workbook and resolve a collection overlap
+
+- Trace the [two Figshare citations](catalog/symptom-coverage.md) to one workbook and reproduce the structural counts using its original bytes and a second live retrieval. Keep the unversioned citations and versioned source links, publication correction, estimated trial enrollment and paper subset distinct. Distinguish the DOI license fields from the empty API fields.
+- Add [offline and online checks](docs/update.md#verify-the-symptom-workbook) for the aggregate, links and input digests. Keep all original scores and participant labels outside Git. The host expression files and original decisions are unchanged.
+
 ## 2026-12-26.25 · Distinguish individual follow-up from serial group observations
 
 - Read the same 178 files against a [narrower question](docs/repeat-evidence.md). Two AI agents judged each file separately and a third resolved the 16 differences. [Of 55 conservative records](catalog/repeat-evidence.md), 14 document individual follow-up and ten a paired comparison. Both initial readers supported 19 of the 24. Six of the 24 also have a retained repeated-participant count.
