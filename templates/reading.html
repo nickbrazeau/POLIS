@@ -153,7 +153,7 @@ function problem(a,i) {
   if (!/^\d{4}-\d\d-\d\d$/.test(a.decided_on)) return 'Confirm the decision date by editing the entry.';
   return '';
 }
-const today=()=>{const d=new Date(); return [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-');};
+const today=()=>new Date().toISOString().slice(0,10);
 const buttons=rows.map((r,i)=>{
   const b=document.createElement('button');
   b.textContent=i+1;

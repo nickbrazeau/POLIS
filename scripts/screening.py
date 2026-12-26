@@ -4,7 +4,7 @@
 import argparse
 from collections import Counter, defaultdict
 import csv
-from datetime import date
+from datetime import date, datetime, timezone
 import io
 import json
 from hashlib import sha256
@@ -62,6 +62,11 @@ REASONS = (
 )
 OPTIONS = {'screen': ('advance', 'exclude'), 'full': ('include', 'exclude', 'unavailable', 'unclear')}
 ROLES = ('reviewer', 'adjudicator')
+
+
+def utc_day():
+    """Use the same UTC calendar for ballots, editions and merges, including near midnight."""
+    return datetime.now(timezone.utc).date()
 
 
 def candidates(d):
@@ -531,7 +536,7 @@ def main():
                 args.stage,
                 args.reviewer,
                 args.reason,
-                date.today(),
+                utc_day(),
             )
             folder = private(args.output)
             require(not folder.exists(), 'Choose a new output folder')
@@ -569,7 +574,7 @@ def main():
 
             rows = d['decisions'] + votes
             check_budget(d, rows)
-            _, flow = reconcile(d, rows, as_of=date.today())
+            _, flow = reconcile(d, rows, as_of=utc_day())
             stages, left = flow['stages'], flow['workload']['full']
             print(
                 f'New decisions: {len(votes)}. All reports after this merge: included {stages["included"]}, '

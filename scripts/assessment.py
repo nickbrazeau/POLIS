@@ -9,7 +9,7 @@ import re
 
 from catalog import catalog, indexed, public_url, require
 from materials import private
-from screening import as_csv
+from screening import as_csv, utc_day
 
 DOMAINS = (
     'identity',
@@ -233,7 +233,7 @@ def main():
             rows = list(prompts(d))
             fields = HEADER
         else:
-            rows = compare(d, args.inputs, date.today())
+            rows = compare(d, args.inputs, utc_day())
             fields = tuple(rows[0])
         dest = private(args.output)
         dest.parent.mkdir(parents=True, exist_ok=True)

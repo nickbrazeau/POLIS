@@ -61,14 +61,6 @@ def vote(key, code, decision='include', role='reviewer', stage='full'):
     return row
 
 
-class EditionDay(date):
-    """A clock set to the edition date, which can be ahead of the local date."""
-
-    @classmethod
-    def today(cls):
-        return cls.fromisoformat(DAY)
-
-
 class SampleSheets(unittest.TestCase):
     rule = dict(
         person='field person',
@@ -409,7 +401,8 @@ class HumanReview(unittest.TestCase):
         with self.assertRaises(ValueError):
             list(s.worksheet(d, 'QA', batch='1/40'))
 
-    def test_cli_rejects_off_list_votes_and_retired_plans(self):
+    @patch.object(s, 'utc_day', return_value=date.fromisoformat(DAY))
+    def test_cli_rejects_off_list_votes_and_retired_plans(self, clock):
         with TemporaryDirectory() as directory:
             root = Path(directory)
             key = ('PubMed', D['shortlist'][-1]['pmid'])
@@ -451,7 +444,7 @@ class HumanReview(unittest.TestCase):
             returned.write_text(s.as_csv(s.FIELDS + ('edition',), rows))
             with (
                 patch.object(sys, 'argv', ['tool', 'merge', str(output), str(returned)]),
-                patch.object(s, 'date', EditionDay),
+                patch.object(s, 'utc_day', return_value=date.fromisoformat(DAY)),
             ):
                 with redirect_stdout(io.StringIO()) as shown:
                     s.main()

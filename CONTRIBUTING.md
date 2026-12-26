@@ -12,7 +12,7 @@ Do not submit identifiable information, participant or sample-level records, unp
 
 ## Check or overturn a decision
 
-AI agents made the review decisions under [protocol 1.3](docs/protocol.md#independent-screening). No person has checked them, so a second look is welcome. [screening.csv](catalog/screening.csv) gives the decision for every record. The [vote ledger](data/review/decisions.csv) names the agent, the reason and the place in the source. Report an error through an issue as described above.
+AI agents made the review decisions under [protocol 1.4](docs/protocol.md#independent-screening). No person has checked them, so a second look is welcome. [screening.csv](catalog/screening.csv) gives the decision for every record. The [vote ledger](data/review/decisions.csv) names the agent, the reason and the place in the source. Report an error through an issue as described above.
 
 **To replace a decision,** first retire the agents’ votes. The command writes the remaining votes, the retired votes and a dated event into a new local folder. It changes nothing public.
 

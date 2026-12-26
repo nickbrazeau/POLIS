@@ -84,7 +84,7 @@ def verify_reader(page):
             assert 'Artificial summary' not in path.read_text()
             votes = screening.read_decisions(path, worksheet=True, edition=rows[0]['edition'])
             # The browser dates a decision today, which can be later than the edition.
-            screening.reconcile(DATA, votes, as_of=date.today())
+            screening.reconcile(DATA, votes, as_of=screening.utc_day())
             return votes
 
         votes = download()
