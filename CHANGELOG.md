@@ -1,5 +1,10 @@
 # Release history
 
+## 2026-12-26.4 · Check 107 population claims
+
+- Preserve the [initial and follow-up readings](catalog/population-checks.md) separately. Two AI readers matched 94 claims initially. A third reviewer settled two disagreements. Both readers revisited 13 claims after comparison with the original catalog.
+- Correct the groups for C019, C032 and C053. Preserve the 33 versus 30 discrepancy for C041. The [offline catalog](catalog/index.html) can filter claims by the result of the check.
+
 ## 2026-12-26.3 · Local host data and public source audit
 
 - Verify the [public series](docs/host-data-protocol.md) against 14 sample sheets. Thirteen have reliable matches for a subset of their samples. The local AnnData file passed a full read-back check of 4,275 rows and 38,227 gene columns.

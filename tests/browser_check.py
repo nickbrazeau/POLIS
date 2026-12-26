@@ -36,10 +36,12 @@ def verify_sentinels(page):
 
 def verify_reader(page):
     """Exercise the private form with synthetic text. No actual votes or local caches are used."""
+    # The public JSON omits voting ledgers. Make a fresh, explicitly unread shortlist for this test.
+    fixture = {**DATA, 'decisions': [], 'title_screen': [], 'reviewers': []}
     rows = [
         dict(row, edition=DATA['snapshot']['version'], title='Example </script><b>report</b>',
              summary='Artificial summary', retrieved_utc='2026-12-24T12:00:00Z', text_status='Available')
-        for row in list(screening.worksheet(DATA, 'QA1'))[:2]
+        for row in list(screening.worksheet(fixture, 'QA1'))[:2]
     ]
     linked = reading_form.public_records(DATA)
     with TemporaryDirectory() as tmp:
@@ -83,7 +85,7 @@ def verify_reader(page):
             assert 'Artificial summary' not in path.read_text()
             votes = screening.read_decisions(path, worksheet=True, edition=rows[0]['edition'])
             # The browser dates a decision today, which can be later than the edition.
-            screening.reconcile(DATA, votes, as_of=screening.utc_day())
+            screening.reconcile(fixture, votes, as_of=screening.utc_day())
             return votes
 
         votes = download()
@@ -159,10 +161,10 @@ def verify(page, width, deep=False):
     layout()
     status = page.locator('#review-status')
     assert DATA['search_run']['finished_utc'][:10] in status.inner_text()
-    assert f'{DATA["review_status"]["included"]:,} formal record inclusions' in status.inner_text()
+    assert f'{DATA["review_status"]["included"]:,} included' in status.inner_text()
     status.locator('summary').click()
-    assert status.locator('dt:visible').count() == 6
-    assert 'AI use and accountability' in status.inner_text()
+    assert status.locator('dt:visible').count() == 7
+    assert 'AI agents made the decisions. No person has checked them.' in status.inner_text()
     layout()
     status.locator('summary').click()
     active = [row for row in DATA['reading_list'] if row['reading_order']]
@@ -177,7 +179,7 @@ def verify(page, width, deep=False):
             selected = list(csv.DictReader(handle))
         assert [r['pmid'] for r in selected] == [r['pmid'] for r in active]
     numbers = page.locator('.stats b').all_inner_texts()
-    assert numbers == [str(n) for n in (kinds['Challenge'], kinds['Vaccine'], DATA['focused_workload']['spent'])]
+    assert numbers == [str(n) for n in (kinds['Challenge'], kinds['Vaccine'], DATA['review_status']['included'])]
     page.locator('[data-preset="vaccine"]').click()
     assert rows() == kinds['Vaccine'] and page.locator('#filter0').input_value() == 'Current list'
     page.locator('[data-preset="challenge"]').click()
@@ -357,6 +359,12 @@ def verify(page, width, deep=False):
             exported = list(csv.DictReader(handle))
         assert len(exported) == 1 and exported[0]['claim_id'] == 'C082'
         assert exported[0]['people'] == '71' and exported[0]['meaning']
+        assert exported[0]['check'] == 'supported initially' and exported[0]['check_source']
+    page.locator('#reset').click()
+    page.locator('#filter5').select_option('unresolved')
+    assert rows() == 1 and 'C041' in page.locator('#results').inner_text()
+    assert 'Disputed' in page.locator('#results').inner_text()
+    layout()
     tab('studies')
     page.locator('#filter1').select_option('Assigned vaccine')
     assert rows() == sum(r['pathway'] == 'Assigned vaccine' for r in DATA['studies'])
@@ -381,7 +389,7 @@ def verify(page, width, deep=False):
     )
     assert {'../docs/protocol.md', '../data/review/README.md', '../docs/vaccination.md'} <= set(files)
     assert all((ROOT / 'catalog' / name).is_file() for name in files)
-    assert f'{DATA["review_status"]["workload"]["screen"]["readings"]:,}' in page.locator('#results').inner_text()
+    assert f'{DATA["review_status"]["stages"]["screening_excluded"]:,} records' in page.locator('#results').inner_text()
     if deep:
         with save('#savePopulations').open(encoding='utf-8-sig', newline='') as handle:
             assert list(csv.DictReader(handle)) == DATA['populations']

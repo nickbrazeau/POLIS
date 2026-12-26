@@ -19,7 +19,7 @@ The list holds 13 reports. Nine concern controlled infection, and four concern v
 | Titles and summaries | 2,481 records excluded, 1,488 advanced, 0 open. |
 | Full evidence | 0 of 897 records read. 591 vaccine trials with conventional outcomes are not assessed in this round. |
 | Search validation | Known items checked. Independent validation and specialist review pending. |
-| Extraction | 107 of 107 population claims located. Independent checking pending. |
+| Extraction | Two AI agents checked 107 population claims. 94 supported initially, 9 supported on follow-up, 3 reclassified, 1 unresolved. |
 | Study and release appraisal | Linkage, bias and permission assessments pending. Current metadata unconfirmed for FR-FCM-Z2NZ. |
 | Registration and sign-off | No prospective registration. No person has signed off on this edition. |
 <!-- end review status -->
@@ -40,7 +40,7 @@ The list holds 13 reports. Nine concern controlled infection, and four concern v
 | --- | --- |
 | Find a study and follow the evidence | [Study index](catalog/study-index.csv) or [evidence by study ID](catalog/evidence.md) |
 | See what is available and what still needs checking | [Release ledger](data/releases.csv), [priority worklist](catalog/collation.csv) and [coverage figure](catalog/figure-1.svg) |
-| Understand which participants were counted | [Population definitions and examples](catalog/populations.md), [claims](data/counts.csv) and [machine-readable glossary](data/populations.csv) |
+| Understand which participants were counted | [AI source checks](catalog/population-checks.md), [population definitions](catalog/populations.md), [claims](data/counts.csv) and [machine-readable glossary](data/populations.csv) |
 | Learn what the review folder contains | [Data guide](data/README.md) and [review audit trail](data/review/README.md) |
 | Check or overturn a decision | [How to replace an AI decision](CONTRIBUTING.md#check-or-overturn-a-decision) and [how votes are counted](data/review/README.md) |
 | Understand the public Woods pilot | [Collation plan](docs/open-data-plan.md), [published protocols](data/review/dee_protocols.csv) and [aggregate checks](data/review/pilot.csv) |

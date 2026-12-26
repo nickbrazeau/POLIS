@@ -3,6 +3,7 @@ Recruited,Entry,People the source says were recruited into the specified study o
 Enrolled,Entry,"People entered into the study or named arm, as reported by the investigators or registry.",Check the scope and basis. A planned enrollment target is not an observed participant count.
 Assigned,Allocation,People allocated by the study to an intervention or comparison group.,Assignment may be nonrandom or subject to exceptions. Receipt needs separate evidence.
 Randomized,Allocation,"People allocated by a random procedure to study groups, including controls where specified.","Later withdrawals, receipt and analysis can each have different totals."
+Study cohort,Study group,People in the source-defined cohort before a specified analysis or specimen restriction.,Use the narrower analysis count when exclusions or missing measurements reduce that cohort.
 Sentinel,Study group,People in a designated preliminary group reported separately in participant flow.,Check whether the registration already includes them before interpreting the main group.
 Prevention,Study group,"People in the specified prevention study, arm or comparison.",Inspect the row for the source population and any shared controls.
 Treatment,Study group,"People in the specified treatment study, arm or comparison.",The count may describe an assigned comparison including controls. It does not by itself verify receipt.

@@ -107,6 +107,14 @@ def review_steps(d):
         f'Last search {d["search_run"]["finished_utc"][:10]} UTC · {fmt(flow["records"])} records · '
         f'{fmt(flow["included"])} included · {fmt(flow["excluded"])} excluded · {fmt(flow["pending"])} open'
     )
+    checks = Counter(r['finding'] for r in d.get('population_checks', ()))
+    extraction = (
+        f'Two AI agents checked {sum(checks.values())} population claims. '
+        f'{checks["supported initially"]} supported initially, '
+        f'{checks["supported on follow-up"]} supported on follow-up, '
+        f'{checks["reclassified"]} reclassified, {checks["unresolved"]} unresolved.'
+        if checks else 'Population checks pending.'
+    )
     pending_metadata = d['metrics']['open_without_current_metadata']
     caution = (
         ' Current metadata unconfirmed for ' + ', '.join(pending_metadata) + '.'
@@ -125,10 +133,7 @@ def review_steps(d):
             'Search validation',
             'Known items checked. Independent validation and specialist review pending.',
         ),
-        (
-            'Extraction',
-            f'{sum(c["trace_status"] == "Located" for c in d["counts"])} of {len(d["counts"])} population claims located. Independent checking pending.',
-        ),
+        ('Extraction', extraction),
         ('Study and release appraisal', 'Linkage, bias and permission assessments pending.' + caution),
         ('Registration and sign-off', 'No prospective registration. No person has signed off on this edition.'),
     ]
@@ -433,11 +438,11 @@ def population_guide(d):
         '`basis` distinguishes observed counts from planned enrollment. `registry_total` flags a comparison '
         'to a whole-trial registry denominator. `trace_status` says whether a supporting passage was located. '
         'Inspect `source_ids`, `locator_source`, `locator` and `checked_on` for provenance. '
-        'A located claim still needs independent review.',
+        'Use the [AI source checks](population-checks.md) for the result and any disputed value. Exclude C041 from confirmed denominators.',
         '## How to interpret overlapping counts',
         'In [P0015](evidence.md#P0015) the primary paper documents a nested flow. '
         'The diary analysis has its own claim even where the numbers agree.',
-        example('C081', 'C082', 'C033', 'C032'),
+        example('C081', 'C082', 'C033', 'C032', 'C083'),
         'A filter on P0015 also returns C030 and C031 because both refer to P0014 and P0015 together. '
         'C030 covers a combined analysis. C031 counts returning participants. '
         'Neither supplies an additional P0015 enrollment group.',
@@ -473,7 +478,7 @@ def detailed_records(d):
         '[Population definitions](populations.md) · [Population claims](../data/counts.csv) · [Source directory](../data/sources.csv)',
         'Each record is a curated unit of evidence. Shared populations, registries and resources appear under each applicable entry. '
         'Counts refer to the population specified in their row. A missing denominator is unknown. '
-        'Located means a supporting passage or data field was found. All claims await an independent check. '
+        'Located means a supporting passage or data field was found. See the [AI source checks](population-checks.md) for each claim. C041 remains disputed. '
         'See the [correction ledger](../data/review/corrections.csv) and [use decisions](../data/review/access.csv).',
     ]
     previous = {r['polis_id']: r['previous_id'] for r in d['legacy_ids']}
@@ -688,7 +693,7 @@ def main_catalog(d):
         f'{fmt(flow["pending"])} records still require a decision. Curated leads and preliminary archive or registry decisions remain separate from formal screening.',
         '[Screening progress](review-progress.md) · [Exact queries](../data/review/queries.csv) · [Identifier ledger](../data/review/hits.csv) · '
         '[Search log](../data/review/run.json) · [Trial triage](../data/review/trials.csv) · [Repository triage](../data/review/repository_screen.csv)',
-        '[Population definitions](populations.md) · [Population locators](../data/counts.csv) · [Corrections](../data/review/corrections.csv) · '
+        '[AI source checks](population-checks.md) · [Population definitions](populations.md) · [Population locators](../data/counts.csv) · [Corrections](../data/review/corrections.csv) · '
         '[Publication updates](../data/review/notices.csv) · [Release permissions](../data/review/access.csv) · '
         '[Aggregate metadata checks](../data/review/metadata_audit.json)',
         '## Public host measurements',

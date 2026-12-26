@@ -67,7 +67,8 @@ class StudyIdentity(unittest.TestCase):
 
     def test_population_terms_and_explicit_subsets(self):
         terms = indexed(D['populations'], 'population')
-        self.assertEqual(len(terms), 25)
+        self.assertEqual(len(terms), 26)
+        self.assertIn('Study cohort', terms)
         self.assertEqual(set(terms), {r['population'] for r in D['counts']})
         claims = indexed(D['counts'], 'claim_id')
         self.assertEqual(

@@ -1,6 +1,6 @@
 # What POLIS can report
 
-**Edition 2026-12-26.3 · 26 December 2026** · [Protocol in force](protocol.md) · [Record flow](../catalog/selection-flow.svg) · [Contributors and review status](ai-and-governance.md)
+**Edition 2026-12-26.4 · 26 December 2026** · [Protocol in force](protocol.md) · [Record flow](../catalog/selection-flow.svg) · [Contributors and review status](ai-and-governance.md)
 
 POLIS is a public evidence map. AI agents act as its reviewers, and no person has checked their decisions. Its current outputs describe records and public metadata. The right-hand column below lists the gaps a future review must address. A filled row does not establish compliance. The checklist numbers refer to the cited guidance. The descriptions and judgments are POLIS's own.
 
@@ -17,7 +17,7 @@ The [PRISMA extension for scoping reviews](https://www.prisma-statement.org/scop
 | 6 | [Eligibility](protocol.md#eligibility-for-the-first-synthesis) includes assigned vaccination, preserves longitudinal observation in the same people and separates broader leads. | Calibration, interpretation of ambiguous evidence and formal arm decisions remain open. |
 | 7–8 | The [search reporting record](search-reporting.md) covers all 16 PRISMA-S items and marks the gaps. The [search history](search-validation.md) records dates, amendments, overlaps and feasibility checks. | Initial manual browsing cannot be reconstructed in full. Search peer review, independent validation, more sources and language coverage need work. |
 | 9 | [AI agents](../data/review/reviewers.csv) screened every title and summary and judge the full evidence. Their [answers](../data/review/title_screen.csv) and [votes](../data/review/decisions.csv) are public. | No person has checked them. The process cannot estimate sensitivity, specificity or precision. |
-| 10–11 | The [dictionary](data-dictionary.md), [population claims](../data/counts.csv) and [field-check tool](../scripts/assessment.py) identify entities, units, locators and questions. | No independent field comparison, translations or adjudicated extraction yet. |
+| 10–11 | The [dictionary](data-dictionary.md), [population claims](../data/counts.csv) and [field-check tool](../scripts/assessment.py) identify entities, units, locators and questions. | Two agents checked [107 counts](../catalog/population-checks.md). Thirteen needed a post hoc follow-up. One remains disputed. No human verification or independent translation. |
 | 12 | The [protocol](protocol.md) specifies six domains per study–release link. | No completed independent appraisals. The chosen domains address data usability and identity. |
 | 13 | The [catalog](../catalog/README.md) separates disposition, availability and study linkage. | Do not add participants across reports or pool effects from the map. |
 | 14 | [Record-level accounting](../catalog/review-progress.md) reconciles the structured hits and supplementary queue. | A final flow needs reports sought, retrieved, assessed or unavailable, explicit exclusions and distinct eligible studies after linkage. |

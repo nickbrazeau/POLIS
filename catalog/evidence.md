@@ -3,7 +3,7 @@
 
 [Overview](README.md) · [Interactive catalog](index.html) · [Population definitions](populations.md) · [Population claims](../data/counts.csv) · [Source directory](../data/sources.csv)
 
-Each record is a curated unit of evidence. Shared populations, registries and resources appear under each applicable entry. Counts refer to the population specified in their row. A missing denominator is unknown. Located means a supporting passage or data field was found. All claims await an independent check. See the [correction ledger](../data/review/corrections.csv) and [use decisions](../data/review/access.csv).
+Each record is a curated unit of evidence. Shared populations, registries and resources appear under each applicable entry. Counts refer to the population specified in their row. A missing denominator is unknown. Located means a supporting passage or data field was found. See the [AI source checks](population-checks.md) for each claim. C041 remains disputed. See the [correction ledger](../data/review/corrections.csv) and [use decisions](../data/review/access.csv).
 
 <a id="P001"></a>
 <a id="P0001"></a>
@@ -375,7 +375,7 @@ The trial registry names Sigma Plus. Temple and Mehta describe wearable and meta
 | Claim | Population | People | Subset of | Applies to | Definition | Sources | Trace |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | C018 | Enrolled · Observed | 20 | — | P0008 | Registry reports actual enrollment. | [NCT04204993](https://clinicaltrials.gov/study/NCT04204993) | [NCT04204993](https://clinicaltrials.gov/study/NCT04204993) · Study design, actual enrollment |
-| C019 | Analyzed · Observed | 20 | — | P0008, P0012 | Rosenheim H3N2 analysis. Blood samples came from 19 people and nasal samples from 17. Check overlap with the later combined study. | [Rosenheim J (2024)](https://pubmed.ncbi.nlm.nih.gov/39616162/) | [Rosenheim J (2024)](https://pubmed.ncbi.nlm.nih.gov/39616162/) · Methods, Human challenge and patient cohorts, H3N2 group |
+| C019 | Study cohort · Observed | 20 | — | P0008, P0012 | Influenza cohort in the H3N2 human model. The specimen subsets include 19 people for blood and 17 for nasal samples. Their overlap is unresolved. | [Rosenheim J (2024)](https://pubmed.ncbi.nlm.nih.gov/39616162/) | [Rosenheim J (2024)](https://pubmed.ncbi.nlm.nih.gov/39616162/) · Methods, Human challenge and patient cohorts, H3N2 volunteer cohort |
 
 | Registration | Link | Evidence field |
 | --- | --- | --- |
@@ -473,7 +473,7 @@ Papargyris combines two sequential studies. This record holds shared releases un
 
 | Claim | Population | People | Subset of | Applies to | Definition | Sources | Trace |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| C019 | Analyzed · Observed | 20 | — | P0008, P0012 | Rosenheim H3N2 analysis. Blood samples came from 19 people and nasal samples from 17. Check overlap with the later combined study. | [Rosenheim J (2024)](https://pubmed.ncbi.nlm.nih.gov/39616162/) | [Rosenheim J (2024)](https://pubmed.ncbi.nlm.nih.gov/39616162/) · Methods, Human challenge and patient cohorts, H3N2 group |
+| C019 | Study cohort · Observed | 20 | — | P0008, P0012 | Influenza cohort in the H3N2 human model. The specimen subsets include 19 people for blood and 17 for nasal samples. Their overlap is unresolved. | [Rosenheim J (2024)](https://pubmed.ncbi.nlm.nih.gov/39616162/) | [Rosenheim J (2024)](https://pubmed.ncbi.nlm.nih.gov/39616162/) · Methods, Human challenge and patient cohorts, H3N2 volunteer cohort |
 | C022 | Challenged · Observed | 27 | — | P0012 | Combined H3N2 population from two registrations. Never add to the parent studies. | [Papargyris L (2026)](https://pubmed.ncbi.nlm.nih.gov/42387215/) | [Papargyris L (2026)](https://pubmed.ncbi.nlm.nih.gov/42387215/) · Main, opening paragraph on influenza participants |
 | C023 | Sent for sequencing · Observed | 21 | C022 | P0012 | Nasal material sent for sequencing. | [Papargyris L (2026)](https://pubmed.ncbi.nlm.nih.gov/42387215/) | [Papargyris L (2026)](https://pubmed.ncbi.nlm.nih.gov/42387215/) · Methods, Transcriptional profiling, nasal participants |
 | C024 | Sent for sequencing · Observed | 19 | C022 | P0012 | Blood material sent for sequencing. | [Papargyris L (2026)](https://pubmed.ncbi.nlm.nih.gov/42387215/) · [Rosenheim J (2024)](https://pubmed.ncbi.nlm.nih.gov/39616162/) | [Papargyris L (2026)](https://pubmed.ncbi.nlm.nih.gov/42387215/) · Methods, Transcriptional profiling, blood participants |
@@ -651,11 +651,11 @@ The primary report distinguishes 74 enrolled, 71 challenged and 65 in the main a
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | C030 | Profiled · Observed | 83 | — | P0014, P0015 | Combined PBL transcriptomics analysis. | [Walters KA (2019)](https://pubmed.ncbi.nlm.nih.gov/31088926/) | [Walters KA (2019)](https://pubmed.ncbi.nlm.nih.gov/31088926/) · Abstract, combined expression analysis |
 | C031 | Repeated · Observed | 7 | — | P0014, P0015 | Returning volunteers who contributed distinct episodes to both NIH protocols. | [Memoli MJ (2020)](https://pubmed.ncbi.nlm.nih.gov/30953061/) | [Memoli MJ (2020)](https://pubmed.ncbi.nlm.nih.gov/30953061/) · Abstract Methods, sequential enrollment |
-| C032 | Analyzed · Observed | 65 | — | P0015 | Diary report population. The symptomatic subset is smaller. | [Han A (2018)](https://pubmed.ncbi.nlm.nih.gov/30055573/) | [Han A (2018)](https://pubmed.ncbi.nlm.nih.gov/30055573/) · Methods, Sample, and abstract Results |
+| C032 | Study cohort · Observed | 65 | — | P0015 | Full diary cohort before exclusion of four people without symptoms. The analysis includes the 61 symptomatic participants in C083. | [Han A (2018)](https://pubmed.ncbi.nlm.nih.gov/30055573/) | [Han A (2018)](https://pubmed.ncbi.nlm.nih.gov/30055573/) · Abstract Results and Results, FLU-PRO symptomatic analysis |
 | C033 | Analyzed · Observed | 65 | C082 | P0015 | Primary analysis after six post-challenge exclusions. Keep separate from diary analyses. | [Memoli MJ (2016)](https://pubmed.ncbi.nlm.nih.gov/27094330/) · [NCT01971255](https://clinicaltrials.gov/study/NCT01971255) | [Memoli MJ (2016)](https://pubmed.ncbi.nlm.nih.gov/27094330/) · Figure 1 flow diagram and Table 1 title |
 | C081 | Enrolled · Observed | 74 | — | P0015 | Primary study enrollment before three exclusions. | [Memoli MJ (2016)](https://pubmed.ncbi.nlm.nih.gov/27094330/) · [NCT01971255](https://clinicaltrials.gov/study/NCT01971255) | [Memoli MJ (2016)](https://pubmed.ncbi.nlm.nih.gov/27094330/) · Figure 1 caption, enrollment |
 | C082 | Challenged · Observed | 71 | C081 | P0015 | 31 and 40 in the two groups after the three pre-challenge exclusions. | [Memoli MJ (2016)](https://pubmed.ncbi.nlm.nih.gov/27094330/) | [Memoli MJ (2016)](https://pubmed.ncbi.nlm.nih.gov/27094330/) · Figure 1 caption, challenged groups of 31 and 40 |
-| C083 | Symptomatic · Observed | 61 | C032 | P0015 | Participants reporting symptoms in the diary analysis. | [Han A (2018)](https://pubmed.ncbi.nlm.nih.gov/30055573/) | [Han A (2018)](https://pubmed.ncbi.nlm.nih.gov/30055573/) · Abstract Results, symptomatic subgroup |
+| C083 | Symptomatic · Observed | 61 | C032 | P0015 | Symptomatic participants included in the diary analysis. Four of the 65 people in the full diary cohort were excluded. | [Han A (2018)](https://pubmed.ncbi.nlm.nih.gov/30055573/) | [Han A (2018)](https://pubmed.ncbi.nlm.nih.gov/30055573/) · Results, symptomatic participants and Table 1 |
 
 | Registration | Link | Evidence field |
 | --- | --- | --- |
@@ -854,13 +854,13 @@ The assay comparison cites NCT02918006. It supplies clinical context for VXA-CHA
 **Specimens** Blood, Nasal<br>
 **Measurements** Targeted RNA, Serology
 
-Muller used a 33-person placebo group for independent testing. No separate GEO release was established for that validation set.
+Muller’s abstract describes 33 people in the second validation set. Methods describes 30. A separate GEO release and the exact validation denominator remain unresolved.
 
 **Registry wording** · [NCT02071329](https://clinicaltrials.gov/study/NCT02071329)
 
 | Claim | Population | People | Subset of | Applies to | Definition | Sources | Trace |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| C041 | Analyzed · Observed | 33 | — | P0020 | Second Muller validation set, qRT-PCR in the placebo subgroup. | [Muller J (2017)](https://pubmed.ncbi.nlm.nih.gov/28595644/) | [Muller J (2017)](https://pubmed.ncbi.nlm.nih.gov/28595644/) · Abstract Methods, second validation set |
+| C041 | Analyzed · Observed | 33 | — | P0020 | Disputed. The abstract reports 33 people in the second validation set. Methods describes 30 adult volunteers. Retain the abstract value for traceability and withhold it from confirmed denominators. | [Muller J (2017)](https://pubmed.ncbi.nlm.nih.gov/28595644/) | [Muller J (2017)](https://pubmed.ncbi.nlm.nih.gov/28595644/) · Abstract Methods and Methods, second independent test set |
 
 | Registration | Link | Evidence field |
 | --- | --- | --- |
@@ -1311,7 +1311,7 @@ The clinical, pharmacokinetic and ADCC publications reuse this registration. Ext
 
 | Claim | Population | People | Subset of | Applies to | Definition | Sources | Trace |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| C053 | Challenged · Observed | 100 | — | P0034 | Deng pharmacokinetic report, compared with 101 enrolled in the trial. | [Deng R (2018)](https://pubmed.ncbi.nlm.nih.gov/28639229/) · [McBride JM (2017)](https://pubmed.ncbi.nlm.nih.gov/28807912/) | [Deng R (2018)](https://pubmed.ncbi.nlm.nih.gov/28639229/) · Abstract Methods, all subjects |
+| C053 | Analyzed · Observed | 100 | — | P0034 | People in the all-subjects pharmacokinetic analysis. This value cannot establish how many enrolled or received the study exposure. | [Deng R (2018)](https://pubmed.ncbi.nlm.nih.gov/28639229/) · [McBride JM (2017)](https://pubmed.ncbi.nlm.nih.gov/28807912/) | [Deng R (2018)](https://pubmed.ncbi.nlm.nih.gov/28639229/) · Abstract, all-subjects analysis of the active metabolite |
 
 | Registration | Link | Evidence field |
 | --- | --- | --- |

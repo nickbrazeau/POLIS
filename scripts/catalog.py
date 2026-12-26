@@ -713,4 +713,9 @@ def catalog(folder=DATA, *, unread=False):
         data['snapshot']['other_reads'] = 0
     validate(data, schema_path=folder / 'schema.json')
     data['metrics'] = statistics(data)
+    from population_checks import BASE as population_history, reconcile as check_populations
+
+    local_history = folder / population_history.relative_to(DATA)
+    if local_history.is_dir():
+        data['population_checks'] = check_populations(data, local_history)
     return data

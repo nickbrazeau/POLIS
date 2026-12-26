@@ -36,8 +36,12 @@ const hr = index(db.hr_vilage, 'polis_id');
 const protocols = index(db.dee_protocols, 'polis_id');
 const populations = index(db.populations, 'population');
 const vaccineEvidence = index(db.vaccine_evidence, 'polis_id');
+const claimChecks = index(db.population_checks || [], 'claim_id');
 const claims = db.counts.map(row => ({
   ...row, category:populations[row.population].category,
+  check:claimChecks[row.claim_id]?.finding || 'unchecked',
+  check_source:claimChecks[row.claim_id]?.source_url || '',
+  check_note:claimChecks[row.claim_id]?.interpretation || '',
   meaning:populations[row.population].meaning, caution:populations[row.population].caution
 }));
 const list = value => (Array.isArray(value) ? value : [value]).filter(x => x != null && x !== '');
@@ -153,15 +157,16 @@ const views = {
   },
   counts: {
     label:'Populations', rows:claims, noun:'claims',
-    help:'<strong>Read each count in context.</strong> One row gives a denominator for one group. People can appear in several rows. A blank parent means no subset relationship is asserted. Expand a label for its definition.',
+    help:'<strong>Read each count in context.</strong> One row gives a denominator for one group. People can appear in several rows. A blank parent means no subset relationship is asserted. Expand a label for its definition. Two AI readers checked the original claims. Exclude disputed values from confirmed counts.',
     placeholder:'Find a POLIS ID, claim, population or source',
     filters:[filter('All labels',r=>r.population),filter('All categories',r=>r.category),
-      filter('All studies',r=>r.study_ids),filter('All evidence types',r=>r.basis),filter('All trace statuses',r=>r.trace_status)],
+      filter('All studies',r=>r.study_ids),filter('All evidence types',r=>r.basis),filter('All trace statuses',r=>r.trace_status),
+      filter('All check results',r=>r.check)],
     heads:['Claim','Study','Population','People','Study-specific definition','Source and locator'],
     keys:['claim_id','study_ids','population','people','definition','locator_source'],
     cells:r=>[e(r.claim_id)+(r.parent_claim?sub('Subset of '+r.parent_claim):''),links(r.study_ids),
       `<details><summary>${e(r.population)}</summary>${e(r.meaning)}${sub(r.caution)}</details>`,
-      `<strong>${fmt(r.people)}</strong>${sub(r.basis)}`,e(r.definition),
+      `<strong>${fmt(r.people)}</strong>${sub(r.basis)}${sub(r.check)}`,e(r.definition)+sub(r.check_note),
       (r.locator_source?cite(r.locator_source)+sub(r.locator):cites(r.source_ids))+sub(r.trace_status)],
   },
   releases: {
@@ -312,7 +317,7 @@ narrow.addEventListener('change',setPlaceholder);
 function showStudy(pid){
   const r=studies[pid];
   if (!r) return;
-  const counts=byStudy('counts',pid), related=byStudy('overlaps',pid), files=resources(pid);
+  const counts=claims.filter(x=>x.study_ids.includes(pid)), related=byStudy('overlaps',pid), files=resources(pid);
   const reqs=byStudy('requests',pid), trials=byStudy('trials',pid);
   const h=hr[pid], pr=protocols[pid];
   const prior=filtered.findIndex(x=>x.polis_id===pid);
@@ -348,7 +353,7 @@ function showStudy(pid){
   if (counts.length) content+='<p class="help">These groups can overlap. Read each definition before comparing counts.</p>'+notes(counts,x=>
     `<span class="metric">${fmt(x.people)}</span> <b>${e(x.population)}</b> ${x.study_ids.length>1?links(x.study_ids):''}<p>${e(x.definition)}</p>
     <details><summary>How to read this label</summary>${e(populations[x.population].meaning)} ${e(populations[x.population].caution)}</details>
-    <p class="help">${e(x.claim_id)}${x.parent_claim?' · Subset of '+e(x.parent_claim):''} · ${e(x.basis)} · ${e(x.trace_status)}${x.locator?' · '+cite(x.locator_source)+' · '+e(x.locator):''}</p>${cites(x.source_ids)}`);
+    <p class="help">${e(x.claim_id)}${x.parent_claim?' · Subset of '+e(x.parent_claim):''} · ${e(x.basis)} · ${e(x.check)} · ${e(x.trace_status)}${x.locator?' · '+cite(x.locator_source)+' · '+e(x.locator):''}</p>${cites(x.source_ids)}`);
   else content+='<p class="muted">No separately verified population claim recorded.</p>';
   const registrations=db.registrations.filter(x=>x.polis_id===pid);
   if(registrations.length)content+='<h3>Registration links</h3>'+notes(registrations,x=>
