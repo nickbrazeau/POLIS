@@ -129,21 +129,23 @@ def check_positive(row, locations):
         )
 
 
-def reconcile(articles, occurrences, files, readings, assigned):
+def reconcile(articles, occurrences, files, readings, assigned, *, readers=('L1', 'L2', 'L3')):
     """Masking and chronology can be checked. A digest alone cannot prove independence."""
     selected = {k for k, v in articles.items() if v['selected'] == 'yes'}
     require(selected == files.keys() and selected, 'Incorrect reading set')
     origins = defaultdict(set)
     for r in occurrences:
         origins[r['report_id']].add(r['source_id'])
+    require(len(set(readers)) == len(readers) == 3, 'Two readers and a distinct adjudicator required')
+    first, second, third = ('AI-' + tag for tag in readers)
     positions = {
-        (k, 'AI-' + who): str(i) for who in ('L1', 'L2') for i, k in enumerate(order(selected, who), 1)
+        (k, 'AI-' + who): str(i) for who in readers[:2] for i, k in enumerate(order(selected, who), 1)
     }
     seen = defaultdict(dict)
     for r in readings:
         key, reviewer = r['report_id'], r['reviewer']
         require(
-            key in selected and reviewer in ('AI-L1', 'AI-L2', 'AI-L3') and reviewer not in seen[key],
+            key in selected and reviewer in (first, second, third) and reviewer not in seen[key],
             'Unknown or repeated bibliography reading',
         )
         item = files[key]
@@ -160,7 +162,7 @@ def reconcile(articles, occurrences, files, readings, assigned):
             )
         else:
             require(not r['repeat_lines'], 'Unexpected repeat evidence')
-        if reviewer != 'AI-L3':
+        if reviewer != third:
             require(
                 positions[key, reviewer] == r['position'] and r['code'] != 'Y', 'Invalid reader assignment'
             )
@@ -168,13 +170,13 @@ def reconcile(articles, occurrences, files, readings, assigned):
     differences = []
     for key in sorted(selected):
         votes = seen[key]
-        require({'AI-L1', 'AI-L2'} <= votes.keys(), 'Incomplete bibliography reading pair')
-        a, c = votes['AI-L1'], votes['AI-L2']
+        require({first, second} <= votes.keys(), 'Incomplete bibliography reading pair')
+        a, c = votes[first], votes[second]
         dispute = a['code'] != c['code']
-        require(('AI-L3' in votes) == dispute, 'Wrong adjudication coverage')
+        require((third in votes) == dispute, 'Wrong adjudication coverage')
         if dispute:
             differences.append(key)
-            judge = votes['AI-L3']
+            judge = votes[third]
             require(
                 read_time(judge['submitted_utc']) >= max(read_time(v['submitted_utc']) for v in (a, c)),
                 'Premature bibliography adjudication',
@@ -183,14 +185,14 @@ def reconcile(articles, occurrences, files, readings, assigned):
                 require(decision(judge['code']) == decision(a['code']), 'Agreed eligibility changed')
             else:
                 require(judge['code'] != 'Y', 'Resolve the disputed eligibility and pathway')
-    for i, key in enumerate(order(differences, 'L3'), 1):
-        require(seen[key]['AI-L3']['position'] == str(i), 'Wrong adjudication order')
+    for i, key in enumerate(order(differences, readers[2]), 1):
+        require(seen[key][third]['position'] == str(i), 'Wrong adjudication order')
     result = []
     for key in sorted(selected):
         votes = seen[key]
         article = articles[key]
-        a, c = votes['AI-L1'], votes['AI-L2']
-        latest = votes.get('AI-L3', a)
+        a, c = votes[first], votes[second]
+        latest = votes.get(third, a)
         x, y = decision(a['code']), decision(c['code'])
         call = latest['code']
         indexed_now = article['provider'] == 'PubMed'
@@ -211,7 +213,7 @@ def reconcile(articles, occurrences, files, readings, assigned):
             vote_a=x,
             reviewer_b=c['reviewer'],
             vote_b=y,
-            adjudicator='AI-L3' if x != y else '',
+            adjudicator=third if x != y else '',
             resolution=decision(call) if x != y else '',
             reason=call + ' · ' + LABELS[call],
             decided_on=max(v['submitted_utc'][:10] for v in votes.values()),
@@ -224,9 +226,9 @@ def sha(value):
     return bool(re.fullmatch('[0-9a-f]{64}', value))
 
 
-def validate_occurrences(reviews, entries, reports):
+def validate_occurrences(reviews, entries, reports, *, source_pattern='[AB]0[1-6]'):
     ids = indexed(reviews, 'source_id')
-    require(all(re.fullmatch('[AB]0[1-6]', k) for k in ids), 'Unexpected bibliography source')
+    require(all(re.fullmatch(source_pattern, k) for k in ids), 'Unexpected bibliography source')
     require({x['source_id'] for x in entries} == ids.keys(), 'Bibliography source coverage')
     require(
         len({(row['source_id'], row['locator']) for row in entries}) == len(entries),
@@ -248,7 +250,8 @@ def validate_occurrences(reviews, entries, reports):
         require(
             row['locator']
             and row['origin'][0] == row['source_id'][0]
-            and (not row['study_block'] or re.fullmatch('G[0-9]{3}', row['study_block'])),
+            and (not row['study_block'] or re.fullmatch('G[0-9]{3}', row['study_block'])
+                 or sources.REGISTRY.fullmatch(row['study_block'])),
             'Invalid occurrence or study block',
         )
         if not row['report_id']:
@@ -303,12 +306,8 @@ def verify_material(files, lines, assigned):
             )
 
 
-def verify_sources(folder, assigned):
-    reports = indexed(b.rows(folder / 'articles.csv', ARTICLES), 'report_id')
-    prior = b.rows(folder / 'earlier.csv', EARLIER)
-    occurrences = b.rows(folder / 'occurrences.csv', OCCURRENCES)
-    validate_occurrences(b.rows(folder / 'sources.csv', SOURCES), occurrences, reports)
-    for row in [*reports.values(), *prior]:
+def verify_citations(records, assigned):
+    for row in records:
         require(
             public_url(row['evidence_url'])
             and sha(row['response_sha256'])
@@ -326,6 +325,14 @@ def verify_sources(folder, assigned):
                 (sha(row['alias_sha256']) or public_url(row['alias_url'])) and row['pmid'] and row['doi'],
                 'Missing alias evidence',
             )
+
+
+def verify_sources(folder, assigned):
+    reports = indexed(b.rows(folder / 'articles.csv', ARTICLES), 'report_id')
+    prior = b.rows(folder / 'earlier.csv', EARLIER)
+    occurrences = b.rows(folder / 'occurrences.csv', OCCURRENCES)
+    validate_occurrences(b.rows(folder / 'sources.csv', SOURCES), occurrences, reports)
+    verify_citations([*reports.values(), *prior], assigned)
     ranks, draw = sources.sampling_keys(reports, occurrences)
     for key, row in reports.items():
         require(

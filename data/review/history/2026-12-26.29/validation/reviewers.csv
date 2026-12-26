@@ -1,0 +1,7 @@
+code,provider,model,role,instructions
+AI-SI2,OpenAI,gpt-6.3-astra,source selection,docs/expanded-test.md
+AI-SV2,OpenAI,gpt-6.3-astra,source selection,docs/expanded-test.md
+AI-SB2,OpenAI,gpt-6.3-astra,source selection,docs/expanded-test.md
+AI-Q1,OpenAI,gpt-6.3-astra,reader,docs/reference-reading.md
+AI-Q2,OpenAI,gpt-6.3-astra,reader,docs/reference-reading.md
+AI-Q3,OpenAI,gpt-6.3-astra,adjudicator,docs/reference-reading.md

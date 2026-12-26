@@ -68,7 +68,9 @@ def digest(values):
     return sha256(json.dumps(values, separators=(',', ':')).encode()).hexdigest()
 
 
-def sampling_keys(reports, occurrences):
+def sampling_keys(
+    reports, occurrences, *, frames=('A', 'B'), exclude=frozenset(), salt='POLIS-reference-1', limit=100
+):
     """Return every within-frame rank and the union selected before eligibility screening."""
     grouped = defaultdict(set)
     keys = {}
@@ -85,15 +87,16 @@ def sampling_keys(reports, occurrences):
             continue
         require(code in reports, 'Unknown publication in selected section')
         frame = occurrence['source_id'][0]
-        require(frame in ('A', 'B'), 'Unknown source frame')
+        require(frame in frames, 'Unknown source frame')
         grouped[frame, era(reports[code]['year'])].add(code)
     require(set().union(*grouped.values()) == set(reports), 'Publication lacks an origin')
+    require(exclude <= reports.keys() and limit > 0, 'Invalid sampling exclusions or limit')
     ranks = defaultdict(dict)
     for (frame, _), codes in sorted(grouped.items()):
-        order = sorted(codes, key=lambda x: (digest(['POLIS-reference-1', frame, keys[x]]), x))
+        order = sorted(codes - exclude, key=lambda x: (digest([salt, frame, keys[x]]), x))
         for position, code in enumerate(order, 1):
             ranks[code][frame] = position
-    return dict(ranks), {code for code, positions in ranks.items() if min(positions.values()) <= 100}
+    return dict(ranks), {code for code, positions in ranks.items() if min(positions.values()) <= limit}
 
 
 def families(reports, occurrences, prior, prior_trials):
@@ -134,7 +137,9 @@ def families(reports, occurrences, prior, prior_trials):
     for occ in occurrences:
         block, code = occ['study_block'], occ['report_id']
         if block and code:
-            link(('report', code), ('block', occ['source_id'], block))
+            # Trial identifiers carry across sources. Other grouping labels are local.
+            group = ('trial', block) if REGISTRY.fullmatch(block) else ('block', occ['source_id'], block)
+            link(('report', code), group)
     for i, row in enumerate(prior):
         identity(('earlier', str(i)), row)
     linked = {root(('trial', t)) for t in prior_trials}

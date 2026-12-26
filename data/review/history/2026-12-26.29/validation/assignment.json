@@ -1,0 +1,17 @@
+{
+  "sources_utc": "2026-12-26T14:58:02Z",
+  "assigned_utc": "2026-12-26T15:01:28Z",
+  "inputs": {
+    "strategy-lock.json": "e37fbe7526a72ed4af47b20ebac408b368712420913715b73af2fa099e96dc9b",
+    "plan.json": "f3b221b4dd7effc94dedd66c39d7febe0ee1ce9f08bebca7f6bd7d26dd4bc220",
+    "sources.csv": "2f6194a99d71de8ad2dedeca1dae2d170f7efb25d41970ad3caa441cd02d06bb",
+    "occurrences.csv": "b1189aded527b624627801d091b3f400d788259f5d8fafd59285b7b31e45243d",
+    "articles.csv": "684499d5194ec1c6c387d6dbd62d7288eac5fbf1fca40b98834411c61f2ff4ba",
+    "development.csv": "4f23cece967558738c414d2320a559c74f613a955666690666c9deaaedb3c8d4",
+    "files.csv": "42f93fa63a6d8da0fabb91aefcc89a348c5aa910c4d659e81d354637b94dc2ac",
+    "lines.csv": "51afdb7fd4e822a07c2e64fa7724faae9b38f8d93c1d08e1add690cf5a1416f9",
+    "reviewers.csv": "67e14693b65a84d7fcd25dffc5a9faca751904cbddb49fb9aba3005d77cc1ca8",
+    "registrations.csv": "58bacc4882611a757dc4e3f825cef8a4a09df280096155284ba556392e06c5ec",
+    "registry.json": "c78a8ae15c15f2b1bc447c4ec281055659fb5e7aa848ffc92918fc10d0626948"
+  }
+}
