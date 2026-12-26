@@ -6,7 +6,7 @@ POLIS maps public evidence on longitudinal human responses to controlled influen
 
 **Public evidence map** · AI agents searched, screened and wrote this edition, and they also act as its reviewers. **No person has checked their decisions.** This repository contains aggregate metadata and review tools. Participant-level values remain outside the repository.
 
-**[Controlled infection evidence](catalog/phase-review.md)** · [All supported records](catalog/confirmation.md) · [Challenge studies with public data](catalog/shortlist.md) · [Search gaps](catalog/reference-coverage.md) · [Additional literature](catalog/additional-review.md) · [Publication notices](catalog/publication-status.md) · [Full review findings](catalog/review-findings.md) · [All screening decisions](catalog/screening.csv) · [Compare source coverage](catalog/host-inventory.csv) · [Open the offline catalog](catalog/index.html)
+**[Controlled infection evidence](catalog/phase-review.md)** · [All supported records](catalog/confirmation.md) · [Challenge studies with public data](catalog/shortlist.md) · [Search gaps](catalog/reference-coverage.md) · [Additional literature](catalog/additional-review.md) · [Publication notices](catalog/publication-status.md) · [Full review findings](catalog/review-findings.md) · [All screening decisions](catalog/screening.csv) · [Build the host collection](docs/host-collection.md) · [Compare source coverage](catalog/host-inventory.csv) · [Open the offline catalog](catalog/index.html)
 
 For controlled infection, start with [the conservative selection](catalog/controlled-records.csv). Each row is a publication, registration or repository record. The [complete assessment](catalog/phase-review.csv) includes earlier disagreements and reasons for setting records aside.
 
@@ -37,7 +37,9 @@ The public data list holds 13 reports. Nine concern controlled infection, and fo
 
 **[Check publication notices](catalog/publication-status.md).** The original readings remain visible when a publication is suspended from reuse. Two historical FLU010 counts are provisional pending verification of a correction.
 
-**Local host data** · [Reproduce the first collation](docs/host-data-protocol.md) of 4,275 sample rows in 13 series. The [source comparison](catalog/host-sources.md) finds 1,581 rows with evidence of agreement between the named paper and deposit. Also requiring [eligibility support for both](catalog/confirmation.md#link-to-the-expression-file) leaves 417 rows in 2 series. The two decisions share evidence. These are sample counts. Reuse conditions remain unresolved.
+**[Local host collection](docs/host-collection.md)** · One local file indexes 5,541 sample rows from 19 series by 38,227 human Gene IDs. 6,730 genes occur in every series. Native units and time origins differ. See [coverage and missing values by series](catalog/host-collection.csv).
+
+**Source checks** · [Reproduce the first collation](docs/host-data-protocol.md) of 4,275 sample rows in 13 series. The [source comparison](catalog/host-sources.md) finds 1,581 rows with evidence of agreement between the named paper and deposit. Also requiring [eligibility support for both](catalog/confirmation.md#link-to-the-expression-file) leaves 417 rows in 2 series. The two decisions share evidence. These are sample counts. Reuse conditions remain unresolved.
 
 **[Additional vaccine series](catalog/host-extension.md)** · The separate local file contains 1,266 rows from 6 further series. Study-level linkage remains unverified. The [source checks](catalog/host-extension-links.csv) separate title matches and shared identifiers from actual citations.
 

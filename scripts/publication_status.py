@@ -47,14 +47,23 @@ METHODS = {
 WARNINGS = {
     'Published Erratum',
     'Retracted Publication',
+    'Retracted and Republished Article',
     'Retraction Notice',
+    'Retraction of Publication',
     'Expression of Concern',
     'Corrected and Republished Article',
 }
-SUSPEND = {'Retracted Publication', 'RetractionIn', 'PartialRetractionIn', 'ExpressionOfConcernIn'}
+SUSPEND = {
+    'Retracted and Republished Article',
+    'Retracted Publication',
+    'RetractionIn',
+    'PartialRetractionIn',
+    'ExpressionOfConcernIn',
+}
 NOTICES = {
     'Published Erratum',
     'Retraction Notice',
+    'Retraction of Publication',
     'Expression of Concern',
     'RetractionOf',
     'PartialRetractionOf',

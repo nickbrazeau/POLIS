@@ -110,13 +110,18 @@ def verify_numeric_anchors(votes, pointers):
                 )
 
 
-def frame(d, history=None):
-    """Recreate the selection at edition .12 even if a primary decision has since been withdrawn."""
+def original_pathways(d, history=None):
+    """Recover historical selection triggers without restoring any withdrawn fields."""
     records = d['assessments']
     if any(r['active'] != 'yes' for r in records):
         folder = (history or BASE.parent.parent) / review.EDITION / review.FOLDER.name
         _, records = review.reconcile(d, d['assessment_files'], read(folder / 'readings.csv', review.ENTRY))
-    original = {s.record_key(r): r['pathway'] for r in records}
+    return {s.record_key(r): r['pathway'] for r in records}
+
+
+def frame(d, history=None):
+    """Recreate the selection at edition .12 even if a primary decision has since been withdrawn."""
+    original = original_pathways(d, history)
     population = {}
     for r in d['confirmation']:
         key = s.record_key(r)

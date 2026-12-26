@@ -145,6 +145,16 @@ class SourceEvidence(unittest.TestCase):
         </MedlineCitation><PubmedData><ReferenceList><Reference><ArticleIdList><ArticleId IdType="doi">10.1234/other</ArticleId></ArticleIdList></Reference></ReferenceList></PubmedData>
         </PubmedArticle></PubmedArticleSet>"""
 
+    def test_legacy_retraction_labels(self):
+        for label, action in [
+            ('Retraction of Publication', 'notice'),
+            ('Retraction Notice', 'notice'),
+            ('Retracted and Republished Article', 'suspended'),
+        ]:
+            raw = self.raw.replace(b'Published Erratum', label.encode())
+            tags = status.parse(raw, status.request_url(['57']))['57'][3]
+            self.assertEqual(status.status({v['classification'] for v in tags}), action)
+
     def test_replay_and_unchanged_requests(self):
         url = status.request_url(['57'])
         row = dict(url=url, response_sha256=sha256(self.raw).hexdigest(), items='1', captured_utc=s.ASSIGNED)

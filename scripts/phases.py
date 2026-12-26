@@ -62,9 +62,12 @@ def files(d, state, rows):
     evidence = {record_key(r): r for r in d['confirmation']}
     require(original.keys() == evidence.keys(), 'Inconsistent main evidence inventory')
     triggers = defaultdict(set)
-    for k, row in evidence.items():
-        if row['archived_pathway'] in MAIN.values():
-            triggers[k].add('original ' + row['archived_pathway'])
+    # Frozen assignments survive a later vote withdrawal. The live comparison below
+    # still requires current evidence and never reinstates the archived result.
+    assignments = denominators.original_pathways(d)
+    for k in evidence:
+        if assignments.get(k) in MAIN.values():
+            triggers[k].add('original ' + assignments[k])
     for vote in benchmark.rows(c.BASE / 'readings.csv', c.HEADER):
         require(record_key(vote) in original, 'Earlier reading without a file')
         if vote['exposure'] in MAIN:
@@ -371,7 +374,8 @@ def registration(value):
     return bool(more.sources.REGISTRY.fullmatch(value) or more.sources.status.EUROPEAN.fullmatch(value))
 
 
-def link_rows(d, cases, answers, rows):
+def link_rows(d, cases, answers, rows, mentions):
+    trial_index = more.trial_index(d, rows, mentions)
     known = {record_key(r): r for r in d['assessments']}
     main = {record_key(r): r for r in d['confirmation']}
     reports = {r['file_id']: r for r in rows if r['file_id']}
@@ -408,6 +412,8 @@ def link_rows(d, cases, answers, rows):
         earlier = main[k]['archived_pathway'] if assessed else original.get('pathway', '')
         supported = assessed and original.get('confirmed_fields') == 'yes' and earlier in MAIN.values()
         ids = sorted(registry.registration_ids(original)) if original else item.get('registries', [])
+        cited = set(meta.get('publication_registries', [])) | set(mentions.get(file['pmid'], []))
+        candidates = set().union(*(trial_index[code] for code in cited.union(ids)))
         status = original.get('publication_check') or item.get('publication_status', '')
         code = item.get('code', '')
         saved = (
@@ -427,8 +433,8 @@ def link_rows(d, cases, answers, rows):
             file_id=file['file_id'],
             main_status=saved,
             same_text_as=sorted(set(hashes[file['sha256']]) - {name}),
-            publication_registries=meta.get('publication_registries', []),
-            possible_links=meta.get('possible_links', []),
+            publication_registries=sorted(cited),
+            possible_links=sorted(candidates - set(parent_ids)),
             conflicting_ids=sorted(conflicts[k] & set(original.get('citation_only_ids', []))),
             received_count_available=(YES if original.get('exposed') else NO) if assessed else '',
             repeat_count_available=(YES if original.get('measured') else NO) if assessed else '',
@@ -485,7 +491,7 @@ def link_rows(d, cases, answers, rows):
 def published(d, state, rows, folder=BASE):
     cases = files(d, state, rows)
     answers, votes = frozen(cases, folder)
-    return link_rows(d, cases, answers, rows), votes
+    return link_rows(d, cases, answers, rows, state['integrity']['mentions']), votes
 
 
 def supported(rows):

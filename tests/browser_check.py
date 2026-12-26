@@ -469,6 +469,10 @@ def verify(page, width, deep=False):
         page.keyboard.press('Escape')
     tab('files')
     inventory = DATA['host_inventory']
+    combined = DATA['host_collection']
+    assert f"{combined['samples']:,} sample rows from {combined['series']} series" in page.locator('body').inner_text()
+    assert page.locator('a[href="../docs/host-collection.md"]').first.is_visible()
+    assert page.locator('a[href="host-collection.csv"]').first.is_visible()
     def totals():
         return page.locator('#file-totals strong').all_inner_texts()
     assert rows() == len(inventory)

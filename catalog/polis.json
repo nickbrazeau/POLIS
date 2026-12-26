@@ -55,7 +55,7 @@
     }
   },
   "snapshot": {
-    "version": "2026-12-26.22",
+    "version": "2026-12-26.23",
     "reviewed_utc": "2026-12-26",
     "title": "POLIS influenza challenge and vaccination catalog",
     "scope": "Longitudinal human host response to controlled influenza infection or trial-assigned influenza vaccination",
@@ -76,6 +76,7 @@
     "supplementary_version": "2026-12-26.21",
     "phase_version": "2026-12-26.22",
     "publication_check_version": "2026-12-26.22",
+    "collection_version": "2026-12-26.23",
     "other_reads": 0
   },
   "ai_reading": null,
@@ -242962,6 +242963,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -243018,6 +243020,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -243078,6 +243081,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -243138,6 +243142,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -243198,6 +243203,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -243254,6 +243260,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -243311,6 +243318,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -243371,6 +243379,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -243427,6 +243436,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -243482,6 +243492,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -243537,6 +243548,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -243593,6 +243605,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -243649,6 +243662,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -243704,6 +243718,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -243760,6 +243775,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -243816,6 +243832,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -243873,6 +243890,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -243929,6 +243947,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -243989,6 +244008,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -244045,6 +244065,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -244104,6 +244125,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -244160,6 +244182,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -244220,6 +244243,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -244275,6 +244299,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -244335,6 +244360,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -244391,6 +244417,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -244447,6 +244474,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -244503,6 +244531,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -244565,6 +244594,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -244625,6 +244655,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -244681,6 +244712,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -244741,6 +244773,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -244800,6 +244833,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -244856,6 +244890,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -244916,6 +244951,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -244972,6 +245008,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -245026,6 +245063,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -245081,6 +245119,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -245137,6 +245176,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -245194,6 +245234,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -245254,6 +245295,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -245310,6 +245352,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -245366,6 +245409,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -245426,6 +245470,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -245483,6 +245528,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -245543,6 +245589,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -245598,6 +245645,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -245658,6 +245706,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -245714,6 +245763,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -245769,6 +245819,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -245829,6 +245880,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -245889,6 +245941,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -245944,6 +245997,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -246004,6 +246058,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -246060,6 +246115,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -246122,6 +246178,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -246182,6 +246239,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -246242,6 +246300,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -246299,6 +246358,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -246355,6 +246415,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -246410,6 +246471,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -246470,6 +246532,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -246530,6 +246593,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -246586,6 +246650,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -246646,6 +246711,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -246706,6 +246772,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -246762,6 +246829,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -246823,6 +246891,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -246881,6 +246950,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -246935,6 +247005,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -246988,6 +247059,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -247049,6 +247121,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -247107,6 +247180,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -247160,6 +247234,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -247214,6 +247289,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -247269,6 +247345,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -247327,6 +247404,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -247380,6 +247458,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -247436,6 +247515,7 @@
       ],
       "other_versions": [],
       "notice_pmid": "39680448",
+      "notice_position": "",
       "notice_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11651283/",
       "notice_effect": "administrative",
       "notice_action": "An omitted author was added. The notice does not revise the assignment or follow-up."
@@ -247492,6 +247572,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -247554,6 +247635,7 @@
         "38798684"
       ],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -247608,6 +247690,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -247661,6 +247744,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -247719,6 +247803,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -247773,6 +247858,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -247831,6 +247917,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -247889,6 +247976,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -247947,6 +248035,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -248004,6 +248093,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -248057,6 +248147,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -248115,6 +248206,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -248178,6 +248270,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -248236,6 +248329,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -248292,6 +248386,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -248345,6 +248440,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -248399,6 +248495,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -248453,6 +248550,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -248507,6 +248605,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -248563,6 +248662,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -248617,6 +248717,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -248671,6 +248772,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -248731,6 +248833,7 @@
       ],
       "other_versions": [],
       "notice_pmid": "27543455",
+      "notice_position": "",
       "notice_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5022400/",
       "notice_effect": "analysis",
       "notice_action": "The authors supplied an additional statistical analysis. Consult the reanalysis before interpreting estimates."
@@ -248785,6 +248888,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -248843,6 +248947,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -248896,6 +249001,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -248956,6 +249062,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -249010,6 +249117,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -249063,6 +249171,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -249124,6 +249233,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -249178,6 +249288,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -249231,6 +249342,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -249289,6 +249401,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -249342,6 +249455,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -249396,6 +249510,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -249454,6 +249569,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -249514,6 +249630,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -249572,6 +249689,7 @@
       ],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "1",
       "notice_url": "https://pubmed.ncbi.nlm.nih.gov/16104444/",
       "notice_effect": "unresolved",
       "notice_action": "The index lists a correction. Its effect on assignment, observations or interpretation is unresolved."
@@ -249626,6 +249744,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -249684,6 +249803,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -249742,6 +249862,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -249800,6 +249921,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -249854,6 +249976,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -249912,6 +250035,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -249966,6 +250090,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -250020,6 +250145,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -250074,6 +250200,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -250128,6 +250255,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -250181,6 +250309,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -250235,6 +250364,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -250289,6 +250419,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -250346,6 +250477,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -250401,6 +250533,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -250455,6 +250588,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -250515,6 +250649,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -250573,6 +250708,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -250626,6 +250762,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -250680,6 +250817,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -250734,6 +250872,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -250787,6 +250926,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -250841,6 +250981,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -250895,6 +251036,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -250951,6 +251093,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -251005,6 +251148,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -251059,6 +251203,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -251117,6 +251262,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -251170,6 +251316,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -251227,6 +251374,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -251281,6 +251429,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -251335,6 +251484,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -251389,6 +251539,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -251447,6 +251598,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -251500,6 +251652,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -251554,6 +251707,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -251611,6 +251765,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -251664,6 +251819,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -251717,6 +251873,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -251770,6 +251927,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -251828,6 +251986,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -251882,6 +252041,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -251936,6 +252096,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -251989,6 +252150,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -252043,6 +252205,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -252097,6 +252260,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -252155,6 +252319,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -252209,6 +252374,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -252263,6 +252429,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -252321,6 +252488,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -252375,6 +252543,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -252433,6 +252602,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -252487,6 +252657,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -252545,6 +252716,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -252603,6 +252775,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -252657,6 +252830,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -252711,6 +252885,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -252769,6 +252944,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -252822,6 +252998,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -252876,6 +253053,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -252929,6 +253107,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -252983,6 +253162,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -253037,6 +253217,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -253096,6 +253277,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -253155,6 +253337,7 @@
         "39041887"
       ],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -253208,6 +253391,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -253261,6 +253445,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -253315,6 +253500,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -253373,6 +253559,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -253427,6 +253614,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -253480,6 +253668,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -253534,6 +253723,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -253588,6 +253778,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -253641,6 +253832,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -253700,6 +253892,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -253754,6 +253947,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -253808,6 +254002,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -253862,6 +254057,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -253916,6 +254112,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -253969,6 +254166,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -254023,6 +254221,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -254077,6 +254276,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -254135,6 +254335,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -254188,6 +254389,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -254241,6 +254443,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -254295,6 +254498,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -254354,6 +254558,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -254407,6 +254612,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -254465,6 +254671,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -254518,6 +254725,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -254572,6 +254780,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -254626,6 +254835,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -254680,6 +254890,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -254734,6 +254945,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -254788,6 +255000,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -254846,6 +255059,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -254904,6 +255118,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -254962,6 +255177,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -255020,6 +255236,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -255078,6 +255295,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -255131,6 +255349,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -255193,6 +255412,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -255247,6 +255467,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -255301,6 +255522,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -255364,6 +255586,7 @@
       ],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "1",
       "notice_url": "https://www.nejm.org/doi/full/10.1056/NEJMx090004",
       "notice_effect": "administrative",
       "notice_action": "The journal corrected author initials in the byline and affiliations."
@@ -255418,6 +255641,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -255476,6 +255700,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -255530,6 +255755,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -255583,6 +255809,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -255636,6 +255863,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -255693,6 +255921,7 @@
       ],
       "other_versions": [],
       "notice_pmid": "26107633",
+      "notice_position": "",
       "notice_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4481337/",
       "notice_effect": "administrative",
       "notice_action": "Funding information changed. The notice does not revise the assignment or follow-up."
@@ -255746,6 +255975,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -255800,6 +256030,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -255858,6 +256089,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -255912,6 +256144,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -255966,6 +256199,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -256019,6 +256253,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -256072,6 +256307,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -256126,6 +256362,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -256179,6 +256416,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -256233,6 +256471,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -256295,6 +256534,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -256348,6 +256588,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -256404,6 +256645,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -256458,6 +256700,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -256512,6 +256755,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -256565,6 +256809,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -256619,6 +256864,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -256673,6 +256919,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -256730,6 +256977,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -256783,6 +257031,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -256841,6 +257090,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -256901,6 +257151,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -256957,6 +257208,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -257011,6 +257263,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -257065,6 +257318,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -257125,6 +257379,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -257183,6 +257438,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -257239,6 +257495,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -257299,6 +257556,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -257355,6 +257613,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -257409,6 +257668,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -257462,6 +257722,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -257516,6 +257777,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -257569,6 +257831,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -257622,6 +257885,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -257676,6 +257940,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -257729,6 +257994,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -257782,6 +258048,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -257838,6 +258105,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -257891,6 +258159,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -257945,6 +258214,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -257999,6 +258269,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -258053,6 +258324,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -258106,6 +258378,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -258164,6 +258437,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -258221,6 +258495,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -258275,6 +258550,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -258333,6 +258609,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -258390,6 +258667,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -258448,6 +258726,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -258502,6 +258781,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -258555,6 +258835,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -258608,6 +258889,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -258662,6 +258944,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -258719,6 +259002,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -258779,6 +259063,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -258837,6 +259122,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -258897,6 +259183,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -258955,6 +259242,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -259009,6 +259297,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -259063,6 +259352,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -259117,6 +259407,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -259170,6 +259461,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -259228,6 +259520,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -259282,6 +259575,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -259336,6 +259630,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -259394,6 +259689,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -259448,6 +259744,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -259506,6 +259803,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -259564,6 +259862,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -259618,6 +259917,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -259672,6 +259972,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -259726,6 +260027,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -259786,6 +260088,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -259840,6 +260143,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -259898,6 +260202,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -259961,6 +260266,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -260015,6 +260321,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -260068,6 +260375,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -260122,6 +260430,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -260175,6 +260484,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -260235,6 +260545,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -260289,6 +260600,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -260342,6 +260654,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -260402,6 +260715,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -260456,6 +260770,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -260510,6 +260825,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -260563,6 +260879,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -260621,6 +260938,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -260675,6 +260993,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -260733,6 +261052,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -260786,6 +261106,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -260840,6 +261161,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -260902,6 +261224,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -260962,6 +261285,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -261018,6 +261342,7 @@
       ],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "1",
       "notice_url": "https://doi.org/10.1136/ard.2008.092924corr1",
       "notice_effect": "unresolved",
       "notice_action": "The index lists a correction. Its effect on assignment, observations or interpretation is unresolved."
@@ -261072,6 +261397,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -261126,6 +261452,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -261184,6 +261511,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -261238,6 +261566,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -261291,6 +261620,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -261349,6 +261679,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -261402,6 +261733,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -261455,6 +261787,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -261508,6 +261841,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -261566,6 +261900,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -261620,6 +261955,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -261682,6 +262018,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -261735,6 +262072,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -261789,6 +262127,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -261846,6 +262185,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -261899,6 +262239,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -261952,6 +262293,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -262005,6 +262347,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -262059,6 +262402,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -262117,6 +262461,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -262177,6 +262522,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -262231,6 +262577,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -262285,6 +262632,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -262343,6 +262691,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -262401,6 +262750,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -262455,6 +262805,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -262508,6 +262859,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -262562,6 +262914,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -262622,6 +262975,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -262676,6 +263030,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -262730,6 +263085,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -262784,6 +263140,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -262838,6 +263195,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -262898,6 +263256,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -262958,6 +263317,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -263016,6 +263376,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -263070,6 +263431,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -263130,6 +263492,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -263189,6 +263552,7 @@
       ],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "1",
       "notice_url": "https://doi.org/10.1097/00006454-200406000-00004",
       "notice_effect": "unresolved",
       "notice_action": "The index lists a correction. Its effect on assignment, observations or interpretation is unresolved."
@@ -263247,6 +263611,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -263301,6 +263666,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -263354,6 +263720,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -263410,6 +263777,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -263463,6 +263831,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -263521,6 +263890,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -263579,6 +263949,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -263632,6 +264003,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -263688,6 +264060,7 @@
       ],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "1",
       "notice_url": "https://doi.org/10.1111/j.1464-5491.2011.03435.x",
       "notice_effect": "unresolved",
       "notice_action": "The index lists a correction. Its effect on assignment, observations or interpretation is unresolved."
@@ -263746,6 +264119,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -263799,6 +264173,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -263852,6 +264227,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -263905,6 +264281,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -263959,6 +264336,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -264019,6 +264397,7 @@
       ],
       "other_versions": [],
       "notice_pmid": "35896656",
+      "notice_position": "",
       "notice_url": "https://publications.aap.org/pediatrics/article-pdf/150/2/e2022058263/1560822/peds_2022058263.pdf",
       "notice_effect": "editorial",
       "notice_action": "The notice title is unrelated. The text and indexed link identify this report. The correction clarifies vaccine descriptions and retains random assignment."
@@ -264072,6 +264451,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -264130,6 +264510,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -264184,6 +264565,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -264242,6 +264624,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -264296,6 +264679,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -264349,6 +264733,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -264407,6 +264792,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -264461,6 +264847,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -264522,6 +264909,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -264576,6 +264964,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -264630,6 +265019,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -264687,6 +265077,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -264741,6 +265132,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -264795,6 +265187,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -264848,6 +265241,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -264902,6 +265296,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -264956,6 +265351,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -265009,6 +265405,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -265062,6 +265459,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -265116,6 +265514,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -265176,6 +265575,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -265234,6 +265634,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -265287,6 +265688,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -265341,6 +265743,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -265394,6 +265797,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -265448,6 +265852,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -265502,6 +265907,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -265562,6 +265968,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -265616,6 +266023,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -265675,6 +266083,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -265729,6 +266138,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -265782,6 +266192,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -265840,6 +266251,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -265898,6 +266310,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -265959,6 +266372,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -266017,6 +266431,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -266070,6 +266485,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -266126,6 +266542,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -266184,6 +266601,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -266238,6 +266656,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -266292,6 +266711,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -266345,6 +266765,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -266399,6 +266820,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -266453,6 +266875,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -266507,6 +266930,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -266561,6 +266985,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -266619,6 +267044,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -266679,6 +267105,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -266732,6 +267159,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -266786,6 +267214,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -266840,6 +267269,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -266898,6 +267328,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -266951,6 +267382,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -267005,6 +267437,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -267063,6 +267496,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -267117,6 +267551,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -267171,6 +267606,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -267224,6 +267660,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -267282,6 +267719,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -267336,6 +267774,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -267393,6 +267832,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -267446,6 +267886,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -267499,6 +267940,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -267559,6 +268001,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -267613,6 +268056,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -267671,6 +268115,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -267725,6 +268170,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -267778,6 +268224,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -267836,6 +268283,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -267889,6 +268337,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -267949,6 +268398,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -268002,6 +268452,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -268055,6 +268506,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -268113,6 +268565,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -268167,6 +268620,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -268221,6 +268675,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -268274,6 +268729,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -268328,6 +268784,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -268382,6 +268839,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -268440,6 +268898,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -268494,6 +268953,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -268548,6 +269008,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -268606,6 +269067,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -268659,6 +269121,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -268713,6 +269176,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -268766,6 +269230,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -268820,6 +269285,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -268875,6 +269341,7 @@
       ],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "1",
       "notice_url": "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/1171950",
       "notice_effect": "administrative",
       "notice_action": "The correction adds a missing financial disclosure. Review it before assessing conflicts of interest."
@@ -268928,6 +269395,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -268985,6 +269453,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -269043,6 +269512,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -269097,6 +269567,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -269153,6 +269624,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -269207,6 +269679,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -269261,6 +269734,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -269318,6 +269792,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -269373,6 +269848,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -269428,6 +269904,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -269485,6 +269962,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -269541,6 +270019,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -269599,6 +270078,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -269660,6 +270140,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -269715,6 +270196,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -269768,6 +270250,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -269823,6 +270306,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -269876,6 +270360,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -269932,6 +270417,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -269985,6 +270471,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -270038,6 +270525,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -270094,6 +270582,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -270152,6 +270641,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -270209,6 +270699,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -270267,6 +270758,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -270322,6 +270814,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -270375,6 +270868,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -270428,6 +270922,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -270481,6 +270976,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -270535,6 +271031,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -270590,6 +271087,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -270643,6 +271141,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -270699,6 +271198,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -270752,6 +271252,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -270809,6 +271310,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -270867,6 +271369,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -270922,6 +271425,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -270980,6 +271484,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -271035,6 +271540,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -271091,6 +271597,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -271148,6 +271655,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -271212,6 +271720,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -271267,6 +271776,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -271327,6 +271837,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -271385,6 +271896,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -271444,6 +271956,7 @@
       ],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "1",
       "notice_url": "https://doi.org/10.1128/jcm.28.6.1491-1491b.1990",
       "notice_effect": "unresolved",
       "notice_action": "The index lists a correction. Its effect on assignment, observations or interpretation is unresolved."
@@ -271499,6 +272012,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -271560,6 +272074,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -271614,6 +272129,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -271672,6 +272188,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -271728,6 +272245,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -271781,6 +272299,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -271839,6 +272358,7 @@
       ],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "2",
       "notice_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4299662/",
       "notice_effect": "analysis",
       "notice_action": "Notice 2 · A later notice corrects the visit used for an analysis. Do not treat those measurements as baseline evidence. Notice 1 · The authors corrected participant percentages and a baseline characteristic. Use the replacement table."
@@ -271896,6 +272416,7 @@
       ],
       "other_versions": [],
       "notice_pmid": "27576045",
+      "notice_position": "",
       "notice_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5005031/",
       "notice_effect": "analysis",
       "notice_action": "The correction revises figure and analysis material. Refer to the corrected analysis before further use."
@@ -271951,6 +272472,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -272004,6 +272526,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -272063,6 +272586,7 @@
       ],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "1",
       "notice_url": "https://doi.org/10.1016/j.cell.2014.06.015",
       "notice_effect": "unresolved",
       "notice_action": "The index lists a correction. Its effect on assignment, observations or interpretation is unresolved."
@@ -272125,6 +272649,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -272191,6 +272716,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -272249,6 +272775,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -272314,6 +272841,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -272369,6 +272897,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -272426,6 +272955,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -272484,6 +273014,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -272539,6 +273070,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -272605,6 +273137,7 @@
       ],
       "other_versions": [],
       "notice_pmid": "27280602",
+      "notice_position": "",
       "notice_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4900605/",
       "notice_effect": "analysis",
       "notice_action": "A figure was duplicated. Use the corrected figure and verify any interpretation of the plotted measurements."
@@ -272672,6 +273205,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -272727,6 +273261,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -272782,6 +273317,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -272846,6 +273382,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -272899,6 +273436,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -272965,6 +273503,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -273026,6 +273565,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -273081,6 +273621,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -273136,6 +273677,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -273202,6 +273744,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -273265,6 +273808,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -273320,6 +273864,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -273375,6 +273920,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -273431,6 +273977,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -273486,6 +274033,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -273550,6 +274098,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -273609,6 +274158,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -273673,6 +274223,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -273733,6 +274284,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -273790,6 +274342,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -273846,6 +274399,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -273902,6 +274456,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -273963,6 +274518,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -274021,6 +274577,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -274075,6 +274632,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -274139,6 +274697,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -274195,6 +274754,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -274252,6 +274812,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -274305,6 +274866,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -274366,6 +274928,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -274421,6 +274984,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -274474,6 +275038,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -274530,6 +275095,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -274583,6 +275149,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -274636,6 +275203,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -274690,6 +275258,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -274745,6 +275314,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -274800,6 +275370,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -274855,6 +275426,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -274912,6 +275484,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -274965,6 +275538,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -275021,6 +275595,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -275078,6 +275653,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -275131,6 +275707,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -275187,6 +275764,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -275243,6 +275821,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -275299,6 +275878,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -275354,6 +275934,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -275407,6 +275988,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -275460,6 +276042,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -275514,6 +276097,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -275569,6 +276153,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -275625,6 +276210,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -275682,6 +276268,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -275738,6 +276325,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -275794,6 +276382,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -275849,6 +276438,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -275905,6 +276495,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -275962,6 +276553,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -276015,6 +276607,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -276071,6 +276664,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -276129,6 +276723,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -276184,6 +276779,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -276238,6 +276834,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -276294,6 +276891,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -276347,6 +276945,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -276402,6 +277001,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -276455,6 +277055,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -276510,6 +277111,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -276565,6 +277167,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -276622,6 +277225,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -276677,6 +277281,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -276735,6 +277340,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -276791,6 +277397,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -276849,6 +277456,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -276907,6 +277515,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -276964,6 +277573,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -277024,6 +277634,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -277079,6 +277690,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -277134,6 +277746,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -277189,6 +277802,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -277244,6 +277858,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -277299,6 +277914,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -277355,6 +277971,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -277414,6 +278031,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -277471,6 +278089,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -277527,6 +278146,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -277584,6 +278204,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -277640,6 +278261,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -277695,6 +278317,7 @@
       "related_notices": [],
       "other_versions": [],
       "notice_pmid": "",
+      "notice_position": "",
       "notice_url": "",
       "notice_effect": "",
       "notice_action": ""
@@ -277720,7 +278343,9 @@
       "file_id": "",
       "main_status": "include",
       "same_text_as": [],
-      "publication_registries": [],
+      "publication_registries": [
+        "NCT03883113"
+      ],
       "possible_links": [],
       "conflicting_ids": [],
       "received_count_available": "no",
@@ -277786,7 +278411,9 @@
       "file_id": "",
       "main_status": "include",
       "same_text_as": [],
-      "publication_registries": [],
+      "publication_registries": [
+        "NCT05523089"
+      ],
       "possible_links": [],
       "conflicting_ids": [],
       "received_count_available": "no",
@@ -279323,7 +279950,9 @@
       "file_id": "",
       "main_status": "include",
       "same_text_as": [],
-      "publication_registries": [],
+      "publication_registries": [
+        "NCT02468115"
+      ],
       "possible_links": [],
       "conflicting_ids": [],
       "received_count_available": "no",
@@ -279857,7 +280486,10 @@
       "main_status": "include",
       "same_text_as": [],
       "publication_registries": [],
-      "possible_links": [],
+      "possible_links": [
+        "P0008",
+        "P0196"
+      ],
       "conflicting_ids": [],
       "received_count_available": "no",
       "repeat_count_available": "no",
@@ -280094,7 +280726,9 @@
       "main_status": "include",
       "same_text_as": [],
       "publication_registries": [],
-      "possible_links": [],
+      "possible_links": [
+        "P0196"
+      ],
       "conflicting_ids": [],
       "received_count_available": "no",
       "repeat_count_available": "no",
@@ -280390,7 +281024,9 @@
       "main_status": "include",
       "same_text_as": [],
       "publication_registries": [],
-      "possible_links": [],
+      "possible_links": [
+        "P0096"
+      ],
       "conflicting_ids": [],
       "received_count_available": "no",
       "repeat_count_available": "no",
@@ -282655,7 +283291,9 @@
       "file_id": "",
       "main_status": "include",
       "same_text_as": [],
-      "publication_registries": [],
+      "publication_registries": [
+        "NCT05818124"
+      ],
       "possible_links": [],
       "conflicting_ids": [],
       "received_count_available": "no",
@@ -283133,7 +283771,10 @@
       "file_id": "",
       "main_status": "include",
       "same_text_as": [],
-      "publication_registries": [],
+      "publication_registries": [
+        "2022-001853-22",
+        "NCT05507567"
+      ],
       "possible_links": [],
       "conflicting_ids": [],
       "received_count_available": "no",
@@ -283316,7 +283957,9 @@
       "file_id": "",
       "main_status": "include",
       "same_text_as": [],
-      "publication_registries": [],
+      "publication_registries": [
+        "NCT04204493"
+      ],
       "possible_links": [],
       "conflicting_ids": [],
       "received_count_available": "no",
@@ -283434,7 +284077,9 @@
       "main_status": "include",
       "same_text_as": [],
       "publication_registries": [],
-      "possible_links": [],
+      "possible_links": [
+        "P0011"
+      ],
       "conflicting_ids": [],
       "received_count_available": "no",
       "repeat_count_available": "no",
@@ -284020,7 +284665,9 @@
       "file_id": "",
       "main_status": "include",
       "same_text_as": [],
-      "publication_registries": [],
+      "publication_registries": [
+        "NCT05332899"
+      ],
       "possible_links": [],
       "conflicting_ids": [],
       "received_count_available": "yes",
@@ -284489,7 +285136,11 @@
       "main_status": "include",
       "same_text_as": [],
       "publication_registries": [],
-      "possible_links": [],
+      "possible_links": [
+        "P0014",
+        "P0016",
+        "P0096"
+      ],
       "conflicting_ids": [
         "P0016"
       ],
@@ -284616,7 +285267,9 @@
       "main_status": "include",
       "same_text_as": [],
       "publication_registries": [],
-      "possible_links": [],
+      "possible_links": [
+        "P0096"
+      ],
       "conflicting_ids": [],
       "received_count_available": "no",
       "repeat_count_available": "no",
@@ -285838,7 +286491,11 @@
       "main_status": "include",
       "same_text_as": [],
       "publication_registries": [],
-      "possible_links": [],
+      "possible_links": [
+        "P0008",
+        "P0011",
+        "P0196"
+      ],
       "conflicting_ids": [],
       "received_count_available": "no",
       "repeat_count_available": "no",
@@ -287312,7 +287969,11 @@
       "main_status": "include",
       "same_text_as": [],
       "publication_registries": [],
-      "possible_links": [],
+      "possible_links": [
+        "P0008",
+        "P0011",
+        "P0012"
+      ],
       "conflicting_ids": [],
       "received_count_available": "no",
       "repeat_count_available": "no",
@@ -287722,7 +288383,11 @@
       "main_status": "include",
       "same_text_as": [],
       "publication_registries": [],
-      "possible_links": [],
+      "possible_links": [
+        "P0008",
+        "P0011",
+        "P0196"
+      ],
       "conflicting_ids": [],
       "received_count_available": "no",
       "repeat_count_available": "no",
@@ -287846,7 +288511,10 @@
       "main_status": "include",
       "same_text_as": [],
       "publication_registries": [],
-      "possible_links": [],
+      "possible_links": [
+        "P0016",
+        "P0096"
+      ],
       "conflicting_ids": [],
       "received_count_available": "no",
       "repeat_count_available": "no",
@@ -288300,5 +288968,120 @@
       "additional_support": "",
       "bibliography_agreement": "yes"
     }
-  ]
+  ],
+  "host_collection": {
+    "series": 19,
+    "samples": 5541,
+    "union_genes": 38227,
+    "shared_genes": 6730,
+    "genes_by_number_of_series": {
+      "1": 68,
+      "2": 1322,
+      "3": 12383,
+      "4": 1041,
+      "5": 816,
+      "6": 824,
+      "7": 996,
+      "8": 1315,
+      "9": 435,
+      "10": 356,
+      "11": 570,
+      "12": 623,
+      "13": 417,
+      "14": 385,
+      "15": 1281,
+      "16": 2344,
+      "17": 2627,
+      "18": 3694,
+      "19": 6730
+    },
+    "genes_by_component_counts": {
+      "1+0": 68,
+      "1+1": 417,
+      "1+2": 2,
+      "2+0": 905,
+      "2+1": 12193,
+      "2+2": 176,
+      "2+3": 524,
+      "3+0": 188,
+      "3+1": 865,
+      "3+2": 56,
+      "3+3": 13,
+      "3+4": 3,
+      "3+5": 1,
+      "4+1": 225,
+      "4+2": 571,
+      "4+3": 124,
+      "4+4": 784,
+      "4+5": 65,
+      "5+0": 11,
+      "5+1": 240,
+      "5+2": 734,
+      "5+3": 456,
+      "5+4": 191,
+      "5+5": 40,
+      "5+6": 1,
+      "6+1": 135,
+      "6+2": 49,
+      "6+3": 57,
+      "6+4": 78,
+      "6+5": 79,
+      "6+6": 50,
+      "7+1": 25,
+      "7+2": 119,
+      "7+3": 86,
+      "7+4": 311,
+      "7+5": 228,
+      "7+6": 97,
+      "8+1": 3,
+      "8+2": 152,
+      "8+3": 146,
+      "8+4": 286,
+      "8+5": 102,
+      "8+6": 59,
+      "9+2": 33,
+      "9+3": 45,
+      "9+4": 150,
+      "9+5": 305,
+      "9+6": 603,
+      "10+2": 14,
+      "10+3": 63,
+      "10+4": 12,
+      "10+5": 671,
+      "10+6": 1864,
+      "11+2": 5,
+      "11+3": 9,
+      "11+4": 7,
+      "11+5": 480,
+      "11+6": 2402,
+      "12+5": 225,
+      "12+6": 3496,
+      "13+5": 198,
+      "13+6": 6730
+    },
+    "rows_by_source_file": {
+      "First file": 4275,
+      "Vaccine supplement": 1266
+    },
+    "rows_by_group": {
+      "controlled infection group": 3179,
+      "vaccination group": 2362
+    },
+    "no_numeric_time": 271,
+    "unaligned_by_series": {
+      "GSE211368": 100,
+      "GSE223316": 106,
+      "GSE230494": 21,
+      "GSE61754": 22,
+      "GSE90732": 22
+    },
+    "structural_absences": 114739284,
+    "missing_in_source": 2892888,
+    "recorded_cells": 94183635,
+    "cells": 211815807,
+    "paired_support": 417,
+    "paired_not_assessed": 1266,
+    "six_domains": 0,
+    "paired_and_both_infection_records": 0
+  }
 }

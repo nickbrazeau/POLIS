@@ -375,6 +375,7 @@ class Output(unittest.TestCase):
             rows = embedded.pop(prop)
             self.assertTrue(rows)
             self.assertEqual(build.as_csv(tuple(rows[0]), rows), self.files[f'catalog/{name}.csv'])
+        self.assertEqual(embedded.pop('host_collection'),json.loads(self.files['catalog/host-coverage.json']))
         self.assertEqual(embedded, compact(DATA))
         self.assertNotRegex(page, r'<(?:link|script|img)\s+[^>]*(?:src|href)="https?://')
         self.assertNotRegex(page, r'@@[A-Z]+@@')

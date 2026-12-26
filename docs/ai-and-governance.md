@@ -42,6 +42,8 @@ The [additional readings](../data/review/history/2026-12-26.21/supplementary/rea
 
 **Controlled infection and sequential evidence.** On 26 December two separate OpenAI Codex sessions using gpt-6.3-astra (AI-H1 and AI-H2) each read 178 selected files in separate orders. AI-H3 read the material before comparing anonymous votes on the 21 files with differences. The [archive](../data/review/history/2026-12-26.22/phases/freeze.json) records the plan and assignment timestamps, guidance hashes, orders and reading digest. The local plan predates these readings. The first Git commit containing the plan followed the paired readings. The public history cannot establish prospective registration. The [additional restriction on multiple linked registrations](../catalog/phase-review.md#how-much-does-the-registration-rule-matter) was evaluated after seeing the results. The same underlying sources and related models can reproduce the same error.
 
+**Technical verification of the combined file.** On 26 December a separate Codex agent tested the [collector](host-collection.md) with synthetic data and public aggregates. The review identified gaps in checks for label collisions, changed source maps, extra matrix layers and impossible gene coverage. The builder now checks these conditions and keeps individual rows private. A separate review of the phase tables identified missed registry links. These checks did not introduce additional eligibility votes.
+
 ## Who does what
 
 The repository owner chose the scope, the AI-assisted process and the AI reviewers. That is not a scientific approval of the results. Agents fill the working roles. Nobody fills the roles that need a person.

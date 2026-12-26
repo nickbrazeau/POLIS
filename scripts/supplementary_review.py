@@ -63,6 +63,7 @@ SCREEN = (
     'related_notices',
     'other_versions',
     'notice_pmid',
+    'notice_position',
     'notice_url',
     'notice_effect',
     'notice_action',
@@ -353,7 +354,7 @@ def allocate(d, rows, existing=None):
     return directory
 
 
-def trial_links(d, rows):
+def trial_index(d, rows, mentions):
     """Trial mentions flag possible overlap. Never map study membership on this basis."""
     refs = defaultdict(set)
     for trial in d['registrations']:
@@ -365,7 +366,10 @@ def trial_links(d, rows):
             and original['outcome'] == 'include'
             and original['publication_check'] not in INVALID
         ):
-            for code in registry.registration_ids(original):
+            identifiers = registry.registration_ids(original)
+            if original['database'] == 'PubMed':
+                identifiers.update(mentions.get(original['identifier'], []))
+            for code in identifiers:
                 refs[code].update(original['study_ids'])
     # Use all mentions on supported publications in both directions. A possible link is never a
     # curated registry assignment. Keep index mentions separate from earlier extracted registrations.
@@ -379,6 +383,11 @@ def trial_links(d, rows):
         )
         for code in row['registries']:
             refs[code].update(addresses)
+    return refs
+
+
+def trial_links(d, rows, mentions=None):
+    refs = trial_index(d, rows, mentions or {})
     for row in rows:
         found = set().union(*(refs[k] for k in row['registries']))
         row['possible_links'] = sorted(found - {row['polis_id']} - set(row['main_ids']))
@@ -489,13 +498,14 @@ def combine(d, state, answers, folder=BASE, existing=None):
                 'related_notices': sorted(links[item['pmid']]),
                 'other_versions': sorted(versions[item['pmid']]),
                 'notice_pmid': previous.get('notice_pmid', ''),
+                'notice_position': previous.get('position', ''),
                 'notice_url': previous.get('url', ''),
                 'notice_effect': previous.get('effect', ''),
                 'notice_action': previous.get('action', ''),
             }
         )
     allocate(d, rows, existing)
-    trial_links(d, rows)
+    trial_links(d, rows, info['mentions'])
     return rows
 
 
@@ -590,6 +600,7 @@ def annotate_notices(rows, state, folder):
             )
             r.update(
                 notice_pmid=info['notice_pmid'],
+                notice_position=info.get('position', ''),
                 notice_url=info['url'],
                 notice_effect=info['effect'],
                 notice_action=info['action'],
@@ -744,7 +755,7 @@ def report(rows, totals):
                 [
                     linked_paper(r),
                     r['polis_id'] or 'withheld',
-                    f'[{r["notice_pmid"] or "Indexed status"}]({r["notice_url"]})',
+                    f'[{sources.status.notice_name(dict(r, position=r["notice_position"]))}]({r["notice_url"]})',
                     r['notice_effect'],
                     r['notice_action'],
                 ]

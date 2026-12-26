@@ -1,10 +1,13 @@
 # Verification and maintenance record
 
-**Edition 2026-12-26.22 · 26 December 2026 UTC** · [Changes](../CHANGELOG.md) · [Reporting gaps](reporting.md) · [Running the checks](update.md)
+**Edition 2026-12-26.23 · 26 December 2026 UTC** · [Changes](../CHANGELOG.md) · [Reporting gaps](reporting.md) · [Running the checks](update.md)
 
 The edition is a proposed amendment to a public evidence map. A clean rebuild establishes that the files agree. It does not verify every factual judgment in them. Only AI agents have voted. There is no prospective registration, human sign-off, release DOI or blanket permission for reuse.
 
 ## Checks added on 26 December
+
+- Reconcile [coverage across 19 series](host-collection.md) with the two component files. Reconstruct both component gene histograms from the joint distribution and verify per-source missingness, visit totals and attribution. Test private label collisions, emitted metadata, changed values, absent genes, unexpected data layers, permission changes and manifest changes. The optional scientific tests use synthetic measurements only. Private verification also requires the two original local builds.
+- Test reopening decisions after a phase assignment. The assignment and votes stay fixed, withdrawn records leave the conservative comparison and the current source totals update. Cross-check each PMID against the complete registry index. Preserve candidate links for records outside the additional search. Test old publication type labels and the positions of notices without identifiers.
 
 - Verify the [phase review](../catalog/phase-review.md) from 377 individual readings. Check coverage of the original files and every bibliographic trigger, citation origin, registration ambiguity, contribution, chronological order and adjudication. A second implementation check reproduced the 55-record result and identified an earlier conflicting registration removed from the main extraction. The [full table](../catalog/phase-review.csv) preserves it. Both records affected by the remaining conflicts were already withheld.
 - Recheck the original PubMed captures when a synthetic notice test identified omissions. Compare all 110 references without a linked identifier by type, index position, reference and note digest. Compare [positive registry mentions](../data/review/history/2026-12-26.22/publication-check/registries.csv) in all 13,602 records. Test malformed identifiers, two corrections on a paper and registration formats. Verify ordered preservation of addresses across intermediate updates.

@@ -228,6 +228,10 @@ function reportCard(r) {
     ${r.related_ids.length?'<p>Shared identifiers · confirm overlap</p>'+links(r.related_ids):''}</div>`;
 }
 const hostSources = db.host_inventory || [];
+const hostStats = db.host_collection;
+const hostIntro = hostStats ?
+  `<strong>${fmt(hostStats.samples)} sample rows from ${fmt(hostStats.series)} series.</strong> The local collection keeps the two source files on one index of ${fmt(hostStats.union_genes)} gene IDs. ${fmt(hostStats.shared_genes)} occur in every series. Units and time origins differ.` :
+  'Compare sources across the local files.';
 const hostEvidence = r => {
   const links = (db.extension_links || []).filter(x=>x.accession===r.accession);
   const citations = links.map(x=>{
@@ -278,7 +282,7 @@ const reportVotes = r => ['first','second','adjudication'].filter(k=>r[k]).map(k
   sub(fieldName(k)+' · '+r[k]+' · lines '+r[k+'_lines'])).join('');
 const reportCheck = r => (r.publication_status==='no listed flag'?e(r.publication_status):
   '<strong>'+e(r.publication_status)+'</strong>')+
-  (r.notice_action?sub(r.notice_action)+external(r.notice_url,r.notice_pmid?'Notice '+r.notice_pmid:'Indexed status'):'')+
+  (r.notice_action?sub(r.notice_action)+external(r.notice_url,r.notice_pmid?'PMID '+r.notice_pmid:r.notice_position?'Notice '+r.notice_position:'Indexed status'):'')+
   r.other_versions.map(pmid=>'<br>'+external('https://pubmed.ncbi.nlm.nih.gov/'+pmid+'/','Related version '+pmid)).join('')+
   (r.related_notices.length?'<details><summary>Index links</summary>'+r.related_notices.map(value=>sub(value)).join('')+'</details>':'');
 const reportOverlap = r => (!r.registries.length?sub('No listed registration'):'')+
@@ -392,7 +396,8 @@ const views = {
   },
   files: {
     label:'Host data', rows:hostSources, noun:'source listings',
-    help:`<strong>Compare sources across two separate local files.</strong> Row counts include repeated observations. Paired support requires a consistent link and eligibility support in both the named paper and the deposit. These decisions share evidence. It applies only to the first file. A citation alone cannot establish shared participants or permission.
+    help:`${hostIntro} Rows include repeat visits. Paired support applies to the first file and requires a consistent link plus eligibility support in both the report and the deposit. These decisions share evidence. Reuse rights remain unresolved.
+      ${external(reviewURL('docs/host-collection.md'),'Collection guide')} · ${external('host-collection.csv','Coverage by series')} ·
       ${external('host-sources.md','First file')} · ${external('host-extension.md','Vaccine supplement')} · ${external('host-inventory.csv','All listings')}
       <div id="file-totals"></div>`,
     placeholder:'Find a series, POLIS ID, report or reason for exclusion',

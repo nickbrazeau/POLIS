@@ -156,7 +156,8 @@ class RealReadings(unittest.TestCase):
         cls.extra, _ = sr.published(cls.d, state)
         cls.cases = p.files(cls.d, state, cls.extra)
         cls.answers, cls.votes = p.frozen(cls.cases)
-        cls.rows = p.link_rows(cls.d, cls.cases, cls.answers, cls.extra)
+        cls.mentions = state['integrity']['mentions']
+        cls.rows = p.link_rows(cls.d, cls.cases, cls.answers, cls.extra, cls.mentions)
         cls.primary = [r for r in cls.rows if r['evidence'] == 'main']
         cls.held = [r for r in cls.primary if r['conservative'] == 'no']
         cls.keep = p.supported(cls.rows)
@@ -239,6 +240,13 @@ class RealReadings(unittest.TestCase):
         self.assertEqual(lookup['H0072']['same_text_as'], ['H0124'])
         self.assertEqual(lookup['H0124']['same_text_as'], ['H0072'])
         self.assertEqual(lookup['H0055']['publication_registries'], ['NCT01971255'])
+        for r in self.rows:
+            if r['database'] == 'PubMed':
+                self.assertEqual(r['publication_registries'], self.mentions.get(r['identifier'], []))
+        self.assertEqual(lookup['H0002']['publication_registries'], ['NCT05523089'])
+        for name in ('H0046', 'H0117'):
+            self.assertIn('P0096', lookup[name]['possible_links'])
+            self.assertEqual(lookup[name]['conservative'], 'yes')
         self.assertTrue({'P0014', 'P0096'}.issubset(lookup['H0055']['possible_links']))
         self.assertEqual(len({self.cases[r['case_id']]['sha256'] for r in self.keep}), 54)
         self.assertEqual(sum(r['repeat_count_available'] == 'yes' for r in self.keep), 11)

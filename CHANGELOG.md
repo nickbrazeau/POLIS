@@ -1,5 +1,11 @@
 # Release history
 
+## 2026-12-26.23 · Reconcile the two local host files and preserve historical assignments
+
+- Add a private [collection builder and verifier](docs/host-collection.md) for 5,541 observations from 19 series on 38,227 human Gene IDs. Release [per-series counts](catalog/host-collection.csv) and [aggregate checks](catalog/host-coverage.json). Distinguish unmeasured genes, missing values and measurements on the original scales. Publish no sample mappings or values.
+- Report 417 rows with paired support in the first file. None meet all six appraisal domains or pass the conservative infection check on both the deposit and the report. The vaccine supplement has 1,266 rows without a paired assessment. Preserve the study and reuse limitations.
+- Keep the phase assignments reproducible when earlier decisions are reopened. Restore registry mentions in seven phase records, check possible links across the full registration index and show positions for notices without PMIDs. Recognize two legacy publication type labels. The conservative 55 and narrower 51 records are unchanged.
+
 ## 2026-12-26.22 · Check controlled infection evidence by period and recover unlinked notices
 
 - Two AI reviewers assessed [178 records](catalog/phase-review.md) and a third settled 21 differences. Of 110 earlier supported infection or sequential records, 78 also passed the population check and 55 passed all conservative checks. Of those, 40 link to 25 existing catalog addresses. Separately, excluding all addresses with multiple registrations leaves 51 records.

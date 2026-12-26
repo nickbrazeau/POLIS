@@ -17,6 +17,7 @@ import recheck_report
 import host_links
 import host_extension
 import host_inventory
+import host_collection
 import reference_coverage
 import supplementary_records
 import supplementary_review
@@ -98,6 +99,10 @@ def products(d):
         phase_rows, phase_votes = phases.published(d, state, readings)
         supplement.update(phases.products(phase_rows, phase_votes))
         d['phase_review'] = phase_rows
+        if d['snapshot'].get('collection_version') != host_collection.BASE.parent.name:
+            raise ValueError('Missing collection archive version')
+        d['host_collection'] = host_collection.check_published(d, phase_rows)
+        supplement.update(host_collection.products(d, phase_rows, d['host_collection']))
     out = {
         'README.md': front_page(d, (ROOT / 'README.md').read_text(encoding='utf-8')),
         'catalog/figure-1.svg': svg,

@@ -155,6 +155,12 @@ In [trial results](../catalog/trial-results.csv), `has_results` is the registry 
 - `Paired support` means that at least one sample row passes the [source checks](host-source-check.md) through consistency plus the [additional eligibility comparison](confirmation.md) in both records. `confirmed_groups` lists only those records with such rows. `complete` also requires support on selection and access provenance. No sample comparison is indicated by empty comparison counts, distinct from a test yielding zero.
 - `listed_access` describes the listing. `access_evidence` identifies the kind of supporting check. `analysis` and `redistribution` are separate rights decisions. Neither can be inferred from a positive sample count.
 
+## Combined local collection
+
+The [19 contributing series](../catalog/host-collection.csv) form a subset of the inventory. `samples` counts rows. `no_numeric_time` counts rows that preserve the visit label without a numeric time. `genes` counts human Gene IDs with at least one recorded value for the series. `recorded_cells` includes observed zeroes. `missing_in_source` counts absent values for genes otherwise present in the series. `structural_absences` counts cells for genes outside the series. For each source these three counts sum to `samples` times the size of the common index.
+
+`paired_support` and `six_domains` are sample counts where the comparison was performed. Blanks indicate an unassessed series. `deposit_phase_check` and `report_phase_check` describe whole records. The [coverage summary](../catalog/host-coverage.json) joins current evidence totals to the [frozen technical counts](../data/review/history/2026-12-26.23/collection/coverage.json). `paired_and_both_infection_records` counts previously supported samples for which both the deposit and report meet the conservative infection criteria. See the [collection guide](host-collection.md) for the local fields, reproduction steps and interpretation limits.
+
 ## Controlled infection and sequential evidence
 
 [All phase readings by record](../catalog/phase-review.csv) and the [conservative subset](../catalog/controlled-records.csv) have the same columns. See the [plan](challenge-phases.md) and [four-code guide](phase-reading.md).

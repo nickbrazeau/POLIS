@@ -376,6 +376,7 @@ def evidence_summary(d):
     phase = [r for r in d.get('phase_review', ()) if r['conservative']=='yes']
     established = [r for r in phase if r['study_link']=='catalog link']
     addresses = {key for r in established for key in r['study_ids']}
+    stats = d.get('host_collection')
     return '\n\n'.join([
         *([f"**[Controlled infection](catalog/phase-review.md)** · {fmt(len(phase))} records meet the conservative "
            f"criteria for repeated observations after controlled infection. Of these, {fmt(len(established))} "
@@ -406,7 +407,11 @@ def evidence_summary(d):
         "Blank fields indicate unresolved evidence or scope. Several records can describe the same people.",
         "**[Check publication notices](catalog/publication-status.md).** The original readings remain visible when a publication is suspended from reuse. "
         "Two historical FLU010 counts are provisional pending verification of a correction.",
-        "**Local host data** · [Reproduce the first collation](docs/host-data-protocol.md) of "
+        *([f"**[Local host collection](docs/host-collection.md)** · One local file indexes {fmt(stats['samples'])} sample rows "
+           f"from {fmt(stats['series'])} series by {fmt(stats['union_genes'])} human Gene IDs. "
+           f"{fmt(stats['shared_genes'])} genes occur in every series. Native units and time origins differ. "
+           "See [coverage and missing values by series](catalog/host-collection.csv)."] if stats else []),
+        "**Source checks** · [Reproduce the first collation](docs/host-data-protocol.md) of "
         f"{fmt(sum(r['retained'] for r in technical))} sample rows in {len(technical)} series. "
         f"The [source comparison](catalog/host-sources.md) finds {fmt(sum(r['consistent'] for r in technical))} rows "
         "with evidence of agreement between the named paper and deposit. Also requiring "

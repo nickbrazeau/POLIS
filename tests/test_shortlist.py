@@ -342,6 +342,11 @@ class HumanReview(unittest.TestCase):
             published, unread = catalog(), catalog(unread=True)
         self.assertEqual((unread['decisions'], unread['human_readings']), ([], 0))
         pages = build.products(published)
+        # Historical phase assignments survive, with withdrawn evidence removed from the live comparison.
+        self.assertEqual(len(list(csv.DictReader(io.StringIO(pages['catalog/phase-review.csv'])))),178)
+        self.assertFalse(list(csv.DictReader(io.StringIO(pages['catalog/controlled-records.csv']))))
+        stats = json.loads(pages['catalog/host-coverage.json'])
+        self.assertEqual((stats['samples'],stats['paired_support']),(5541,0))
         used = len(votes) + published['snapshot']['other_reads']
         self.assertIn(f'People have used {used} of the 50 readings', pages['catalog/review-progress.md'])
         self.assertIn(f'3 of {len(TO_READ):,} records read. 1 included', pages['README.md'])

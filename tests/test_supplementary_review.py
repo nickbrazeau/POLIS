@@ -160,6 +160,7 @@ class Supplement(unittest.TestCase):
         self.assertEqual(self.lookup['15534165']['notice_effect'], 'administrative')
         self.assertEqual(self.lookup['21672004']['notice_effect'], 'unresolved')
         self.assertEqual(self.lookup['23591775']['notice_effect'], 'analysis')
+        self.assertEqual(self.lookup['23591775']['notice_position'], '2')
         self.assertIn('visit', self.lookup['23591775']['notice_action'])
         self.assertIn('replacement table', self.lookup['23591775']['notice_action'])
         self.assertIn(

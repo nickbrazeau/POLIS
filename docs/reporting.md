@@ -1,6 +1,6 @@
 # What POLIS can report
 
-**Edition 2026-12-26.22 · 26 December 2026** · [Protocol in force](protocol.md) · [Record flow](../catalog/selection-flow.svg) · [Contributors and review status](ai-and-governance.md)
+**Edition 2026-12-26.23 · 26 December 2026** · [Protocol in force](protocol.md) · [Record flow](../catalog/selection-flow.svg) · [Contributors and review status](ai-and-governance.md)
 
 POLIS is a public evidence map. AI agents act as its reviewers, and no person has checked their decisions. Its current outputs describe records and public metadata. The right-hand column below lists the gaps a future review must address. A filled row does not establish compliance. The checklist numbers refer to the cited guidance. The descriptions and judgments are POLIS's own.
 
@@ -15,6 +15,8 @@ The [additional bibliography](../catalog/additional-sources.md) contains 11,409 
 The [controlled infection review](../catalog/phase-review.md) treats the two exposure periods separately. The initial comparison, the subsequent population assessment and the phase assessment use shared evidence. Identical text is flagged. The 55 records passing the conservative criteria cannot be counted as 55 trials. The [separate sensitivity analysis](../catalog/phase-review.md#how-much-does-the-registration-rule-matter) holds every multi-registration address.
 
 The [external bibliography](reference-sources.md) is a separate retrospective test. Its 492 selected references and 73 eligible reports outside prior material stay separate from the main screening counts. Selection was independent of the search results. The coordinator had already worked on the map. There is no controlled infection report in its indexed denominator. The original search found [7 of 73](../catalog/reference-coverage.md) eligible external reports. The [subsequent searches](../catalog/reference-recovery.md) recovered 65 of the missed 66 by PMID after the team saw the result. The latter comparison cannot establish sensitivity.
+
+The [local expression collection](host-collection.md) organizes 5,541 observations without combining assays statistically or establishing how many people contributed. The public [source table](../catalog/host-collection.csv) gives feature coverage, missingness, comparison and permission status. Eligibility for the evidence map cannot establish the suitability of a measurement for analysis.
 
 ## Current evidence map
 
