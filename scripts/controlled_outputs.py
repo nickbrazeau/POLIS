@@ -82,9 +82,18 @@ def export(values):
 
 
 def route_metrics(score):
+    reports = indexed(score['reports'], 'item')
     for key, s in score['strata'].items():
         for route in ROUTES:
             estimate = s[route]
+            found = [k for k in s['members'] if reports[k][route]]
+            missed = [k for k in s['members'] if not reports[k][route]]
+            require(
+                len(found) == estimate['found']
+                and len(found) + len(missed) == estimate['denominator']
+                and (route != 'traced' or missed == s['missed']),
+                'Inconsistent report IDs for ' + key + '/' + route,
+            )
             limits = estimate['binomial_95'] or [None, None]
             yield dict(
                 stratum=key,
@@ -100,6 +109,9 @@ def route_metrics(score):
                 prior_publications=s['previously_exposed'],
                 reports_in_starting_families=s['starting_families'],
                 reports=s['members'],
+                route_found_ids=found,
+                route_missed_ids=missed,
+                # These four fields describe change from the baseline to full tracing.
                 retained=s['retained'],
                 added=s['added'],
                 missed=s['missed'],

@@ -412,7 +412,23 @@ class Readings(unittest.TestCase):
         self.assertEqual(group['discovery']['found'], 19)
         self.assertAlmostEqual(group['traced']['binomial_95'][0], 0.025 ** (1 / 19), places=12)
         self.assertEqual(len(s['reports']), 317)
-        self.assertEqual(len(public('coverage')), 75)
+        routes = public('coverage')
+        self.assertEqual(len(routes), 75)
+        lookup = indexed(public('benchmark'), 'item')
+        for r in routes:
+            members = register.parts(r['reports'])
+            found = {k for k in members if lookup[k][r['route']] == 'yes'}
+            self.assertEqual(register.parts(r['route_found_ids']), found)
+            self.assertEqual(register.parts(r['route_missed_ids']), members - found)
+            self.assertEqual(len(found), int(r['found']))
+            self.assertEqual(len(members), int(r['eligible']))
+            self.assertEqual(
+                register.parts(r['missed']), {k for k in members if lookup[k]['traced'] == 'no'}
+            )
+        earlier = {r['route']: r for r in routes if r['stratum'] == 'earlier_control'}
+        self.assertEqual(earlier['discovery']['route_missed_ids'], 'C002|J063')
+        self.assertEqual(earlier['baseline']['route_missed_ids'], 'C002')
+        self.assertEqual(earlier['traced']['route_missed_ids'], 'C002')
         for name, group in s['strata'].items():
             self.assertFalse(group['added'] or group['lost'])
             self.assertEqual(set(group['members']), set(group['retained'] + group['missed']))

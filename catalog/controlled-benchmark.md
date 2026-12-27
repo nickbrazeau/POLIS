@@ -48,12 +48,14 @@ The earlier [conservative selection](controlled-records.csv) contained 55 record
 | Sequential with repetition | 3/3 | 3/3 | 3/3 | 3/3 | 0 | 29.2–100.0% |
 | Explicit repetition plus earlier count | 5/6 | 5/6 | 5/6 | 5/6 | 0 | 35.9–99.6% |
 
+In the 45-report historical comparison, discovery missed J063 and C002. The existing search already covered [J063](https://pubmed.ncbi.nlm.nih.gov/8810602/) through pm7 and an earlier backward reference. This accounts for the change from 43 to 44 reports before the new citation step.
+
 The only remaining miss was the [preprint](https://pubmed.ncbi.nlm.nih.gov/37425926/) C002, previously H0128. One forward citation found its [later journal report](https://pubmed.ncbi.nlm.nih.gov/41593234/). Requiring two starting publications loses that link. The journal report also describes 18 repeat contributors, with incomplete accounting for losses. The paired readers withheld it from the shortlist. PubMed update links and Crossref support publication correspondence. The preprint still counts as missed. P0591 and P0013 remain separate catalog entries.
 
 A second [publication pair](controlled-versions.csv) was already visible via PubMed. These checks came after scoring. They do not merge study identities or supply retroactive retrieval credit.
 
 ## Reproduction
 
-The baseline uses the 48 frozen queries, including targeted follow-up, and the existing supplementary methods. Discovery omits the targeted queries. The other runs add one citation step or restrict that step to at least two distinct starting publications. Retained and missed identifiers accompany each stratum. No baseline report was lost.
+The baseline uses the 48 frozen queries, including targeted follow-up, and the existing supplementary methods. Discovery omits the targeted queries. The other runs add one citation step or restrict that step to at least two distinct starting publications. The coverage table gives found and missed IDs for each route. Its final four columns compare the baseline with full tracing. No baseline report was lost.
 
 [Frozen scores](../data/review/history/2026-12-27.2/evaluation/result.json) · [Review and replay](../docs/controlled-audit.md) · [Nominations](../data/review/history/2026-12-27.2/controlled/nominations.csv) · [Earlier broad benchmark](citation-benchmark.md)
