@@ -332,6 +332,10 @@ def file_rows(data, follow):
             initial_quality=q['quality'],
             assessment=latest['file']['item'],
             assessment_block=latest['file']['block'],
+            assessment_source=latest['file']['article_status'],
+            assessment_article_lines=latest['file']['article_lines'],
+            assessment_archived_article_lines=latest['file']['archived_article_lines'],
+            assessment_abstract_lines=latest['file']['abstract_lines'],
             general=cq.general(vote['general']),
             code=vote['general'],
             reason=GENERAL[vote['general']],
@@ -445,18 +449,30 @@ def conflict_details(data, decisions):
         key = r['supplement'] or r['item']
         x = decisions[key]
         require(
-            x['code'] == r['code'] and x['repeat'] == r['repeat'] and r['decision'] == x['general'],
+            x['code'] == r['code']
+            and x['repeat'] == r['repeat']
+            and r['decision'] == x['general']
+            and x['pmid'] == r['pmid'],
             'Conflict row no longer matches its adjudication',
         )
+        # The latest review can keep the decision but cite a different set of passages.
+        # Both line sets must use the same file and the same reader assignment.
         yield dict(
-            **r,
+            r,
+            previous_assessment=key,
+            previous_evidence=r['evidence'],
+            evidence=x['general_lines'],
             reason=x['reason'],
             repetition_basis=x['repeat_basis'],
             repetition_lines=x['repeat_lines'],
             evidence_block=x['assessment_block'],
+            assessment_source=x['assessment_source'],
+            assessment_article_lines=x['assessment_article_lines'],
+            assessment_archived_article_lines=x['assessment_archived_article_lines'],
+            assessment_abstract_lines=x['assessment_abstract_lines'],
             current_limit=x['disposition'],
             note=x['clarification'],
-            assessment=key,
+            assessment=x['assessment'],
         )
 
 

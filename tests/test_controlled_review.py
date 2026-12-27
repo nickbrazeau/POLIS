@@ -221,6 +221,23 @@ class Readings(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'line mismatch'):
             source_check.masked_copy(payload, record, header, 1)
 
+    def test_effective_evidence_uses_one_consistent_assignment(self):
+        by_key = {**self.d['full'], **review.check_block('followup')}
+        for r in self.rows.values():
+            current = by_key[r['assessment']]
+            f, v = current['file'], current['final']
+            self.assertEqual(f['block'], r['assessment_block'])
+            self.assertEqual((f['pmid'], f['doi']), (r['pmid'], r['doi']))
+            self.assertEqual(f['article_status'], r['assessment_source'])
+            for name in ('article_lines', 'archived_article_lines', 'abstract_lines'):
+                self.assertEqual(f[name], r['assessment_' + name])
+            for name in ('general_lines', 'repeat_lines', 'repeat', 'contribution'):
+                self.assertEqual(v[name], r[name])
+        for r in public('candidates'):
+            current = by_key[r['assessment']]
+            self.assertEqual(r['pmid'], current['file']['pmid'])
+            self.assertEqual(r['lines'], current['final']['repeat_lines'])
+
     def test_all_conflicts_preserve_uncertainty(self):
         cases = public('conflicts')
         self.assertEqual(len(indexed(cases, 'pmid')), 213)
@@ -241,10 +258,31 @@ class Readings(unittest.TestCase):
             Counter(r['decision'] for r in third if r['first_status'] == 'positive'),
             {'eligible': 5, 'exclude': 1, 'unclear': 16},
         )
+        latest = review.check_block('followup')
+        availability = Counter()
         for r in cases:
-            v = self.d['full'][r['assessment']]['final']
+            prior = self.d['full'][r['previous_assessment']]
+            self.assertEqual(prior['final']['general_lines'], r['previous_evidence'])
+            current = latest if r['evidence_block'] == 'followup' else self.d['full']
+            entry = current[r['assessment']]
+            self.assertEqual(entry['file']['block'], r['evidence_block'])
+            self.assertEqual(entry['file']['pmid'], r['pmid'])
+            self.assertEqual(entry['file']['article_status'], r['assessment_source'])
+            v = entry['final']
             self.assertEqual((v['general'], v['repeat']), (r['code'], r['repeat']))
-            self.assertEqual(v['general_lines'], r['evidence'])
+            self.assertEqual(
+                (v['general_lines'], v['repeat_lines']), (r['evidence'], r['repetition_lines'])
+            )
+            if r['controlled'] == 'insufficient evidence':
+                availability[r['assessment_source']] += 1
+        self.assertEqual(
+            availability,
+            {'no linked open body': 30, 'unavailable': 26, 'article': 2, 'publisher article': 1},
+        )
+        self.assertEqual(
+            {r['item']: r['assessment'] for r in cases if r['evidence_block'] == 'followup'},
+            {'J059': 'HCA01', 'C083': 'HCA15'},
+        )
         self.assertEqual(self.rows['C182']['assessment'], 'W006')
         self.assertEqual(self.rows['C182']['repeat'], 'P')
         self.assertTrue(self.rows['C018']['clarification'])
