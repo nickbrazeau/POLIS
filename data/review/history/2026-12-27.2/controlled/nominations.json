@@ -1,0 +1,10 @@
+{
+  "utc": "2026-12-27T04:12:25+00:00",
+  "inputs": {
+    "plan.json": "d639a9fa03be31d9f9bb8273624f91eea06bf76dfc1cf53eafd603f4f96ce803",
+    "selectors.csv": "4405f70921a6fa45921c2091c7c476269f11529ff528107a983547797cb4a652",
+    "nominations.csv": "ec6d29eb988066a5998b6fadc4cc52246c608a423d9557b84a172bf288ae6aac",
+    "reports.csv": "998f417768cc1d0ab716658f711dbdf9fa4bf657395bcdfc88d2e9a172baa472"
+  },
+  "instructions": "511e5c1e5a80d42dd24fb560df980667bb2d8c8c950ce9fab58729883d7b7c1a"
+}
