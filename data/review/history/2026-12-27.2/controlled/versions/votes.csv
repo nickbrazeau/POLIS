@@ -1,0 +1,5 @@
+item,role,position,reader,sha256,submitted,general,general_lines,repeat,repeat_lines,contribution,contribution_lines,flow,participants,flow_lines
+V01,first,1,R1,63813a31f0e7022ed022282703f74af01326cec59429b63f23a827ddcb58c43a,2026-12-27T05:09:35+00:00,I,7|9|12,D,7|9|12,F,4|7|12,P,18,7|9|12
+V02,first,2,R1,10190adb01ea855d3f35ec08347db13bf91341030bf64aaab312591dbbeecbb4,2026-12-27T05:09:35+00:00,U,2,U,2,U,2,U,,
+V01,second,1,R2,63813a31f0e7022ed022282703f74af01326cec59429b63f23a827ddcb58c43a,2026-12-27T05:09:43+00:00,I,7|9|12,D,7|9|12,F,4|7|11|12,P,18,7|9|12
+V02,second,2,R2,10190adb01ea855d3f35ec08347db13bf91341030bf64aaab312591dbbeecbb4,2026-12-27T05:09:43+00:00,U,2,U,2,U,2,U,,

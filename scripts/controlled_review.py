@@ -14,7 +14,7 @@ import re
 
 import benchmark
 from catalog import DATA, ROOT, public_url, require, indexed
-from controlled_capture import digest, rows
+from controlled_capture import digest, locked_input, rows
 from controlled_queue import ordering
 from reference_review import read_time
 
@@ -52,13 +52,24 @@ def check_plan(folder=BASE):
     plan = obj(folder / 'plan.json')
     nominations = obj(folder / 'nominations.json')
     for name, dg in plan['inputs'].items():
-        p = ROOT / name
+        p = locked_input(name)
         if name == 'scripts/benchmark.py':
             # Only the future exposure guard may change after the lock.
-            # Reconstruct the exact original imports, including whitespace.
-            original = p.read_bytes().replace(
-                b'from controlled_register import next_development',
-                b'from citation_review import next_development',
+            # Reconstruct the exact original imports and historical family reservation.
+            original = (
+                p.read_bytes()
+                .replace(
+                    b'from controlled_register import next_development, reserved_families',
+                    b'from citation_review import next_development',
+                )
+                .replace(
+                    b'reserved.update(reserved_families(required))',
+                    b"reserved.update(r['family_id'] for r in required)",
+                )
+                .replace(
+                    b'from controlled_register import next_development',
+                    b'from citation_review import next_development',
+                )
             )
             require(digest(original) == dg, 'Benchmark implementation changed since plan')
         else:
@@ -281,3 +292,23 @@ def check_block(block, folder=BASE):
         'Invalid adjudication accounting',
     )
     return result
+
+
+ASSESSMENT = '4a64ea52b4ca9b2221c804e7012f13dd886e894c601f2c5e8dd872ffc0d4a5e5'
+
+
+def check_assessment(folder=BASE):
+    """The later publication check and scores are downstream of this immutable boundary."""
+    signed(folder / 'assessment.json', ASSESSMENT)
+    plan = obj(folder / 'assessment.json')
+    require(plan['plan'] == PLAN and plan['cutoff'] == '2026-12-26', 'Wrong controlled assessment')
+    for name, sha in plan['files'].items():
+        signed(folder / name, sha)
+    for name, sha in plan['inputs'].items():
+        signed(locked_input(name), sha)
+    for block in (*FULL, *ROUTING, 'proof', 'extra'):
+        require(
+            read_time(obj(folder / block / 'freeze.json')['utc']) <= read_time(plan['utc']),
+            'Assessment preceded a reading',
+        )
+    return plan

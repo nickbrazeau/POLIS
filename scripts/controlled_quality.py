@@ -361,7 +361,22 @@ def check_extension(records, full, folder=BASE):
     return results
 
 
+def denominators(papers, full, ratings):
+    for k, reading in full.items():
+        v = reading['final']
+        if accepted(v) or k in papers or reading['file']['block'] == 'checks':
+            yield dict(
+                item=k,
+                group=v['general'],
+                repetition=v['repeat'],
+                role=v['contribution'],
+                individual=yes(accepted(v)),
+                quality=ratings[k]['quality'],
+            )
+
+
 def load(folder=BASE):
+    plan = cr.check_assessment(folder)
     papers = cr.check_plan(folder)
     full = {k: r for block in cr.FULL for k, r in check_block(block, folder).items()}
     for key, r in papers.items():
@@ -373,6 +388,7 @@ def load(folder=BASE):
         )
     intake = verify_queue(full, folder)
     families = registry.context(folder)
+    registry.verify_register(families['register'], plan)
     for k, m in families['members'].items():
         f = (full if k in full else intake['triage'])[k]['file']
         require(
@@ -390,9 +406,17 @@ def load(folder=BASE):
         'Incomplete protected assignment set',
     )
     later, proof = quality(full, folder)
+    frozen = list(denominators(papers, full, later))
+    require(
+        len(papers) == plan['nominations']
+        and frozen == rows(folder / 'quality/denominators.csv')
+        and [r['item'] for r in frozen if r['quality'] == 'higher confidence'] == plan['higher_confidence'],
+        'Changed pre-match denominator or shortlist',
+    )
     conflicts = list(conflict_rows(full, folder))
     extension = check_extension(families, full, folder)
     return dict(
+        plan=plan,
         papers=papers,
         full=full,
         proof=proof,

@@ -375,13 +375,13 @@ def check_plan(folder):
     # a different panel must protect every publication pool from use as fresh evidence.
     reserved = set()
     if fingerprint(folder) not in ARCHIVED_PANELS:
-        from citation_review import next_development
+        from controlled_register import next_development, reserved_families
 
         required = next_development()
         expanded.validate_development(exposed, required=required)
         # A merger may rename a family but a stale original family label on
         # a panel report must still exclude it and all its panel relatives.
-        reserved.update(r['family_id'] for r in required)
+        reserved.update(reserved_families(required))
     eligible, excluded = confirmed(rows(folder / 'panel.csv', PANEL), exposed, utc_today(),
                                    reserved_families=reserved)
     return plan, eligible, excluded
@@ -389,7 +389,7 @@ def check_plan(folder):
 
 def prepare(folder):
     from active_search import definitions
-    from citation_review import next_development
+    from controlled_register import next_development
 
     baseline = next_development()
     folder.mkdir(parents=True, exist_ok=False)

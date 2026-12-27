@@ -19,6 +19,7 @@ import citation_graph as graph
 import citation_report as report
 import citation_review as review
 import expanded_review
+import controlled_register
 import screening
 
 
@@ -121,7 +122,8 @@ class FrozenSample(unittest.TestCase):
             path = Path(temp) / 'future'
             b.prepare(path)
             prior = b.rows(path / 'development.csv', b.DEVELOPMENT)
-            self.assertEqual(prior, self.exposed)
+            self.assertEqual(prior, controlled_register.next_development())
+            expanded_review.validate_development(prior, required=self.exposed)
             merged = [dict(r, family_id='renamed') for r in prior]
             (path / 'plan.json').write_text(
                 json.dumps(dict(self.data['plan'], sampling_frame='Test future frame'))
@@ -152,7 +154,9 @@ class FrozenSample(unittest.TestCase):
             self.assertEqual(dropped, {r['report_id']: 'development family' for r in trials[1:]})
             self.assertNotIn(b.fingerprint(path), b.ARCHIVED_PANELS)
             (path / 'development.csv').write_text(
-                screening.as_csv(b.DEVELOPMENT, expanded_review.next_development())
+                screening.as_csv(b.DEVELOPMENT, [
+                    dict(r, family_id='renamed') for r in expanded_review.next_development()
+                ])
             )
             with self.assertRaisesRegex(ValueError, 'omits previously'):
                 b.check_plan(path)

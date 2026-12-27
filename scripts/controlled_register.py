@@ -11,9 +11,10 @@ import re
 
 import benchmark as bench
 import citation_review
-from catalog import DATA, indexed, require
-from controlled_capture import origin, rows
-from controlled_review import BASE, check_plan
+from catalog import indexed, require
+from controlled_capture import digest, origin, rows
+from controlled_review import BASE, check_assessment, check_plan
+from screening import as_csv
 from reference_sources import REGISTRY
 
 PREFIX = 'Prior linked registration '
@@ -79,7 +80,7 @@ def screen_connections(g):
                 parts(r['study_ids']),
                 parts(r['registration_ids']) | parts(r['linked_registrations']),
             )
-    for r in rows(DATA / 'review/registrations.csv'):
+    for r in origin('registrations'):
         if r['relationship'] == 'Linked':
             related(('study', r['polis_id']), g, trials=[r['identifier']])
     screened.update(pub(r['identifier']) for r in origin('search-screening') if r['database'] == 'PubMed')
@@ -262,7 +263,21 @@ def context(folder=BASE):
     )
 
 
+def verify_register(register, plan):
+    require(
+        digest(as_csv(bench.DEVELOPMENT, register).encode()) == plan['register_sha256'],
+        'Controlled review exposure register changed',
+    )
+    return register
+
+
+def reserved_families(current):
+    """Preserve retired names when distinct older components were joined in this review."""
+    return {r['family_id'] for group in (current, citation_review.next_development()) for r in group}
+
+
 def next_development():
     """Only used for future freezes. The historical tests retain their original registers."""
     check_plan()
-    return context()['register']
+    plan = check_assessment()
+    return verify_register(context()['register'], plan)

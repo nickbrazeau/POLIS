@@ -39,8 +39,18 @@ def rows(path):
         return list(csv.DictReader(f))
 
 
+INPUTS = ROOT / 'data/review/history/2026-12-27.2/inputs'
+
+
+def locked_input(name):
+    """Keep the frozen review independent of later edits to the live screening ledger."""
+    if name.startswith('catalog/') or name == 'data/review/registrations.csv':
+        return INPUTS / Path(name).name
+    return ROOT / name
+
+
 def origin(name):
-    return rows(ROOT / 'catalog' / (name + '.csv'))
+    return rows(INPUTS / (name + '.csv'))
 
 
 def eligibility_conflicts():

@@ -1,0 +1,700 @@
+report_id,family_id,year,pmid,doi,benchmark_decision,benchmark_code,in_frame,screening_keys,screening_stage,screening_decision,screening_reason,screening_status,positive_screen,same_additional_packet
+M0001,F0782,1977,606791,10.1093/infdis/136.supplement_3.s677,unclear,R,no,,,,,absent,,
+M0002,F1491,1977,342311,,unclear,R,yes,PubMed 342311,full,include,,positive,yes,
+M0003,F1519,1995,7796968,,unclear,U,no,,,,,absent,,
+M0005,F0432,1998,9682356,10.1016/s0264-410x(97)00275-2,eligible,V,yes,Additional U03894,additional pair,eligible,V,positive,yes,no
+M0007,F1237,2021,33712043,10.1186/s12969-021-00518-0,exclude,O,yes,Additional U08068,additional pair,unclear,A,unclear,,no
+M0008,F0613,2017,28277090,10.1080/21645515.2016.1246636,unclear,A,yes,Additional U08707,additional pair,unclear,A,unclear,,no
+M0009,F0829,1995,7797897,10.1093/infdis/172.1.1,eligible,V,yes,Additional U03012,additional pair,eligible,V,positive,yes,no
+M0010,F0286,2011,21167116,10.1016/j.vaccine.2010.11.092,eligible,V,yes,Additional U00685,additional pair,eligible,V,positive,yes,no
+M0011,F1504,1977,604107,,unclear,A,yes,Additional U08382,additional pair,unclear,A,unclear,,yes
+M0012,F0574,2001,11259722,10.1056/nejm200103223441204,exclude,O,yes,Additional U09263,additional pair,exclude,O,negative,no,no
+M0013,F1132,2013,23839219,10.1128/mbio.00445-13,exclude,P,no,,,,,absent,,
+M0014,F0877,2014,25734142,10.1093/ofid/ofu072,unclear,A,no,,,,,absent,,
+M0017,F0092,1995,7747420,10.1006/viro.1995.1178,unclear,U,no,,,,,absent,,
+M0018,F0597,2010,20421463,10.1073/pnas.0912186107,exclude,X,no,,,,,absent,,
+M0019,F1515,1981,6895694,,unclear,A,yes,Additional U06922,additional pair,unclear,A,unclear,,no
+M0020,F1031,2011,21651736,10.1111/j.1750-2659.2011.00205.x,exclude,O,no,,,,,absent,,
+M0021,F0288,2011,21199699,10.1016/j.vaccine.2010.12.047,unclear,R,yes,Additional U07515,additional pair,unclear,U,unclear,,no
+M0023,F0629,1995,7500017,10.1084/jem.182.6.1727,unclear,A,yes,Additional U04885,additional pair,unclear,A,unclear,,yes
+M0024,F0739,1977,342617,10.1093/infdis/136.supplement_3.s429,exclude,N,yes,Additional U01459,additional pair,exclude,N,negative,no,yes
+M0025,F0746,1977,606769,10.1093/infdis/136.supplement_3.s472,unclear,A,yes,PubMed 606769,full,include,,positive,yes,
+M0026,F1362,2018,29545454,10.3899/jrheum.170710,exclude,P,yes,Additional U08525,additional pair,exclude,P,negative,no,no
+M0027,F0141,1978,82293,10.1016/0042-6822(78)90207-6,exclude,N,no,,,,,absent,,
+M0028,F1292,1996,8692617,10.1542/peds.98.2.196,unclear,R,yes,Additional U01045,additional pair,unclear,R,unclear,,no
+M0029,F0703,2019,30239624,10.1093/cid/ciy792,exclude,O,no,,,,,absent,,
+M0030,F1505,1977,604115,,unclear,U,yes,PubMed 604115,full,unavailable,,unavailable,,
+M0031,F0093,2013,22836646,10.1007/978-94-007-4549-0_35,unclear,A,no,,,,,absent,,
+M0032,F0797,1982,7142749,10.1093/infdis/146.6.780,unclear,U,no,,,,,absent,,
+M0033,F1502,1969,5309483,,unclear,U,yes,PubMed 5309483,full,unavailable,,unavailable,,
+M0034,F0667,2010,20687838,10.1086/655830,unclear,A,yes,Additional U08332,additional pair,unclear,A,unclear,,no
+M0035,F0247,2006,16288937,10.1016/j.vaccine.2005.10.007,eligible,V,yes,Additional U06071,additional pair,unclear,R,unclear,,no
+M0036,F0084,2010,20205258,10.1002/pbc.22421,eligible,V,yes,PubMed 20205258,full,include,,positive,yes,
+M0037,F0991,2024,38140806,10.1111/apa.17070,eligible,V,no,,,,,absent,,
+M0039,F1351,2019,31035712,10.3390/jcm8050590,exclude,P,yes,Additional U04696,additional pair,exclude,P,negative,no,no
+M0040,F1311,2015,25384624,10.3109/00365521.2014.928902,unclear,A,yes,Additional U08007,additional pair,unclear,A,unclear,,no
+M0042,F1147,1969,5347182,10.1136/bmj.3.5673.757,unclear,U,no,,,,,absent,,
+M0046,F0807,1987,3039011,10.1093/infdis/156.3.442,unclear,U,no,,,,,absent,,
+M0047,F0824,1994,8106759,10.1093/infdis/169.2.241,unclear,R,yes,Additional U05222,additional pair,unclear,R,unclear,,yes
+M0048,F0130,2011,21732013,10.1007/s10875-011-9563-1,eligible,V,no,,,,,absent,,
+M0050,F0897,1973,4746025,10.1093/oxfordjournals.aje.a121566,exclude,O,no,,,,,absent,,
+M0051,F0929,1993,,10.1097/00019048-199305000-00003,unclear,U,no,,,,,absent,,
+M0052,F0854,2014,24041789,10.1093/infdis/jit498,unclear,R,yes,Additional U03942,additional pair,unclear,U,unclear,,no
+M0053,F0428,1997,9302747,10.1016/s0264-410x(97)00031-5,unclear,U,no,,,,,absent,,
+M0056,F0474,2017,28522352,10.1016/s2213-2600(17)30174-1,exclude,O,no,,,,,absent,,
+M0057,F1241,2019,31465264,10.1200/jco.19.00354,exclude,O,no,,,,,absent,,
+M0059,F0919,2001,11740317,10.1097/00006454-200112000-00006,eligible,V,yes,PubMed 11740317,full,include,,positive,yes,
+M0060,F0753,1977,342624,10.1093/infdis/136.supplement_3.s518,unclear,A,yes,Additional U02624,additional pair,unclear,A,unclear,,yes
+M0061,F0966,2010,20962616,10.1097/qad.0b013e3283402bc1,unclear,A,yes,Additional U06756,additional pair,unclear,A,unclear,,no
+M0062,F1233,2017,28376743,10.1186/s12879-017-2341-9,exclude,P,yes,Additional U09529,additional pair,unclear,U,unclear,,no
+M0065,F0805,1986,3722870,10.1093/infdis/154.2.370-a,unclear,U,no,,,,,absent,,
+M0066,F0281,2010,20659517,10.1016/j.vaccine.2010.07.026,unclear,A,yes,Additional U09797,additional pair,unclear,A,unclear,,no
+M0067,F0486,1976,1068195,10.1017/s002217240002458x,exclude,N,no,,,,,absent,,
+M0068,F0375,1981,7252646,10.1016/s0022-3476(81)80969-9,unclear,U,no,,,,,absent,,
+M0070,F0146,1988,3354203,10.1016/0042-6822(88)90285-1,unclear,U,no,,,,,absent,,
+M0071,F1008,2010,19758368,10.1111/j.1399-0012.2009.01095.x,unclear,A,yes,Additional U00495,additional pair,unclear,A,unclear,,no
+M0072,F0513,1967,6040602,10.1038/213612a0,unclear,U,no,,,,,absent,,
+M0074,F0009,1919,,10.1001/jama.1919.02610310005002,unclear,U,no,,,,,absent,,
+M0075,F0452,2001,11557327,10.1016/s0953-6205(01)00149-2,eligible,V,yes,Additional U03371,additional pair,unclear,A,unclear,,no
+M0076,F0698,2016,26486702,10.1093/cid/civ884,unclear,R,yes,Additional U07036,additional pair,unclear,A,unclear,,no
+M0077,F0115,2010,20119669,10.1007/s00277-009-0897-1,unclear,A,yes,Additional U10125,additional pair,unclear,A,unclear,,no
+M0078,F1225,2006,16965629,10.1186/1471-2334-6-138,exclude,P,yes,Additional U06088,additional pair,exclude,P,negative,no,no
+M0079,F1510,1980,6778485,,unclear,R,yes,Additional U07241,additional pair,unclear,R,unclear,,no
+M0080,F1475,2004,15144037,,eligible,V,yes,Additional U04267,additional pair,eligible,V,positive,yes,no
+M0081,F0082,2005,16007602,10.1002/pbc.20470,eligible,V,yes,PubMed 16007602,full,include,,positive,yes,
+M0082,F1027,1951,14856732,10.1111/j.1699-0463.1951.tb03693.x,unclear,U,no,,,,,absent,,
+M0083,F0814,1991,2010627,10.1093/infdis/163.4.740,unclear,A,yes,Additional U02530,additional pair,unclear,A,unclear,,yes
+M0084,F0912,1995,7715982,10.1097/00006454-199501000-00002,unclear,R,yes,Additional U02986,additional pair,unclear,R,unclear,,no
+M0085,F0338,2017,27919632,10.1016/j.vaccine.2016.11.047,eligible,V,yes,Additional U01916,additional pair,eligible,V,positive,yes,no
+M0086,F1075,1976,1248876,10.1128/iai.13.1.36-43.1976,exclude,N,no,,,,,absent,,
+M0087,F0116,2011,21181206,10.1007/s00467-010-1729-1,unclear,A,yes,Additional U01330,additional pair,unclear,A,unclear,,no
+M0092,F0284,2011,21055502,10.1016/j.vaccine.2010.10.060,unclear,U,yes,Additional U09096,additional pair,unclear,U,unclear,,yes
+M0093,F1024,2009,19656126,10.1111/j.1600-6143.2009.02787.x,unclear,A,yes,Additional U02609,additional pair,unclear,A,unclear,,no
+M0094,F0438,1999,10217588,10.1016/s0264-410x(98)00471-x,unclear,A,yes,Additional U06936,additional pair,unclear,U,unclear,,no
+M0095,F1104,1986,3531226,10.1128/jcm.24.3.336-342.1986,eligible,V,yes,Additional U05974,additional pair,unclear,A,unclear,,no
+M0096,F0164,1989,2683459,10.1016/0264-410x(89)90150-3,exclude,P,yes,Additional U02577,additional pair,exclude,P,negative,no,no
+M0097,F0388,2010,20018367,10.1016/s0140-6736(09)62039-0,unclear,R,yes,Additional U04571,additional pair,unclear,R,unclear,,no
+M0098,F0988,2017,27402204,10.1111/ajt.13960,unclear,A,yes,Additional U02742,additional pair,unclear,A,unclear,,no
+M0100,F1363,2009,19474512,10.3960/jslrt.49.9,unclear,A,yes,Additional U01230,additional pair,unclear,A,unclear,,yes
+M0102,F1136,1997,9135261,10.1136/adc.76.3.215,unclear,A,no,,,,,absent,,
+M0103,F1484,2010,20798667,,exclude,O,no,,,,,absent,,
+M0105,F0196,2023,36857186,10.1016/j.celrep.2023.112167,exclude,X,no,,,,,absent,,
+M0107,F1207,2008,18380940,10.1177/147323000803600212,unclear,R,yes,Additional U00639,additional pair,unclear,R,unclear,,no
+M0108,F0755,1977,342626,10.1093/infdis/136.supplement_3.s533,unclear,R,yes,Additional U05552,additional pair,unclear,R,unclear,,no
+M0109,F0780,1977,342632,10.1093/infdis/136.supplement_3.s665,unclear,U,yes,PubMed 342632,full,unavailable,,unavailable,,
+M0110,F1521,1993,7848389,,unclear,A,yes,Additional U01975,additional pair,unclear,A,unclear,,no
+M0111,F1282,2002,12180483,10.1385/mo:19:2:71,unclear,A,no,,,,,absent,,
+M0112,F0285,2011,21078406,10.1016/j.vaccine.2010.10.081,unclear,A,yes,Additional U00036,additional pair,unclear,A,unclear,,no
+M0115,F0783,1977,342633,10.1093/infdis/136.supplement_3.s683,exclude,P,no,,,,,absent,,
+M0116,F0867,2019,30428049,10.1093/infdis/jiy547,exclude,O,no,,,,,absent,,
+M0117,F0908,1998,9863863,10.1097/00002030-199817000-00002,eligible,V,no,,,,,absent,,
+M0118,F1028,2010,20039974,10.1111/j.1742-1241.2009.02309.x,eligible,V,yes,Additional U02464,additional pair,unclear,R,unclear,,no
+M0119,F0974,2010,20179666,10.1097/tp.0b013e3181ca56f8,unclear,A,yes,Additional U08979,additional pair,unclear,A,unclear,,no
+M0120,F1261,2013,23555741,10.1371/journal.pone.0059674,eligible,V,yes,Additional U03708,additional pair,eligible,V,positive,yes,no
+M0121,F0529,2001,11726970,10.1038/nm1201-1306,exclude,N,no,,,,,absent,,
+M0122,F1190,2015,25730467,10.1164/rccm.201412-2256oc,exclude,X,yes,PubMed 25730467,screen,exclude,wrong_exposure,negative,no,
+M0123,F1236,2017,28784185,10.1186/s12969-017-0190-0,unclear,A,yes,Additional U05147,additional pair,unclear,A,unclear,,no
+M0124,F1213,1995,7620162,10.1182/blood.v86.3.1082.1082,unclear,A,yes,Additional U08355,additional pair,unclear,A,unclear,,no
+M0126,F1277,1991,1914615,10.1378/chest.100.4.977,unclear,A,yes,Additional U09610,additional pair,unclear,A,unclear,,no
+M0127,F0926,1999,10096534,10.1097/00007890-199903150-00019,unclear,A,yes,Additional U03712,additional pair,unclear,A,unclear,,yes
+M0128,F0389,2015,25640810,10.1016/s0140-6736(14)62449-1,exclude,P,no,,,,,absent,,
+M0129,F0132,2010,20586002,10.1007/s12325-010-0043-4,eligible,V,yes,Additional U01419,additional pair,unclear,A,unclear,,no
+M0130,F0213,2010,20822923,10.1016/j.healun.2010.07.011,unclear,U,no,,,,,absent,,
+M0131,F0915,1998,9493808,10.1097/00006454-199802000-00009,unclear,A,yes,Additional U08650,additional pair,unclear,A,unclear,,no
+M0132,F1254,2010,21151563,10.1371/journal.pone.0014270,unclear,A,yes,PubMed 21151563,full,include,,positive,yes,
+M0134,F0752,1977,342623,10.1093/infdis/136.supplement_3.s507,unclear,R,yes,Additional U08822,additional pair,unclear,A,unclear,,no
+M0135,F0514,2009,19174786,10.1038/ajg.2008.120,eligible,V,yes,Additional U07797,additional pair,eligible,V,positive,yes,no
+M0136,F1005,1976,973982,10.1111/j.1365-2125.1976.tb00640.x,exclude,L,no,,,,,absent,,
+M0138,F1197,2010,20297744,10.1177/003335491012500206,exclude,O,yes,Additional U02455,additional pair,exclude,O,negative,no,no
+M0139,F1208,2004,15663020,10.1177/152692480401400410,unclear,A,no,,,,,absent,,
+M0140,F0666,2010,20377412,10.1086/652241,unclear,U,yes,PubMed 20377412,screen,exclude,wrong_exposure,negative,no,
+M0141,F0767,1977,606779,10.1093/infdis/136.supplement_3.s601,unclear,U,yes,Additional U01175,additional pair,unclear,U,unclear,,no
+M0142,F0956,2011,21691245,10.1097/inf.0b013e3182218656,exclude,O,yes,Additional U03677,additional pair,exclude,O,negative,no,no
+M0144,F0556,2003,12753540,10.1046/j.1440-1843.2003.00457.x,exclude,O,no,,,,,absent,,
+M0145,F0593,2018,30184455,10.1056/nejmoa1716197,exclude,O,no,,,,,absent,,
+M0146,F1173,1995,8566972,10.1136/sti.71.6.355,unclear,A,yes,PubMed 8566972,full,include,,positive,yes,
+M0147,F1517,1978,709474,,unclear,A,no,,,,,absent,,
+M0148,F1375,2014,24855405,10.4137/cmo.s13774,exclude,P,yes,PubMed 24855405,screen,exclude,no_primary_evidence,negative,no,
+M0152,F0511,1997,9148134,10.1037/e548312006-001,exclude,P,no,,,,,absent,,
+M0153,F0509,2004,15114053,10.1023/b:joci.0000025444.24160.d5,unclear,A,yes,Additional U09539,additional pair,unclear,A,unclear,,no
+M0155,F0733,1976,59787,10.1093/infdis/134.1.48,unclear,R,yes,Additional U09704,additional pair,unclear,A,unclear,,no
+M0156,F0080,2016,27569399,10.1002/med.21401,exclude,P,no,,,,,absent,,
+M0157,F0751,1977,606772,10.1093/infdis/136.supplement_3.s500,unclear,A,yes,PubMed 606772,full,include,,positive,yes,
+M0158,F1487,1988,2482767,,unclear,A,yes,Additional U01840,additional pair,unclear,U,unclear,,no
+M0159,F1483,2010,20737683,,unclear,R,yes,Additional U00295,additional pair,unclear,R,unclear,,no
+M0161,F1152,1972,4646846,10.1136/bmj.4.5842.701,unclear,U,no,,,,,absent,,
+M0163,F1180,1975,1225862,10.1159/000149923,exclude,N,no,,,,,absent,,
+M0164,F1103,1986,3722365,10.1128/jcm.24.1.47-51.1986,unclear,U,yes,PubMed 3722365,full,unavailable,,unavailable,,
+M0166,F0576,2010,20042746,10.1056/nejmc0909988,unclear,U,yes,Additional U09284,additional pair,unclear,U,unclear,,yes
+M0167,F0379,2002,12009628,10.1016/s0041-1345(01)02849-4,unclear,U,no,,,,,absent,,
+M0168,F0273,2010,20003926,10.1016/j.vaccine.2009.11.068,unclear,U,yes,Additional U09767,additional pair,unclear,U,unclear,,no
+M0169,F0125,2020,32737713,10.1007/s10549-020-05815-y,eligible,V,yes,Additional U08995,additional pair,eligible,V,positive,yes,no
+M0170,F0765,1977,606777,10.1093/infdis/136.supplement_3.s592,unclear,U,no,,,,,absent,,
+M0171,F0101,1975,167681,10.1007/bf01320560,unclear,U,no,,,,,absent,,
+M0172,F0234,2024,38142541,10.1016/j.jns.2023.122852,exclude,P,yes,Additional U07841,additional pair,exclude,P,negative,no,no
+M0173,F0261,2008,18420314,10.1016/j.vaccine.2008.03.012,unclear,A,no,,,,,absent,,
+M0174,F0637,2000,10669335,10.1086/315260,unclear,A,yes,Additional U08999,additional pair,unclear,A,unclear,,yes
+M0175,F0210,2024,38344741,10.1016/j.ekir.2023.10.031,exclude,O,no,,,,,absent,,
+M0176,F0123,2001,11245323,10.1007/s100960000421,eligible,V,yes,Additional U01472,additional pair,eligible,V,positive,yes,no
+M0179,F0168,1991,1950094,10.1016/0264-410x(91)90184-8,unclear,A,yes,PubMed 1950094,full,include,,positive,yes,
+M0180,F0809,1989,2794557,10.1093/infdis/160.4.604,unclear,U,no,,,,,absent,,
+M0181,F0443,1999,10501238,10.1016/s0264-410x(99)00183-8,unclear,A,yes,Additional U02585,additional pair,unclear,A,unclear,,no
+M0182,F0684,2021,33388741,10.1093/cid/ciaa1927,exclude,O,no,,,,,absent,,
+M0183,F0981,2021,32041763,10.1101/cshperspect.a038463,exclude,P,no,,,,,absent,,
+M0184,F1523,1993,8294168,,unclear,A,yes,Additional U09681,additional pair,unclear,A,unclear,,no
+M0185,F1096,1981,7240388,10.1128/jcm.13.3.554-560.1981,unclear,A,no,,,,,absent,,
+M0187,F1389,1977,859489,10.5694/j.1326-5377.1977.tb130704.x,eligible,V,no,,,,,absent,,
+M0189,F1164,2021,34702753,10.1136/jitc-2021-003428,exclude,O,yes,Additional U06557,additional pair,exclude,O,negative,no,no
+M0190,F0965,2010,20679764,10.1097/qad.0b013e32833cfcb0,exclude,O,no,,,,,absent,,
+M0191,F0158,1986,3802833,10.1016/0197-2456(86)90046-2,exclude,P,no,,,,,absent,,
+M0192,F0600,1997,9391135,10.1073/pnas.94.25.13961,unclear,U,no,,,,,absent,,
+M0193,F0334,2016,27219339,10.1016/j.vaccine.2016.05.021,unclear,A,yes,Additional U05907,additional pair,unclear,A,unclear,,no
+M0194,F0887,1982,7114034,10.1093/oxfordjournals.aje.a113408,exclude,O,no,,,,,absent,,
+M0195,F0744,1977,606767,10.1093/infdis/136.supplement_3.s460,unclear,A,yes,Additional U01923,additional pair,unclear,U,unclear,,no
+M0196,F1492,1987,3447535,,unclear,A,yes,Additional U01281,additional pair,unclear,A,unclear,,yes
+M0197,F0148,1980,6159656,10.1016/0163-7258(80)90072-8,exclude,P,no,,,,,absent,,
+M0198,F1348,2020,32485797,10.3390/antib9020020,eligible,V,yes,Additional U07178,additional pair,eligible,V,positive,yes,no
+M0199,F1336,2020,32973775,10.3389/fimmu.2020.01876,unclear,A,yes,Additional U05700,additional pair,unclear,A,unclear,,no
+M0200,F0901,2007,17114801,10.1093/rheumatology/kel366,eligible,V,yes,Additional U06400,additional pair,eligible,V,positive,yes,no
+M0203,F0392,1968,4174153,10.1016/s0140-6736(68)90463-7,unclear,A,yes,Additional U01001,additional pair,unclear,U,unclear,,yes
+M0204,F0970,2014,24911036,10.1097/tp.0000000000000209,exclude,O,yes,Additional U08625,additional pair,exclude,O,negative,no,no
+M0205,F0502,1990,2361819,10.1017/s0266462300008916,exclude,P,no,,,,,absent,,
+M0206,F0436,1998,9778752,10.1016/s0264-410x(98)00136-4,unclear,U,yes,Additional U03048,additional pair,unclear,R,unclear,,no
+M0207,F1121,2016,27053553,10.1128/jvi.00285-16,unclear,A,yes,Additional U02316,additional pair,unclear,A,unclear,,no
+M0209,F0972,2022,33988337,10.1097/tp.0000000000003702,eligible,V,yes,Additional U08661,additional pair,eligible,V,positive,yes,no
+M0210,F0955,2011,21178654,10.1097/inf.0b013e3182068f33,unclear,A,yes,Additional U03249,additional pair,unclear,A,unclear,,yes
+M0211,F0964,2010,20616698,10.1097/qad.0b013e32833c6d5c,unclear,A,yes,Additional U04929,additional pair,unclear,A,unclear,,no
+M0212,F0154,1992,1329647,10.1016/0166-3542(92)90032-z,exclude,P,no,,,,,absent,,
+M0213,F0738,1977,564375,10.1093/infdis/136.supplement_3.s425,exclude,P,yes,Additional U08989,additional pair,exclude,P,negative,no,no
+M0214,F1382,2014,25483667,10.4161/hv.29695,eligible,V,yes,Additional U08428,additional pair,eligible,V,positive,yes,no
+M0217,F1279,1997,9367461,10.1378/chest.112.5.1221,eligible,V,yes,Additional U09710,additional pair,eligible,V,positive,yes,no
+M0218,F0322,2014,25131737,10.1016/j.vaccine.2014.07.095,exclude,O,no,,,,,absent,,
+M0219,F1004,2010,21118299,10.1111/j.1348-0421.2010.00254.x,unclear,A,yes,Additional U00801,additional pair,unclear,A,unclear,,no
+M0220,F0973,2008,18645488,10.1097/tp.0b013e3181772a75,unclear,A,yes,PubMed 18645488,full,unclear,,unclear,,
+M0221,F0688,2025,39279435,10.1093/infdis/jiae454,eligible,V,yes,Additional U07126,additional pair,eligible,V,positive,yes,no
+M0222,F0387,2010,20018364,10.1016/s0140-6736(09)62003-1,unclear,R,yes,Additional U03523,additional pair,unclear,R,unclear,,no
+M0224,F0766,1977,606778,10.1093/infdis/136.supplement_3.s597,unclear,U,yes,Additional U04681,additional pair,unclear,U,unclear,,yes
+M0225,F0876,2018,31385974,10.1093/nop/npx035,unclear,A,yes,Additional U04500,additional pair,unclear,A,unclear,,no
+M0226,F0756,1977,606773,10.1093/infdis/136.supplement_3.s539,unclear,R,yes,Additional U09572,additional pair,unclear,A,unclear,,no
+M0228,F1023,2008,18162092,10.1111/j.1600-6143.2007.02066.x,eligible,V,yes,Additional U06903,additional pair,eligible,V,positive,yes,no
+M0229,F0610,2016,27392026,10.1080/21645515.2016.1201623,exclude,P,yes,Additional U01696,additional pair,exclude,P,negative,no,no
+M0230,F0803,1985,3905983,10.1093/infdis/152.6.1212,eligible,V,yes,PubMed 3905983,full,include,,positive,yes,
+M0231,F0905,1994,7912086,10.1097/00002030-199404000-00008,eligible,V,no,,,,,absent,,
+M0233,F0045,2000,10745238,10.1002/(sici)1096-9071(200005)61:1<85::aid-jmv14>3.0.co;2-h,eligible,V,yes,Additional U07220,additional pair,unclear,A,unclear,,no
+M0234,F0439,1984,6531953,10.1016/s0264-410x(98)90036-6,unclear,A,yes,PubMed 6531953,full,include,,positive,yes,
+M0235,F0772,1977,606784,10.1093/infdis/136.supplement_3.s626,unclear,A,yes,Additional U02754,additional pair,unclear,A,unclear,,yes
+M0238,F0958,2010,20421772,10.1097/jto.0b013e3181d6b8a1,unclear,U,no,,,,,absent,,
+M0239,F1315,2005,16303886,10.3121/cmr.3.4.214,eligible,V,no,,,,,absent,,
+M0242,F0369,2019,31226666,10.1016/j.virol.2019.06.004,unclear,A,yes,PubMed 31226666,full,exclude,no_longitudinal_host_data,negative,no,
+M0243,F0734,1977,856917,10.1093/infdis/135.4.499,unclear,R,yes,Additional U02990,additional pair,unclear,R,unclear,,yes
+M0244,F1077,1977,330394,10.1128/iai.16.3.738-741.1977,unclear,A,no,,,,,absent,,
+M0245,F1219,2010,20210985,10.1186/1471-2288-10-18,exclude,P,yes,Additional U01227,additional pair,exclude,P,negative,no,no
+M0250,F0026,2009,19255113,10.1001/jama.2009.265,exclude,O,no,,,,,absent,,
+M0251,F1117,1993,8463393,10.1128/jcm.31.4.836-838.1993,unclear,A,yes,Additional U09139,additional pair,unclear,A,unclear,,yes
+M0253,F1353,2024,39591127,10.3390/vaccines12111224,exclude,O,yes,Additional U01274,additional pair,exclude,O,negative,no,no
+M0254,F0672,2010,21067352,10.1086/657403,eligible,V,yes,Additional U09437,additional pair,unclear,A,unclear,,no
+M0257,F1299,2006,17293910,10.1590/s1413-86702006000400011,unclear,A,yes,Additional U00317,additional pair,unclear,A,unclear,,no
+M0258,F1116,1992,1400985,10.1128/jcm.30.9.2230-2234.1992,unclear,A,yes,Additional U00422,additional pair,unclear,A,unclear,,no
+M0259,F0859,2015,25281756,10.1093/infdis/jiu543,exclude,P,yes,PubMed 25281756,screen,exclude,no_primary_evidence,negative,no,
+M0260,F0330,2015,26519549,10.1016/j.vaccine.2015.10.088,eligible,V,yes,Additional U08308,additional pair,unclear,R,unclear,,no
+M0261,F0229,2023,37481070,10.1016/j.jiac.2023.07.008,exclude,O,yes,Additional U07809,additional pair,exclude,O,negative,no,no
+M0262,F1527,1976,997532,,eligible,V,yes,Additional U05122,additional pair,eligible,V,positive,yes,no
+M0264,F0411,1980,7424233,10.1016/s0172-5599(80)80093-9,unclear,A,yes,Additional U09185,additional pair,unclear,A,unclear,,yes
+M0265,F0612,2017,27820665,10.1080/21645515.2016.1246094,unclear,A,yes,Additional U06717,additional pair,unclear,A,unclear,,no
+M0267,F1021,2006,17049065,10.1111/j.1600-6143.2006.01533.x,unclear,A,no,,,,,absent,,
+M0268,F0053,2018,29388675,10.1002/14651858.cd008983.pub3,exclude,P,yes,Additional U06597,additional pair,exclude,P,negative,no,no
+M0272,F0081,2004,14752792,10.1002/pbc.10459,unclear,A,no,,,,,absent,,
+M0273,F0287,2011,21185423,10.1016/j.vaccine.2010.12.023,unclear,A,yes,Additional U06931,additional pair,unclear,A,unclear,,no
+M0274,F0786,1977,606798,10.1093/infdis/136.supplement_3.s731,unclear,U,yes,Additional U03556,additional pair,unclear,U,unclear,,yes
+M0275,F1013,2008,18199173,10.1111/j.1468-1293.2008.00515.x,exclude,P,yes,Additional U09443,additional pair,exclude,P,negative,no,no
+M0276,F0741,1977,342619,10.1093/infdis/136.supplement_3.s443,unclear,A,yes,PubMed 342619,full,include,,positive,yes,
+M0277,F0851,2012,22090447,10.1093/infdis/jir711,unclear,A,yes,Additional U09851,additional pair,unclear,U,unclear,,no
+M0278,F0890,1945,,10.1093/oxfordjournals.aje.a119023,unclear,U,no,,,,,absent,,
+M0280,F0157,1993,8493812,10.1016/0168-1702(93)90088-5,exclude,N,no,,,,,absent,,
+M0281,F1068,2010,20631339,10.1128/cvi.00137-10,exclude,O,yes,Additional U09403,additional pair,exclude,O,negative,no,yes
+M0282,F0673,1998,9643372,10.1089/aid.1998.14.727,eligible,V,no,,,,,absent,,
+M0284,F1332,2011,21470450,10.3201/eid1704.101353,exclude,O,no,,,,,absent,,
+M0285,F0377,1985,2858114,10.1016/s0033-0620(85)80003-7,exclude,P,no,,,,,absent,,
+M0287,F0433,1998,9682346,10.1016/s0264-410x(98)00005-x,exclude,X,no,,,,,absent,,
+M0288,F1039,2015,25817044,10.1111/tid.12382,unclear,A,yes,Additional U07657,additional pair,unclear,A,unclear,,no
+M0289,F0240,2019,30664927,10.1016/j.trim.2019.01.001,unclear,A,yes,Additional U00598,additional pair,unclear,A,unclear,,no
+M0290,F0374,1978,619076,10.1016/s0022-3476(78)80065-1,unclear,A,yes,Additional U09066,additional pair,unclear,U,unclear,,no
+M0291,F0688,2024,37800415,10.1093/cid/ciad534,eligible,V,yes,Additional U05366,additional pair,eligible,V,positive,yes,no
+M0293,F0050,1979,498034,10.1002/1097-0142(197911)44:5<1629::aid-cncr2820440514>3.0.co;2-7,unclear,R,yes,Additional U03188,additional pair,unclear,A,unclear,,no
+M0294,F1201,2014,24436455,10.1177/1352458513513970,unclear,A,yes,Additional U01500,additional pair,unclear,A,unclear,,yes
+M0297,F1151,1969,4900146,10.1136/bmj.4.5677.198,unclear,U,yes,Additional U00458,additional pair,unclear,U,unclear,,yes
+M0299,F0049,1979,761165,10.1002/1097-0142(197901)43:1<25::aid-cncr2820430103>3.0.co;2-q,eligible,V,yes,Additional U04371,additional pair,unclear,A,unclear,,no
+M0300,F0883,2002,,10.1093/oso/9780192632852.001.0001,exclude,P,no,,,,,absent,,
+M0301,F0048,1978,719604,10.1002/1097-0142(197811)42:5<2244::aid-cncr2820420523>3.0.co;2-7,unclear,A,no,,,,,absent,,
+M0303,F1490,1977,342308,,unclear,U,no,,,,,absent,,
+M0304,F1509,1982,6753829,,unclear,R,yes,Additional U08922,additional pair,unclear,R,unclear,,yes
+M0306,F1043,1966,5937131,10.1126/science.152.3727.1379,unclear,U,no,,,,,absent,,
+M0308,F0274,2010,20034605,10.1016/j.vaccine.2009.12.014,unclear,R,yes,Additional U01265,additional pair,eligible,V,positive,yes,no
+M0309,F0498,1984,6736638,10.1017/s0022172400064500,eligible,V,yes,PubMed 6736638,full,include,,positive,yes,
+M0310,F0357,2020,32070679,10.1016/j.vaccine.2020.02.024,unclear,A,yes,Additional U04810,additional pair,unclear,A,unclear,,no
+M0311,F1477,2006,16599048,,unclear,A,yes,Additional U04652,additional pair,unclear,U,unclear,,no
+M0312,F1356,2020,32824111,10.3390/vaccines8030455,unclear,R,yes,Additional U00164,additional pair,unclear,A,unclear,,no
+M0313,F0784,1977,606792,10.1093/infdis/136.supplement_3.s686,unclear,U,no,,,,,absent,,
+M0314,F1485,2010,20802416,,eligible,V,yes,Additional U06523,additional pair,unclear,A,unclear,,no
+M0315,F0674,2005,15929703,10.1089/aid.2005.21.407,unclear,R,yes,Additional U01105,additional pair,unclear,R,unclear,,yes
+M0316,F1386,2011,21285531,10.4161/hv.7.1.13411,unclear,R,yes,Additional U02840,additional pair,unclear,U,unclear,,no
+M0317,F0547,2021,34857817,10.1038/s41598-021-02644-x,exclude,O,yes,Additional U04256,additional pair,exclude,O,negative,no,no
+M0319,F1480,1948,18864082,,unclear,U,no,,,,,absent,,
+M0320,F1405,1980,6987929,10.7326/0003-4819-92-4-471,unclear,A,no,,,,,absent,,
+M0321,F0798,1984,6726006,10.1093/infdis/149.5.814,unclear,U,no,,,,,absent,,
+M0322,F0469,2016,26559482,10.1016/s1473-3099(15)00354-0,unclear,R,yes,Additional U09364,additional pair,unclear,R,unclear,,no
+M0324,F1366,1991,2005388,10.4049/jimmunol.146.6.1972,unclear,A,no,,,,,absent,,
+M0326,F1122,2010,20631125,10.1128/jvi.01134-10,exclude,N,no,,,,,absent,,
+M0327,F1479,2007,17304653,,eligible,V,yes,Additional U01527,additional pair,unclear,A,unclear,,no
+M0328,F0516,1978,752306,10.1038/icb.1978.72,unclear,A,no,,,,,absent,,
+M0329,F0857,2014,24973461,10.1093/infdis/jiu359,eligible,V,yes,Additional U07371,additional pair,eligible,V,positive,yes,no
+M0331,F0465,2011,21798808,10.1016/s1473-3099(11)70142-6,exclude,P,yes,PubMed 21798808,screen,exclude,no_primary_evidence,negative,no,
+M0332,F0381,1979,479199,10.1016/s0092-1157(79)80044-x,unclear,U,no,,,,,absent,,
+M0333,F0758,1977,,10.1093/infdis/136.supplement_3.s555,exclude,P,no,,,,,absent,,
+M0334,F1494,1987,3572201,,unclear,A,no,,,,,absent,,
+M0336,F0124,2007,18084712,10.1007/s10165-007-0632-5,unclear,U,no,,,,,absent,,
+M0337,F0190,2011,20950701,10.1016/j.bbmt.2010.10.002,unclear,A,no,,,,,absent,,
+M0338,F0108,1978,45602,10.1007/bf02125496,unclear,A,yes,Additional U04942,additional pair,unclear,A,unclear,,no
+M0339,F0024,2009,19797474,10.1001/jama.2009.1466,exclude,O,no,,,,,absent,,
+M0340,F0484,1973,4520513,10.1017/s0022172400023019,unclear,A,no,,,,,absent,,
+M0341,F0764,1977,606776,10.1093/infdis/136.supplement_3.s588,unclear,A,yes,Additional U07899,additional pair,unclear,A,unclear,,yes
+M0342,F0762,1977,342630,10.1093/infdis/136.supplement_3.s579,unclear,A,yes,Additional U08617,additional pair,unclear,U,unclear,,no
+M0343,F0554,1996,8625509,10.1046/j.1365-2249.1996.25732.x,eligible,V,no,,,,,absent,,
+M0344,F0482,1971,5002644,10.1017/s0022172400021847,unclear,A,yes,PubMed 5002644,full,include,,positive,yes,
+M0347,F1020,2004,15476480,10.1111/j.1600-6143.2004.00564.x,unclear,A,yes,Additional U00347,additional pair,unclear,A,unclear,,no
+M0348,F0839,2021,33340042,10.1093/infdis/jiaa757,exclude,O,no,,,,,absent,,
+M0349,F1335,2019,31065546,10.3389/fcimb.2019.00107,exclude,P,yes,PubMed 31065546,screen,exclude,no_primary_evidence,negative,no,
+M0350,F1496,1979,418912,,unclear,U,no,,,,,absent,,
+M0351,F0056,2016,26715492,10.1002/cam4.596,unclear,A,yes,Additional U04565,additional pair,unclear,A,unclear,,yes
+M0355,F0097,1973,4355772,10.1007/bf01270835,unclear,U,no,,,,,absent,,
+M0356,F0800,1984,6088646,10.1093/infdis/150.2.195,unclear,U,no,,,,,absent,,
+M0357,F0205,2013,23835048,10.1016/j.coviro.2013.05.008,exclude,P,no,,,,,absent,,
+M0359,F1063,1998,9455891,10.1128/cdli.5.1.114-117.1998,unclear,A,no,,,,,absent,,
+M0360,F1391,1988,2970238,10.7326/0003-4819-109-5-383,unclear,A,no,,,,,absent,,
+M0361,F0820,1993,8390548,10.1093/infdis/168.1.53,unclear,R,yes,Additional U05909,additional pair,unclear,R,unclear,,no
+M0362,F0281,2010,20817013,10.1016/j.vaccine.2010.08.073,unclear,A,yes,Additional U00534,additional pair,unclear,A,unclear,,yes
+M0364,F0180,1995,8701596,10.1016/0264-410x(95)00127-m,unclear,A,yes,Additional U01529,additional pair,unclear,A,unclear,,yes
+M0365,F0899,1988,2852117,10.1093/oxfordjournals.epirev.a036024,exclude,P,no,,,,,absent,,
+M0367,F1128,1999,10438868,10.1128/jvi.73.9.7780-7786.1999,unclear,R,yes,Additional U08142,additional pair,unclear,A,unclear,,no
+M0370,F1404,1978,307356,10.7326/0003-4819-88-6-790,unclear,A,no,,,,,absent,,
+M0371,F0327,2015,25980426,10.1016/j.vaccine.2015.05.003,eligible,V,yes,Additional U00846,additional pair,unclear,R,unclear,,no
+M0372,F1320,1971,4924975,10.3181/00379727-136-35187,unclear,A,yes,PubMed 4924975,full,unavailable,,unavailable,,
+M0373,F0058,2025,39306693,10.1002/cncr.35574,exclude,O,no,,,,,absent,,
+M0376,F0145,1988,3354202,10.1016/0042-6822(88)90284-x,unclear,U,no,,,,,absent,,
+M0378,F0776,1977,606788,10.1093/infdis/136.supplement_3.s648,unclear,R,yes,Additional U03508,additional pair,unclear,R,unclear,,no
+M0379,F0774,1977,606786,10.1093/infdis/136.supplement_3.s638,unclear,A,no,,,,,absent,,
+M0380,F0491,1969,5278156,10.1017/s002217240004136x,eligible,V,yes,PubMed 5278156,full,unavailable,,unavailable,,
+M0381,F1084,1979,478632,10.1128/iai.25.1.103-109.1979,eligible,V,yes,Additional U06825,additional pair,unclear,R,unclear,,no
+M0382,F0077,2013,23852684,10.1002/jmv.23630,unclear,A,yes,Additional U01794,additional pair,unclear,A,unclear,,no
+M0383,F0503,1988,3215290,10.1017/s0950268800029484,exclude,O,no,,,,,absent,,
+M0384,F0385,1998,,10.1016/s0140-6736(05)78144-7,unclear,U,no,,,,,absent,,
+M0385,F0792,1982,7054313,10.1093/infdis/145.1.126,unclear,U,yes,Additional U01898,additional pair,unclear,U,unclear,,yes
+M0386,F1508,1984,6380784,,exclude,P,no,,,,,absent,,
+M0387,F0033,1999,10404908,10.1001/jama.282.1.31,exclude,O,no,,,,,absent,,
+M0389,F1172,1976,785431,10.1136/pgmj.52.608.395,unclear,U,yes,PubMed 785431,screen,exclude,no_primary_evidence,negative,no,
+M0390,F1513,1983,6847954,,unclear,R,no,,,,,absent,,
+M0391,F0019,1987,3560380,10.1001/jama.1987.03390150063035,unclear,A,yes,Additional U04947,additional pair,unclear,A,unclear,,no
+M0394,F1086,1980,6155338,10.1128/iai.27.3.862-866.1980,unclear,A,yes,PubMed 6155338,full,include,,positive,yes,
+M0396,F0987,2015,25943587,10.1111/ajt.13285,exclude,O,no,,,,,absent,,
+M0397,F0779,1977,342631,10.1093/infdis/136.supplement_3.s661,unclear,R,yes,Additional U02306,additional pair,unclear,R,unclear,,yes
+M0398,F0283,2010,21034828,10.1016/j.vaccine.2010.10.038,unclear,A,yes,PubMed 21034828,full,unclear,,unclear,,
+M0399,F1359,2013,23714753,10.3851/imp2629,eligible,I,yes,PubMed 23714753,full,include,,positive,yes,
+M0400,F0804,1986,3711685,10.1093/infdis/154.1.121,eligible,I,yes,PubMed 3711685,full,include,,positive,yes,
+M0401,F0884,1974,4479059,10.1093/oxfordjournals.aje.a112029,unclear,A,no,,,,,absent,,
+M0402,F1482,1977,203505,,unclear,U,no,,,,,absent,,
+M0404,F1365,1973,4713298,10.4049/jimmunol.111.1.38,unclear,U,no,,,,,absent,,
+M0405,F0047,1999,10578119,10.1002/(sici)1099-1654(199910/12)9:4<237::aid-rmv252>3.0.co;2-g,exclude,P,yes,Additional U02451,additional pair,exclude,P,negative,no,no
+M0406,F1295,2011,21162618,10.1586/erv.10.143,exclude,P,yes,Additional U02289,additional pair,exclude,P,negative,no,no
+M0407,F0658,2007,17570112,10.1086/518936,unclear,U,no,,,,,absent,,
+M0408,F1146,1974,4605057,10.1136/bmj.2.5921.701,eligible,V,yes,Additional U04323,additional pair,eligible,V,positive,yes,no
+M0409,F1127,1993,8230444,10.1128/jvi.67.12.7223-7228.1993,unclear,U,no,,,,,absent,,
+M0410,F0986,2014,25121712,10.1111/ajt.13065,exclude,P,no,,,,,absent,,
+M0412,F1193,1945,16695244,10.1172/jci101634,unclear,U,no,,,,,absent,,
+M0413,F0017,1978,342736,10.1001/jama.1978.03280360036014,unclear,A,no,,,,,absent,,
+M0414,F0449,2000,10689150,10.1016/s0264-410x(99)00508-3,unclear,U,yes,Additional U00188,additional pair,unclear,U,unclear,,no
+M0416,F1017,1989,2642497,10.1111/j.1532-5415.1989.tb01561.x,unclear,A,yes,Additional U02235,additional pair,unclear,A,unclear,,no
+M0417,F1352,2022,35891308,10.3390/vaccines10071144,exclude,O,no,,,,,absent,,
+M0418,F0777,1977,564376,10.1093/infdis/136.supplement_3.s652,eligible,V,no,,,,,absent,,
+M0419,F0137,1972,5011014,10.1016/0008-8749(72)90168-2,unclear,U,no,,,,,absent,,
+M0421,F0043,1996,8915874,10.1002/(sici)1096-9071(199610)50:2<105::aid-jmv1>3.0.co;2-e,eligible,V,yes,Additional U03899,additional pair,unclear,A,unclear,,no
+M0422,F1171,1976,785430,10.1136/pgmj.52.608.381,unclear,A,yes,Additional U07063,additional pair,unclear,A,unclear,,no
+M0423,F1403,1978,666135,10.7326/0003-4819-88-6-786,unclear,A,yes,Additional U07952,additional pair,unclear,A,unclear,,yes
+M0424,F1337,2021,34267757,10.3389/fimmu.2021.690940,unclear,A,yes,PubMed 34267757,full,include,,positive,yes,
+M0425,F0477,2020,31911146,10.1016/s2352-3018(19)30322-4,unclear,A,yes,Additional U04493,additional pair,unclear,A,unclear,,no
+M0426,F0841,2022,34415049,10.1093/infdis/jiab391,exclude,O,yes,Additional U05072,additional pair,exclude,O,negative,no,no
+M0428,F0069,1983,6875521,10.1002/jmv.1890110403,unclear,A,yes,Additional U08845,additional pair,unclear,A,unclear,,no
+M0430,F1153,2010,20508026,10.1136/bmj.c2649,unclear,R,yes,PubMed 20508026,full,include,,positive,yes,
+M0431,F1473,2002,12517044,,unclear,A,yes,Additional U09073,additional pair,unclear,A,unclear,,yes
+M0432,F1278,1996,8697835,10.1378/chest.110.2.367,unclear,A,no,,,,,absent,,
+M0433,F0221,2004,15100679,10.1016/j.jaci.2003.12.584,eligible,V,yes,Additional U02794,additional pair,eligible,V,positive,yes,yes
+M0434,F1245,1997,9433953,10.1258/0956462971919264,unclear,A,yes,PubMed 9433953,full,include,,positive,yes,
+M0435,F0536,2021,34262052,10.1038/s41541-021-00353-0,unclear,R,yes,Additional U00208,additional pair,unclear,A,unclear,,no
+M0437,F1333,2016,27246259,10.3310/hta20420,exclude,P,no,,,,,absent,,
+M0438,F1400,1976,788581,10.7326/0003-4819-85-4-431,unclear,A,no,,,,,absent,,
+M0442,F1234,2018,29929556,10.1186/s12931-018-0784-1,exclude,P,yes,PubMed 29929556,screen,exclude,no_primary_evidence,negative,no,
+M0444,F0464,2011,21168369,10.1016/s1473-3099(10)70296-6,eligible,V,yes,Additional U08745,additional pair,eligible,V,positive,yes,no
+M0445,F0178,1995,8525683,10.1016/0264-410x(95)00016-t,eligible,V,no,,,,,absent,,
+M0448,F0601,2003,12745749,10.1080/00365590310008749,unclear,A,yes,Additional U01707,additional pair,unclear,A,unclear,,no
+M0452,F0504,2010,21144091,10.1017/s1462399410001705,exclude,P,no,,,,,absent,,
+M0453,F0648,2005,15809902,10.1086/429298,unclear,A,yes,Additional U07163,additional pair,unclear,A,unclear,,no
+M0454,F0720,1972,4626544,10.1093/infdis/126.2.170,unclear,U,no,,,,,absent,,
+M0455,F1258,2012,22952661,10.1371/journal.pone.0043303,exclude,N,no,,,,,absent,,
+M0458,F0655,1999,10194075,10.1086/515170,unclear,A,yes,Additional U03151,additional pair,unclear,A,unclear,,no
+M0459,F0239,2018,30316375,10.1016/j.transproceed.2018.02.186,exclude,O,no,,,,,absent,,
+M0461,F1076,1976,1262059,10.1128/iai.13.2.417-424.1976,exclude,N,no,,,,,absent,,
+M0462,F0510,2003,12656745,10.1034/j.1600-0609.2003.00028.x,eligible,V,yes,Additional U06408,additional pair,eligible,V,positive,yes,no
+M0463,F1489,1987,3310106,,exclude,P,no,,,,,absent,,
+M0464,F0540,2025,40097766,10.1038/s41564-025-01955-3,exclude,N,no,,,,,absent,,
+M0465,F0423,1997,9041673,10.1016/s0264-410x(96)00057-6,unclear,A,yes,Additional U02549,additional pair,unclear,A,unclear,,yes
+M0467,F0370,2015,25892718,10.1016/j.virusres.2015.04.005,unclear,U,yes,Additional U04266,additional pair,unclear,U,unclear,,yes
+M0468,F1141,2006,16014674,10.1136/ard.2005.036434,unclear,A,yes,Additional U02181,additional pair,unclear,A,unclear,,no
+M0471,F0237,2021,33385826,10.1016/j.msard.2020.102698,exclude,P,yes,Additional U07924,additional pair,exclude,P,negative,no,no
+M0473,F0992,2013,23617282,10.1111/bcp.12146,exclude,P,yes,PubMed 23617282,screen,exclude,no_primary_evidence,negative,no,
+M0474,F0869,2020,31550354,10.1093/infdis/jiz471,eligible,V,yes,Additional U03410,additional pair,eligible,V,positive,yes,no
+M0475,F1139,2017,28468794,10.1136/annrheumdis-2017-211128,unclear,R,yes,Additional U08717,additional pair,unclear,R,unclear,,yes
+M0477,F0201,2010,19846344,10.1016/j.clim.2009.09.014,unclear,A,yes,Additional U02888,additional pair,unclear,A,unclear,,yes
+M0478,F0071,1985,4078559,10.1002/jmv.1890170405,unclear,A,no,,,,,absent,,
+M0479,F1222,2012,22264216,10.1186/1471-2334-12-12,exclude,O,no,,,,,absent,,
+M0480,F1507,1978,622534,,eligible,V,yes,Additional U05417,additional pair,unclear,A,unclear,,no
+M0481,F0260,2008,18294741,10.1016/j.vaccine.2008.01.019,unclear,U,yes,Additional U04136,additional pair,unclear,U,unclear,,no
+M0482,F0962,2018,29424779,10.1097/qad.0000000000001774,unclear,A,yes,Additional U01313,additional pair,unclear,A,unclear,,no
+M0483,F0927,2000,10706057,10.1097/00007890-200002150-00023,eligible,V,no,,,,,absent,,
+M0484,F0594,2025,41259756,10.1056/nejmoa2416779,unclear,R,yes,Additional U07206,additional pair,unclear,R,unclear,,no
+M0487,F1182,1995,7725854,10.1159/000204095,exclude,P,no,,,,,absent,,
+M0488,F0632,1942,19871167,10.1084/jem.75.1.49,exclude,N,no,,,,,absent,,
+M0489,F0895,1971,4327377,10.1093/oxfordjournals.aje.a121280,exclude,O,no,,,,,absent,,
+M0490,F0638,2000,10720541,10.1086/315323,unclear,A,yes,PubMed 10720541,full,unavailable,,unavailable,,
+M0491,F1137,2001,11369567,10.1136/adc.84.6.496,unclear,A,yes,Additional U03693,additional pair,unclear,A,unclear,,no
+M0492,F0602,2017,28489423,10.1080/03007995.2017.1329140,exclude,P,yes,Additional U01773,additional pair,exclude,P,negative,no,no
+M0493,F1381,2014,24732325,10.4161/hv.28618,unclear,U,yes,Additional U02785,additional pair,unclear,U,unclear,,yes
+M0494,F0763,1977,606775,10.1093/infdis/136.supplement_3.s584,unclear,U,no,,,,,absent,,
+M0495,F1471,2001,11394576,,unclear,A,yes,Additional U03388,additional pair,eligible,V,positive,yes,no
+M0496,F0573,2000,10648764,10.1056/nejm200001273420402,exclude,O,no,,,,,absent,,
+M0497,F1518,1982,7134227,,eligible,V,yes,PubMed 7134227,full,include,,positive,yes,
+M0498,F1044,1940,17794275,10.1126/science.92.2392.405,unclear,U,no,,,,,absent,,
+M0499,F0425,1997,9261942,10.1016/s0264-410x(96)00302-7,unclear,A,yes,Additional U04841,additional pair,unclear,A,unclear,,no
+M0500,F0759,1977,342628,10.1093/infdis/136.supplement_3.s563,unclear,U,yes,Additional U00719,additional pair,unclear,U,unclear,,yes
+M0501,F1106,1986,3771779,10.1128/jcm.24.5.894-898.1986,exclude,X,no,,,,,absent,,
+M0502,F1238,2025,40281592,10.1186/s12969-025-01099-y,unclear,A,yes,Additional U00386,additional pair,unclear,A,unclear,,no
+M0503,F1373,1967,4164554,10.4049/jimmunol.98.4.724,eligible,I,yes,PubMed 4164554,full,exclude,wrong_influenza,negative,no,
+M0504,F0162,1987,3314221,10.1016/0264-410x(87)90107-1,unclear,R,yes,Additional U01236,additional pair,unclear,A,unclear,,no
+M0505,F0107,1981,7029236,10.1007/bf02123797,eligible,V,yes,Additional U01018,additional pair,eligible,V,positive,yes,no
+M0508,F0382,1980,6995458,10.1016/s0092-1157(80)80045-x,unclear,U,yes,Additional U05266,additional pair,unclear,U,unclear,,yes
+M0509,F0725,1973,4743544,10.1093/infdis/128.4.479,unclear,U,yes,PubMed 4743544,full,unavailable,,unavailable,,
+M0510,F0553,2016,27220898,10.1038/srep26478,unclear,A,yes,Additional U01741,additional pair,unclear,A,unclear,,no
+M0511,F1006,1994,8087657,10.1111/j.1365-2222.1994.tb00934.x,unclear,A,no,,,,,absent,,
+M0513,F1154,2010,20876641,10.1136/bmj.c4779,exclude,O,no,,,,,absent,,
+M0514,F0781,1977,606790,10.1093/infdis/136.supplement_3.s672,unclear,U,yes,Additional U09885,additional pair,unclear,U,unclear,,yes
+M0515,F0203,2015,26232537,10.1016/j.cmi.2015.07.014,exclude,O,yes,Additional U09268,additional pair,exclude,O,negative,no,no
+M0516,F0455,2004,15478388,10.1016/s1081-1206(10)61500-1,unclear,A,yes,PubMed 15478388,full,include,,positive,yes,
+M0518,F1525,1998,9745335,,unclear,A,no,,,,,absent,,
+M0520,F0383,1981,7320021,10.1016/s0092-1157(81)80029-7,unclear,U,yes,Additional U01560,additional pair,unclear,U,unclear,,yes
+M0522,F1499,1971,4994993,,unclear,U,no,,,,,absent,,
+M0523,F1503,1977,604103,,unclear,U,yes,Additional U01673,additional pair,unclear,A,unclear,,no
+M0524,F0794,1982,7054332,10.1093/infdis/145.2.277,unclear,R,no,,,,,absent,,
+M0525,F0996,2018,29205701,10.1111/ene.13537,unclear,A,yes,Additional U06473,additional pair,unclear,A,unclear,,no
+M0526,F0745,1977,606768,10.1093/infdis/136.supplement_3.s466,unclear,A,yes,Additional U07297,additional pair,unclear,U,unclear,,no
+M0527,F1066,2001,11148006,10.1128/cmr.14.1.129-149.2001,exclude,P,no,,,,,absent,,
+M0528,F0608,2016,27153158,10.1080/21645515.2016.1149276,eligible,V,yes,Additional U04824,additional pair,unclear,U,unclear,,no
+M0529,F0830,1995,7797925,10.1093/infdis/172.1.253,unclear,R,yes,Additional U01066,additional pair,unclear,A,unclear,,no
+M0530,F1306,1999,,10.2165/00044011-199917060-00004,unclear,U,no,,,,,absent,,
+M0531,F0112,2000,11130181,10.1007/pl00000657,exclude,P,no,,,,,absent,,
+M0532,F0140,1978,664248,10.1016/0042-6822(78)90153-8,unclear,U,no,,,,,absent,,
+M0534,F1059,1974,4613341,10.1128/br.38.4.356-370.1974,exclude,P,no,,,,,absent,,
+M0535,F0826,1994,8106789,10.1093/infdis/169.2.477,unclear,U,no,,,,,absent,,
+M0536,F1526,1998,9855446,,unclear,R,yes,Additional U05787,additional pair,unclear,R,unclear,,no
+M0538,F1321,1972,5023764,10.3181/00379727-139-35234,exclude,N,no,,,,,absent,,
+M0539,F1501,1969,5309481,,unclear,U,yes,Additional U05506,additional pair,unclear,U,unclear,,yes
+M0540,F0917,2000,11052396,10.1097/00006454-200010001-00002,exclude,P,no,,,,,absent,,
+M0541,F0131,2017,27943117,10.1007/s12185-016-2163-3,unclear,A,no,,,,,absent,,
+M0542,F1401,1977,921082,10.7326/0003-4819-87-5-552,eligible,V,yes,Additional U04938,additional pair,eligible,V,positive,yes,no
+M0543,F0119,2015,25672513,10.1007/s00535-015-1042-7,eligible,V,yes,Additional U03067,additional pair,eligible,V,positive,yes,yes
+M0544,F1498,1972,4564685,,exclude,X,no,,,,,absent,,
+M0545,F0410,1985,3909959,10.1016/s0166-3542(85)80040-1,unclear,U,no,,,,,absent,,
+M0547,F1142,2007,17881666,10.1136/ard.2007.071878,unclear,U,no,,,,,absent,,
+M0548,F0770,1977,606782,10.1093/infdis/136.supplement_3.s612,unclear,A,no,,,,,absent,,
+M0549,F1506,1977,604137,,eligible,V,yes,Additional U07204,additional pair,unclear,U,unclear,,no
+M0550,F1065,2022,35862754,10.1128/cmr.00008-21,exclude,P,no,,,,,absent,,
+M0551,F1032,2011,21651740,10.1111/j.1750-2659.2011.00242.x,unclear,U,yes,Additional U05930,additional pair,unclear,U,unclear,,yes
+M0552,F1071,2008,18448618,10.1128/cvi.00397-07,unclear,A,yes,Additional U05441,additional pair,unclear,A,unclear,,no
+M0553,F0155,1992,1413993,10.1016/0168-1702(92)90098-t,unclear,U,no,,,,,absent,,
+M0554,F0960,2016,26595551,10.1097/mib.0000000000000615,eligible,V,yes,PubMed 26595551,full,include,,positive,yes,
+M0557,F0147,1980,7471712,10.1016/0147-9571(80)90061-2,unclear,U,no,,,,,absent,,
+M0559,F0230,2008,18848358,10.1016/j.jinf.2008.08.013,exclude,P,no,,,,,absent,,
+M0560,F0902,2009,19692457,10.1093/rheumatology/kep200,eligible,V,yes,Additional U00472,additional pair,eligible,V,positive,yes,no
+M0561,F0096,1995,8580011,10.1007/bf00860934,unclear,A,yes,Additional U00612,additional pair,unclear,A,unclear,,yes
+M0562,F0121,2002,12223983,10.1007/s100670200099,unclear,A,no,,,,,absent,,
+M0564,F1305,1999,10503810,10.2165/00002512-199915030-00001,exclude,P,no,,,,,absent,,
+M0566,F0778,1977,606789,10.1093/infdis/136.supplement_3.s656,unclear,A,yes,Additional U07115,additional pair,unclear,A,unclear,,no
+M0567,F0878,2015,25884004,10.1093/ofid/ofu115,unclear,A,yes,Additional U05025,additional pair,unclear,A,unclear,,no
+M0568,F1334,2011,20971824,10.3324/haematol.2010.032664,unclear,A,yes,Additional U04057,additional pair,unclear,A,unclear,,yes
+M0569,F1271,2025,40966213,10.1371/journal.pone.0332346,eligible,V,yes,Additional U04008,additional pair,eligible,V,positive,yes,no
+M0571,F1474,2003,14528534,,exclude,P,no,,,,,absent,,
+M0573,F0994,2019,30044050,10.1111/cns.13034,exclude,O,yes,Additional U09354,additional pair,exclude,O,negative,no,no
+M0574,F0590,2014,25140957,10.1056/nejmoa1401184,exclude,X,no,,,,,absent,,
+M0576,F0365,2022,35227523,10.1016/j.vaccine.2022.02.027,exclude,P,yes,Additional U01350,additional pair,exclude,P,negative,no,no
+M0577,F1167,1973,4607227,10.1136/pgmj.49.569.175,unclear,U,yes,Additional U00787,additional pair,unclear,U,unclear,,no
+M0578,F1500,1971,5162006,,unclear,U,no,,,,,absent,,
+M0580,F0367,2023,37394372,10.1016/j.vaccine.2023.05.055,unclear,A,yes,Additional U09917,additional pair,unclear,A,unclear,,no
+M0581,F0560,2001,11303290,10.1053/jlts.2001.23010,unclear,A,yes,Additional U08724,additional pair,unclear,A,unclear,,no
+M0583,F0552,2001,11781630,10.1038/sj.bmt.1703239,unclear,A,no,,,,,absent,,
+M0584,F0943,2018,26669741,10.1097/coc.0000000000000257,eligible,V,yes,Additional U04006,additional pair,eligible,V,positive,yes,no
+M0586,F0530,2020,31659236,10.1038/s41409-019-0728-5,unclear,A,yes,Additional U04687,additional pair,unclear,A,unclear,,no
+M0587,F1383,2010,20980795,10.4161/hv.6.11.12851,unclear,R,yes,Additional U01090,additional pair,unclear,A,unclear,,yes
+M0588,F0412,2000,10825608,10.1016/s0264-410x(00)00079-7,unclear,A,yes,Additional U05530,additional pair,unclear,A,unclear,,yes
+M0590,F0461,2009,,10.1016/s1359-6349(09)70397-0,unclear,U,no,,,,,absent,,
+M0591,F0975,2009,19773292,10.1098/rsif.2009.0302.focus,exclude,P,no,,,,,absent,,
+M0592,F1022,2007,17578505,10.1111/j.1600-6143.2007.01869.x,unclear,A,yes,Additional U01011,additional pair,unclear,A,unclear,,no
+M0593,F1470,1975,1105681,,exclude,P,no,,,,,absent,,
+M0594,F0586,2009,19745215,10.1056/nejmoa0907650,unclear,R,yes,Additional U00336,additional pair,unclear,U,unclear,,no
+M0595,F1025,2001,11332945,10.1111/j.1651-2227.2001.tb00455.x,unclear,U,no,,,,,absent,,
+M0596,F1030,2011,21477136,10.1111/j.1750-2659.2011.00198.x,exclude,O,yes,Additional U01870,additional pair,exclude,X,negative,no,no
+M0599,F0384,1933,,10.1016/s0140-6736(00)78541-2,unclear,U,no,,,,,absent,,
+M0601,F0875,2014,24714522,10.1093/neuonc/nou051,unclear,A,yes,Additional U04113,additional pair,unclear,A,unclear,,no
+M0603,F0669,2010,20874515,10.1086/656601,unclear,U,yes,Additional U06563,additional pair,unclear,U,unclear,,no
+M0605,F1407,2013,23858402,10.7774/cevr.2013.2.2.115,unclear,A,yes,Additional U10080,additional pair,unclear,U,unclear,,no
+M0606,F0717,1971,5110741,10.1093/infdis/123.4.446,exclude,P,no,,,,,absent,,
+M0607,F0139,1975,1154653,10.1016/0042-6822(75)90227-5,unclear,U,no,,,,,absent,,
+M0608,F0868,2019,31169293,10.1093/infdis/jiz295,unclear,A,yes,Additional U08048,additional pair,unclear,U,unclear,,no
+M0610,F0224,2017,28209343,10.1016/j.jaci.2016.12.952,unclear,R,yes,Additional U04881,additional pair,unclear,A,unclear,,no
+M0611,F0686,2023,39219510,10.1093/cid/ciad458,unclear,R,yes,Additional U05818,additional pair,unclear,R,unclear,,no
+M0612,F1367,1993,8390536,10.4049/jimmunol.150.12.5484,exclude,N,no,,,,,absent,,
+M0614,F1493,1987,3451775,,unclear,R,yes,Additional U02929,additional pair,unclear,U,unclear,,no
+M0615,F0925,1998,9846520,10.1097/00007890-199811270-00014,eligible,V,yes,Additional U05167,additional pair,eligible,V,positive,yes,no
+M0616,F0051,1980,7357492,10.1002/1097-0142(19800215)45:4<750::aid-cncr2820450423>3.0.co;2-z,unclear,A,no,,,,,absent,,
+M0617,F0075,2006,16482542,10.1002/jmv.20559,unclear,A,yes,Additional U06907,additional pair,unclear,A,unclear,,yes
+M0618,F1109,1988,3384914,10.1128/jcm.26.5.911-918.1988,unclear,A,yes,Additional U01999,additional pair,unclear,A,unclear,,no
+M0621,F0727,1973,4203077,10.1093/infdis/128.6.730,unclear,A,no,,,,,absent,,
+M0622,F0055,2010,20039396,10.1002/art.25033,eligible,V,yes,Additional U07473,additional pair,eligible,V,positive,yes,no
+M0623,F1105,1986,3760140,10.1128/jcm.24.3.467-469.1986,unclear,U,yes,Additional U04026,additional pair,unclear,U,unclear,,yes
+M0624,F0696,2014,25048848,10.1093/cid/ciu582,eligible,V,yes,Additional U04296,additional pair,unclear,A,unclear,,no
+M0625,F0907,1997,9223736,10.1097/00002030-199708000-00010,eligible,V,yes,Additional U06185,additional pair,unclear,A,unclear,,no
+M0628,F1354,2025,40333267,10.3390/vaccines13040383,eligible,V,yes,Additional U09491,additional pair,eligible,V,positive,yes,no
+M0629,F0278,2010,20600484,10.1016/j.vaccine.2010.06.059,unclear,R,yes,Additional U04901,additional pair,unclear,R,unclear,,no
+M0632,F0750,1977,606771,10.1093/infdis/136.supplement_3.s496,unclear,A,yes,Additional U01110,additional pair,unclear,U,unclear,,no
+M0634,F1228,2014,24860610,10.1186/1742-4933-11-10,unclear,A,no,,,,,absent,,
+M0635,F0906,1994,7818826,10.1097/00002030-199410000-00022,unclear,U,yes,Additional U00442,additional pair,unclear,U,unclear,,no
+M0637,F0054,2009,19644961,10.1002/art.24679,unclear,A,no,,,,,absent,,
+M0638,F0740,1977,342618,10.1093/infdis/136.supplement_3.s435,unclear,A,yes,Additional U03449,additional pair,unclear,A,unclear,,yes
+M0639,F0832,1996,8537681,10.1093/infdis/173.1.44,unclear,A,yes,Additional U08555,additional pair,unclear,U,unclear,,no
+M0640,F0754,1977,342625,10.1093/infdis/136.supplement_3.s526,eligible,V,yes,Additional U05837,additional pair,unclear,A,unclear,,no
+M0641,F1267,2016,27936016,10.1371/journal.pone.0166113,exclude,X,no,,,,,absent,,
+M0642,F0976,1987,3316486,10.1099/0022-1317-68-11-2729,exclude,P,no,,,,,absent,,
+M0643,F1344,2016,26870031,10.3389/fmicb.2016.00080,exclude,P,no,,,,,absent,,
+M0644,F0249,2006,16466833,10.1016/j.vaccine.2006.01.028,unclear,A,yes,Additional U01985,additional pair,unclear,A,unclear,,yes
+M0645,F0585,2009,19745216,10.1056/nejmoa0907413,unclear,A,yes,Additional U04345,additional pair,unclear,A,unclear,,no
+M0646,F0303,2012,22342501,10.1016/j.vaccine.2012.02.003,unclear,R,yes,Additional U05462,additional pair,unclear,A,unclear,,no
+M0647,F0006,1983,6858973,10.1001/archpedi.1983.02140330006003,unclear,A,yes,Additional U03755,additional pair,unclear,A,unclear,,yes
+M0648,F1007,1996,8996778,10.1111/j.1399-0012.1996.tb00744.x,eligible,V,yes,Additional U09288,additional pair,unclear,A,unclear,,no
+M0649,F0795,1982,7045254,10.1093/infdis/146.1.71,unclear,A,yes,Additional U00310,additional pair,unclear,A,unclear,,no
+M0650,F0914,1996,8858666,10.1097/00006454-199608000-00003,exclude,X,no,,,,,absent,,
+M0651,F0900,2020,32160295,10.1093/rheumatology/keaa078,exclude,O,no,,,,,absent,,
+M0652,F1478,1975,169640,,unclear,U,no,,,,,absent,,
+M0656,F0270,2010,19931380,10.1016/j.vaccine.2009.10.152,unclear,U,yes,Additional U00308,additional pair,unclear,U,unclear,,yes
+M0657,F1522,1994,7966058,,eligible,V,yes,Additional U01596,additional pair,unclear,R,unclear,,no
+M0659,F0948,2019,30325891,10.1097/inf.0000000000002217,eligible,V,yes,PubMed 30325891,full,include,,positive,yes,
+M0660,F0025,2010,20026597,10.1001/jama.2009.1911,eligible,V,yes,Additional U05640,additional pair,eligible,V,positive,yes,yes
+M0662,F1397,1946,20997001,10.7326/0003-4819-25-3-443,unclear,U,no,,,,,absent,,
+M0663,F0961,2010,20485201,10.1097/mph.0b013e3181d869f3,unclear,A,yes,Additional U01955,additional pair,unclear,A,unclear,,no
+M0664,F0639,2000,10720540,10.1086/315337,unclear,A,yes,Additional U03788,additional pair,unclear,A,unclear,,no
+M0665,F0644,2002,12447733,10.1086/345722,exclude,O,no,,,,,absent,,
+M0666,F1297,2007,17612772,10.1590/s0074-02762007005000055,eligible,V,yes,Additional U04049,additional pair,unclear,A,unclear,,no
+M0669,F1514,1983,6850903,,unclear,U,no,,,,,absent,,
+M0670,F0969,2019,30724789,10.1097/qco.0000000000000532,exclude,P,no,,,,,absent,,
+M0671,F1093,1983,6339408,10.1128/iai.40.1.421-424.1983,unclear,A,no,,,,,absent,,
+M0672,F1041,2009,19465683,10.1126/science.1176225,unclear,U,no,,,,,absent,,
+M0674,F0526,2013,24056771,10.1038/nm.3350,exclude,O,no,,,,,absent,,
+M0676,F0363,2021,34602302,10.1016/j.vaccine.2021.08.010,exclude,P,no,,,,,absent,,
+M0677,F1040,2014,24289658,10.1111/tri.12237,unclear,A,yes,Additional U02382,additional pair,unclear,A,unclear,,no
+M0678,F0799,1984,6726007,10.1093/infdis/149.5.816,unclear,U,no,,,,,absent,,
+M0679,F0989,2021,33484237,10.1111/ajt.16503,unclear,A,no,,,,,absent,,
+M0681,F1268,2018,29742168,10.1371/journal.pone.0196771,exclude,O,no,,,,,absent,,
+M0682,F0117,2020,32144585,10.1007/s00520-020-05384-2,eligible,V,yes,Additional U09469,additional pair,eligible,V,positive,yes,no
+M0683,F0968,2008,18545155,10.1097/qai.0b013e3181632cda,exclude,O,yes,Additional U04453,additional pair,exclude,O,negative,no,no
+M0684,F0559,2022,35288216,10.1053/j.ajkd.2022.01.425,exclude,O,yes,Additional U03962,additional pair,exclude,O,negative,no,no
+M0685,F0959,2016,27175678,10.1097/md.0000000000003637,exclude,P,yes,Additional U05879,additional pair,exclude,P,negative,no,no
+M0688,F0472,2023,37517422,10.1016/s1473-3099(23)00351-1,unclear,R,yes,Additional U05017,additional pair,unclear,R,unclear,,yes
+M0690,F0090,1999,10525444,10.1006/meth.1999.0833,exclude,P,no,,,,,absent,,
+M0692,F1322,1976,1265060,10.3181/00379727-151-39298,unclear,A,no,,,,,absent,,
+M0693,F0699,2017,28362949,10.1093/cid/ciw855,unclear,A,yes,Additional U07738,additional pair,unclear,U,unclear,,no
+M0694,F0862,2016,27095420,10.1093/infdis/jiw105,unclear,A,yes,Additional U01506,additional pair,unclear,A,unclear,,no
+M0696,F0898,1979,367490,10.1093/oxfordjournals.bmb.a071545,exclude,P,yes,PubMed 367490,full,exclude,no_primary_evidence,negative,no,
+M0698,F0501,1981,7288175,10.1017/s0022172400069412,unclear,U,no,,,,,absent,,
+M0699,F0687,2024,37584344,10.1093/cid/ciad477,unclear,R,yes,Additional U04625,additional pair,unclear,A,unclear,,no
+M0700,F1516,1981,7040211,,unclear,U,yes,Additional U02764,additional pair,unclear,U,unclear,,no
+M0702,F1110,1989,2592535,10.1128/jcm.27.12.2666-2671.1989,eligible,V,yes,Additional U08361,additional pair,unclear,A,unclear,,no
+M0703,F1486,2010,21133001,,unclear,A,no,,,,,absent,,
+M0704,F0485,1975,1059709,10.1017/s0022172400024499,eligible,V,yes,Additional U05566,additional pair,eligible,V,positive,yes,no
+M0705,F0561,2000,10755398,10.1054/bjoc.1999.1088,unclear,A,yes,Additional U09313,additional pair,unclear,A,unclear,,no
+M0706,F0928,2000,10868658,10.1097/00007890-200006150-00042,unclear,A,no,,,,,absent,,
+M0708,F0202,2010,20421178,10.1016/j.clim.2010.03.430,unclear,A,yes,Additional U01487,additional pair,unclear,A,unclear,,no
+M0710,F1255,2010,21152051,10.1371/journal.pone.0015100,exclude,O,no,,,,,absent,,
+M0711,F1143,2008,17981914,10.1136/ard.2007.077461,unclear,A,yes,Additional U09321,additional pair,unclear,A,unclear,,no
+M0712,F0057,2017,27997703,10.1002/cncr.30468,eligible,V,yes,Additional U10030,additional pair,eligible,V,positive,yes,no
+M0713,F0489,1983,6863909,10.1017/s0022172400028989,eligible,B,yes,PubMed 6863909,full,unavailable,,unavailable,,
+M0715,F0280,2010,20600478,10.1016/j.vaccine.2010.06.065,eligible,V,yes,Additional U06757,additional pair,unclear,A,unclear,,no
+M0716,F1355,2019,31847273,10.3390/vaccines7040215,exclude,P,yes,Additional U06926,additional pair,exclude,P,negative,no,no
+M0717,F0366,2022,35315323,10.1016/j.vaccine.2022.02.088,eligible,V,yes,Additional U02627,additional pair,eligible,V,positive,yes,no
+M0718,F1269,2019,31532789,10.1371/journal.pone.0222178,unclear,R,yes,Additional U07879,additional pair,unclear,R,unclear,,no
+M0719,F0773,1977,606785,10.1093/infdis/136.supplement_3.s632,unclear,A,yes,Additional U03369,additional pair,unclear,A,unclear,,yes
+M0720,F0060,2023,37383182,10.1002/cti2.1456,unclear,A,no,,,,,absent,,
+M0721,F0712,2018,29538682,10.1093/ibd/izx101,eligible,V,yes,Additional U07011,additional pair,eligible,V,positive,yes,no
+M0722,F0342,2018,29680198,10.1016/j.vaccine.2018.04.017,eligible,V,yes,PubMed 29680198,full,include,,positive,yes,
+M0723,F0020,1989,2787416,10.1001/jama.1989.03430060075029,unclear,U,no,,,,,absent,,
+M0725,F0103,1976,947849,10.1007/bf01638720,eligible,V,yes,Additional U08299,additional pair,eligible,V,positive,yes,no
+M0726,F0493,1977,270523,10.1017/s0022172400053158,unclear,R,yes,PubMed 270523,full,include,,positive,yes,
+M0728,F1312,1999,10037036,10.3109/10428199909167399,unclear,A,yes,Additional U06469,additional pair,unclear,A,unclear,,no
+M0729,F0881,2017,28852675,10.1093/ofid/ofx111,exclude,P,yes,Additional U03480,additional pair,exclude,P,negative,no,no
+M0731,F0378,2001,11267511,10.1016/s0041-1345(00)02679-8,unclear,U,no,,,,,absent,,
+M0732,F1144,2008,17965123,10.1136/ard.2007.077552,exclude,O,yes,Additional U03006,additional pair,exclude,O,negative,no,no
+M0733,F0722,1973,,10.1093/infdis/127.2.220,unclear,U,no,,,,,absent,,
+M0735,F0231,2021,34298035,10.1016/j.jinf.2021.07.010,unclear,R,yes,Additional U05374,additional pair,unclear,R,unclear,,no
+M0736,F0939,2014,24366008,10.1097/01.tp.0000438024.10375.2d,unclear,A,yes,PubMed 24366008,full,include,,positive,yes,
+M0737,F0160,1985,3909681,10.1016/0264-410x(85)90124-0,exclude,P,no,,,,,absent,,
+M0738,F1512,1983,6844323,,unclear,U,no,,,,,absent,,
+M0742,F0538,2024,39375384,10.1038/s41541-024-00980-3,exclude,N,yes,Additional U06497,additional pair,exclude,N,negative,no,no
+M0743,F0120,2010,20140692,10.1007/s10067-010-1373-y,unclear,A,yes,Additional U06343,additional pair,unclear,A,unclear,,no
+M0744,F1163,2021,34016723,10.1136/jitc-2021-002619,exclude,O,yes,Additional U01866,additional pair,exclude,O,negative,no,no
+M0745,F0153,1990,2275526,10.1016/0166-3542(90)90048-c,unclear,A,no,,,,,absent,,
+M0746,F0355,2020,31767465,10.1016/j.vaccine.2019.10.081,unclear,A,yes,Additional U07768,additional pair,eligible,V,positive,yes,no
+M0748,F0990,2022,35384275,10.1111/ajt.17055,exclude,O,no,,,,,absent,,
+M0749,F0091,1994,8091678,10.1006/viro.1994.1553,unclear,U,no,,,,,absent,,
+M0750,F1184,1995,7737532,10.1159/000213656,unclear,A,yes,Additional U01458,additional pair,unclear,A,unclear,,no
+M0753,F0627,2024,39693194,10.1080/21645515.2024.2354013,exclude,O,no,,,,,absent,,
+M0754,F0724,1973,,10.1093/infdis/128.3.361,exclude,P,no,,,,,absent,,
+M0756,F0454,1999,10328147,10.1016/s1053-2498(98)00013-8,unclear,A,no,,,,,absent,,
+M0757,F0785,1977,606793,10.1093/infdis/136.supplement_3.s693,exclude,O,yes,Additional U06773,additional pair,unclear,A,unclear,,no
+M0760,F0838,1996,8940228,10.1093/infdis/174.6.1332,eligible,V,yes,Additional U09260,additional pair,eligible,V,positive,yes,yes
+M0761,F0861,2015,25589334,10.1093/infdis/jiv015,unclear,A,yes,Additional U05712,additional pair,unclear,A,unclear,,no
+M0762,F0499,1984,6389697,10.1017/s0022172400064834,unclear,A,no,,,,,absent,,
+M0764,F0078,2016,26267817,10.1002/jmv.24351,unclear,A,yes,Additional U02489,additional pair,unclear,A,unclear,,no
+M0765,F0052,2009,19370636,10.1002/14651858.cd006484.pub2,exclude,P,yes,PubMed 19370636,screen,exclude,no_primary_evidence,negative,no,
+M0766,F1000,2013,23279899,10.1111/irv.12045,exclude,P,no,,,,,absent,,
+M0767,F0010,1946,21027918,10.1001/jama.1946.02870210011003,unclear,U,no,,,,,absent,,
+M0769,F1150,1968,5697664,10.1136/bmj.4.5629.482,unclear,R,yes,PubMed 5697664,full,include,,positive,yes,
+M0770,F1209,2009,19588665,10.1177/152692480901900209,unclear,A,yes,Additional U03294,additional pair,unclear,A,unclear,,no
+M0771,F1296,2012,23002974,10.1586/erv.12.77,unclear,A,no,,,,,absent,,
+M0772,F0074,1990,2313275,10.1002/jmv.1890300203,unclear,U,no,,,,,absent,,
+M0773,F0181,1996,8852406,10.1016/0264-410x(95)00174-y,eligible,V,yes,PubMed 8852406,full,include,,positive,yes,
+M0774,F1242,2009,,10.1200/jco.2009.27.15_suppl.e20575,unclear,A,no,,,,,absent,,
+M0776,F1170,1976,785428,10.1136/pgmj.52.608.373,unclear,A,yes,Additional U01048,additional pair,unclear,U,unclear,,no
+M0777,F1341,2023,37033915,10.3389/fimmu.2023.1126034,exclude,P,yes,Additional U08730,additional pair,exclude,P,negative,no,no
+M0779,F0913,1996,8852906,10.1097/00006454-199603000-00004,unclear,A,yes,Additional U09919,additional pair,unclear,A,unclear,,no
+M0780,F0207,2005,16143516,10.1016/j.ejca.2005.07.006,unclear,A,yes,Additional U04442,additional pair,unclear,A,unclear,,no
+M0782,F0642,2001,11237823,10.1086/319277,eligible,V,yes,Additional U04160,additional pair,eligible,V,positive,yes,no
+M0784,F0923,1979,366766,10.1097/00007611-197901000-00010,unclear,A,no,,,,,absent,,
+M0785,F1099,1986,3700610,10.1128/jcm.23.1.66-72.1986,unclear,A,yes,Additional U06678,additional pair,unclear,A,unclear,,no
+M0786,F1476,2005,15905732,,unclear,A,yes,Additional U07232,additional pair,unclear,A,unclear,,no
+M0788,F0319,2014,24930715,10.1016/j.vaccine.2014.03.024,unclear,A,yes,Additional U03756,additional pair,unclear,U,unclear,,no
+M0790,F0228,2018,29225054,10.1016/j.jhin.2017.12.003,exclude,O,no,,,,,absent,,
+M0792,F1304,2016,27578993,10.2147/idr.s86460,exclude,P,yes,Additional U06965,additional pair,exclude,P,negative,no,no
+M0793,F0129,2007,17345151,10.1007/s10875-007-9073-3,unclear,A,yes,Additional U07343,additional pair,unclear,A,unclear,,no
+M0795,F0833,1996,8568287,10.1093/infdis/173.2.285,unclear,R,yes,Additional U08514,additional pair,unclear,A,unclear,,no
+M0796,F0109,1981,6268957,10.1007/bf02125524,unclear,A,yes,Additional U06271,additional pair,unclear,A,unclear,,no
+M0797,F0144,1988,2974219,10.1016/0042-6822(88)90118-3,unclear,U,no,,,,,absent,,
+M0798,F1138,2016,25795907,10.1136/annrheumdis-2014-207191,eligible,V,yes,Additional U05838,additional pair,eligible,V,positive,yes,no
+M0799,F0711,2015,26351392,10.1093/ecco-jcc/jjv152,unclear,A,yes,Additional U08665,additional pair,unclear,A,unclear,,no
+M0800,F1169,1976,959116,10.1136/pgmj.52.608.360,exclude,N,yes,Additional U07926,additional pair,exclude,N,negative,no,no
+M0801,F1331,2009,19193267,10.3201/eid1502.081167,exclude,O,no,,,,,absent,,
+M0802,F1072,2011,21450978,10.1128/cvi.00480-10,unclear,A,yes,Additional U03986,additional pair,unclear,A,unclear,,yes
+M0803,F0659,2008,18230041,10.1086/527391,unclear,A,yes,Additional U00775,additional pair,unclear,A,unclear,,no
+M0804,F0276,2010,20412877,10.1016/j.vaccine.2010.04.006,eligible,V,yes,Additional U03811,additional pair,unclear,A,unclear,,no
+M0805,F0076,2001,11745926,10.1002/jmv.2085,unclear,A,yes,Additional U00389,additional pair,unclear,A,unclear,,no
+M0806,F1062,1996,8877127,10.1128/cdli.3.5.511-516.1996,unclear,A,yes,Additional U07816,additional pair,unclear,A,unclear,,no
+M0807,F1026,2002,12061369,10.1111/j.1651-2227.2002.tb01676.x,exclude,P,yes,Additional U05181,additional pair,exclude,P,negative,no,yes
+M0808,F0072,1988,3183640,10.1002/jmv.1890260209,unclear,U,yes,PubMed 3183640,full,unavailable,,unavailable,,
+M0809,F1524,1993,8431706,,unclear,A,yes,Additional U02523,additional pair,unclear,A,unclear,,no
+M0810,F1495,1985,3915545,,exclude,P,no,,,,,absent,,
+M0811,F0892,1952,14885161,10.1093/oxfordjournals.aje.a119498,unclear,A,no,,,,,absent,,
+M0812,F0232,2021,34425161,10.1016/j.jinf.2021.08.028,exclude,P,yes,Additional U00845,additional pair,exclude,P,negative,no,no
+M0813,F0771,1977,606783,10.1093/infdis/136.supplement_3.s616,unclear,A,yes,Additional U07182,additional pair,unclear,U,unclear,,no
+M0814,F0087,1994,,10.1002/rmv.1980040406,unclear,U,no,,,,,absent,,
+M0815,F0022,1995,8568993,10.1001/jama.1995.03530240072044,exclude,P,no,,,,,absent,,
+M0817,F0175,1993,8212834,10.1016/0264-410x(93)90375-8,exclude,P,no,,,,,absent,,
+M0818,F0094,1989,2767230,10.1007/bf00156833,unclear,A,no,,,,,absent,,
+M0819,F1349,2023,37174643,10.3390/cells12091243,unclear,A,yes,Additional U06706,additional pair,unclear,A,unclear,,no
+M0820,F0775,1977,606787,10.1093/infdis/136.supplement_3.s645,unclear,A,yes,Additional U00170,additional pair,unclear,A,unclear,,yes
+M0821,F1009,2011,21176017,10.1111/j.1399-3046.2010.01433.x,unclear,A,yes,Additional U00912,additional pair,unclear,A,unclear,,no
+M0823,F1469,1975,1092575,,unclear,U,yes,Additional U09296,additional pair,unclear,U,unclear,,no
+M0824,F0431,1997,9330462,10.1016/s0264-410x(97)00193-x,unclear,A,no,,,,,absent,,
+M0825,F0279,2010,20600483,10.1016/j.vaccine.2010.06.060,unclear,A,yes,Additional U00727,additional pair,unclear,U,unclear,,no
+M0826,F0742,1977,342620,10.1093/infdis/136.supplement_3.s450,unclear,A,yes,Additional U07382,additional pair,unclear,A,unclear,,yes
+M0827,F0757,1977,342627,10.1093/infdis/136.supplement_3.s546,eligible,V,yes,Additional U06354,additional pair,eligible,V,positive,yes,no
+M0829,F0067,1981,7264612,10.1002/jmv.1890070207,unclear,U,yes,Additional U01895,additional pair,unclear,U,unclear,,no
+M0830,F1511,1980,6780837,,unclear,U,no,,,,,absent,,
+M0832,F0749,1977,606770,10.1093/infdis/136.supplement_3.s491,unclear,U,no,,,,,absent,,
+M0833,F1497,1979,44117,,eligible,V,yes,Additional U08005,additional pair,unclear,R,unclear,,no
+M0835,F0995,2021,34021591,10.1111/eci.13604,exclude,P,no,,,,,absent,,
+M0836,F0710,2020,36777751,10.1093/crocol/otaa082,eligible,V,yes,Additional U03493,additional pair,eligible,V,positive,yes,no
+M0837,F0422,1985,3904259,10.1016/s0264-410x(85)90140-9,unclear,R,yes,Additional U06842,additional pair,unclear,U,unclear,,no
+M0839,F0709,1996,8838186,10.1093/clinids/22.2.295,eligible,V,yes,Additional U07755,additional pair,eligible,V,positive,yes,no
+M0840,F1107,1987,3571460,10.1128/jcm.25.3.559-562.1987,unclear,A,no,,,,,absent,,
+M0841,F1111,1989,2745699,10.1128/jcm.27.5.909-914.1989,unclear,A,no,,,,,absent,,
+M0842,F1045,1942,17742872,10.1126/science.96.2500.499,unclear,U,no,,,,,absent,,
+M0843,F1472,2001,11579723,,unclear,A,yes,Additional U09481,additional pair,unclear,A,unclear,,no
+M0844,F0715,1966,5928620,10.1093/infdis/116.4.425,exclude,O,no,,,,,absent,,
+M0846,F0769,1977,606781,10.1093/infdis/136.supplement_3.s609,unclear,A,yes,Additional U05107,additional pair,unclear,U,unclear,,no
+M0847,F1357,2021,34451976,10.3390/vaccines9080851,unclear,R,yes,PubMed 34451976,full,include,,positive,yes,
+M0849,F1214,2001,11829104,10.1183/09031936.01.00215201,unclear,A,yes,Additional U08168,additional pair,unclear,U,unclear,,no
+M0850,F0692,2012,22437237,10.1093/cid/cis238,unclear,U,no,,,,,absent,,
+M0851,F1328,2006,16494723,10.3201/eid1201.051371,exclude,P,no,,,,,absent,,
+M0852,F0487,1976,185291,10.1017/s0022172400024712,exclude,O,yes,PubMed 185291,screen,exclude,wrong_exposure,negative,no,
+M0853,F0183,1996,18611709,10.1016/0924-8579(95)00038-0,unclear,A,no,,,,,absent,,
+M0854,F0173,1993,8342319,10.1016/0264-410x(93)90255-v,eligible,V,yes,Additional U06442,additional pair,eligible,V,positive,yes,no
+M0855,F1165,1973,4803439,10.1136/pgmj.49.569.159,unclear,R,yes,PubMed 4803439,full,include,,positive,yes,
+M0857,F0551,1999,10389999,10.1038/sj.bjc.6690342,unclear,A,yes,Additional U09504,additional pair,unclear,A,unclear,,yes
+M0859,F1018,1992,1740601,10.1111/j.1532-5415.1992.tb01938.x,unclear,A,yes,PubMed 1740601,full,include,,positive,yes,
+M0860,F0891,1945,,10.1093/oxfordjournals.aje.a119025,unclear,U,no,,,,,absent,,
+M0862,F0444,2000,10590322,10.1016/s0264-410x(99)00332-1,exclude,P,yes,Additional U04900,additional pair,exclude,P,negative,no,no
+M0863,F0396,1975,51958,10.1016/s0140-6736(75)90670-4,unclear,A,yes,Additional U09626,additional pair,unclear,A,unclear,,yes
+M0866,F0604,2004,15223611,10.1080/09511920410001713501,unclear,A,yes,Additional U08352,additional pair,unclear,A,unclear,,no
+M0867,F1481,2009,19564837,,eligible,V,yes,Additional U00893,additional pair,eligible,V,positive,yes,no
+M0868,F0880,2016,27419180,10.1093/ofid/ofw108,eligible,V,no,,,,,absent,,
+M0869,F0768,1977,606780,10.1093/infdis/136.supplement_3.s604,eligible,V,yes,Additional U09683,additional pair,unclear,A,unclear,,no
+M0870,F1319,1967,15938241,10.3181/00379727-125-32180,unclear,U,no,,,,,absent,,
+M0872,F0102,1996,8641306,10.1007/bf01586187,exclude,P,no,,,,,absent,,
+M0874,F1232,2015,26466898,10.1186/s12879-015-1161-z,exclude,P,yes,Additional U05241,additional pair,exclude,P,negative,no,no
+M0875,F0083,2007,17262793,10.1002/pbc.21106,unclear,A,yes,Additional U05687,additional pair,unclear,A,unclear,,no
+M0876,F0346,2018,30181045,10.1016/j.vaccine.2018.08.057,unclear,R,yes,Additional U03080,additional pair,unclear,A,unclear,,no
+M0879,F0555,2001,11576290,10.1046/j.1365-2672.2001.01492.x,exclude,P,no,,,,,absent,,
+M0880,F1325,1944,,10.3181/00379727-55-14478p,unclear,R,no,,,,,absent,,
+M0884,F0406,1998,9652613,10.1016/s0140-6736(97)07468-0,eligible,V,yes,PubMed 9652613,full,include,,positive,yes,
+M0885,F1198,1987,3325317,10.1177/030006058701500603,unclear,R,yes,Additional U02460,additional pair,unclear,U,unclear,,no
+M0887,F0156,1993,8266719,10.1016/0168-1702(93)90014-e,exclude,N,no,,,,,absent,,
+M0888,F1189,2010,20622030,10.1164/rccm.201002-0221oc,exclude,X,no,,,,,absent,,
+M0889,F0924,1986,3532450,10.1097/00007890-198610000-00009,unclear,A,yes,Additional U00412,additional pair,unclear,A,unclear,,no
+M0892,F0253,2006,16828939,10.1016/j.vaccine.2006.05.036,unclear,A,yes,Additional U05260,additional pair,unclear,A,unclear,,yes
+M0893,F0233,2025,40562238,10.1016/j.jinf.2025.106538,exclude,P,yes,Additional U02873,additional pair,exclude,P,negative,no,no
+M0894,F1205,2004,15458281,10.1177/147323000403200506,eligible,V,yes,Additional U02977,additional pair,unclear,A,unclear,,no
+M0896,F1199,2016,26138900,10.1177/0956462415594061,exclude,O,yes,Additional U03347,additional pair,exclude,O,negative,no,no
+M0900,F1183,1994,8091931,10.1159/000204315,unclear,A,yes,Additional U06660,additional pair,unclear,A,unclear,,no
+M0901,F0633,2000,10722450,10.1086/313696,exclude,O,no,,,,,absent,,
+M0902,F0572,2000,10648763,10.1056/nejm200001273420401,exclude,O,no,,,,,absent,,
+M0903,F1402,1978,205151,10.7326/0003-4819-88-4-463,unclear,U,no,,,,,absent,,
+M0904,F1179,2008,18322360,10.1159/000119742,eligible,V,yes,Additional U06593,additional pair,eligible,V,positive,yes,no
+M0906,F1488,1988,3067735,,eligible,V,yes,Additional U09370,additional pair,unclear,A,unclear,,no
+M0907,F0118,2001,11147146,10.1007/s005200000186,unclear,A,yes,Additional U06292,additional pair,unclear,A,unclear,,no
+M0908,F0500,1981,7007488,10.1017/s0022172400068698,unclear,U,yes,PubMed 7007488,full,unavailable,,unavailable,,
+M0909,F0254,2006,16870313,10.1016/j.vaccine.2006.05.100,unclear,A,yes,Additional U03108,additional pair,unclear,A,unclear,,no
+M0911,F1324,1944,,10.3181/00379727-55-14477p,unclear,R,no,,,,,absent,,
+M0912,F1374,2015,26354557,10.4103/1319-2442.164556,exclude,P,yes,Additional U09319,additional pair,exclude,P,negative,no,no
+M0913,F0198,2007,17544875,10.1016/j.cgh.2007.02.035,eligible,V,yes,Additional U08220,additional pair,eligible,V,positive,yes,no
+M0914,F0329,2015,26431983,10.1016/j.vaccine.2015.09.010,eligible,V,yes,Additional U06585,additional pair,unclear,A,unclear,,no
+M0915,F0086,2014,24395342,10.1002/pbc.24893,eligible,V,yes,PubMed 24395342,full,include,,positive,yes,
+M0916,F0707,2020,31680143,10.1093/cid/ciz1092,unclear,A,yes,Additional U08276,additional pair,unclear,A,unclear,,yes
+M0918,F1301,2007,17334111,10.17226/11980,unclear,U,no,,,,,absent,,
+M0919,F0787,1979,291662,10.1093/infdis/140.3.402,unclear,A,no,,,,,absent,,
+M0921,F0138,1975,1171555,10.1016/0042-6822(75)90224-x,unclear,U,no,,,,,absent,,
+M0922,F0401,1983,6136709,10.1016/s0140-6736(83)90586-x,unclear,U,yes,Additional U09026,additional pair,unclear,U,unclear,,yes
+M0923,F0701,2017,28199524,10.1093/cid/cix127,exclude,P,no,,,,,absent,,
+M0925,F0664,2010,20088690,10.1086/650396,exclude,O,yes,Additional U08118,additional pair,exclude,O,negative,no,no
+M0926,F0277,2010,20433807,10.1016/j.vaccine.2010.04.030,unclear,A,yes,Additional U07718,additional pair,unclear,A,unclear,,no
+M0927,F1520,1976,782964,,eligible,V,yes,Additional U06611,additional pair,eligible,V,positive,yes,no
+M0929,F0309,2012,23107591,10.1016/j.vaccine.2012.10.065,eligible,V,yes,PubMed 23107591,full,include,,positive,yes,
+M0931,F0105,1993,8307050,10.1007/bf02098469,unclear,U,no,,,,,absent,,
+M0932,F0376,1995,8523197,10.1016/s0022-3476(95)70037-4,unclear,A,yes,Additional U08263,additional pair,unclear,A,unclear,,no
+M0934,F1395,2009,19652172,10.7326/0003-4819-151-7-200910060-00142,exclude,O,no,,,,,absent,,
+M0935,F0963,2010,20559034,10.1097/qad.0b013e3283398da1,unclear,A,yes,Additional U04246,additional pair,unclear,A,unclear,,no
+M0936,F1307,2018,29491280,10.2169/internalmedicine.0316-17,exclude,O,no,,,,,absent,,
+M0937,F0743,1977,606766,10.1093/infdis/136.supplement_3.s456,unclear,A,yes,PubMed 606766,full,include,,positive,yes,
+M0938,F0911,1994,8177629,10.1097/00006454-199403000-00008,unclear,A,no,,,,,absent,,
