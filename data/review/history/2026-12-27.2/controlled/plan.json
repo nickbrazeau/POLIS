@@ -1,0 +1,39 @@
+{
+  "locked_utc": "2026-12-27T03:56:32+00:00",
+  "parent": "360f3d6acf70fabdda5d3648e5603dd7f634ce27",
+  "cutoff": "2026-12-26",
+  "selector_frames": [
+    "clinical",
+    "host",
+    "historical"
+  ],
+  "max_per_frame": 40,
+  "prior_sources_sha256": "669dcef7426a95ebc869aea5fd475d057163fc5f65736630970f7f9ca4c9e3d1",
+  "inputs": {
+    "docs/controlled-test.md": "65406886551609ba6615e560882192180c46a8a1e52a87dbcff04ae3f805bd4f",
+    "docs/protocol.md": "caa2cb77a038cf858ea38a9669d0dc4387c0ce8336d1f38214413eaab696ebb5",
+    "docs/reference-reading.md": "03e6bddf43b929a98cfd0a47b33159d2bf868508b47d66405d6949ff04a6ae7a",
+    "docs/repeat-evidence.md": "798475e82d1590bd982344be701dbdecb2eb7fdc770e09d46ec7c32f2fd20126",
+    "docs/citation-test.md": "5e927dc1fd5614926eca01d8e34d2aa145653ed1ca314bd53ae935cc19fcc490",
+    "catalog/citation-queue.csv": "5ebe1c259f2aa4db4687b23813a88d812bfbbf2099909d150c2ea778513942be",
+    "catalog/citation-conflicts.csv": "5d2ffb0cd105b0dd78f390fa3ca85c60db5d22a7976b2b5ff4084af3ec80a7b8",
+    "catalog/citation-screening.csv": "2c7e6e419b234db908f0639156e699632a51d9a8aa38a0a9628b4aa40a83aed0",
+    "catalog/benchmark-screening.csv": "83f2a6a2f4ec1035b682416fe5171adeb93639e7d4aa349895bf1ce5c1970375",
+    "catalog/reference-results.csv": "3e350afa9e646e06aaa57db469d8d4542999503dbbf1d2d82f6b59a2ecd3163c",
+    "catalog/additional-screening.csv": "1b707c4919b3c04a0a8902fdb2538b458052115ccbfd09fc8a0ba1888139b4d9",
+    "catalog/phase-review.csv": "61e303eb93cee682abc33f64616a3208c37e95679967892a34e7849427f1ba4a",
+    "catalog/repeat-evidence.csv": "b6697b69fb68093ae68a980722b5050b8bb20103fd603f12a7a13f7aefaaf0ec",
+    "catalog/citation-links.csv": "ed7054c4b40578df1fcd53904b4084478865b261e78454506c31f4facb5ea6ff",
+    "catalog/citation-candidates.csv": "429b3201254d627e39d8d0e00dcf7f3b75a30b62e4a4a296cc5ffe920e1546ba",
+    "catalog/search-screening.csv": "5386df6087876780a3dc163156ef2f0c0a557347d39f8aada731b5e168f7843b",
+    "scripts/benchmark.py": "21628573f0264e7fc9e7e03ae5de4f0eb363b0b0eba026d8d4446e5099044c81",
+    "scripts/citation_review.py": "0b7a6300ea59830c8b21b7b7bd218adddb2d9479d08857c23423f803788d13b7",
+    "scripts/citation_coverage.py": "8a25f63ee62a918a2e5db6f68ca92da4a4546e9455152c48a2a56f5a5b910b70",
+    "data/review/history/2026-12-26.30/evaluation/baseline.json": "9b564896ce95e91c784b9f7ff6c96ac71576940919132018dc7d6ba84cd8c291",
+    "data/review/history/2026-12-26.30/evaluation/identity-recheck.json": "70eb184fd474ab1e0c909dbbdfd5380c82c62e9dc75f424a819504fe56ec22f1",
+    "data/review/history/2026-12-26.30/evaluation/traced.json": "4faa51f8d895732609103a8ef052dc98e3d7bdb31dda1b428a925f7f39d23810",
+    "data/review/history/2026-12-26.30/evaluation/two-seeds.json": "65f83acbf5a0ff9a1eb061de409382fac30d90e2b02de116151089dbd0968d5f",
+    "data/review/history/2026-12-26.30/validation/freeze.json": "663f926a53a69285818597e0c99e5ef3ce42738ddff034c1395d5b54ec8711f7",
+    "data/review/history/2026-12-26.30/tracing/seeds.csv": "c68db002625c0a5243dec7be12784878fd4e9949ad139d35199854426a598bf1"
+  }
+}
