@@ -2,6 +2,10 @@
 
 **26 December 2026** · [Source register](../catalog/host-inventory.csv) · [First collation](host-data-protocol.md) · [Vaccine supplement](host-extension.md) · [Phase review](../catalog/phase-review.md) · [Coverage by series](../catalog/host-collection.csv) · [Totals](../catalog/host-coverage.json)
 
+## Viral-load reporting
+
+Some of the source papers report quantitative viral burden, while some deposited annotations record only whether shedding or infection was detected. The observation table has no numeric viral-load field. The [controlled source audit](../catalog/viral-load.md) distinguishes the reported clinical measurement from linkage to expression visits. No clinical table is joined here.
+
 ## What the collection contains
 
 The local `POLIS.h5ad` file stores **5,541 sample rows from 19 series** under a common index of 38,227 human Gene IDs. It includes 4,275 rows in the first collation and 1,266 in the additional vaccine file. It aligns identifiers and retains the native measurements. Counts, processed array signals, normalized values, tissues and study time origins differ. Direct comparison of their values requires a separate scientific assessment.

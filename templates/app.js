@@ -8,6 +8,11 @@ const recordsByID = index(db.record_index || [],'polis_id');
 const newReports = db.additional_publications || [];
 const comparedReports = db.additional_comparison || [];
 const phaseRows = db.phase_review || [];
+const appraised = db.bias_review?.reports || [];
+const byPMID = index(appraised,'pmid');
+const viralSources = index(db.bias_review?.viral_load || [],'accession');
+const targetOf = r => r.database==='PubMed'?byPMID[r.identifier]:undefined;
+const forStudy = pid => appraised.filter(r=>r.study_ids.includes(pid));
 const phasesByRecord = new Map(phaseRows.map(r=>[r.database+'|'+r.identifier,r]));
 const phaseFor = (database,identifier) => phasesByRecord.get(database+'|'+identifier);
 const selectedPhases = phaseRows.filter(r=>r.conservative==='yes');
@@ -111,6 +116,23 @@ const join = values => list(values).map(e).join(' · ');
 const sub = value => `<span class="subline">${e(value)}</span>`;
 const external = (url, text) => `<a href="${e(url)}" target="_blank" rel="noopener noreferrer">${e(text)} ↗</a>`;
 const cite = id => external(refs[id].url, refs[id].label);
+const caseLink = r => external('risk-of-bias.html#'+r.item,'Assessment '+r.item);
+const resultNote = r => r ? '<div class="result-note"><strong>'+e(r.result_exposure)+'</strong>'+
+  sub(r.outcome+' · '+r.target_group)+sub((r.repeat_people?r.repeat_people+' repeat contributors · ':r.repeat==='X'?'':'Repeat count unresolved · ')+r.overall)+
+  caseLink(r)+'</div>' : '';
+const studyNotes = pid => {
+  const rows=forStudy(pid);
+  if(!rows.length)return '';
+  return '<h3>Results by study group</h3><p class="help">The parent study and the selected result can cover different arms.</p>'+
+    rows.map(r=>'<div class="note"><b>'+e(r.citation)+'</b> · '+external(r.publication_url,'PMID '+r.pmid)+
+      resultNote(r)+sub(r.arm_reason)+'</div>').join('');
+};
+const loadNote = a => {
+  const v=viralSources[a];
+  if(!v)return '';
+  return '<div class="result-note"><b>Virology reported · '+e(v.measure)+'</b>'+sub('Annotation · '+v.annotation)+
+    sub(v.verified_numeric_visit_link==='yes'?'Verified numeric viral-load link':'No verified numeric link to a POLIS visit')+external('risk-of-bias.html#viral-load','Source audit')+'</div>';
+};
 function paperLink(key) {
   const p=publication(key);
   return cite(key)+(p?sub(p.short_title)+sub([p.journal,p.published,p.doi].filter(Boolean).join(' · ')):'');
@@ -134,6 +156,10 @@ const byText = (x, y) => String(x ?? '').localeCompare(String(y ?? ''), 'en', {n
 const clean = x => String(x ?? '').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'');
 const recordText = row => {
   const strings = Object.values(row).flat();
+  const target = targetOf(row);
+  if(target)strings.push(target.result_exposure,target.item,target.outcome,target.target_group);
+  if(row.polis_id)for(const r of forStudy(row.polis_id))strings.push(r.pmid,r.item,r.citation);
+  if(viralSources[row.accession])strings.push('viral load',viralSources[row.accession].measure,viralSources[row.accession].annotation);
   for (const key of (row.source_ids || (row.source_id ? [row.source_id] : []))) {
     strings.push(refs[key].label, refs[key].url);
     const p=publication(key);
@@ -235,7 +261,7 @@ function extraction(r){
   const counts=[r.exposed?'Received '+r.exposed:'',r.measured?'People measured repeatedly '+r.measured:'',r.visits?r.visits+' visits':''].filter(Boolean);
   const data=[plain(r.data_access),plain(r.registrations),plain(r.accessions)].filter(Boolean);
   return (r.confirmed_fields==='yes'?'<b>Supported in the stricter check</b><br>':'')+
-    e(paths[r.pathway])+(r.confirmed_fields==='yes'?sub('Later check · '+r.group_check):'')+
+    e((targetOf(r)?'Earlier extraction · ':'')+(paths[r.pathway]||''))+(r.confirmed_fields==='yes'?sub('Later check · '+r.group_check):'')+
     sub(plain(r.measures))+sub(counts.join(' · '))+(r.count_note?sub(r.count_note):'')+
     (r.count_warning&&(r.exposed||r.measured||r.analysis_claims.length||r.registration_check==='registration conflict')?sub(r.count_warning):'')+
     `<details><summary>Reported fields</summary>${sub(plain(r.specimens))}${sub(plain(r.assignment))}${sub(data.join(' · '))}
@@ -246,7 +272,7 @@ const linkCaution = r => /registration (conflict|separate|related)|provisional r
   sub('Check link · '+r.locator):'';
 function reportCard(r) {
   return `<div class="note">${citationLabel(r)}<p>${e(r.short_title)}</p>${tag(outcomeName(r))} · ${e(r.level)}
-    <div>${extraction(r)}</div>${linkCaution(r)}${traceReview(r)}
+    <div>${resultNote(targetOf(r))}${extraction(r)}</div>${linkCaution(r)}${traceReview(r)}
     ${r.related_ids.length?'<p>Shared identifiers · confirm overlap</p>'+links(r.related_ids):''}</div>`;
 }
 const hostSources = db.host_inventory || [];
@@ -264,7 +290,7 @@ const hostEvidence = r => {
   });
   if(r.named_report)citations.unshift(external(r.report_url,'Named report · PMID '+r.named_report)+
     sub('Report · '+(r.report_check || 'outside comparison'))+
-    (r.report_pathway?sub('Report pathway · '+paths[r.report_pathway]):''));
+    (r.report_pathway?sub('Earlier report pathway · '+paths[r.report_pathway]):'')+resultNote(byPMID[r.named_report]));
   return citations.length?'<details><summary>Source links</summary>'+citations.join('')+'</details>':'';
 };
 const sourceCounts = r => {
@@ -328,8 +354,8 @@ function showReport(r) {
   el('detailBody').innerHTML=`<h2 id="detailHeading">${e(reportTitle(r))}</h2>
     <p>${external(r.url,'Open publication')} · ${e(r.year)} · ${e(r.year_basis)}</p>
     <p class="help">This provisional ID identifies one report. A positive reading establishes bibliographic support only. It cannot confirm a distinct study, population or data release.</p>
-    ${laterReport(r)}
-    ${pairs({'DOI':e(r.doi||'—'),'Reported design':e(r.pathway),'Publication check':reportCheck(r),
+    ${resultNote(byPMID[r.pmid])}${laterReport(r)}
+    ${pairs({'DOI':e(r.doi||'—'),'Earlier report design':e(r.pathway),'Publication check':reportCheck(r),
       'Routes':join(reportRoute(r)),'Possible overlap':reportOverlap(r)})}
     <h3>${e(reportSource(r))}</h3>
     <p>${e(r.file_id)} · ${e(r.material)} · ${e(r.basis)}</p>${reportVotes(r)}
@@ -367,7 +393,25 @@ const phaseChecks = r => '<details><summary>Readings and checks</summary>'+
   (r.reported_separately.length?sub('Separate · '+r.reported_separately.join(', ')):'')+
   (r.shared_registrations.length?sub('Possible overlap · '+r.shared_registrations.join(', ')):'')+
   '</details>';
+const viewPanel = r => [r.panel==='infection'?'Original infection panel':r.panel==='sequential'?'Sequential panel':
+  r.panel==='shortlist only'?'Additional shortlist reports':'Separate checks', r.shortlist==='yes'?'Earlier shortlist':''];
 const views = {
+  bias: {
+    label:'Risk of bias', rows:appraised, noun:'outcomes',
+    help:`<strong>One selected result per paper.</strong> Filter by the people who contributed, separately from the original selection. The 19-report infection panel includes a mixed result. The selected placebo analysis in FLU010 is infection only. No result met the low-risk standard. ${external('risk-of-bias.html','Full reasons and evidence')} · ${external('risk-of-bias.html#viral-load','Viral load and omics')} · ${external('result-groups.csv','Group decisions')}`,
+    placeholder:'Find a PMID, ID, author, measurement or study',
+    filters:[filter('All result groups',r=>r.result_exposure),filter('Earlier selections',viewPanel),
+      filter('All judgments',r=>r.overall),filter('All priorities',r=>r.priority),
+      filter('All repeat evidence',r=>r.repeat_evidence),filter('All counts',r=>r.repeat_people?'Count supported':'Without exact count')],
+    heads:['Report','Selected measurement','Group contributing','Repeat contributors','Risk and follow-up'],
+    keys:['citation','outcome','result_exposure','repeat_people','overall'],
+    cells:r=>[
+      '<b>'+e(r.citation)+'</b>'+sub(r.item)+' '+external(r.publication_url,'PMID '+r.pmid)+'<br>'+links(r.study_ids),
+      e(r.outcome)+sub(r.window)+sub(r.population),
+      '<strong>'+e(r.result_exposure)+'</strong>'+sub(r.target_group)+sub(r.arm_reason)+sub('Parent · '+r.parent_design),
+      '<strong>'+e(r.repeat_people||'—')+'</strong>'+sub(r.repeat_evidence)+'<details><summary>Count evidence</summary>'+sub(r.repeat_reason)+sub(r.overlap)+'</details>',
+      tag(r.overall)+sub(r.priority)+caseLink(r)+sub(r.verification)]
+  },
   shortlist: {
     label:'Shortlist', rows:db.reading_list, noun:'reports', preset:{0:'Current list'},
     help:`<strong>The original order reflects visit coverage.</strong> Use the later paper and deposit checks to choose what to read.
@@ -387,7 +431,7 @@ const views = {
       (r.reading_order?`<b class="position">${e(r.reading_order)}</b>`:'')+tag(r.track)+sub(r.exposure),
       `<strong>${e(r.name)}</strong>`+sub('Original · '+r.status.replaceAll('_',' '))+
         (r.report_check?tag('Paper · '+r.report_check)+sub(r.report_group):'')+
-        external(r.report_url,'PMID '+r.pmid)+'<br>'+(links(r.study_ids)||sub('New lead')),
+        external(r.report_url,'PMID '+r.pmid)+'<br>'+(links(r.study_ids)||sub('New lead'))+resultNote(byPMID[r.pmid]),
       e(r.profile)+(r.study_ids.length?sub(strains(r).join(' · ')):'<br>')+external(r.source_url,r.accession)+
         (r.deposit_check?sub('Deposit · '+r.deposit_check)+sub(r.deposit_group):'')+
         (r.trial?'<br>'+external(r.trial_url,r.trial):'')+
@@ -404,7 +448,7 @@ const views = {
   phases: {
     label:'Infection evidence', rows:phaseRows, noun:'records', pageSize:50,
     preset:{0:'Conservative set'},
-    help:`<strong>Which records show repeated observations after controlled infection?</strong> For the latest participant counts, start with the ${external('controlled-quality.html','three higher-confidence reports')}. The earlier selection below requires agreement on the population and design, direct evidence in the infection period and no unresolved publication or registration conflict. Some IDs identify only one report. Multiple reports may describe the same study. Check both periods separately. A retrospective AI reading found explicit repetition of the same measure in at least some of the same people for ${fmt(explicitPhases.length)} of ${fmt(selectedPhases.length)} selected records.
+    help:`<strong>Which records show repeated observations after controlled infection?</strong> Use <button class="linkbutton" data-tab="bias">Risk of bias</button> for current result groups and counts. The earlier participant accounting identified ${external('controlled-quality.html','three higher-confidence reports')}. The earlier selection below requires agreement on the population and design, direct evidence in the infection period and no unresolved publication or registration conflict. Some IDs identify only one report. Multiple reports may describe the same study. Check both periods separately. A retrospective AI reading found explicit repetition of the same measure in at least some of the same people for ${fmt(explicitPhases.length)} of ${fmt(selectedPhases.length)} selected records.
       <button class="linkbutton" data-preset="explicit" data-tab="phases">Show explicit follow-up</button> · ${external('repeat-evidence.md','How repetition was checked')} · ${external('explicit-repeats.csv','Explicit records')} · ${external('controlled-index.md','Group by ID')} ·
       ${external('phase-review.md','Methods and exclusions')} · ${external('phase-review.csv','Every assessment')} · ${external(reviewURL('docs/phase-reading.md'),'Four-code key')} · ${external(reviewURL('data/review/history/2026-12-26.22/phases/readings.csv'),'All readings')}`,
     placeholder:'Find a POLIS ID, trial, PMID, phase file or reason',
@@ -422,7 +466,7 @@ const views = {
     keys:['identifier',r=>phaseDesign[r.design],'vaccine_support','infection_support',phaseGroup],
     cells:r=>[
       external(r.url,r.identifier)+sub(r.database+' · '+r.level)+links(r.study_ids)+sub(phaseLevel(r)),
-      e(phaseDesign[r.design])+sub(phaseContribution[r.contribution])+phaseEarlier(r),
+      resultNote(targetOf(r))+e((targetOf(r)?'Earlier phase · ':'')+phaseDesign[r.design])+sub(phaseContribution[r.contribution])+phaseEarlier(r),
       phaseLabel(r,'vaccine'),phaseLabel(r,'infection')+
         (repeatByCase[r.case_id]?sub('Later reading · '+repeatByCase[r.case_id].evidence_basis):''),
       tag(phaseGroup(r))+(r.first_barrier?sub(r.first_barrier):'')+
@@ -432,7 +476,7 @@ const views = {
   files: {
     label:'Host data', rows:hostSources, noun:'source listings',
     help:`${hostIntro} Rows include repeat visits. Paired support applies to the first file and requires a consistent link plus eligibility support in both the report and the deposit. These decisions share evidence. Reuse rights remain unresolved.
-      ${external(reviewURL('docs/host-collection.md'),'Collection guide')} · ${external('host-collection.csv','Coverage by series')} ·
+      ${external('risk-of-bias.html#viral-load','Viral load and omics')} · ${external('viral-load.csv','Viral-load audit CSV')} · ${external(reviewURL('docs/host-collection.md'),'Collection guide')} · ${external('host-collection.csv','Coverage by series')} ·
       ${external('host-sources.md','First file')} · ${external('host-extension.md','Vaccine supplement')} · ${external('host-inventory.csv','All listings')}
       <div id="file-totals"></div>`,
     placeholder:'Find a series, POLIS ID, report or reason for exclusion',
@@ -444,7 +488,7 @@ const views = {
     cells:r=>[
       keyLink(r)+sub(r.database+' · '+r.role)+links(r.study_ids),
       (r.retained?tag(r.local_file):'')+sourceCounts(r),
-      hostPair(r)+hostEvidence(r),
+      hostPair(r)+hostEvidence(r)+loadNote(r.accession),
       tag(r.record_check)+sub(paths[r.record_pathway] || 'No retained pathway')+evidencePhase(r.database,r.accession)+
         (r.group_check?sub('Later check · '+r.group_check):''),
       tag(r.listed_access)+sub(r.access_evidence)+(r.note?sub(r.note):'')+
@@ -456,17 +500,17 @@ const views = {
     label:'Full review', rows:assessed, noun:'records', pageSize:50,
     help:`<strong>One row per advanced record.</strong> AI agents used the best available evidence, sometimes a title or abstract. Reports can describe the same people. CSV export includes all filtered pages. ${external('screening.csv','Current decisions')} include any replacements. ${external('review-findings.md','Methods and findings')} · ${external('availability.md','Later evidence')} · ${external('unresolved-evidence.csv','Unresolved records')} · ${external('rechecks.md','Eligibility checks')} · ${external('retained-records.csv',fmt(retained)+' earlier extractions')} · ${external('confirmation.md','Stricter evidence rules')} · ${external('confirmed-records.csv',fmt(confirmed)+' supported records')}. Filter to Supported records, then choose “same pathway” to require agreement in the later population check. Other rows preserve earlier decisions. ${external('denominator-checks.md','How participant counts were checked')} · ${external('publication-status.md','Publication notices')}`,
     placeholder:'Search by POLIS ID, trial, PMID, title, journal or measurement',
-    filters:[filter('All decisions',outcomeName), filter('All exposures',r=>paths[r.pathway]),
+    filters:[filter('All decisions',outcomeName), filter('Earlier exposure labels',r=>paths[r.pathway]),
       filter('All source types',r=>r.database),filter('All evidence levels',r=>r.level),
       filter('All review rounds',r=>'Round '+r.round),filter('All field statuses',uncertainty),
       filter('All follow-up results',checkLabel),filter('All records',fieldSet),
       filter('All confirmation results',evidenceSet),filter('Later population check',r=>r.group_check),
       filter('All count scopes',r=>r.number_scope),filter('All publication checks',r=>r.publication_check),
-      filter('Later evidence on unresolved records',laterResult)],
+      filter('Later evidence on unresolved records',laterResult),filter('Selected result group',r=>targetOf(r)?.result_exposure)],
     heads:['Source','Title or resource','Review decision','Eligibility and fields','POLIS IDs'],
     keys:['identifier','short_title',outcomeName,'pathway','study_ids'],
     cells:r=>[citationLabel(r)+sub('Round '+r.round),e(r.short_title || 'Title unavailable')+sub(r.level)+traceReview(r),
-      tag(outcomeName(r))+sub(r.agreement)+laterDetails(r)+evidencePhase(r.database,r.identifier)+(r.eligibility_check?sub('Recheck · '+r.eligibility_check):''),publicationNotice(r)+extraction(r),links(r.study_ids)+linkCaution(r)+
+      tag(outcomeName(r))+sub(r.agreement)+laterDetails(r)+evidencePhase(r.database,r.identifier)+(r.eligibility_check?sub('Recheck · '+r.eligibility_check):''),resultNote(targetOf(r))+publicationNotice(r)+extraction(r),links(r.study_ids)+linkCaution(r)+
       (r.related_ids.length?' <details><summary>Shared IDs</summary>'+sub('Check overlap')+links(r.related_ids)+'</details>':'') || '—']
   },
   additional: {
@@ -484,7 +528,7 @@ const views = {
     cells:r=>[reportEarlier(r),
       external(r.url,reportTitle(r))+sub([r.year,r.year_basis].filter(Boolean).join(' · '))+
         (r.doi && r.pmid?sub(r.doi):'')+sub('Routes · '+reportRoute(r).join(' · ')),
-      tag(r.decision)+' '+e(r.pathway)+sub(reportSource(r)+' · '+r.file_id)+sub(r.material==='abstract'?'Selected abstract text':r.material)+
+      resultNote(byPMID[r.pmid])+tag(r.decision)+' '+e((byPMID[r.pmid]?'Earlier label · ':'')+r.pathway)+sub(reportSource(r)+' · '+r.file_id)+sub(r.material==='abstract'?'Selected abstract text':r.material)+
         '<details><summary>Readings</summary>'+e(r.basis)+reportVotes(r)+
         sub('Assignment / repeat observation lines for eligible readings')+'</details>',
       reportCheck(r)+evidencePhase(r.database || (r.pmid?'PubMed':'DOI'),r.identifier || r.pmid || r.doi),reportOverlap(r)]
@@ -700,7 +744,7 @@ const narrow = matchMedia('(max-width:520px)');
 function setPlaceholder(){
   if(!el('search')) return;
   const short = {shortlist:'Study, ID or profile',studies:'Study or ID',counts:'Study, group or claim',releases:'Study or accession',sources:'Name or DOI',
-    phases:'ID, trial or report',files:'Series, ID or report',additional:'ID, DOI or trial',review:'ID, trial, title or assay',appraisals:'Study, ID or judgment',collation:'Accession or next step',history:'Author or title',trials:'Trial ID or reason',archive:'DOI or accession'};
+    bias:'PMID, author or outcome',phases:'ID, trial or report',files:'Series, ID or report',additional:'ID, DOI or trial',review:'ID, trial, title or assay',appraisals:'Study, ID or judgment',collation:'Accession or next step',history:'Author or title',trials:'Trial ID or reason',archive:'DOI or accession'};
   el('search').placeholder = narrow.matches && short[view] ? short[view] : views[view].placeholder;
 }
 narrow.addEventListener('change',setPlaceholder);
@@ -713,7 +757,7 @@ function showStudy(pid){
     el('drawerid').textContent=pid+'   /   '+entry.type;
     el('detailBody').innerHTML=`<h2 id="detailHeading">${e(entry.name)}</h2>
       <p class="help">AI readings of records. A shared identifier alone cannot establish a common arm or a unique person.</p>
-      ${recordsFor(pid).map(reportCard).join('')}`;
+      ${studyNotes(pid)}${recordsFor(pid).map(reportCard).join('')}`;
     if(!inspector.open)inspector.showModal();
     inspector.scrollTop=0;
     el('close').focus({preventScroll:true});
@@ -723,7 +767,7 @@ function showStudy(pid){
   const reqs=byStudy('requests',pid), trials=byStudy('trials',pid);
   const h=hr[pid], pr=protocols[pid];
   const prior=view==='studies'?filtered.findIndex(x=>x.polis_id===pid):-1;
-  el('drawerid').textContent=pid+'   /   '+r.pathway;
+  el('drawerid').textContent=pid+'   /   '+(forStudy(pid).length?'Parent · ':'')+r.pathway;
   const notes=(items,fn)=>items.map(x=>`<div class="note">${fn(x)}</div>`).join('');
   let content=`<h2 id="detailHeading">${e(r.name)}</h2>
     <p>${tag(r.disposition)} &nbsp; ${e(r.programme)} &nbsp; · &nbsp; ${join(r.subtype)}</p>
@@ -731,6 +775,8 @@ function showStudy(pid){
   content+=pairs({'Year':e(r.year ?? '—')+' · '+e(r.year_basis),'Design':e(r.design),
     'Specimens':join(r.specimens),'Measurements':join(r.modalities),'Scope check':e(r.scope_check)});
   content+=`<p class="help">${e(db.definitions.dispositions[r.disposition])} ${e(db.definitions.pathways[r.pathway])}</p>`;
+  content+=studyNotes(pid);
+  if(files.some(f=>viralSources[f.accession]))content+='<p>'+external('risk-of-bias.html#viral-load','Viral load and host profiles')+'</p>';
   const audit = fieldChecks.get(pid) || [];
   if(audit.length){
     const records=audit.filter(x=>x.kind==='record');

@@ -1,0 +1,19 @@
+{
+  "created_utc": "2026-12-27T14:46:02+00:00",
+  "version": "2026-12-27.3",
+  "groups": {
+    "6": [
+      "C174"
+    ]
+  },
+  "selection": "A post hoc check of the viral-load question located additional sample counts in the publisher supplement. Retain all earlier opinions. Apply the existing protocol to every field of this one result with two new readings and an independent initial adjudicator. Leave all other decisions and the prior benchmark in place.",
+  "inputs": {
+    "data/review/history/2026-12-27.3/bias/freeze.json": "1c7de5ae9b870bae4f42eee4f618d7bb85a77aa13f17b9231848683df759b006",
+    "docs/bias-reading.md": "614d2df333b92465c762671baaa68111bbb7212315562f1486dbce20dfe6ec64",
+    "docs/bias-addendum.md": "cbdba77d9bb04da5e304fa797a7113b89d60ca4895fc5cb3835f2697f4315a6b",
+    "data/review/history/2026-12-27.3/bias/supplement/metadata.json": "d478918da3a50d8b00030d2d8800e7e8dc17562f6ad4e8b8a8ab8d4ced3d6d52",
+    "data/review/history/2026-12-27.3/bias/supplement/assignments.csv": "81b4896f2f41f117cb54e15f056ff3cb5b13c62ac7b44bae74d78afbd760550a",
+    "data/review/history/2026-12-27.3/bias/supplement/notes.csv": "9c0f3a2c6536179250c208c73aa22025b272b7163a63ff74e87a3969ab2e18d0",
+    "data/review/history/2026-12-27.3/bias/supplement/sources.csv": "b7a5e6c8e807cc77fef3df60d17bcc59f4c2fc38a15d65768f96ecc72d24eecd"
+  }
+}

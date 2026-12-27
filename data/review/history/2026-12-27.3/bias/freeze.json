@@ -1,0 +1,20 @@
+{
+  "utc": "2026-12-27T14:22:10+00:00",
+  "hashes": {
+    "plan.json": "716d7eb4bad1bde6f0a03f3b1600c1ab0f43d97037c9c5c42536beb1326d054a",
+    "expanded/plan.json": "691c36f0d172c32efe71c4377920f826d35d6a35f1c132ca88f432853392d6be",
+    "interpretation.csv": "8f657176e6ee4edb7fea5d54432e4247275cf716bf96c0b4e208a34c48fb49ef",
+    "sources-linked.csv": "1f5f6269a086587de3c26930b1ca64df693afe4f4860fef92295d0228f969d12",
+    "groups/final.json": "800313678bb872504521523811df871023d3b316df78ecd60e8cccf044f2ad31",
+    "clarification/final.json": "e81e3cfd09fcf4500021e2901f72c53b8c621ae0cf64f8ff8658e66783bb3668",
+    "scope.csv": "7a5c21a38106d9552c1506ccd57f731a48a47c327f52a660329b8cfb07357c11",
+    "viral-load.csv": "d7f4d14afbbcaa8a33837e8827c9a94464687aa17bd77a49b8adf293348457a8",
+    "annotations.csv": "ded05747aa5a5643a843bd05e2cd42cce8b765f965f2938c810f35b4f27a42f0",
+    "annotation-check.json": "2189553690742f1dd53694ffed1bc55883fea3bb52533ce84cc3ebf12f997a7e",
+    "set1/final.json": "9aec0196fbc0054bb051fbcd5781544744de07baa3013aee4b21b71c45ecc144",
+    "set2/final.json": "217404625ee20dc74090d7cc1c52c141221061a8569feb60ee071f9ad5839658",
+    "set3/final.json": "078faf2a31b0f2938af4021b3be860a079683e1c78951f1003d845048c030a4e",
+    "expanded/set4/final.json": "bd5c97bf73ef6e7fc7693742a16ceb3052b23103b3cbe76b67bc80a3ab0c5ace",
+    "expanded/set5/final.json": "dfffc546484e0bc870125f71a44ef659a7b850caa41c4bd9dcce57a6f60be837"
+  }
+}

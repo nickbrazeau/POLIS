@@ -1,0 +1,24 @@
+{
+  "utc": "2026-12-27T14:20:21+00:00",
+  "earlier": "bd5c97bf73ef6e7fc7693742a16ceb3052b23103b3cbe76b67bc80a3ab0c5ace",
+  "votes": "052ed3b80435dcd7186f063601d842e0cff84b5978c5d878d6828b13c2f94c07",
+  "questions": {
+    "J048": 9,
+    "J036": 4
+  },
+  "justification": "A separate AI check noted a denominator problem in the serum follow-up item and an ambiguity resolvable using the linked enrollment diagram. Reopen those two questions only. All other answers and judgments stand.",
+  "added": {
+    "item": "J036",
+    "line": 70,
+    "source": "J017",
+    "evidence": "2,4,6,8,9",
+    "locator": "Results and Figure 1",
+    "note": "The linked original study reports 74 enrolled. Three were excluded before exposure and six more after exposure. The parent study description covers eligibility for its own research question.",
+    "sha256": "430abbd975293bf464f426083a3555b939822ef0f42ee70a69fa492ed7c1aa81"
+  },
+  "submissions": {
+    "a": "ab59afb7e437f142eb85b503fdf1ee62c70a944a89e9808e24cf067d28e39d4b",
+    "b": "83e4bb58c17acbbd6b7ed4ed91701bdcf8ff8f25e720a0c841fc7bd05a755ae1",
+    "c": "5bd4e1ea793920707dec314c2a5c211a1a2a6ff09f4c5ea5ac2de9c518f1436e"
+  }
+}

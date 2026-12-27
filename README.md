@@ -8,7 +8,7 @@ POLIS maps public evidence on longitudinal human responses to controlled influen
 
 **[Executive summary](catalog/overview.md)** · [Evidence by POLIS ID](catalog/controlled-index.md) · [Offline catalog](catalog/index.html) · [Citation benchmark](catalog/citation-benchmark.md) · [Screening queue](catalog/citation-queue.html) · [Local collection](docs/host-collection.md) · [Work packages](docs/work-packages.md)
 
-For controlled infection, start with the [three reports with the clearest participant accounting](catalog/controlled-quality.md) or the [offline reading guide](catalog/controlled-quality.html). The [controlled benchmark](catalog/controlled-benchmark.md) separates known reports from independent validation. For vaccination and other pathways, see the [broader review](catalog/confirmation.md).
+For controlled infection, start with the [risk-of-bias review](catalog/risk-of-bias.md) or [filter the 31 outcomes offline](catalog/risk-of-bias.html). The [earlier shortlist](catalog/controlled-quality.md) concerns participant accounting. The [controlled benchmark](catalog/controlled-benchmark.md) separates known reports from independent validation. For vaccination and other pathways, see the [broader review](catalog/confirmation.md).
 
 <!-- review status -->
 **Last search 2026-12-26 UTC · Main review · 3,969 records · 771 included · 2,737 excluded · 461 unresolved**
@@ -22,6 +22,8 @@ For controlled infection, start with the [three reports with the clearest partic
 | Extraction | Two AI agents checked 107 population claims. 94 supported initially, 9 supported on follow-up, 3 reclassified, 1 unresolved. |
 | Study and release appraisal | Two AI agents assessed six domains for 71 pairings. 29 have identity support. 4 have conflicting reports. Permissions require separate review. Current metadata unconfirmed for FR-FCM-Z2NZ. |
 | Registration and sign-off | No prospective registration. No person has signed off on this edition. |
+
+**[Risk of bias by outcome](catalog/risk-of-bias.md)** · 25 distinct reports in the three original selections and 6 separate checks. None met the low-risk criteria. The [group review](catalog/result-groups.csv) separates the selected result from the trial design. The [FLU010 primary single-cell analysis](catalog/risk-of-bias.html#C174) uses placebo recipients. Several studies measured [viral load](catalog/viral-load.md). No numeric viral-load field is linked to visits in the combined expression file.
 
 **[Controlled infection reporting](catalog/controlled-quality.md)** · 3 reports met the stricter participant accounting criteria. The [controlled infection benchmark](catalog/controlled-benchmark.md) retrieved all 16 infection-only reports coded as original contributions and all 3 secondary analyses before citation tracing. There were no independent qualifying reports. [Inspect the queue decisions](catalog/controlled-screening.csv) and [earlier conflicts](catalog/controlled-conflicts.csv).
 
@@ -61,6 +63,8 @@ For controlled infection, start with the [three reports with the clearest partic
 
 | If you want to… | Open |
 | --- | --- |
+| Check bias for a particular measurement and group | [Interactive review](catalog/risk-of-bias.html), [all outcomes](catalog/risk-of-bias.csv), [group decisions](catalog/result-groups.csv) and [audit guide](docs/bias-audit.md) |
+| Find which omics studies measured viral load | [What was measured and linked](catalog/viral-load.md) and [source audit](catalog/viral-load.csv) |
 | Find the strongest evidence for repeated measurements | [Higher-confidence reports](catalog/controlled-shortlist.csv), [reporting checks](catalog/controlled-quality.md) and [earlier evidence by ID](catalog/controlled-index.md) |
 | Find public files and inspect their limits | [Initial shortlist](catalog/shortlist.md), [source inventory](catalog/host-inventory.csv), [combined coverage](catalog/host-collection.csv) and [symptom workbook](catalog/symptom-coverage.md) |
 | Distinguish recorded enrollment from people measured repeatedly | [Who was counted](catalog/denominator-checks.md), [individual audit results](catalog/denominator-checks.csv) and [study-level definitions](catalog/populations.md) |

@@ -75,7 +75,8 @@ def quality_report(tables, stats):
             [
                 GENERATED + '# Controlled infection · evidence for repeated measurements',
                 f'**Edition {out.EDITION}** · [Offline reading guide](controlled-quality.html) · [Three reports](controlled-shortlist.csv) · [Search benchmark](controlled-benchmark.md) · [Audit guide](../docs/controlled-audit.md)',
-                '**Start with these three reports.** Each identifies a group of people who actually supplied the same host measure more than once during the relevant period. Two separate pairs of AI reviewers agreed on each number. Additional checks linked that group to a study registration and examined losses, reuse and publication notices. No person has verified the judgments.',
+                'The [later outcome review](risk-of-bias.html) found some concerns for each of these three measurements. Use the [group decisions](result-groups.csv) to distinguish active vaccination, placebo and mixed groups.',
+                '**Start with these three reports for participant accounting.** Each identifies a group of people who actually supplied the same host measure more than once during the relevant period. Two separate pairs of AI reviewers agreed on each number. Additional checks linked that group to a study registration and examined losses, reuse and publication notices. No person has verified the judgments.',
                 table(
                     [
                         'Report and POLIS ID',
@@ -95,7 +96,7 @@ def quality_report(tables, stats):
                         for r in papers
                     ],
                 ),
-                'Use each number only for the indicated observation and group. Do not add these numbers or use them as enrollment, infection counts or complete data for other measures. The selection concerns reporting quality. Clinical validity, risk of bias, generalizability and permission to reuse data require separate assessment.',
+                'Use each number only for the indicated observation and group. Do not add these numbers or use them as enrollment, infection counts or complete data for other measures. The selection concerns reporting quality. Clinical validity, generalizability and permission to reuse data require separate assessment.',
                 *[
                     f'**{citation(r)}.** {r["strength"]} {r["limit"]} [Article]({r["article_url"]})'
                     + (f' · [Correction]({r["notice_url"]})' if r['notice_url'] else '')
@@ -273,6 +274,7 @@ def benchmark_report(review, stats):
                 GENERATED + '# Can the search find controlled infection reports?',
                 f'**Search cutoff {score["cutoff"]} UTC** · [Quality shortlist](controlled-quality.md) · [Fixed plan](../docs/controlled-test.md) · [Per publication](controlled-benchmark.csv) · [All estimates](controlled-coverage.csv)',
                 f'**Discovery found {ratio(groups["original"]["discovery"])} infection-only reports coded as original contributions.** It also found {ratio(groups["secondary"]["discovery"])} secondary analyses. The frozen panel thus scored {ratio(primary["discovery"])}. Citation tracing added {stats["added"]}. Every report was already known. We could not measure retrieval of previously unseen studies.',
+                'The comparison below uses the original classifications. In the [later assessment](risk-of-bias.md), one of the 19 infection reports contains a mixed serum analysis. The later result groups cannot be used as a new validation panel.',
                 '## Test on nominated publications',
                 f'Three AI selectors submitted {nomination_count} nominations covering {stats["nominated"]} distinct publications. Independent AI readers assessed each one. A third reader settled nine disagreements before matching. No human reviewed the decisions. Reports with vaccination alone cannot enter the controlled infection denominator.',
                 metric_table(groups, ['original', 'secondary', 'infection', *order[3:10]]),

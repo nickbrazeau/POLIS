@@ -1,5 +1,12 @@
 # Release history
 
+## 2026-12-27.3 · Assess bias for specific results and separate the contributing groups
+
+- Record [independent AI appraisals](catalog/risk-of-bias.md) for all 25 distinct papers across the original 19 infection reports, four sequential reports and three-report shortlist. Keep six additional checks separate. None met the low-risk standard.
+- Show 186 [domain judgments](catalog/bias-domains.csv), 330 [checklist answers](catalog/bias-items.csv), original readings, adjudications and 18 reassessments of 17 reports. Two targeted checks clarify enrollment and assay-specific follow-up. Report the limits of the [local adaptation](docs/bias-protocol.md).
+- Separate study assignment from the group that supplied the [analyzed measurement](catalog/result-groups.csv). In FLU010, Thistlethwaite’s primary single-cell comparison concerns placebo recipients. The [supplement](https://ars.els-cdn.com/content/image/1-s2.0-S2211124725010836-mmc1.pdf#page=10) distinguishes both arms. A further review found incompatible counts for a common analysis population and leaves the exact number of pairs unresolved. In the earlier 19-report panel, the Walters 2025 serum result is mixed. Preserve the earlier ledgers and benchmark.
+- Add the [offline guide](catalog/risk-of-bias.html), a result-level catalog tab with CSV export and a [viral-load audit](catalog/viral-load.md). Some papers measured viral burden. No quantitative viral-load variable is verified against the visits of the combined expression file. No participant-level data were added.
+
 ## 2026-12-27.2 · Check controlled infection reports for repeated observations
 
 - Prioritize [three original reports](catalog/controlled-quality.md) with independently checked participant counts, study attribution and evidence of repeat contributions. Keep the observations separate. Check public workbooks for two reports. Keep a denominator discrepancy visible for the third. Reporting quality alone cannot establish low risk of bias.

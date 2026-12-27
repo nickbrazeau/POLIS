@@ -1,0 +1,40 @@
+{
+  "created_utc": "2026-12-27T13:53:14+00:00",
+  "version": "2026-12-27.3",
+  "groups": {
+    "4": [
+      "J007",
+      "J013",
+      "J020",
+      "J036",
+      "J037",
+      "J043",
+      "J044",
+      "J048",
+      "J069"
+    ],
+    "5": [
+      "J022",
+      "J032",
+      "J050",
+      "C071",
+      "C094",
+      "C174",
+      "C200",
+      "C220"
+    ]
+  },
+  "selection": "Supplementary review after evidence omissions were identified. Applies to every judgment in the listed reports.",
+  "inputs": {
+    "data/review/history/2026-12-27.3/bias/expanded/assignments.csv": "7c38b94e9efa2723153e85a0cbf19060d03f051d59d586eadca6dc989e892af7",
+    "data/review/history/2026-12-27.3/bias/expanded/notes.csv": "f8ee09e2aa9da7fbe7d71ec046b48fb9da8a374ad07117f1d0fab9c1e13942fd",
+    "data/review/history/2026-12-27.3/bias/expanded/sources.csv": "8a9d97a8e1cd8a2af23168b51f2e102bc1f312e85e525cd9ab4be015dfa760bb",
+    "docs/bias-addendum.md": "cbdba77d9bb04da5e304fa797a7113b89d60ca4895fc5cb3835f2697f4315a6b",
+    "data/review/history/2026-12-27.3/bias/plan.json": "716d7eb4bad1bde6f0a03f3b1600c1ab0f43d97037c9c5c42536beb1326d054a",
+    "data/review/history/2026-12-27.2/controlled/quality/notices.csv": "9cce33e441ac230e06a9d2ef542ca832f532b595cfd2606ba5b2aa5cfffe0d0e",
+    "data/review/history/2026-12-27.2/context/reporting.json": "9ba9b27768bb340892c7bd62e79cbafb816fa584aff6fba2c2f8302c8150421f",
+    "data/review/history/2026-12-27.3/bias/set1/initial.json": "916eb4c70350b37e449725b907b5364709a54664b5e017045169642d5bf05ba4",
+    "data/review/history/2026-12-27.3/bias/set2/initial.json": "15de1b3bc7a6ba069c098381c7fc4045eb7c27c8ee22f104bcfb984b3a5a483a",
+    "data/review/history/2026-12-27.3/bias/set3/initial.json": "a46f7b76ba639d651410b4161b713dcc8b6b0af956c733c5f8cb6942713b0c51"
+  }
+}

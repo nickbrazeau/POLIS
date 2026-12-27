@@ -1,0 +1,32 @@
+item,url,locator,role
+J013,https://pubmed.ncbi.nlm.nih.gov/38193710/,Study design and participant groups,The related study reports sequential enrollment by receipt of vaccination. Registry identity needs checking.
+J017,https://pubmed.ncbi.nlm.nih.gov/29362240/,Methods and figure 2,The paired analysis in a later paper cannot certify the count for every earlier assay.
+J020,https://pubmed.ncbi.nlm.nih.gov/27094330/,Enrollment and flow,One contributing group. Counts across assays can differ.
+J036,https://pubmed.ncbi.nlm.nih.gov/27094330/,Figure 1 and participant exclusions,Original cohort for the antibody analysis.
+J036,https://pmc.ncbi.nlm.nih.gov/articles/PMC4959521/#fig1,"Linked study, Results and Figure 1",The parent paper documents all nine exclusions after enrollment. A targeted second check explains their timing and the remaining uncertainty for the secondary analysis.
+J037,https://pubmed.ncbi.nlm.nih.gov/27094330/,Enrollment and groups,Same study program. The diary requires a separate denominator.
+J039,https://pubmed.ncbi.nlm.nih.gov/8291861/,Earlier clinical report cited as reference 22,Larger group of 33. Overlap is possible but not established.
+J043,https://pubmed.ncbi.nlm.nih.gov/21901105/,Study cohort,One of the contributing series. No unique new cohort inferred.
+J047,https://pubmed.ncbi.nlm.nih.gov/21901105/,Validation series and reported profiles,Reuse of the earlier 17 volunteers. Keep the Oxford derivation trial separate.
+J047,https://doi.org/10.1371/journal.pgen.1002234.s020,"Huang, Table S2A",Virology table for the original cohort. This does not establish repeat expression visits or a verified link to any one expression row.
+J048,https://pubmed.ncbi.nlm.nih.gov/28595644/,First contributing cohort,Only one study supplied follow-up serum. Symptom records do not establish serum pairs.
+J058,https://pubmed.ncbi.nlm.nih.gov/22441650/,Clinical results,Oxford controls are distinct from the vaccine recipients in the immune outcome.
+J069,https://pubmed.ncbi.nlm.nih.gov/25345603/,Validation data,The validation reuses the earlier expression series.
+J032,https://academic.oup.com/cid/article/69/1/195/5497806,"Published correction, PMID 31120522",The notice changes inference for another outcome. It does not revise the T-cell count.
+J050,https://clinicaltrials.gov/study/NCT03883113?tab=results,"FLU010, participant flow",145 randomized and 117 completed. The analysis populations for monitoring and molecular profiles differ.
+J050,https://pubmed.ncbi.nlm.nih.gov/38729196/,"Parent trial, Findings",118 entered the challenge phase. This number is distinct from enrollment and the selected analyses.
+J050,https://www.sciencedirect.com/science/article/pii/S2666524725000023,"Parent correction, PMID 39855249",Checked after the appraisal. The notice names the appendix and an author name in the affiliations. Its detail does not establish a change to the main counts. The appendix versions were not compared.
+J064,https://pubmed.ncbi.nlm.nih.gov/22441650/,Methods and comparator groups,Related Oxford vaccine recipient subgroup.
+C071,https://pmc.ncbi.nlm.nih.gov/articles/PMC12645972/,Correction,The notice concerns affiliation.
+C071,https://doi.org/10.6084/m9.figshare.25954900.v3,Daily symptom workbook,Eight labels with eight days. This does not verify all fifteen days.
+C094,https://doi.org/10.6084/m9.figshare.c.3799267_D5.v1,Additional file 3,Twenty-one labels and five days with internally consistent symptom totals. Full diary completion is uncertain.
+M051,https://pubmed.ncbi.nlm.nih.gov/1059705/,Comparison of control tables,Possible overlapping control samples. Reports differ in accounting.
+C174,https://clinicaltrials.gov/study/NCT03883113?tab=results,"FLU010, participant flow",145 randomized and 117 completed. The analysis populations for monitoring and molecular profiles differ.
+C174,https://pubmed.ncbi.nlm.nih.gov/38729196/,"Parent trial, Findings",118 entered the challenge phase. This number is distinct from enrollment and the selected analyses.
+C174,https://www.sciencedirect.com/science/article/pii/S2666524725000023,"Parent correction, PMID 39855249",Checked after the appraisal. The notice names the appendix and an author name in the affiliations. Its detail does not establish a change to the main counts. The appendix versions were not compared.
+C174,https://www.sciencedirect.com/science/article/pii/S2211124725010836#fig1,"Results, study design and Figure 1 legend",The primary single-cell panels use seven high and three low viral-load placebo recipients. Four vaccinated comparators are separate. The text reverses the C and D assay letters relative to the legend. Follow the legend for the RNA panel.
+C174,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE299820,Whole blood series,"755 sample records. Do not transfer this count to people, visits or the single-cell result."
+C174,https://doi.org/10.5061/dryad.rr4xgxdgt,"Clinical data, README",Companion to the parent trial. No verified map between the clinical and assay visits.
+C174,https://doi.org/10.5281/zenodo.16618571,"Code release v1.0.0, metadata script",The authors reference numeric and categorical viral load metadata. This code archive does not contain a matching participant table. No analysis scripts were executed.
+C182,https://pubmed.ncbi.nlm.nih.gov/1200844/,Comparison of control tables,Watch for shared controls. Do not count either table as a verified paired denominator.
+C200,https://pubmed.ncbi.nlm.nih.gov/40768601/,Later molecular analysis,A possible shared study. Resolve the trial identifier discrepancy.

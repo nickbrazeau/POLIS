@@ -4,6 +4,10 @@
 
 **AI agents searched, screened, extracted and wrote this edition. They also act as its reviewers.** The review owner asked for this on 25 December 2026. No named person has checked or signed off on the search, eligibility decisions, claim extraction, study identity or reuse permissions. Repository ownership and authorship of a source paper do not imply endorsement.
 
+## Outcome-specific appraisal on 27 December
+
+Separate OpenAI Codex sessions reviewed the [selected results](../catalog/risk-of-bias.md). The coordinator chose the outcomes and prepared the source excerpts. Each of six reading sets used two fresh readers and an independent adjudicator. The final set covered only the newly located FLU010 supplement and its associated evidence for the same outcome. The latter compared the anonymized readings after submitting an initial judgment. A separate three-reader review checked the contributing groups. Independent audits addressed the interpretation and the host inventory. Following the audit another pair and adjudicator rechecked two specified form items. The [audit record](bias-audit.md) explains the additional evidence, shared materials and limits. No person has signed off on a group, count or judgment.
+
 ## Work already done
 
 | Work | Assistance and checks | What remains uncertain |

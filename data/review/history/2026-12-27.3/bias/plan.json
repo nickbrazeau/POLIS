@@ -1,0 +1,25 @@
+{
+  "created_utc": "2026-12-27T13:36:30+00:00",
+  "version": "2026-12-27.3",
+  "earlier": "2026-12-27.2",
+  "selection": "Local, after inspection of sources and before appraisal. Reviewers are separate AI sessions using shared excerpts.",
+  "roles": {
+    "A": "first",
+    "B": "second",
+    "C": "independent preliminary adjudication"
+  },
+  "inputs": {
+    "data/review/history/2026-12-27.3/bias/assignments.csv": "25648c2eb7b682cc242193574ae321bba8e3a0b7200b8f7dbb3b608dfc434b63",
+    "data/review/history/2026-12-27.3/bias/evidence.csv": "686ae45afb2ee7287bf256647c823e3bb65410af7af49fdc0fdb66496a9f8e7e",
+    "data/review/history/2026-12-27.3/bias/interests.csv": "de8f88153d29a1459cb0597818ea997fdb0bead09225a8ddae73f27d9a8f0d89",
+    "data/review/history/2026-12-27.3/bias/notes.csv": "f0161cfaa6ff8fcc393cb637e7770aaad4b1ae76db0daa5a8fd01ca18c0f8485",
+    "data/review/history/2026-12-27.3/bias/registries.csv": "58182f9ed32a6f0727cf272b9880dd92ac4e91d30855480f62c65201312263cd",
+    "data/review/history/2026-12-27.3/bias/sources.csv": "3e1013c1f286906164114f53668c1f3a68bef37fe3cd32c118455533937c6714",
+    "data/review/history/2026-12-27.3/bias/targets.csv": "5e7fd0f1fc46568a1b2c6312eb7c1e55cddc936dcd6a3ccba87afc3c1820ff8c",
+    "docs/bias-reading.md": "614d2df333b92465c762671baaa68111bbb7212315562f1486dbce20dfe6ec64",
+    "docs/bias-protocol.md": "c809cafe3345b254c85a08f531cfb24992317f0da19d93964801d394f43e8358",
+    "scripts/bias_material.py": "fa2b70a3fbc08bcd94d4c3087347591ea3919c77bbb7272647ac7c6b5d8c778a",
+    "data/review/history/2026-12-27.2/evaluation/result.json": "22fb3a19eb10d02bae524a574e0162fec6c861f465b16229089c2ceaf8f5812b",
+    "data/review/history/2026-12-27.2/controlled/assessment.json": "4a64ea52b4ca9b2221c804e7012f13dd886e894c601f2c5e8dd872ffc0d4a5e5"
+  }
+}

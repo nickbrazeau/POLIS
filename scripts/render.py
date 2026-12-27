@@ -409,6 +409,13 @@ def evidence_summary(d):
     explicit = [r for r in d.get('repeat_review', ()) if r['conservative_and_explicit'] == 'yes']
     from supplementary_review import phase_summary
     return '\n\n'.join([
+        *([f"**[Risk of bias by outcome](catalog/risk-of-bias.md)** · "
+           f"{d['bias_review']['primary']['reports']} distinct reports in the three original selections and "
+           f"{d['bias_review']['other']['reports']} separate checks. None met the low-risk criteria. "
+           "The [group review](catalog/result-groups.csv) separates the selected result from the trial design. "
+           "The [FLU010 primary single-cell analysis](catalog/risk-of-bias.html#C174) uses placebo recipients. "
+           "Several studies measured [viral load](catalog/viral-load.md). No numeric viral-load field is linked to visits in the combined expression file."]
+          if 'bias_review' in d else []),
         *([f"**[Controlled infection reporting](catalog/controlled-quality.md)** · "
            f"{d['controlled_review']['higher_confidence']} reports met the stricter participant accounting criteria. "
            f"The [controlled infection benchmark](catalog/controlled-benchmark.md) retrieved all "
@@ -643,6 +650,15 @@ def detailed_records(d):
             s['evidence_note'],
             f'**{s["scope_check"]}** · {cite(s["scope_sources"])}',
         ]
+        results = [r for r in d.get('bias_review', {}).get('reports', []) if k in r['study_ids']]
+        if results:
+            out.append('**Selected results by group** · [Assessment method](../docs/bias-audit.md)')
+            out.append(table(['Report', 'Outcome', 'Contributing group', 'Repeat contributors', 'Risk of bias'], [
+                [link(r['citation'], 'risk-of-bias.html#' + r['item']), r['outcome'], r['result_exposure'] +
+                ' · ' + r['target_group'], r['repeat_people'] or 'Unresolved', r['overall']] for r in results
+            ]))
+        if any(k in row['study_ids'] for row in d.get('bias_review',{}).get('viral_load', [])):
+            out.append('[Viral-load measurements and limits on clinical linkage](viral-load.md)')
         checked = [r for r in d.get('field_checks', ()) if r['polis_id'] == k and r['kind'] == 'record']
         if checked:
             observations = {r['field']:r['conclusion'] for r in checked}
@@ -821,6 +837,7 @@ def main_catalog(d):
         '[Relationship table](relationships.csv) · [Scope worklist](scope-triage.csv) · '
         '[Interactive catalog for download](index.html) · [JSON](polis.json)',
         '## Where to start',
+        '[Risk of bias by result](risk-of-bias.html) · [Written findings](risk-of-bias.md) · [Exposure groups](result-groups.csv) · [Viral-load audit](viral-load.md)',
         '[Controlled infection guide](controlled-quality.html) · [Shortlist](controlled-shortlist.csv) · [Controlled benchmark](controlled-benchmark.md) · [Conflicts](controlled-conflicts.csv)',
         '[Executive summary](overview.md) · [Controlled infection selection](controlled-records.csv) · [Phase review and limitations](phase-review.md) · [Local collection](../docs/host-collection.md) · [Source inventory](host-inventory.csv)',
         '[13 reports and their latest checks](shortlist.md) · [CSV with sources and decisions](shortlist.csv) · '
@@ -913,6 +930,9 @@ def main_catalog(d):
         + cite('DUKE HRA-P NCT03207152 PMID34586364 PMID36465279 NCT04204993'),
         '## Reading the evidence',
         '### FLU010 · Barinthus / SGS',
+        'The [primary single-cell analysis](risk-of-bias.html#C174) compares two visits in placebo recipients. The exact paired count is unresolved. '
+        'The text describes four vaccinated comparators separately. The parent trial includes both assignments. '
+        'The [viral-load audit](viral-load.md) distinguishes cumulative burden groups from per-visit measurements.',
         f'Evans reports **{count("P0013", "Randomized", "PMID38729196")} randomized** and '
         f'**{count("P0013", "Entered challenge", "PMID38729196")} entering the challenge period**. Both counts are [provisional pending review of a correction](publication-status.md). '
         f'The design for {resource("GSE299820")} lists **{count("P0013", "Profiled", "GEO-B")} bulk contributors** '
@@ -1377,7 +1397,7 @@ def shortlist_page(d, queue):
             f'- **Later report check** · {row["report_check"]}. Population check · {row["report_group"] or "outside comparison"}.',
             f'- **Later deposit check** · {row["deposit_check"]}. Population check · {row["deposit_group"] or "outside comparison"}.',
             f'- **Paired sample rows** · {fmt(row["paired_rows"])}. All six checks · {fmt(row["complete_rows"])}.',
-            *(['- **Context** · ' + '. '.join(row['parent_status'] + row['trial_checks']) + '.'] if row['parent_status'] else []),
+            *(['- **Earlier study and registration** · ' + '. '.join(row['parent_status'] + row['trial_checks']) + '.'] if row['parent_status'] else []),
         ]
 
     def detail(row):
@@ -1409,6 +1429,9 @@ def shortlist_page(d, queue):
                 [
                     f'- **Decision.** {decision}.' + (' By AI agents.' if agents_vote(d) else ''),
                     *later(row),
+                    *[f'- **Later outcome review** · [{r["outcome"]}](risk-of-bias.html#{r["item"]}) · '
+                      f'{r["result_exposure"]} · {r["overall"]}. {r["arm_reason"]} This result may use a separate dataset.'
+                      for r in d.get('bias_review',{}).get('reports',[]) if r['pmid']==row['pmid']],
                     f'- **Check.** {row["question"]}',
                     f'- **Series.** {series}',
                     f'- **People reported.** {row["population_context"]}.',
@@ -1424,6 +1447,7 @@ def shortlist_page(d, queue):
         '[Sample counts](../data/review/sample_sheets.csv) · '
         '[How the list was made](../docs/ai-screening.md) · [All records](screening.csv)',
         'This list prioritizes visit coverage. The original reading order predates the later checks. ' + who_decided(d),
+        'Check [risk of bias by outcome](risk-of-bias.html) and [viral-load coverage](viral-load.md) separately from expression file coverage.',
         *([
             f'The report check set aside **{sum(r["report_check"] == "set aside" for r in active)} of {len(active)} papers**. '
             f'**{sum(bool(r["paired_rows"]) for r in active)} series** have any sample rows with [paired support](confirmation.md#link-to-the-expression-file). '

@@ -3,7 +3,9 @@
 
 **Edition 2026-12-27.2** · [Offline reading guide](controlled-quality.html) · [Three reports](controlled-shortlist.csv) · [Search benchmark](controlled-benchmark.md) · [Audit guide](../docs/controlled-audit.md)
 
-**Start with these three reports.** Each identifies a group of people who actually supplied the same host measure more than once during the relevant period. Two separate pairs of AI reviewers agreed on each number. Additional checks linked that group to a study registration and examined losses, reuse and publication notices. No person has verified the judgments.
+The [later outcome review](risk-of-bias.html) found some concerns for each of these three measurements. Use the [group decisions](result-groups.csv) to distinguish active vaccination, placebo and mixed groups.
+
+**Start with these three reports for participant accounting.** Each identifies a group of people who actually supplied the same host measure more than once during the relevant period. Two separate pairs of AI reviewers agreed on each number. Additional checks linked that group to a study registration and examined losses, reuse and publication notices. No person has verified the judgments.
 
 | Report and POLIS ID | Observation | Repeat contributors | Linked study | First posted |
 | --- | --- | --- | --- | --- |
@@ -11,7 +13,7 @@
 | [Shetty et al. (2024)](https://pubmed.ncbi.nlm.nih.gov/39589151/) · P0024 | Symptom reports | 8 | [NCT05332899](https://clinicaltrials.gov/study/NCT05332899) | before listed start |
 | [Park et al. (2018)](https://pubmed.ncbi.nlm.nih.gov/29362240/) · P0015 | Host profiles | 65 | [NCT01971255](https://clinicaltrials.gov/study/NCT01971255) | after listed start |
 
-Use each number only for the indicated observation and group. Do not add these numbers or use them as enrollment, infection counts or complete data for other measures. The selection concerns reporting quality. Clinical validity, risk of bias, generalizability and permission to reuse data require separate assessment.
+Use each number only for the indicated observation and group. Do not add these numbers or use them as enrollment, infection counts or complete data for other measures. The selection concerns reporting quality. Clinical validity, generalizability and permission to reuse data require separate assessment.
 
 **[Muller et al. (2017)](https://pubmed.ncbi.nlm.nih.gov/28595644/) · P0006.** All 21 members of the discovery group contributed repeated reports. Daily summaries used selected entries, and one report was changed. The separate validation group is excluded. The registry entry first appeared after primary completion. [Article](https://pmc.ncbi.nlm.nih.gov/articles/PMC5465537/) · [First reading C094](../data/review/history/2026-12-27.2/controlled/reconcile/votes.csv) · [Verification Y034](../data/review/history/2026-12-27.2/controlled/proof/votes.csv)
 

@@ -1,0 +1,101 @@
+{
+  "utc": "2026-12-27T14:21:58+00:00",
+  "scope": "Existing controlled host-source inventory. No new measurements merged. File digests and field names describe metadata checks only.",
+  "rows": 5541,
+  "genes": 38227,
+  "observation_fields": [
+    "accession",
+    "analysis_permission",
+    "assay_units",
+    "catalog_links",
+    "deposit_phase_check",
+    "deposit_review",
+    "evidence_link",
+    "exposure_group",
+    "group_code",
+    "label_key",
+    "named_report_review",
+    "nominal_hours",
+    "paired_support",
+    "pathway",
+    "redistribution_permission",
+    "reference_event",
+    "reference_visit",
+    "replicate",
+    "report_phase_check",
+    "report_pmid",
+    "sample_key",
+    "six_domains",
+    "source_file",
+    "specimen",
+    "strict",
+    "visit"
+  ],
+  "oxford": {
+    "positive": 32,
+    "negative": 56
+  },
+  "verified_quantitative_links": 0,
+  "files": [
+    {
+      "label": "Huang, Table S2",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3161909.1/pgen.1002234.s020.pdf",
+      "utc": "2026-12-27T14:07:01+00:00",
+      "sha256": "11d2ed777a16bc6230bd7466b0f848273121e4dc14d827c6462db0445424c442",
+      "bytes": 93721
+    },
+    {
+      "label": "Woods, Table S3",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3541408.1/pone.0052198.s010.pdf",
+      "utc": "2026-12-27T14:07:01+00:00",
+      "sha256": "843e5ec44e8e6c4c11a64efb018eedb97a9612bd50839c923bb2dc23455bc2f7",
+      "bytes": 73079
+    },
+    {
+      "label": "Muller, additional file 2",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5465537.1/12967_2017_1235_MOESM2_ESM.xlsx",
+      "utc": "2026-12-27T14:07:00+00:00",
+      "sha256": "003aa5ebb3fca5a6b61d215a8bdfc3f7d6765c8f810f3fa1f6dd50a8f7d349ce",
+      "bytes": 15912
+    },
+    {
+      "label": "Muller, Figshare copy",
+      "url": "https://ndownloader.figshare.com/files/8639506",
+      "utc": "2026-12-27T14:07:53+00:00",
+      "sha256": "003aa5ebb3fca5a6b61d215a8bdfc3f7d6765c8f810f3fa1f6dd50a8f7d349ce",
+      "bytes": 15912
+    },
+    {
+      "label": "Papargyris, supplementary tables",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13375583.1/41591_2026_4483_MOESM4_ESM.xlsx",
+      "utc": "2026-12-27T14:07:01+00:00",
+      "sha256": "425346b78746670241da03e6984d93747c5e1cd6c79c0fe83817d078931b83a6",
+      "bytes": 925944
+    },
+    {
+      "label": "Papargyris, statistics",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13375583.1/41591_2026_4483_MOESM5_ESM.xlsx",
+      "utc": "2026-12-27T14:07:01+00:00",
+      "sha256": "b1a3904ca73616e92b7b02981c44ab42230c9473a6107efba6d4cd68eb250574",
+      "bytes": 81078
+    },
+    {
+      "label": "Thistlethwaite, metadata script in code v1.0.0",
+      "url": "https://zenodo.org/api/records/16618571/files/williamthistle/Influenza-v1.0.0.zip/content",
+      "utc": "2026-12-27T14:13:21+00:00",
+      "sha256": "4e30f5cc54c4e156227fd2716f7fc05ac6527b1c920a4de545f2b95849a824ba",
+      "bytes": 420169
+    }
+  ],
+  "notes": {
+    "E-MTAB-13041": "The clinical information characteristic and factor agree across 146 annotation rows and carry positive or negative PCR labels. These labels provide neither concentration nor a verified expression mapping.",
+    "GSE61754": "The submitted annotation describes detection at any point. Of 88 submitted samples, 86 are retained. The aggregate counts refer to all submitted columns.",
+    "GSE299820": "Historical GEO audit only. The reported characteristics were tissue and treatment. No inference about every free-text field or clinical supplement.",
+    "FR-FCM-Z2NZ": "No current structured annotation verified. The article supports a measurement claim only.",
+    "FLU010": "Version 1.0.0 of the code includes 01.generate_metadata_sheet.R. It refers to numeric and categorical viral load and a separate clinical input. The archive contains code and documentation. No corresponding lookup table was verified."
+  },
+  "imperial_blood": {
+    "positive": 122,
+    "negative": 24
+  }
+}

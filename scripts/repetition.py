@@ -325,6 +325,7 @@ def index_page(addresses, entries):
         '\n\n'.join(
             [
                 GENERATED + '# Controlled infection evidence by POLIS ID',
+                'This earlier index uses the evidence available at the phase review. For the later assessment of specific outcomes, use the [result groups](result-groups.csv) or the [interactive review](risk-of-bias.html). In P0013 the [single-cell analysis](risk-of-bias.html#C174) documents repeat measurements in placebo recipients. The full report and supplement leave the exact number of pairs unresolved. The earlier abstract decision is preserved.',
                 '[Download the index](controlled-index.csv) · [Selected records](controlled-records.csv) · [Evidence for repetition](repeat-evidence.md) · [All POLIS IDs](all-records.csv)',
                 f'The conservative set has **{sum(a["records"] for a in addresses)} records under {len(addresses)} POLIS IDs**. '
                 f'{sum(a["type"] == "catalog entry" for a in addresses)} IDs come from the starting inventory. '

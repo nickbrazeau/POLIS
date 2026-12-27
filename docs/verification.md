@@ -1,8 +1,15 @@
 # Verification and maintenance record
 
-**Edition 2026-12-27.2 · 27 December 2026 UTC** · [Changes](../CHANGELOG.md) · [Reporting gaps](reporting.md) · [Running the checks](update.md)
+**Edition 2026-12-27.3 · 27 December 2026 UTC** · [Changes](../CHANGELOG.md) · [Reporting gaps](reporting.md) · [Running the checks](update.md)
 
 The edition is a proposed amendment to a public evidence map. A clean rebuild establishes that the files agree. It does not verify every factual judgment in them. Only AI agents have voted. There is no prospective registration, human sign-off, release DOI or blanket permission for reuse.
+
+## Outcome appraisal and host annotations
+
+- [Replay the assessment](bias-audit.md) against the unchanged prior panel. Check 31 result definitions, 147 independent full readings across 49 assessments, the 49 adjudications, the two item rechecks, all 93 separate exposure readings and their final resolutions.
+- Check the [domain and checklist tables](../catalog/risk-of-bias.md) against the final readings, including the priority rules and every later override. Require that parent assignment cannot silently overwrite the placebo analysis and that unknown counts remain blank. The [targeted tests](../tests/test_bias_review.py) exercise malformed forms, unsupported counts, citation ranges, mismatched resolutions and byte changes.
+- Verify that the [11 controlled sources](../catalog/viral-load.csv) cover the existing source register, the nine newly inspected sample sheets match the original source digests and the eight contributing series account for all 3,179 controlled expression rows. Reconcile the archived host schema with the combined file definition. Separately verify totals and field coverage in the [four FLU010 deposits](../catalog/flu010-annotations.csv), including the bulk mirror. No clinical linkage or permissions review follows from those checks.
+- Exercise offline search, scope and risk filters, opening results by identifier, filtered downloads and the display of prior versus current classifications. The [browser checks](../tests/browser_check.py) cover widths from 320 to 1,390 pixels.
 
 ## Controlled infection checks on 27 December
 

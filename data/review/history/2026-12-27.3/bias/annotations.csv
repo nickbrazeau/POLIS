@@ -1,0 +1,10 @@
+accession,file,sha256,fields
+GSE73072,GSE73072_series_matrix.txt.gz,449f9cfe513bf0174e9dd479f83f0cb9fec198350ff6c7ade26b6195985479ca,subject|time point|tissue|virus
+GSE90732,GSE90732_series_matrix.txt.gz,7554980d45b785cb1faf1343507f485e412ca2e02138188708fd4907f04d2dba,subject id|time point|tissue
+GSE61754,GSE61754_series_matrix.txt.gz,1b82984fd8b24e1525441c1fa4c2da09956224bf74949be6fd3c0686b195fdf7,seroconversion|symptom severity|timepoint|vaccination status|viral shedding
+GSE118223,GSE118223_series_matrix.txt.gz,2a05f9bf588bcad267c97260f7a909d9a8671552d859f10f9a325061021dabe4,time p.i.|tissue|virus strain
+E-MTAB-13038,E-MTAB-13038.sdrf.txt,1dc65603f2e3c0c60631b354de2b455038c4145390c1bd7dd8b49afbe49015db,Characteristics[age]|Characteristics[collection date]|Characteristics[developmental stage]|Characteristics[geographic location (country and/or sea)]|Characteristics[individual]|Characteristics[infect]|Characteristics[organism part]|Characteristics[organism]|Characteristics[sex]|Factor Value[infect]|Factor Value[time]
+E-MTAB-13041,E-MTAB-13041.sdrf.txt,87d8f45ca6f3e3b842ba9f9377ab1e455345145e0055e2e9b4dd5f2990e8004c,Characteristics[age]|Characteristics[clinical information]|Characteristics[day]|Characteristics[developmental stage]|Characteristics[individual]|Characteristics[infect]|Characteristics[organism part]|Characteristics[organism]|Characteristics[sex]|Factor Value[clinical information]|Factor Value[sampling time point]|Factor Value[time]
+GSE253685,GSE253685_series_matrix.txt.gz,8c7a6e59d79269e594f8a4e7fa8986932604ebe6a7ed00ff459e3be96180cade,disease state|study date|study group|tissue
+GSE253686,GSE253686_series_matrix.txt.gz,72799d257ed66ef37d8989ad206a998fda7c5268ba10d4ba138af68f63d11b45,study date|study group|tissue|treatment
+GSE175551,GSE175551_series_matrix.txt.gz,600b4cce7e844ad8422b7b300e6a4754578e072b377419aca59ffcc3d85071a3,age|cd type|infection status|patient|sex|time [days]

@@ -1,0 +1,182 @@
+{
+  "utc": "2026-12-27T14:46:02+00:00",
+  "supplement": {
+    "url": "https://ars.els-cdn.com/content/image/1-s2.0-S2211124725010836-mmc1.pdf",
+    "utc": "2026-12-27T14:42:56+00:00",
+    "sha256": "052d2444538537c3a9fa039e5dd53537e4f60555a141dcf07a90776679c4b4ad",
+    "bytes": 4944023
+  },
+  "code": {
+    "url": "https://zenodo.org/api/records/16618571/files/williamthistle/Influenza-v1.0.0.zip/content",
+    "utc": "2026-12-27T14:13:21+00:00",
+    "sha256": "4e30f5cc54c4e156227fd2716f7fc05ac6527b1c920a4de545f2b95849a824ba",
+    "bytes": 420169
+  },
+  "projects": [
+    {
+      "accession": "PRJNA1273890",
+      "assay": "Single-cell RNA",
+      "url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1273890",
+      "records": 44,
+      "treatment": {
+        "vaccine": 19,
+        "placebo": 25
+      },
+      "visits": {
+        "D28": 22,
+        "D-1": 22
+      },
+      "attributes": {
+        "Time_Point": 44,
+        "age": 44,
+        "biomaterial_provider": 44,
+        "collection_date": 44,
+        "disease": 44,
+        "geo_loc_name": 44,
+        "instrument_model": 44,
+        "isolate": 44,
+        "library_strategy": 44,
+        "sex": 44,
+        "single_or_paired-end": 44,
+        "tissue": 44,
+        "title": 44,
+        "treatment": 44
+      },
+      "load_terms": 0,
+      "linked_at": "2026-12-27T14:41:43+00:00",
+      "linked_sha256": "1845e9c2d709a82ef9b01c10aec5430080f4937b629223e8c547b7537a40288e",
+      "responses": [
+        {
+          "utc": "2026-12-27T14:41:43+00:00",
+          "bytes": 114352,
+          "sha256": "16169b62f880d7330f7c75719c11bd3f235cf8037356fe51ef050a41f5ba8ed3"
+        }
+      ]
+    },
+    {
+      "accession": "PRJNA1276501",
+      "assay": "Single-cell accessibility",
+      "url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1276501",
+      "records": 39,
+      "treatment": {
+        "placebo": 22,
+        "vaccine": 17
+      },
+      "visits": {
+        "D28": 20,
+        "D-1": 19
+      },
+      "attributes": {
+        "Time_Point": 39,
+        "age": 39,
+        "biomaterial_provider": 39,
+        "collection_date": 39,
+        "disease": 39,
+        "filetype": 2,
+        "geo_loc_name": 39,
+        "instrument_model": 39,
+        "isolate": 39,
+        "library_ID": 2,
+        "library_layout": 2,
+        "library_selection": 2,
+        "library_source": 2,
+        "library_strategy": 39,
+        "sex": 39,
+        "single_or_paired-end": 37,
+        "tissue": 39,
+        "title": 39,
+        "treatment": 39
+      },
+      "load_terms": 0,
+      "linked_at": "2026-12-27T14:41:44+00:00",
+      "linked_sha256": "de6fef863a9a9dc0c4cf2b7058df8aef3845363efa101060d5ea7887845eed6e",
+      "responses": [
+        {
+          "utc": "2026-12-27T14:41:45+00:00",
+          "bytes": 102036,
+          "sha256": "5a9e13e55955569bb8304438dfe98d4c3d5c406fe5d1b033d1f93111345f35e7"
+        }
+      ]
+    },
+    {
+      "accession": "PRJNA1300956",
+      "assay": "Histone profiling",
+      "url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1300956",
+      "records": 24,
+      "treatment": {},
+      "visits": {},
+      "attributes": {
+        "age": 24,
+        "biomaterial_provider": 24,
+        "collection_date": 24,
+        "geo_loc_name": 24,
+        "isolate": 24,
+        "sex": 24,
+        "tissue": 24
+      },
+      "load_terms": 0,
+      "linked_at": "2026-12-27T14:41:46+00:00",
+      "linked_sha256": "347e8a2a59fdae60b9bbc29f219a3b4d6b5127c7a940c5b76f2716db412f9201",
+      "responses": [
+        {
+          "utc": "2026-12-27T14:41:46+00:00",
+          "bytes": 47020,
+          "sha256": "7640a739c4b0dc22a8c12b9be571b7c2bf8b712082db16ba766441a7a5c4faea"
+        }
+      ]
+    },
+    {
+      "accession": "PRJNA1276569",
+      "assay": "Bulk RNA",
+      "url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1276569",
+      "records": 755,
+      "treatment": {
+        "vaccine": 456,
+        "placebo": 299
+      },
+      "visits": {},
+      "attributes": {
+        "collection_date": 755,
+        "geo_loc_name": 755,
+        "source_name": 755,
+        "tissue": 755,
+        "treatment": 755
+      },
+      "load_terms": 0,
+      "linked_at": "2026-12-27T14:41:47+00:00",
+      "linked_sha256": "e1d519c7db7d36d523660637ab48d7674fc2b10c1bf6f592a8ed91318be742f9",
+      "responses": [
+        {
+          "utc": "2026-12-27T14:41:48+00:00",
+          "bytes": 277312,
+          "sha256": "09cc2e1596448a764078995d88267efad5966c4d6c1bede37d9ad8454091cdf8"
+        },
+        {
+          "utc": "2026-12-27T14:41:49+00:00",
+          "bytes": 277300,
+          "sha256": "e0962b23096af77f7634dde5ab7cf3053d7c5d9aa9f7f64ddf023c5a77d9424a"
+        },
+        {
+          "utc": "2026-12-27T14:41:50+00:00",
+          "bytes": 277332,
+          "sha256": "eb2494a69f5e63699c4427861c9ae9eb5754db296bddde4147a43ce2151bb169"
+        },
+        {
+          "utc": "2026-12-27T14:41:51+00:00",
+          "bytes": 277320,
+          "sha256": "250335933d9073227c1b51570fd5f0369800aa81544260124ba9b6ff088b38ae"
+        },
+        {
+          "utc": "2026-12-27T14:41:52+00:00",
+          "bytes": 277304,
+          "sha256": "49a500b84c8adddefd4c7841a7cc482abc29e4b286cd36542329fbb4f99174b0"
+        },
+        {
+          "utc": "2026-12-27T14:41:52+00:00",
+          "bytes": 9298,
+          "sha256": "418f2eee5eb50ddb7eee9c853e54071067f652161524635e54acb69329dda82d"
+        }
+      ]
+    }
+  ]
+}

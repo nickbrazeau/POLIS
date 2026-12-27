@@ -20,6 +20,17 @@ The published DEE2 series contributes 17 profiled people. Earlier GEO series may
 
 **Verify wild type** · [Liu et al. • Table 1, years and IRB protocols](https://pmc.ncbi.nlm.nih.gov/articles/PMC4722633/#Tab1) · [Liu TY (2016)](https://pubmed.ncbi.nlm.nih.gov/26801061/) · [HR-VILAGE-3K3M • study metadata](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/blob/c68349578b97af04d1102eac5ad9f30f85362c53/study_meta.csv)
 
+**Selected results by group** · [Assessment method](../docs/bias-audit.md)
+
+| Report | Outcome | Contributing group | Repeat contributors | Risk of bias |
+| --- | --- | --- | --- | --- |
+| [Burke TW 2017](risk-of-bias.html#J019) | Change in upper airway protein expression | Infection only · No assigned vaccine identified | Unresolved | Some concerns |
+| [Woods CW 2013](risk-of-bias.html#J043) | Individual blood transcript factor scores over time | Infection only · No assigned vaccine identified | Unresolved | Some concerns |
+| [Davenport EE 2015](risk-of-bias.html#J047) | Serial blood expression classification | Infection only · Validation series only | 17 | Some concerns |
+| [Huang Y 2011](risk-of-bias.html#J069) | Serial blood transcript profiles | Infection only · No assigned vaccine identified | Unresolved | Some concerns |
+
+[Viral-load measurements and limits on clinical linkage](viral-load.md)
+
 **[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — observed repeats · Visit accounting — visits without loss account · Participant overlap — reported overlap or reuse. [All fields and source pointers](field-checks.csv)
 
 Published Duke protocol **Pro00006750** · 17 people. [Liu et al. • Table 1, years and IRB protocols](https://pmc.ncbi.nlm.nih.gov/articles/PMC4722633/#Tab1) · [Liu TY (2016)](https://pubmed.ncbi.nlm.nih.gov/26801061/)
@@ -98,6 +109,14 @@ The public expression subset has 24 participants. The H1N1 group in Woods has a 
 
 **Verify wild type** · [Liu et al. • Table 1, years and IRB protocols](https://pmc.ncbi.nlm.nih.gov/articles/PMC4722633/#Tab1) · [Liu TY (2016)](https://pubmed.ncbi.nlm.nih.gov/26801061/) · [HR-VILAGE-3K3M • study metadata](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/blob/c68349578b97af04d1102eac5ad9f30f85362c53/study_meta.csv)
 
+**Selected results by group** · [Assessment method](../docs/bias-audit.md)
+
+| Report | Outcome | Contributing group | Repeat contributors | Risk of bias |
+| --- | --- | --- | --- | --- |
+| [Woods CW 2013](risk-of-bias.html#J043) | Individual blood transcript factor scores over time | Infection only · No assigned vaccine identified | Unresolved | Some concerns |
+
+[Viral-load measurements and limits on clinical linkage](viral-load.md)
+
 **[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — observed repeats · Visit accounting — visits without loss account · Participant overlap — reported overlap or reuse. [All fields and source pointers](field-checks.csv)
 
 Published Duke protocol **Pro00018132** · 24 people. [Liu et al. • Table 1, years and IRB protocols](https://pmc.ncbi.nlm.nih.gov/articles/PMC4722633/#Tab1) · [Liu TY (2016)](https://pubmed.ncbi.nlm.nih.gov/26801061/)
@@ -159,6 +178,8 @@ Liu lists 19 profiled participants in DEE4. Do not assign the older combined H1N
 
 **Verify wild type** · [Liu et al. • Table 1, years and IRB protocols](https://pmc.ncbi.nlm.nih.gov/articles/PMC4722633/#Tab1) · [Liu TY (2016)](https://pubmed.ncbi.nlm.nih.gov/26801061/) · [HR-VILAGE-3K3M • study metadata](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/blob/c68349578b97af04d1102eac5ad9f30f85362c53/study_meta.csv)
 
+[Viral-load measurements and limits on clinical linkage](viral-load.md)
+
 **[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — observed repeats · Visit accounting — visits without loss account · Participant overlap — reported overlap or reuse. [All fields and source pointers](field-checks.csv)
 
 Published Duke protocol **Pro00019238** · 19 people. [Liu et al. • Table 1, years and IRB protocols](https://pmc.ncbi.nlm.nih.gov/articles/PMC4722633/#Tab1) · [Liu TY (2016)](https://pubmed.ncbi.nlm.nih.gov/26801061/)
@@ -204,6 +225,14 @@ Aminian uses GSE73072, including non-influenza groups. A prediction split adds n
 The DEE5 profile count agrees with the treatment report. The separate nasal protein and small-RNA analyses require subset confirmation.
 
 **Verify wild type** · [Liu et al. • Table 1, years and IRB protocols](https://pmc.ncbi.nlm.nih.gov/articles/PMC4722633/#Tab1) · [Liu TY (2016)](https://pubmed.ncbi.nlm.nih.gov/26801061/) · [HR-VILAGE-3K3M • study metadata](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/blob/c68349578b97af04d1102eac5ad9f30f85362c53/study_meta.csv)
+
+**Selected results by group** · [Assessment method](../docs/bias-audit.md)
+
+| Report | Outcome | Contributing group | Repeat contributors | Risk of bias |
+| --- | --- | --- | --- | --- |
+| [Burke TW 2017](risk-of-bias.html#J019) | Change in upper airway protein expression | Infection only · No assigned vaccine identified | Unresolved | Some concerns |
+
+[Viral-load measurements and limits on clinical linkage](viral-load.md)
 
 **[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — observed repeats · Visit accounting — visits without loss account · Participant overlap — reported overlap or reuse. [All fields and source pointers](field-checks.csv)
 
@@ -261,6 +290,16 @@ Retain vaccination status. The HR extract has 22 participants. Distinguish the m
 
 **Verify wild type** · [NCT00993083](https://clinicaltrials.gov/study/NCT00993083)
 
+**Selected results by group** · [Assessment method](../docs/bias-audit.md)
+
+| Report | Outcome | Contributing group | Repeat contributors | Risk of bias |
+| --- | --- | --- | --- | --- |
+| [Lillie PJ 2012](risk-of-bias.html#J058) | Repeated clinical symptom history | Infection only · Unvaccinated controls | Unresolved | High risk |
+| [Lillie PJ 2012](risk-of-bias.html#J032) | Change in antigen-specific T-cell response | Vaccination then infection · Vaccine recipients only | 11 | Some concerns |
+| [Powell TJ 2013](risk-of-bias.html#J064) | Change in antigen-specific CD8 T-cell frequency | Vaccination then infection · Selected vaccinated subgroup | Unresolved | Some concerns |
+
+[Viral-load measurements and limits on clinical linkage](viral-load.md)
+
 **[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — observed repeats · Visit accounting — visits without loss account · Participant overlap — possible overlap. [All fields and source pointers](field-checks.csv)
 
 HR-VILAGE `GSE61754` has 22 subject entries and 88 observations. [HR-VILAGE-3K3M • study metadata](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/blob/c68349578b97af04d1102eac5ad9f30f85362c53/study_meta.csv)
@@ -309,6 +348,15 @@ The 19-gene model was developed in this programme. Its 108 GEO samples occupy 10
 
 **Wild-type wording** · [Watson JM (2015)](https://pubmed.ncbi.nlm.nih.gov/25645025/)
 
+**Selected results by group** · [Assessment method](../docs/bias-audit.md)
+
+| Report | Outcome | Contributing group | Repeat contributors | Risk of bias |
+| --- | --- | --- | --- | --- |
+| [Gould VMW 2017](risk-of-bias.html#J048) | Change in serum IgA | Infection only · No assigned vaccine identified | Unresolved | Indeterminate |
+| [Muller J 2017](risk-of-bias.html#C094) | Daily symptom sum across 16 items | Infection only · No assigned vaccine identified | 21 | Some concerns |
+
+[Viral-load measurements and limits on clinical linkage](viral-load.md)
+
 **[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — observed repeats · Visit accounting — visits without loss account · Participant overlap — reported overlap or reuse. [All fields and source pointers](field-checks.csv)
 
 HR-VILAGE `GSE90732` has 21 subject entries and 108 observations. [HR-VILAGE-3K3M • study metadata](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/blob/c68349578b97af04d1102eac5ad9f30f85362c53/study_meta.csv)
@@ -354,6 +402,12 @@ Schott identifies the PROMETHEUS study and cites UK REC 17/LO/0965. Its 38-perso
 
 **Verify wild type** · [Duke CIDDI BioBank](https://medicine.duke.edu/divisions/infectious-diseases/research/institutes-and-labs/center-infectious-disease-diagnostics-1) · [Grzesiak E (2021)](https://pubmed.ncbi.nlm.nih.gov/34586364/) · [Schott et al. • PROMETHEUS analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC9718543/)
 
+**Selected results by group** · [Assessment method](../docs/bias-audit.md)
+
+| Report | Outcome | Contributing group | Repeat contributors | Risk of bias |
+| --- | --- | --- | --- | --- |
+| [Grzesiak E 2021](risk-of-bias.html#J052) | Repeated wearable physiology | Infection only · No assigned vaccine identified | Unresolved | Some concerns |
+
 **[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — unclear · Visit accounting — unclear · Participant overlap — reported overlap or reuse. [All fields and source pointers](field-checks.csv)
 
 | Claim | Population | People | Subset of | Applies to | Definition | Sources | Trace |
@@ -385,6 +439,8 @@ Schott names PROMETHEUS and cites the Grzesiak wearable paper. The linked GSE205
 The trial registry names Sigma Plus. Temple and Mehta describe wearable and metabolite analyses. Keep the later combined Imperial data separate until the two registrations can be distinguished.
 
 **Verify wild type** · [NCT04204993](https://clinicaltrials.gov/study/NCT04204993) · [Temple DS (2023)](https://pubmed.ncbi.nlm.nih.gov/35759279/)
+
+[Viral-load measurements and limits on clinical linkage](viral-load.md)
 
 **[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — observed repeats · Visit accounting — visits without loss account · Participant overlap — reported overlap or reuse. [All fields and source pointers](field-checks.csv)
 
@@ -451,6 +507,8 @@ The report distinguishes 42 enrolled and 12 in the paired CD8 analysis. In GEO t
 
 **Verify wild type** · [NCT02755948](https://clinicaltrials.gov/study/NCT02755948)
 
+[Viral-load measurements and limits on clinical linkage](viral-load.md)
+
 **[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — observed repeats · Visit accounting — visits and quantified losses · Participant overlap — possible overlap. [All fields and source pointers](field-checks.csv)
 
 | Claim | Population | People | Subset of | Applies to | Definition | Sources | Trace |
@@ -490,6 +548,14 @@ Papargyris combines participants from NCT02755948 and NCT04204993. The former al
 Papargyris combines two sequential studies. This record holds shared releases until the allocation of participants to each study is known.
 
 **Resolve parent** · [NCT02755948](https://clinicaltrials.gov/study/NCT02755948) · [NCT04204993](https://clinicaltrials.gov/study/NCT04204993) · [Papargyris L (2026)](https://pubmed.ncbi.nlm.nih.gov/42387215/) · [Rosenheim J (2024)](https://pubmed.ncbi.nlm.nih.gov/39616162/) · [Rosenheim et al. • H3N2 analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC11608262/) · [Papargyris et al. • access statement](https://pmc.ncbi.nlm.nih.gov/articles/PMC13375583/)
+
+**Selected results by group** · [Assessment method](../docs/bias-audit.md)
+
+| Report | Outcome | Contributing group | Repeat contributors | Risk of bias |
+| --- | --- | --- | --- | --- |
+| [Papargyris L 2026](risk-of-bias.html#J029) | Repeated blood immune-cell profiles | Infection only · No assigned vaccine identified | 18 | Some concerns |
+
+[Viral-load measurements and limits on clinical linkage](viral-load.md)
 
 **[AI source checks](appraisals.md)** · Report identity — ambiguous parent or multiple studies · Repeated host measurements — observed repeats · Visit accounting — visits and quantified losses · Participant overlap — reported overlap or reuse. [All fields and source pointers](field-checks.csv)
 
@@ -550,6 +616,15 @@ Mehta cites the Temple H3N2 study for a targeted plasma metabolite analysis. Ros
 The 145 randomized, 118 entering challenge and 114 bulk contributors differ. Wang and Schuetter name FLU010. The linked chromatin, methylation and small-RNA subsets may overlap. A crosswalk between visits, Dryad and assay files is needed.
 
 **Verify wild type** · [NCT03883113](https://clinicaltrials.gov/study/NCT03883113)
+
+**Selected results by group** · [Assessment method](../docs/bias-audit.md)
+
+| Report | Outcome | Contributing group | Repeat contributors | Risk of bias |
+| --- | --- | --- | --- | --- |
+| [Goldstein N 2021](risk-of-bias.html#J050) | Change in wrist-recorded physiology | Both arms, reported separately · Monitoring subset across both groups | 116 | Some concerns |
+| [Thistlethwaite W 2025](risk-of-bias.html#C174) | Change in single-cell blood gene expression in Figure 1C | Infection only · Placebo only | Unresolved | Indeterminate |
+
+[Viral-load measurements and limits on clinical linkage](viral-load.md)
 
 **[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — observed repeats · Visit accounting — visits without loss account · Participant overlap — reported overlap or reuse. [All fields and source pointers](field-checks.csv)
 
@@ -625,6 +700,14 @@ One of two protocols contributing leukocyte expression. Seven people later took 
 
 **Wild-type wording** · [Memoli MJ (2015)](https://pubmed.ncbi.nlm.nih.gov/25416753/)
 
+**Selected results by group** · [Assessment method](../docs/bias-audit.md)
+
+| Report | Outcome | Contributing group | Repeat contributors | Risk of bias |
+| --- | --- | --- | --- | --- |
+| [Walters KA 2019](risk-of-bias.html#J020) | Change in blood gene expression | Infection only · No assigned vaccine identified | 83 | Some concerns |
+
+[Viral-load measurements and limits on clinical linkage](viral-load.md)
+
 **[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — observed repeats · Visit accounting — visits without loss account · Participant overlap — reported overlap or reuse. [All fields and source pointers](field-checks.csv)
 
 | Claim | Population | People | Subset of | Applies to | Definition | Sources | Trace |
@@ -674,6 +757,17 @@ Chakraborty identifies NCT01646138 for the experimental influenza samples. Keep 
 The primary report distinguishes 74 enrolled, 71 challenged and 65 in the main analysis. The diary report describes symptoms in 61 of 65. Some volunteers returned from P0014. Later P0016 reports cite this registration in conflict with their study dates.
 
 **Wild-type wording** · [Memoli MJ (2016)](https://pubmed.ncbi.nlm.nih.gov/27094330/)
+
+**Selected results by group** · [Assessment method](../docs/bias-audit.md)
+
+| Report | Outcome | Contributing group | Repeat contributors | Risk of bias |
+| --- | --- | --- | --- | --- |
+| [Memoli MJ 2016](risk-of-bias.html#J017) | Change in serum HAI antibody titre | Infection only · No assigned vaccine identified | Unresolved | Some concerns |
+| [Walters KA 2019](risk-of-bias.html#J020) | Change in blood gene expression | Infection only · No assigned vaccine identified | 83 | Some concerns |
+| [Park JK 2018](risk-of-bias.html#J036) | Change in anti-stalk antibody titre | Infection only · No assigned vaccine identified | 65 | Some concerns |
+| [Han A 2018](risk-of-bias.html#J037) | Daily FLU-PRO symptom severity | Infection only · No assigned vaccine identified | Unresolved | Some concerns |
+
+[Viral-load measurements and limits on clinical linkage](viral-load.md)
 
 **[AI source checks](appraisals.md)** · Report identity — conflicting identity · Repeated host measurements — observed repeats · Visit accounting — visits and quantified losses · Participant overlap — reported overlap or reuse. [All fields and source pointers](field-checks.csv)
 
@@ -731,6 +825,15 @@ The analysis includes selected participants from four earlier NIH trials. See th
 The study dates and protocol 19-I-0058 favor NCT03845231. Both papers cite NCT01971255, which ended in 2015. Keep the assignment provisional and verify Olink file availability separately.
 
 **Verify wild type** · [NCT03845231](https://clinicaltrials.gov/study/NCT03845231)
+
+**Selected results by group** · [Assessment method](../docs/bias-audit.md)
+
+| Report | Outcome | Contributing group | Repeat contributors | Risk of bias |
+| --- | --- | --- | --- | --- |
+| [Walters KA 2025](risk-of-bias.html#J013) | Change in the serum protein profile | Mixed or pooled arms · Both groups in the serum analysis | Unresolved | Some concerns |
+| [Bean R 2024](risk-of-bias.html#C200) | Change in serum neuraminidase-inhibition titre | Vaccination then infection · Vaccinated cohort only | Unresolved | Indeterminate |
+
+[Viral-load measurements and limits on clinical linkage](viral-load.md)
 
 **[AI source checks](appraisals.md)** · Report identity — conflicting identity · Repeated host measurements — observed repeats · Visit accounting — visits and quantified losses · Participant overlap — possible overlap. [All fields and source pointers](field-checks.csv)
 
@@ -808,6 +911,14 @@ Ortiz reports 76 challenged across sites. No site-specific denominator is inferr
 Rahil reports 35 volunteers and 381 profiles. Study A in the later two-study analysis reuses this cohort.
 
 **Registry wording** · [NCT04106817](https://clinicaltrials.gov/study/NCT04106817)
+
+**Selected results by group** · [Assessment method](../docs/bias-audit.md)
+
+| Report | Outcome | Contributing group | Repeat contributors | Risk of bias |
+| --- | --- | --- | --- | --- |
+| [Rahil Z 2020](risk-of-bias.html#J060) | Serial peripheral immune-cell profiles | Infection only · No assigned vaccine identified | 35 | Some concerns |
+
+[Viral-load measurements and limits on clinical linkage](viral-load.md)
 
 **[AI source checks](appraisals.md)** · Report identity — ambiguous parent or multiple studies · Repeated host measurements — observed repeats · Visit accounting — visits without loss account · Participant overlap — reported overlap or reuse. [All fields and source pointers](field-checks.csv)
 
@@ -935,6 +1046,12 @@ Only the challenged donors meet the exposure criterion. The trial and its later 
 
 **Verify wild type** · [NCT01710111](https://clinicaltrials.gov/study/NCT01710111)
 
+**Selected results by group** · [Assessment method](../docs/bias-audit.md)
+
+| Report | Outcome | Contributing group | Repeat contributors | Risk of bias |
+| --- | --- | --- | --- | --- |
+| [Bueno de Mesquita PJ 2021](risk-of-bias.html#J007) | Symptom scores during early follow-up | Infection only · No assigned vaccine identified | Unresolved | Some concerns |
+
 **[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — observed repeats · Visit accounting — visits and quantified losses · Participant overlap — reported overlap or reuse. [All fields and source pointers](field-checks.csv)
 
 | Claim | Population | People | Subset of | Applies to | Definition | Sources | Trace |
@@ -1006,6 +1123,12 @@ The paper describes 52 challenged adults and 35 controls. Confirm the parent coh
 
 **Resolve identity** · [Ramos-Sevillano E (2019)](https://pubmed.ncbi.nlm.nih.gov/30445563/)
 
+**Selected results by group** · [Assessment method](../docs/bias-audit.md)
+
+| Report | Outcome | Contributing group | Repeat contributors | Risk of bias |
+| --- | --- | --- | --- | --- |
+| [Ramos-Sevillano E 2019](risk-of-bias.html#J024) | Daily symptom recording and illness classification | Infection only · No assigned vaccine identified | Unresolved | Some concerns |
+
 **[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — unclear · Visit accounting — visits and quantified losses · Participant overlap — unclear. [All fields and source pointers](field-checks.csv)
 
 | Claim | Population | People | Subset of | Applies to | Definition | Sources | Trace |
@@ -1036,6 +1159,12 @@ The programme, investigators and counts are consistent with a subset of EMIT. Th
 Distinct subreports share STUDY00000083. Pair each Rouphael and Vargas-Maldonado preprint with its article and read the Shetty correction. Resolve sample overlap within the registry before counting participants. The restricted Emory deposit is an unresolved lead. Figshare collection 7265209 contains an already indexed item.
 
 **Verify wild type** · [NCT05332899](https://clinicaltrials.gov/study/NCT05332899)
+
+**Selected results by group** · [Assessment method](../docs/bias-audit.md)
+
+| Report | Outcome | Contributing group | Repeat contributors | Risk of bias |
+| --- | --- | --- | --- | --- |
+| [Shetty N 2024](risk-of-bias.html#C071) | Daily FLU-PRO symptom profile | Infection only · No assigned vaccine identified | 8 | Some concerns |
 
 **[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — observed repeats · Visit accounting — visits without loss account · Participant overlap — possible overlap. [All fields and source pointers](field-checks.csv)
 
@@ -1139,6 +1268,12 @@ Uses the early FLU-v trial and comparison groups. NCT01226758 identifies one con
 Separate from the earlier H3N2 FLU-v study. The efficacy denominator differs from registry enrollment.
 
 **Verify wild type** · [NCT03180801](https://clinicaltrials.gov/study/NCT03180801)
+
+**Selected results by group** · [Assessment method](../docs/bias-audit.md)
+
+| Report | Outcome | Contributing group | Repeat contributors | Risk of bias |
+| --- | --- | --- | --- | --- |
+| [Pleguezuelos O 2020](risk-of-bias.html#J022) | FLU-PRO symptom severity during follow-up | Both arms, reported separately · Vaccine and placebo groups | Unresolved | Indeterminate |
 
 **[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — unclear · Visit accounting — visits without loss account · Participant overlap — unclear. [All fields and source pointers](field-checks.csv)
 
@@ -1248,6 +1383,12 @@ The analysis includes selected participants from four earlier NIH trials. See th
 The report combines two studies under one registration. Retain as a study family until separate cohort keys are confirmed.
 
 **Verify wild type** · [NCT02522754](https://clinicaltrials.gov/study/NCT02522754)
+
+**Selected results by group** · [Assessment method](../docs/bias-audit.md)
+
+| Report | Outcome | Contributing group | Repeat contributors | Risk of bias |
+| --- | --- | --- | --- | --- |
+| [Lambkin-Williams R 2016](risk-of-bias.html#C220) | Serum seroconversion after challenge | Mixed or pooled arms · Both assignments contribute | Unresolved | Indeterminate |
 
 **[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — observed repeats · Visit accounting — visits without loss account · Participant overlap — unclear. [All fields and source pointers](field-checks.csv)
 
@@ -1569,6 +1710,12 @@ Nasal immune gene expression was assessed. Confirm the platform, matrix release 
 Registry participant flow shows 104 started, 101 entered the second period and 99 completed it. The paper reports 99 per protocol. The matching totals alone cannot establish identical membership.
 
 **Verify wild type** · [NCT05507567](https://clinicaltrials.gov/study/NCT05507567)
+
+**Selected results by group** · [Assessment method](../docs/bias-audit.md)
+
+| Report | Outcome | Contributing group | Repeat contributors | Risk of bias |
+| --- | --- | --- | --- | --- |
+| [Kitson G 2025](risk-of-bias.html#J044) | Peak total symptom score from serial assessments | Infection only · Active treatment and placebo | Unresolved | Some concerns |
 
 **[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — observed repeats · Visit accounting — visits without loss account · Participant overlap — unclear. [All fields and source pointers](field-checks.csv)
 
@@ -3074,6 +3221,12 @@ The Common Cold Project documents a 2000–2004 study with 38 influenza particip
 These reports describe nasal, circulating or urinary host measurements. Map their source populations before treating the studies as independent. The systemic immune analysis and IL-10 analysis may use subsets. The leukotriene paper also includes other respiratory infections.
 
 **Resolve identity** · [Gentile D (1998)](https://pubmed.ncbi.nlm.nih.gov/9729523/) · [Gentile DA (2001)](https://pubmed.ncbi.nlm.nih.gov/11770697/)
+
+**Selected results by group** · [Assessment method](../docs/bias-audit.md)
+
+| Report | Outcome | Contributing group | Repeat contributors | Risk of bias |
+| --- | --- | --- | --- | --- |
+| [Gentile DA 1999](risk-of-bias.html#J039) | Change in IL-10 response by allergy history | Infection only · No assigned vaccine identified | 25 | Some concerns |
 
 **[AI source checks](appraisals.md)** · Report identity — ambiguous parent or multiple studies · Repeated host measurements — observed repeats · Visit accounting — visits without loss account · Participant overlap — unclear. [All fields and source pointers](field-checks.csv)
 

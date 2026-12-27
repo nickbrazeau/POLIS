@@ -378,6 +378,12 @@ class Output(unittest.TestCase):
             self.assertTrue(rows)
             self.assertEqual(build.as_csv(tuple(rows[0]), rows), self.files[f'catalog/{name}.csv'])
         self.assertEqual(embedded.pop('host_collection'),json.loads(self.files['catalog/host-coverage.json']))
+        bias = embedded.pop('bias_review')
+        self.assertEqual(bias['edition'], DATA['snapshot']['bias_version'])
+        for field, name in [('reports', 'risk-of-bias'), ('viral_load', 'viral-load'),
+                            ('flu010_annotations', 'flu010-annotations')]:
+            rows = bias[field]
+            self.assertEqual(build.as_csv(list(rows[0]), rows), self.files['catalog/' + name + '.csv'])
         clinical = embedded.pop('controlled_review')
         self.assertEqual(clinical['edition'], DATA['snapshot']['controlled_version'])
         for field, table in [('queue','screening'),('higher_confidence','shortlist'),('conflicts','conflicts')]:

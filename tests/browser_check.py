@@ -168,6 +168,112 @@ def verify_controlled_review(page, width):
             assert target.fragment and page.locator('[id="' + target.fragment + '"]').count() == 1, href
 
 
+def verify_outcomes(page, width):
+    """Keep historical filters separate and make the actual analysis easy to find and export."""
+    page.goto(CATALOG + '#bias')
+    assert page.locator('#tabs [aria-current]').get_attribute('data-tab') == 'bias'
+
+    def count(n):
+        assert int(page.locator('#counter b').inner_text()) == n
+
+    count(31)
+    page.locator('#filter1').select_option('Original infection panel')
+    count(19)
+    page.locator('#filter0').select_option('Infection only')
+    count(18)
+    page.locator('#filter1').select_option(index=0)
+    count(21)
+    page.locator('#search').fill('40966076')
+    count(1)
+    results = page.locator('#results')
+    assert 'Placebo only' in results.inner_text() and 'Infection only' in results.inner_text()
+    assert results.locator('a[href="risk-of-bias.html#C174"]').count() == 1
+    assert 'Indeterminate' in results.inner_text()
+    if width == 1390:
+        with page.expect_download() as event:
+            page.locator('#export').click()
+        with event.value.path().open(encoding='utf-8-sig', newline='') as handle:
+            row, = csv.DictReader(handle)
+        assert (row['pmid'], row['result_code'], row['repeat_people']) == ('40966076', 'I', '')
+        assert row['parent_design'] == 'Randomized vaccine trial'
+        assert row['study_ids'] == 'P0013'
+    page.locator('#reset').click()
+    page.locator('#filter1').select_option('Earlier shortlist')
+    count(3)
+    page.locator('#filter2').select_option('Some concerns')
+    count(3)
+    page.locator('#tabs [data-tab="review"]').click()
+    page.locator('#search').fill('40966076')
+    page.locator('#filter13').select_option('Infection only')
+    count(1)
+    assert 'Repeat count unresolved' in results.inner_text()
+    page.locator('#tabs [data-tab="files"]').click()
+    page.locator('#search').fill('GSE299820')
+    assert 'No verified numeric link' in results.inner_text()
+    page.goto(CATALOG + '#P0013')
+    assert page.locator('#detail').is_visible()
+    assert 'Placebo only' in page.locator('#detailBody').inner_text()
+    assert 'Monitoring subset across both groups' in page.locator('#detailBody').inner_text()
+    page.locator('#close').click()
+
+    path = (ROOT / 'catalog/risk-of-bias.html').as_uri()
+    page.goto(path)
+
+    def reviewed(n):
+        assert page.locator('#results article:visible').count() == n
+        assert page.locator('#count').inner_text().startswith(str(n) + ' of 31 ')
+        assert page.evaluate('document.documentElement.scrollWidth <= window.innerWidth + 1'), width
+
+    reviewed(31)
+    page.locator('#panel').select_option('Core')
+    reviewed(25)
+    page.locator('#panel').select_option('infection')
+    reviewed(19)
+    page.locator('#exposure').select_option('I')
+    reviewed(18)
+    page.locator('#grade').select_option('H')
+    reviewed(1)
+    page.locator('#query').fill('40966076')
+    reviewed(0)
+    assert page.locator('#empty').is_visible()
+    page.locator('.callout [href="#C174"]').click()
+    case = page.locator('article:has(#C174) details.case[open]')
+    case.wait_for(state='visible')
+    reviewed(31)
+    assert 'Repeat count unresolved' in case.inner_text()
+    assert 'Table S1' in case.inner_text() and '21 single-cell RNA samples' in case.inner_text()
+    assert 'Four vaccinated comparators' in case.inner_text()
+    assert case.locator('.domains li').count() == 6
+    case.locator('.inner summary').first.click()
+    assert case.locator('tbody tr:visible').count() == 12
+    page.locator('#query').fill('P0013')
+    reviewed(2)
+    page.locator('#query').fill('FLU010 40966076')
+    reviewed(1)
+    page.locator('#reset').click()
+    page.locator('#priority').select_option('Verify first')
+    reviewed(2)
+    page.locator('#reset').click()
+    page.locator('#toggle').click()
+    assert page.locator('.case[open]').count() == 31
+    page.evaluate("document.querySelectorAll('details').forEach(d => d.open = true)")
+    assert page.locator('.case tbody tr:visible').count() == 330
+    assert page.locator('.domains li:visible').count() == 186
+    reviewed(31)
+    page.locator('#toggle').click()
+    assert page.locator('.case[open]').count() == 0
+    page.goto(path + '#viral-load')
+    assert page.locator('.assays li:visible').count() == 11
+    section = page.locator('section:has(#viral-load)')
+    assert '3,179' in section.inner_text()
+    assert section.locator('a[href="flu010-annotations.csv"]').count() == 1
+    assert '44 submitted records' in section.inner_text()
+    page.goto(path + '#J048')
+    clarified = page.locator('article:has(#J048) details.case[open]')
+    clarified.wait_for(state='visible')
+    assert '20% threshold' in clarified.text_content()
+
+
 def verify_citation_queue(page, width):
     """The self-contained queue must work with no network or earlier tab."""
     page.goto((ROOT / 'catalog/citation-queue.html').as_uri())
@@ -965,6 +1071,7 @@ def main():
                 verify(page, w, deep=w == 1390)
                 verify_citation_queue(page, w)
                 verify_controlled_review(page, w)
+                verify_outcomes(page, w)
             assert not issues, issues
             print(f'Passed offline browser checks at {w} × {h}.', flush=True)
             context.close()

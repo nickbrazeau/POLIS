@@ -1,0 +1,32 @@
+item,parent_design,study_context,target_group,other_groups
+J007,Controlled infection,,No assigned vaccine identified,
+J013,Mixed study vaccination,"NIH 2019 cohort, exact registry unsettled",Both groups in the serum analysis,Some comparisons by vaccination. Full separation unclear.
+J017,Controlled infection,,No assigned vaccine identified,
+J019,Controlled infection,,No assigned vaccine identified,
+J020,Controlled infection,,No assigned vaccine identified,
+J024,Controlled infection,,No assigned vaccine identified,
+J029,Controlled infection,,No assigned vaccine identified,
+J036,Controlled infection,,No assigned vaccine identified,
+J037,Controlled infection,,No assigned vaccine identified,
+J039,Controlled infection,,No assigned vaccine identified,
+J043,Controlled infection,,No assigned vaccine identified,
+J044,Nonvaccine trial,Preventive medication,Active treatment and placebo,This grouping does not imply a completely untreated population.
+J047,Two studies,External validation in the Huang cohort,Validation series only,Oxford derivation includes both vaccine and control participants.
+J048,Two studies,First study for the serum change,No assigned vaccine identified,Another trial supplied controls for other endpoints.
+J052,Controlled infection,,No assigned vaccine identified,
+J058,Vaccine and comparison groups,Oxford,Unvaccinated controls,Restrict to influenza. Selection of symptomatic participants affects inference.
+J060,Controlled infection,,No assigned vaccine identified,
+J066,Controlled infection,,No assigned vaccine identified,
+J069,Controlled infection,,No assigned vaccine identified,
+J022,Randomized vaccine trial,FLU-V,Vaccine and placebo groups,The later phase excludes some randomized participants.
+J032,Vaccine and comparison groups,Oxford,Vaccine recipients only,Controls and pilot participants are outside the selected group.
+J050,Randomized vaccine trial,FLU010,Monitoring subset across both groups,Arm-specific comparisons and analyses by illness status coexist.
+J064,Vaccine and comparison groups,Oxford,Selected vaccinated subgroup,Controls are described separately.
+C071,Controlled infection,,No assigned vaccine identified,
+C094,Controlled infection,,No assigned vaccine identified,
+M051,Vaccine and comparison groups,"Potter, possible shared controls",Vaccine and matched controls,Uncertain paired denominators. Check possible overlap before using either paper.
+C174,Randomized vaccine trial,FLU010,Placebo only,Four vaccinated single-cell comparators are outside the ten-person result. Other assays include vaccine recipients.
+C182,Vaccine and comparison groups,"Potter, possible shared controls",Vaccine and matched controls,Uncertain paired denominators. Check possible overlap before using either paper.
+C200,Vaccine and comparison groups,"NIH 2019 cohort, exact registry unsettled",Vaccinated cohort only,Sequential allocation and a separate unvaccinated group.
+C220,Two vaccine trials,Pooled clinical reporting,Both assignments contribute,Clinical outcomes by group do not establish a separate seroconversion result by arm.
+C009,Prior immunization,Boundary case,No verified result,The infection-phase antibody result was not established.

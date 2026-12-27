@@ -1,5 +1,7 @@
 # How POLIS reviews the evidence
 
+The [outcome review](../../docs/bias-audit.md) has a [separate archive](history/2026-12-27.3/bias/freeze.json) and a [later FLU010 assessment](history/2026-12-27.3/bias/supplement/set6/final.json). Use the [current outcome table](../../catalog/risk-of-bias.csv) for selected groups and bias judgments. Earlier review ledgers retain their original denominators and classifications.
+
 This folder is the **audit trail** for the public [study catalog](../studies.csv). It connects searches, citations, registrations and deposits to the claims in [data](../README.md). It also records the questions still open. The folder contains public metadata and aggregate checks. Reviewer worksheets, downloaded article text and participant data are kept out of the repository.
 
 ## Which search is current?

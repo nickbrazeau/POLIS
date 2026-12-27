@@ -3,9 +3,11 @@
 
 [All source listings](host-inventory.csv) · [First file](host-sources.md) · [Supplement](host-extension.md) · [Pairing checks](host-appraisals.csv)
 
-**2026-12-27.2** · [Download the list](shortlist.csv) · [Sample counts](../data/review/sample_sheets.csv) · [How the list was made](../docs/ai-screening.md) · [All records](screening.csv)
+**2026-12-27.3** · [Download the list](shortlist.csv) · [Sample counts](../data/review/sample_sheets.csv) · [How the list was made](../docs/ai-screening.md) · [All records](screening.csv)
 
 This list prioritizes visit coverage. The original reading order predates the later checks. AI agents made the decisions. No person has checked them.
+
+Check [risk of bias by outcome](risk-of-bias.html) and [viral-load coverage](viral-load.md) separately from expression file coverage.
 
 The report check set aside **6 of 13 papers**. **2 series** have any sample rows with [paired support](confirmation.md#link-to-the-expression-file). Both checks can use the same paper. The study or registration can remain uncertain. A dash means no sample comparison. Zero means there was a comparison and no rows met the specified criteria.
 
@@ -75,7 +77,7 @@ The study groups are traceable enough to start with.
 - **Later report check** · set aside. Population check · outside comparison.
 - **Later deposit check** · supported. Population check · mixed population.
 - **Paired sample rows** · 0. All six checks · 0.
-- **Context** · P0001 direct identification, controlled infection. P0002 direct identification, controlled infection. P0003 direct identification, controlled infection. P0004 direct identification, controlled infection.
+- **Earlier study and registration** · P0001 direct identification, controlled infection. P0002 direct identification, controlled infection. P0003 direct identification, controlled infection. P0004 direct identification, controlled infection.
 - **Check.** Keep the four groups (DEE2 to DEE5) separate. Verify wild-type status and overlap with earlier releases, especially GSE52428.
 - **Series.** 81 labels from a sample field. 1,700 person visits in 1,700 rows.
 - **People reported.** Profiled 17 (C002), Profiled 24 (C006), Profiled 19 (C009), Profiled 21 (C011).
@@ -90,7 +92,8 @@ The study groups are traceable enough to start with.
 - **Later report check** · supported. Population check · same pathway.
 - **Later deposit check** · supported. Population check · same pathway.
 - **Paired sample rows** · 0. All six checks · 0.
-- **Context** · P0006 direct identification, controlled infection. NCT02014870 outside comparison.
+- **Earlier study and registration** · P0006 direct identification, controlled infection. NCT02014870 outside comparison.
+- **Later outcome review** · [Daily symptom sum across 16 items](risk-of-bias.html#C094) · Infection only · Some concerns. The initial diary cohort underwent influenza challenge with no assigned vaccine described. Selected training observations and external validation studies cover different parts of the analysis. This result may use a separate dataset.
 - **Check.** Verify how 21 profiled labels relate to 29 challenged adults. Resolve three extra rows and keep the two validation groups separate.
 - **Series.** 21 labels from a sample field. 105 person visits in 108 rows.
 - **People reported.** Profiled 21 (C015), Challenged 29 (C016).
@@ -105,7 +108,8 @@ The study groups are traceable enough to start with.
 - **Later report check** · set aside. Population check · outside comparison.
 - **Later deposit check** · supported. Population check · different pathway.
 - **Paired sample rows** · 0. All six checks · 0.
-- **Context** · P0005 direct identification, vaccine then infection.
+- **Earlier study and registration** · P0005 direct identification, vaccine then infection.
+- **Later outcome review** · [Serial blood expression classification](risk-of-bias.html#J047) · Infection only · Some concerns. The external Huang series follows 17 volunteers classified by symptoms. One passage calls it a vaccine study, but no vaccination assignment is described for those volunteers. The explicit vaccine groups belong to the Oxford discovery study. This result may use a separate dataset.
 - **Check.** Check title-derived subject codes and prior vaccination groups. Assess the infection period separately.
 - **Series.** 22 labels from a sample title. 88 person visits in 88 rows.
 - **People reported.** Challenged 22 (C014).
@@ -124,7 +128,8 @@ The series shows repeated visits. Settle who belongs to which study or group fir
 - **Later report check** · supported. Population check · same pathway.
 - **Later deposit check** · diagnostic only. Population check · outside comparison.
 - **Paired sample rows** · 0. All six checks · 0.
-- **Context** · P0014 direct identification, controlled infection. P0015 conflicting identity, controlled infection. NCT01646138 outside comparison. NCT01971255 set aside (repeats unclear).
+- **Earlier study and registration** · P0014 direct identification, controlled infection. P0015 conflicting identity, controlled infection. NCT01646138 outside comparison. NCT01971255 set aside (repeats unclear).
+- **Later outcome review** · [Change in blood gene expression](risk-of-bias.html#J020) · Infection only · Some concerns. Two influenza challenge cohorts contributed to the combined expression series measured against personal baselines. Antibody levels reflect existing immunity. Neither cohort has a reported vaccine assignment. This result may use a separate dataset.
 - **Check.** Separate episodes and check whether the seven known returners contributed to this series. Explain eight extra sample rows.
 - **Series.** 83 labels from a sample title. 406 person visits in 414 rows.
 - **People reported.** Profiled 83 (C030), Repeated 7 (C031).
@@ -139,7 +144,8 @@ The series shows repeated visits. Settle who belongs to which study or group fir
 - **Later report check** · supported. Population check · same pathway.
 - **Later deposit check** · supported. Population check · same pathway.
 - **Paired sample rows** · 116. All six checks · 0.
-- **Context** · P0012 ambiguous parent or multiple studies, mixed groups or studies. NCT02755948 set aside (repeats unclear). NCT04204993 supported.
+- **Earlier study and registration** · P0012 ambiguous parent or multiple studies, mixed groups or studies. NCT02755948 set aside (repeats unclear). NCT04204993 supported.
+- **Later outcome review** · [Repeated blood immune-cell profiles](risk-of-bias.html#J029) · Infection only · Some concerns. Both studies followed infection alone. Clinical outcomes defined the symptomatic group across studies. A smaller subset used for modeling does not determine which participants contributed serial blood profiles. This result may use a separate dataset.
 - **Check.** Reconcile 18 labels with 21 sent for nasal sequencing and 27 challenged. Confirm each study group. Keep the blood series separate.
 - **Series.** 18 labels from a sample field. 119 person visits in 119 rows.
 - **People reported.** Challenged 27 (C022), Sent for sequencing 21 (C023).
@@ -154,7 +160,8 @@ The series shows repeated visits. Settle who belongs to which study or group fir
 - **Later report check** · set aside. Population check · outside comparison.
 - **Later deposit check** · set aside. Population check · outside comparison.
 - **Paired sample rows** · 0. All six checks · 0.
-- **Context** · P0016 conflicting identity, mixed groups or studies.
+- **Earlier study and registration** · P0016 conflicting identity, mixed groups or studies.
+- **Later outcome review** · [Change in the serum protein profile](risk-of-bias.html#J013) · Mixed or pooled arms · Some concerns. The parent study allocated vaccinated and unvaccinated cohorts sequentially. Both contributed to the serum analysis. Some comparisons refer to vaccination status, but separate changes over time by allocation are unclear and reported serum counts vary. This result may use a separate dataset.
 - **Check.** Resolve the registry discrepancy and four missing blood group labels. Three nasal codes change groups. Do not pair tissues.
 - **Series.** 74 labels from a sample title. 336 person visits in 339 rows. 69 labels have at least two visits.
 - **People reported.** Challenged 74 (C034).
@@ -169,7 +176,7 @@ The series shows repeated visits. Settle who belongs to which study or group fir
 - **Later report check** · supported. Population check · unclear population.
 - **Later deposit check** · diagnostic only. Population check · outside comparison.
 - **Paired sample rows** · 0. All six checks · 0.
-- **Context** · P0011 direct identification, controlled infection. NCT02755948 set aside (repeats unclear).
+- **Earlier study and registration** · P0011 direct identification, controlled infection. NCT02755948 set aside (repeats unclear).
 - **Check.** Confirm the 12 description codes. The patient field shows 7 because its numbers restart in the uninfected group. Keep blood, lavage and cell types apart. The registration also covers part of the Imperial report.
 - **Series.** 12 labels from a sample description. 35 person visits in 135 rows.
 - **People reported.** Enrolled 42 (C020), Profiled 12 (C021).
@@ -188,7 +195,8 @@ The data are listed as open, but nobody has confirmed a usable person and visit 
 - **Later report check** · set aside. Population check · outside comparison.
 - **Later deposit check** · set aside. Population check · outside comparison.
 - **Paired sample rows** · —. All six checks · —.
-- **Context** · P0013 direct identification, vaccine then infection. NCT03883113 supported.
+- **Earlier study and registration** · P0013 direct identification, vaccine then infection. NCT03883113 supported.
+- **Later outcome review** · [Change in single-cell blood gene expression in Figure 1C](risk-of-bias.html#C174) · Infection only · Indeterminate. The primary Figure 1C comparison uses placebo recipients. The broader molecular study includes both arms. Tables S1 and S2 distinguish the arms but leave the number of paired contributors unresolved. This result may use a separate dataset.
 - **Check.** Find a person and visit key for the 755 samples. Check the open clinical workbooks at 10.5061/dryad.rr4xgxdgt. The open single-cell deposits share 22 person codes but give no visit.
 - **Series.** No labels counted. Subject key missing.
 - **People reported.** Randomized 145 (C026), Entered challenge 118 (C027), Profiled 114 (C028) · The indexed correction has no abstract. Treat C026 and C027 as provisional until the effect of the correction is established.
@@ -203,7 +211,8 @@ The data are listed as open, but nobody has confirmed a usable person and visit 
 - **Later report check** · supported. Population check · same pathway.
 - **Later deposit check** · unavailable. Population check · outside comparison.
 - **Paired sample rows** · —. All six checks · —.
-- **Context** · P0018 ambiguous parent or multiple studies, controlled infection.
+- **Earlier study and registration** · P0018 ambiguous parent or multiple studies, controlled infection.
+- **Later outcome review** · [Serial peripheral immune-cell profiles](risk-of-bias.html#J060) · Infection only · Some concerns. The blood profiles concern 35 influenza challenge volunteers with no reported vaccine assignment. Missing observations and exclusions for possible new illness affect follow-up coverage within this cohort. This result may use a separate dataset.
 - **Check.** Confirm that FR-FCM-Z2NZ still holds the files and that each file maps to a person and a visit. Keep later reanalyses separate.
 - **Series.** No labels counted. Subject key unverified.
 - **People reported.** Challenged 35 (C037).
@@ -222,7 +231,7 @@ The trial assigned the vaccine and gave no deliberate infection. A new lead has 
 - **Later report check** · set aside. Population check · outside comparison.
 - **Later deposit check** · supported. Population check · same pathway.
 - **Paired sample rows** · 0. All six checks · 0.
-- **Context** · P0098 direct identification, assigned vaccine.
+- **Earlier study and registration** · P0098 direct identification, assigned vaccine.
 - **Check.** Reconcile the 90 randomized children with the smaller profiled subset. Check the visit schedule within each group.
 - **Series.** 82 labels from a sample field. 230 person visits in 230 rows. 81 labels have at least two visits.
 - **People reported.** Randomized 90 (C100).
@@ -237,7 +246,7 @@ The trial assigned the vaccine and gave no deliberate infection. A new lead has 
 - **Later report check** · supported. Population check · mixed population.
 - **Later deposit check** · set aside. Population check · outside comparison.
 - **Paired sample rows** · 0. All six checks · 0.
-- **Context** · P0101 direct identification, assigned vaccine. NCT01910519 supported.
+- **Earlier study and registration** · P0101 direct identification, assigned vaccine. NCT01910519 supported.
 - **Check.** Separate this randomized trial from the seasonal study in the same report. Check the one person without full follow-up.
 - **Series.** 50 labels from a sample field. 384 person visits in 384 rows.
 - **People reported.** Registry enrollment 50.
@@ -252,7 +261,7 @@ The trial assigned the vaccine and gave no deliberate infection. A new lead has 
 - **Later report check** · supported. Population check · same pathway.
 - **Later deposit check** · supported. Population check · same pathway.
 - **Paired sample rows** · 301. All six checks · 0.
-- **Context** · P0102 direct identification, assigned vaccine. NCT03300050 set aside (repeats unclear).
+- **Earlier study and registration** · P0102 direct identification, assigned vaccine. NCT03300050 set aside (repeats unclear).
 - **Check.** Use the three assigned vaccine arms and leave out placebo. Match the profiled people to the randomized groups. The registry does not cite this report.
 - **Series.** 44 labels from a sample title. 308 person visits in 308 rows.
 - **People reported.** Registry enrollment 65.
@@ -267,7 +276,7 @@ The trial assigned the vaccine and gave no deliberate infection. A new lead has 
 - **Later report check** · set aside. Population check · outside comparison.
 - **Later deposit check** · supported. Population check · same pathway.
 - **Paired sample rows** · 0. All six checks · 0.
-- **Context** · P0097 direct identification, unclear.
+- **Earlier study and registration** · P0097 direct identification, unclear.
 - **Check.** Check the exceptions to random assignment. Explain 140 listed samples against 136 analyzed. Titles give 37 people. HR-VILAGE lists 38.
 - **Series.** 37 labels from a sample title. 140 person visits in 140 rows.
 - **People reported.** Assigned 40 (C097), Analyzed 37 (C098).
@@ -286,7 +295,7 @@ A further example with managed or less complete data.
 - **Later report check** · supported. Population check · same pathway.
 - **Later deposit check** · supported. Population check · same pathway.
 - **Paired sample rows** · 0. All six checks · 0.
-- **Context** · P0099 direct identification, assigned vaccine. NCT04110366 set aside (repeats unclear).
+- **Earlier study and registration** · P0099 direct identification, assigned vaccine. NCT04110366 set aside (repeats unclear).
 - **Check.** The trial can still be eligible. One follow-up visit falls below the coverage preference for this round.
 - **Series.** 39 labels from a sample title. 60 person visits in 60 rows. 21 labels have at least two visits.
 - **People reported.** Enrolled 48 (C101), Recruited 40 (C102), Paired measurements 40 (C107).

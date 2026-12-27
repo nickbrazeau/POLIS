@@ -5,6 +5,8 @@
 
 **Discovery found 16/16 infection-only reports coded as original contributions.** It also found 3/3 secondary analyses. The frozen panel thus scored 19/19. Citation tracing added 0. Every report was already known. We could not measure retrieval of previously unseen studies.
 
+The comparison below uses the original classifications. In the [later assessment](risk-of-bias.md), one of the 19 infection reports contains a mixed serum analysis. The later result groups cannot be used as a new validation panel.
+
 ## Test on nominated publications
 
 Three AI selectors submitted 115 nominations covering 71 distinct publications. Independent AI readers assessed each one. A third reader settled nine disagreements before matching. No human reviewed the decisions. Reports with vaccination alone cannot enter the controlled infection denominator.

@@ -14,6 +14,8 @@ The [shortlist](../catalog/controlled-shortlist.csv) contains three reports. The
 | [Muller](https://pubmed.ncbi.nlm.nih.gov/28595644/) · P0006 | The [discovery study](https://clinicaltrials.gov/study/NCT02014870) accounts for 21 people reporting symptoms repeatedly. The other registration covers external validation. | The posted date followed primary completion. Individual participation does not establish completeness of all daily summaries. Keep the separate P0020 validation group out of this count. |
 | [Shetty](https://pubmed.ncbi.nlm.nih.gov/39589151/) · P0024 | Eight people provided repeated symptom reports. [Registration](https://clinicaltrials.gov/study/NCT05332899) preceded the listed start. | The registry still listed recruitment when checked. Eight refers to this report. An [affiliation correction](https://pubmed.ncbi.nlm.nih.gov/41055343/) did not change the count. |
 
+The [later risk-of-bias review](bias-audit.md) covers these three measurements, other nominated reports and separate checks. It retains every earlier vote and selection.
+
 These checks concern reporting and participant attribution. Posting order is a warning about how much can be established prospectively. The review did not compare a prospectively locked analysis plan to each published analysis. It did not formally adjudicate risk of bias or verify study-wide independence, data access, outcome completeness or reuse permission. Registry metadata came from the [dated extraction](../data/review/history/2026-12-27.2/controlled/quality/trials.csv). A live registry can change.
 
 ## Independent checks of public files

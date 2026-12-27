@@ -25,6 +25,7 @@ import citation_coverage
 import citation_report
 import controlled_coverage
 import controlled_report
+import bias_report
 import supplementary_records
 import supplementary_review
 import phases
@@ -64,7 +65,7 @@ def checksums(outputs):
         'data/review/metadata_audit.json',
         'data/review/report_checks.json',
     ]
-    names += ['templates/' + name for name in ('app.js', 'style.css', 'index.html', 'reading.html','citation-queue.html','controlled-quality.html')]
+    names += ['templates/' + name for name in ('app.js', 'style.css', 'index.html', 'reading.html','citation-queue.html','controlled-quality.html','risk-of-bias.html')]
     names += ['LICENSE.md', 'LICENSES/MIT.txt', 'LICENSES/CC-BY-4.0.txt']
     names += [
         '.gitattributes',
@@ -136,6 +137,8 @@ def products(d):
             raise ValueError('Missing collection archive version')
         d['host_collection'] = host_collection.check_published(d, phase_rows)
         supplement.update(host_collection.products(d, phase_rows, d['host_collection']))
+        outcomes, d['bias_review'] = bias_report.products(d, evidence)
+        supplement.update(outcomes)
     out = {
         'README.md': front_page(d, (ROOT / 'README.md').read_text(encoding='utf-8')),
         'catalog/figure-1.svg': svg,

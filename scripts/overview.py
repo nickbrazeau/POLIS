@@ -92,6 +92,14 @@ def report(d, recovery_csv):
                 GENERATED + '# POLIS evidence map at a glance',
                 f'**Edition {version}** · Last main search {date} UTC · [Offline catalog](index.html) · '
                 '[Evidence by POLIS ID](controlled-index.md) · [Verification](../docs/verification.md)',
+                '## Which results should we verify first?',
+                'The [outcome-level appraisal](risk-of-bias.md) covers 25 reports from the requested selections and six separate checks. '
+                'None met the low-risk criteria. Prioritize [Gentile](risk-of-bias.html#J039) for the IL-10 series, '
+                '[Davenport](risk-of-bias.html#J047) for the reused Huang expression series and [Lillie](risk-of-bias.html#J032) for the vaccinated T-cell group. '
+                'Each still has some concerns. [Filter all results](risk-of-bias.html) · [Audit guide](../docs/bias-audit.md)',
+                'The [FLU010 single-cell result](risk-of-bias.html#C174) describes placebo recipients. Vaccinated comparators are separate. The figure and supplement leave the exact paired count unresolved. '
+                'One of the 19 original infection reports, [Walters 2025](risk-of-bias.html#J013), includes both vaccination groups. '
+                'The [viral-load audit](viral-load.md) found studies that measured burden, with no verified numeric values linked to visits in the combined expression file.',
                 '## Which reports have the clearest participant accounting?',
                 "**[Three higher-confidence reports](controlled-quality.md)** link repeated observations to a specific study group. "
                 "Muller and Shetty have separate public workbooks covering 21 and eight source labels respectively. Park reports 65 contributors for a different measure. "
