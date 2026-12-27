@@ -95,7 +95,16 @@ def article(client, key, pmid, *, europe_open=False):
     if not europe_open:
         return result('no machine-readable body' if vv else 'unavailable')
     url = EPMC + key + '/fullTextXML'
-    body = obtain(url, lambda b: ET.fromstring(b))
+    # Check the explicit XML address too when the standard endpoint fails.
+    # Do not label a failed service response a missing article.
+    m, body = client.fetch(url, lambda b: ET.fromstring(b), absent=ABSENT + (500,))
+    notes.append(m)
+    if m['status'] == 500:
+        url += '?format=xml'
+        m, body = client.fetch(url, lambda b: ET.fromstring(b), absent=ABSENT + (500,))
+        notes.append(m)
+        if m['status'] == 500:
+            return result('article service unavailable')
     if body:
         try:
             doc, ids = xml_identity(body, key, pmid)

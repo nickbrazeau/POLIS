@@ -1,0 +1,21 @@
+{
+  "plan": "df79932a7281233f505b2597696be431ff05638d66d8c9e8ae7d3f5e98461b42",
+  "registry": {
+    "utc": "2026-12-27T04:41:48+00:00",
+    "sha256": "048eec5a3f1a745b1b04b5a4627fab0a08b8c534483e18bb239d8638fea434cb",
+    "count": 39
+  },
+  "index": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+FIRST_PDATE%3A%5B1800-01-01+TO+2026-12-26%5D+AND+TITLE_ABS%3Ainfluenza+AND+%28TITLE_ABS%3A%22human+influenza+challenge%22+OR+TITLE_ABS%3A%22influenza+challenge+study%22+OR+TITLE_ABS%3A%22influenza+challenge+studies%22+OR+TITLE_ABS%3A%22influenza+challenge+trial%22+OR+TITLE_ABS%3A%22influenza+human+challenge%22+OR+TITLE_ABS%3A%22controlled+human+influenza%22+OR+TITLE_ABS%3A%22experimental+influenza+in+man%22+OR+TITLE_ABS%3A%22experimental+influenza+in+humans%22+OR+TITLE_ABS%3A%22human+viral+challenge%22+OR+TITLE_ABS%3A%22influenza+infection+in+volunteers%22+OR+TITLE_ABS%3A%22experimental+influenza+in+volunteers%22%29+AND+%28TITLE_ABS%3A%22longitudinal%22+OR+TITLE_ABS%3A%22serial%22+OR+TITLE_ABS%3A%22paired%22+OR+TITLE_ABS%3A%22baseline%22+OR+TITLE_ABS%3A%22follow-up%22+OR+TITLE_ABS%3A%22trajectory%22+OR+TITLE_ABS%3A%22trajectories%22+OR+TITLE_ABS%3A%22daily%22+OR+TITLE_ABS%3A%22within-person%22+OR+TITLE_ABS%3A%22within-subject%22+OR+TITLE_ABS%3A%22repeated%22+OR+TITLE_ABS%3A%22symptom+scores%22+OR+TITLE_ABS%3A%22symptom+diary%22+OR+TITLE_ABS%3A%22wearable%22+OR+TITLE_ABS%3A%22individual+responses%22+OR+TITLE_ABS%3A%22time+course%22+OR+TITLE_ABS%3A%22time+points%22+OR+TITLE_ABS%3A%22before+and+after%22%29&format=json&pageSize=100&resultType=core&cursorMark=%2A",
+      "status": 200,
+      "utc": "2026-12-27T04:41:49+00:00",
+      "sha256": "5724aeb9b6306b2122c340a127baed928e0effe9a2c33a851b7c08f23f8886d4",
+      "failures": []
+    }
+  ],
+  "files": {
+    "registry.csv": "ce7d320d58ac1b0ae0ab546fb33176664e27fff270f94cde4bf6944c301cb0c6",
+    "index.csv": "937861726f707a65f80eb7a332fff5e780bf9660cb88bd9b8aa3f68572ba1b18"
+  }
+}
