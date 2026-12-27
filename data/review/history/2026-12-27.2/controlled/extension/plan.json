@@ -1,0 +1,16 @@
+{
+  "utc": "2026-12-27T04:40:54+00:00",
+  "plan": "bdb5af8f0e0fe4118b6b353973fb6f300467957a5cce46e98fb9017b18428cc7",
+  "panel": "4800b904de27763899be9492d99462d11f628013f9d1092b1388f2ab00461f81",
+  "prior": "698018006ff095a6bc9a9ad6aad30c64d0914229d4f1889f81759669eb0035e8",
+  "metadata": "0cf237ce936311f41a7b1335f554843f63125c0ad1c30f4f7ea3cb9f250405a6",
+  "rule": "6fd3eaaf360830c08d99de43bfca9f6900e6aedfa198ef6c875a97ea7667f1c4",
+  "epmc": "SRC:MED AND FIRST_PDATE:[1800-01-01 TO 2026-12-26] AND TITLE_ABS:influenza AND (TITLE_ABS:\"human influenza challenge\" OR TITLE_ABS:\"influenza challenge study\" OR TITLE_ABS:\"influenza challenge studies\" OR TITLE_ABS:\"influenza challenge trial\" OR TITLE_ABS:\"influenza human challenge\" OR TITLE_ABS:\"controlled human influenza\" OR TITLE_ABS:\"experimental influenza in man\" OR TITLE_ABS:\"experimental influenza in humans\" OR TITLE_ABS:\"human viral challenge\" OR TITLE_ABS:\"influenza infection in volunteers\" OR TITLE_ABS:\"experimental influenza in volunteers\") AND (TITLE_ABS:\"longitudinal\" OR TITLE_ABS:\"serial\" OR TITLE_ABS:\"paired\" OR TITLE_ABS:\"baseline\" OR TITLE_ABS:\"follow-up\" OR TITLE_ABS:\"trajectory\" OR TITLE_ABS:\"trajectories\" OR TITLE_ABS:\"daily\" OR TITLE_ABS:\"within-person\" OR TITLE_ABS:\"within-subject\" OR TITLE_ABS:\"repeated\" OR TITLE_ABS:\"symptom scores\" OR TITLE_ABS:\"symptom diary\" OR TITLE_ABS:\"wearable\" OR TITLE_ABS:\"individual responses\" OR TITLE_ABS:\"time course\" OR TITLE_ABS:\"time points\" OR TITLE_ABS:\"before and after\")",
+  "registry": {
+    "query.cond": "influenza",
+    "query.term": "(\"human challenge\" OR \"influenza challenge\" OR \"controlled human infection\" OR \"human infection model\" OR \"experimental influenza\") AND AREA[StudyFirstPostDate]RANGE[MIN, 12/26/2026]",
+    "filter.overallStatus": "COMPLETED",
+    "fields": "NCTId,StudyFirstPostDate,OverallStatus,ReferencePMID,ReferenceType",
+    "pageSize": 250
+  }
+}
