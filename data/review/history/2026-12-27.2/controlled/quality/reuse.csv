@@ -1,0 +1,7 @@
+item,contribution,separable,accessions,lines,reason
+E34-076,secondary,yes,GSE30550,2|4|5|6|11|12|13,The influenza group is described separately. E56-057 and E78-019 reuse the same public series.
+E34-091,secondary,yes,GSE52428,12|13|14|16,The report uses an existing influenza group from the same series as E78-002. A different series number alone cannot establish independence from GSE30550.
+E56-020,unclear,no,,6|10|21|24|33,The report pools two studies and gives no separate influenza results. It does not establish whether either study adds new observations.
+E56-057,secondary,yes,GSE30550,1|3|4|6|15,The separately described group shares its source with E34-076 and E78-019. The broader list does not identify additional human groups.
+E78-002,secondary,yes,GSE52428,2|3|5|6|9|12|13,The main group matches the grouping in E34-076. The comparison mentions another series but does not establish a separate human group or prove full overlap.
+E78-019,secondary,yes,GSE30550,21|22|27|30|32|33,The public influenza series is distinct from the simulations. Reported group totals differ across passages. Subsets do not add new groups.

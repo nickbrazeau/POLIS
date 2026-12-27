@@ -1,0 +1,11 @@
+item,registry,attribution,lines,reason
+Y005,NCT01971255,supported,5|7|15|21,The report names one study for the group of 65.
+Y008,,unclear,4|12|14|25,The 66 belong to a 2019 group of 74 that postdates the cited study's 2015 primary completion.
+Y010,NCT05332899,supported,3|5|11|19,The abstract and article identify the same study for all eight enrollees.
+Y022,,unclear,22|26|28|42,Two registrations supplied the pooled group of 27 with no study split for the subset of 16.
+Y024,,unclear,11|17|18|20|30,The 13 belong to the group of 21 but the only registration covers a separate group of ten.
+Y026,,reused,20|25|26|27|31|37,The 17 are an independent validation group from GSE30550 and no trial number is given for the main group.
+Y034,NCT02014870,supported,6|11|17|19|22,The abstract links the 21 to the discovery study and the other registration covers external validation.
+Y035,NCT02525055,supported,6|12|19,The registry indexes this single trial report with 24 completing follow-up.
+Y043,NCT01971255,reused,10|11|15|18,The registry indexes a secondary analysis of 61 from 65 with the same study and parent count as Y005.
+Z009,,reused,9|10|11|18,The 17 come from GSE30550 also used for validation in Y026 with no trial registration identified.

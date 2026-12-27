@@ -1,0 +1,10 @@
+item,pmid,related,url,scope,interpretation
+C181,2182673,PMC267969,https://doi.org/10.1128/jcm.28.6.1491-1491b.1990,participant reporting,The middle notice on page 1491 refers to the source on page 598. No new repeated count is supplied.
+J001,38729196,39855249,https://pubmed.ncbi.nlm.nih.gov/39855249/,unresolved correction,Indexed correction. Its effect on sample accounting could not be determined.
+J032,22441650,31120522,https://pmc.ncbi.nlm.nih.gov/articles/PMC6579951/,statistical reporting,The correction revises interpretation without supplying a new count for this group.
+C051,26761707,27280602,https://pubmed.ncbi.nlm.nih.gov/27280602/,figure correction,Use the corrected figure. Completion alone leaves the repeated denominator uncertain.
+C071,39589151,41055343,https://pubmed.ncbi.nlm.nih.gov/41055343/,affiliation,The correction concerns an affiliation and does not change the reported participant count.
+J027,35759279,NCT04204993,https://pmc.ncbi.nlm.nih.gov/articles/PMC9384446/,registration discrepancy,The report and registry support NCT04204993. The indexed NCT04204493 could not be verified. Protect the link for overlap checks only.
+C078,41282858,41861822,https://pubmed.ncbi.nlm.nih.gov/41861822/,version,Check the later appearance before using the preliminary record.
+C002,37425926,41593234,https://pubmed.ncbi.nlm.nih.gov/41593234/,version,Check the later appearance before using the preliminary record.
+E56-065,24968158,33446369,https://pubmed.ncbi.nlm.nih.gov/33446369/,retraction,Set aside the publication regardless of screening codes.
