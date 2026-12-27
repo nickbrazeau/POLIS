@@ -1,0 +1,5 @@
+item,kind,url,status,sha256,utc
+M037,open preprint,https://www.ebi.ac.uk/europepmc/webservices/rest/PPR670464/fullTextXML,500,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,2026-12-27T05:21:02+00:00
+M037,open preprint fallback,https://www.ebi.ac.uk/europepmc/webservices/rest/PPR670464/fullTextXML?format=xml,500,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,2026-12-27T05:21:26+00:00
+E34-040,open publisher link,https://iai.asm.org/content/iai/20/3/640.full.pdf,403,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,2026-12-27T05:21:02+00:00
+M051,public article PDF,https://pmc-oa-opendata.s3.amazonaws.com/PMC7102198.1/PMC7102198.1.pdf,200,f8137ae0acfda7938557a0bb33a0036ce31278da35c2d5206d0f08f5f08f988d,2026-12-27T05:21:03+00:00

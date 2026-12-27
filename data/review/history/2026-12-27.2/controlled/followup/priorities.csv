@@ -1,0 +1,49 @@
+previous,source,reason,pmid,doi,item,extra_lines,basis
+J059,panel,prior count,10438343,10.1086/314938,HCA01,0,same material
+M094,clinical,repetition,7426351,10.1016/0007-0971(80)90022-4,,0,no additional open material
+E78-033,review78,repetition,1259238,10.1164/arrd.1976.113.3.293,,0,no additional open material
+E78-125,review78,assignment,25844671,10.1089/cmb.2015.0010,,0,no additional open material
+E56-090,review56,repetition,,10.1016/s0091-6749(00)91024-8,,0,no additional open material
+M103,clinical,assignment,10474212,10.1037//0022-3514.77.2.370,,0,no additional open material
+M051,clinical,assignment,1200844,10.1007/bf01317429,HCA02,5,new article
+E56-113,review56,assignment,38294906,10.1016/j.celrep.2024.113706,HCA03,19,additional reporting
+Ew9-034,review9,repetition,42304,,,0,no additional open material
+M004,clinical,assignment,6287928,10.1128/aac.21.6.892,,0,no additional open material
+E34-005,review34,assignment,24519381,10.1093/bioinformatics/btu084,,0,no additional open material
+E78-040,review78,assignment,29928721,10.1016/j.idm.2016.07.002,HCA04,22,additional reporting
+E56-029,review56,repetition,29947965,10.1007/s00335-018-9750-y,HCA05,24,additional reporting
+J010,panel,prior count,9449698,10.1172/jci1355,HCA06,0,same material
+E34-053,review34,assignment,25788156,10.1038/srep09283,HCA07,18,additional reporting
+E34-082,review34,assignment,34624484,10.1016/j.bbi.2021.10.001,,0,no additional open material
+E34-016,review34,assignment,6772565,10.1128/iai.28.3.688-691.1980,,0,no additional open material
+M108,clinical,repetition,4143531,10.1016/s0140-6736(71)90597-6,,0,no additional open material
+Ew9-045,review9,assignment,27490400,10.1186/s12918-016-0295-y,HCA08,12,additional reporting
+M030,clinical,repetition,28049413,10.1186/s12859-016-1423-9,HCA09,15,additional reporting
+E78-088,review78,assignment,2712434,10.1164/ajrccm/139.5.1075,,0,no additional open material
+E56-043,review56,assignment,23002974,10.1586/erv.12.77,,0,no additional open material
+E12-137,review12,assignment,31598632,10.1093/bioinformatics/btz758,,0,no additional open material
+E34-040,review34,assignment,669816,10.1128/iai.20.3.640-645.1978,,0,no additional open material
+E12-107,review12,assignment,6937355,,,0,no additional open material
+J016,panel,prior count,26506932,10.1111/cei.12736,HCA10,0,same material
+E12-103,review12,repetition,36713410,10.3389/fimmu.2022.1048774,HCA11,11,additional reporting
+M071,clinical,assignment,,10.64898/2026.02.05.26345662,,0,no additional open material
+E12-118,review12,assignment,29846143,10.1177/0962280217746719,HCA12,24,additional reporting
+E78-060,review78,repetition,24274115,10.1186/1471-2164-14-832,HCA13,24,additional reporting
+E56-071,review56,assignment,39066192,10.3390/v16071029,HCA14,24,additional reporting
+C083,reconcile,prior count,1083484,10.1056/nejm197605272942204,HCA15,0,same material
+M055,clinical,repetition,,10.1101/2024.10.01.616122,,0,no additional open material
+E34-013,review34,repetition,40264357,10.1111/acel.70063,HCA16,24,additional reporting
+E12-048,review12,repetition,27193691,10.1038/srep26437,HCA17,4,additional reporting
+M031,clinical,assignment,7299119,10.4049/jimmunol.127.5.1958,,0,no additional open material
+E78-067,review78,repetition,27966651,10.1038/srep38749,HCA18,6,additional reporting
+E12-009,review12,assignment,28678795,10.1371/journal.pcbi.1005633,HCA19,24,additional reporting
+E12-138,review12,assignment,314763,10.1164/arrd.1979.120.3.700,,0,no additional open material
+E12-019,review12,repetition,19900931,10.1126/science.1175980,HCA20,1,additional reporting
+M054,clinical,repetition,,10.1101/2024.09.20.612974,,0,no additional open material
+M007,clinical,repetition,34291708,10.1142/s0219720021500177,,0,no additional open material
+M091,clinical,repetition,,10.1101/2025.04.18.649619,,0,no additional open material
+M037,clinical,assignment,,10.1101/2023.06.01.23290819,,0,no additional open material
+E56-102,review56,assignment,41911222,10.1371/journal.pcbi.1014129,HCA21,12,additional reporting
+E12-002,review12,repetition,20975689,10.1038/ncomms1026,HCA22,2,additional reporting
+E56-086,review56,repetition,33765435,10.1016/j.immuni.2021.03.002,HCA23,24,additional reporting
+M036,clinical,assignment,2467404,10.1016/0049-3848(89)90317-4,,0,no additional open material
