@@ -1,0 +1,17 @@
+# Verifying the participant counts
+
+**27 December 2026 UTC** · [Analysis plan](controlled-test.md) · [Reading instructions](controlled-reading.md)
+
+The first review identified publication-level candidates for closer inspection. Several sources concern overlapping study groups. Earlier records and the new readings sometimes disagree about the number of people observed repeatedly. This additional check was chosen after seeing those differences. It can restrict the higher-confidence subset. It cannot change the original denominator or confer search credit.
+
+## Independent readers
+
+Use the [reading instructions](controlled-reading.md) and the same five fields. Review the supplied reporting evidence independently. It may include extra material on missing data and overlap. Do not infer eligibility from a paper's inclusion in this check. A previous opinion is unavailable by design. Do not infer a method or participant count from paper identity.
+
+When checking a number, identify the relevant group and a single host measure. Establish that the participants in the count supplied comparable measurements at two or more observations during the required period, including a separable reference visit where appropriate. Point to the passages that directly establish this. Explicitly complete paired accounting can establish a number. A statement about the whole sample, enrollment, available visits, completion of a study or collection of a specimen alone cannot establish it. Do not calculate a participant count from specimens, independent visit totals, analysis rows or a graph. A person counted in a different part of the paper may have no repeated values for the measure in question. Where several cohorts are combined require evidence specific to a qualifying group.
+
+Use C only when the initial group and the repeat contributors for the selected measure are linked by an explicit account of completion or missingness. Use P when the number of repeat contributors is explicit but the losses are unclear. Use U if no repeated-participant count can be verified. Prefer retaining uncertainty to completing an unstated argument. Use X for an out-of-scope period. If a result depends on a table whose columns were lost in extraction or if sources disagree, withhold the count. Judge contribution separately from group identity. An analysis of published observations can qualify as a secondary analysis. Never assume it represents new participants.
+
+## Scope of the check
+
+Use all adjudicated reports with explicit infection-period repetition from the main panel and earlier reconciliation, all previously selected publications with a retained repeated count, and later qualifying discoveries. Retain the source record and any newer evidence separately. Review the originals in a fresh order with no earlier judgments, route information or results shown. Supply extra high-level reporting statements from the same verified article if available. Apply the same third-reader process for differences. Only an unchanged count supported by the direct article, both original readers on individual repetition, and verified sample accounting can be considered for the higher-confidence subset. A second reading that cannot confirm the number or period is a reason to hold. Check the publication, assignment, participant overlap and correction information separately. Do not assume that results are unbiased or that counts can be summed.

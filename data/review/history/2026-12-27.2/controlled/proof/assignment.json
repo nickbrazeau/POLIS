@@ -1,0 +1,13 @@
+{
+  "utc": "2026-12-27T04:49:19+00:00",
+  "block": "proof",
+  "base": "79d61f9b798f0d7cfa075b593a682e0e6a8d0cd3ad82421c5db9393a738b1ca1",
+  "files": "c73f6f36f223df836f4462af3b4ad7b4aace75f12e82febe2968427d555de006",
+  "lines": "1e5a67f5aa73aeafd4abf363c516fa5c2ac9f61e4da71ac2da08211b7cdc0e00",
+  "instructions": "511e5c1e5a80d42dd24fb560df980667bb2d8c8c950ce9fab58729883d7b7c1a",
+  "source": "98326a461c362e0a377a7c4b7f4402fef0e0bb24e5b3f4f2bc976954306d7cc9",
+  "order": {
+    "R1": "2abe8b59e91aa9657bfdc5c0a89bb2a11bf295b5629917ef63a3970cae9d222b",
+    "R2": "9add66c17e860bdb0352657c6f82f14860d80df1c05b14eefaca745a13472a5c"
+  }
+}
