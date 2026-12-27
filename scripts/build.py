@@ -23,6 +23,8 @@ import expanded_coverage
 import expanded_report
 import citation_coverage
 import citation_report
+import controlled_coverage
+import controlled_report
 import supplementary_records
 import supplementary_review
 import phases
@@ -62,7 +64,7 @@ def checksums(outputs):
         'data/review/metadata_audit.json',
         'data/review/report_checks.json',
     ]
-    names += ['templates/' + name for name in ('app.js', 'style.css', 'index.html', 'reading.html','citation-queue.html')]
+    names += ['templates/' + name for name in ('app.js', 'style.css', 'index.html', 'reading.html','citation-queue.html','controlled-quality.html')]
     names += ['LICENSE.md', 'LICENSES/MIT.txt', 'LICENSES/CC-BY-4.0.txt']
     names += [
         '.gitattributes',
@@ -110,7 +112,6 @@ def products(d):
         d['citation_search'] = citation_report.summary(checked)
         if d['snapshot'].get('citation_search_version') != d['citation_search']['archive']:
             raise ValueError('Missing citation archive version')
-        supplement.update(citation_report.products(checked))
         if d['snapshot'].get('phase_version') != phases.BASE.parent.name:
             raise ValueError('Missing phase review archive version')
         phase_rows, phase_votes = phases.published(d, state, readings)
@@ -120,6 +121,13 @@ def products(d):
             raise ValueError('Missing within-person evidence version')
         d['repeat_review'] = repetition.published(phase_rows)
         supplement.update(repetition.products(d, d['repeat_review'], phase_rows))
+        controlled = controlled_coverage.replay(comparison['current'], checked['network'])
+        evidence, stats, disposition = controlled_report.products(controlled)
+        if d['snapshot'].get('controlled_version') != stats['edition']:
+            raise ValueError('Missing controlled infection assessment version')
+        d['controlled_review'] = stats
+        supplement.update(evidence)
+        supplement.update(citation_report.products(checked, disposition, stats['edition']))
         supplement.update(symptom_coverage.products(d))
         d['later_readings'], available = availability.products(d, queue)
         supplement.update(available)

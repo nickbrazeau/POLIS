@@ -378,6 +378,12 @@ class Output(unittest.TestCase):
             self.assertTrue(rows)
             self.assertEqual(build.as_csv(tuple(rows[0]), rows), self.files[f'catalog/{name}.csv'])
         self.assertEqual(embedded.pop('host_collection'),json.loads(self.files['catalog/host-coverage.json']))
+        clinical = embedded.pop('controlled_review')
+        self.assertEqual(clinical['edition'], DATA['snapshot']['controlled_version'])
+        for field, table in [('queue','screening'),('higher_confidence','shortlist'),('conflicts','conflicts')]:
+            public = self.files['catalog/controlled-' + table + '.csv']
+            self.assertEqual(clinical[field], len(list(csv.DictReader(io.StringIO(public)))))
+        self.assertEqual(clinical['independent'], 0)
         traced = embedded.pop('citation_search')
         self.assertEqual(traced['archive'], DATA['snapshot']['citation_search_version'])
         self.assertEqual(build.as_csv(tuple(traced['rows'][0]), traced['rows']),

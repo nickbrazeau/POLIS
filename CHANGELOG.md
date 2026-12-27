@@ -1,5 +1,13 @@
 # Release history
 
+## 2026-12-27.2 · Check controlled infection reports for repeated observations
+
+- Prioritize [three original reports](catalog/controlled-quality.md) with independently checked participant counts, study attribution and evidence of repeat contributions. Keep the observations separate. Check public workbooks for two reports. Keep a denominator discrepancy visible for the third. Reporting quality alone cannot establish low risk of bias.
+- Triage all [33,709 citation keys](catalog/controlled-screening.csv). Review 3,151 in pairs at the preliminary stage and 692 in detail, including 566 escalations. [Nine leads](catalog/controlled-candidates.csv) warrant attention, but none establishes a new higher-confidence cohort.
+- Reassess [213 earlier disagreements](catalog/controlled-conflicts.csv), including all 27 third-panel follow-ups. Nine support individual follow-up during the controlled infection period, 145 fall outside scope and 59 remain uncertain. Resolve the identity checks without overwriting the earlier ledgers.
+- [Replay the frozen searches](catalog/controlled-benchmark.md) on 71 nominations after deduplication. Discovery found all 16 infection-only reports coded as original contributions, three secondary analyses and four separate sequential reports. All 19 had a prior family link. The independent test remains unfilled. Preserve the missed preprint separately from its later published version.
+- Publish the [offline guide](catalog/controlled-quality.html), [audit trail](docs/controlled-audit.md) and checks for reuse of reviewed publications, versions and known families. AI agents made the judgments. No human signed off.
+
 ## 2026-12-27.1 · Trace references and citing reports on a third panel
 
 - Freeze the [comparison plan](docs/citation-test.md) and repeat citation retrieval from 1,009 starting publications in both directions using iCite and Europe PMC. Retain the original 48 queries and all prior screening decisions.

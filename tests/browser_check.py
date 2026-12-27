@@ -8,6 +8,7 @@ import json
 from pathlib import Path
 import sys
 from tempfile import TemporaryDirectory
+from urllib.parse import urlsplit
 import xml.etree.ElementTree as ET
 from playwright.sync_api import sync_playwright
 
@@ -120,6 +121,53 @@ def verify_reader(page):
         assert page.locator('#questions').is_hidden() and page.locator('#linked').is_hidden()
 
 
+def verify_controlled_review(page, width):
+    """Every study, disclosure and segment is local and readable on a small screen."""
+    page.goto((ROOT / 'catalog/controlled-quality.html').as_uri())
+    def layout():
+        assert page.evaluate('document.documentElement.scrollWidth <= window.innerWidth+1'), width
+        assert not page.locator('[href=""]').count()
+    layout()
+    with (ROOT / 'catalog/controlled-shortlist.csv').open(encoding='utf-8', newline='') as f:
+        shortlist = list(csv.DictReader(f))
+    assert page.locator('.papers article').count() == len(shortlist) == 3
+    for r in shortlist:
+        card = page.locator('article#' + r['polis_id'])
+        assert card.locator('.metric strong').inner_text() == r['repeat_contributors']
+        assert card.locator('h3 a').get_attribute('href') == r['url']
+        assert r['file_check'] in card.locator('.file-evidence').inner_text()
+        assert card.locator('.links a').last.get_attribute('href') == r['registry_url']
+        card.locator('summary').click()
+        assert r['first_posted'] in card.inner_text() and r['check'] in card.inner_text()
+        assert r['reporting_limit'] in card.inner_text()
+        assert card.locator('details a').first.get_attribute('href') == r['comparison_url']
+    assert 'Untested' in page.locator('#retrieval .empty').inner_text()
+    for i, (found, n) in enumerate([(16,16), (3,3), (4,4), (3,3), (20,21), (44,45)]):
+        r = page.locator('.track').nth(i)
+        assert r.locator('.bar i').count() == n
+        assert r.locator('.bar i.gap').count() == n-found
+        assert r.locator('strong').inner_text() == f'{found}/{n}'
+    page.locator('#selection summary').click()
+    page.locator('#retrieval summary').click()
+    assert 'missing preprint' in page.locator('#retrieval').inner_text()
+    assert page.locator('#conflicts tbody tr').last.locator('td').all_inner_texts()==['72','18','123','213']
+    layout()
+    for href in page.locator('a[href]').evaluate_all("els => els.map(el=>el.getAttribute('href'))"):
+        target = urlsplit(href)
+        if target.scheme:
+            assert target.scheme == 'https' and target.hostname, href
+        elif target.path:
+            dest = (ROOT / 'catalog' / target.path).resolve()
+            assert ROOT in dest.parents and dest.is_file(), href
+            if target.fragment:
+                assert dest.suffix == '.md', href
+                headings = {line.lstrip('# ').lower().replace(' ', '-')
+                            for line in dest.read_text(encoding='utf-8').splitlines() if line.startswith('#')}
+                assert target.fragment in headings, href
+        else:
+            assert target.fragment and page.locator('[id="' + target.fragment + '"]').count() == 1, href
+
+
 def verify_citation_queue(page, width):
     """The self-contained queue must work with no network or earlier tab."""
     page.goto((ROOT / 'catalog/citation-queue.html').as_uri())
@@ -132,6 +180,27 @@ def verify_citation_queue(page, width):
         assert page.locator('#rows tr').count() == min(count, 25)
         assert page.evaluate('document.documentElement.scrollWidth <= window.innerWidth+1'), width
 
+    check(total)
+    for key,n in [('metadata only',30430),('unavailable',2),('detailed review',692),
+                  ('paired screen',2585),('unclear',435),('candidate',9)]:
+        page.locator('#stage').select_option(key)
+        check(n)
+    assert 'controls only' in page.locator('#rows').inner_text()
+    assert 'reused participant evidence' in page.locator('#rows').inner_text()
+    page.locator('#term').fill('HCA02')
+    check(1)
+    assert '1200844' in page.locator('#rows').inner_text()
+    page.locator('#term').fill('')
+    if width == 1390:
+        with page.expect_download() as result:
+            page.locator('#review-download').click()
+        with result.value.path().open(encoding='utf-8-sig',newline='') as f:
+            clipped=list(csv.DictReader(f))
+        with (ROOT / 'catalog/controlled-candidates.csv').open(encoding='utf-8',newline='') as f:
+            flags=list(csv.DictReader(f))
+        assert [(r['assessment'],r['basis']) for r in clipped] == [
+            (r['assessment'],r['disposition']) for r in flags]
+    page.locator('#reset').click()
     check(total)
     page.locator('#next').click()
     assert page.locator('#range').inner_text().startswith('Showing 26–50')
@@ -895,6 +964,7 @@ def main():
                     verify_figure_spacing(page, 'selection-flow.svg')
                 verify(page, w, deep=w == 1390)
                 verify_citation_queue(page, w)
+                verify_controlled_review(page, w)
             assert not issues, issues
             print(f'Passed offline browser checks at {w} × {h}.', flush=True)
             context.close()

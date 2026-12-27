@@ -1,8 +1,16 @@
 # Verification and maintenance record
 
-**Edition 2026-12-27.1 · 27 December 2026 UTC** · [Changes](../CHANGELOG.md) · [Reporting gaps](reporting.md) · [Running the checks](update.md)
+**Edition 2026-12-27.2 · 27 December 2026 UTC** · [Changes](../CHANGELOG.md) · [Reporting gaps](reporting.md) · [Running the checks](update.md)
 
 The edition is a proposed amendment to a public evidence map. A clean rebuild establishes that the files agree. It does not verify every factual judgment in them. Only AI agents have voted. There is no prospective registration, human sign-off, release DOI or blanket permission for reuse.
+
+## Controlled infection checks on 27 December
+
+- Check the [dated assignments and decisions](controlled-audit.md) against the archived search, the three sets of nominations and the full citation queue. Require both readings, trace each escalation and compare the initial and later evidence for each [disagreement](../catalog/controlled-conflicts.csv).
+- Recheck the private masked files for all 22 reading batches. All 8,662 reader copies matched their assigned positions and digests. Each of 54,857 comparisons with the 26,408 archived line pointers matched. These checks verify the evidence shown to reviewers. Interpreting it requires a separate judgment.
+- Match the [Muller symptom workbook](controlled-audit.md#independent-checks-of-public-files) in two repositories and compare its layout, cell completeness and total scores. An independent AI reviewer reproduced every aggregate. The [private evidence check](../scripts/controlled_evidence_check.py) accepts either original masked files or the specific public workbook. Neither is included in the repository.
+- Verify the [three retained counts](../catalog/controlled-shortlist.csv) against both pairs of readings, the reporting context, study registration, prior use and publication notices. Keep provisional counts out of the shortlist. Preserve the difference between original eligibility and later reassessment.
+- A separate AI reviewer reproduced the [317 publication matches](../catalog/controlled-benchmark.csv) and the estimates across 15 strata. The [offline replay](controlled-audit.md#offline-verification) checks the event streams, empty independent strata, separate journal versions and the updated register of previously seen publications and families.
 
 ## Checks added on 27 December
 

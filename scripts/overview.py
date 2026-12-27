@@ -92,7 +92,18 @@ def report(d, recovery_csv):
                 GENERATED + '# POLIS evidence map at a glance',
                 f'**Edition {version}** · Last main search {date} UTC · [Offline catalog](index.html) · '
                 '[Evidence by POLIS ID](controlled-index.md) · [Verification](../docs/verification.md)',
-                '## Which records document follow-up after controlled infection?',
+                '## Which reports have the clearest participant accounting?',
+                "**[Three higher-confidence reports](controlled-quality.md)** link repeated observations to a specific study group. "
+                "Muller and Shetty have separate public workbooks covering 21 and eight source labels respectively. Park reports 65 contributors for a different measure. "
+                "Two independent pairs of AI readers agreed on each number. No counts are pooled. "
+                "[Offline guide](controlled-quality.html) · [Study details](controlled-shortlist.csv)",
+                f"The [controlled infection benchmark](controlled-benchmark.md) found all "
+                f"{d['controlled_review']['original_coded']} infection-only reports coded as original contributions and "
+                f"all {d['controlled_review']['secondary_coded']} secondary analyses before citation tracing. "
+                "All were previously known. Retrieval of independent reports remains untested. "
+                "The [quality review](controlled-quality.md) found no new higher-confidence cohort in the citation queue. "
+                "The [conflict ledger](controlled-conflicts.csv) records both decisions and remaining uncertainty.",
+                '## What did the earlier controlled infection review find?',
                 f'**{len(explicit)} records under {len(ids(explicit))} POLIS IDs** explicitly describe the same host measure in at least some of the same people. '
                 f'Both initial readers saw explicit repetition in {len(both)}. '
                 f'A repeated-participant count is available for {len(counted)}. This count can span more than one period and may differ from the denominator of the specific comparison.',

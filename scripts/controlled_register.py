@@ -13,10 +13,13 @@ import benchmark as bench
 import citation_review
 from catalog import indexed, require
 from controlled_capture import digest, origin, rows
-from controlled_review import BASE, check_assessment, check_plan
+from controlled_review import BASE, check_assessment, check_plan, signed
 from screening import as_csv
 from reference_sources import REGISTRY
 
+SEEDS = BASE.parent / 'guard/seed-identities.csv'
+GUARD_HASH = '21c23e2054f4df5c2629ce45c7bda0dd15bf59ceebe25e11a845fe18a635ce5f'
+SEED_HASH = '6c741f25e0a173a7e1d9bff741bad5e9cb94534ed55a2a863d698577add962f3'
 PREFIX = 'Prior linked registration '
 
 
@@ -254,7 +257,15 @@ def context(folder=BASE):
             register.append(
                 dict(family_id=labels[g.root(node)], pmid='', doi='', exposure=PREFIX + node[1])
             )
+    # Some starting publications and registrations do not reach any earlier family.
+    # Preserve their known links for later experiments without changing the scored partition.
+    nodes = {
+        node: labels.get(g.root(node)) or standalone(g.root(node))
+        for node in sorted(g.parents)
+        if node[0] in ('trial', 'pmid', 'doi')
+    }
     return dict(
+        nodes=nodes,
         previous=previous,
         records=records,
         register=register,
@@ -276,8 +287,90 @@ def reserved_families(current):
     return {r['family_id'] for group in (current, citation_review.next_development()) for r in group}
 
 
+def standalone(node):
+    return 'reserved-' + digest('|'.join(node).encode())[:20]
+
+
+def starting_publications(network=None):
+    signed(SEEDS, SEED_HASH)
+    seeds = indexed(rows(SEEDS), 'pmid')
+    if network is not None:
+        require(
+            {k: r['doi'] for k, r in seeds.items()}
+            == {
+                r['pmid']: network['seed_dois'].get(r['pmid'], '')
+                for r in network['initial']
+                if r['trace'] == 'yes'
+            },
+            'Different starting publication identity',
+        )
+    return seeds
+
+
+def future_register(families, folder=BASE):
+    """Keep extra exposures out of *future* panels, without changing previous scores.
+
+    The locked register predates this audit. Keep each disputed alias separately
+    blocked, including where the association was rejected. A shared DOI does
+    not establish shared participants, authorship, or publication identity.
+    """
+    result = list(families['register'])
+    used = {t for r in result for t in bench.identifiers(r)}
+    trials = {r['exposure'] for r in result if not bench.identifiers(r)}
+    nodes = families['nodes']
+
+    def include(field, value, reason, related=None):
+        node = (field, value)
+        if not value or node in used:
+            return
+        used.add(node)
+        family = nodes.get(node) or nodes.get(related) or standalone(related or node)
+        item = dict(family_id=family, pmid='', doi='', exposure=reason)
+        item[field] = value
+        require(bench.identifiers(item) == {node}, 'Invalid withheld identifier')
+        result.append(item)
+
+    for r in rows(folder / 'identities.csv'):
+        for uid in sorted(parts(r['pmids'])):
+            include('pmid', uid, 'Identifier review ' + r['issue'])
+        include('doi', r['doi'], 'Withheld association ' + r['issue'])
+    for r in rows(folder / 'aliases.csv'):
+        name, key = r['target'].split(':', 1)
+        if name in ('PMID', 'DOI'):
+            include(name.lower(), key, 'Queue identity check')
+        include('pmid', r['pmid'], 'Checked publication')
+        include('doi', r['doi'], 'Checked alias')
+        include('pmid', r['possible_pmid'], 'Unconfirmed alternative identifier')
+    for r in rows(folder / 'quality/notices.csv'):
+        if r['related'].isdecimal():
+            include('pmid', r['related'], 'Publication check ' + r['item'])
+    for r in rows(folder / 'extension/selection.csv'):
+        include('pmid', r['pmid'], 'Additional publication check')
+        include('doi', r['doi'], 'Additional publication alias', pub(r['pmid']))
+    for r in rows(folder / 'extension/registry.csv'):
+        label = PREFIX + r['registry']
+        if label not in trials:
+            node = ('trial', r['registry'])
+            result.append(
+                dict(family_id=nodes.get(node, standalone(node)), pmid='', doi='', exposure=label)
+            )
+            trials.add(label)
+    seeds = starting_publications()
+    require(seeds.keys() == families['seeds'].keys(), 'Incomplete starting-publication register')
+    for uid, r in seeds.items():
+        include('pmid', uid, 'Starting publication')
+        include('doi', r['doi'], 'Starting publication alias', pub(uid))
+    require(
+        digest(as_csv(bench.DEVELOPMENT, result).encode()) == GUARD_HASH,
+        'Changed publication or alias protection for future tests',
+    )
+    return result
+
+
 def next_development():
     """Only used for future freezes. The historical tests retain their original registers."""
     check_plan()
     plan = check_assessment()
-    return verify_register(context()['register'], plan)
+    families = context()
+    verify_register(families['register'], plan)
+    return future_register(families)

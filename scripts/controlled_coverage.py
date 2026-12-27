@@ -18,7 +18,9 @@ import citation_coverage as previous
 import citation_fetch
 import citation_graph as graph
 import controlled_capture as cap
+import controlled_followup as followup
 import controlled_quality as quality
+import controlled_register as registry
 import controlled_review as cr
 from reference_coverage import matches
 from reference_review import read_time
@@ -287,11 +289,13 @@ def later_versions(d, score, network, folder=cr.BASE):
 
 def replay(current, network, folder=SCORES):
     data = quality.load()
+    registry.starting_publications(network)
+    registry.future_register(data['families'])
     score = evaluate(data, current, network)
     cr.signed(folder / 'result.json', PUBLISHED)
     require(matches(cr.obj(folder / 'result.json'), score), 'Controlled infection replay differs')
     versions = list(later_versions(data, score, network))
-    return dict(data=data, score=score, versions=versions)
+    return dict(data=data, score=score, versions=versions, followup=followup.load(data, PUBLISHED))
 
 
 def main():

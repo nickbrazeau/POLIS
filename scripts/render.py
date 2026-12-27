@@ -409,7 +409,15 @@ def evidence_summary(d):
     explicit = [r for r in d.get('repeat_review', ()) if r['conservative_and_explicit'] == 'yes']
     from supplementary_review import phase_summary
     return '\n\n'.join([
-        *([f"**[Controlled infection](catalog/phase-review.md)** · {fmt(len(phase))} records meet the conservative "
+        *([f"**[Controlled infection reporting](catalog/controlled-quality.md)** · "
+           f"{d['controlled_review']['higher_confidence']} reports met the stricter participant accounting criteria. "
+           f"The [controlled infection benchmark](catalog/controlled-benchmark.md) retrieved all "
+           f"{d['controlled_review']['original_coded']} infection-only reports coded as original contributions "
+           f"and all {d['controlled_review']['secondary_coded']} secondary analyses before citation tracing. "
+           "There were no independent qualifying reports. "
+           "[Inspect the queue decisions](catalog/controlled-screening.csv) and [earlier conflicts](catalog/controlled-conflicts.csv)."]
+          if 'controlled_review' in d else []),
+        *([f"**[Earlier controlled infection review](catalog/phase-review.md)** · {fmt(len(phase))} records meet the conservative "
            f"criteria for repeated observations after controlled infection. Of these, {fmt(len(established))} "
            f"link to {fmt(len(addresses))} existing POLIS IDs and {fmt(len(phase)-len(established))} have provisional record IDs. "
            f"Excluding every address with several linked registrations leaves "
@@ -421,7 +429,7 @@ def evidence_summary(d):
            f"Among the {fmt(len(explicit))}, {fmt(sum(r['repeat_count_available']=='yes' for r in explicit))} also have a retained count of people assessed repeatedly. "
            "[Find related records by POLIS ID](catalog/controlled-index.md)."] if phase and 'repeat_review' in d else []),
         *([f"**[Citation tracing](catalog/citation-benchmark.md)** · All [three gains](catalog/citation-added.csv) "
-           "were published before 1990. The new panel has no eligible controlled infection reports without prior vaccination. "
+           "were published before 1990. The third panel had no eligible controlled infection reports without prior vaccination. "
            f"Of {fmt(d['citation_search']['workload']['all']['queue'])} [identifiers outside earlier screening](catalog/citation-queue.html), "
            f"{fmt(d['citation_search']['workload']['two_seeds']['queue'])} connect to at least two starting publications. "
            "The [screening follow-up](catalog/citation-follow-up.csv) keeps benchmark judgments separate from existing decisions."]
@@ -813,6 +821,7 @@ def main_catalog(d):
         '[Relationship table](relationships.csv) · [Scope worklist](scope-triage.csv) · '
         '[Interactive catalog for download](index.html) · [JSON](polis.json)',
         '## Where to start',
+        '[Controlled infection guide](controlled-quality.html) · [Shortlist](controlled-shortlist.csv) · [Controlled benchmark](controlled-benchmark.md) · [Conflicts](controlled-conflicts.csv)',
         '[Executive summary](overview.md) · [Controlled infection selection](controlled-records.csv) · [Phase review and limitations](phase-review.md) · [Local collection](../docs/host-collection.md) · [Source inventory](host-inventory.csv)',
         '[13 reports and their latest checks](shortlist.md) · [CSV with sources and decisions](shortlist.csv) · '
         '[Decision on every record](screening.csv). ' + who_decided(d),

@@ -1,6 +1,6 @@
 # What POLIS can report
 
-**Edition 2026-12-27.1 · 27 December 2026** · [Protocol in force](protocol.md) · [Record flow](../catalog/selection-flow.svg) · [Contributors and review status](ai-and-governance.md)
+**Edition 2026-12-27.2 · 27 December 2026** · [Protocol in force](protocol.md) · [Record flow](../catalog/selection-flow.svg) · [Contributors and review status](ai-and-governance.md)
 
 POLIS is a public evidence map. AI agents act as its reviewers, and no person has checked their decisions. Its current outputs describe records and public metadata. The right-hand column below lists the gaps a future review must address. A filled row does not establish compliance. The checklist numbers refer to the cited guidance. The descriptions and judgments are POLIS's own.
 
@@ -22,7 +22,9 @@ The [second external test](expanded-sources.md) froze 48 query definitions and u
 
 The [local expression collection](host-collection.md) organizes 5,541 observations without combining assays statistically or establishing how many people contributed. The public [source table](../catalog/host-collection.csv) gives feature coverage, missingness, comparison and permission status. Eligibility for the evidence map cannot establish the suitability of a measurement for analysis.
 
-The [third test](../catalog/citation-benchmark.md) held the 48 searches and prior auxiliary routes fixed. Citation tracing recovered all three remaining misses on that panel, moving from 62/65 to 65/65. The two-sided 95% reference interval after tracing is 94.5–100%. No eligible reports concerned controlled infection without prior vaccination. The [queue](../catalog/citation-queue.html) and [follow-up](../catalog/citation-follow-up.csv) describe work still to review. No new inclusion or participant count follows from retrieval.
+The [third test](../catalog/citation-benchmark.md) held the 48 searches and prior auxiliary routes fixed. Citation tracing recovered all three remaining misses on that panel, moving from 62/65 to 65/65. The two-sided 95% reference interval after tracing is 94.5–100%. No eligible reports concerned controlled infection without prior vaccination. The [queue](../catalog/citation-queue.html) and [follow-up](../catalog/citation-follow-up.csv) retain the original search and decisions.
+
+The [controlled infection review](controlled-audit.md) prioritized evidence that the same people supplied a measure more than once. The [three retained reports](../catalog/controlled-quality.md) document specific groups. These judgments do not establish low risk of bias. Of 33,709 keys, 692 reached detailed paired review. All 27 third-panel follow-ups were reassessed. The [controlled benchmark](../catalog/controlled-benchmark.md) recovered all 16 infection-only reports coded as original contributions and all three secondary analyses in discovery. Every one belonged to an earlier development group. No independent sensitivity estimate is available.
 
 The [workbook check](../catalog/symptom-coverage.md) was targeted after the repetition review because two listings had identical extracts. The public file shows repeated entries under eight labels. This later check does not change any review vote, infer a participant crosswalk or add a denominator. The [source register](../data/review/history/2026-12-26.26/symptoms/verification.json) retains aggregate coverage and file identification.
 

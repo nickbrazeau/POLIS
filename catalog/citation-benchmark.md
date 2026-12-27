@@ -94,9 +94,9 @@ General and vaccination searches overlap. Targeted queries can also retrieve dis
 
 The unchanged discovery strategy has a 90% overall and pathway goal. [All route counts](citation-routes.csv) and [paired estimates with exact limits](citation-strata.csv) include all PubMed queries and the prespecified sensitivity analyses. In the data, original means the 48-query baseline and expanded means the arm with tracing.
 
-## Screening work still open
+## Screening at the time of this benchmark
 
-**33,709 linked identifiers lack an earlier screening decision.** Of these, 32,931 are new to combined retrieval and 778 already had a supplementary retrieval route. These are candidate identifiers awaiting screening. After scoring, 332 benchmark reports matched 334 queue identifiers. Two had separate PubMed and DOI entries. [Review those pairs](citation-screening.csv) before counting distinct papers.
+**33,709 linked identifiers lack an earlier screening decision.** Of these, 32,931 are new to combined retrieval and 778 already had a supplementary retrieval route. The later [controlled infection review](controlled-quality.md) records their disposition. After scoring, 332 benchmark reports matched 334 queue identifiers. Two had separate PubMed and DOI entries. Both [pairs](citation-screening.csv) were confirmed in the later review.
 
 | Linked records | Any link | At least two seeds |
 | --- | --- | --- |
@@ -108,7 +108,7 @@ The unchanged discovery strategy has a 90% overall and pathway goal. [All route 
 | Absent from screening | 33,709 | 7,814 |
 | Both new and absent from screening | 32,931 | 7,473 |
 
-**Prioritize, then continue.** Start with the 7,814 queue entries supported by at least two distinct starting publications. Retain the other 25,895 for further review. Repeated references to one seed across indexes and directions still count as one seed. Added to the baseline, the narrower rule kept all three gains on this panel but missed some earlier examples.
+**Citation support.** There were 7,814 queue entries supported by at least two distinct starting publications. The [later screen](controlled-screening.csv) retained the other 25,895 too. Repeated references to one seed across indexes and directions still count as one seed. Added to the baseline, the narrower rule kept all three gains on this panel but missed some earlier examples.
 
 [Filter and download the queue](citation-queue.html) · [Full queue CSV](citation-queue.csv) · [All linked candidates including earlier decisions](citation-candidates.csv)
 

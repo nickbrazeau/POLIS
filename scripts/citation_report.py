@@ -515,15 +515,15 @@ def report(checked, view, routes, directions, screening):
                 '[All route counts](citation-routes.csv) and [paired estimates with exact limits](citation-strata.csv) '
                 'include all PubMed queries and the prespecified sensitivity analyses. In the data, original means the '
                 '48-query baseline and expanded means the arm with tracing.',
-                '## Screening work still open',
+                '## Screening at the time of this benchmark',
                 f'**{all_["queue"]:,} linked identifiers lack an earlier screening decision.** '
                 f'Of these, {all_["new_queue"]:,} are new to combined retrieval and {all_["queue"] - all_["new_queue"]:,} '
-                'already had a supplementary retrieval route. These are candidate identifiers awaiting screening. '
+                'already had a supplementary retrieval route. The later [controlled infection review](controlled-quality.md) records their disposition. '
                 f'After scoring, {len(queued)} benchmark reports matched {len(queue_ids)} queue identifiers. '
-                'Two had separate PubMed and DOI entries. [Review those pairs](citation-screening.csv) before counting distinct papers.',
+                'Two had separate PubMed and DOI entries. Both [pairs](citation-screening.csv) were confirmed in the later review.',
                 work_table(work),
-                f'**Prioritize, then continue.** Start with the {two["queue"]:,} queue entries supported by at least two distinct '
-                f'starting publications. Retain the other {all_["queue"] - two["queue"]:,} for further review. '
+                f'**Citation support.** There were {two["queue"]:,} queue entries supported by at least two distinct '
+                f'starting publications. The [later screen](controlled-screening.csv) retained the other {all_["queue"] - two["queue"]:,} too. '
                 'Repeated references to one seed across indexes and directions still count as one seed. '
                 'Added to the baseline, the narrower rule kept all three gains on this panel but missed some earlier examples.',
                 '[Filter and download the queue](citation-queue.html) · [Full queue CSV](citation-queue.csv) · '
@@ -610,7 +610,7 @@ def report(checked, view, routes, directions, screening):
     )
 
 
-def queue_page(network):
+def queue_page(network, disposition, version):
     """Publish a stand-alone queue ordered exactly like the screening CSV."""
     edges = defaultdict(lambda: defaultdict(list))
     for link in network['links']:
@@ -642,16 +642,26 @@ def queue_page(network):
                 r['retrieval'],
             ]
         )
-    raw = json.dumps(dict(fields=graph.CANDIDATES, records=rows), ensure_ascii=False, separators=(',', ':'))
+    by_key = {r['target']:r for r in disposition}
+    require(len(by_key) == len(disposition) == len(rows) and by_key.keys()=={r[0] for r in rows},
+            'Controlled follow-up must cover every original queue key')
+    overlay=[]
+    for row in rows:
+        r=by_key[row[0]]
+        overlay.append([r['stage'],r['reading'] or r['triage'],r['basis'] if r['reading'] else '',
+                        r['repeat'] in ('D','P'),r['identity'],r['assessment'],r['decision']])
+    raw = json.dumps(dict(fields=graph.CANDIDATES, records=rows, review=overlay),
+                     ensure_ascii=False, separators=(',', ':'))
     raw = raw.replace('&', r'\u0026').replace('<', r'\u003c').replace('>', r'\u003e')
     html = (ROOT / 'templates/citation-queue.html').read_text(encoding='utf-8')
     license = (ROOT / 'LICENSES/MIT.txt').read_text(encoding='utf-8')
     return (
-        html.replace('@@LICENSE@@', license).replace('@@VERSION@@', review.EDITION).replace('@@DATA@@', raw)
+        html.replace('@@LICENSE@@', license).replace('@@VERSION@@', review.EDITION)
+        .replace('@@REVIEW_VERSION@@',version).replace('@@DATA@@', raw)
     )
 
 
-def products(checked):
+def products(checked, disposition, version):
     rows = checked['rows']
     screening = list(screen_comparison(checked))
     routes = list(route_counts(rows))
@@ -671,7 +681,7 @@ def products(checked):
         'directions': (DIRECTIONS, directions),
     }
     outputs = graph.products(checked['network'])
-    outputs['catalog/citation-queue.html'] = queue_page(checked['network'])
+    outputs['catalog/citation-queue.html'] = queue_page(checked['network'], disposition, version)
     outputs.update({'catalog/citation-' + name + '.csv': as_csv(*value) for name, value in ledger.items()})
     outputs['catalog/citation-benchmark.md'] = report(
         checked, summary(checked), routes, directions, screening

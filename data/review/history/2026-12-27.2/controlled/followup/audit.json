@@ -1,0 +1,11 @@
+{
+  "utc": "2026-12-27T05:27:00+00:00",
+  "reviewer": "AI",
+  "files": {
+    "lineage.json": "8d46042d9a27355aa6eb683ce944a829eab35a017e0684df9bc1ad46c41fb9b8",
+    "freeze.json": "262cd47141e65cbfe17a7a08baae4b5e74dd02f3f39c91746bccf0183a5ba988",
+    "source-lines.csv": "e21c3ae56a6488a2263823f3760f7c1b0bcf8999fa7b143a89faa3ce7f5cf146",
+    "attribution.csv": "1c58f52452bdfd8db8998c29244d5e3baa644d07773baaee013f92346b77f111",
+    "clarity.csv": "a9e86508e7ad67de504981fbe57b05c05cd7ac56a41bc3f2f927ffe02b3d25da"
+  }
+}

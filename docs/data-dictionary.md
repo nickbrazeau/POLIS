@@ -214,6 +214,10 @@ The evidence files, batches, quotations and notes of the AI agents remain outsid
 
 The [third-panel audit](citation-audit.md#using-the-exported-records) defines the fields used in the [paired results](../catalog/citation-results.csv), [strata](../catalog/citation-strata.csv), [supporting links](../catalog/citation-links.csv) and [screening queue](../catalog/citation-queue.csv). The `citation_search` object in the catalog JSON holds the benchmark summary, workload and eligible rows. The complete queue has its own [offline page](../catalog/citation-queue.html). An unassessed candidate has no entry in either earlier screening ledger. A report can have a benchmark vote without a corresponding screening entry. The [screening comparison](../catalog/citation-screening.csv) lists matching queue identifiers in `queue_targets`, separated by `|`. A blank means no match to the queue. `review_action` flags either a benchmark-eligible report lacking an earlier positive or an earlier positive without confirmed benchmark eligibility. A blank makes no recommendation.
 
+## Controlled infection reassessment
+
+The [file guide](controlled-audit.md#reading-the-files) distinguishes citation keys, publications, individual readings, groups with repeat observations and benchmark strata. Use the [shortlist](../catalog/controlled-shortlist.csv) for retained counts. Other exported numbers can refer to an earlier reading or a subgroup that failed verification. The [conflict ledger](../catalog/controlled-conflicts.csv) keeps decisions under the general protocol separate from the controlled infection question.
+
 ## Generated products
 
 [Screening CSV](../catalog/screening.csv) is a read-only status view. Its [column guide](../data/review/README.md) explains how the queue and the [decision ledger](../data/review/decisions.csv) differ. The [progress report](../catalog/review-progress.md#selection) counts records by stage, reason and reviewer.

@@ -55,7 +55,7 @@
     }
   },
   "snapshot": {
-    "version": "2026-12-27.1",
+    "version": "2026-12-27.2",
     "reviewed_utc": "2026-12-27",
     "title": "POLIS influenza challenge and vaccination catalog",
     "scope": "Longitudinal human host response to controlled influenza infection or trial-assigned influenza vaccination",
@@ -67,6 +67,7 @@
     "search_version": "2026-12-23.1",
     "expanded_search_version": "2026-12-26.29",
     "citation_search_version": "2026-12-26.30",
+    "controlled_version": "2026-12-27.2",
     "focus_version": "2026-12-25.1",
     "assessment_version": "2026-12-26.6",
     "recheck_version": "2026-12-26.9",
@@ -301043,6 +301044,76 @@
       "conservative_and_explicit": "no"
     }
   ],
+  "controlled_review": {
+    "edition": "2026-12-27.2",
+    "review": "AI only",
+    "eligible": 19,
+    "original_coded": 16,
+    "secondary_coded": 3,
+    "discovered": 19,
+    "traced": 19,
+    "added": 0,
+    "linked_groups": 11,
+    "independent": 0,
+    "higher_confidence": 3,
+    "supporting_workbooks": 2,
+    "nominated": 71,
+    "stages": {
+      "paired screen": 2585,
+      "metadata only": 30430,
+      "detailed review": 692,
+      "unavailable": 2
+    },
+    "queue": 33709,
+    "routing": 3151,
+    "routing_escalated": 566,
+    "detailed": 692,
+    "distinct": 33700,
+    "metadata": {
+      "abstract": 30663,
+      "title": 3044,
+      "missing": 2
+    },
+    "audit": 388,
+    "audit_escalated": 51,
+    "route_differences": 76,
+    "detailed_thirds": 76,
+    "initial": {
+      "exclude": 246,
+      "unclear": 438,
+      "eligible": 8
+    },
+    "updated": {
+      "exclude": 246,
+      "unclear": 435,
+      "eligible": 11
+    },
+    "candidates": 9,
+    "later": 3,
+    "reused": 7,
+    "conflicts": 213,
+    "resolution": {
+      "exclude": 18,
+      "eligible": 72,
+      "unclear": 123
+    },
+    "narrow": {
+      "outside controlled scope": 145,
+      "insufficient evidence": 59,
+      "explicit individual repetition": 9
+    },
+    "disputed": {
+      "reject": 2,
+      "shared": 12,
+      "duplicate": 5,
+      "unique": 13
+    },
+    "any_citation": 18,
+    "different_group": 16,
+    "first_agreement": 17,
+    "verified": 18,
+    "queue_higher": 0
+  },
   "later_readings": [
     {
       "batch": "initial",

@@ -16,6 +16,10 @@ The [third test plan](citation-test.md) fixed the 48 searches, 3,925 auxiliary o
 
 The [third panel](../catalog/citation-benchmark.md) compares 62/65 with 65/65 on the same reports. All three gains were published before 1990. Only two eligible reports included vaccination followed by controlled infection, and none assessed controlled infection alone. Earlier screening already contained 62 eligible reports, including 38 seeds. Outside all identifiable seed families, coverage was 23/26 and 26/26. None of these rates estimates the accuracy of screening. The [source and identity audit](citation-audit.md) explains the evidence limits and corrections.
 
+## Controlled infection benchmark
+
+The [controlled comparison](../catalog/controlled-benchmark.md) reuses the captured searches and links. Its [fixed plan](controlled-test.md) separates infection alone from prior vaccination and from historical controls. All 16 infection-only reports coded as original contributions and all three secondary analyses already had family links. The result on those 19 reports cannot validate retrieval in independent studies. Use the [audit guide](controlled-audit.md#offline-verification) to reproduce the comparison with `python3 scripts/controlled_coverage.py --check`. Later publication versions and follow-up readings do not alter the score.
+
 ## Original screening frame
 
 The [vaccination amendment](vaccination.md) added four targeted searches, reran the earlier 42 and followed publication links from registries and GEO. The [original screening ledger](../catalog/review-progress.md) covers 3,969 source keys. The development checks below concern the 22 December infection question. They do not validate vaccine coverage.

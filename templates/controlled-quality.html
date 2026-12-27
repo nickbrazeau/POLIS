@@ -1,0 +1,178 @@
+<!doctype html>
+<!--
+POLIS contributors. Original review and curated metadata licensed under CC BY 4.0.
+https://creativecommons.org/licenses/by/4.0/
+Third-party material retains its own terms.
+@@LICENSE@@
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>POLIS · Controlled infection evidence</title>
+<style>
+:root{--ink:#152e32;--text:#354f54;--teal:#075950;--light:#eef5ef;--paper:#fcfcf8;--warm:#f7efdc;--amber:#995212;--line:#c9d6d2;font:16px/1.58 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--paper);color:var(--ink)}
+*{box-sizing:border-box}
+body{max-width:1170px;margin:auto;padding:0 clamp(18px,5vw,67px) 42px}
+a{color:var(--teal);text-decoration-thickness:1px;text-underline-offset:4px;overflow-wrap:anywhere}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid #b55c14;outline-offset:4px;border-radius:2px}
+.skip{position:absolute;left:-100vw}
+.skip:focus{left:10px;background:white;padding:10px}
+header,nav,.byline,.section-head,.filelinks,.identity,.metric,.legend,.links{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+header{padding:22px 0 20px;border-bottom:1px solid var(--line);justify-content:space-between;gap:12px}
+nav,.byline,.filelinks,.links{font-size:.88rem;font-weight:560}
+nav a,.byline a{text-decoration:none}
+nav a:hover,.byline a:hover{text-decoration:underline}
+.byline a{font-size:1.34rem;font-weight:800;letter-spacing:.15em}
+.byline span{font-weight:450;color:var(--text)}
+.hero{display:grid;grid-template-columns:minmax(0,2.3fr) minmax(225px,1fr);gap:5%;align-items:center;padding:36px 0 29px}
+.tag{display:block;font-size:.73rem;line-height:1.45;font-weight:750;letter-spacing:.12em;text-transform:uppercase;color:var(--teal)}
+h1,h2,h3,p{margin:0}
+h1,h2,h3,.metric strong,.count{font-family:Georgia,"Times New Roman",serif;font-weight:400;text-wrap:balance}
+h1{font-size:clamp(2.3rem,4.5vw,3.8rem);line-height:1.04;letter-spacing:-.048em;margin:12px 0 18px}
+h2{font-size:clamp(1.8rem,3vw,2.55rem);line-height:1.12;letter-spacing:-.03em}
+h3{line-height:1.15;font-size:1.6rem;letter-spacing:-.025em}
+p{color:var(--text);max-width:76ch}
+.lede{font-size:1.08rem;line-height:1.6;max-width:64ch}
+aside{border-left:3px solid #cf9145;background:var(--warm);padding:16px 19px;font-size:.92rem;color:#543b17}
+aside strong{display:block;margin-bottom:.45em}
+.section-head{margin:0 0 20px;justify-content:space-between;gap:12px}
+section{padding:34px 0;border-top:1px solid var(--line)}
+.button{padding:9px 15px;border-radius:5px;background:var(--teal);color:#fff;font-size:.85rem;font-weight:650;text-decoration:none}
+.button:hover{background:#003b36}
+.papers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:stretch;margin-top:18px}
+article{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-top:4px solid var(--teal);border-radius:3px;padding:20px clamp(15px,2vw,24px)}
+.identity{gap:7px;justify-content:space-between;font-size:.8rem;color:var(--text);margin-bottom:12px}
+.identity b{color:var(--teal);font-size:.8rem;letter-spacing:.025em}
+.metric{align-items:center;gap:11px;flex-wrap:nowrap;margin:16px 0 12px;padding:14px 0;border-block:1px solid #dfe7e2}
+.metric strong{color:var(--teal);font-size:3rem;line-height:1;letter-spacing:-.055em;font-variant-numeric:tabular-nums}
+.metric span,.note,small{font-size:.88rem;color:var(--text);line-height:1.5}
+article .measure{font-weight:660;margin:6px 0 0;color:var(--teal);font-size:.91rem}
+article p{font-size:.93rem}
+article .limit{margin-top:10px}
+.file-evidence{margin:14px 0 0;padding:11px 13px;background:var(--light);font-size:.87rem}
+.file-evidence strong{display:block;color:var(--teal);margin-bottom:4px}
+.links{margin-top:auto;padding-top:15px;gap:8px 15px;font-size:.84rem}
+details{font-size:.87rem;color:var(--text);margin:15px 0 0}
+summary{cursor:pointer;color:var(--teal);font-weight:650;min-height:28px}
+details p{margin-top:9px}
+details[open] summary{margin-bottom:4px}
+.note{margin-top:16px;max-width:95ch}
+figure{margin:22px 0 0}
+.chart{border-block:1px solid var(--line);font-variant-numeric:tabular-nums;margin:12px 0}
+.track{display:grid;grid-template-columns:minmax(150px,24%) minmax(135px,1fr) 60px minmax(93px,14%);align-items:center;gap:12px;padding:11px 0}
+.track+.track{border-top:1px solid #e1e8e4}
+.track>span{font-size:.92rem}
+.track>strong,.track>small{text-align:right}
+.bar{display:flex;gap:2px;height:15px}
+.bar i{flex:1;background:var(--teal);border-radius:1px}
+.bar .gap{background:repeating-linear-gradient(135deg,#be7528,#be7528 3px,#f4d2a7 3px,#f4d2a7 6px)}
+.legend{gap:8px 16px;font-size:.83rem;color:var(--text)}
+.legend i{display:inline-block;background:var(--teal);width:11px;height:11px;margin-right:6px;border-radius:1px}
+.legend .miss{background:var(--amber)}
+.empty{font-size:.9rem;padding:12px 14px;background:var(--warm);color:#563609}
+caption{text-align:left;font-weight:620;margin-bottom:10px}
+table{border-collapse:collapse;width:100%;font-size:.91rem;margin-top:16px}
+th,td{padding:11px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--teal);font-size:.83rem}
+.flow{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:18px 0}
+.flow div{display:flex;gap:15px;align-items:center;line-height:1.35;padding:16px 18px;background:var(--light);min-width:0}
+.count{font-size:2.5rem;color:var(--teal);font-variant-numeric:tabular-nums}
+.flow p{font-size:.92rem}
+.filelinks{margin:18px 0 3px;gap:9px 18px}
+footer{color:var(--text);border-top:1px solid var(--line);padding-top:18px;font-size:.85rem}
+footer p{max-width:91ch}
+@media(max-width:850px){
+ .hero,.papers{grid-template-columns:1fr;gap:16px}
+ .hero{padding:30px 0}
+ .papers article{padding:18px 20px}
+ article .metric{margin:12px 0;padding:8px 0}
+ .metric strong{font-size:2.45rem}
+ .flow{grid-template-columns:1fr}
+ .flow div{padding:9px 15px}
+ .track{grid-template-columns:1fr auto auto;gap:5px 18px}
+ .bar{grid-row:2;grid-column:1/-1;height:11px}
+ .count{font-size:2rem;min-width:32px}
+}
+@media(max-width:520px){
+ nav{gap:9px 17px}
+ .byline{justify-content:space-between;width:100%;gap:4px}
+ section{padding:24px 0}
+ .track>span,.track>small,.track>strong{font-size:.85rem}
+ .track{gap:6px 10px}
+ th,td{font-size:.8rem;padding:8px 4px;overflow-wrap:anywhere}
+ .byline span{font-size:.78rem}
+}
+@media print{
+ @page{margin:14mm}
+ :root{font-size:10pt;background:white}
+ body{padding:0;max-width:none}
+ nav,.skip,.button,.filelinks{display:none}
+ .hero{padding:18px 0}
+ .papers{grid-template-columns:repeat(3,minmax(0,1fr))}
+ article{padding:10px}
+ section{padding:20px 0}
+ article,figure,.flow,tr{break-inside:avoid}
+ .bar,.flow,aside{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to review</a>
+<header>
+<div class="byline"><a href="index.html">POLIS</a><span>Evidence map · @@EDITION@@</span></div>
+<nav aria-label="Review sections"><a href="#studies">Reports</a><a href="#retrieval">Benchmark</a><a href="#screening">Screening</a><a href="#conflicts">Conflicts</a></nav>
+</header>
+<main id="main">
+<div class="hero">
+<div><span class="tag">Influenza · Controlled infection</span>
+<h1>Who was measured more than once?</h1>
+<p class="lede">Two pairs of AI reviewers agreed on the participant counts in three reports. A separate reviewer checked which study each group came from.</p></div>
+<aside><strong>How to read these numbers</strong>Each number applies to one measure in one reported group. Keep the counts separate. No human reviewer has verified the decisions.</aside>
+</div>
+<section id="studies">
+<div class="section-head"><h2>Three reports to read first</h2><a class="button" href="controlled-shortlist.csv" download>Download shortlist ↓</a></div>
+<p>Start with Muller and Shetty to inspect repeated symptom reports in public workbooks. Park documents a different measure in the article.</p>
+<div class="papers">@@CARDS@@</div>
+<p class="note">Workbook labels cannot establish participant identity or rule out missingness or selection bias. Only Park was nominated for the benchmark. The other two reports came from the earlier review.</p>
+<details id="selection"><summary>Why only three reports?</summary>
+<p>Ten readings had complete-looking counts on both checks. Nine retained the same count. Independent inspection confirmed the full group for five. Two of those five reused earlier observations. The remaining three had direct article evidence, a specific registration and no unresolved publication hold.</p>
+<p>A completed study, an equal number of people at each visit or a planned schedule cannot establish how many people supplied the same measure repeatedly.</p>
+<div class="filelinks"><a href="controlled-decisions.csv">All reading decisions</a><a href="@@ARCHIVE@@quality/context.csv">Count checks</a><a href="@@ARCHIVE@@quality/attribution.csv">Attribution</a><a href="@@ARCHIVE@@quality/notices.csv">Publication notices</a></div></details>
+</section>
+<section id="retrieval">
+<div class="section-head"><h2>What the search recovered</h2><a href="controlled-benchmark.md">Full benchmark ↗</a></div>
+<p class="lede">Discovery found all 16 infection-only reports coded as original contributions and all three secondary analyses. Citation tracing added none to this panel. All 19 were known, and 18 were starting publications.</p>
+<figure aria-labelledby="chart-caption">
+<figcaption class="legend" id="chart-caption"><span><i></i>Found</span><span><i class="miss"></i>Missed</span><span>Each segment is one publication within its row.</span></figcaption>
+<div class="chart">@@CHART@@</div>
+<div class="empty"><strong>Previously unseen infection-only reports · Untested.</strong> No independent report qualified. The 19 reports belonged to 11 linked groups. An original contribution can use an earlier study group.</div>
+</figure>
+<p class="note">Each row shows combined retrieval before and after citation tracing. Groups overlap. The exact 95% binomial reference interval for 19 of 19 is 82.4–100%. It cannot predict performance on unseen studies.</p>
+<details><summary>Why one preprint still counts as missed</summary><p>A single forward citation found the <a href="https://pubmed.ncbi.nlm.nih.gov/41593234/">journal version</a> of the <a href="https://pubmed.ncbi.nlm.nih.gov/37425926/">missing preprint</a>. They have different identifiers. Both support repeat observations for 18 people, with missing information about losses. Neither earns a place on the shortlist.</p></details>
+<div class="filelinks"><a href="controlled-benchmark.csv">Report matches</a><a href="controlled-coverage.csv">Intervals and routes</a><a href="controlled-extension.csv">Independent source check</a></div>
+</section>
+<section id="screening">
+<div class="section-head"><h2>What happened to new candidates?</h2><a href="citation-queue.html">Explore the queue ↗</a></div>
+<p>Metadata screening covered @@QUEUE@@ identifiers. Of @@ROUTING@@ preliminary paired readings, @@ESCALATIONS@@ advanced. Another @@DIRECT@@ went straight to detailed review. The reviewers examined @@DETAIL@@ in detail and flagged nine reports across two rounds.</p>
+<div class="flow"><div><span class="count">7</span><p>Secondary analyses of earlier observations</p></div><div><span class="count">1</span><p>Pooled groups without separate influenza data</p></div><div><span class="count">1</span><p>Sequential report with evidence in controls only</p></div></div>
+<p>None added a higher-confidence cohort. Unclear evidence remains visible. Metadata alone never removed a study.</p>
+<div class="filelinks"><a href="controlled-candidates.csv">Nine reports and reasons</a><a href="controlled-screening.csv">All dispositions</a><a href="controlled-follow-up.csv">Additional checks</a></div>
+</section>
+<section id="conflicts">
+<div class="section-head"><h2>Adjudication of earlier conflicts</h2><a href="controlled-conflicts.csv">Review all @@CONFLICTS@@ cases ↗</a></div>
+<p>General eligibility includes vaccination. Only nine cases documented individual follow-up in the controlled infection period. For 59 the evidence was insufficient, and 145 fell outside this narrower scope.</p>
+<table><caption>Decisions under the broader review protocol</caption><thead><tr><th scope="col">Source</th><th scope="col">Eligible</th><th scope="col">Excluded</th><th scope="col">Unclear</th><th scope="col">Total</th></tr></thead><tbody>@@CONFLICT_ROWS@@</tbody></table>
+<p class="note">Unclear cases remain outside the shortlist. The new review preserves the original decisions and the earlier benchmark scores.</p>
+</section>
+</main>
+<footer>
+<p>AI reviewers only · No human sign-off. The search ended 26 December 2026 UTC. The comparisons were fixed locally. This evidence map makes no clinical recommendation.</p>
+<div class="filelinks"><a href="controlled-quality.md">Full evidence summary</a><a href="../docs/controlled-audit.md">Methods and limitations</a><a href="@@ARCHIVE@@identities.csv">Identifier decisions</a><a href="overview.md">All pathways</a></div>
+</footer>
+</body>
+</html>

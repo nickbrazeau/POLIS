@@ -40,7 +40,7 @@ fieldset{border:0;padding:0;margin:0;min-width:0}
 .options input:checked+span{background:var(--tint);border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent);color:var(--accent)}
 .options input:focus-visible+span{outline:3px solid #bc7324;outline-offset:3px}
 .options b{display:block;font-size:25px;font-variant-numeric:tabular-nums;line-height:1.25}
-.filters{grid-template-columns:1.3fr 1.1fr 1fr 1fr 1fr;margin:21px 0;gap:12px}
+.filters{grid-template-columns:repeat(3,minmax(0,1fr));margin:21px 0;gap:12px}
 .filters label{min-width:0;font-size:13px;color:var(--muted);font-weight:600}
 .filters :is(input,select){margin-top:5px;color:#182d39;font-weight:400;font-size:14px}
 .bar{margin:18px 0 12px}
@@ -84,9 +84,9 @@ footer{border-top:1px solid var(--rule);margin-top:24px}
 <header><a class="brand" href="index.html">POLIS</a>
 <nav aria-label="Catalog links"><a href="index.html#methods">Catalog methods</a><a href="citation-benchmark.md">Benchmark</a><a href="citation-queue.csv" download>Entire queue CSV</a></nav></header>
 <main>
-<p class="eyebrow">Publication review · @@VERSION@@</p>
+<p class="eyebrow">Original queue · @@VERSION@@ · Review @@REVIEW_VERSION@@</p>
 <h1>Citation screening queue</h1>
-<p class="subtitle">These identifiers had no earlier screening entry. Each starting publication counts as one seed, even across indexes. More seeds give a record higher priority. Check the <a href="citation-screening.csv">screening comparison</a> for benchmark readings and two possible duplicate pairs.</p>
+<p class="subtitle">This earlier queue now includes the <a href="controlled-quality.html">controlled infection review</a>. A seed is one starting publication. Its citation count does not establish study quality. <a href="controlled-screening.csv" download>Download all review decisions</a></p>
 <noscript>Open the entire queue CSV above or enable JavaScript to filter records offline.</noscript>
 <fieldset aria-label="Select by number of starting publications">
 <div class="options">
@@ -96,15 +96,16 @@ footer{border-top:1px solid var(--rule);margin-top:24px}
 </div>
 </fieldset>
 <div class="filters">
-<label>Linked publication<input id="term" type="search" placeholder="PMID, DOI or index ID" autocomplete="off" spellcheck="false"></label>
+<label>Linked publication<input id="term" type="search" placeholder="PMID, DOI or reading ID" autocomplete="off" spellcheck="false"></label>
 <label>Starting publication<input id="seed" type="search" placeholder="Exact seed PMID" inputmode="numeric" autocomplete="off"></label>
 <label>Direction<select id="direction"><option value="">Any direction</option><option value="backward">Backward only</option><option value="forward">Forward only</option><option value="both">Both directions</option></select></label>
 <label>Index coverage<select id="provider"><option value="">Either index</option><option value="both">Both indexes</option><option value="icite">iCite only</option><option value="europe">Europe PMC only</option></select></label>
+<label>Review status<select id="stage"><option value="">All review stages</option><option value="candidate">Nine flagged reports</option><option value="detailed review">Detailed paired review</option><option value="unclear">Detailed review · unclear</option><option value="paired screen">Preliminary screen only</option><option value="metadata only">Metadata only</option><option value="unavailable">Unavailable</option></select></label>
 <label>Earlier retrieval<select id="route"><option value="">All routes</option><option value="citation only">New to search</option><option value="auxiliary only">Auxiliary only</option></select></label>
 </div>
 <div class="bar" id="list" tabindex="-1"><div id="results" role="status"></div>
-<div class="pages"><button id="reset">Clear filters</button><button id="download">Save selection as CSV</button></div></div>
-<p class="fine">Expand a seed count to inspect the links. Backward means the seed cited the record. Forward means the record cited the seed. Filters and downloads work offline. Publication links open external sites.</p>
+<div class="pages"><button id="reset">Clear filters</button><button id="review-download">Save review decisions</button><button id="download">Save original rows</button></div></div>
+<p class="fine">Each record shows its latest review stage. A metadata flag is provisional. Expand a seed count to inspect the links. Backward means the seed cited the record. Forward means the record cited the seed. Filters and downloads work offline. Publication links open external sites.</p>
 <table aria-label="Queue entries, highest seed count first">
 <thead><tr><th scope="col">Linked publication</th><th scope="col">Citation support</th><th scope="col">Indexes</th><th scope="col">Earlier retrieval</th></tr></thead>
 <tbody id="rows"></tbody>
@@ -117,15 +118,17 @@ footer{border-top:1px solid var(--rule);margin-top:24px}
 <script>
 'use strict';
 const $=id=>document.getElementById(id);
-const {fields,records}=JSON.parse($('queue-data').textContent);
+const {fields,records,review}=JSON.parse($('queue-data').textContent);
 const size=25;
 const fmt=n=>n.toLocaleString('en-US');
 const pair=(a,b,left,right)=>a&&b?'both':a?left:right;
-const data=records.map(([target,pmid,doi,url,seeds,back,forward,icite,europe,route])=>({
+const data=records.map(([target,pmid,doi,url,seeds,back,forward,icite,europe,route],index)=>({
+ stage:review[index][0],item:review[index][1],basis:review[index][2],candidate:review[index][3],
+ identity:review[index][4],assessment:review[index][5],decision:review[index][6],
  target,pmid,doi,url,seeds,back,forward,icite,europe,route,
  direction:pair(back.length,forward.length,'backward','forward'),
  provider:pair(icite,europe,'icite','europe'),
- search:(target+' '+doi).toLowerCase()
+ search:(target+' '+doi+' '+review[index][1]+' '+review[index][5]).toLowerCase()
 }));
 const multi=data.filter(r=>r.seeds>1).length;
 $('allCount').textContent=fmt(data.length);
@@ -147,6 +150,10 @@ function display(r){
  const ref=node('td',null,tr);
  link(r.url,r.pmid?'PMID '+r.pmid:r.target,ref);
  if(r.doi&&r.pmid)node('small',r.doi,ref);
+ const status=node('small',r.stage[0].toUpperCase()+r.stage.slice(1)+(r.item?' · '+r.item:''),ref);
+ if(r.candidate)status.style.fontWeight='bold';
+ if(r.basis)node('small',r.basis+(r.assessment&&r.assessment!==r.item?' · '+r.assessment:''),ref);
+ if(r.identity!=='exact')node('small','Identifier review · '+r.identity,ref);
  const support=node('td',null,tr);
  const detail=node('details',null,support);
  node('summary',r.seeds+' seed'+(r.seeds===1?'':'s'),detail);
@@ -169,15 +176,18 @@ function show(){
  $('prev').disabled=offset===0;
  $('next').disabled=end===n;
  $('download').disabled=!n;
+ $('review-download').disabled=!n;
  $('empty').hidden=n>0;
 }
 function filter(){
  const scope=document.querySelector('input[name=support]:checked').value;
  const term=$('term').value.trim().toLowerCase().replace(/^https?:\/\/(?:dx\.)?doi\.org\//,'').replace(/^pmid\s*:?\s*/,'');
  const seed=$('seed').value.trim();
+ const stage=$('stage').value;
  const active=['provider','direction','route'].filter(k=>$(k).value).map(k=>[k,$(k).value]);
  selection=data.filter(r=>(scope==='all'||(scope==='multiple'?r.seeds>1:r.seeds===1))&&
    (!term||r.search.includes(term))&&(!seed||r.back.includes(seed)||r.forward.includes(seed))&&
+   (!stage||(stage==='candidate'?r.candidate:stage==='unclear'?r.decision==='unclear':r.stage===stage))&&
    active.every(([k,value])=>r[k]===value));
  offset=0;show();
 }
@@ -198,13 +208,20 @@ function csvField(value){
  if(/^[=+\-@\t\r]/.test(s))s="'"+s;
  return '"'+s.replaceAll('"','""')+'"';
 }
-$('download').onclick=()=>{
- const rows=selection.map(r=>[r.target,r.pmid,r.doi,r.url,r.seeds,r.back.length,r.forward.length,r.icite,r.europe,r.route,'absent',''].map(csvField).join(','));
- const text='\uFEFF'+[fields.join(','),...rows].join('\r\n')+'\r\n';
+function saveRows(headers,rows,filename){
+ const text='\uFEFF'+[headers.join(','),...rows].join('\r\n')+'\r\n';
  const url=URL.createObjectURL(new Blob([text],{type:'text/csv;charset=utf-8'}));
  const a=node('a','',document.body);
- a.download='polis-citation-queue.csv';a.href=url;a.click();a.remove();
+ a.download=filename;a.href=url;a.click();a.remove();
  setTimeout(()=>URL.revokeObjectURL(url),1000);
+}
+$('review-download').onclick=()=>{
+ const names=['target','pmid','doi','url','stage','item','assessment','decision','basis','identity'];
+ saveRows(names,selection.map(r=>names.map(k=>csvField(r[k])).join(',')),'polis-controlled-review.csv');
+};
+$('download').onclick=()=>{
+ const rows=selection.map(r=>[r.target,r.pmid,r.doi,r.url,r.seeds,r.back.length,r.forward.length,r.icite,r.europe,r.route,'absent',''].map(csvField).join(','));
+ saveRows(fields,rows,'polis-citation-queue.csv');
 };
 filter();
 </script>

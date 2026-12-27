@@ -8,7 +8,7 @@ POLIS maps public evidence on longitudinal human responses to controlled influen
 
 **[Executive summary](catalog/overview.md)** · [Evidence by POLIS ID](catalog/controlled-index.md) · [Offline catalog](catalog/index.html) · [Citation benchmark](catalog/citation-benchmark.md) · [Screening queue](catalog/citation-queue.html) · [Local collection](docs/host-collection.md) · [Work packages](docs/work-packages.md)
 
-For controlled infection, start with [records showing the same measure in the same people](catalog/explicit-repeats.csv). Use the [wider selection](catalog/controlled-records.csv) to check evidence for a specific period. For assigned vaccination and all other pathways, see the [full comparison](catalog/confirmation.md).
+For controlled infection, start with the [three reports with the clearest participant accounting](catalog/controlled-quality.md) or the [offline reading guide](catalog/controlled-quality.html). The [controlled benchmark](catalog/controlled-benchmark.md) separates known reports from independent validation. For vaccination and other pathways, see the [broader review](catalog/confirmation.md).
 
 <!-- review status -->
 **Last search 2026-12-26 UTC · Main review · 3,969 records · 771 included · 2,737 excluded · 461 unresolved**
@@ -23,11 +23,13 @@ For controlled infection, start with [records showing the same measure in the sa
 | Study and release appraisal | Two AI agents assessed six domains for 71 pairings. 29 have identity support. 4 have conflicting reports. Permissions require separate review. Current metadata unconfirmed for FR-FCM-Z2NZ. |
 | Registration and sign-off | No prospective registration. No person has signed off on this edition. |
 
-**[Controlled infection](catalog/phase-review.md)** · 55 records meet the conservative criteria for repeated observations after controlled infection. Of these, 40 link to 25 existing POLIS IDs and 15 have provisional record IDs. Excluding every address with several linked registrations leaves 51 records. Several can describe the same participants.
+**[Controlled infection reporting](catalog/controlled-quality.md)** · 3 reports met the stricter participant accounting criteria. The [controlled infection benchmark](catalog/controlled-benchmark.md) retrieved all 16 infection-only reports coded as original contributions and all 3 secondary analyses before citation tracing. There were no independent qualifying reports. [Inspect the queue decisions](catalog/controlled-screening.csv) and [earlier conflicts](catalog/controlled-conflicts.csv).
+
+**[Earlier controlled infection review](catalog/phase-review.md)** · 55 records meet the conservative criteria for repeated observations after controlled infection. Of these, 40 link to 25 existing POLIS IDs and 15 have provisional record IDs. Excluding every address with several linked registrations leaves 51 records. Several can describe the same participants.
 
 **[Explicit within-person follow-up](catalog/repeat-evidence.md)** · 24 of the 55 selected records document the same measure in at least some of the same people in a retrospective AI check. Both initial readers supported 19 of these. Among the 24, 6 also have a retained count of people assessed repeatedly. [Find related records by POLIS ID](catalog/controlled-index.md).
 
-**[Citation tracing](catalog/citation-benchmark.md)** · All [three gains](catalog/citation-added.csv) were published before 1990. The new panel has no eligible controlled infection reports without prior vaccination. Of 33,709 [identifiers outside earlier screening](catalog/citation-queue.html), 7,814 connect to at least two starting publications. The [screening follow-up](catalog/citation-follow-up.csv) keeps benchmark judgments separate from existing decisions.
+**[Citation tracing](catalog/citation-benchmark.md)** · All [three gains](catalog/citation-added.csv) were published before 1990. The third panel had no eligible controlled infection reports without prior vaccination. Of 33,709 [identifiers outside earlier screening](catalog/citation-queue.html), 7,814 connect to at least two starting publications. The [screening follow-up](catalog/citation-follow-up.csv) keeps benchmark judgments separate from existing decisions.
 
 **[Earlier search benchmarks](catalog/expanded-benchmark.md)** · Both wider vaccination searches are now routine. The original routes found [7 of 73 known reports](catalog/reference-coverage.md). The expanded routes found 72 of 73 after revision. On the second panel they found 100 of 112. All [second-panel misses](catalog/benchmark-misses.csv) concern assigned vaccination. The [screening follow-up](catalog/benchmark-follow-up.csv) also lists retrieved reports with conflicting or incomplete decisions.
 
@@ -59,7 +61,7 @@ For controlled infection, start with [records showing the same measure in the sa
 
 | If you want to… | Open |
 | --- | --- |
-| Find the strongest evidence for repeated measurements | [Evidence by POLIS ID](catalog/controlled-index.md), [individual follow-up](catalog/repeat-evidence.md) and [all phase decisions](catalog/phase-review.csv) |
+| Find the strongest evidence for repeated measurements | [Higher-confidence reports](catalog/controlled-shortlist.csv), [reporting checks](catalog/controlled-quality.md) and [earlier evidence by ID](catalog/controlled-index.md) |
 | Find public files and inspect their limits | [Initial shortlist](catalog/shortlist.md), [source inventory](catalog/host-inventory.csv), [combined coverage](catalog/host-collection.csv) and [symptom workbook](catalog/symptom-coverage.md) |
 | Distinguish recorded enrollment from people measured repeatedly | [Who was counted](catalog/denominator-checks.md), [individual audit results](catalog/denominator-checks.csv) and [study-level definitions](catalog/populations.md) |
 | Check study assignment and repeated observations | [Criteria and results](catalog/confirmation.md), [all codes and reasons](catalog/confirmation.csv) and [the narrower export](catalog/confirmed-records.csv) |

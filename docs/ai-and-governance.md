@@ -52,6 +52,8 @@ The [additional readings](../data/review/history/2026-12-26.21/supplementary/rea
 
 **Technical verification of the combined file.** On 26 December a separate Codex agent tested the [collector](host-collection.md) with synthetic data and public aggregates. The review identified gaps in checks for label collisions, changed source maps, extra matrix layers and impossible gene coverage. The builder now checks these conditions and keeps individual rows private. A separate review of the phase tables identified missed registry links. These checks did not introduce additional eligibility votes.
 
+**Controlled infection review.** Three AI selectors worked separately. Pairs of AI readers received numbered evidence in separately generated orders, without retrieval results. A third AI reader adjudicated differences. A further pair checked participant counts and other reviewers examined reporting context, prior use and study attribution. The [audit](controlled-audit.md) distinguishes the fixed search comparison from later evidence and the [remaining uncertainty](../catalog/controlled-conflicts.csv). Separate AI sessions can share systematic errors. No human reviewer has approved any decision.
+
 ## Who does what
 
 The repository owner chose the scope, the AI-assisted process and the AI reviewers. That is not a scientific approval of the results. Agents fill the working roles. Nobody fills the roles that need a person.
