@@ -1,8 +1,18 @@
 # Verification and maintenance record
 
-**Edition 2026-12-26.29 · 26 December 2026 UTC** · [Changes](../CHANGELOG.md) · [Reporting gaps](reporting.md) · [Running the checks](update.md)
+**Edition 2026-12-27.1 · 27 December 2026 UTC** · [Changes](../CHANGELOG.md) · [Reporting gaps](reporting.md) · [Running the checks](update.md)
 
 The edition is a proposed amendment to a public evidence map. A clean rebuild establishes that the files agree. It does not verify every factual judgment in them. Only AI agents have voted. There is no prospective registration, human sign-off, release DOI or blanket permission for reuse.
+
+## Checks added on 27 December
+
+- Recompute the [starting publications](../data/review/history/2026-12-26.30/tracing/seeds.csv), every link position and both [citation captures](../data/review/history/2026-12-26.30/tracing/comparison.json). The optional [private replay](search-validation.md#replay-the-citation-comparison) verified all 251 retained bibliographic responses and 1,015 masked files. Reprojecting the original link captures, 511 Europe PMC lookups and 17 PubMed lookups reproduced all six graph tables and the pre-match workload byte for byte.
+- Reproduce the [fresh assignment](citation-audit.md), including all 410 prior-family exclusions and 5,544 numbered evidence locations. Check every vote, order, evidence reference, adjudication and timestamp. The public archive contains hashes and pointers. Only the original response cache permits a reconstruction of the corresponding text.
+- A separate AI reviewer matched all 195 report results and 36 aggregate estimates across the three strategies. Other AI reviewers identified one conflicting DOI, an omitted transitive link for one unsampled report and a future exclusion problem when a prior family is renamed. [The audit](citation-audit.md#discrepancies-found-in-review) records the corrections. No estimate changed.
+- A fresh AI review independently recovered all 216 seed-family records. In a synthetic future panel the updated guard excluded 5,082 exposed identifier variants and 2,818 cases each under original and merged family names. Only the new control passed. The test covers documented identifiers and family labels.
+- Compare the [offline queue](../catalog/citation-queue.html) to the full 33,709-row CSV. Exercise the main catalog's group selection, empty results, deep links and downloads. Test the queue by support, direction, seed, identifier, index and previous retrieval and compare both full and filtered downloads with the archive.
+
+- Simulate replacement of earlier votes with human readings. Check that the live catalog reflects the new ledger while the archived benchmark, queue and [screening comparison](../catalog/citation-screening.csv) stay identical.
 
 ## Checks added on 26 December
 

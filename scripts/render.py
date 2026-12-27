@@ -366,6 +366,15 @@ def comparison_totals():
 
 
 def benchmark_summary(d):
+    if d.get('citation_search'):
+        fresh = d['citation_search']['fresh']
+        return (
+            f'The 48 searches and supplementary routes found {fresh["original"]}/{fresh["denominator"]} '
+            f'eligible reports ({float(fresh["original_pct"]):.1f}%) on the third panel. '
+            f'Citation tracing raised this to {fresh["expanded"]}/{fresh["denominator"]} '
+            f'({float(fresh["expanded_pct"]):.1f}%). The 95% reference interval is '
+            f'{float(fresh["lower_95_pct"]):.1f}–{float(fresh["upper_95_pct"]):.1f}%.'
+        )
     if d.get('expanded_search'):
         fresh = d['expanded_search']['fresh']
         return (
@@ -411,11 +420,17 @@ def evidence_summary(d):
            f"Both initial readers supported {fmt(sum(r['both_readers_explicit']=='yes' for r in explicit))} of these. "
            f"Among the {fmt(len(explicit))}, {fmt(sum(r['repeat_count_available']=='yes' for r in explicit))} also have a retained count of people assessed repeatedly. "
            "[Find related records by POLIS ID](catalog/controlled-index.md)."] if phase and 'repeat_review' in d else []),
-        *([f"**[New search benchmark](catalog/expanded-benchmark.md)** · Both wider vaccination searches are now routine. "
+        *([f"**[Citation tracing](catalog/citation-benchmark.md)** · All [three gains](catalog/citation-added.csv) "
+           "were published before 1990. The new panel has no eligible controlled infection reports without prior vaccination. "
+           f"Of {fmt(d['citation_search']['workload']['all']['queue'])} [identifiers outside earlier screening](catalog/citation-queue.html), "
+           f"{fmt(d['citation_search']['workload']['two_seeds']['queue'])} connect to at least two starting publications. "
+           "The [screening follow-up](catalog/citation-follow-up.csv) keeps benchmark judgments separate from existing decisions."]
+          if 'citation_search' in d else []),
+        *([f"**[Earlier search benchmarks](catalog/expanded-benchmark.md)** · Both wider vaccination searches are now routine. "
            f"The original routes found [{located} of {total} known reports](catalog/reference-coverage.md). "
            f"The expanded routes found {d['expanded_search']['known']['expanded']} of {total} after revision. "
-           "Only the fresh panel tests the revision. It includes just three controlled infection reports and "
-           "one sequential report. All [remaining misses](catalog/benchmark-misses.csv) concern assigned vaccination. "
+           f"On the second panel they found {d['expanded_search']['fresh']['expanded']} of "
+           f"{d['expanded_search']['fresh']['denominator']}. All [second-panel misses](catalog/benchmark-misses.csv) concern assigned vaccination. "
            "The [screening follow-up](catalog/benchmark-follow-up.csv) also lists retrieved reports with conflicting or incomplete decisions."]
           if 'expanded_search' in d else [f"**[Original search coverage](catalog/reference-coverage.md)** · {located} of {total} eligible reports."]),
         *(["**[Additional literature](catalog/additional-review.md)** · After publication holds, "
@@ -823,7 +838,11 @@ def main_catalog(d):
             ],
         ),
         '## Review progress',
-        *([f'**[Expanded search](expanded-benchmark.md)** · {benchmark_summary(d)} '
+        *([f'**[Citation tracing](citation-benchmark.md)** · {benchmark_summary(d)} '
+           '[Review the gains](citation-added.csv) · [Explore the screening queue](citation-queue.html) · '
+           '[Download queue](citation-queue.csv) · [Follow-up](citation-follow-up.csv)']
+           if 'citation_search' in d else []),
+        *([f'**[Expanded search](expanded-benchmark.md)** · '
            f'The {len(d["expanded_search"]["queries"])} routine searches produced '
            f'[{fmt(d["expanded_search"]["hits"])} distinct identifiers](search-screening.csv) across the two screening ledgers.'
            ] if 'expanded_search' in d else []),

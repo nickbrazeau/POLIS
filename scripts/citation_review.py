@@ -21,6 +21,14 @@ FRAMES = ('I', 'B', 'V', 'H')
 READERS = ('T1', 'T2', 'T3')
 ASSIGNMENT_DIGEST = '60ea3103912145590bdf70846680c9d0d516dee96dbc9e972740c172c3a7df5c'
 FREEZE_DIGEST = '663f926a53a69285818597e0c99e5ef3ce42738ddff034c1395d5b54ec8711f7'
+# Conflicts with at least one member of an exposed pool. Each disputed
+# identifier is blocked separately, never used to merge unrelated families.
+# The projection is rederived from the citation indexes during offline replay.
+DISPUTES = (
+    ('10.1016/0140-6736(92)91687-4', ('1346440', '1346441')),
+    ('10.1056/nejmoa043540', ('15525714', '15754448')),
+    ('10.1136/pgmj.49.569.209', ('4607227',)),
+)
 ARTICLES = (
     *previous.ARTICLES[: previous.ARTICLES.index('rank_i')],
     'rank_i',
@@ -314,6 +322,7 @@ def verify_assignment(folder=PANEL):
     )
     return dict(
         articles=articles,
+        development=earlier,
         occurrences=occurrences,
         sources=reviews,
         source_groups=groups,
@@ -369,10 +378,9 @@ def verify(folder=PANEL):
     return dict(**data, lock=lock, votes=votes, panel=panel, eligible=eligible, excluded=excluded)
 
 
-def next_development():
+def exposure_rows(data):
     """Expose the entire third pool for future work, including unsampled publications and trial-only records."""
-    data = verify_assignment()
-    rows = b.rows(PANEL / 'development.csv', b.DEVELOPMENT)
+    rows = list(data['development'])
     linked = {r['exposure']: r['family_id'] for r in rows if not b.identifiers(r)}
 
     def trial(t, group):
@@ -429,6 +437,26 @@ def next_development():
                     )
                 )
                 known.add((field, value))
+    return rows
+
+
+def next_development():
+    rows = exposure_rows(verify_assignment())
+    known = {t for r in rows for t in b.identifiers(r)}
+    for i, (doi, pmids) in enumerate(DISPUTES, 1):
+        for j, (field, value) in enumerate([('doi', doi), *(('pmid', uid) for uid in pmids)]):
+            if (field, value) in known:
+                continue
+            label = f'disputed-{i}-{j}'
+            rows.append(
+                dict(
+                    family_id=label,
+                    pmid=value if field == 'pmid' else '',
+                    doi=value if field == 'doi' else '',
+                    exposure='Citation identity ' + label,
+                )
+            )
+            known.add((field, value))
     return [dict(r, family_id='prior-' + r['family_id']) for r in rows]
 
 

@@ -5,7 +5,7 @@ from datetime import date
 import re
 
 from assessment import DOMAINS, FIELDS
-from catalog import DATA, indexed, require
+from catalog import DATA, archive_cutoff, indexed, require
 import field_audit as audit
 import host_data as host
 from record_index import FOCUS
@@ -56,7 +56,7 @@ LOCAL = ('sample_key', 'accession', 'strict_samples', 'eligible', *LINKS)
 
 def check_new_groups(d, folder=BASE):
     """The two additional groups use the same fields and domain codes as the original inventory."""
-    as_of = date.fromisoformat(d['snapshot']['reviewed_utc'])
+    as_of = archive_cutoff(d['snapshot'], BASE)
     people = indexed(read(folder / 'reviewers.csv', audit.REVIEWERS), 'code')
     require(set(people) == set(READERS), 'Unexpected new source reviewer')
     for i, code in enumerate(READERS):

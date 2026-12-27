@@ -6,7 +6,7 @@ POLIS maps public evidence on longitudinal human responses to controlled influen
 
 **Public evidence map** · AI agents searched, screened and wrote this edition, and they also act as its reviewers. **No person has checked their decisions.** This repository contains aggregate metadata and review tools. Participant-level values remain outside the repository.
 
-**[Executive summary](catalog/overview.md)** · [Evidence by POLIS ID](catalog/controlled-index.md) · [Offline catalog](catalog/index.html) · [Search benchmark](catalog/expanded-benchmark.md) · [Local collection](docs/host-collection.md) · [Work packages](docs/work-packages.md)
+**[Executive summary](catalog/overview.md)** · [Evidence by POLIS ID](catalog/controlled-index.md) · [Offline catalog](catalog/index.html) · [Citation benchmark](catalog/citation-benchmark.md) · [Screening queue](catalog/citation-queue.html) · [Local collection](docs/host-collection.md) · [Work packages](docs/work-packages.md)
 
 For controlled infection, start with [records showing the same measure in the same people](catalog/explicit-repeats.csv). Use the [wider selection](catalog/controlled-records.csv) to check evidence for a specific period. For assigned vaccination and all other pathways, see the [full comparison](catalog/confirmation.md).
 
@@ -18,7 +18,7 @@ For controlled infection, start with [records showing the same measure in the sa
 | Who decided | AI agents made the decisions. No person has checked them. |
 | Titles and summaries | 2,481 records excluded, 1,488 advanced, 0 open. |
 | Best available evidence | 1,488 of 1,488 records read. 771 included, 256 excluded, 223 unclear, 238 without enough evidence. Of 1,488 archived files, 12 supplied article text, 334 excerpts, 489 abstracts, 121 titles only and 1 no text. The others were repository, registry or web records. The initial eligibility recheck retained fields for 754 records. The stricter comparison supports 358 of them. |
-| Search validation | The expanded routes found 100/112 fresh reports (89.3%). The original routes found 18/112. The combined target is 95%. |
+| Search validation | The 48 searches and supplementary routes found 62/65 eligible reports (95.4%) on the third panel. Citation tracing raised this to 65/65 (100.0%). The 95% reference interval is 94.5–100.0%. |
 | Extraction | Two AI agents checked 107 population claims. 94 supported initially, 9 supported on follow-up, 3 reclassified, 1 unresolved. |
 | Study and release appraisal | Two AI agents assessed six domains for 71 pairings. 29 have identity support. 4 have conflicting reports. Permissions require separate review. Current metadata unconfirmed for FR-FCM-Z2NZ. |
 | Registration and sign-off | No prospective registration. No person has signed off on this edition. |
@@ -27,7 +27,9 @@ For controlled infection, start with [records showing the same measure in the sa
 
 **[Explicit within-person follow-up](catalog/repeat-evidence.md)** · 24 of the 55 selected records document the same measure in at least some of the same people in a retrospective AI check. Both initial readers supported 19 of these. Among the 24, 6 also have a retained count of people assessed repeatedly. [Find related records by POLIS ID](catalog/controlled-index.md).
 
-**[New search benchmark](catalog/expanded-benchmark.md)** · Both wider vaccination searches are now routine. The original routes found [7 of 73 known reports](catalog/reference-coverage.md). The expanded routes found 72 of 73 after revision. Only the fresh panel tests the revision. It includes just three controlled infection reports and one sequential report. All [remaining misses](catalog/benchmark-misses.csv) concern assigned vaccination. The [screening follow-up](catalog/benchmark-follow-up.csv) also lists retrieved reports with conflicting or incomplete decisions.
+**[Citation tracing](catalog/citation-benchmark.md)** · All [three gains](catalog/citation-added.csv) were published before 1990. The new panel has no eligible controlled infection reports without prior vaccination. Of 33,709 [identifiers outside earlier screening](catalog/citation-queue.html), 7,814 connect to at least two starting publications. The [screening follow-up](catalog/citation-follow-up.csv) keeps benchmark judgments separate from existing decisions.
+
+**[Earlier search benchmarks](catalog/expanded-benchmark.md)** · Both wider vaccination searches are now routine. The original routes found [7 of 73 known reports](catalog/reference-coverage.md). The expanded routes found 72 of 73 after revision. On the second panel they found 100 of 112. All [second-panel misses](catalog/benchmark-misses.csv) concern assigned vaccination. The [screening follow-up](catalog/benchmark-follow-up.csv) also lists retrieved reports with conflicting or incomplete decisions.
 
 **[Additional literature](catalog/additional-review.md)** · After publication holds, 473 [provisional reports](catalog/additional-inclusions.csv) have support from selected excerpts, including 471 on assigned vaccination and 2 on controlled infection. A paper can reuse a study or appear in more than one version. Keep these findings separate from the main review. The [later phase review](catalog/phase-review.md) assessed [P0780](https://doi.org/10.4049/jimmunol.46.3.163) (controlled infection, supported) and [P1052](https://pubmed.ncbi.nlm.nih.gov/3952374/) (outside scope, set aside). These reports remain separate from the main selection.
 
@@ -74,6 +76,7 @@ For controlled infection, start with [records showing the same measure in the sa
 | Check or overturn a decision | [How to replace an AI decision](CONTRIBUTING.md#check-or-overturn-a-decision) and [how votes are counted](data/review/README.md) |
 | Understand the public Woods pilot | [Collation plan](docs/open-data-plan.md), [published protocols](data/review/dee_protocols.csv) and [aggregate checks](data/review/pilot.csv) |
 | Trace links and unresolved eligibility questions | [Relationships](catalog/relationships.csv), [scope worklist](catalog/scope-triage.csv) and [record flow](catalog/selection-flow.svg) |
+| Review citation leads | [Filter the offline queue](catalog/citation-queue.html), [compare screening decisions](catalog/citation-screening.csv) or [trace each link](catalog/citation-links.csv) |
 | Examine coverage and gaps | [Search validation](docs/search-validation.md), [reporting checklist](docs/search-reporting.md) and [supplementary probes](data/review/history/2026-12-26.1/supplement/run.json) and [Europe PMC checks](catalog/supplement-leads.md) |
 | Examine possible missed titles | [Independent title check](catalog/title-audit.md), [all 3,969 paired readings](catalog/title-audit.csv) and [flags among earlier exclusions](catalog/title-flags.csv) |
 | Audit the search and selection process | [Queries](data/review/queries.csv), [run log](data/review/run.json), [decision on every record](catalog/screening.csv), [title and summary answers](data/review/title_screen.csv) and [votes](data/review/decisions.csv) |

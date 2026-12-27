@@ -12,7 +12,7 @@ from pathlib import Path
 import re
 import time
 
-from catalog import DATA, catalog, require
+from catalog import DATA, archive_cutoff, catalog, require
 from materials import private
 from recheck_searches import TRIALS, request
 from render import GENERATED, table
@@ -83,7 +83,7 @@ def reconcile(d, rows):
     require(
         [r['identifier'] for r in rows] == sorted(records), 'Registry check differs from reviewed records'
     )
-    as_of = date.fromisoformat(d['snapshot']['reviewed_utc'])
+    as_of = archive_cutoff(d['snapshot'], BASE)
     out = []
     for r in rows:
         key = r['identifier']

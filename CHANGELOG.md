@@ -1,5 +1,12 @@
 # Release history
 
+## 2026-12-27.1 · Trace references and citing reports on a third panel
+
+- Freeze the [comparison plan](docs/citation-test.md) and repeat citation retrieval from 1,009 starting publications in both directions using iCite and Europe PMC. Retain the original 48 queries and all prior screening decisions.
+- Assess [1,015 independently sampled reports](docs/citation-audit.md) in duplicate with AI reviewers. Lock 2,083 readings before scoring. [Combined retrieval](catalog/citation-benchmark.md) rose from 62/65 to 65/65 and from 23/26 to 26/26 outside identified seed families. All three gains were pre-1990 vaccination reports. The panel had no eligible controlled infection report without prior vaccination.
+- Publish the [offline queue](catalog/citation-queue.html) and [27 follow-ups](catalog/citation-follow-up.csv). Prioritizing two or more distinct seeds leaves 7,814 of 33,709 unassessed records. Retain single links because they accounted for six earlier recoveries.
+- Preserve exact historical scores. Withhold disputed aliases, propagate earlier family links, protect all three source pools against reuse and separate later refreshes from the dated [replay](docs/search-validation.md#replay-the-citation-comparison).
+
 ## 2026-12-26.29 · Expand discovery and test it on a second panel
 
 - Keep all 46 original queries and make both broader vaccination searches routine. Repeat [all 48 searches](docs/search-validation.md#current-routine-search) and reconcile 14,114 database keys to the main and additional screening ledgers. Eligibility and previous decisions stay unchanged.

@@ -115,11 +115,11 @@ def development_identifiers():
     return blocked
 
 
-def confirmed(panel, exposed, as_of):
+def confirmed(panel, exposed, as_of, *, reserved_families=()):
     """Exclude prior development reports and every family linked to them before scoring."""
     require(panel and exposed, 'Provide the panel and a development family register')
     blocked = development_identifiers()
-    families = set()
+    families = set(reserved_families)
     for row in exposed:
         require(row['family_id'] and row['exposure'], 'Document every exposed family')
         families.add(row['family_id'])
@@ -373,11 +373,17 @@ def check_plan(folder):
     exposed = rows(folder / 'development.csv', DEVELOPMENT)
     # Replay earlier experiments exactly as locked. Even a copy of a previous plan with
     # a different panel must protect every publication pool from use as fresh evidence.
+    reserved = set()
     if fingerprint(folder) not in ARCHIVED_PANELS:
         from citation_review import next_development
 
-        expanded.validate_development(exposed, required=next_development())
-    eligible, excluded = confirmed(rows(folder / 'panel.csv', PANEL), exposed, utc_today())
+        required = next_development()
+        expanded.validate_development(exposed, required=required)
+        # A merger may rename a family but a stale original family label on
+        # a panel report must still exclude it and all its panel relatives.
+        reserved.update(r['family_id'] for r in required)
+    eligible, excluded = confirmed(rows(folder / 'panel.csv', PANEL), exposed, utc_today(),
+                                   reserved_families=reserved)
     return plan, eligible, excluded
 
 

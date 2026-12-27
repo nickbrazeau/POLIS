@@ -2,12 +2,13 @@
 
 import argparse
 from collections import defaultdict
+from hashlib import sha256
 import json
 from pathlib import Path
 
 import active_search as active
 import benchmark as b
-from catalog import catalog, indexed, require
+from catalog import indexed, require
 import citation_fetch as fetch
 import citation_graph as graph
 import citation_review as review
@@ -21,8 +22,6 @@ from reference_coverage import truth
 from reference_review import read_time
 import reference_sources as identity
 import screening
-import supplementary_records
-import supplementary_review
 
 PUBLISHED = fetch.BASE / 'evaluation'
 RUNS = ('baseline', 'traced', 'two-seeds')
@@ -59,6 +58,7 @@ DIAGNOSTIC = (
 )
 SUPPORT = ('report_id', 'family_id', 'seed', 'seed_family', 'support')
 WORKLOAD_DIGEST = 'eed0515e4c5529b39a7b68d95dd646a9f0a51979b3501d2182bcdfaeefefeb0a'
+IDENTITY_RECHECK = '70eb184fd474ab1e0c909dbbdfd5380c82c62e9dc75f424a819504fe56ec22f1'
 
 
 def token_index(items, field):
@@ -86,7 +86,7 @@ def starting_links(d, additional, network):
     seeds = {r['pmid'] for r in network['initial'] if r['trace'] == 'yes'}
     tokens = {('pmid', k): k for k in seeds}
     tokens.update({('doi', value): k for k, value in network['seed_dois'].items()})
-    blocked = {r['doi'] for r in network['conflicts']}
+    blocked = {r['doi'] for r in network['conflicts'] + network['prior_conflicts']}
     keys, _, pmids = network['screens']
     for token, shared in keys.items():
         if token[0] != 'doi' or token[1] in blocked:
@@ -123,6 +123,16 @@ def family_support(panel, seed_tokens, annotations, connected):
     """Propagate evidence from unselected papers and named blocks to every paper in that family."""
     groups = defaultdict(set)
     trial_mentions = defaultdict(set)
+    # The re-keyed pre-existing components include reports that don't
+    # reappear in any of the current bibliographies.
+    for r in panel.get('development', ()):
+        family = groups[r['family_id']]
+        seed = match(r, seed_tokens)
+        if seed:
+            family.add('seed PMID ' + seed)
+        family.update(annotations.get(r['pmid'], ()))
+        if r['exposure'].startswith('Prior linked registration '):
+            family.add(r['exposure'].removeprefix('Prior linked registration '))
     for item in panel['occurrences']:
         if item['report_id'] and identity.REGISTRY.fullmatch(item['study_block']):
             trial_mentions[item['report_id']].add(item['study_block'])
@@ -149,7 +159,7 @@ def family_support(panel, seed_tokens, annotations, connected):
         for item in related:
             links[representative].add(item)
             links[item].add(representative)
-    marked = set(connected) | {'seed PMID ' + v for v in exact.values() if v}
+    marked = set(connected) | {'seed PMID ' + v for v in seed_tokens.values()}
     pending = list(marked)
     while pending:
         for other in links.get(pending.pop(), ()):
@@ -289,14 +299,29 @@ def paired_metrics(rows):
     return [m for name, subset in groups.items() for m in earlier.metrics(name, subset)]
 
 
+def check_disputes(panel, network):
+    known = {t for row in review.exposure_rows(panel) for t in b.identifiers(row)}
+    conflicts = network['conflicts'] + network['prior_conflicts']
+    disputed = tuple(
+        sorted(
+            (r['doi'], tuple(r['pmids']))
+            for r in conflicts
+            if ('doi', r['doi']) in known or any(('pmid', uid) in known for uid in r['pmids'])
+        )
+    )
+    require(disputed == review.DISPUTES, 'Changed conflicts in the next development register')
+
+
 def evaluate(d, additional, previous, network):
     """Reconstruct workload first and verify both the sample and decisions before any matching."""
+    require(network.get('published') is True, 'A refresh cannot replace the frozen citation capture')
     path = fetch.TRACE / 'workload.json'
     require(
         active.digest(path) == WORKLOAD_DIGEST and active.document(path) == network['workload'],
         'Pre-match citation workload changed',
     )
     panel = review.verify()
+    check_disputes(panel, network)
     require(
         read_time(network['stop']) <= read_time(panel['lock']['locked_utc']),
         'Reference panel locked before replication of the trace',
@@ -335,24 +360,53 @@ def evaluate(d, additional, previous, network):
     )
 
 
+def verify_correction(events, folder):
+    """Ensure the independent identity audit changed one alias and no published result."""
+    receipt = folder / 'identity-recheck.json'
+    require(active.digest(receipt) == IDENTITY_RECHECK, 'Changed citation identity recheck')
+    change = active.document(receipt)
+    result = folder / 'traced.json'
+    score = active.document(result)
+    pos = change['event'] - 1
+    require(
+        active.digest(result) == change['corrected_score_sha256']
+        and score['event_digest'] == change['corrected_event_digest']
+        and 0 <= pos < len(events)
+        and events[pos]['pmid'] == change['pmid']
+        and not events[pos]['doi'],
+        'Changed post-audit event or result',
+    )
+    before = list(events)
+    before[pos] = dict(before[pos], doi=change['withheld'])
+    score['event_digest'] = sha256(screening.as_csv(b.EVENTS, before).encode()).hexdigest()
+    raw = json.dumps(score, indent=2, ensure_ascii=False) + '\n'
+    require(
+        score['event_digest'] == change['unreviewed_event_digest']
+        and sha256(raw.encode()).hexdigest() == change['unreviewed_score_sha256'],
+        'Identity audit changed more than one alias',
+    )
+
+
 def replay(d, queue, state, additional, previous, folder=PUBLISHED):
-    network = graph.build(d, queue, state, additional, previous['current'], previous['ledger'])
+    ledger = previous['ledger']
+    if not graph.original_votes(d):
+        d, queue, state, additional = graph.original_frame()
+        ledger = list(earlier.routing(previous['current'], queue, additional))
+    network = graph.build(d, queue, state, additional, previous['current'], ledger)
     checked = evaluate(d, additional, previous, network)
     for name, score in checked['runs'].items():
         require(
             original.matches(active.document(folder / (name + '.json')), score),
             'Archived citation benchmark differs from replay ' + name,
         )
+    verify_correction(checked['events'], folder)
     return checked
 
 
 def export(folder):
     """Create an independent input for the standard benchmark CLI and all paired result files."""
     target = private(folder)
-    d = catalog()
-    queue = screening.reconcile(d)[0]
-    state = supplementary_records.verify(d, queue)
-    additional = supplementary_review.published(d, state)[0]
+    d, queue, state, additional = graph.original_frame()
     previous = earlier.replay(d, queue, additional)
     network = graph.build(d, queue, state, additional, previous['current'], previous['ledger'])
     result = evaluate(d, additional, previous, network)

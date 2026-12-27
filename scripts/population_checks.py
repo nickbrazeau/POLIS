@@ -7,7 +7,7 @@ from hashlib import sha256
 import json
 import re
 
-from catalog import DATA, indexed, public_url, require
+from catalog import DATA, archive_cutoff, indexed, public_url, require
 from review_results import read, split
 from screening import as_csv
 from publication_status import CLAIM
@@ -147,7 +147,7 @@ def reconcile(d, base=BASE):
     require(checked.keys() == initial.keys(), 'Historical claim sets differ')
     claims = indexed(d['counts'], 'claim_id')
     require(set(initial) <= set(claims), 'Preserve all historical population checks')
-    as_of = date.fromisoformat(d['snapshot']['reviewed_utc'])
+    as_of = archive_cutoff(d['snapshot'], BASE)
     packets = {}
     for f in read(base / 'evidence.csv', EVIDENCE):
         key = (f['claim_id'], f['round'])

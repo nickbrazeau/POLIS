@@ -16,6 +16,8 @@ verify-edition: verify
 	$(PYTHON) scripts/reference_coverage.py
 	$(PYTHON) scripts/expanded_review.py
 	$(PYTHON) scripts/expanded_coverage.py
+	$(PYTHON) scripts/citation_review.py
+	$(PYTHON) scripts/citation_graph.py
 	$(PYTHON) scripts/search_diagnostics.py
 	$(PYTHON) scripts/supplementary_records.py
 	$(PYTHON) scripts/supplementary_search.py data/review/history/2026-12-26.19/supplemental/repeat --verify --compare data/review/history/2026-12-26.19/supplemental/first

@@ -55,8 +55,8 @@
     }
   },
   "snapshot": {
-    "version": "2026-12-26.29",
-    "reviewed_utc": "2026-12-26",
+    "version": "2026-12-27.1",
+    "reviewed_utc": "2026-12-27",
     "title": "POLIS influenza challenge and vaccination catalog",
     "scope": "Longitudinal human host response to controlled influenza infection or trial-assigned influenza vaccination",
     "coverage": "Public evidence map. AI agents are the reviewers. No person has checked their decisions.",
@@ -66,6 +66,7 @@
     "scope_version": "1.1",
     "search_version": "2026-12-23.1",
     "expanded_search_version": "2026-12-26.29",
+    "citation_search_version": "2026-12-26.30",
     "focus_version": "2026-12-25.1",
     "assessment_version": "2026-12-26.6",
     "recheck_version": "2026-12-26.9",
@@ -280548,6 +280549,4647 @@
         "screening_status": "absent",
         "positive_screen": "",
         "follow_up": "Check missed report"
+      }
+    ]
+  },
+  "citation_search": {
+    "edition": "2026-12-27.1",
+    "archive": "2026-12-26.30",
+    "reference_digest": "49df4ad0c14f802488f40db04fcde00a323c7162a6c55f9d44c4d5f5cc53a2d3",
+    "reviewed": 1015,
+    "unclear": 414,
+    "seeds": 1009,
+    "workload": {
+      "all": {
+        "targets": 39916,
+        "pmids": 39158,
+        "doi_only": 757,
+        "external_only": 1,
+        "prior_pubmed": 6043,
+        "auxiliary_only": 863,
+        "citation_only": 33010,
+        "assessed": 6207,
+        "queue": 33709,
+        "new_queue": 32931,
+        "backward_only": 12023,
+        "forward_only": 23879,
+        "both_directions": 4014,
+        "icite_only": 3591,
+        "europe_only": 1236,
+        "both_services": 35089
+      },
+      "two_seeds": {
+        "targets": 12155,
+        "pmids": 11954,
+        "doi_only": 201,
+        "external_only": 0,
+        "prior_pubmed": 4227,
+        "auxiliary_only": 406,
+        "citation_only": 7522,
+        "assessed": 4341,
+        "queue": 7814,
+        "new_queue": 7473,
+        "backward_only": 2148,
+        "forward_only": 5995,
+        "both_directions": 4012,
+        "icite_only": 633,
+        "europe_only": 273,
+        "both_services": 11249
+      },
+      "occurrences": 144445,
+      "directed_links": 76467,
+      "withheld_dois": 31,
+      "gaps": {
+        "self-link": 32,
+        "no identifier": 1429,
+        "external identifier only": 1
+      },
+      "seed_support": {
+        "1": 27761,
+        "2": 5446,
+        "3": 2356,
+        "4": 1347,
+        "5": 816,
+        "6": 570,
+        "7": 400,
+        "8": 296,
+        "9": 196,
+        "10": 128,
+        "11": 123,
+        "12": 93,
+        "13": 70,
+        "14": 56,
+        "15": 46,
+        "16": 43,
+        "17": 24,
+        "18": 18,
+        "19": 15,
+        "20": 18,
+        "21": 13,
+        "22": 10,
+        "23": 9,
+        "24": 5,
+        "25": 2,
+        "26": 11,
+        "27": 11,
+        "28": 2,
+        "29": 2,
+        "30": 3,
+        "31": 3,
+        "32": 3,
+        "33": 3,
+        "34": 2,
+        "36": 2,
+        "37": 1,
+        "40": 1,
+        "41": 2,
+        "43": 1,
+        "44": 1,
+        "47": 2,
+        "48": 2,
+        "58": 2,
+        "80": 1
+      }
+    },
+    "fresh": {
+      "panel": "fresh",
+      "group": "All",
+      "measure": "combined",
+      "denominator": 65,
+      "original": 62,
+      "expanded": 65,
+      "original_pct": "95.3846",
+      "expanded_pct": "100.0000",
+      "original_lower_95_pct": "87.0989",
+      "original_upper_95_pct": "99.0379",
+      "lower_95_pct": "94.4828",
+      "upper_95_pct": "100.0000",
+      "goal_pct": 95,
+      "result": "Reached"
+    },
+    "eras": [
+      {
+        "panel": "fresh",
+        "group": "before 1990",
+        "measure": "combined",
+        "denominator": 25,
+        "original": 22,
+        "expanded": 25,
+        "original_pct": "88.0000",
+        "expanded_pct": "100.0000",
+        "original_lower_95_pct": "68.7810",
+        "original_upper_95_pct": "97.4535",
+        "lower_95_pct": "86.2815",
+        "upper_95_pct": "100.0000",
+        "goal_pct": 90,
+        "result": "Reached"
+      },
+      {
+        "panel": "fresh",
+        "group": "1990–2009",
+        "measure": "combined",
+        "denominator": 13,
+        "original": 13,
+        "expanded": 13,
+        "original_pct": "100.0000",
+        "expanded_pct": "100.0000",
+        "original_lower_95_pct": "75.2947",
+        "original_upper_95_pct": "100.0000",
+        "lower_95_pct": "75.2947",
+        "upper_95_pct": "100.0000",
+        "goal_pct": 90,
+        "result": "Reached"
+      },
+      {
+        "panel": "fresh",
+        "group": "2010 onward",
+        "measure": "combined",
+        "denominator": 27,
+        "original": 27,
+        "expanded": 27,
+        "original_pct": "100.0000",
+        "expanded_pct": "100.0000",
+        "original_lower_95_pct": "87.2297",
+        "original_upper_95_pct": "100.0000",
+        "lower_95_pct": "87.2297",
+        "upper_95_pct": "100.0000",
+        "goal_pct": 90,
+        "result": "Reached"
+      }
+    ],
+    "pathways": [
+      {
+        "panel": "fresh",
+        "group": "Controlled infection",
+        "measure": "combined",
+        "denominator": 0,
+        "original": 0,
+        "expanded": 0,
+        "original_pct": "",
+        "expanded_pct": "",
+        "original_lower_95_pct": "",
+        "original_upper_95_pct": "",
+        "lower_95_pct": "",
+        "upper_95_pct": "",
+        "goal_pct": 95,
+        "result": "Untested"
+      },
+      {
+        "panel": "fresh",
+        "group": "Assigned vaccination",
+        "measure": "combined",
+        "denominator": 63,
+        "original": 60,
+        "expanded": 63,
+        "original_pct": "95.2381",
+        "expanded_pct": "100.0000",
+        "original_lower_95_pct": "86.7082",
+        "original_upper_95_pct": "99.0070",
+        "lower_95_pct": "94.3128",
+        "upper_95_pct": "100.0000",
+        "goal_pct": 95,
+        "result": "Reached"
+      },
+      {
+        "panel": "fresh",
+        "group": "Vaccination then infection",
+        "measure": "combined",
+        "denominator": 2,
+        "original": 2,
+        "expanded": 2,
+        "original_pct": "100.0000",
+        "expanded_pct": "100.0000",
+        "original_lower_95_pct": "15.8114",
+        "original_upper_95_pct": "100.0000",
+        "lower_95_pct": "15.8114",
+        "upper_95_pct": "100.0000",
+        "goal_pct": 95,
+        "result": "Reached"
+      }
+    ],
+    "checks": [
+      {
+        "panel": "outside seed families",
+        "group": "All",
+        "measure": "combined",
+        "denominator": 26,
+        "original": 23,
+        "expanded": 26,
+        "original_pct": "88.4615",
+        "expanded_pct": "100.0000",
+        "original_lower_95_pct": "69.8460",
+        "original_upper_95_pct": "97.5542",
+        "lower_95_pct": "86.7725",
+        "upper_95_pct": "100.0000",
+        "goal_pct": "",
+        "result": ""
+      },
+      {
+        "panel": "not screened",
+        "group": "All",
+        "measure": "combined",
+        "denominator": 3,
+        "original": 0,
+        "expanded": 3,
+        "original_pct": "0.0000",
+        "expanded_pct": "100.0000",
+        "original_lower_95_pct": "0.0000",
+        "original_upper_95_pct": "70.7598",
+        "lower_95_pct": "29.2402",
+        "upper_95_pct": "100.0000",
+        "goal_pct": "",
+        "result": ""
+      },
+      {
+        "panel": "two seeds",
+        "group": "All",
+        "measure": "combined",
+        "denominator": 65,
+        "original": 62,
+        "expanded": 65,
+        "original_pct": "95.3846",
+        "expanded_pct": "100.0000",
+        "original_lower_95_pct": "87.0989",
+        "original_upper_95_pct": "99.0379",
+        "lower_95_pct": "94.4828",
+        "upper_95_pct": "100.0000",
+        "goal_pct": "",
+        "result": ""
+      }
+    ],
+    "screening": {
+      "unclear": 22,
+      "unavailable": 2,
+      "positive": 38,
+      "absent": 3
+    },
+    "rows": [
+      {
+        "report_id": "T1132",
+        "family": "F1111",
+        "year": "1942",
+        "era": "before 1990",
+        "pathway": "Assigned vaccination",
+        "sources": "I02",
+        "pmid": "19871201",
+        "doi": "10.1084/jem.75.5.495",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/19871201/",
+        "indexed": "yes",
+        "original_discovery": "yes",
+        "original_all_pubmed": "yes",
+        "original_combined": "yes",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "retained",
+        "query_ids": [
+          "vt2"
+        ],
+        "supplementary": [
+          "backward",
+          "forward"
+        ],
+        "occurrences": [
+          "iCite seed 947145 backward position 42",
+          "Europe PMC seed 19870599 forward position 33",
+          "Europe PMC seed 19871082 forward position 6"
+        ],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U04700"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "unclear"
+        ],
+        "screening_reason": [
+          "A"
+        ],
+        "screening_status": "unclear",
+        "positive_screen": "",
+        "follow_up": "Check unresolved evidence",
+        "general": "no",
+        "vaccine": "yes",
+        "targeted": "no",
+        "seed": "no",
+        "seed_family": "no",
+        "trace_id": "PMID:19871201",
+        "backward_seeds": [
+          "947145"
+        ],
+        "forward_seeds": [
+          "19870599",
+          "19871082"
+        ],
+        "distinct_seeds": 3,
+        "providers": [
+          "iCite",
+          "Europe PMC"
+        ],
+        "direction": "both",
+        "two_seed_combined": "yes"
+      },
+      {
+        "report_id": "T0494",
+        "family": "F1467",
+        "year": "1970",
+        "era": "before 1990",
+        "pathway": "Assigned vaccination",
+        "sources": "V02",
+        "pmid": "5458217",
+        "doi": "10.1093/oxfordjournals.aje.a121204",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/5458217/",
+        "indexed": "yes",
+        "original_discovery": "yes",
+        "original_all_pubmed": "yes",
+        "original_combined": "yes",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "retained",
+        "query_ids": [
+          "pm5",
+          "vt1"
+        ],
+        "supplementary": [
+          "backward"
+        ],
+        "occurrences": [
+          "Europe PMC seed 4518342 backward position 9",
+          "iCite seed 342619 backward position 2"
+        ],
+        "in_frame": "yes",
+        "screening_keys": [
+          "PubMed 5458217"
+        ],
+        "screening_stage": [
+          "full"
+        ],
+        "screening_decision": [
+          "unavailable"
+        ],
+        "screening_reason": [
+          ""
+        ],
+        "screening_status": "unavailable",
+        "positive_screen": "",
+        "follow_up": "Check unresolved evidence",
+        "general": "yes",
+        "vaccine": "yes",
+        "targeted": "no",
+        "seed": "no",
+        "seed_family": "no",
+        "trace_id": "PMID:5458217",
+        "backward_seeds": [
+          "342619",
+          "4518342"
+        ],
+        "forward_seeds": [],
+        "distinct_seeds": 2,
+        "providers": [
+          "iCite",
+          "Europe PMC"
+        ],
+        "direction": "backward",
+        "two_seed_combined": "yes"
+      },
+      {
+        "report_id": "T0146",
+        "family": "F0867",
+        "year": "1974",
+        "era": "before 1990",
+        "pathway": "Assigned vaccination",
+        "sources": "V05",
+        "pmid": "4608708",
+        "doi": "10.1017/s0022172400024189",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/4608708/",
+        "indexed": "yes",
+        "original_discovery": "yes",
+        "original_all_pubmed": "yes",
+        "original_combined": "yes",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "retained",
+        "query_ids": [
+          "vt1"
+        ],
+        "supplementary": [
+          "backward"
+        ],
+        "occurrences": [
+          "Europe PMC seed 266540 backward position 3"
+        ],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U05116"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "unclear"
+        ],
+        "screening_reason": [
+          "R"
+        ],
+        "screening_status": "unclear",
+        "positive_screen": "",
+        "follow_up": "Check unresolved evidence",
+        "general": "no",
+        "vaccine": "yes",
+        "targeted": "no",
+        "seed": "no",
+        "seed_family": "no",
+        "trace_id": "PMID:4608708",
+        "backward_seeds": [
+          "266540"
+        ],
+        "forward_seeds": [],
+        "distinct_seeds": 1,
+        "providers": [
+          "iCite",
+          "Europe PMC"
+        ],
+        "direction": "backward",
+        "two_seed_combined": "yes"
+      },
+      {
+        "report_id": "T0356",
+        "family": "F2472",
+        "year": "1975",
+        "era": "before 1990",
+        "pathway": "Assigned vaccination",
+        "sources": "B03|I03",
+        "pmid": "1126577",
+        "doi": "",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1126577/",
+        "indexed": "yes",
+        "original_discovery": "yes",
+        "original_all_pubmed": "yes",
+        "original_combined": "yes",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "retained",
+        "query_ids": [
+          "pm5",
+          "vt2"
+        ],
+        "supplementary": [],
+        "occurrences": [],
+        "in_frame": "yes",
+        "screening_keys": [
+          "PubMed 1126577"
+        ],
+        "screening_stage": [
+          "full"
+        ],
+        "screening_decision": [
+          "include"
+        ],
+        "screening_reason": [
+          ""
+        ],
+        "screening_status": "positive",
+        "positive_screen": "yes",
+        "follow_up": "",
+        "general": "yes",
+        "vaccine": "yes",
+        "targeted": "no",
+        "seed": "yes",
+        "seed_family": "yes",
+        "trace_id": "",
+        "backward_seeds": [],
+        "forward_seeds": [],
+        "distinct_seeds": 0,
+        "providers": [],
+        "direction": "none",
+        "two_seed_combined": "yes"
+      },
+      {
+        "report_id": "T0474",
+        "family": "F0869",
+        "year": "1975",
+        "era": "before 1990",
+        "pathway": "Vaccination then infection",
+        "sources": "I04",
+        "pmid": "1059705",
+        "doi": "10.1017/s0022172400024414",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1059705/",
+        "indexed": "yes",
+        "original_discovery": "yes",
+        "original_all_pubmed": "yes",
+        "original_combined": "yes",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "retained",
+        "query_ids": [
+          "pm3",
+          "pm8"
+        ],
+        "supplementary": [
+          "backward",
+          "forward"
+        ],
+        "occurrences": [
+          "Europe PMC seed 266540 backward position 4",
+          "Europe PMC seed 270523 backward position 16",
+          "Europe PMC seed 365775 backward position 2",
+          "Europe PMC seed 723791 backward position 11",
+          "Europe PMC seed 947849 backward position 13",
+          "iCite seed 712115 backward position 5",
+          "iCite seed 850080 backward position 9",
+          "Europe PMC seed 5270204 forward position 7"
+        ],
+        "in_frame": "yes",
+        "screening_keys": [
+          "PubMed 1059705"
+        ],
+        "screening_stage": [
+          "full"
+        ],
+        "screening_decision": [
+          "include"
+        ],
+        "screening_reason": [
+          ""
+        ],
+        "screening_status": "positive",
+        "positive_screen": "yes",
+        "follow_up": "",
+        "general": "yes",
+        "vaccine": "no",
+        "targeted": "yes",
+        "seed": "yes",
+        "seed_family": "yes",
+        "trace_id": "PMID:1059705",
+        "backward_seeds": [
+          "266540",
+          "270523",
+          "365775",
+          "712115",
+          "723791",
+          "850080",
+          "947849"
+        ],
+        "forward_seeds": [
+          "5270204"
+        ],
+        "distinct_seeds": 8,
+        "providers": [
+          "iCite",
+          "Europe PMC"
+        ],
+        "direction": "both",
+        "two_seed_combined": "yes"
+      },
+      {
+        "report_id": "T0759",
+        "family": "F2463",
+        "year": "1975",
+        "era": "before 1990",
+        "pathway": "Assigned vaccination",
+        "sources": "B03|I03",
+        "pmid": "1092576",
+        "doi": "",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1092576/",
+        "indexed": "yes",
+        "original_discovery": "yes",
+        "original_all_pubmed": "yes",
+        "original_combined": "yes",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "retained",
+        "query_ids": [
+          "pm3",
+          "pm8",
+          "vt1",
+          "vt2"
+        ],
+        "supplementary": [],
+        "occurrences": [],
+        "in_frame": "yes",
+        "screening_keys": [
+          "PubMed 1092576"
+        ],
+        "screening_stage": [
+          "full"
+        ],
+        "screening_decision": [
+          "include"
+        ],
+        "screening_reason": [
+          ""
+        ],
+        "screening_status": "positive",
+        "positive_screen": "yes",
+        "follow_up": "",
+        "general": "yes",
+        "vaccine": "yes",
+        "targeted": "yes",
+        "seed": "yes",
+        "seed_family": "yes",
+        "trace_id": "",
+        "backward_seeds": [],
+        "forward_seeds": [],
+        "distinct_seeds": 0,
+        "providers": [],
+        "direction": "none",
+        "two_seed_combined": "yes"
+      },
+      {
+        "report_id": "T0594",
+        "family": "F1861",
+        "year": "1976",
+        "era": "before 1990",
+        "pathway": "Vaccination then infection",
+        "sources": "B05|V05",
+        "pmid": "785426",
+        "doi": "10.1136/pgmj.52.608.352",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/785426/",
+        "indexed": "yes",
+        "original_discovery": "yes",
+        "original_all_pubmed": "yes",
+        "original_combined": "yes",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "retained",
+        "query_ids": [
+          "pm1",
+          "pm6",
+          "pm8",
+          "vt1",
+          "vt2"
+        ],
+        "supplementary": [
+          "backward",
+          "forward"
+        ],
+        "occurrences": [
+          "Europe PMC seed 266540 backward position 9",
+          "Europe PMC seed 1126573 forward position 14",
+          "Europe PMC seed 4802537 forward position 2"
+        ],
+        "in_frame": "yes",
+        "screening_keys": [
+          "PubMed 785426"
+        ],
+        "screening_stage": [
+          "full"
+        ],
+        "screening_decision": [
+          "include"
+        ],
+        "screening_reason": [
+          ""
+        ],
+        "screening_status": "positive",
+        "positive_screen": "yes",
+        "follow_up": "",
+        "general": "yes",
+        "vaccine": "yes",
+        "targeted": "yes",
+        "seed": "yes",
+        "seed_family": "yes",
+        "trace_id": "PMID:785426",
+        "backward_seeds": [
+          "266540"
+        ],
+        "forward_seeds": [
+          "1126573",
+          "4802537"
+        ],
+        "distinct_seeds": 3,
+        "providers": [
+          "iCite",
+          "Europe PMC"
+        ],
+        "direction": "both",
+        "two_seed_combined": "yes"
+      },
+      {
+        "report_id": "T0864",
+        "family": "F2748",
+        "year": "1976",
+        "era": "before 1990",
+        "pathway": "Assigned vaccination",
+        "sources": "B04|I03",
+        "pmid": "782967",
+        "doi": "",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/782967/",
+        "indexed": "yes",
+        "original_discovery": "yes",
+        "original_all_pubmed": "yes",
+        "original_combined": "yes",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "retained",
+        "query_ids": [
+          "vt1",
+          "vt2"
+        ],
+        "supplementary": [],
+        "occurrences": [],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U07898"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "eligible"
+        ],
+        "screening_reason": [
+          "V"
+        ],
+        "screening_status": "positive",
+        "positive_screen": "yes",
+        "follow_up": "",
+        "general": "no",
+        "vaccine": "yes",
+        "targeted": "no",
+        "seed": "yes",
+        "seed_family": "yes",
+        "trace_id": "",
+        "backward_seeds": [],
+        "forward_seeds": [],
+        "distinct_seeds": 0,
+        "providers": [],
+        "direction": "none",
+        "two_seed_combined": "yes"
+      },
+      {
+        "report_id": "T1629",
+        "family": "F2752",
+        "year": "1976",
+        "era": "before 1990",
+        "pathway": "Assigned vaccination",
+        "sources": "B04|I03",
+        "pmid": "782972",
+        "doi": "",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/782972/",
+        "indexed": "yes",
+        "original_discovery": "yes",
+        "original_all_pubmed": "yes",
+        "original_combined": "yes",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "retained",
+        "query_ids": [
+          "vt1"
+        ],
+        "supplementary": [],
+        "occurrences": [],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U07370"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "unclear"
+        ],
+        "screening_reason": [
+          "A"
+        ],
+        "screening_status": "unclear",
+        "positive_screen": "",
+        "follow_up": "Check unresolved evidence",
+        "general": "no",
+        "vaccine": "yes",
+        "targeted": "no",
+        "seed": "no",
+        "seed_family": "no",
+        "trace_id": "",
+        "backward_seeds": [],
+        "forward_seeds": [],
+        "distinct_seeds": 0,
+        "providers": [],
+        "direction": "none",
+        "two_seed_combined": "yes"
+      },
+      {
+        "report_id": "T0121",
+        "family": "F2655",
+        "year": "1977",
+        "era": "before 1990",
+        "pathway": "Assigned vaccination",
+        "sources": "B06|H01|I03",
+        "pmid": "604093",
+        "doi": "",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/604093/",
+        "indexed": "yes",
+        "original_discovery": "yes",
+        "original_all_pubmed": "yes",
+        "original_combined": "yes",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "retained",
+        "query_ids": [
+          "vt2"
+        ],
+        "supplementary": [],
+        "occurrences": [],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U00806"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "unclear"
+        ],
+        "screening_reason": [
+          "A"
+        ],
+        "screening_status": "unclear",
+        "positive_screen": "",
+        "follow_up": "Check unresolved evidence",
+        "general": "no",
+        "vaccine": "yes",
+        "targeted": "no",
+        "seed": "no",
+        "seed_family": "no",
+        "trace_id": "",
+        "backward_seeds": [],
+        "forward_seeds": [],
+        "distinct_seeds": 0,
+        "providers": [],
+        "direction": "none",
+        "two_seed_combined": "yes"
+      },
+      {
+        "report_id": "T1283",
+        "family": "F2539",
+        "year": "1977",
+        "era": "before 1990",
+        "pathway": "Assigned vaccination",
+        "sources": "B06|H01|I03",
+        "pmid": "342313",
+        "doi": "",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/342313/",
+        "indexed": "yes",
+        "original_discovery": "yes",
+        "original_all_pubmed": "yes",
+        "original_combined": "yes",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "retained",
+        "query_ids": [
+          "vt1"
+        ],
+        "supplementary": [],
+        "occurrences": [],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U00979"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "eligible"
+        ],
+        "screening_reason": [
+          "V"
+        ],
+        "screening_status": "positive",
+        "positive_screen": "yes",
+        "follow_up": "",
+        "general": "no",
+        "vaccine": "yes",
+        "targeted": "no",
+        "seed": "yes",
+        "seed_family": "yes",
+        "trace_id": "",
+        "backward_seeds": [],
+        "forward_seeds": [],
+        "distinct_seeds": 0,
+        "providers": [],
+        "direction": "none",
+        "two_seed_combined": "yes"
+      },
+      {
+        "report_id": "T1482",
+        "family": "F2695",
+        "year": "1977",
+        "era": "before 1990",
+        "pathway": "Assigned vaccination",
+        "sources": "B06|H01|I03",
+        "pmid": "604139",
+        "doi": "",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/604139/",
+        "indexed": "yes",
+        "original_discovery": "yes",
+        "original_all_pubmed": "yes",
+        "original_combined": "yes",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "retained",
+        "query_ids": [
+          "vt2"
+        ],
+        "supplementary": [],
+        "occurrences": [],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U00483"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "unclear"
+        ],
+        "screening_reason": [
+          "A"
+        ],
+        "screening_status": "unclear",
+        "positive_screen": "",
+        "follow_up": "Check unresolved evidence",
+        "general": "no",
+        "vaccine": "yes",
+        "targeted": "no",
+        "seed": "no",
+        "seed_family": "no",
+        "trace_id": "",
+        "backward_seeds": [],
+        "forward_seeds": [],
+        "distinct_seeds": 0,
+        "providers": [],
+        "direction": "none",
+        "two_seed_combined": "yes"
+      },
+      {
+        "report_id": "T1494",
+        "family": "F2536",
+        "year": "1977",
+        "era": "before 1990",
+        "pathway": "Assigned vaccination",
+        "sources": "B06|H01",
+        "pmid": "342309",
+        "doi": "",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/342309/",
+        "indexed": "yes",
+        "original_discovery": "yes",
+        "original_all_pubmed": "yes",
+        "original_combined": "yes",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "retained",
+        "query_ids": [
+          "vt1",
+          "vt2"
+        ],
+        "supplementary": [],
+        "occurrences": [],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U02733"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "unclear"
+        ],
+        "screening_reason": [
+          "U"
+        ],
+        "screening_status": "unclear",
+        "positive_screen": "",
+        "follow_up": "Check unresolved evidence",
+        "general": "no",
+        "vaccine": "yes",
+        "targeted": "no",
+        "seed": "no",
+        "seed_family": "no",
+        "trace_id": "",
+        "backward_seeds": [],
+        "forward_seeds": [],
+        "distinct_seeds": 0,
+        "providers": [],
+        "direction": "none",
+        "two_seed_combined": "yes"
+      },
+      {
+        "report_id": "T1073",
+        "family": "F0928",
+        "year": "1978",
+        "era": "before 1990",
+        "pathway": "Assigned vaccination",
+        "sources": "H07",
+        "pmid": "748672",
+        "doi": "10.1038/ki.1978.170",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/748672/",
+        "indexed": "yes",
+        "original_discovery": "yes",
+        "original_all_pubmed": "yes",
+        "original_combined": "yes",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "retained",
+        "query_ids": [
+          "vt2"
+        ],
+        "supplementary": [
+          "backward",
+          "forward"
+        ],
+        "occurrences": [
+          "Europe PMC seed 3577356 backward position 5",
+          "Europe PMC seed 4605057 forward position 25"
+        ],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U07728"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "eligible"
+        ],
+        "screening_reason": [
+          "V"
+        ],
+        "screening_status": "positive",
+        "positive_screen": "yes",
+        "follow_up": "",
+        "general": "no",
+        "vaccine": "yes",
+        "targeted": "no",
+        "seed": "yes",
+        "seed_family": "yes",
+        "trace_id": "PMID:748672",
+        "backward_seeds": [
+          "3577356"
+        ],
+        "forward_seeds": [
+          "4605057"
+        ],
+        "distinct_seeds": 2,
+        "providers": [
+          "iCite",
+          "Europe PMC"
+        ],
+        "direction": "both",
+        "two_seed_combined": "yes"
+      },
+      {
+        "report_id": "T1347",
+        "family": "F2720",
+        "year": "1980",
+        "era": "before 1990",
+        "pathway": "Assigned vaccination",
+        "sources": "V02",
+        "pmid": "6991090",
+        "doi": "",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/6991090/",
+        "indexed": "yes",
+        "original_discovery": "yes",
+        "original_all_pubmed": "yes",
+        "original_combined": "yes",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "retained",
+        "query_ids": [
+          "pm5",
+          "pm8",
+          "vt1"
+        ],
+        "supplementary": [],
+        "occurrences": [],
+        "in_frame": "yes",
+        "screening_keys": [
+          "PubMed 6991090"
+        ],
+        "screening_stage": [
+          "full"
+        ],
+        "screening_decision": [
+          "unavailable"
+        ],
+        "screening_reason": [
+          ""
+        ],
+        "screening_status": "unavailable",
+        "positive_screen": "",
+        "follow_up": "Check unresolved evidence",
+        "general": "yes",
+        "vaccine": "yes",
+        "targeted": "yes",
+        "seed": "no",
+        "seed_family": "no",
+        "trace_id": "",
+        "backward_seeds": [],
+        "forward_seeds": [],
+        "distinct_seeds": 0,
+        "providers": [],
+        "direction": "none",
+        "two_seed_combined": "yes"
+      },
+      {
+        "report_id": "T0476",
+        "family": "F0321",
+        "year": "1981",
+        "era": "before 1990",
+        "pathway": "Assigned vaccination",
+        "sources": "B08|B11",
+        "pmid": "7039499",
+        "doi": "10.1016/0166-3542(81)90037-1",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/7039499/",
+        "indexed": "yes",
+        "original_discovery": "yes",
+        "original_all_pubmed": "yes",
+        "original_combined": "yes",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "retained",
+        "query_ids": [
+          "vt1"
+        ],
+        "supplementary": [
+          "backward",
+          "forward"
+        ],
+        "occurrences": [
+          "Europe PMC seed 6852910 backward position 35",
+          "Europe PMC seed 6863910 backward position 9",
+          "iCite seed 6726003 backward position 5",
+          "Europe PMC seed 16558072 forward position 5",
+          "Europe PMC seed 422240 forward position 27"
+        ],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U09314"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "unclear"
+        ],
+        "screening_reason": [
+          "A"
+        ],
+        "screening_status": "unclear",
+        "positive_screen": "",
+        "follow_up": "Check unresolved evidence",
+        "general": "no",
+        "vaccine": "yes",
+        "targeted": "no",
+        "seed": "no",
+        "seed_family": "no",
+        "trace_id": "PMID:7039499",
+        "backward_seeds": [
+          "6726003",
+          "6852910",
+          "6863910"
+        ],
+        "forward_seeds": [
+          "422240",
+          "16558072"
+        ],
+        "distinct_seeds": 5,
+        "providers": [
+          "iCite",
+          "Europe PMC"
+        ],
+        "direction": "both",
+        "two_seed_combined": "yes"
+      },
+      {
+        "report_id": "T1506",
+        "family": "F2719",
+        "year": "1981",
+        "era": "before 1990",
+        "pathway": "Assigned vaccination",
+        "sources": "H06|V01",
+        "pmid": "6974066",
+        "doi": "",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/6974066/",
+        "indexed": "yes",
+        "original_discovery": "yes",
+        "original_all_pubmed": "yes",
+        "original_combined": "yes",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "retained",
+        "query_ids": [
+          "pm3",
+          "pm8"
+        ],
+        "supplementary": [
+          "backward"
+        ],
+        "occurrences": [
+          "Europe PMC seed 22441650 backward position 16",
+          "Europe PMC seed 6602294 backward position 20",
+          "Europe PMC seed 7496915 backward position 9",
+          "Europe PMC seed 8120307 backward position 31",
+          "iCite seed 8440931 backward position 5"
+        ],
+        "in_frame": "yes",
+        "screening_keys": [
+          "PubMed 6974066"
+        ],
+        "screening_stage": [
+          "full"
+        ],
+        "screening_decision": [
+          "include"
+        ],
+        "screening_reason": [
+          ""
+        ],
+        "screening_status": "positive",
+        "positive_screen": "yes",
+        "follow_up": "",
+        "general": "yes",
+        "vaccine": "no",
+        "targeted": "yes",
+        "seed": "yes",
+        "seed_family": "yes",
+        "trace_id": "PMID:6974066",
+        "backward_seeds": [
+          "6602294",
+          "7496915",
+          "8120307",
+          "8440931",
+          "22441650"
+        ],
+        "forward_seeds": [],
+        "distinct_seeds": 5,
+        "providers": [
+          "iCite",
+          "Europe PMC"
+        ],
+        "direction": "backward",
+        "two_seed_combined": "yes"
+      },
+      {
+        "report_id": "T1309",
+        "family": "F0181",
+        "year": "1983",
+        "era": "before 1990",
+        "pathway": "Assigned vaccination",
+        "sources": "V02",
+        "pmid": "6834012",
+        "doi": "10.1002/jmv.1890110109",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/6834012/",
+        "indexed": "yes",
+        "original_discovery": "no",
+        "original_all_pubmed": "no",
+        "original_combined": "no",
+        "discovery": "no",
+        "all_pubmed": "no",
+        "combined": "yes",
+        "change": "added",
+        "query_ids": [],
+        "supplementary": [
+          "forward"
+        ],
+        "occurrences": [
+          "Europe PMC seed 342311 forward position 10",
+          "Europe PMC seed 7031855 forward position 9"
+        ],
+        "in_frame": "no",
+        "screening_keys": [],
+        "screening_stage": [],
+        "screening_decision": [],
+        "screening_reason": [],
+        "screening_status": "absent",
+        "positive_screen": "",
+        "follow_up": "Check screening coverage",
+        "general": "no",
+        "vaccine": "no",
+        "targeted": "no",
+        "seed": "no",
+        "seed_family": "no",
+        "trace_id": "PMID:6834012",
+        "backward_seeds": [],
+        "forward_seeds": [
+          "342311",
+          "7031855"
+        ],
+        "distinct_seeds": 2,
+        "providers": [
+          "iCite",
+          "Europe PMC"
+        ],
+        "direction": "forward",
+        "two_seed_combined": "yes"
+      },
+      {
+        "report_id": "T0557",
+        "family": "F2698",
+        "year": "1984",
+        "era": "before 1990",
+        "pathway": "Assigned vaccination",
+        "sources": "H10",
+        "pmid": "6202539",
+        "doi": "",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/6202539/",
+        "indexed": "yes",
+        "original_discovery": "no",
+        "original_all_pubmed": "no",
+        "original_combined": "no",
+        "discovery": "no",
+        "all_pubmed": "no",
+        "combined": "yes",
+        "change": "added",
+        "query_ids": [],
+        "supplementary": [
+          "backward"
+        ],
+        "occurrences": [
+          "Europe PMC seed 10227267 backward position 8",
+          "Europe PMC seed 11791098 backward position 24",
+          "Europe PMC seed 2194380 backward position 24",
+          "Europe PMC seed 3709244 backward position 10",
+          "iCite seed 15612969 backward position 6"
+        ],
+        "in_frame": "no",
+        "screening_keys": [],
+        "screening_stage": [],
+        "screening_decision": [],
+        "screening_reason": [],
+        "screening_status": "absent",
+        "positive_screen": "",
+        "follow_up": "Check screening coverage",
+        "general": "no",
+        "vaccine": "no",
+        "targeted": "no",
+        "seed": "no",
+        "seed_family": "no",
+        "trace_id": "PMID:6202539",
+        "backward_seeds": [
+          "2194380",
+          "3709244",
+          "10227267",
+          "11791098",
+          "15612969"
+        ],
+        "forward_seeds": [],
+        "distinct_seeds": 5,
+        "providers": [
+          "iCite",
+          "Europe PMC"
+        ],
+        "direction": "backward",
+        "two_seed_combined": "yes"
+      },
+      {
+        "report_id": "T0647",
+        "family": "F2257",
+        "year": "1984",
+        "era": "before 1990",
+        "pathway": "Assigned vaccination",
+        "sources": "H10",
+        "pmid": "6727750",
+        "doi": "10.5694/j.1326-5377.1984.tb132595.x",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/6727750/",
+        "indexed": "yes",
+        "original_discovery": "yes",
+        "original_all_pubmed": "yes",
+        "original_combined": "yes",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "retained",
+        "query_ids": [
+          "vt1"
+        ],
+        "supplementary": [
+          "backward"
+        ],
+        "occurrences": [
+          "Europe PMC seed 10227267 backward position 14",
+          "Europe PMC seed 14675468 backward position 21",
+          "Europe PMC seed 2194380 backward position 53",
+          "Europe PMC seed 3709244 backward position 17",
+          "Europe PMC seed 9652613 backward position 17"
+        ],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U07568"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "unclear"
+        ],
+        "screening_reason": [
+          "A"
+        ],
+        "screening_status": "unclear",
+        "positive_screen": "",
+        "follow_up": "Check unresolved evidence",
+        "general": "no",
+        "vaccine": "yes",
+        "targeted": "no",
+        "seed": "no",
+        "seed_family": "no",
+        "trace_id": "PMID:6727750",
+        "backward_seeds": [
+          "2194380",
+          "3709244",
+          "9652613",
+          "10227267",
+          "14675468"
+        ],
+        "forward_seeds": [],
+        "distinct_seeds": 5,
+        "providers": [
+          "iCite",
+          "Europe PMC"
+        ],
+        "direction": "backward",
+        "two_seed_combined": "yes"
+      },
+      {
+        "report_id": "T0648",
+        "family": "F1336",
+        "year": "1984",
+        "era": "before 1990",
+        "pathway": "Assigned vaccination",
+        "sources": "B09|H06|H09|V01|V03",
+        "pmid": "6501927",
+        "doi": "10.1093/infdis/150.6.834",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/6501927/",
+        "indexed": "yes",
+        "original_discovery": "yes",
+        "original_all_pubmed": "yes",
+        "original_combined": "yes",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "retained",
+        "query_ids": [
+          "vt1"
+        ],
+        "supplementary": [
+          "backward",
+          "forward"
+        ],
+        "occurrences": [
+          "Europe PMC seed 1740601 backward position 1",
+          "Europe PMC seed 2037667 backward position 17",
+          "Europe PMC seed 8342319 backward position 7",
+          "Europe PMC seed 9367461 backward position 15",
+          "iCite seed 15195238 backward position 38",
+          "iCite seed 1552202 backward position 10",
+          "iCite seed 3198936 backward position 26",
+          "iCite seed 3711685 backward position 23",
+          "iCite seed 3905983 backward position 13",
+          "iCite seed 8277200 backward position 13",
+          "iCite seed 422240 forward position 45",
+          "iCite seed 6726003 forward position 45",
+          "iCite seed 6852910 forward position 56",
+          "iCite seed 7011972 forward position 47"
+        ],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U07783"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "eligible"
+        ],
+        "screening_reason": [
+          "V"
+        ],
+        "screening_status": "positive",
+        "positive_screen": "yes",
+        "follow_up": "",
+        "general": "no",
+        "vaccine": "yes",
+        "targeted": "no",
+        "seed": "yes",
+        "seed_family": "yes",
+        "trace_id": "PMID:6501927",
+        "backward_seeds": [
+          "1552202",
+          "1740601",
+          "2037667",
+          "3198936",
+          "3711685",
+          "3905983",
+          "8277200",
+          "8342319",
+          "9367461",
+          "15195238"
+        ],
+        "forward_seeds": [
+          "422240",
+          "6726003",
+          "6852910",
+          "7011972"
+        ],
+        "distinct_seeds": 14,
+        "providers": [
+          "iCite",
+          "Europe PMC"
+        ],
+        "direction": "both",
+        "two_seed_combined": "yes"
+      },
+      {
+        "report_id": "T0787",
+        "family": "F1616",
+        "year": "1985",
+        "era": "before 1990",
+        "pathway": "Assigned vaccination",
+        "sources": "H10",
+        "pmid": "3883838",
+        "doi": "10.1111/j.1398-9995.1985.tb04153.x",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/3883838/",
+        "indexed": "yes",
+        "original_discovery": "no",
+        "original_all_pubmed": "no",
+        "original_combined": "no",
+        "discovery": "no",
+        "all_pubmed": "no",
+        "combined": "yes",
+        "change": "added",
+        "query_ids": [],
+        "supplementary": [
+          "backward",
+          "forward"
+        ],
+        "occurrences": [
+          "Europe PMC seed 10227267 backward position 10",
+          "Europe PMC seed 2194380 backward position 33",
+          "Europe PMC seed 9652613 backward position 12",
+          "Europe PMC seed 1124885 forward position 3"
+        ],
+        "in_frame": "no",
+        "screening_keys": [],
+        "screening_stage": [],
+        "screening_decision": [],
+        "screening_reason": [],
+        "screening_status": "absent",
+        "positive_screen": "",
+        "follow_up": "Check screening coverage",
+        "general": "no",
+        "vaccine": "no",
+        "targeted": "no",
+        "seed": "no",
+        "seed_family": "no",
+        "trace_id": "PMID:3883838",
+        "backward_seeds": [
+          "2194380",
+          "9652613",
+          "10227267"
+        ],
+        "forward_seeds": [
+          "1124885"
+        ],
+        "distinct_seeds": 4,
+        "providers": [
+          "iCite",
+          "Europe PMC"
+        ],
+        "direction": "both",
+        "two_seed_combined": "yes"
+      },
+      {
+        "report_id": "T0780",
+        "family": "F1481",
+        "year": "1986",
+        "era": "before 1990",
+        "pathway": "Assigned vaccination",
+        "sources": "H10",
+        "pmid": "3541604",
+        "doi": "10.1097/00000441-198612000-00006",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/3541604/",
+        "indexed": "yes",
+        "original_discovery": "yes",
+        "original_all_pubmed": "yes",
+        "original_combined": "yes",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "retained",
+        "query_ids": [
+          "vt1"
+        ],
+        "supplementary": [
+          "forward"
+        ],
+        "occurrences": [
+          "Europe PMC seed 6852910 forward position 73"
+        ],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U08889"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "unclear"
+        ],
+        "screening_reason": [
+          "A"
+        ],
+        "screening_status": "unclear",
+        "positive_screen": "",
+        "follow_up": "Check unresolved evidence",
+        "general": "no",
+        "vaccine": "yes",
+        "targeted": "no",
+        "seed": "no",
+        "seed_family": "no",
+        "trace_id": "PMID:3541604",
+        "backward_seeds": [],
+        "forward_seeds": [
+          "6852910"
+        ],
+        "distinct_seeds": 1,
+        "providers": [
+          "iCite",
+          "Europe PMC"
+        ],
+        "direction": "forward",
+        "two_seed_combined": "yes"
+      },
+      {
+        "report_id": "T1527",
+        "family": "F2549",
+        "year": "1986",
+        "era": "before 1990",
+        "pathway": "Assigned vaccination",
+        "sources": "H10",
+        "pmid": "3720216",
+        "doi": "",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/3720216/",
+        "indexed": "yes",
+        "original_discovery": "yes",
+        "original_all_pubmed": "yes",
+        "original_combined": "yes",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "retained",
+        "query_ids": [
+          "vt2"
+        ],
+        "supplementary": [
+          "backward"
+        ],
+        "occurrences": [
+          "Europe PMC seed 8453177 backward position 9",
+          "iCite seed 20386004 backward position 13"
+        ],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U03648"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "unclear"
+        ],
+        "screening_reason": [
+          "A"
+        ],
+        "screening_status": "unclear",
+        "positive_screen": "",
+        "follow_up": "Check unresolved evidence",
+        "general": "no",
+        "vaccine": "yes",
+        "targeted": "no",
+        "seed": "no",
+        "seed_family": "no",
+        "trace_id": "PMID:3720216",
+        "backward_seeds": [
+          "8453177",
+          "20386004"
+        ],
+        "forward_seeds": [],
+        "distinct_seeds": 2,
+        "providers": [
+          "iCite",
+          "Europe PMC"
+        ],
+        "direction": "backward",
+        "two_seed_combined": "yes"
+      },
+      {
+        "report_id": "T1595",
+        "family": "F0342",
+        "year": "1986",
+        "era": "before 1990",
+        "pathway": "Assigned vaccination",
+        "sources": "H06|H09|V01",
+        "pmid": "3962451",
+        "doi": "10.1016/0264-410x(86)90097-6",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/3962451/",
+        "indexed": "yes",
+        "original_discovery": "yes",
+        "original_all_pubmed": "yes",
+        "original_combined": "yes",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "retained",
+        "query_ids": [
+          "vt1"
+        ],
+        "supplementary": [
+          "backward"
+        ],
+        "occurrences": [
+          "Europe PMC seed 8342319 backward position 10"
+        ],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U06366"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "eligible"
+        ],
+        "screening_reason": [
+          "V"
+        ],
+        "screening_status": "positive",
+        "positive_screen": "yes",
+        "follow_up": "",
+        "general": "no",
+        "vaccine": "yes",
+        "targeted": "no",
+        "seed": "yes",
+        "seed_family": "yes",
+        "trace_id": "PMID:3962451",
+        "backward_seeds": [
+          "8342319"
+        ],
+        "forward_seeds": [],
+        "distinct_seeds": 1,
+        "providers": [
+          "iCite",
+          "Europe PMC"
+        ],
+        "direction": "backward",
+        "two_seed_combined": "yes"
+      },
+      {
+        "report_id": "T1068",
+        "family": "F1365",
+        "year": "1993",
+        "era": "1990–2009",
+        "pathway": "Assigned vaccination",
+        "sources": "V09",
+        "pmid": "8354906",
+        "doi": "10.1093/infdis/168.3.647",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8354906/",
+        "indexed": "yes",
+        "original_discovery": "yes",
+        "original_all_pubmed": "yes",
+        "original_combined": "yes",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "retained",
+        "query_ids": [
+          "vt2"
+        ],
+        "supplementary": [
+          "backward",
+          "forward"
+        ],
+        "occurrences": [
+          "Europe PMC seed 18799552 backward position 17",
+          "Europe PMC seed 23551710 backward position 7",
+          "Europe PMC seed 31526225 backward position 23",
+          "iCite seed 640733 forward position 24"
+        ],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U08378"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "unclear"
+        ],
+        "screening_reason": [
+          "A"
+        ],
+        "screening_status": "unclear",
+        "positive_screen": "",
+        "follow_up": "Check unresolved evidence",
+        "general": "no",
+        "vaccine": "yes",
+        "targeted": "no",
+        "seed": "no",
+        "seed_family": "no",
+        "trace_id": "PMID:8354906",
+        "backward_seeds": [
+          "18799552",
+          "23551710",
+          "31526225"
+        ],
+        "forward_seeds": [
+          "640733"
+        ],
+        "distinct_seeds": 4,
+        "providers": [
+          "iCite",
+          "Europe PMC"
+        ],
+        "direction": "both",
+        "two_seed_combined": "yes"
+      },
+      {
+        "report_id": "T1449",
+        "family": "F0408",
+        "year": "1995",
+        "era": "1990–2009",
+        "pathway": "Assigned vaccination",
+        "sources": "V04",
+        "pmid": "8585289",
+        "doi": "10.1016/0264-410x(95)00002-i",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8585289/",
+        "indexed": "yes",
+        "original_discovery": "yes",
+        "original_all_pubmed": "yes",
+        "original_combined": "yes",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "retained",
+        "query_ids": [
+          "vt1",
+          "vt2"
+        ],
+        "supplementary": [
+          "backward",
+          "forward"
+        ],
+        "occurrences": [
+          "iCite seed 9089582 backward position 4",
+          "Europe PMC seed 2815966 forward position 62",
+          "Europe PMC seed 7975836 forward position 46",
+          "Europe PMC seed 8212827 forward position 48",
+          "iCite seed 6736638 forward position 43"
+        ],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U02837"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "eligible"
+        ],
+        "screening_reason": [
+          "V"
+        ],
+        "screening_status": "positive",
+        "positive_screen": "yes",
+        "follow_up": "",
+        "general": "no",
+        "vaccine": "yes",
+        "targeted": "no",
+        "seed": "yes",
+        "seed_family": "yes",
+        "trace_id": "PMID:8585289",
+        "backward_seeds": [
+          "9089582"
+        ],
+        "forward_seeds": [
+          "2815966",
+          "6736638",
+          "7975836",
+          "8212827"
+        ],
+        "distinct_seeds": 5,
+        "providers": [
+          "iCite",
+          "Europe PMC"
+        ],
+        "direction": "both",
+        "two_seed_combined": "yes"
+      },
+      {
+        "report_id": "T0444",
+        "family": "F0719",
+        "year": "1997",
+        "era": "1990–2009",
+        "pathway": "Assigned vaccination",
+        "sources": "V04",
+        "pmid": "9089582",
+        "doi": "10.1016/s0047-6374(96)01809-x",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9089582/",
+        "indexed": "yes",
+        "original_discovery": "yes",
+        "original_all_pubmed": "yes",
+        "original_combined": "yes",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "retained",
+        "query_ids": [
+          "vt1"
+        ],
+        "supplementary": [
+          "backward",
+          "forward"
+        ],
+        "occurrences": [
+          "Europe PMC seed 12601765 backward position 32",
+          "Europe PMC seed 12804845 backward position 32",
+          "iCite seed 6602294 forward position 456",
+          "iCite seed 7496915 forward position 1",
+          "iCite seed 8585289 forward position 11"
+        ],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U09333"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "eligible"
+        ],
+        "screening_reason": [
+          "V"
+        ],
+        "screening_status": "positive",
+        "positive_screen": "yes",
+        "follow_up": "",
+        "general": "no",
+        "vaccine": "yes",
+        "targeted": "no",
+        "seed": "yes",
+        "seed_family": "yes",
+        "trace_id": "PMID:9089582",
+        "backward_seeds": [
+          "12601765",
+          "12804845"
+        ],
+        "forward_seeds": [
+          "6602294",
+          "7496915",
+          "8585289"
+        ],
+        "distinct_seeds": 5,
+        "providers": [
+          "iCite",
+          "Europe PMC"
+        ],
+        "direction": "both",
+        "two_seed_combined": "yes"
+      },
+      {
+        "report_id": "T0018",
+        "family": "F0900",
+        "year": "1999",
+        "era": "1990–2009",
+        "pathway": "Assigned vaccination",
+        "sources": "V04",
+        "pmid": "10485352",
+        "doi": "10.1023/a:1007594911541",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/10485352/",
+        "indexed": "yes",
+        "original_discovery": "yes",
+        "original_all_pubmed": "yes",
+        "original_combined": "yes",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "retained",
+        "query_ids": [
+          "vt1",
+          "vt2"
+        ],
+        "supplementary": [
+          "backward",
+          "forward"
+        ],
+        "occurrences": [
+          "Europe PMC seed 11292151 backward position 16",
+          "Europe PMC seed 12559808 backward position 15",
+          "Europe PMC seed 20369059 backward position 28",
+          "Europe PMC seed 7839722 forward position 84",
+          "Europe PMC seed 8212827 forward position 37"
+        ],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U03564"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "eligible"
+        ],
+        "screening_reason": [
+          "V"
+        ],
+        "screening_status": "positive",
+        "positive_screen": "yes",
+        "follow_up": "",
+        "general": "no",
+        "vaccine": "yes",
+        "targeted": "no",
+        "seed": "yes",
+        "seed_family": "yes",
+        "trace_id": "PMID:10485352",
+        "backward_seeds": [
+          "11292151",
+          "12559808",
+          "20369059"
+        ],
+        "forward_seeds": [
+          "7839722",
+          "8212827"
+        ],
+        "distinct_seeds": 5,
+        "providers": [
+          "iCite",
+          "Europe PMC"
+        ],
+        "direction": "both",
+        "two_seed_combined": "yes"
+      },
+      {
+        "report_id": "T1306",
+        "family": "F1689",
+        "year": "2000",
+        "era": "1990–2009",
+        "pathway": "Assigned vaccination",
+        "sources": "V04",
+        "pmid": "10770746",
+        "doi": "10.1128/aac.44.5.1163-1167.2000",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/10770746/",
+        "indexed": "yes",
+        "original_discovery": "yes",
+        "original_all_pubmed": "yes",
+        "original_combined": "yes",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "retained",
+        "query_ids": [
+          "vt1",
+          "vt2"
+        ],
+        "supplementary": [
+          "backward",
+          "forward"
+        ],
+        "occurrences": [
+          "Europe PMC seed 12656745 backward position 18",
+          "Europe PMC seed 15071282 backward position 25",
+          "Europe PMC seed 19607951 backward position 27",
+          "Europe PMC seed 20116631 backward position 14",
+          "iCite seed 24950362 backward position 22",
+          "Europe PMC seed 1950094 forward position 17"
+        ],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U05335"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "unclear"
+        ],
+        "screening_reason": [
+          "R"
+        ],
+        "screening_status": "unclear",
+        "positive_screen": "",
+        "follow_up": "Check unresolved evidence",
+        "general": "no",
+        "vaccine": "yes",
+        "targeted": "no",
+        "seed": "no",
+        "seed_family": "no",
+        "trace_id": "PMID:10770746",
+        "backward_seeds": [
+          "12656745",
+          "15071282",
+          "19607951",
+          "20116631",
+          "24950362"
+        ],
+        "forward_seeds": [
+          "1950094"
+        ],
+        "distinct_seeds": 6,
+        "providers": [
+          "iCite",
+          "Europe PMC"
+        ],
+        "direction": "both",
+        "two_seed_combined": "yes"
+      },
+      {
+        "report_id": "T1325",
+        "family": "F1495",
+        "year": "2000",
+        "era": "1990–2009",
+        "pathway": "Assigned vaccination",
+        "sources": "B11",
+        "pmid": "10821474",
+        "doi": "10.1097/00006454-200005001-00010",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/10821474/",
+        "indexed": "yes",
+        "original_discovery": "yes",
+        "original_all_pubmed": "yes",
+        "original_combined": "yes",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "retained",
+        "query_ids": [
+          "vt1"
+        ],
+        "supplementary": [
+          "backward",
+          "forward"
+        ],
+        "occurrences": [
+          "Europe PMC seed 17724151 backward position 3",
+          "Europe PMC seed 1552202 forward position 25",
+          "Europe PMC seed 9580647 forward position 556"
+        ],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U04771"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "unclear"
+        ],
+        "screening_reason": [
+          "U"
+        ],
+        "screening_status": "unclear",
+        "positive_screen": "",
+        "follow_up": "Check unresolved evidence",
+        "general": "no",
+        "vaccine": "yes",
+        "targeted": "no",
+        "seed": "no",
+        "seed_family": "no",
+        "trace_id": "PMID:10821474",
+        "backward_seeds": [
+          "17724151"
+        ],
+        "forward_seeds": [
+          "1552202",
+          "9580647"
+        ],
+        "distinct_seeds": 3,
+        "providers": [
+          "iCite",
+          "Europe PMC"
+        ],
+        "direction": "both",
+        "two_seed_combined": "yes"
+      },
+      {
+        "report_id": "T0626",
+        "family": "F0788",
+        "year": "2003",
+        "era": "1990–2009",
+        "pathway": "Assigned vaccination",
+        "sources": "V04",
+        "pmid": "12922092",
+        "doi": "10.1016/s0264-410x(03)00408-0",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/12922092/",
+        "indexed": "yes",
+        "original_discovery": "yes",
+        "original_all_pubmed": "yes",
+        "original_combined": "yes",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "retained",
+        "query_ids": [
+          "vp1",
+          "vt1"
+        ],
+        "supplementary": [
+          "backward",
+          "forward"
+        ],
+        "occurrences": [
+          "Europe PMC seed 16104444 backward position 12",
+          "Europe PMC seed 18003811 backward position 27",
+          "Europe PMC seed 20819892 backward position 17",
+          "Europe PMC seed 21795458 backward position 2",
+          "Europe PMC seed 22093373 backward position 35",
+          "iCite seed 19361304 backward position 25",
+          "Europe PMC seed 10462245 forward position 102",
+          "Europe PMC seed 11245323 forward position 9",
+          "Europe PMC seed 11394576 forward position 6",
+          "Europe PMC seed 8940228 forward position 39"
+        ],
+        "in_frame": "yes",
+        "screening_keys": [
+          "PubMed 12922092"
+        ],
+        "screening_stage": [
+          "full"
+        ],
+        "screening_decision": [
+          "include"
+        ],
+        "screening_reason": [
+          ""
+        ],
+        "screening_status": "positive",
+        "positive_screen": "yes",
+        "follow_up": "",
+        "general": "no",
+        "vaccine": "yes",
+        "targeted": "no",
+        "seed": "yes",
+        "seed_family": "yes",
+        "trace_id": "PMID:12922092",
+        "backward_seeds": [
+          "16104444",
+          "18003811",
+          "19361304",
+          "20819892",
+          "21795458",
+          "22093373"
+        ],
+        "forward_seeds": [
+          "8940228",
+          "10462245",
+          "11245323",
+          "11394576"
+        ],
+        "distinct_seeds": 10,
+        "providers": [
+          "iCite",
+          "Europe PMC"
+        ],
+        "direction": "both",
+        "two_seed_combined": "yes"
+      },
+      {
+        "report_id": "T0714",
+        "family": "F0784",
+        "year": "2003",
+        "era": "1990–2009",
+        "pathway": "Assigned vaccination",
+        "sources": "I12",
+        "pmid": "12559796",
+        "doi": "10.1016/s0264-410x(02)00481-4",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/12559796/",
+        "indexed": "yes",
+        "original_discovery": "yes",
+        "original_all_pubmed": "yes",
+        "original_combined": "yes",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "retained",
+        "query_ids": [
+          "vt2"
+        ],
+        "supplementary": [
+          "backward",
+          "forward"
+        ],
+        "occurrences": [
+          "Europe PMC seed 16641287 backward position 1",
+          "Europe PMC seed 17559990 backward position 4",
+          "Europe PMC seed 19607949 backward position 2",
+          "Europe PMC seed 38193710 backward position 13",
+          "Europe PMC seed 11166665 forward position 11",
+          "Europe PMC seed 2037667 forward position 24",
+          "Europe PMC seed 2815966 forward position 32",
+          "Europe PMC seed 3337087 forward position 72",
+          "Europe PMC seed 3611299 forward position 5",
+          "Europe PMC seed 7839722 forward position 71",
+          "Europe PMC seed 8212827 forward position 29",
+          "Europe PMC seed 9580647 forward position 430"
+        ],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U09359"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "unclear"
+        ],
+        "screening_reason": [
+          "A"
+        ],
+        "screening_status": "unclear",
+        "positive_screen": "",
+        "follow_up": "Check unresolved evidence",
+        "general": "no",
+        "vaccine": "yes",
+        "targeted": "no",
+        "seed": "no",
+        "seed_family": "no",
+        "trace_id": "PMID:12559796",
+        "backward_seeds": [
+          "16641287",
+          "17559990",
+          "19607949",
+          "38193710"
+        ],
+        "forward_seeds": [
+          "2037667",
+          "2815966",
+          "3337087",
+          "3611299",
+          "7839722",
+          "8212827",
+          "9580647",
+          "11166665"
+        ],
+        "distinct_seeds": 12,
+        "providers": [
+          "iCite",
+          "Europe PMC"
+        ],
+        "direction": "both",
+        "two_seed_combined": "yes"
+      },
+      {
+        "report_id": "T0874",
+        "family": "F2480",
+        "year": "2003",
+        "era": "1990–2009",
+        "pathway": "Assigned vaccination",
+        "sources": "V04",
+        "pmid": "12975010",
+        "doi": "",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/12975010/",
+        "indexed": "yes",
+        "original_discovery": "yes",
+        "original_all_pubmed": "yes",
+        "original_combined": "yes",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "retained",
+        "query_ids": [
+          "vt1",
+          "vt2"
+        ],
+        "supplementary": [],
+        "occurrences": [],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U05489"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "eligible"
+        ],
+        "screening_reason": [
+          "V"
+        ],
+        "screening_status": "positive",
+        "positive_screen": "yes",
+        "follow_up": "",
+        "general": "no",
+        "vaccine": "yes",
+        "targeted": "no",
+        "seed": "yes",
+        "seed_family": "yes",
+        "trace_id": "",
+        "backward_seeds": [],
+        "forward_seeds": [],
+        "distinct_seeds": 0,
+        "providers": [],
+        "direction": "none",
+        "two_seed_combined": "yes"
+      },
+      {
+        "report_id": "T0440",
+        "family": "F0511",
+        "year": "2005",
+        "era": "1990–2009",
+        "pathway": "Assigned vaccination",
+        "sources": "V04",
+        "pmid": "16005120",
+        "doi": "10.1016/j.vaccine.2005.04.020",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16005120/",
+        "indexed": "yes",
+        "original_discovery": "yes",
+        "original_all_pubmed": "yes",
+        "original_combined": "yes",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "retained",
+        "query_ids": [
+          "vt1",
+          "vt2"
+        ],
+        "supplementary": [
+          "backward",
+          "forward"
+        ],
+        "occurrences": [
+          "Europe PMC seed 19607951 backward position 25",
+          "Europe PMC seed 11137255 forward position 71",
+          "Europe PMC seed 11292151 forward position 30",
+          "Europe PMC seed 15071282 forward position 52",
+          "Europe PMC seed 7839722 forward position 61"
+        ],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U06375"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "unclear"
+        ],
+        "screening_reason": [
+          "U"
+        ],
+        "screening_status": "unclear",
+        "positive_screen": "",
+        "follow_up": "Check unresolved evidence",
+        "general": "no",
+        "vaccine": "yes",
+        "targeted": "no",
+        "seed": "no",
+        "seed_family": "no",
+        "trace_id": "PMID:16005120",
+        "backward_seeds": [
+          "19607951"
+        ],
+        "forward_seeds": [
+          "7839722",
+          "11137255",
+          "11292151",
+          "15071282"
+        ],
+        "distinct_seeds": 5,
+        "providers": [
+          "iCite",
+          "Europe PMC"
+        ],
+        "direction": "both",
+        "two_seed_combined": "yes"
+      },
+      {
+        "report_id": "T1022",
+        "family": "F2491",
+        "year": "2005",
+        "era": "1990–2009",
+        "pathway": "Assigned vaccination",
+        "sources": "V05",
+        "pmid": "15962680",
+        "doi": "",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15962680/",
+        "indexed": "yes",
+        "original_discovery": "yes",
+        "original_all_pubmed": "yes",
+        "original_combined": "yes",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "retained",
+        "query_ids": [
+          "vt1"
+        ],
+        "supplementary": [
+          "backward"
+        ],
+        "occurrences": [
+          "Europe PMC seed 23061793 backward position 22",
+          "Europe PMC seed 24828092 backward position 22",
+          "iCite seed 29157960 backward position 27"
+        ],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U03624"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "eligible"
+        ],
+        "screening_reason": [
+          "V"
+        ],
+        "screening_status": "positive",
+        "positive_screen": "yes",
+        "follow_up": "",
+        "general": "no",
+        "vaccine": "yes",
+        "targeted": "no",
+        "seed": "yes",
+        "seed_family": "yes",
+        "trace_id": "PMID:15962680",
+        "backward_seeds": [
+          "23061793",
+          "24828092",
+          "29157960"
+        ],
+        "forward_seeds": [],
+        "distinct_seeds": 3,
+        "providers": [
+          "iCite",
+          "Europe PMC"
+        ],
+        "direction": "backward",
+        "two_seed_combined": "yes"
+      },
+      {
+        "report_id": "T0467",
+        "family": "F1535",
+        "year": "2009",
+        "era": "1990–2009",
+        "pathway": "Assigned vaccination",
+        "sources": "V09",
+        "pmid": "19935270",
+        "doi": "10.1097/inf.0b013e3181b0c0ca",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/19935270/",
+        "indexed": "yes",
+        "original_discovery": "yes",
+        "original_all_pubmed": "yes",
+        "original_combined": "yes",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "retained",
+        "query_ids": [
+          "vt1",
+          "vt2"
+        ],
+        "supplementary": [
+          "backward",
+          "forward"
+        ],
+        "occurrences": [
+          "Europe PMC seed 23967126 backward position 16",
+          "Europe PMC seed 10979921 forward position 34",
+          "Europe PMC seed 14506120 forward position 100",
+          "Europe PMC seed 16950948 forward position 50",
+          "Europe PMC seed 2034485 forward position 46",
+          "Europe PMC seed 8342319 forward position 14"
+        ],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U01326"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "eligible"
+        ],
+        "screening_reason": [
+          "V"
+        ],
+        "screening_status": "positive",
+        "positive_screen": "yes",
+        "follow_up": "",
+        "general": "no",
+        "vaccine": "yes",
+        "targeted": "no",
+        "seed": "yes",
+        "seed_family": "yes",
+        "trace_id": "PMID:19935270",
+        "backward_seeds": [
+          "23967126"
+        ],
+        "forward_seeds": [
+          "2034485",
+          "8342319",
+          "10979921",
+          "14506120",
+          "16950948"
+        ],
+        "distinct_seeds": 6,
+        "providers": [
+          "iCite",
+          "Europe PMC"
+        ],
+        "direction": "both",
+        "two_seed_combined": "yes"
+      },
+      {
+        "report_id": "T1021",
+        "family": "F0545",
+        "year": "2009",
+        "era": "1990–2009",
+        "pathway": "Assigned vaccination",
+        "sources": "V09",
+        "pmid": "19716456",
+        "doi": "10.1016/j.vaccine.2009.08.032",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/19716456/",
+        "indexed": "yes",
+        "original_discovery": "yes",
+        "original_all_pubmed": "yes",
+        "original_combined": "yes",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "retained",
+        "query_ids": [
+          "vt1",
+          "vt2"
+        ],
+        "supplementary": [
+          "backward",
+          "registry_link"
+        ],
+        "occurrences": [
+          "Europe PMC seed 26787832 backward position 53",
+          "Europe PMC seed 29610401 backward position 3",
+          "iCite seed 21277410 backward position 15",
+          "NCT00336453 result_pmids position 1"
+        ],
+        "in_frame": "yes",
+        "screening_keys": [
+          "PubMed 19716456"
+        ],
+        "screening_stage": [
+          "full"
+        ],
+        "screening_decision": [
+          "include"
+        ],
+        "screening_reason": [
+          ""
+        ],
+        "screening_status": "positive",
+        "positive_screen": "yes",
+        "follow_up": "",
+        "general": "no",
+        "vaccine": "yes",
+        "targeted": "no",
+        "seed": "yes",
+        "seed_family": "yes",
+        "trace_id": "PMID:19716456",
+        "backward_seeds": [
+          "21277410",
+          "26787832",
+          "29610401"
+        ],
+        "forward_seeds": [],
+        "distinct_seeds": 3,
+        "providers": [
+          "iCite",
+          "Europe PMC"
+        ],
+        "direction": "backward",
+        "two_seed_combined": "yes"
+      },
+      {
+        "report_id": "T0087",
+        "family": "F0930",
+        "year": "2012",
+        "era": "2010 onward",
+        "pathway": "Assigned vaccination",
+        "sources": "V08",
+        "pmid": "23118984",
+        "doi": "10.1371/journal.pone.0048322",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23118984/",
+        "indexed": "yes",
+        "original_discovery": "yes",
+        "original_all_pubmed": "yes",
+        "original_combined": "yes",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "retained",
+        "query_ids": [
+          "vp1",
+          "vp2",
+          "vt1",
+          "vt2"
+        ],
+        "supplementary": [
+          "backward",
+          "forward",
+          "second_index"
+        ],
+        "occurrences": [
+          "Europe PMC seed 25345603 backward position 27",
+          "Europe PMC seed 25455987 backward position 28",
+          "Europe PMC seed 34451976 backward position 23",
+          "Europe PMC seed 38729196 backward position 20",
+          "Europe PMC seed 22441650 forward position 209",
+          "ep-text position 1341"
+        ],
+        "in_frame": "yes",
+        "screening_keys": [
+          "PubMed 23118984"
+        ],
+        "screening_stage": [
+          "full"
+        ],
+        "screening_decision": [
+          "include"
+        ],
+        "screening_reason": [
+          ""
+        ],
+        "screening_status": "positive",
+        "positive_screen": "yes",
+        "follow_up": "",
+        "general": "no",
+        "vaccine": "yes",
+        "targeted": "no",
+        "seed": "yes",
+        "seed_family": "yes",
+        "trace_id": "PMID:23118984",
+        "backward_seeds": [
+          "25345603",
+          "25455987",
+          "34451976",
+          "38729196"
+        ],
+        "forward_seeds": [
+          "22441650"
+        ],
+        "distinct_seeds": 5,
+        "providers": [
+          "iCite",
+          "Europe PMC"
+        ],
+        "direction": "both",
+        "two_seed_combined": "yes"
+      },
+      {
+        "report_id": "T0532",
+        "family": "F0596",
+        "year": "2012",
+        "era": "2010 onward",
+        "pathway": "Assigned vaccination",
+        "sources": "V08",
+        "pmid": "22575166",
+        "doi": "10.1016/j.vaccine.2012.04.089",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22575166/",
+        "indexed": "yes",
+        "original_discovery": "yes",
+        "original_all_pubmed": "yes",
+        "original_combined": "yes",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "retained",
+        "query_ids": [
+          "vt1",
+          "vt2"
+        ],
+        "supplementary": [
+          "backward"
+        ],
+        "occurrences": [
+          "Europe PMC seed 25994549 backward position 23",
+          "Europe PMC seed 32150750 backward position 5",
+          "Europe PMC seed 32194999 backward position 11",
+          "Europe PMC seed 36146606 backward position 10",
+          "Europe PMC seed 36941155 backward position 10"
+        ],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U08961"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "eligible"
+        ],
+        "screening_reason": [
+          "V"
+        ],
+        "screening_status": "positive",
+        "positive_screen": "yes",
+        "follow_up": "",
+        "general": "no",
+        "vaccine": "yes",
+        "targeted": "no",
+        "seed": "yes",
+        "seed_family": "yes",
+        "trace_id": "PMID:22575166",
+        "backward_seeds": [
+          "25994549",
+          "32150750",
+          "32194999",
+          "36146606",
+          "36941155"
+        ],
+        "forward_seeds": [],
+        "distinct_seeds": 5,
+        "providers": [
+          "iCite",
+          "Europe PMC"
+        ],
+        "direction": "backward",
+        "two_seed_combined": "yes"
+      },
+      {
+        "report_id": "T0034",
+        "family": "F1966",
+        "year": "2013",
+        "era": "2010 onward",
+        "pathway": "Assigned vaccination",
+        "sources": "V06",
+        "pmid": "23890405",
+        "doi": "10.1186/1471-2334-13-348",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23890405/",
+        "indexed": "yes",
+        "original_discovery": "yes",
+        "original_all_pubmed": "yes",
+        "original_combined": "yes",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "retained",
+        "query_ids": [
+          "vt1",
+          "vt2"
+        ],
+        "supplementary": [
+          "backward",
+          "forward",
+          "registry_link"
+        ],
+        "occurrences": [
+          "Europe PMC seed 25078387 backward position 31",
+          "Europe PMC seed 25173483 backward position 14",
+          "Europe PMC seed 20034605 forward position 36",
+          "Europe PMC seed 21606531 forward position 57",
+          "Europe PMC seed 23518156 forward position 120",
+          "iCite seed 22885014 forward position 11",
+          "NCT00540592 derived_pmids position 1"
+        ],
+        "in_frame": "yes",
+        "screening_keys": [
+          "PubMed 23890405"
+        ],
+        "screening_stage": [
+          "full"
+        ],
+        "screening_decision": [
+          "include"
+        ],
+        "screening_reason": [
+          ""
+        ],
+        "screening_status": "positive",
+        "positive_screen": "yes",
+        "follow_up": "",
+        "general": "no",
+        "vaccine": "yes",
+        "targeted": "no",
+        "seed": "yes",
+        "seed_family": "yes",
+        "trace_id": "PMID:23890405",
+        "backward_seeds": [
+          "25078387",
+          "25173483"
+        ],
+        "forward_seeds": [
+          "20034605",
+          "21606531",
+          "22885014",
+          "23518156"
+        ],
+        "distinct_seeds": 6,
+        "providers": [
+          "iCite",
+          "Europe PMC"
+        ],
+        "direction": "both",
+        "two_seed_combined": "yes"
+      },
+      {
+        "report_id": "T0731",
+        "family": "F0613",
+        "year": "2013",
+        "era": "2010 onward",
+        "pathway": "Assigned vaccination",
+        "sources": "V08",
+        "pmid": "24183981",
+        "doi": "10.1016/j.vaccine.2013.10.061",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24183981/",
+        "indexed": "yes",
+        "original_discovery": "yes",
+        "original_all_pubmed": "yes",
+        "original_combined": "yes",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "retained",
+        "query_ids": [
+          "vt1",
+          "vt2"
+        ],
+        "supplementary": [
+          "forward"
+        ],
+        "occurrences": [
+          "Europe PMC seed 10580204 forward position 81",
+          "Europe PMC seed 11734734 forward position 9",
+          "Europe PMC seed 1552202 forward position 4",
+          "Europe PMC seed 17724151 forward position 9",
+          "Europe PMC seed 8342319 forward position 8",
+          "Europe PMC seed 9580647 forward position 131"
+        ],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U01654"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "unclear"
+        ],
+        "screening_reason": [
+          "A"
+        ],
+        "screening_status": "unclear",
+        "positive_screen": "",
+        "follow_up": "Check unresolved evidence",
+        "general": "no",
+        "vaccine": "yes",
+        "targeted": "no",
+        "seed": "no",
+        "seed_family": "no",
+        "trace_id": "PMID:24183981",
+        "backward_seeds": [],
+        "forward_seeds": [
+          "1552202",
+          "8342319",
+          "9580647",
+          "10580204",
+          "11734734",
+          "17724151"
+        ],
+        "distinct_seeds": 6,
+        "providers": [
+          "iCite",
+          "Europe PMC"
+        ],
+        "direction": "forward",
+        "two_seed_combined": "yes"
+      },
+      {
+        "report_id": "T1160",
+        "family": "F1583",
+        "year": "2013",
+        "era": "2010 onward",
+        "pathway": "Assigned vaccination",
+        "sources": "V09",
+        "pmid": "23551710",
+        "doi": "10.1111/aji.12117",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23551710/",
+        "indexed": "yes",
+        "original_discovery": "yes",
+        "original_all_pubmed": "yes",
+        "original_combined": "yes",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "retained",
+        "query_ids": [
+          "vt1",
+          "vt2"
+        ],
+        "supplementary": [
+          "backward"
+        ],
+        "occurrences": [
+          "Europe PMC seed 28991404 backward position 23",
+          "Europe PMC seed 34589752 backward position 10",
+          "Europe PMC seed 34748895 backward position 35",
+          "Europe PMC seed 38354453 backward position 11"
+        ],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U00910"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "eligible"
+        ],
+        "screening_reason": [
+          "V"
+        ],
+        "screening_status": "positive",
+        "positive_screen": "yes",
+        "follow_up": "",
+        "general": "no",
+        "vaccine": "yes",
+        "targeted": "no",
+        "seed": "yes",
+        "seed_family": "yes",
+        "trace_id": "PMID:23551710",
+        "backward_seeds": [
+          "28991404",
+          "34589752",
+          "34748895",
+          "38354453"
+        ],
+        "forward_seeds": [],
+        "distinct_seeds": 4,
+        "providers": [
+          "iCite",
+          "Europe PMC"
+        ],
+        "direction": "backward",
+        "two_seed_combined": "yes"
+      },
+      {
+        "report_id": "T1179",
+        "family": "F0840",
+        "year": "2013",
+        "era": "2010 onward",
+        "pathway": "Assigned vaccination",
+        "sources": "V08",
+        "pmid": "23369412",
+        "doi": "10.1016/s1473-3099(12)70345-6",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23369412/",
+        "indexed": "yes",
+        "original_discovery": "yes",
+        "original_all_pubmed": "yes",
+        "original_combined": "yes",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "retained",
+        "query_ids": [
+          "vt1",
+          "vt2"
+        ],
+        "supplementary": [
+          "backward",
+          "forward"
+        ],
+        "occurrences": [
+          "Europe PMC seed 25045806 backward position 32",
+          "Europe PMC seed 25455987 backward position 9",
+          "Europe PMC seed 26333337 backward position 13",
+          "Europe PMC seed 31004012 backward position 6",
+          "Europe PMC seed 16571878 forward position 184"
+        ],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U01036"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "eligible"
+        ],
+        "screening_reason": [
+          "V"
+        ],
+        "screening_status": "positive",
+        "positive_screen": "yes",
+        "follow_up": "",
+        "general": "no",
+        "vaccine": "yes",
+        "targeted": "no",
+        "seed": "yes",
+        "seed_family": "yes",
+        "trace_id": "PMID:23369412",
+        "backward_seeds": [
+          "25045806",
+          "25455987",
+          "26333337",
+          "31004012"
+        ],
+        "forward_seeds": [
+          "16571878"
+        ],
+        "distinct_seeds": 5,
+        "providers": [
+          "iCite",
+          "Europe PMC"
+        ],
+        "direction": "both",
+        "two_seed_combined": "yes"
+      },
+      {
+        "report_id": "T0099",
+        "family": "F0626",
+        "year": "2014",
+        "era": "2010 onward",
+        "pathway": "Assigned vaccination",
+        "sources": "V09",
+        "pmid": "25454878",
+        "doi": "10.1016/j.vaccine.2014.10.024",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25454878/",
+        "indexed": "yes",
+        "original_discovery": "yes",
+        "original_all_pubmed": "yes",
+        "original_combined": "yes",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "retained",
+        "query_ids": [
+          "vt1",
+          "vt2"
+        ],
+        "supplementary": [
+          "backward"
+        ],
+        "occurrences": [
+          "Europe PMC seed 30057283 backward position 13"
+        ],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U00941"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "eligible"
+        ],
+        "screening_reason": [
+          "V"
+        ],
+        "screening_status": "positive",
+        "positive_screen": "yes",
+        "follow_up": "",
+        "general": "no",
+        "vaccine": "yes",
+        "targeted": "no",
+        "seed": "yes",
+        "seed_family": "yes",
+        "trace_id": "PMID:25454878",
+        "backward_seeds": [
+          "30057283"
+        ],
+        "forward_seeds": [],
+        "distinct_seeds": 1,
+        "providers": [
+          "iCite",
+          "Europe PMC"
+        ],
+        "direction": "backward",
+        "two_seed_combined": "yes"
+      },
+      {
+        "report_id": "T0882",
+        "family": "F0930",
+        "year": "2014",
+        "era": "2010 onward",
+        "pathway": "Assigned vaccination",
+        "sources": "V08",
+        "pmid": "23831594",
+        "doi": "10.1038/mt.2013.162",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23831594/",
+        "indexed": "yes",
+        "original_discovery": "yes",
+        "original_all_pubmed": "yes",
+        "original_combined": "yes",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "retained",
+        "query_ids": [
+          "vt1",
+          "vt2"
+        ],
+        "supplementary": [
+          "backward",
+          "forward",
+          "second_index"
+        ],
+        "occurrences": [
+          "Europe PMC seed 25345603 backward position 1",
+          "Europe PMC seed 28595644 backward position 1",
+          "Europe PMC seed 34451976 backward position 13",
+          "Europe PMC seed 38729196 backward position 19",
+          "Europe PMC seed 19508159 forward position 241",
+          "Europe PMC seed 22286307 forward position 790",
+          "Europe PMC seed 22441650 forward position 181",
+          "Europe PMC seed 23118984 forward position 100",
+          "Europe PMC seed 6602294 forward position 344",
+          "ep-text position 995"
+        ],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U06826"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "unclear"
+        ],
+        "screening_reason": [
+          "R"
+        ],
+        "screening_status": "unclear",
+        "positive_screen": "",
+        "follow_up": "Check unresolved evidence",
+        "general": "no",
+        "vaccine": "yes",
+        "targeted": "no",
+        "seed": "no",
+        "seed_family": "yes",
+        "trace_id": "PMID:23831594",
+        "backward_seeds": [
+          "25345603",
+          "28595644",
+          "34451976",
+          "38729196"
+        ],
+        "forward_seeds": [
+          "6602294",
+          "19508159",
+          "22286307",
+          "22441650",
+          "23118984"
+        ],
+        "distinct_seeds": 9,
+        "providers": [
+          "iCite",
+          "Europe PMC"
+        ],
+        "direction": "both",
+        "two_seed_combined": "yes"
+      },
+      {
+        "report_id": "T0932",
+        "family": "F0624",
+        "year": "2014",
+        "era": "2010 onward",
+        "pathway": "Assigned vaccination",
+        "sources": "V08",
+        "pmid": "25173483",
+        "doi": "10.1016/j.vaccine.2014.08.031",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25173483/",
+        "indexed": "yes",
+        "original_discovery": "yes",
+        "original_all_pubmed": "yes",
+        "original_combined": "yes",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "retained",
+        "query_ids": [
+          "vt1",
+          "vt2"
+        ],
+        "supplementary": [
+          "backward",
+          "forward"
+        ],
+        "occurrences": [
+          "Europe PMC seed 28595644 backward position 11",
+          "Europe PMC seed 36941155 backward position 9",
+          "Europe PMC seed 22286307 forward position 722",
+          "Europe PMC seed 23890405 forward position 24",
+          "Europe PMC seed 7839722 forward position 24"
+        ],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U09463"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "eligible"
+        ],
+        "screening_reason": [
+          "V"
+        ],
+        "screening_status": "positive",
+        "positive_screen": "yes",
+        "follow_up": "",
+        "general": "no",
+        "vaccine": "yes",
+        "targeted": "no",
+        "seed": "yes",
+        "seed_family": "yes",
+        "trace_id": "PMID:25173483",
+        "backward_seeds": [
+          "28595644",
+          "36941155"
+        ],
+        "forward_seeds": [
+          "7839722",
+          "22286307",
+          "23890405"
+        ],
+        "distinct_seeds": 5,
+        "providers": [
+          "iCite",
+          "Europe PMC"
+        ],
+        "direction": "both",
+        "two_seed_combined": "yes"
+      },
+      {
+        "report_id": "T1130",
+        "family": "F1968",
+        "year": "2014",
+        "era": "2010 onward",
+        "pathway": "Assigned vaccination",
+        "sources": "V06",
+        "pmid": "25078387",
+        "doi": "10.1186/1471-2334-14-425",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25078387/",
+        "indexed": "yes",
+        "original_discovery": "yes",
+        "original_all_pubmed": "yes",
+        "original_combined": "yes",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "retained",
+        "query_ids": [
+          "vt1"
+        ],
+        "supplementary": [
+          "backward",
+          "forward",
+          "registry_link"
+        ],
+        "occurrences": [
+          "Europe PMC seed 28635557 backward position 18",
+          "Europe PMC seed 31550354 backward position 22",
+          "Europe PMC seed 15163505 forward position 17",
+          "Europe PMC seed 17280748 forward position 23",
+          "Europe PMC seed 19508159 forward position 223",
+          "Europe PMC seed 22286307 forward position 730",
+          "Europe PMC seed 22426371 forward position 23",
+          "Europe PMC seed 23518156 forward position 106",
+          "Europe PMC seed 23839537 forward position 35",
+          "Europe PMC seed 23890405 forward position 26",
+          "NCT00765076 derived_pmids position 1"
+        ],
+        "in_frame": "yes",
+        "screening_keys": [
+          "PubMed 25078387"
+        ],
+        "screening_stage": [
+          "full"
+        ],
+        "screening_decision": [
+          "include"
+        ],
+        "screening_reason": [
+          ""
+        ],
+        "screening_status": "positive",
+        "positive_screen": "yes",
+        "follow_up": "",
+        "general": "no",
+        "vaccine": "yes",
+        "targeted": "no",
+        "seed": "yes",
+        "seed_family": "yes",
+        "trace_id": "PMID:25078387",
+        "backward_seeds": [
+          "28635557",
+          "31550354"
+        ],
+        "forward_seeds": [
+          "15163505",
+          "17280748",
+          "19508159",
+          "22286307",
+          "22426371",
+          "23518156",
+          "23839537",
+          "23890405"
+        ],
+        "distinct_seeds": 10,
+        "providers": [
+          "iCite",
+          "Europe PMC"
+        ],
+        "direction": "both",
+        "two_seed_combined": "yes"
+      },
+      {
+        "report_id": "T1332",
+        "family": "F0843",
+        "year": "2015",
+        "era": "2010 onward",
+        "pathway": "Assigned vaccination",
+        "sources": "V08",
+        "pmid": "26333337",
+        "doi": "10.1016/s1473-3099(15)00266-2",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26333337/",
+        "indexed": "yes",
+        "original_discovery": "yes",
+        "original_all_pubmed": "yes",
+        "original_combined": "yes",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "retained",
+        "query_ids": [
+          "vt1",
+          "vt2"
+        ],
+        "supplementary": [
+          "backward",
+          "forward"
+        ],
+        "occurrences": [
+          "Europe PMC seed 31978354 backward position 3",
+          "Europe PMC seed 34784508 backward position 11",
+          "Europe PMC seed 23369412 forward position 89"
+        ],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U00665"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "eligible"
+        ],
+        "screening_reason": [
+          "V"
+        ],
+        "screening_status": "positive",
+        "positive_screen": "yes",
+        "follow_up": "",
+        "general": "no",
+        "vaccine": "yes",
+        "targeted": "no",
+        "seed": "yes",
+        "seed_family": "yes",
+        "trace_id": "PMID:26333337",
+        "backward_seeds": [
+          "31978354",
+          "34784508"
+        ],
+        "forward_seeds": [
+          "23369412"
+        ],
+        "distinct_seeds": 3,
+        "providers": [
+          "iCite",
+          "Europe PMC"
+        ],
+        "direction": "both",
+        "two_seed_combined": "yes"
+      },
+      {
+        "report_id": "T0623",
+        "family": "F1072",
+        "year": "2017",
+        "era": "2010 onward",
+        "pathway": "Assigned vaccination",
+        "sources": "V11",
+        "pmid": "28301266",
+        "doi": "10.1080/21645515.2017.1285475",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28301266/",
+        "indexed": "yes",
+        "original_discovery": "yes",
+        "original_all_pubmed": "yes",
+        "original_combined": "yes",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "retained",
+        "query_ids": [
+          "vt1",
+          "vt2"
+        ],
+        "supplementary": [
+          "backward"
+        ],
+        "occurrences": [
+          "Europe PMC seed 30066805 backward position 4",
+          "Europe PMC seed 30779689 backward position 5"
+        ],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U01304"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "eligible"
+        ],
+        "screening_reason": [
+          "V"
+        ],
+        "screening_status": "positive",
+        "positive_screen": "yes",
+        "follow_up": "",
+        "general": "no",
+        "vaccine": "yes",
+        "targeted": "no",
+        "seed": "yes",
+        "seed_family": "yes",
+        "trace_id": "PMID:28301266",
+        "backward_seeds": [
+          "30066805",
+          "30779689"
+        ],
+        "forward_seeds": [],
+        "distinct_seeds": 2,
+        "providers": [
+          "iCite",
+          "Europe PMC"
+        ],
+        "direction": "backward",
+        "two_seed_combined": "yes"
+      },
+      {
+        "report_id": "T0973",
+        "family": "F0463",
+        "year": "2018",
+        "era": "2010 onward",
+        "pathway": "Assigned vaccination",
+        "sources": "V08",
+        "pmid": "29519670",
+        "doi": "10.1016/j.ebiom.2018.02.011",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29519670/",
+        "indexed": "yes",
+        "original_discovery": "yes",
+        "original_all_pubmed": "yes",
+        "original_combined": "yes",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "retained",
+        "query_ids": [
+          "vt1",
+          "vt2"
+        ],
+        "supplementary": [
+          "backward",
+          "forward",
+          "second_index"
+        ],
+        "occurrences": [
+          "Europe PMC seed 34451976 backward position 24",
+          "Europe PMC seed 38729196 backward position 21",
+          "Europe PMC seed 38805853 backward position 75",
+          "Europe PMC seed 22286307 forward position 501",
+          "Europe PMC seed 22441650 forward position 99",
+          "Europe PMC seed 23118984 forward position 53",
+          "Europe PMC seed 6602294 forward position 212",
+          "ep-text position 1098"
+        ],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U01867"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "unclear"
+        ],
+        "screening_reason": [
+          "A"
+        ],
+        "screening_status": "unclear",
+        "positive_screen": "",
+        "follow_up": "Check unresolved evidence",
+        "general": "no",
+        "vaccine": "yes",
+        "targeted": "no",
+        "seed": "no",
+        "seed_family": "no",
+        "trace_id": "PMID:29519670",
+        "backward_seeds": [
+          "34451976",
+          "38729196",
+          "38805853"
+        ],
+        "forward_seeds": [
+          "6602294",
+          "22286307",
+          "22441650",
+          "23118984"
+        ],
+        "distinct_seeds": 7,
+        "providers": [
+          "iCite",
+          "Europe PMC"
+        ],
+        "direction": "both",
+        "two_seed_combined": "yes"
+      },
+      {
+        "report_id": "T1436",
+        "family": "F0660",
+        "year": "2018",
+        "era": "2010 onward",
+        "pathway": "Assigned vaccination",
+        "sources": "V11",
+        "pmid": "29551225",
+        "doi": "10.1016/j.vaccine.2018.02.114",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29551225/",
+        "indexed": "yes",
+        "original_discovery": "yes",
+        "original_all_pubmed": "yes",
+        "original_combined": "yes",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "retained",
+        "query_ids": [
+          "vt1",
+          "vt2"
+        ],
+        "supplementary": [
+          "backward",
+          "forward"
+        ],
+        "occurrences": [
+          "Europe PMC seed 37616221 backward position 11",
+          "iCite seed 31862195 backward position 5",
+          "iCite seed 24445833 forward position 2"
+        ],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U00695"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "unclear"
+        ],
+        "screening_reason": [
+          "A"
+        ],
+        "screening_status": "unclear",
+        "positive_screen": "",
+        "follow_up": "Check unresolved evidence",
+        "general": "no",
+        "vaccine": "yes",
+        "targeted": "no",
+        "seed": "no",
+        "seed_family": "no",
+        "trace_id": "PMID:29551225",
+        "backward_seeds": [
+          "31862195",
+          "37616221"
+        ],
+        "forward_seeds": [
+          "24445833"
+        ],
+        "distinct_seeds": 3,
+        "providers": [
+          "iCite",
+          "Europe PMC"
+        ],
+        "direction": "both",
+        "two_seed_combined": "yes"
+      },
+      {
+        "report_id": "T0266",
+        "family": "F1530",
+        "year": "2019",
+        "era": "2010 onward",
+        "pathway": "Assigned vaccination",
+        "sources": "V09",
+        "pmid": "31335572",
+        "doi": "10.1097/inf.0000000000002406",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31335572/",
+        "indexed": "yes",
+        "original_discovery": "yes",
+        "original_all_pubmed": "yes",
+        "original_combined": "yes",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "retained",
+        "query_ids": [
+          "vt1",
+          "vt2"
+        ],
+        "supplementary": [
+          "backward",
+          "forward"
+        ],
+        "occurrences": [
+          "Europe PMC seed 32347785 backward position 22",
+          "Europe PMC seed 21998477 forward position 125",
+          "Europe PMC seed 23228813 forward position 42",
+          "Europe PMC seed 23470848 forward position 20",
+          "Europe PMC seed 25843270 forward position 17",
+          "Europe PMC seed 26314625 forward position 5"
+        ],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U04950"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "eligible"
+        ],
+        "screening_reason": [
+          "V"
+        ],
+        "screening_status": "positive",
+        "positive_screen": "yes",
+        "follow_up": "",
+        "general": "no",
+        "vaccine": "yes",
+        "targeted": "no",
+        "seed": "yes",
+        "seed_family": "yes",
+        "trace_id": "PMID:31335572",
+        "backward_seeds": [
+          "32347785"
+        ],
+        "forward_seeds": [
+          "21998477",
+          "23228813",
+          "23470848",
+          "25843270",
+          "26314625"
+        ],
+        "distinct_seeds": 6,
+        "providers": [
+          "iCite",
+          "Europe PMC"
+        ],
+        "direction": "both",
+        "two_seed_combined": "yes"
+      },
+      {
+        "report_id": "T0283",
+        "family": "F1082",
+        "year": "2019",
+        "era": "2010 onward",
+        "pathway": "Assigned vaccination",
+        "sources": "V11",
+        "pmid": "30762467",
+        "doi": "10.1080/21645515.2019.1565259",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30762467/",
+        "indexed": "yes",
+        "original_discovery": "yes",
+        "original_all_pubmed": "yes",
+        "original_combined": "yes",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "retained",
+        "query_ids": [
+          "vt1",
+          "vt2"
+        ],
+        "supplementary": [
+          "forward"
+        ],
+        "occurrences": [
+          "Europe PMC seed 23228813 forward position 45",
+          "Europe PMC seed 24016810 forward position 35",
+          "Europe PMC seed 24445833 forward position 15",
+          "Europe PMC seed 25843270 forward position 19",
+          "Europe PMC seed 28700265 forward position 8"
+        ],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U01521"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "eligible"
+        ],
+        "screening_reason": [
+          "V"
+        ],
+        "screening_status": "positive",
+        "positive_screen": "yes",
+        "follow_up": "",
+        "general": "no",
+        "vaccine": "yes",
+        "targeted": "no",
+        "seed": "yes",
+        "seed_family": "yes",
+        "trace_id": "PMID:30762467",
+        "backward_seeds": [],
+        "forward_seeds": [
+          "23228813",
+          "24016810",
+          "24445833",
+          "25843270",
+          "28700265"
+        ],
+        "distinct_seeds": 5,
+        "providers": [
+          "iCite",
+          "Europe PMC"
+        ],
+        "direction": "forward",
+        "two_seed_combined": "yes"
+      },
+      {
+        "report_id": "T1154",
+        "family": "F1207",
+        "year": "2019",
+        "era": "2010 onward",
+        "pathway": "Assigned vaccination",
+        "sources": "V09",
+        "pmid": "30689757",
+        "doi": "10.1093/cid/ciz066",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30689757/",
+        "indexed": "yes",
+        "original_discovery": "yes",
+        "original_all_pubmed": "yes",
+        "original_combined": "yes",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "retained",
+        "query_ids": [
+          "vt1"
+        ],
+        "supplementary": [
+          "backward",
+          "forward"
+        ],
+        "occurrences": [
+          "Europe PMC seed 33012603 backward position 20",
+          "Europe PMC seed 28522338 forward position 131"
+        ],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U08471"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "eligible"
+        ],
+        "screening_reason": [
+          "V"
+        ],
+        "screening_status": "positive",
+        "positive_screen": "yes",
+        "follow_up": "",
+        "general": "no",
+        "vaccine": "yes",
+        "targeted": "no",
+        "seed": "yes",
+        "seed_family": "yes",
+        "trace_id": "PMID:30689757",
+        "backward_seeds": [
+          "33012603"
+        ],
+        "forward_seeds": [
+          "28522338"
+        ],
+        "distinct_seeds": 2,
+        "providers": [
+          "iCite",
+          "Europe PMC"
+        ],
+        "direction": "both",
+        "two_seed_combined": "yes"
+      },
+      {
+        "report_id": "T0141",
+        "family": "F0847",
+        "year": "2020",
+        "era": "2010 onward",
+        "pathway": "Assigned vaccination",
+        "sources": "V08",
+        "pmid": "31630990",
+        "doi": "10.1016/s1473-3099(19)30393-7",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31630990/",
+        "indexed": "yes",
+        "original_discovery": "yes",
+        "original_all_pubmed": "yes",
+        "original_combined": "yes",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "retained",
+        "query_ids": [
+          "vt1",
+          "vt2"
+        ],
+        "supplementary": [
+          "backward",
+          "forward",
+          "registry_link"
+        ],
+        "occurrences": [
+          "Europe PMC seed 35461522 backward position 16",
+          "Europe PMC seed 36496417 backward position 3",
+          "Europe PMC seed 36533948 backward position 17",
+          "Europe PMC seed 37075126 backward position 51",
+          "Europe PMC seed 37871218 backward position 18",
+          "Europe PMC seed 38805853 backward position 27",
+          "Europe PMC seed 40132593 backward position 21",
+          "Europe PMC seed 23087433 forward position 44",
+          "Europe PMC seed 23107591 forward position 49",
+          "Europe PMC seed 26787832 forward position 82",
+          "Europe PMC seed 28928215 forward position 46",
+          "Europe PMC seed 29362240 forward position 58",
+          "NCT03300050 derived_pmids position 1"
+        ],
+        "in_frame": "yes",
+        "screening_keys": [
+          "PubMed 31630990"
+        ],
+        "screening_stage": [
+          "full"
+        ],
+        "screening_decision": [
+          "include"
+        ],
+        "screening_reason": [
+          ""
+        ],
+        "screening_status": "positive",
+        "positive_screen": "yes",
+        "follow_up": "",
+        "general": "no",
+        "vaccine": "yes",
+        "targeted": "no",
+        "seed": "yes",
+        "seed_family": "yes",
+        "trace_id": "PMID:31630990",
+        "backward_seeds": [
+          "35461522",
+          "36496417",
+          "36533948",
+          "37075126",
+          "37871218",
+          "38805853",
+          "40132593"
+        ],
+        "forward_seeds": [
+          "23087433",
+          "23107591",
+          "26787832",
+          "28928215",
+          "29362240"
+        ],
+        "distinct_seeds": 12,
+        "providers": [
+          "iCite",
+          "Europe PMC"
+        ],
+        "direction": "both",
+        "two_seed_combined": "yes"
+      },
+      {
+        "report_id": "T0251",
+        "family": "F0678",
+        "year": "2020",
+        "era": "2010 onward",
+        "pathway": "Assigned vaccination",
+        "sources": "V10",
+        "pmid": "31679865",
+        "doi": "10.1016/j.vaccine.2019.10.058",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31679865/",
+        "indexed": "yes",
+        "original_discovery": "yes",
+        "original_all_pubmed": "yes",
+        "original_combined": "yes",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "retained",
+        "query_ids": [
+          "vt1",
+          "vt2"
+        ],
+        "supplementary": [
+          "forward"
+        ],
+        "occurrences": [
+          "Europe PMC seed 25223266 forward position 20",
+          "Europe PMC seed 27336786 forward position 27"
+        ],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U00536"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "unclear"
+        ],
+        "screening_reason": [
+          "A"
+        ],
+        "screening_status": "unclear",
+        "positive_screen": "",
+        "follow_up": "Check unresolved evidence",
+        "general": "no",
+        "vaccine": "yes",
+        "targeted": "no",
+        "seed": "no",
+        "seed_family": "no",
+        "trace_id": "PMID:31679865",
+        "backward_seeds": [],
+        "forward_seeds": [
+          "25223266",
+          "27336786"
+        ],
+        "distinct_seeds": 2,
+        "providers": [
+          "iCite",
+          "Europe PMC"
+        ],
+        "direction": "forward",
+        "two_seed_combined": "yes"
+      },
+      {
+        "report_id": "T0462",
+        "family": "F0686",
+        "year": "2020",
+        "era": "2010 onward",
+        "pathway": "Assigned vaccination",
+        "sources": "V11",
+        "pmid": "32284272",
+        "doi": "10.1016/j.vaccine.2020.03.048",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32284272/",
+        "indexed": "yes",
+        "original_discovery": "yes",
+        "original_all_pubmed": "yes",
+        "original_combined": "yes",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "retained",
+        "query_ids": [
+          "vp1",
+          "vt1",
+          "vt2"
+        ],
+        "supplementary": [
+          "forward"
+        ],
+        "occurrences": [
+          "Europe PMC seed 25843270 forward position 14"
+        ],
+        "in_frame": "yes",
+        "screening_keys": [
+          "PubMed 32284272"
+        ],
+        "screening_stage": [
+          "full"
+        ],
+        "screening_decision": [
+          "include"
+        ],
+        "screening_reason": [
+          ""
+        ],
+        "screening_status": "positive",
+        "positive_screen": "yes",
+        "follow_up": "",
+        "general": "no",
+        "vaccine": "yes",
+        "targeted": "no",
+        "seed": "yes",
+        "seed_family": "yes",
+        "trace_id": "PMID:32284272",
+        "backward_seeds": [],
+        "forward_seeds": [
+          "25843270"
+        ],
+        "distinct_seeds": 1,
+        "providers": [
+          "iCite",
+          "Europe PMC"
+        ],
+        "direction": "forward",
+        "two_seed_combined": "yes"
+      },
+      {
+        "report_id": "T1029",
+        "family": "F0681",
+        "year": "2020",
+        "era": "2010 onward",
+        "pathway": "Assigned vaccination",
+        "sources": "V11",
+        "pmid": "31862195",
+        "doi": "10.1016/j.vaccine.2019.12.008",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31862195/",
+        "indexed": "yes",
+        "original_discovery": "yes",
+        "original_all_pubmed": "yes",
+        "original_combined": "yes",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "retained",
+        "query_ids": [
+          "vt1",
+          "vt2"
+        ],
+        "supplementary": [
+          "backward",
+          "forward"
+        ],
+        "occurrences": [
+          "Europe PMC seed 37616221 backward position 10",
+          "iCite seed 25843270 forward position 18",
+          "iCite seed 26407273 forward position 16",
+          "iCite seed 30057283 forward position 14"
+        ],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U08977"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "eligible"
+        ],
+        "screening_reason": [
+          "V"
+        ],
+        "screening_status": "positive",
+        "positive_screen": "yes",
+        "follow_up": "",
+        "general": "no",
+        "vaccine": "yes",
+        "targeted": "no",
+        "seed": "yes",
+        "seed_family": "yes",
+        "trace_id": "PMID:31862195",
+        "backward_seeds": [
+          "37616221"
+        ],
+        "forward_seeds": [
+          "25843270",
+          "26407273",
+          "30057283"
+        ],
+        "distinct_seeds": 4,
+        "providers": [
+          "iCite",
+          "Europe PMC"
+        ],
+        "direction": "both",
+        "two_seed_combined": "yes"
+      },
+      {
+        "report_id": "T1097",
+        "family": "F1088",
+        "year": "2020",
+        "era": "2010 onward",
+        "pathway": "Assigned vaccination",
+        "sources": "V11",
+        "pmid": "31810418",
+        "doi": "10.1080/21645515.2019.1697595",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31810418/",
+        "indexed": "yes",
+        "original_discovery": "yes",
+        "original_all_pubmed": "yes",
+        "original_combined": "yes",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "retained",
+        "query_ids": [
+          "vt1",
+          "vt2"
+        ],
+        "supplementary": [
+          "forward"
+        ],
+        "occurrences": [
+          "Europe PMC seed 24016810 forward position 30",
+          "Europe PMC seed 25843270 forward position 15"
+        ],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U10100"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "eligible"
+        ],
+        "screening_reason": [
+          "V"
+        ],
+        "screening_status": "positive",
+        "positive_screen": "yes",
+        "follow_up": "",
+        "general": "no",
+        "vaccine": "yes",
+        "targeted": "no",
+        "seed": "yes",
+        "seed_family": "yes",
+        "trace_id": "PMID:31810418",
+        "backward_seeds": [],
+        "forward_seeds": [
+          "24016810",
+          "25843270"
+        ],
+        "distinct_seeds": 2,
+        "providers": [
+          "iCite",
+          "Europe PMC"
+        ],
+        "direction": "forward",
+        "two_seed_combined": "yes"
+      },
+      {
+        "report_id": "T1234",
+        "family": "F0137",
+        "year": "2021",
+        "era": "2010 onward",
+        "pathway": "Assigned vaccination",
+        "sources": "V10",
+        "pmid": "33443580",
+        "doi": "10.1001/jamanetworkopen.2020.31266",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33443580/",
+        "indexed": "yes",
+        "original_discovery": "yes",
+        "original_all_pubmed": "yes",
+        "original_combined": "yes",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "retained",
+        "query_ids": [
+          "vp1",
+          "vt1",
+          "vt2"
+        ],
+        "supplementary": [
+          "forward"
+        ],
+        "occurrences": [
+          "Europe PMC seed 19508159 forward position 92",
+          "Europe PMC seed 31431411 forward position 56"
+        ],
+        "in_frame": "yes",
+        "screening_keys": [
+          "PubMed 33443580"
+        ],
+        "screening_stage": [
+          "full"
+        ],
+        "screening_decision": [
+          "include"
+        ],
+        "screening_reason": [
+          ""
+        ],
+        "screening_status": "positive",
+        "positive_screen": "yes",
+        "follow_up": "",
+        "general": "no",
+        "vaccine": "yes",
+        "targeted": "no",
+        "seed": "yes",
+        "seed_family": "yes",
+        "trace_id": "PMID:33443580",
+        "backward_seeds": [],
+        "forward_seeds": [
+          "19508159",
+          "31431411"
+        ],
+        "distinct_seeds": 2,
+        "providers": [
+          "iCite",
+          "Europe PMC"
+        ],
+        "direction": "forward",
+        "two_seed_combined": "yes"
+      },
+      {
+        "report_id": "T1276",
+        "family": "F1176",
+        "year": "2021",
+        "era": "2010 onward",
+        "pathway": "Assigned vaccination",
+        "sources": "V10",
+        "pmid": "33175132",
+        "doi": "10.1093/cid/ciaa1711",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33175132/",
+        "indexed": "yes",
+        "original_discovery": "yes",
+        "original_all_pubmed": "yes",
+        "original_combined": "yes",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "retained",
+        "query_ids": [
+          "vt1",
+          "vt2"
+        ],
+        "supplementary": [
+          "forward"
+        ],
+        "occurrences": [
+          "Europe PMC seed 21998477 forward position 90",
+          "Europe PMC seed 26705931 forward position 27",
+          "Europe PMC seed 28263288 forward position 17"
+        ],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U04631"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "eligible"
+        ],
+        "screening_reason": [
+          "V"
+        ],
+        "screening_status": "positive",
+        "positive_screen": "yes",
+        "follow_up": "",
+        "general": "no",
+        "vaccine": "yes",
+        "targeted": "no",
+        "seed": "yes",
+        "seed_family": "yes",
+        "trace_id": "PMID:33175132",
+        "backward_seeds": [],
+        "forward_seeds": [
+          "21998477",
+          "26705931",
+          "28263288"
+        ],
+        "distinct_seeds": 3,
+        "providers": [
+          "iCite",
+          "Europe PMC"
+        ],
+        "direction": "forward",
+        "two_seed_combined": "yes"
+      },
+      {
+        "report_id": "T1177",
+        "family": "F1092",
+        "year": "2023",
+        "era": "2010 onward",
+        "pathway": "Assigned vaccination",
+        "sources": "V11",
+        "pmid": "37587615",
+        "doi": "10.1080/21645515.2023.2245721",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37587615/",
+        "indexed": "yes",
+        "original_discovery": "yes",
+        "original_all_pubmed": "yes",
+        "original_combined": "yes",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "retained",
+        "query_ids": [
+          "vt1",
+          "vt2"
+        ],
+        "supplementary": [
+          "forward"
+        ],
+        "occurrences": [
+          "Europe PMC seed 28390934 forward position 3",
+          "Europe PMC seed 32284272 forward position 4",
+          "Europe PMC seed 32732142 forward position 6",
+          "Europe PMC seed 35714276 forward position 5"
+        ],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U00271"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "unclear"
+        ],
+        "screening_reason": [
+          "R"
+        ],
+        "screening_status": "unclear",
+        "positive_screen": "",
+        "follow_up": "Check unresolved evidence",
+        "general": "no",
+        "vaccine": "yes",
+        "targeted": "no",
+        "seed": "no",
+        "seed_family": "no",
+        "trace_id": "PMID:37587615",
+        "backward_seeds": [],
+        "forward_seeds": [
+          "28390934",
+          "32284272",
+          "32732142",
+          "35714276"
+        ],
+        "distinct_seeds": 4,
+        "providers": [
+          "iCite",
+          "Europe PMC"
+        ],
+        "direction": "forward",
+        "two_seed_combined": "yes"
+      },
+      {
+        "report_id": "T0282",
+        "family": "F1096",
+        "year": "2024",
+        "era": "2010 onward",
+        "pathway": "Assigned vaccination",
+        "sources": "V11",
+        "pmid": "39445787",
+        "doi": "10.1080/21645515.2024.2416329",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39445787/",
+        "indexed": "yes",
+        "original_discovery": "yes",
+        "original_all_pubmed": "yes",
+        "original_combined": "yes",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "retained",
+        "query_ids": [
+          "vt1",
+          "vt2"
+        ],
+        "supplementary": [
+          "backward",
+          "forward"
+        ],
+        "occurrences": [
+          "Europe PMC seed 41159757 backward position 2",
+          "Europe PMC seed 27322354 forward position 7",
+          "Europe PMC seed 33957854 forward position 9",
+          "Europe PMC seed 35315323 forward position 11",
+          "Europe PMC seed 36053721 forward position 3"
+        ],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U00381"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "eligible"
+        ],
+        "screening_reason": [
+          "V"
+        ],
+        "screening_status": "positive",
+        "positive_screen": "yes",
+        "follow_up": "",
+        "general": "no",
+        "vaccine": "yes",
+        "targeted": "no",
+        "seed": "yes",
+        "seed_family": "yes",
+        "trace_id": "PMID:39445787",
+        "backward_seeds": [
+          "41159757"
+        ],
+        "forward_seeds": [
+          "27322354",
+          "33957854",
+          "35315323",
+          "36053721"
+        ],
+        "distinct_seeds": 5,
+        "providers": [
+          "iCite",
+          "Europe PMC"
+        ],
+        "direction": "both",
+        "two_seed_combined": "yes"
+      },
+      {
+        "report_id": "T1044",
+        "family": "F1097",
+        "year": "2024",
+        "era": "2010 onward",
+        "pathway": "Assigned vaccination",
+        "sources": "V11",
+        "pmid": "39540202",
+        "doi": "10.1080/21645515.2024.2425149",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39540202/",
+        "indexed": "yes",
+        "original_discovery": "yes",
+        "original_all_pubmed": "yes",
+        "original_combined": "yes",
+        "discovery": "yes",
+        "all_pubmed": "yes",
+        "combined": "yes",
+        "change": "retained",
+        "query_ids": [
+          "vt1",
+          "vt2"
+        ],
+        "supplementary": [
+          "forward"
+        ],
+        "occurrences": [
+          "Europe PMC seed 16950948 forward position 1",
+          "Europe PMC seed 23782962 forward position 3",
+          "Europe PMC seed 30057283 forward position 7"
+        ],
+        "in_frame": "yes",
+        "screening_keys": [
+          "Additional U02023"
+        ],
+        "screening_stage": [
+          "additional pair"
+        ],
+        "screening_decision": [
+          "unclear"
+        ],
+        "screening_reason": [
+          "R"
+        ],
+        "screening_status": "unclear",
+        "positive_screen": "",
+        "follow_up": "Check unresolved evidence",
+        "general": "no",
+        "vaccine": "yes",
+        "targeted": "no",
+        "seed": "no",
+        "seed_family": "no",
+        "trace_id": "PMID:39540202",
+        "backward_seeds": [],
+        "forward_seeds": [
+          "16950948",
+          "23782962",
+          "30057283"
+        ],
+        "distinct_seeds": 3,
+        "providers": [
+          "iCite",
+          "Europe PMC"
+        ],
+        "direction": "forward",
+        "two_seed_combined": "yes"
       }
     ]
   },

@@ -1,0 +1,113 @@
+panel,group,measure,denominator,original,expanded,original_pct,expanded_pct,original_lower_95_pct,original_upper_95_pct,lower_95_pct,upper_95_pct,goal_pct,result
+fresh,All,discovery,65,62,62,95.3846,95.3846,87.0989,99.0379,87.0989,99.0379,90,Reached
+fresh,All,all_pubmed,65,62,62,95.3846,95.3846,87.0989,99.0379,87.0989,99.0379,,
+fresh,All,combined,65,62,65,95.3846,100.0000,87.0989,99.0379,94.4828,100.0000,95,Reached
+fresh,All,families,64,61,64,95.3125,100.0000,86.9064,99.0227,94.3991,100.0000,,
+fresh,before 1990,discovery,25,22,22,88.0000,88.0000,68.7810,97.4535,68.7810,97.4535,,
+fresh,before 1990,all_pubmed,25,22,22,88.0000,88.0000,68.7810,97.4535,68.7810,97.4535,,
+fresh,before 1990,combined,25,22,25,88.0000,100.0000,68.7810,97.4535,86.2815,100.0000,90,Reached
+fresh,before 1990,families,25,22,25,88.0000,100.0000,68.7810,97.4535,86.2815,100.0000,,
+fresh,1990–2009,discovery,13,13,13,100.0000,100.0000,75.2947,100.0000,75.2947,100.0000,,
+fresh,1990–2009,all_pubmed,13,13,13,100.0000,100.0000,75.2947,100.0000,75.2947,100.0000,,
+fresh,1990–2009,combined,13,13,13,100.0000,100.0000,75.2947,100.0000,75.2947,100.0000,90,Reached
+fresh,1990–2009,families,13,13,13,100.0000,100.0000,75.2947,100.0000,75.2947,100.0000,,
+fresh,2010 onward,discovery,27,27,27,100.0000,100.0000,87.2297,100.0000,87.2297,100.0000,,
+fresh,2010 onward,all_pubmed,27,27,27,100.0000,100.0000,87.2297,100.0000,87.2297,100.0000,,
+fresh,2010 onward,combined,27,27,27,100.0000,100.0000,87.2297,100.0000,87.2297,100.0000,90,Reached
+fresh,2010 onward,families,26,26,26,100.0000,100.0000,86.7725,100.0000,86.7725,100.0000,,
+fresh,Controlled infection,discovery,0,0,0,,,,,,,90,Untested
+fresh,Controlled infection,all_pubmed,0,0,0,,,,,,,,Untested
+fresh,Controlled infection,combined,0,0,0,,,,,,,95,Untested
+fresh,Controlled infection,families,0,0,0,,,,,,,,Untested
+fresh,Assigned vaccination,discovery,63,60,60,95.2381,95.2381,86.7082,99.0070,86.7082,99.0070,90,Reached
+fresh,Assigned vaccination,all_pubmed,63,60,60,95.2381,95.2381,86.7082,99.0070,86.7082,99.0070,,
+fresh,Assigned vaccination,combined,63,60,63,95.2381,100.0000,86.7082,99.0070,94.3128,100.0000,95,Reached
+fresh,Assigned vaccination,families,62,59,62,95.1613,100.0000,86.5038,98.9908,94.2237,100.0000,,
+fresh,Vaccination then infection,discovery,2,2,2,100.0000,100.0000,15.8114,100.0000,15.8114,100.0000,90,Reached
+fresh,Vaccination then infection,all_pubmed,2,2,2,100.0000,100.0000,15.8114,100.0000,15.8114,100.0000,,
+fresh,Vaccination then infection,combined,2,2,2,100.0000,100.0000,15.8114,100.0000,15.8114,100.0000,95,Reached
+fresh,Vaccination then infection,families,2,2,2,100.0000,100.0000,15.8114,100.0000,15.8114,100.0000,,
+outside seed families,All,discovery,26,23,23,88.4615,88.4615,69.8460,97.5542,69.8460,97.5542,,
+outside seed families,All,all_pubmed,26,23,23,88.4615,88.4615,69.8460,97.5542,69.8460,97.5542,,
+outside seed families,All,combined,26,23,26,88.4615,100.0000,69.8460,97.5542,86.7725,100.0000,,
+outside seed families,All,families,26,23,26,88.4615,100.0000,69.8460,97.5542,86.7725,100.0000,,
+outside seed families,before 1990,discovery,15,12,12,80.0000,80.0000,51.9109,95.6688,51.9109,95.6688,,
+outside seed families,before 1990,all_pubmed,15,12,12,80.0000,80.0000,51.9109,95.6688,51.9109,95.6688,,
+outside seed families,before 1990,combined,15,12,15,80.0000,100.0000,51.9109,95.6688,78.1981,100.0000,,
+outside seed families,before 1990,families,15,12,15,80.0000,100.0000,51.9109,95.6688,78.1981,100.0000,,
+outside seed families,1990–2009,discovery,5,5,5,100.0000,100.0000,47.8176,100.0000,47.8176,100.0000,,
+outside seed families,1990–2009,all_pubmed,5,5,5,100.0000,100.0000,47.8176,100.0000,47.8176,100.0000,,
+outside seed families,1990–2009,combined,5,5,5,100.0000,100.0000,47.8176,100.0000,47.8176,100.0000,,
+outside seed families,1990–2009,families,5,5,5,100.0000,100.0000,47.8176,100.0000,47.8176,100.0000,,
+outside seed families,2010 onward,discovery,6,6,6,100.0000,100.0000,54.0742,100.0000,54.0742,100.0000,,
+outside seed families,2010 onward,all_pubmed,6,6,6,100.0000,100.0000,54.0742,100.0000,54.0742,100.0000,,
+outside seed families,2010 onward,combined,6,6,6,100.0000,100.0000,54.0742,100.0000,54.0742,100.0000,,
+outside seed families,2010 onward,families,6,6,6,100.0000,100.0000,54.0742,100.0000,54.0742,100.0000,,
+outside seed families,Controlled infection,discovery,0,0,0,,,,,,,,Untested
+outside seed families,Controlled infection,all_pubmed,0,0,0,,,,,,,,Untested
+outside seed families,Controlled infection,combined,0,0,0,,,,,,,,Untested
+outside seed families,Controlled infection,families,0,0,0,,,,,,,,Untested
+outside seed families,Assigned vaccination,discovery,26,23,23,88.4615,88.4615,69.8460,97.5542,69.8460,97.5542,,
+outside seed families,Assigned vaccination,all_pubmed,26,23,23,88.4615,88.4615,69.8460,97.5542,69.8460,97.5542,,
+outside seed families,Assigned vaccination,combined,26,23,26,88.4615,100.0000,69.8460,97.5542,86.7725,100.0000,,
+outside seed families,Assigned vaccination,families,26,23,26,88.4615,100.0000,69.8460,97.5542,86.7725,100.0000,,
+outside seed families,Vaccination then infection,discovery,0,0,0,,,,,,,,Untested
+outside seed families,Vaccination then infection,all_pubmed,0,0,0,,,,,,,,Untested
+outside seed families,Vaccination then infection,combined,0,0,0,,,,,,,,Untested
+outside seed families,Vaccination then infection,families,0,0,0,,,,,,,,Untested
+not screened,All,discovery,3,0,0,0.0000,0.0000,0.0000,70.7598,0.0000,70.7598,,
+not screened,All,all_pubmed,3,0,0,0.0000,0.0000,0.0000,70.7598,0.0000,70.7598,,
+not screened,All,combined,3,0,3,0.0000,100.0000,0.0000,70.7598,29.2402,100.0000,,
+not screened,All,families,3,0,3,0.0000,100.0000,0.0000,70.7598,29.2402,100.0000,,
+not screened,before 1990,discovery,3,0,0,0.0000,0.0000,0.0000,70.7598,0.0000,70.7598,,
+not screened,before 1990,all_pubmed,3,0,0,0.0000,0.0000,0.0000,70.7598,0.0000,70.7598,,
+not screened,before 1990,combined,3,0,3,0.0000,100.0000,0.0000,70.7598,29.2402,100.0000,,
+not screened,before 1990,families,3,0,3,0.0000,100.0000,0.0000,70.7598,29.2402,100.0000,,
+not screened,1990–2009,discovery,0,0,0,,,,,,,,Untested
+not screened,1990–2009,all_pubmed,0,0,0,,,,,,,,Untested
+not screened,1990–2009,combined,0,0,0,,,,,,,,Untested
+not screened,1990–2009,families,0,0,0,,,,,,,,Untested
+not screened,2010 onward,discovery,0,0,0,,,,,,,,Untested
+not screened,2010 onward,all_pubmed,0,0,0,,,,,,,,Untested
+not screened,2010 onward,combined,0,0,0,,,,,,,,Untested
+not screened,2010 onward,families,0,0,0,,,,,,,,Untested
+not screened,Controlled infection,discovery,0,0,0,,,,,,,,Untested
+not screened,Controlled infection,all_pubmed,0,0,0,,,,,,,,Untested
+not screened,Controlled infection,combined,0,0,0,,,,,,,,Untested
+not screened,Controlled infection,families,0,0,0,,,,,,,,Untested
+not screened,Assigned vaccination,discovery,3,0,0,0.0000,0.0000,0.0000,70.7598,0.0000,70.7598,,
+not screened,Assigned vaccination,all_pubmed,3,0,0,0.0000,0.0000,0.0000,70.7598,0.0000,70.7598,,
+not screened,Assigned vaccination,combined,3,0,3,0.0000,100.0000,0.0000,70.7598,29.2402,100.0000,,
+not screened,Assigned vaccination,families,3,0,3,0.0000,100.0000,0.0000,70.7598,29.2402,100.0000,,
+not screened,Vaccination then infection,discovery,0,0,0,,,,,,,,Untested
+not screened,Vaccination then infection,all_pubmed,0,0,0,,,,,,,,Untested
+not screened,Vaccination then infection,combined,0,0,0,,,,,,,,Untested
+not screened,Vaccination then infection,families,0,0,0,,,,,,,,Untested
+two seeds,All,discovery,65,62,62,95.3846,95.3846,87.0989,99.0379,87.0989,99.0379,,
+two seeds,All,all_pubmed,65,62,62,95.3846,95.3846,87.0989,99.0379,87.0989,99.0379,,
+two seeds,All,combined,65,62,65,95.3846,100.0000,87.0989,99.0379,94.4828,100.0000,,
+two seeds,All,families,64,61,64,95.3125,100.0000,86.9064,99.0227,94.3991,100.0000,,
+two seeds,before 1990,discovery,25,22,22,88.0000,88.0000,68.7810,97.4535,68.7810,97.4535,,
+two seeds,before 1990,all_pubmed,25,22,22,88.0000,88.0000,68.7810,97.4535,68.7810,97.4535,,
+two seeds,before 1990,combined,25,22,25,88.0000,100.0000,68.7810,97.4535,86.2815,100.0000,,
+two seeds,before 1990,families,25,22,25,88.0000,100.0000,68.7810,97.4535,86.2815,100.0000,,
+two seeds,1990–2009,discovery,13,13,13,100.0000,100.0000,75.2947,100.0000,75.2947,100.0000,,
+two seeds,1990–2009,all_pubmed,13,13,13,100.0000,100.0000,75.2947,100.0000,75.2947,100.0000,,
+two seeds,1990–2009,combined,13,13,13,100.0000,100.0000,75.2947,100.0000,75.2947,100.0000,,
+two seeds,1990–2009,families,13,13,13,100.0000,100.0000,75.2947,100.0000,75.2947,100.0000,,
+two seeds,2010 onward,discovery,27,27,27,100.0000,100.0000,87.2297,100.0000,87.2297,100.0000,,
+two seeds,2010 onward,all_pubmed,27,27,27,100.0000,100.0000,87.2297,100.0000,87.2297,100.0000,,
+two seeds,2010 onward,combined,27,27,27,100.0000,100.0000,87.2297,100.0000,87.2297,100.0000,,
+two seeds,2010 onward,families,26,26,26,100.0000,100.0000,86.7725,100.0000,86.7725,100.0000,,
+two seeds,Controlled infection,discovery,0,0,0,,,,,,,,Untested
+two seeds,Controlled infection,all_pubmed,0,0,0,,,,,,,,Untested
+two seeds,Controlled infection,combined,0,0,0,,,,,,,,Untested
+two seeds,Controlled infection,families,0,0,0,,,,,,,,Untested
+two seeds,Assigned vaccination,discovery,63,60,60,95.2381,95.2381,86.7082,99.0070,86.7082,99.0070,,
+two seeds,Assigned vaccination,all_pubmed,63,60,60,95.2381,95.2381,86.7082,99.0070,86.7082,99.0070,,
+two seeds,Assigned vaccination,combined,63,60,63,95.2381,100.0000,86.7082,99.0070,94.3128,100.0000,,
+two seeds,Assigned vaccination,families,62,59,62,95.1613,100.0000,86.5038,98.9908,94.2237,100.0000,,
+two seeds,Vaccination then infection,discovery,2,2,2,100.0000,100.0000,15.8114,100.0000,15.8114,100.0000,,
+two seeds,Vaccination then infection,all_pubmed,2,2,2,100.0000,100.0000,15.8114,100.0000,15.8114,100.0000,,
+two seeds,Vaccination then infection,combined,2,2,2,100.0000,100.0000,15.8114,100.0000,15.8114,100.0000,,
+two seeds,Vaccination then infection,families,2,2,2,100.0000,100.0000,15.8114,100.0000,15.8114,100.0000,,

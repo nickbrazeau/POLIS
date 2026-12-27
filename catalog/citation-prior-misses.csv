@@ -1,0 +1,14 @@
+panel,report_id,year,pathway,pmid,doi,url,baseline,traced,distinct_seeds,direction,providers,change
+first,E0367,1943,Controlled infection,,10.4049/jimmunol.46.3.163,https://doi.org/10.4049/jimmunol.46.3.163,no,yes,1,backward,Europe PMC,added
+second,M0187,1977,Assigned vaccination,859489,10.5694/j.1326-5377.1977.tb130704.x,https://pubmed.ncbi.nlm.nih.gov/859489/,no,yes,1,forward,iCite|Europe PMC,added
+second,M0418,1977,Assigned vaccination,564376,10.1093/infdis/136.supplement_3.s652,https://pubmed.ncbi.nlm.nih.gov/564376/,no,yes,1,backward,iCite|Europe PMC,added
+second,M0231,1994,Assigned vaccination,7912086,10.1097/00002030-199404000-00008,https://pubmed.ncbi.nlm.nih.gov/7912086/,no,yes,11,backward,iCite|Europe PMC,added
+second,M0445,1995,Assigned vaccination,8525683,10.1016/0264-410x(95)00016-t,https://pubmed.ncbi.nlm.nih.gov/8525683/,no,yes,10,both,iCite|Europe PMC,added
+second,M0343,1996,Assigned vaccination,8625509,10.1046/j.1365-2249.1996.25732.x,https://pubmed.ncbi.nlm.nih.gov/8625509/,no,yes,7,backward,iCite|Europe PMC,added
+second,M0117,1998,Assigned vaccination,9863863,10.1097/00002030-199817000-00002,https://pubmed.ncbi.nlm.nih.gov/9863863/,no,yes,5,backward,iCite|Europe PMC,added
+second,M0282,1998,Assigned vaccination,9643372,10.1089/aid.1998.14.727,https://pubmed.ncbi.nlm.nih.gov/9643372/,no,yes,1,backward,iCite|Europe PMC,added
+second,M0483,2000,Assigned vaccination,10706057,10.1097/00007890-200002150-00023,https://pubmed.ncbi.nlm.nih.gov/10706057/,no,yes,7,both,iCite|Europe PMC,added
+second,M0239,2005,Assigned vaccination,16303886,10.3121/cmr.3.4.214,https://pubmed.ncbi.nlm.nih.gov/16303886/,no,yes,7,both,iCite|Europe PMC,added
+second,M0048,2011,Assigned vaccination,21732013,10.1007/s10875-011-9563-1,https://pubmed.ncbi.nlm.nih.gov/21732013/,no,yes,1,forward,iCite|Europe PMC,added
+second,M0868,2016,Assigned vaccination,27419180,10.1093/ofid/ofw108,https://pubmed.ncbi.nlm.nih.gov/27419180/,no,yes,8,both,iCite|Europe PMC,added
+second,M0037,2024,Assigned vaccination,38140806,10.1111/apa.17070,https://pubmed.ncbi.nlm.nih.gov/38140806/,no,yes,1,forward,iCite|Europe PMC,added

@@ -378,6 +378,10 @@ class Output(unittest.TestCase):
             self.assertTrue(rows)
             self.assertEqual(build.as_csv(tuple(rows[0]), rows), self.files[f'catalog/{name}.csv'])
         self.assertEqual(embedded.pop('host_collection'),json.loads(self.files['catalog/host-coverage.json']))
+        traced = embedded.pop('citation_search')
+        self.assertEqual(traced['archive'], DATA['snapshot']['citation_search_version'])
+        self.assertEqual(build.as_csv(tuple(traced['rows'][0]), traced['rows']),
+                         self.files['catalog/citation-results.csv'])
         search = embedded.pop('expanded_search')
         self.assertEqual(search['edition'], DATA['snapshot']['expanded_search_version'])
         self.assertEqual(

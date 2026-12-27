@@ -342,6 +342,9 @@ class HumanReview(unittest.TestCase):
             published, unread = catalog(), catalog(unread=True)
         self.assertEqual((unread['decisions'], unread['human_readings']), ([], 0))
         pages = build.products(published)
+        # A change in live votes cannot alter the earlier starting set, score or follow-up ledger.
+        for name in ('citation-results.csv','citation-queue.csv','citation-screening.csv'):
+            self.assertEqual(pages['catalog/'+name], (ROOT/'catalog'/name).read_text(encoding='utf-8'))
         # Historical phase assignments survive, with withdrawn evidence removed from the live comparison.
         self.assertEqual(len(list(csv.DictReader(io.StringIO(pages['catalog/phase-review.csv'])))),178)
         self.assertFalse(list(csv.DictReader(io.StringIO(pages['catalog/controlled-records.csv']))))

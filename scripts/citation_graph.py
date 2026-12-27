@@ -4,6 +4,7 @@ import argparse
 from pathlib import Path
 from collections import Counter, defaultdict
 from datetime import date
+from hashlib import sha256
 from urllib.parse import parse_qs, quote, urlsplit
 
 import active_search as active
@@ -23,6 +24,7 @@ import supplementary_review
 
 BASELINE = 'd57881b68762376d2c2d68350942a8c1e41fe6ed4da8cb40afef0a3f2f9c3cad'
 PROVIDERS = {'iCite': 'icite', 'Europe PMC': 'europe_pmc'}
+MAIN_DECISIONS = '5c665a104855cda9bf061b1491c0a0e2b8a54740652c2d75722d02f6801296fc'
 LINKS = ('seed', 'direction', 'target', 'icite', 'europe_pmc')
 CANDIDATES = (
     'target',
@@ -186,10 +188,31 @@ def request_map(data):
     return receipts
 
 
-def normalize(lists, metadata, screens, events, starting, receipts, supplementary=None):
+def compare_prior(by_doi, by_pmid, prior):
+    """Quarantine a seemingly unique alias contradicted by pre-tracing publication IDs.
+
+    Only the precommitted earlier register can supply evidence here. The new
+    panel is never read by the graph builder. Exact MED links remain usable.
+    """
+    conflicts = []
+    known = {(r['pmid'], r['doi']) for r in prior if r['pmid'] and r['doi']}
+    for uid, doi in sorted(known):
+        for observed in (by_pmid.get(uid), doi if doi in by_doi else None):
+            if not observed or observed not in by_doi or (by_doi[observed], observed) in known:
+                continue
+            pmid = by_doi.pop(observed)
+            require(by_pmid.pop(pmid) == observed, 'Inconsistent alias lookup')
+            conflicts.append(
+                dict(doi=observed, pmids=[pmid], reason='conflict with earlier publication register')
+            )
+    return conflicts
+
+
+def normalize(lists, metadata, screens, events, starting, receipts, supplementary=None, *, prior=()):
     """Retain every position while counting a directed edge once across both services."""
     by_doi, by_pmid, conflicts, external = alias_index(lists, metadata, screens, events, supplementary)
-    blocked = {e['doi'] for e in conflicts}
+    extra = compare_prior(by_doi, by_pmid, prior)
+    blocked = {e['doi'] for e in conflicts + extra}
     targets = {}
     edges = {}
     gaps = []
@@ -274,6 +297,7 @@ def normalize(lists, metadata, screens, events, starting, receipts, supplementar
         gaps=gaps,
         coverage=coverage,
         conflicts=conflicts,
+        prior_conflicts=extra,
         seed_dois={k: by_pmid[k] for k in starting if k in by_pmid},
     )
 
@@ -386,7 +410,43 @@ def workload(graph):
     )
 
 
-def build(d, queue, state, additional, current, ledger):
+def snapshot(projection=None):
+    """Keep a live refresh outside the frozen analysis, even if all its links match."""
+    if projection is None:
+        first, _, meta, data, repeat = capture.load()
+        limit = date.fromisoformat(active.document(fetch.PANEL / 'plan.json')['index_cutoff'])
+        after = read_time(data['finished_utc'])
+        lookups = aliases.load(first, after, limit)
+        supplementary = aliases.supplement(first, lookups, after, limit)
+    else:
+        folder = private(projection)
+        first, _, meta, data, repeat = capture.read_projection(folder)
+        limit = b.utc_today()
+        after = read_time(data['finished_utc'])
+        lookups = aliases.unpack(first, active.document(folder / 'aliases.json'), after, limit)
+        supplementary = aliases.unpack_pubmed(
+            first, lookups, after, limit, active.document(folder / 'pubmed-identities.json')
+        )
+        meta = dict(meta, changes_since_publication=capture.compare(capture.load()[0], first))
+    require(read_time(repeat['finished_utc']).date() <= limit, 'Citation replicate beyond index cutoff')
+    return first, meta, data, repeat, lookups, supplementary
+
+
+def original_votes(d):
+    return sha256(screening.as_csv(screening.FIELDS, d['decisions']).encode()).hexdigest() == MAIN_DECISIONS
+
+
+def original_frame():
+    """Reconstruct the 26 December screen after later votes have changed the live ledger."""
+    d = catalog(original_decisions=True)
+    require(original_votes(d), 'Main decision archive differs from the pre-tracing ledger')
+    queue = screening.reconcile(d)[0]
+    state = supplementary_records.verify(d, queue)
+    return d, queue, state, supplementary_review.published(d, state)[0]
+
+
+def build(d, queue, state, additional, current, ledger, *, projection=None):
+    require(original_votes(d), 'Use the frozen decision ledger for the starting publications')
     verify_baseline(current)
     initial = seeds(ledger, state['integrity']['status'])
     require(
@@ -395,18 +455,16 @@ def build(d, queue, state, additional, current, ledger):
     )
     starting = indexed([r for r in initial if r['trace'] == 'yes'], 'pmid')
     require(list(starting) == fetch.seed_ids(), 'Different starting identifiers')
-    first, later, meta, data, repeat = capture.load()
-    limit = date.fromisoformat(active.document(fetch.PANEL / 'plan.json')['index_cutoff'])
-    require(read_time(repeat['finished_utc']).date() <= limit, 'Citation replicate beyond index cutoff')
-    lookups = aliases.load(first, read_time(data['finished_utc']), limit)
-    supplementary = aliases.supplement(first, lookups, read_time(data['finished_utc']), limit)
+    first, meta, data, repeat, lookups, supplementary = snapshot(projection)
     screens = prior.screen_index(d, queue, additional)
     baseline = original.evidence(d)
     receipts = request_map(data)
-    graph = normalize(first, lookups, screens, baseline, starting, receipts, supplementary)
+    earlier = b.rows(fetch.PANEL / 'prior.csv', b.DEVELOPMENT)
+    graph = normalize(first, lookups, screens, baseline, starting, receipts, supplementary, prior=earlier)
     graph['candidates'] = candidates(graph, ledger, baseline, screens)
     graph['workload'] = workload(graph)
     graph.update(
+        published=projection is None,
         screens=screens,
         baseline=baseline,
         receipts=receipts,
@@ -421,15 +479,12 @@ def build(d, queue, state, additional, current, ledger):
     return graph
 
 
-def independently():
-    d = catalog()
-    queue = screening.reconcile(d)[0]
-    state = supplementary_records.verify(d, queue)
-    additional = supplementary_review.published(d, state)[0]
+def independently(projection=None):
+    d, queue, state, additional = original_frame()
     current = active.load()
     active.verify_transition(d, current)
     ledger = list(prior.routing(current, queue, additional))
-    return build(d, queue, state, additional, current, ledger)
+    return build(d, queue, state, additional, current, ledger, projection=projection)
 
 
 def products(graph):
@@ -440,7 +495,7 @@ def products(graph):
             ('links', LINKS, graph['links']),
             ('seeds', COVERAGE, graph['coverage']),
             ('unresolved', GAPS, graph['gaps']),
-            ('conflicts', CONFLICTS, graph['conflicts']),
+            ('conflicts', CONFLICTS, graph['conflicts'] + graph['prior_conflicts']),
             ('candidates', CANDIDATES, graph['candidates']),
             ('queue', CANDIDATES, waiting),
         )
@@ -452,8 +507,15 @@ if __name__ == '__main__':
 
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--export', type=Path)
+    parser.add_argument(
+        '--projection',
+        type=Path,
+        help='Compare a new pair and its alias files with the frozen capture, without scoring',
+    )
     args = parser.parse_args()
-    result = independently()
+    if args.projection and not args.export:
+        parser.error('A refresh requires --export to a new private directory')
+    result = independently(args.projection)
     if args.export:
         folder = private(args.export)
         folder.mkdir(mode=0o700, parents=True, exist_ok=False)
@@ -462,4 +524,8 @@ if __name__ == '__main__':
         (folder / 'workload.json').write_text(
             json.dumps(result['workload'], indent=2) + '\n', encoding='utf-8'
         )
+        if args.projection:
+            (folder / 'refresh.json').write_text(
+                json.dumps(result['meta'], indent=2) + '\n', encoding='utf-8'
+            )
     print(json.dumps(result['workload'], indent=2))

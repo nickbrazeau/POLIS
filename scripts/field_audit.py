@@ -5,7 +5,7 @@ from datetime import date
 import re
 
 from assessment import DOMAINS, prompts
-from catalog import DATA, indexed, public_url, require
+from catalog import DATA, archive_cutoff, indexed, public_url, require
 from review_results import read, split
 from screening import as_csv
 
@@ -200,7 +200,7 @@ def adjudicate(key, votes, points, readers=('AI-A1', 'AI-A2', 'AI-A3')):
 
 def reconcile(d, folder=BASE):
     """Later additions to the inventory are outside this fixed assessment set."""
-    as_of = date.fromisoformat(d['snapshot']['reviewed_utc'])
+    as_of = archive_cutoff(d['snapshot'], BASE)
     profiles = reviewer_list(folder, as_of)
     points = locations(d, folder)
     expected = [

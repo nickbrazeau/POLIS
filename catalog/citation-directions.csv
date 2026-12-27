@@ -1,0 +1,5 @@
+group,eligible,backward_only,forward_only,both_directions,icite_only,europe_only,both_services,unlinked
+All,65,13,11,31,0,0,55,10
+retained,62,12,10,30,0,0,52,10
+added,3,1,1,1,0,0,3,0
+missed,0,0,0,0,0,0,0,0

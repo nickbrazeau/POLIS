@@ -1,6 +1,6 @@
 # Search evidence and validation plan
 
-**Current search and repeat on 26 December 2026 UTC** · [Results by pathway](../catalog/expanded-benchmark.md) · [Sourcing and exclusions](expanded-sources.md) · [Rebuild](#replay-the-expanded-comparison)
+**Search cutoff 26 December 2026 UTC · Reading freeze 27 December** · [Third panel](../catalog/citation-benchmark.md) · [Sampling plan](citation-test.md) · [Replay](#replay-the-citation-comparison) · [Earlier comparison](../catalog/expanded-benchmark.md)
 
 ## Current routine search
 
@@ -9,6 +9,12 @@ The [48 definitions](../data/review/history/2026-12-26.29/search/queries.csv) re
 The [first complete capture](../data/review/history/2026-12-26.29/search/run.json) and [repeat](../data/review/history/2026-12-26.29/search/replication.json) agreed on all returned identifiers and translations. The 18,653 query matches represent 14,114 distinct database keys, including 13,323 PubMed records. The [crosswalk](../catalog/search-screening.csv) locates every key in the original or additional ledger. Compared with the 46-query search, there were 10,405 additional database keys, 717 changes in query membership and no lost identifiers.
 
 The [fixed plan](expanded-test.md) preceded source selection. The expanded routes found 100 of 112 fresh reports, up from 18 with the original strategy. Both the 90% discovery and 95% combined goals were missed. The [earlier 7 of 73](../catalog/reference-coverage.md) remains the published first result. The revised terms recovered 72 of those 73 known reports. The [fresh comparison](../catalog/expanded-benchmark.md) is the test of the revision.
+
+## Systematic citation tracing
+
+The [third test plan](citation-test.md) fixed the 48 searches, 3,925 auxiliary occurrences and [starting reports](../data/review/history/2026-12-26.30/tracing/seeds.csv) before any new bibliography was selected. A [third capture](../data/review/history/2026-12-26.30/tracing/baseline.json) reproduced the 48 queries. For every nonsuspended PubMed hit with an earlier positive main or additional decision, the search took one step in both directions through iCite and Europe PMC. No eligibility, date, language or ranking filter restricted those links. This added a citation route without editing the 48 queries or earlier decisions.
+
+The [third panel](../catalog/citation-benchmark.md) compares 62/65 with 65/65 on the same reports. All three gains were published before 1990. Only two eligible reports included vaccination followed by controlled infection, and none assessed controlled infection alone. Earlier screening already contained 62 eligible reports, including 38 seeds. Outside all identifiable seed families, coverage was 23/26 and 26/26. None of these rates estimates the accuracy of screening. The [source and identity audit](citation-audit.md) explains the evidence limits and corrections.
 
 ## Original screening frame
 
@@ -89,13 +95,50 @@ The benchmark counts both general and vaccine-specific PubMed discovery queries.
 
 1. Obtain approved scope and a team separate from query tuning. Independently identify possible reports through multiple review bibliographies, registry evidence, public collections and expert nomination. Do not distribute the search results, this exercise or example lists to the assemblers. Record the sampling design and exclusions. Preserve independence of all related reports in a study family.
 2. Use `python3 scripts/benchmark.py prepare .work/validation`. Complete `plan.json` with the approved protocol version, sampling frame, PubMed index cutoff, documented independence check, strategy reference and any prespecified supplemental route descriptions. The cutoff is the UTC search date. Keep the prepared strategy digest with the plan. The query identifiers, databases, roles and exact terms must match the proposed search at freezing and scoring. Allowed route keys are `second_index`, `registry_link`, `backward`, `forward`, `data_link`, `preprint` and `other_prespecified`. Exclude control lookups. Keep the panel, family crosswalk and source evidence in approved local storage.
-3. In `panel.csv` record one report per row. Give its family, year, stable PMID or lowercase DOI, source frame, eligibility evidence, locator and PubMed coverage at cutoff (`yes`, `no` or `unknown`) with evidence. Record independent codes and votes (`eligible`, `exclude` or `unclear`), a distinct adjudicator for discordance, reason and date. Keep original locked assessments. The new template prepopulates `development.csv` with both external publication pools and earlier known exposures. Preserve the identifiers, verified DOI redirects and rows for named registrations. Reconcile the `prior-` family labels with new study links. You may merge groups while keeping all previously linked items together. Add any other development families, aliases and sources of exposure. Only the two previously locked benchmark inputs can replay without the full current exposure register. The tool additionally checks the 103 [development IDs and their DOI aliases](../data/review/history/2026-12-22.2/development-aliases.csv), historical references, documented vaccine examples, available aliases and three known target DOIs. See the [AI search review](search-peer-check.md). Only the team can detect unrecorded exposure or a hidden family link.
+3. In `panel.csv` record one report per row. Give its family, year, stable PMID or lowercase DOI, source frame, eligibility evidence, locator and PubMed coverage at cutoff (`yes`, `no` or `unknown`) with evidence. Record independent codes and votes (`eligible`, `exclude` or `unclear`), a distinct adjudicator for discordance, reason and date. Keep original locked assessments. The new template prepopulates `development.csv` with all three external publication pools, unresolved and disputed identifiers, and earlier known exposures. Preserve the identifiers, verified DOI redirects and rows for named registrations. Reconcile the `prior-` family labels with new study links. You may merge groups while keeping all previously linked items together. Add any other development families, aliases and sources of exposure. Original family labels also remain blocked after a merge. Only the three previously locked benchmark inputs can replay without the full current exposure register. The tool additionally checks the 103 [development IDs and their DOI aliases](../data/review/history/2026-12-22.2/development-aliases.csv), historical references, documented vaccine examples, available aliases and three known target DOIs. See the [AI search review](search-peer-check.md). Only the team can detect unrecorded exposure or a hidden family link.
 4. Run `python3 scripts/benchmark.py freeze .work/validation` before disclosing retrieval or revising terms. Preserve the digest independently with a timestamp, versioned strategy and approved protocol. A hash detects changes, without proving when an item was written or who saw it. Aim for at least 100 eligible unexposed reports with 25 or more from each era. If short, report the gap before interpreting results. Never refill an era after looking at misses.
 5. Obtain a separate capture of actual search routes, with source URL, locator and date. In `events.csv` enter retrieved PMIDs or DOIs under `record`. For an entire declared route with zero results or an outage enter one `zero` or `unavailable` row with a reason and no identifiers. Preserve every hit in the original source output. Supply the unselected route events, never a list made by looking up the panel. The program reads the PubMed searches directly from the evaluated checkout.
 6. Use `python3 scripts/benchmark.py score .work/validation --digest "$FROZEN_DIGEST"` with the previously recorded digest. Inspect `comparison.json`, the full report-level decisions and every miss. Report discovery and discovery plus targeted follow-up among indexable reports. Combined coverage uses all eligible held-out reports. An unavailable route makes the assessment incomplete. Count families represented by any report separately. Human reviewers must verify cutoff, dates, actual query provenance and aliases.
 7. Interpret the 90% discovery, 95% combined and 90% per-era combined targets as proposed operating goals. Include uncertainty and sample composition. The program provides two-sided exact binomial reference intervals. A purposive set or correlated reports do not satisfy that sampling model. Report family-level results and repeat with a new holdout after any tuning.
 
-See the [first selection](reference-sources.md), [original result](../catalog/reference-coverage.md) and [second external comparison](../catalog/expanded-benchmark.md). A new prospective panel and specialist review remain outstanding. The [search reporting record](search-reporting.md) describes the other limitations.
+See the [first selection](reference-sources.md), [original result](../catalog/reference-coverage.md), [second external comparison](../catalog/expanded-benchmark.md) and [third comparison](../catalog/citation-benchmark.md). A new prospective panel and specialist review remain outstanding. The [search reporting record](search-reporting.md) describes the other limitations.
+
+## Replay the citation comparison
+
+The [third reference set](citation-audit.md) has its own assignment and a separate decision freeze. Start in a clean checkout. The following commands need no network. The export commands each create a new directory. Choose unused names when repeating them.
+
+```sh
+python3 scripts/citation_review.py
+python3 scripts/citation_capture.py
+python3 scripts/citation_graph.py --export .work/replay-citations
+python3 scripts/citation_coverage.py --export .work/replay-panel-3
+python3 scripts/benchmark.py freeze .work/replay-panel-3
+python3 scripts/benchmark.py score .work/replay-panel-3 --digest 49df4ad0c14f802488f40db04fcde00a323c7162a6c55f9d44c4d5f5cc53a2d3
+cmp .work/replay-panel-3/comparison.json .work/replay-panel-3/traced.json
+python3 scripts/build.py --check
+```
+
+The graph command does not read the third panel. It verifies the 48-query repeat, reconstructs the starting register from earlier decisions and checks both sets of links. The coverage command scores the baseline, full trace and two-seed rule. The separate scorer uses the [locked reference digest](../data/review/history/2026-12-26.30/validation/freeze.json). The build compares all three results to their archives, verifies the [one-event correction](citation-audit.md#discrepancies-found-in-review) and regenerates the report and queue in memory. The [public evidence pointers](../data/review/history/2026-12-26.30/validation/lines.csv) allow checks of structure and hashes. With the original private bibliographic responses, `python3 scripts/check_reference_material.py --traced .work/third-citation-cache` also reconstructs the masked files without writing the passages to the catalog.
+
+## Refresh the citation lists
+
+These optional commands contact public indexes. Use a new directory each time. They compare later links on the same starting set against the published capture. They cannot change a benchmark score. A new seed rule or a new starting set needs a separately versioned plan.
+
+```sh
+R=.work/trace-refresh
+mkdir -p "$R"
+python3 scripts/citation_fetch.py "$R/first"
+python3 scripts/citation_fetch.py "$R/repeat"
+python3 scripts/citation_capture.py --export "$R/first" "$R/repeat" "$R/projection"
+python3 scripts/citation_aliases.py "$R/first" "$R/identities"
+python3 scripts/citation_aliases.py "$R/first" "$R/identities" --export "$R/projection/aliases.json" --pubmed "$R/pubmed"
+cp "$R/pubmed/pubmed-identities.json" "$R/projection/"
+python3 scripts/citation_graph.py --projection "$R/projection" --export "$R/inspection"
+```
+
+Run each command only after the preceding command succeeds. A failed request is not a zero. Resume an incomplete collector by adding `--resume` to that collection command. Cached responses have URL and byte digests. A completed link capture cannot be resumed. Run the repeat after the first capture finishes. The identity export can reuse its PubMed response cache after interruption. Keep raw responses private.
+
+Inspect `inspection/refresh.json` for within-pair differences and changes since publication. Compare `inspection/workload.json`, the endpoint coverage and the resulting CSVs with their published counterparts. The identity lookups only supply aliases for returned links. A fresh collection can be incomplete or contain new conflicts. Investigate coverage, differing identifiers and later corrections before using a queue. No refresh enters the original score, main ledger or additional review.
 
 ## Replay the expanded comparison
 

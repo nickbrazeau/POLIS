@@ -21,6 +21,8 @@ import host_collection
 import reference_coverage
 import expanded_coverage
 import expanded_report
+import citation_coverage
+import citation_report
 import supplementary_records
 import supplementary_review
 import phases
@@ -60,7 +62,7 @@ def checksums(outputs):
         'data/review/metadata_audit.json',
         'data/review/report_checks.json',
     ]
-    names += ['templates/' + name for name in ('app.js', 'style.css', 'index.html', 'reading.html')]
+    names += ['templates/' + name for name in ('app.js', 'style.css', 'index.html', 'reading.html','citation-queue.html')]
     names += ['LICENSE.md', 'LICENSES/MIT.txt', 'LICENSES/CC-BY-4.0.txt']
     names += [
         '.gitattributes',
@@ -104,6 +106,11 @@ def products(d):
         if d['snapshot'].get('expanded_search_version') != d['expanded_search']['edition']:
             raise ValueError('Missing expanded search archive version')
         supplement.update(expanded_report.products(comparison))
+        checked = citation_coverage.replay(d, queue, state, readings, comparison)
+        d['citation_search'] = citation_report.summary(checked)
+        if d['snapshot'].get('citation_search_version') != d['citation_search']['archive']:
+            raise ValueError('Missing citation archive version')
+        supplement.update(citation_report.products(checked))
         if d['snapshot'].get('phase_version') != phases.BASE.parent.name:
             raise ValueError('Missing phase review archive version')
         phase_rows, phase_votes = phases.published(d, state, readings)

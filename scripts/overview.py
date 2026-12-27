@@ -72,6 +72,9 @@ def report(d, recovery_csv):
     )
     recovered = sum(r['found_by_query'] == 'yes' for r in misses)
     expanded = d['expanded_search']
+    traced = d['citation_search']
+    outside = next(m for m in traced['checks'] if m['panel']=='outside seed families')
+    workload = traced['workload']
     known = expanded['known']
     require((known['original'],known['denominator'],known['expanded'])==(found,total,found+recovered),
             'Known-panel retrieval disagrees with the original or recovery ledger')
@@ -132,7 +135,22 @@ def report(d, recovery_csv):
                 f'These comprise {paths["infection"]} controlled infection, {paths["vaccine_then_infection"]} vaccination followed by controlled infection and {paths["vaccine"]} assigned vaccination alone. '
                 'The [period review](phase-review.md) and [within-person assessment](repeat-evidence.md) narrow the infection evidence further.',
                 '## What might the search have missed?',
-                f'**[Fresh benchmark](expanded-benchmark.md)** · {benchmark_summary(d)} '
+                f'**[Third panel · citation tracing](citation-benchmark.md)** · {benchmark_summary(d)} '
+                f'The readers assessed {traced["reviewed"]:,} reports and left {traced["unclear"]} unclear. '
+                'All [three gains](citation-added.csv) were vaccination reports published before 1990. '
+                'The sample fell short of the goal of 100 eligible reports and contained no controlled infection reports '
+                'without prior vaccination. It cannot establish completeness.',
+                table(['Pathway','Eligible','48 + supplementary','With tracing'],
+                      [[r['group'],r['denominator'],r['original'] if r['denominator'] else '—',r['expanded'] if r['denominator'] else 'Untested'] for r in traced['pathways']]),
+                f'Outside identifiable starting-study families the search rose from {outside["original"]}/{outside["denominator"]} '
+                f'to {outside["expanded"]}/{outside["denominator"]}. Only {traced["screening"].get("positive",0)} eligible reports '
+                'had a prior positive screen. The [follow-up list](citation-follow-up.csv) flags discrepancies without changing earlier decisions.',
+                f'The [citation queue](citation-queue.html) contains **{workload["all"]["queue"]:,} identifiers outside earlier screening**. '
+                f'Prioritizing the {workload["two_seeds"]["queue"]:,} with at least two distinct starting publications retained all three gains here, '
+                'but missed six of 13 [earlier misses](citation-prior-misses.csv). Keep single links for review.',
+                f'**[Second panel · wider searches](expanded-benchmark.md)** · The expanded routes found '
+                f'{expanded["fresh"]["expanded"]}/{expanded["fresh"]["denominator"]} '
+                f'({float(expanded["fresh"]["expanded_pct"]):.1f}%). The original routes found {expanded["fresh"]["original"]}/{expanded["fresh"]["denominator"]}. '
                 'No original match was lost. Every [miss](benchmark-misses.csv) involved assigned vaccination. '
                 'The small number of eligible infection reports limits interpretation.',
                 table(['Pathway','Eligible','Original combined','Expanded combined'],

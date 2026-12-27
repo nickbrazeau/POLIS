@@ -14,6 +14,7 @@ from active_search import digest, document
 from catalog import require
 import citation_capture as capture
 import citation_fetch as fetch
+from benchmark import utc_today
 from materials import private
 from reference_review import read_time, sha
 from recheck_searches import NCBI
@@ -212,7 +213,10 @@ def collect_missing(lists, index, folder):
 
 def supplement(lists, index, after, through, path=fetch.TRACE / 'pubmed-identities.json'):
     require(digest(path) == PUBMED_DIGEST, 'Changed supplementary alias lookup')
-    data = document(path)
+    return unpack_pubmed(lists, index, after, through, document(path))
+
+
+def unpack_pubmed(lists, index, after, through, data):
     require(data['plan'] == fetch.LOCK, 'Different alias lookup plan')
     sequence = iter(data['requests'])
     result = {}
@@ -255,22 +259,24 @@ if __name__ == '__main__':
     if not args.export:
         collect(args.first, args.folder, args.resume)
     else:
-        from datetime import date
-
         seeds = fetch.seed_ids()
         data = capture.read_local(args.first, seeds)
         lists = capture.unpack(data, seeds)
         info = material(lists, args.folder)
-        limit = date.fromisoformat(document(fetch.PANEL / 'plan.json')['index_cutoff'])
-        found = unpack(lists, info, read_time(data['finished_utc']), limit)
+        # New exports may postdate the scored edition. Scoring enforces the earlier cutoff
+        # independently and accepts only the original pinned files.
+        finished = read_time(data['finished_utc'])
+        found = unpack(lists, info, finished, utc_today())
         target = private(args.export)
-        with target.open('x', encoding='utf-8') as f:
-            f.write(capture.encoded(info))
+        require(not target.exists(), 'Choose a new alias export file')
         if args.pubmed:
             extra = private(args.pubmed)
             supplementary = collect_missing(lists, found, extra)
+            unpack_pubmed(lists, found, finished, utc_today(), supplementary)
             with (extra / 'pubmed-identities.json').open('x', encoding='utf-8') as f:
                 f.write(capture.encoded(supplementary))
+        with target.open('x', encoding='utf-8') as f:
+            f.write(capture.encoded(info))
         print(
             len(info['requests']),
             'lookups',

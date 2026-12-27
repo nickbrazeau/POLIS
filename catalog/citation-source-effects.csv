@@ -1,0 +1,161 @@
+source_ids,url,era,listed,unique,remaining,indexed,original_discovery,expanded_discovery,original_combined,expanded_combined
+B01,https://www.jonas-salk.org/docs/AllPubns.pdf,All,0,0,65,65,62,62,62,65
+B01,https://www.jonas-salk.org/docs/AllPubns.pdf,before 1990,0,0,25,25,22,22,22,25
+B01,https://www.jonas-salk.org/docs/AllPubns.pdf,1990–2009,0,0,13,13,13,13,13,13
+B01,https://www.jonas-salk.org/docs/AllPubns.pdf,2010 onward,0,0,27,27,27,27,27,27
+B02|H02,https://pubmed.ncbi.nlm.nih.gov/?term=%22Bull+World+Health+Organ%22%5Bjournal%5D+AND+41%5Bvolume%5D+AND+3%5Bissue%5D&size=100,All,0,0,65,65,62,62,62,65
+B02|H02,https://pubmed.ncbi.nlm.nih.gov/?term=%22Bull+World+Health+Organ%22%5Bjournal%5D+AND+41%5Bvolume%5D+AND+3%5Bissue%5D&size=100,before 1990,0,0,25,25,22,22,22,25
+B02|H02,https://pubmed.ncbi.nlm.nih.gov/?term=%22Bull+World+Health+Organ%22%5Bjournal%5D+AND+41%5Bvolume%5D+AND+3%5Bissue%5D&size=100,1990–2009,0,0,13,13,13,13,13,13
+B02|H02,https://pubmed.ncbi.nlm.nih.gov/?term=%22Bull+World+Health+Organ%22%5Bjournal%5D+AND+41%5Bvolume%5D+AND+3%5Bissue%5D&size=100,2010 onward,0,0,27,27,27,27,27,27
+B03|B04|B06|H01|I03,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+JOURNAL%3A%22Dev+Biol+Stand%22+AND+%28VOLUME%3A28+OR+VOLUME%3A33+OR+VOLUME%3A39%29&pageSize=1000&format=json&resultType=lite,All,8,8,57,57,54,54,54,57
+B03|B04|B06|H01|I03,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+JOURNAL%3A%22Dev+Biol+Stand%22+AND+%28VOLUME%3A28+OR+VOLUME%3A33+OR+VOLUME%3A39%29&pageSize=1000&format=json&resultType=lite,before 1990,8,8,17,17,14,14,14,17
+B03|B04|B06|H01|I03,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+JOURNAL%3A%22Dev+Biol+Stand%22+AND+%28VOLUME%3A28+OR+VOLUME%3A33+OR+VOLUME%3A39%29&pageSize=1000&format=json&resultType=lite,1990–2009,0,0,13,13,13,13,13,13
+B03|B04|B06|H01|I03,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+JOURNAL%3A%22Dev+Biol+Stand%22+AND+%28VOLUME%3A28+OR+VOLUME%3A33+OR+VOLUME%3A39%29&pageSize=1000&format=json&resultType=lite,2010 onward,0,0,27,27,27,27,27,27
+B05,https://pubmed.ncbi.nlm.nih.gov/?term=%22Postgrad+Med+J%22%5Bjournal%5D+AND+52%5Bvolume%5D+AND+608%5Bissue%5D&size=100,All,1,0,65,65,62,62,62,65
+B05,https://pubmed.ncbi.nlm.nih.gov/?term=%22Postgrad+Med+J%22%5Bjournal%5D+AND+52%5Bvolume%5D+AND+608%5Bissue%5D&size=100,before 1990,1,0,25,25,22,22,22,25
+B05,https://pubmed.ncbi.nlm.nih.gov/?term=%22Postgrad+Med+J%22%5Bjournal%5D+AND+52%5Bvolume%5D+AND+608%5Bissue%5D&size=100,1990–2009,0,0,13,13,13,13,13,13
+B05,https://pubmed.ncbi.nlm.nih.gov/?term=%22Postgrad+Med+J%22%5Bjournal%5D+AND+52%5Bvolume%5D+AND+608%5Bissue%5D&size=100,2010 onward,0,0,27,27,27,27,27,27
+B07,https://pmc.ncbi.nlm.nih.gov/articles/PMC347709/,All,0,0,65,65,62,62,62,65
+B07,https://pmc.ncbi.nlm.nih.gov/articles/PMC347709/,before 1990,0,0,25,25,22,22,22,25
+B07,https://pmc.ncbi.nlm.nih.gov/articles/PMC347709/,1990–2009,0,0,13,13,13,13,13,13
+B07,https://pmc.ncbi.nlm.nih.gov/articles/PMC347709/,2010 onward,0,0,27,27,27,27,27,27
+B08,https://api.crossref.org/works/10.1016/s0140-6736(84)92222-0,All,1,0,65,65,62,62,62,65
+B08,https://api.crossref.org/works/10.1016/s0140-6736(84)92222-0,before 1990,1,0,25,25,22,22,22,25
+B08,https://api.crossref.org/works/10.1016/s0140-6736(84)92222-0,1990–2009,0,0,13,13,13,13,13,13
+B08,https://api.crossref.org/works/10.1016/s0140-6736(84)92222-0,2010 onward,0,0,27,27,27,27,27,27
+B09,https://pmc.ncbi.nlm.nih.gov/articles/PMC269808/,All,1,0,65,65,62,62,62,65
+B09,https://pmc.ncbi.nlm.nih.gov/articles/PMC269808/,before 1990,1,0,25,25,22,22,22,25
+B09,https://pmc.ncbi.nlm.nih.gov/articles/PMC269808/,1990–2009,0,0,13,13,13,13,13,13
+B09,https://pmc.ncbi.nlm.nih.gov/articles/PMC269808/,2010 onward,0,0,27,27,27,27,27,27
+B10|I07,https://api.crossref.org/works/10.1016/s0264-410x(99)00334-5,All,0,0,65,65,62,62,62,65
+B10|I07,https://api.crossref.org/works/10.1016/s0264-410x(99)00334-5,before 1990,0,0,25,25,22,22,22,25
+B10|I07,https://api.crossref.org/works/10.1016/s0264-410x(99)00334-5,1990–2009,0,0,13,13,13,13,13,13
+B10|I07,https://api.crossref.org/works/10.1016/s0264-410x(99)00334-5,2010 onward,0,0,27,27,27,27,27,27
+B11,https://api.crossref.org/works/10.1016/j.virusres.2004.02.031,All,2,1,64,64,61,61,61,64
+B11,https://api.crossref.org/works/10.1016/j.virusres.2004.02.031,before 1990,1,0,25,25,22,22,22,25
+B11,https://api.crossref.org/works/10.1016/j.virusres.2004.02.031,1990–2009,1,1,12,12,12,12,12,12
+B11,https://api.crossref.org/works/10.1016/j.virusres.2004.02.031,2010 onward,0,0,27,27,27,27,27,27
+B12,https://pmc.ncbi.nlm.nih.gov/articles/PMC5179046/,All,0,0,65,65,62,62,62,65
+B12,https://pmc.ncbi.nlm.nih.gov/articles/PMC5179046/,before 1990,0,0,25,25,22,22,22,25
+B12,https://pmc.ncbi.nlm.nih.gov/articles/PMC5179046/,1990–2009,0,0,13,13,13,13,13,13
+B12,https://pmc.ncbi.nlm.nih.gov/articles/PMC5179046/,2010 onward,0,0,27,27,27,27,27,27
+H03,https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&query=SRC%3AMED+AND+JOURNAL%3A%22Tr+Inst+Im+Pastera%22+AND+VOLUME%3A47&pageSize=1000,All,0,0,65,65,62,62,62,65
+H03,https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&query=SRC%3AMED+AND+JOURNAL%3A%22Tr+Inst+Im+Pastera%22+AND+VOLUME%3A47&pageSize=1000,before 1990,0,0,25,25,22,22,22,25
+H03,https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&query=SRC%3AMED+AND+JOURNAL%3A%22Tr+Inst+Im+Pastera%22+AND+VOLUME%3A47&pageSize=1000,1990–2009,0,0,13,13,13,13,13,13
+H03,https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&query=SRC%3AMED+AND+JOURNAL%3A%22Tr+Inst+Im+Pastera%22+AND+VOLUME%3A47&pageSize=1000,2010 onward,0,0,27,27,27,27,27,27
+H04,https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&query=SRC%3AMED+AND+JOURNAL%3A%22Tr+Inst+Im+Pastera%22+AND+VOLUME%3A52&pageSize=1000,All,0,0,65,65,62,62,62,65
+H04,https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&query=SRC%3AMED+AND+JOURNAL%3A%22Tr+Inst+Im+Pastera%22+AND+VOLUME%3A52&pageSize=1000,before 1990,0,0,25,25,22,22,22,25
+H04,https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&query=SRC%3AMED+AND+JOURNAL%3A%22Tr+Inst+Im+Pastera%22+AND+VOLUME%3A52&pageSize=1000,1990–2009,0,0,13,13,13,13,13,13
+H04,https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&query=SRC%3AMED+AND+JOURNAL%3A%22Tr+Inst+Im+Pastera%22+AND+VOLUME%3A52&pageSize=1000,2010 onward,0,0,27,27,27,27,27,27
+H05,https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&query=SRC%3AMED+AND+JOURNAL%3A%22Tr+Inst+Im+Pastera%22+AND+VOLUME%3A59&pageSize=1000,All,0,0,65,65,62,62,62,65
+H05,https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&query=SRC%3AMED+AND+JOURNAL%3A%22Tr+Inst+Im+Pastera%22+AND+VOLUME%3A59&pageSize=1000,before 1990,0,0,25,25,22,22,22,25
+H05,https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&query=SRC%3AMED+AND+JOURNAL%3A%22Tr+Inst+Im+Pastera%22+AND+VOLUME%3A59&pageSize=1000,1990–2009,0,0,13,13,13,13,13,13
+H05,https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&query=SRC%3AMED+AND+JOURNAL%3A%22Tr+Inst+Im+Pastera%22+AND+VOLUME%3A59&pageSize=1000,2010 onward,0,0,27,27,27,27,27,27
+H06|V01,https://api.crossref.org/works/10.1007/978-1-4684-5712-4_6,All,3,1,64,64,61,61,61,64
+H06|V01,https://api.crossref.org/works/10.1007/978-1-4684-5712-4_6,before 1990,3,1,24,24,21,21,21,24
+H06|V01,https://api.crossref.org/works/10.1007/978-1-4684-5712-4_6,1990–2009,0,0,13,13,13,13,13,13
+H06|V01,https://api.crossref.org/works/10.1007/978-1-4684-5712-4_6,2010 onward,0,0,27,27,27,27,27,27
+H07,https://www.ebi.ac.uk/europepmc/webservices/rest/MED/3591815/references?format=json&pageSize=1000,All,1,1,64,64,61,61,61,64
+H07,https://www.ebi.ac.uk/europepmc/webservices/rest/MED/3591815/references?format=json&pageSize=1000,before 1990,1,1,24,24,21,21,21,24
+H07,https://www.ebi.ac.uk/europepmc/webservices/rest/MED/3591815/references?format=json&pageSize=1000,1990–2009,0,0,13,13,13,13,13,13
+H07,https://www.ebi.ac.uk/europepmc/webservices/rest/MED/3591815/references?format=json&pageSize=1000,2010 onward,0,0,27,27,27,27,27,27
+H08,https://www.ebi.ac.uk/europepmc/webservices/rest/MED/3515797/references?format=json&pageSize=1000,All,0,0,65,65,62,62,62,65
+H08,https://www.ebi.ac.uk/europepmc/webservices/rest/MED/3515797/references?format=json&pageSize=1000,before 1990,0,0,25,25,22,22,22,25
+H08,https://www.ebi.ac.uk/europepmc/webservices/rest/MED/3515797/references?format=json&pageSize=1000,1990–2009,0,0,13,13,13,13,13,13
+H08,https://www.ebi.ac.uk/europepmc/webservices/rest/MED/3515797/references?format=json&pageSize=1000,2010 onward,0,0,27,27,27,27,27,27
+H09,https://www.ebi.ac.uk/europepmc/webservices/rest/MED/1600379/references?format=json&pageSize=1000,All,2,0,65,65,62,62,62,65
+H09,https://www.ebi.ac.uk/europepmc/webservices/rest/MED/1600379/references?format=json&pageSize=1000,before 1990,2,0,25,25,22,22,22,25
+H09,https://www.ebi.ac.uk/europepmc/webservices/rest/MED/1600379/references?format=json&pageSize=1000,1990–2009,0,0,13,13,13,13,13,13
+H09,https://www.ebi.ac.uk/europepmc/webservices/rest/MED/1600379/references?format=json&pageSize=1000,2010 onward,0,0,27,27,27,27,27,27
+H10,https://www.ebi.ac.uk/europepmc/webservices/rest/MED/9421692/references?format=json&pageSize=1000,All,5,5,60,60,59,59,59,60
+H10,https://www.ebi.ac.uk/europepmc/webservices/rest/MED/9421692/references?format=json&pageSize=1000,before 1990,5,5,20,20,19,19,19,20
+H10,https://www.ebi.ac.uk/europepmc/webservices/rest/MED/9421692/references?format=json&pageSize=1000,1990–2009,0,0,13,13,13,13,13,13
+H10,https://www.ebi.ac.uk/europepmc/webservices/rest/MED/9421692/references?format=json&pageSize=1000,2010 onward,0,0,27,27,27,27,27,27
+H11,https://www.ebi.ac.uk/europepmc/webservices/rest/MED/4184389/references?format=json&pageSize=1000,All,0,0,65,65,62,62,62,65
+H11,https://www.ebi.ac.uk/europepmc/webservices/rest/MED/4184389/references?format=json&pageSize=1000,before 1990,0,0,25,25,22,22,22,25
+H11,https://www.ebi.ac.uk/europepmc/webservices/rest/MED/4184389/references?format=json&pageSize=1000,1990–2009,0,0,13,13,13,13,13,13
+H11,https://www.ebi.ac.uk/europepmc/webservices/rest/MED/4184389/references?format=json&pageSize=1000,2010 onward,0,0,27,27,27,27,27,27
+H12|V07,https://pmc.ncbi.nlm.nih.gov/articles/PMC6491101/#CD004876-bbs1-0001,All,0,0,65,65,62,62,62,65
+H12|V07,https://pmc.ncbi.nlm.nih.gov/articles/PMC6491101/#CD004876-bbs1-0001,before 1990,0,0,25,25,22,22,22,25
+H12|V07,https://pmc.ncbi.nlm.nih.gov/articles/PMC6491101/#CD004876-bbs1-0001,1990–2009,0,0,13,13,13,13,13,13
+H12|V07,https://pmc.ncbi.nlm.nih.gov/articles/PMC6491101/#CD004876-bbs1-0001,2010 onward,0,0,27,27,27,27,27,27
+I01,https://pmc.ncbi.nlm.nih.gov/articles/PMC1871281/,All,0,0,65,65,62,62,62,65
+I01,https://pmc.ncbi.nlm.nih.gov/articles/PMC1871281/,before 1990,0,0,25,25,22,22,22,25
+I01,https://pmc.ncbi.nlm.nih.gov/articles/PMC1871281/,1990–2009,0,0,13,13,13,13,13,13
+I01,https://pmc.ncbi.nlm.nih.gov/articles/PMC1871281/,2010 onward,0,0,27,27,27,27,27,27
+I02,https://api.crossref.org/works/10.1016/s0140-6736(56)92385-6,All,1,1,64,64,61,61,61,64
+I02,https://api.crossref.org/works/10.1016/s0140-6736(56)92385-6,before 1990,1,1,24,24,21,21,21,24
+I02,https://api.crossref.org/works/10.1016/s0140-6736(56)92385-6,1990–2009,0,0,13,13,13,13,13,13
+I02,https://api.crossref.org/works/10.1016/s0140-6736(56)92385-6,2010 onward,0,0,27,27,27,27,27,27
+I04,https://api.crossref.org/works/10.1017/s0022172400068698,All,1,1,64,64,61,61,61,64
+I04,https://api.crossref.org/works/10.1017/s0022172400068698,before 1990,1,1,24,24,21,21,21,24
+I04,https://api.crossref.org/works/10.1017/s0022172400068698,1990–2009,0,0,13,13,13,13,13,13
+I04,https://api.crossref.org/works/10.1017/s0022172400068698,2010 onward,0,0,27,27,27,27,27,27
+I05,https://pmc.ncbi.nlm.nih.gov/articles/PMC268857/,All,0,0,65,65,62,62,62,65
+I05,https://pmc.ncbi.nlm.nih.gov/articles/PMC268857/,before 1990,0,0,25,25,22,22,22,25
+I05,https://pmc.ncbi.nlm.nih.gov/articles/PMC268857/,1990–2009,0,0,13,13,13,13,13,13
+I05,https://pmc.ncbi.nlm.nih.gov/articles/PMC268857/,2010 onward,0,0,27,27,27,27,27,27
+I06,https://api.crossref.org/works/10.1016/s0165-5876(96)01429-2,All,0,0,65,65,62,62,62,65
+I06,https://api.crossref.org/works/10.1016/s0165-5876(96)01429-2,before 1990,0,0,25,25,22,22,22,25
+I06,https://api.crossref.org/works/10.1016/s0165-5876(96)01429-2,1990–2009,0,0,13,13,13,13,13,13
+I06,https://api.crossref.org/works/10.1016/s0165-5876(96)01429-2,2010 onward,0,0,27,27,27,27,27,27
+I08,https://pmc.ncbi.nlm.nih.gov/articles/PMC4634659/,All,0,0,65,65,62,62,62,65
+I08,https://pmc.ncbi.nlm.nih.gov/articles/PMC4634659/,before 1990,0,0,25,25,22,22,22,25
+I08,https://pmc.ncbi.nlm.nih.gov/articles/PMC4634659/,1990–2009,0,0,13,13,13,13,13,13
+I08,https://pmc.ncbi.nlm.nih.gov/articles/PMC4634659/,2010 onward,0,0,27,27,27,27,27,27
+I09,https://www.cmu.edu/common-cold-project/publications/index.html#PMBC,All,0,0,65,65,62,62,62,65
+I09,https://www.cmu.edu/common-cold-project/publications/index.html#PMBC,before 1990,0,0,25,25,22,22,22,25
+I09,https://www.cmu.edu/common-cold-project/publications/index.html#PMBC,1990–2009,0,0,13,13,13,13,13,13
+I09,https://www.cmu.edu/common-cold-project/publications/index.html#PMBC,2010 onward,0,0,27,27,27,27,27,27
+I10,https://pmc.ncbi.nlm.nih.gov/articles/PMC5909391/,All,0,0,65,65,62,62,62,65
+I10,https://pmc.ncbi.nlm.nih.gov/articles/PMC5909391/,before 1990,0,0,25,25,22,22,22,25
+I10,https://pmc.ncbi.nlm.nih.gov/articles/PMC5909391/,1990–2009,0,0,13,13,13,13,13,13
+I10,https://pmc.ncbi.nlm.nih.gov/articles/PMC5909391/,2010 onward,0,0,27,27,27,27,27,27
+I11,https://pmc.ncbi.nlm.nih.gov/articles/PMC10420403/,All,0,0,65,65,62,62,62,65
+I11,https://pmc.ncbi.nlm.nih.gov/articles/PMC10420403/,before 1990,0,0,25,25,22,22,22,25
+I11,https://pmc.ncbi.nlm.nih.gov/articles/PMC10420403/,1990–2009,0,0,13,13,13,13,13,13
+I11,https://pmc.ncbi.nlm.nih.gov/articles/PMC10420403/,2010 onward,0,0,27,27,27,27,27,27
+I12,https://pmc.ncbi.nlm.nih.gov/articles/PMC10865821/,All,1,1,64,64,61,61,61,64
+I12,https://pmc.ncbi.nlm.nih.gov/articles/PMC10865821/,before 1990,0,0,25,25,22,22,22,25
+I12,https://pmc.ncbi.nlm.nih.gov/articles/PMC10865821/,1990–2009,1,1,12,12,12,12,12,12
+I12,https://pmc.ncbi.nlm.nih.gov/articles/PMC10865821/,2010 onward,0,0,27,27,27,27,27,27
+V02,https://repub.eur.nl/pub/15005/OA_8212834.pdf#page=10,All,3,3,62,62,60,60,60,62
+V02,https://repub.eur.nl/pub/15005/OA_8212834.pdf#page=10,before 1990,3,3,22,22,20,20,20,22
+V02,https://repub.eur.nl/pub/15005/OA_8212834.pdf#page=10,1990–2009,0,0,13,13,13,13,13,13
+V02,https://repub.eur.nl/pub/15005/OA_8212834.pdf#page=10,2010 onward,0,0,27,27,27,27,27,27
+V03,https://api.crossref.org/works/10.1016/s0264-410x%2801%2900045-7,All,1,0,65,65,62,62,62,65
+V03,https://api.crossref.org/works/10.1016/s0264-410x%2801%2900045-7,before 1990,1,0,25,25,22,22,22,25
+V03,https://api.crossref.org/works/10.1016/s0264-410x%2801%2900045-7,1990–2009,0,0,13,13,13,13,13,13
+V03,https://api.crossref.org/works/10.1016/s0264-410x%2801%2900045-7,2010 onward,0,0,27,27,27,27,27,27
+V04,https://api.crossref.org/works/10.1016/j.vaccine.2011.05.040,All,7,7,58,58,55,55,55,58
+V04,https://api.crossref.org/works/10.1016/j.vaccine.2011.05.040,before 1990,0,0,25,25,22,22,22,25
+V04,https://api.crossref.org/works/10.1016/j.vaccine.2011.05.040,1990–2009,7,7,6,6,6,6,6,6
+V04,https://api.crossref.org/works/10.1016/j.vaccine.2011.05.040,2010 onward,0,0,27,27,27,27,27,27
+V05,https://api.crossref.org/works/10.1016/j.vaccine.2012.10.084,All,3,2,63,63,60,60,60,63
+V05,https://api.crossref.org/works/10.1016/j.vaccine.2012.10.084,before 1990,2,1,24,24,21,21,21,24
+V05,https://api.crossref.org/works/10.1016/j.vaccine.2012.10.084,1990–2009,1,1,12,12,12,12,12,12
+V05,https://api.crossref.org/works/10.1016/j.vaccine.2012.10.084,2010 onward,0,0,27,27,27,27,27,27
+V06,https://api.crossref.org/works/10.1016/j.vaccine.2016.11.013,All,2,2,63,63,60,60,60,63
+V06,https://api.crossref.org/works/10.1016/j.vaccine.2016.11.013,before 1990,0,0,25,25,22,22,22,25
+V06,https://api.crossref.org/works/10.1016/j.vaccine.2016.11.013,1990–2009,0,0,13,13,13,13,13,13
+V06,https://api.crossref.org/works/10.1016/j.vaccine.2016.11.013,2010 onward,2,2,25,25,25,25,25,25
+V08,https://pmc.ncbi.nlm.nih.gov/articles/PMC7589362/#viruses-12-01186-t001,All,9,9,56,56,53,53,53,56
+V08,https://pmc.ncbi.nlm.nih.gov/articles/PMC7589362/#viruses-12-01186-t001,before 1990,0,0,25,25,22,22,22,25
+V08,https://pmc.ncbi.nlm.nih.gov/articles/PMC7589362/#viruses-12-01186-t001,1990–2009,0,0,13,13,13,13,13,13
+V08,https://pmc.ncbi.nlm.nih.gov/articles/PMC7589362/#viruses-12-01186-t001,2010 onward,9,9,18,18,18,18,18,18
+V09,https://pmc.ncbi.nlm.nih.gov/articles/PMC8526930/#ref-list1,All,7,7,58,58,55,55,55,58
+V09,https://pmc.ncbi.nlm.nih.gov/articles/PMC8526930/#ref-list1,before 1990,0,0,25,25,22,22,22,25
+V09,https://pmc.ncbi.nlm.nih.gov/articles/PMC8526930/#ref-list1,1990–2009,3,3,10,10,10,10,10,10
+V09,https://pmc.ncbi.nlm.nih.gov/articles/PMC8526930/#ref-list1,2010 onward,4,4,23,23,23,23,23,23
+V10,https://pmc-oa-opendata.s3.amazonaws.com/PMC11287607.1/bmjebm-2023-112767supp001.pdf#page=60,All,3,3,62,62,59,59,59,62
+V10,https://pmc-oa-opendata.s3.amazonaws.com/PMC11287607.1/bmjebm-2023-112767supp001.pdf#page=60,before 1990,0,0,25,25,22,22,22,25
+V10,https://pmc-oa-opendata.s3.amazonaws.com/PMC11287607.1/bmjebm-2023-112767supp001.pdf#page=60,1990–2009,0,0,13,13,13,13,13,13
+V10,https://pmc-oa-opendata.s3.amazonaws.com/PMC11287607.1/bmjebm-2023-112767supp001.pdf#page=60,2010 onward,3,3,24,24,24,24,24,24
+V11,https://pmc.ncbi.nlm.nih.gov/articles/PMC12846517/#vaccines-14-00032-t001,All,9,9,56,56,53,53,53,56
+V11,https://pmc.ncbi.nlm.nih.gov/articles/PMC12846517/#vaccines-14-00032-t001,before 1990,0,0,25,25,22,22,22,25
+V11,https://pmc.ncbi.nlm.nih.gov/articles/PMC12846517/#vaccines-14-00032-t001,1990–2009,0,0,13,13,13,13,13,13
+V11,https://pmc.ncbi.nlm.nih.gov/articles/PMC12846517/#vaccines-14-00032-t001,2010 onward,9,9,18,18,18,18,18,18
+V12,https://eprints.whiterose.ac.uk/id/eprint/238543/1/1-s2.0-S1198743X25004550-main.pdf#page=11,All,0,0,65,65,62,62,62,65
+V12,https://eprints.whiterose.ac.uk/id/eprint/238543/1/1-s2.0-S1198743X25004550-main.pdf#page=11,before 1990,0,0,25,25,22,22,22,25
+V12,https://eprints.whiterose.ac.uk/id/eprint/238543/1/1-s2.0-S1198743X25004550-main.pdf#page=11,1990–2009,0,0,13,13,13,13,13,13
+V12,https://eprints.whiterose.ac.uk/id/eprint/238543/1/1-s2.0-S1198743X25004550-main.pdf#page=11,2010 onward,0,0,27,27,27,27,27,27

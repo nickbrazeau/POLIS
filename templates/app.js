@@ -811,13 +811,92 @@ function showStudy(pid){
   inspector.scrollTop=0;
   el('close').focus({preventScroll:true});
 }
+const traceLabels={
+  'outside seed families':'Outside starting-study families',
+  'not screened':'Absent from earlier screening',
+  'two seeds':'Require at least two starting publications'
+};
+function traceGroups(trace){
+  return [trace.fresh,...trace.pathways,...trace.eras,...trace.checks];
+}
+function traceView(trace){
+  if(!trace)return '';
+  const w=trace.workload;
+  const groups=traceGroups(trace);
+  return `<h3>What did citation tracing add?</h3>
+    <p>On the third panel, two AI readers assessed ${fmt(trace.reviewed)} reports. ${fmt(trace.unclear)} remained unclear.
+       The baseline includes all 48 searches and the existing supplementary routes. Tracing added one step backward and forward from ${fmt(trace.seeds)} publications.</p>
+    <div class="tracePanel">
+      <label for="traceGroup">Compare retrieval on the same eligible reports</label>
+      <select id="traceGroup">${groups.map((m,i)=>`<option value="${i}">${e(traceLabels[m.panel]||(i===0?'All eligible reports':m.group))}</option>`).join('')}</select>
+      <div id="traceScore" aria-live="polite"></div>
+      <details id="traceReview">
+        <summary>Inspect reports and screening decisions</summary>
+        <div class="traceControls">
+          <label for="traceFilter">Show</label>
+          <select id="traceFilter">
+            <option value="added">Added by tracing</option>
+            <option value="all">All eligible reports</option>
+            <option value="missed">Still missing</option>
+            <option value="action">Needs screening follow-up</option>
+            <option value="unclear">Unclear in the earlier review</option>
+            <option value="unavailable">Earlier evidence unavailable</option>
+            <option value="absent">Absent from earlier screening</option>
+          </select>
+          <button class="linkbutton" id="saveTrace">Save selection as CSV ↓</button>
+        </div>
+        <div id="traceList" aria-live="polite"></div>
+      </details>
+    </div>
+    <p>The panel fell short of 100 eligible reports. It contained no controlled infection reports without prior vaccination. An eligible report in this comparison does not change an earlier screening decision.</p>
+    <p>${external('citation-benchmark.md','Methods and exact intervals')} · ${external('citation-results.csv','Eligible reports')} · ${external('citation-links.csv','Links by starting publication')}</p>
+    <div class="traceWork">
+      <div><b>${fmt(w.all.targets)}</b>Linked records</div>
+      <div><b>${fmt(w.all.queue)}</b>Outside earlier screening</div>
+      <div><b>${fmt(w.two_seeds.queue)}</b>Queue entries with two or more seeds</div>
+    </div>
+    <p>${external('citation-queue.html','Explore the queue offline')} · ${external('citation-queue.csv','Full queue CSV')} · ${external('citation-screening.csv','Compare screening decisions')} · ${external('citation-prior-misses.csv','Earlier misses revisited')}</p>
+    <p>The two-seed rule found all three additions here but missed six of 13 earlier examples. Single links remain available for review.</p>`;
+}
+function bindTrace(trace){
+  if(!trace)return;
+  const groups=traceGroups(trace);
+  const show=()=>{
+    const m=groups[Number(el('traceGroup').value)];
+    const value=(label,key)=>`<div class="benchmarkBar"><span>${label}</span>
+      <progress max="${m.denominator}" value="${m[key]}" aria-label="${label} retrieval"></progress>
+      <b>${m[key]}/${m.denominator} · ${Number(m[key+'_pct']).toFixed(1)}%</b></div>`;
+    const goal=m.goal_pct?` ${e(m.result)} for a ${m.goal_pct}% goal.`:'';
+    el('traceScore').innerHTML=m.denominator?
+      value('Baseline','original')+value('Traced','expanded')+
+      `<p><strong>${m.expanded-m.original} added.</strong> Traced 95% reference interval ${Number(m.lower_95_pct).toFixed(1)}–${Number(m.upper_95_pct).toFixed(1)}%.${goal}</p>`:
+      '<p>Untested. No eligible reports in this group.</p>';
+    const filter=el('traceFilter').value;
+    const group=trace.rows.filter(r=>
+      (m.group==='All'||m.group===r.era||m.group===r.pathway)&&
+      (m.panel!=='outside seed families'||r.seed_family==='no')&&
+      (m.panel!=='not screened'||r.in_frame==='no'));
+    const change=r=>m.panel==='two seeds'&&r.two_seed_combined==='no'?'missed':r.change;
+    const rows=group.filter(r=>filter==='all'||filter===change(r)||(filter==='action'&&r.follow_up)||filter===r.screening_status);
+    const labels={added:'Added',missed:'Missed',retained:'Found at baseline'};
+    el('traceList').innerHTML=`<p>${rows.length} of ${group.length} eligible reports in this group</p>`+
+      (rows.length?`<ul>${rows.map(r=>`<li>${external(r.url,r.report_id)} · ${e(r.year)} · ${e(r.pathway)} · ${labels[change(r)]}
+        ${sub((r.distinct_seeds?r.distinct_seeds+' distinct starting publication'+(r.distinct_seeds===1?'':'s')+' · '+(r.direction==='both'?'both directions':r.direction):'No citation link')+' · Earlier screening '+r.screening_status)}
+        ${r.follow_up?sub(r.follow_up):''}</li>`).join('')}</ul>`:'');
+    el('saveTrace').disabled=!rows.length;
+    el('saveTrace').onclick=()=>writeCSV(rows,'citation-selection');
+  };
+  el('traceGroup').onchange=show;
+  el('traceFilter').onchange=show;
+  show();
+}
 function benchmarkView(search){
   if(!search)return '';
   const known=search.known;
   const fields=[search.fresh,...search.pathways,...search.eras];
-  return `<h3>How many reports did the search find?</h3>
+  return `<h3>Earlier benchmark · wider vaccination searches</h3>
     <p>The current ${fmt(search.queries.length)} searches returned ${fmt(search.hits)} distinct database identifiers. All ${fmt(search.pmids)} direct PubMed hits have a screening record. The expanded search keeps both wider vaccination queries. Study assignment and observed follow-up remain required for eligibility.</p>
-    <p><label for="benchmarkGroup">Compare combined retrieval on the fresh panel</label>
+    <p><label for="benchmarkGroup">Compare combined retrieval on the second panel</label>
       <select id="benchmarkGroup">${fields.map((r,i)=>`<option value="${i}">${i===0?'All eligible reports':e(r.group)}</option>`).join('')}</select></p>
     <div id="benchmarkScore" aria-live="polite"></div>
     <p>Two AI reviewers independently read ${fmt(search.reviewed)} reports. ${fmt(search.unclear)} remained unclear. The small infection and sequential groups leave substantial uncertainty. On the known reports used to revise the search, retrieval rose from ${known.original}/${known.denominator} to ${known.expanded}/${known.denominator}.</p>
@@ -870,6 +949,7 @@ function showMethods(){
     <p>${e(db.snapshot.scope)}. The same people must have host measurements at two or more visits, including a post-exposure measurement. A baseline can count. A trial may assign influenza vaccination without any deliberate infection. Treat later controlled infection as a separate episode. Exclude observational vaccination, natural experiments and natural-exposure studies.</p>
     <h3>Exposure pathways</h3>${definitions('pathways')}
     <p>Review the actual arm. The infection pathway retains the seasonal influenza A restriction. Check trial-assigned influenza vaccines separately, including live attenuated or multivalent vaccines. These labels guide screening and do not confirm eligibility.</p>
+    ${traceView(db.citation_search)}
     ${benchmarkView(db.expanded_search)}
     <h3>Original screening frame</h3>
     <p>${stats.queries} original searches were supplemented by citation tracing, direct checks of study and repository pages, the published Duke study descriptions and the pinned HR-VILAGE metadata. The counts below describe that original review. Search hits include false positives.</p>
@@ -913,6 +993,7 @@ function showMethods(){
     <p>${cites(['CARRAT','HCT','HCT-DATA','GEO-B','R-PAPER','T-PAPER'])}</p>
     <button class="quiet" id="saveJSON">Save complete metadata as JSON ↓</button></div>`;
   el('saveJSON').onclick=()=>download('polis.json','application/json',JSON.stringify(db,null,2)+'\n');
+  bindTrace(db.citation_search);
   bindBenchmark(db.expanded_search);
   el('saveQueries').onclick=()=>writeCSV(db.queries,'queries');
   el('savePopulations').onclick=()=>writeCSV(db.populations,'populations');

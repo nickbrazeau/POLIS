@@ -295,9 +295,14 @@ def export(first, second, destination):
 
 
 def load(folder=fetch.TRACE):
+    require(digest(folder / 'comparison.json') == CAPTURE_DIGEST, 'Citation comparison changed')
+    return read_projection(folder)
+
+
+def read_projection(folder):
+    """Replay an internally consistent pair. Only load() authenticates the benchmark capture."""
     keys = fetch.seed_ids()
     path = folder / 'comparison.json'
-    require(digest(path) == CAPTURE_DIGEST, 'Citation comparison changed')
     receipt = document(path)
     require(receipt['files'] == {k: digest(folder / k) for k in FILES}, 'Changed citation capture')
     data, repeat = [document(folder / k) for k in FILES]

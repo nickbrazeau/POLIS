@@ -120,6 +120,60 @@ def verify_reader(page):
         assert page.locator('#questions').is_hidden() and page.locator('#linked').is_hidden()
 
 
+def verify_citation_queue(page, width):
+    """The self-contained queue must work with no network or earlier tab."""
+    page.goto((ROOT / 'catalog/citation-queue.html').as_uri())
+    work = DATA['citation_search']['workload']
+    total = work['all']['queue']
+    multiple = work['two_seeds']['queue']
+
+    def check(count):
+        assert page.locator('#results').inner_text() == f'{count:,} of {total:,} records'
+        assert page.locator('#rows tr').count() == min(count, 25)
+        assert page.evaluate('document.documentElement.scrollWidth <= window.innerWidth+1'), width
+
+    check(total)
+    page.locator('#next').click()
+    assert page.locator('#range').inner_text().startswith('Showing 26–50')
+    page.locator('#prev').click()
+    first = page.locator('#rows tr').first
+    first.locator('summary').click()
+    seed = first.locator('details a').first.inner_text()
+    pmid = first.locator('td a').first.inner_text()
+    page.locator('#term').fill(pmid)
+    page.locator('#seed').fill(seed)
+    check(1)
+    page.locator('#seed').fill('0')
+    check(0)
+    assert page.locator('#download').is_disabled()
+    page.locator('#reset').click()
+    page.locator('#singleCount').click()
+    check(total - multiple)
+    page.locator('#multipleCount').click()
+    check(multiple)
+    page.locator('#route').select_option('citation only')
+    check(work['two_seeds']['new_queue'])
+    page.locator('#direction').select_option('forward')
+    page.locator('#provider').select_option('europe')
+    with (ROOT / 'catalog/citation-queue.csv').open(encoding='utf-8', newline='') as f:
+        queue = list(csv.DictReader(f))
+    selected = [r for r in queue if int(r['seeds']) >= 2 and r['retrieval'] == 'citation only'
+                and r['backward'] == '0' and r['icite'] == '0']
+    assert selected
+    check(len(selected))
+    if width == 1390:
+        for expected in (selected, queue):
+            with page.expect_download() as result:
+                page.locator('#download').click()
+            with result.value.path().open(encoding='utf-8-sig', newline='') as handle:
+                assert list(csv.DictReader(handle)) == expected
+            page.locator('#reset').click()
+        doi = next(r['doi'] for r in queue if r['doi'] and not r['pmid'])
+        page.locator('#term').fill('https://doi.org/' + doi)
+        check(sum(doi in (r['target']+' '+r['doi']).lower() for r in queue))
+
+
+
 def verify(page, width, deep=False):
     def tab(name):
         page.locator(f'#tabs [data-tab="{name}"]').click()
@@ -703,6 +757,28 @@ def verify(page, width, deep=False):
     assert rows() == METRICS['dataset_access']['Managed']
     tab('methods')
     assert 'What screening involves' in page.locator('#results').inner_text()
+    trace = DATA['citation_search']
+    for i, m in enumerate([trace['fresh'], *trace['pathways'], *trace['eras'], *trace['checks']]):
+        page.locator('#traceGroup').select_option(str(i))
+        score = page.locator('#traceScore').inner_text()
+        if m['denominator']:
+            for key in ('original','expanded'):
+                assert f'{m[key]}/{m["denominator"]}' in score
+        else:
+            assert 'Untested' in score and 'NaN' not in score
+    page.locator('#traceGroup').select_option('0')
+    page.locator('#traceReview summary').click()
+    for value, count in [('all',65),('action',27),('unclear',22),('unavailable',2),
+                         ('absent',3),('missed',0),('added',3)]:
+        page.locator('#traceFilter').select_option(value)
+        assert page.locator('#traceList li').count() == count
+        assert page.locator('#saveTrace').is_disabled() == (count == 0)
+    layout()
+    if deep:
+        with save('#saveTrace').open(encoding='utf-8-sig', newline='') as f:
+            added = list(csv.DictReader(f))
+        with (ROOT / 'catalog/citation-added.csv').open(encoding='utf-8',newline='') as f:
+            assert added == list(csv.DictReader(f))
     expanded = DATA['expanded_search']
     for i, result in enumerate([expanded['fresh'], *expanded['pathways'], *expanded['eras']]):
         page.locator('#benchmarkGroup').select_option(str(i))
@@ -818,6 +894,7 @@ def main():
                     verify_figure_spacing(page, 'figure-1.svg')
                     verify_figure_spacing(page, 'selection-flow.svg')
                 verify(page, w, deep=w == 1390)
+                verify_citation_queue(page, w)
             assert not issues, issues
             print(f'Passed offline browser checks at {w} × {h}.', flush=True)
             context.close()

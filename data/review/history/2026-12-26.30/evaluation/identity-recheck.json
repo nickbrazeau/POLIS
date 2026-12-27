@@ -1,0 +1,9 @@
+{
+  "event": 5138,
+  "pmid": "4607227",
+  "withheld": "10.1136/pgmj.49.569.209",
+  "unreviewed_event_digest": "e50cb66e8337ae67ad11af1b36e0ea8426bc48d2a0562c3b88f152ff1a9dd015",
+  "corrected_event_digest": "b44333ac03e25c3177ca18dc6a1b7a96320fdb4cc9219f5f5c3393f8bd9b03d1",
+  "unreviewed_score_sha256": "ad99c4469e34284672b34202c56a840ba2d47390712af2b1e87c6b1873528f49",
+  "corrected_score_sha256": "4faa51f8d895732609103a8ef052dc98e3d7bdb31dda1b428a925f7f39d23810"
+}

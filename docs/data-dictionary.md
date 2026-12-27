@@ -210,6 +210,10 @@ The [notice table](../catalog/publication-status.csv) has one row per flagged Pu
 
 The evidence files, batches, quotations and notes of the AI agents remain outside the release because they hold article text. `reading_form.py` creates a local HTML reader for people. Its returned CSV contains only the decision columns and the edition.
 
+## Citation tracing
+
+The [third-panel audit](citation-audit.md#using-the-exported-records) defines the fields used in the [paired results](../catalog/citation-results.csv), [strata](../catalog/citation-strata.csv), [supporting links](../catalog/citation-links.csv) and [screening queue](../catalog/citation-queue.csv). The `citation_search` object in the catalog JSON holds the benchmark summary, workload and eligible rows. The complete queue has its own [offline page](../catalog/citation-queue.html). An unassessed candidate has no entry in either earlier screening ledger. A report can have a benchmark vote without a corresponding screening entry. The [screening comparison](../catalog/citation-screening.csv) lists matching queue identifiers in `queue_targets`, separated by `|`. A blank means no match to the queue. `review_action` flags either a benchmark-eligible report lacking an earlier positive or an earlier positive without confirmed benchmark eligibility. A blank makes no recommendation.
+
 ## Generated products
 
 [Screening CSV](../catalog/screening.csv) is a read-only status view. Its [column guide](../data/review/README.md) explains how the queue and the [decision ledger](../data/review/decisions.csv) differ. The [progress report](../catalog/review-progress.md#selection) counts records by stage, reason and reviewer.

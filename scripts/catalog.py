@@ -105,6 +105,13 @@ def require(condition, message):
         raise ValueError(message)
 
 
+def archive_cutoff(snapshot, archive):
+    """A new catalog date must not extend the decision window of a fixed review."""
+    reviewed = date.fromisoformat(snapshot['reviewed_utc'])
+    recorded = date.fromisoformat(archive.parent.name.split('.', 1)[0])
+    return min(reviewed, recorded)
+
+
 def public_url(value):
     """Basic URL hygiene. Content and sharing rights still require review."""
     u = urlsplit(value or '')
@@ -705,9 +712,17 @@ def statistics(d):
     }
 
 
-def catalog(folder=DATA, *, unread=False):
+def catalog(folder=DATA, *, unread=False, original_decisions=False):
     """Load and validate the tables. A test that brings its own votes starts unread, whatever was decided."""
     data = load_data(folder)
+    if original_decisions:
+        import review_results as original
+
+        require(not unread, 'Select only one decision frame')
+        saved = folder / original.FOLDER.relative_to(DATA)
+        files = original.read(saved / 'files.csv', original.FILE)
+        votes = original.read(saved / 'readings.csv', original.ENTRY)
+        data['decisions'] = original.reconcile(data, files, votes)[0]
     if unread:
         data['decisions'], data['title_screen'], data['reviewers'] = [], [], []
         data['snapshot']['other_reads'] = 0
