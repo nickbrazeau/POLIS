@@ -290,6 +290,25 @@ def clinical_summary(rows):
                 'DEE2 only. The later review linked all 17 people and 355 RNA samples. '
                 'The 118 follow-up pairs use different nominal times. Exact timing and assay units remain unresolved.'
             )
+        elif row['accession'] in {'GSE253685', 'GSE253686'}:
+            pbmc = row['accession'] == 'GSE253685'
+            row.update(
+                verified_numeric_visit_link='yes',
+                measure='Nasomucosal qPCR by study day',
+                report_evidence='Supplement S1 gives four clinical entries per person. S16 repeats 60 visits for Figure 3.',
+                locator='S1 Sheet1 AD–AG and S16 Figure 3 sheets',
+                support='https://www.ebi.ac.uk/biostudies/literature/studies/S-EPMC12375958',
+                caution=(
+                    ('266 same-day PBMC matches, 257 strict. Day 5 has no S1 value. ' if pbmc else
+                     '284 same-day nasal matches, all strict. ')
+                    + 'Count shared visits once. Scale and the meaning of zero remain unresolved.'
+                ),
+            )
+        elif row['accession'] == 'GSE299820':
+            row['caution'] = (
+                'All 755 bulk columns map to submitted records. No subject and visit key was verified. '
+                'The 44 single-cell records are separate. Older code comments are excluded.'
+            )
     return out
 
 
@@ -435,17 +454,20 @@ def md_viral(data, rows):
             [
                 GENERATED + '# Viral load and the omics studies',
                 '**27 December 2026** · [Source checks](viral-load.csv) · [Expression coverage](host-collection.csv) · [Result-level review](risk-of-bias.html) · [Study evidence](evidence.md)',
-                f'**Only Duke DEE2 has a verified quantitative series in the combined collection.** The {count:,} controlled-group RNA rows from {n} series include 355 blood samples from these 17 people. The separate clinical files preserve the complete titer series. No clinical and RNA samples had a verified common collection time. The original expression file is unchanged.',
+                f'**Two cohorts have linked clinical series.** Among {count:,} controlled-group RNA rows from {n} series, 617 belong to Walters participants and 355 to Duke DEE2 participants with verified clinical data. Some RNA visits lack a corresponding measurement. No common specimen collection time was verified. The expression file is unchanged.',
                 '[Search all records and resources](linkage.html) · [Record ledger](linkage-records.csv) · [Release ledger](linkage-series.csv) · [Coverage](linkage-summary.json) · [How the links were checked](../docs/linkage.md)',
                 '## Verified links',
+                '**Walters 2025.** [Supplement S1](https://www.ebi.ac.uk/biostudies/literature/studies/S-EPMC12375958) provides 296 participant-days across 74 people. It links to 550 RNA samples by participant and study day. The [strict set](walters-days.csv) covers all 296 days with 257 PBMC and 284 nasal samples. Count each visit once. The 67 day-5 PBMC samples are linked to the participant only.',
+                'The [article](https://pmc.ncbi.nlm.nih.gov/articles/PMC12375958/#F3) describes a normalized 40 − ΔCt measure. S1 uses the heading 40-Ct. Report these entries on their original scale with 168 unresolved zeros. The [J013 appraisal](risk-of-bias.html#J013) concerns serum proteins in a mixed cohort, a different outcome.',
                 '**Duke DEE2.** [Huang Table S2A](https://doi.org/10.1371/journal.pgen.1002234.s020) has ten labeled day columns from −2 to 7. It gives 34 numeric titers, 85 upper limits and 51 nondetections. The table does not establish the units. [Liu Figure 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC4722633/#Fig2) shows the nominal collection schedules. Of 119 follow-up results, 118 have an RNA draw on the prespecified schedule, about two hours earlier. There are 33 numeric pairs across 13 people and 85 pairs with upper limits. The remaining numeric result has no matching scheduled draw. The 34 reference pairs are separate.',
                 'The [overlapping releases](../docs/linkage.md) share original array files. Count DEE2 once, including [Davenport’s validation series](risk-of-bias.html#J047). No other Duke cohort inherited the clinical table. The original Huang outcome received [some concerns](risk-of-bias.html#J069) in the separate result appraisal. That judgment does not validate this pairing rule.',
                 '**Live vaccine in The Gambia.** In [GSE159884](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE159884), 82 baseline nasal RNA samples have [later shedding measurements](https://pmc.ncbi.nlm.nih.gov/articles/PMC8714852/) for three components on days 2 and 7. The private table keeps 284 above-floor amounts, 207 floor codes and one below-floor result held for review. The [correction](https://pmc.ncbi.nlm.nih.gov/articles/PMC8861827/) concerns Figure 3B. The linkage uses the authors’ table. This single-time RNA resource is outside the longitudinal collection.',
                 '## Where a key or source is missing',
                 '**FLU010.** [Thistlethwaite et al.](https://www.sciencedirect.com/science/article/pii/S2211124725010836#fig1) summarize serial PCR measurements as area under the curve, a measure of cumulative burden. The paper distinguishes low, moderate and high viral load. A category summarizes the course over time. It gives no amount at the day-28 host visit.',
                 f'The [main single-cell comparison](risk-of-bias.html#C174) describes seven high and three low placebo recipients, and four vaccinated comparators separately. [Tables S1 and S2]({SUPPLEMENT}) give broader totals for single-cell RNA after quality checks. They count 12 placebo contributors with 21 samples and six vaccinated contributors with 11 samples. The paired count is unresolved. The tables give group totals only.',
-                'The [clinical release](https://doi.org/10.5061/dryad.rr4xgxdgt) describes `admb.xlsx`, a microbiology workbook with results and original units. We verified the [version 9 listing](https://datadryad.org/api/v2/versions/333988/files) and the data dictionary. We could not retrieve the workbook to verify the test names or contents. The [code archive](https://doi.org/10.5281/zenodo.16618571) references a separate viral-load table. The subject-table script excludes missing or zero viral burden. A separate analysis uses a list of paired samples. Neither that list nor a clinical lookup was present in the code archive. We did not execute the code or establish that the publication used those filters. The data dictionary and script do not establish a validated visit key to [GSE299820](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE299820) or the single-cell panel. The bulk series is held outside the combined file.',
-                '**NIH.** [Walters 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12375958/#F3) examines peak nasal viral RNA and shedding duration. We could not verify the fields in supplemental file S16. The blood and nasal expression releases refer to one cohort. The earlier [Walters 2019 study](https://pmc.ncbi.nlm.nih.gov/articles/PMC6520452/) reports detection and duration, which alone do not quantify load.',
+                'The [clinical release](https://doi.org/10.5061/dryad.rr4xgxdgt) lists `admb.xlsx`, a microbiology workbook. The [version 9 directory](https://datadryad.org/api/v2/versions/333988/files) and documentation were accessible. The workbook requires authorized download. The [authors’ analysis archive](https://doi.org/10.5281/zenodo.16618571) refers to separate metadata and cumulative burden files. It lacks the required mapping inputs.',
+                'Ten placebo archive labels have one single-cell RNA record at each time. This agrees with the figure count but does not establish analysis membership. Six historical comments correspond to 12 sample aliases in a secondary list. These comments cannot verify current burden classes or daily values. Library and sample labels are unsafe to interchange. [See the reconciliation](../docs/linkage.md#flu010).',
+                '**Earlier NIH study.** [Walters 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6520452/) reports detection and duration. These alone do not quantify load.',
                 f'**Oxford.** The GEO flag describes [any shedding](https://pmc.ncbi.nlm.nih.gov/articles/PMC4281383/#Fig1) over follow-up. There are {ox["positive"]} positive and {ox["negative"]} negative annotations across 88 submitted samples, of which 86 are retained. These counts describe sample labels. The [daily clinical table](https://pmc.ncbi.nlm.nih.gov/articles/PMC3369564/#CIS327TB1) uses volunteer numbers. The expression labels are letters. No documented translation was verified. A positive flag gives no amount or date.',
                 '## FLU010 sample annotations',
                 'We checked four linked BioSample releases. The single-cell deposits have treatment and time labels. We found no explicit field for viral load or its three categories in any of the four. A dash means that an attribute was unavailable. Counts refer to submitted records and can exceed the numbers passing quality checks.',

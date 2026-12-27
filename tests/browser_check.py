@@ -292,7 +292,15 @@ def verify_linkage(page, width):
     assert page.locator('.entry').count() == 4
     page.locator('#back').click()
     page.locator('#scope').select_option('positive')
-    count('2 of 215 resources')
+    count('4 of 215 resources')
+    assert page.locator('#walters .day').count() == 4
+    assert '245 of 296 visits' in page.locator('#walters').inner_text()
+    page.locator('#dukeView').click()
+    assert page.locator('#duke').is_visible() and page.locator('#walters').is_hidden()
+    page.locator('#dayView').click()
+    assert page.locator('#duke').is_hidden() and page.locator('#walters').is_visible()
+    assert '266 same-day matches · 257 strict' in page.locator('#list').inner_text()
+    assert '284 same-day matches · 284 strict' in page.locator('#list').inner_text()
     assert '355 linked' in page.locator('#list').inner_text()
     assert '82 baseline samples' in page.locator('#list').inner_text()
     page.locator('#decision').select_option('Linked subset')
@@ -314,7 +322,12 @@ def verify_linkage(page, width):
     assert page.locator('#empty').is_visible()
     page.locator('#reset').click()
     page.locator('#scope').select_option('positive')
-    count('2 of 1,215 records')
+    count('3 of 1,215 records')
+    page.locator('#decision').select_option('Linked by study day')
+    count('1 of 1,215 records')
+    assert page.locator('.entry').get_attribute('data-key') == 'P0016'
+    for series in ('GSE253685', 'GSE253686'):
+        assert page.locator('.entry a[href="#' + series + '"]').count() == 1
     page.locator('#series').click()
     count('215 of 215 resources')
     page.locator('#query').fill('GSE61754')
@@ -331,6 +344,8 @@ def verify_linkage(page, width):
     page.locator('#search').fill('GSE73072')
     assert '118 scheduled follow-up pairs' in page.locator('#results').inner_text()
     assert page.locator('#results a[href="linkage.html#GSE73072"]').count() == 1
+    page.locator('#search').fill('GSE253685')
+    assert '266 same-day PBMC matches' in page.locator('#results').inner_text()
 
 
 def verify_citation_queue(page, width):

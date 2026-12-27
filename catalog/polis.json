@@ -55,7 +55,7 @@
     }
   },
   "snapshot": {
-    "version": "2026-12-27.4",
+    "version": "2026-12-27.5",
     "reviewed_utc": "2026-12-27",
     "title": "POLIS influenza challenge and vaccination catalog",
     "scope": "Longitudinal human host response to controlled influenza infection or trial-assigned influenza vaccination",
@@ -70,6 +70,7 @@
     "controlled_version": "2026-12-27.2",
     "bias_version": "2026-12-27.3",
     "linkage_version": "2026-12-27.4",
+    "visit_version": "2026-12-27.5",
     "focus_version": "2026-12-25.1",
     "assessment_version": "2026-12-26.6",
     "recheck_version": "2026-12-26.9",
@@ -303654,14 +303655,14 @@
       {
         "accession": "GSE253685",
         "label": "NIH 2019, blood",
-        "measure": "Peak viral RNA and shedding",
-        "report_evidence": "The authors relate host profiles to peak nasal viral RNA in a subset and also report shedding duration.",
+        "measure": "Nasomucosal qPCR by study day",
+        "report_evidence": "Supplement S1 gives four clinical entries per person. S16 repeats 60 visits for Figure 3.",
         "record": "Walters 2025",
         "annotation": "Study group and visit",
         "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12375958/",
-        "locator": "Figures 1 to 4 and data file S16",
-        "support": "https://doi.org/10.1126/scitranslmed.adt1452",
-        "caution": "Individual data are referenced in the article. The contents of S16 and a match to this series were not verified. Both deposits refer to one study.",
+        "locator": "S1 Sheet1 AD–AG and S16 Figure 3 sheets",
+        "support": "https://www.ebi.ac.uk/biostudies/literature/studies/S-EPMC12375958",
+        "caution": "266 same-day PBMC matches, 257 strict. Day 5 has no S1 value. Count shared visits once. Scale and the meaning of zero remain unresolved.",
         "study_ids": [
           "P0016"
         ],
@@ -303671,19 +303672,19 @@
         "technical_status": "linked",
         "annotation_source": "GSE253685_series_matrix.txt.gz",
         "annotation_sha256": "8c7a6e59d79269e594f8a4e7fa8986932604ebe6a7ed00ff459e3be96180cade",
-        "verified_numeric_visit_link": "no"
+        "verified_numeric_visit_link": "yes"
       },
       {
         "accession": "GSE253686",
         "label": "NIH 2019, nasal",
-        "measure": "Peak viral RNA and shedding",
-        "report_evidence": "The authors relate host profiles to peak nasal viral RNA in a subset and also report shedding duration.",
+        "measure": "Nasomucosal qPCR by study day",
+        "report_evidence": "Supplement S1 gives four clinical entries per person. S16 repeats 60 visits for Figure 3.",
         "record": "Walters 2025",
         "annotation": "Study group and visit",
         "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12375958/",
-        "locator": "Figures 1 to 4 and data file S16",
-        "support": "https://doi.org/10.1126/scitranslmed.adt1452",
-        "caution": "Individual data are referenced in the article. The contents of S16 and a match to this series were not verified. Both deposits refer to one study.",
+        "locator": "S1 Sheet1 AD–AG and S16 Figure 3 sheets",
+        "support": "https://www.ebi.ac.uk/biostudies/literature/studies/S-EPMC12375958",
+        "caution": "284 same-day nasal matches, all strict. Count shared visits once. Scale and the meaning of zero remain unresolved.",
         "study_ids": [
           "P0016"
         ],
@@ -303693,7 +303694,7 @@
         "technical_status": "linked",
         "annotation_source": "GSE253686_series_matrix.txt.gz",
         "annotation_sha256": "72799d257ed66ef37d8989ad206a998fda7c5268ba10d4ba138af68f63d11b45",
-        "verified_numeric_visit_link": "no"
+        "verified_numeric_visit_link": "yes"
       },
       {
         "accession": "GSE175551",
@@ -303727,7 +303728,7 @@
         "source": "https://www.sciencedirect.com/science/article/pii/S2211124725010836",
         "locator": "Study design, Figure 1 and STAR Methods",
         "support": "https://doi.org/10.5061/dryad.rr4xgxdgt",
-        "caution": "Dryad lists clinical microbiology results. The author code refers to a separate load table. No clinical visit map was verified. The 755 GEO records are bulk samples, distinct from the single-cell result.",
+        "caution": "All 755 bulk columns map to submitted records. No subject and visit key was verified. The 44 single-cell records are separate. Older code comments are excluded.",
         "study_ids": [
           "P0013"
         ],

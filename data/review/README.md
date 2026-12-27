@@ -1,5 +1,7 @@
 # How POLIS reviews the evidence
 
+The [Walters and FLU010 follow-up](history/2026-12-27.5/visits/freeze.json) checks participant-day linkage separately from exact specimen timing. It adds [study updates](history/2026-12-27.5/visits/studies.csv), [resource updates](history/2026-12-27.5/visits/findings.csv) and [counts by day](../../catalog/walters-days.csv). The earlier screen and outcome appraisals retain their original scope.
+
 The [clinical linkage archive](history/2026-12-27.4/linkage/freeze.json) records screening evidence, data file digests and aggregate counts. [Methods and limits](../../docs/linkage.md) explain why links to an episode, a scheduled visit and a simultaneous specimen are different. [Search each record](../../catalog/linkage.html) without retrieving participant data.
 
 The [outcome review](../../docs/bias-audit.md) has a [separate archive](history/2026-12-27.3/bias/freeze.json) and a [later FLU010 assessment](history/2026-12-27.3/bias/supplement/set6/final.json). Use the [current outcome table](../../catalog/risk-of-bias.csv) for selected groups and bias judgments. Earlier review ledgers retain their original denominators and classifications.

@@ -113,7 +113,7 @@ class PublicLinkage(unittest.TestCase):
             | report.ANCILLARY.keys(),
         )
         self.assertEqual(sum(int(v['collection_rows']) for v in self.resources.values()), 5541)
-        self.assertEqual(sum(int(v['linked_rows']) for v in self.resources.values()), 355)
+        self.assertEqual(sum(int(v['linked_rows']) for v in self.resources.values()), 972)
         self.assertEqual(sum(int(v['ancillary_baselines']) for v in self.resources.values()), 82)
         self.assertEqual(sum(int(v['exact_pairs']) for v in self.resources.values()), 0)
         self.assertEqual(
@@ -127,10 +127,11 @@ class PublicLinkage(unittest.TestCase):
     def test_no_study_or_publication_inherits_another_cohorts_result(self):
         self.assertEqual(
             {k: r['linked_accession'] for k, r in self.records.items() if r['linked_accession']},
-            {'P0001': 'GSE73072', 'P0552': 'GSE159884'},
+            {'P0001': 'GSE73072', 'P0016': 'GSE253685|GSE253686', 'P0552': 'GSE159884'},
         )
         self.assertEqual(
-            {k: r['linked_study'] for k, r in self.resources.items() if r['linked_study']}, report.CLINICAL
+            {k: r['linked_study'] for k, r in self.resources.items() if r['linked_study']},
+            report.CLINICAL,
         )
         self.assertEqual(self.resources['GSE73072']['collection_rows'], '1700')
         self.assertEqual(self.resources['GSE159884']['collection_rows'], '0')
@@ -144,8 +145,13 @@ class PublicLinkage(unittest.TestCase):
         self.assertEqual(self.records['P0632']['disposition'], 'Status or duration')
         self.assertEqual(self.resources['GSE61754']['annotation_signal'], 'yes')
         self.assertEqual(self.resources['GSE61754']['linked_rows'], '0')
-        self.assertTrue(
-            all(r['verified_numeric_visit_link'] == 'no' for r in self.tables['viral-load'].values())
+        self.assertEqual(
+            {
+                k
+                for k, r in self.tables['viral-load'].items()
+                if r['verified_numeric_visit_link'] == 'yes'
+            },
+            {'GSE253685', 'GSE253686'},
         )
 
     def test_reassigned_missing_and_stale_sources_fail(self):
@@ -220,7 +226,7 @@ class PublicLinkage(unittest.TestCase):
 
     def test_safe_script_encoding(self):
         row = {'name': 'A </script><script>changed()</script>'}
-        page = report.html([row], [row], {'edition': 'offline'})
+        page = report.html([row], [row], {'edition': 'offline', 'walters': {'days': []}})
         self.assertNotIn(row['name'], page)
         self.assertIn(r'\u003c/script\u003e', page)
 

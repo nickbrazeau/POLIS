@@ -1,16 +1,74 @@
 # Linking viral measurements to host RNA
 
-**27 December 2026 · Edition 2026-12-27.4** · [Search records and resources](../catalog/linkage.html) · [All POLIS IDs](../catalog/linkage-records.csv) · [All resources](../catalog/linkage-series.csv) · [Counts](../catalog/linkage-summary.json) · [Controlled sources](../catalog/viral-load.md)
+**27 December 2026 · Edition 2026-12-27.5** · [Search the evidence](../catalog/linkage.html) · [All POLIS IDs](../catalog/linkage-records.csv) · [All resources](../catalog/linkage-series.csv) · [Counts](../catalog/linkage-summary.json) · [Controlled sources](../catalog/viral-load.md)
 
-One controlled cohort in the [combined collection](host-collection.md) has a verified series of quantitative viral measurements linked by participant. A separate vaccination cohort has later shedding measurements linked to baseline RNA. **No common collection timestamp was verified for an RNA sample and a viral measurement.** Neither linkage establishes eligibility for a new analysis. Individual values and identifier maps stay private.
+In the [combined collection](host-collection.md), 972 RNA samples link to participants with a verified clinical series. [Walters](#walters-2025) links by study day and [Duke](#duke-dee2) by nominal schedules. A separate vaccination cohort has later shedding measurements linked to baseline RNA. **No RNA and clinical specimen pair has a verified common collection time.** Individual values and identifier maps stay private.
 
 | Source | What is linked | What the timing allows |
 | --- | --- | --- |
+| [Walters, P0016](#walters-2025) | 74 people, 617 RNA observations and 296 clinical entries | 550 same-day matches, including 541 strict. The other 67 RNA samples link to the participant only |
 | [Duke DEE2, P0001](../catalog/evidence.md#P0001) · [GSE73072](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE73072) | 17 people, 355 blood RNA observations and 170 nasal wash results | 118 scheduled follow-up pairs, 34 reference-day pairs, 203 additional RNA samples linked to the person only |
 | [The Gambia, P0552](https://pubmed.ncbi.nlm.nih.gov/35028607/) · [GSE159884](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE159884) | 82 baseline nasal RNA samples, 164 later visits and 492 component results | One pre-vaccination expression time, shedding on days 2 and 7. Outside the combined file |
-| Remaining combined collection | 5,186 RNA rows with no verified quantitative series, including 2,824 controlled-group and 2,362 vaccination rows | Missing evidence does not establish a negative result or absence of testing |
+| Remaining combined collection | 4,569 RNA rows with no verified quantitative series, including 2,207 controlled-group and 2,362 vaccination rows | Missing evidence does not establish a negative result or absence of testing |
 
-The first two rows have different exposures, tissue combinations, timing, and outcome scales. Never pool their denominators. Counts of rows, visits, people, publications and database records answer different questions.
+The cohorts differ in exposures, tissue combinations, timing and outcome scales. Keep their denominators separate. A verified file linkage does not establish eligibility or permission for analysis.
+
+## Walters 2025
+
+**Same participant and study day confirmed.** [Walters et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC12375958/#F3) report a mixed vaccinated and unvaccinated cohort. The [BioStudies package](https://www.ebi.ac.uk/biostudies/literature/studies/S-EPMC12375958) supplies the missing individual tables. [S1](https://ftp.ebi.ac.uk/pub/databases/biostudies/S-EPMC/958/S-EPMC12375958/Files/NIHMS2097372-supplement-Supplemental_data_file_1.xlsx) is the primary clinical source. [S16](https://ftp.ebi.ac.uk/pub/databases/biostudies/S-EPMC/958/S-EPMC12375958/Files/NIHMS2097372-supplement-Supplemental_data_file_16.xlsx) checks a subset.
+
+### How a visit was established
+
+- In S1, `Sheet1` rows 3–76 contain 74 distinct study codes, 37 per group. Columns D and H identify the study code and group. AD through AG record nasomucosal qPCR on Phase 2 days −1, 1, 3 and 7. The adjacent respiratory panel, symptoms and serology are different measurements.
+- The [linker](../scripts/walters_visits.py) starts from retained expression columns. It requires exact agreement on study-local code, group and study day after checking the tissue, Phase 2 title, submitted date field, GEO sample, source map and host index. It respects the distinct group dictionaries of the two series. No prior exclusion was reversed. Of 636 GEO submissions, 617 were in the checked host file.
+- For S16 the 60 unique sample names on the Figure 3 clinical sheet must also name expression columns and match retained nasal titles, including suffixes. All 15 participants have all four days. Every entry agrees with S1 for group, zero status and numeric value within 10⁻⁸ on the stored scale. S16 supplies no additional observations. The check uses the tabulated day labels and values, independent of the heatmap order.
+- The source reader preserves the original stored decimal text. A separate read with openpyxl 3.1.5 and an independent reconstruction from the host observation index, GEO labels and workbooks agreed on all matches. Neither check validates the original measurement itself.
+
+| RNA series | Submitted | Retained | Participants | Same-day RNA | Distinct participant-days | Strict RNA |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| [PBMC](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE253685) | 339 | 333 | 69 | 266 | 264 | 257 |
+| [Nasal epithelium](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE253686) | 297 | 284 | 71 | 284 | 284 | 284 |
+| Combined, counting subjects and visits once | 636 | 617 | 74 | 550 | 296 | 541 |
+
+Sixty-six participants contributed both tissues. Two repeated PBMC person-days account for four RNA records. Keep both records flagged per visit. The 67 day-5 PBMC records have no corresponding S1 column and receive no clinical value. The original [strict RNA rule](host-collection.md) requires a reference visit, two or more other visits and no repeated visit in the series for that person and tissue. It applies to the whole RNA trajectory before clinical matching. It removes nine matched RNA rows and retains a qualifying RNA draw for every clinical visit.
+
+| Study day | Both tissues, strict | PBMC only, strict | Nasal only, strict | Clinical visits | Strict RNA samples |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| −1 | 64 | 3 | 7 | 74 | 138 |
+| 1 | 59 | 3 | 12 | 74 | 133 |
+| 3 | 60 | 3 | 11 | 74 | 134 |
+| 7 | 62 | 3 | 9 | 74 | 136 |
+| Total | 245 | 12 | 39 | 296 | 541 |
+
+**Count once per clinical key.** The [day table](../catalog/walters-days.csv) counts RNA draws separately. Fifty-four participants have strict draws in both tissues at every measured day. The complete-case subset may differ from the full cohort. Neither completeness nor day alignment establishes freedom from selection bias.
+
+### Interpretation limits
+
+S1 labels the readout `40-Ct`. The article and [supplement, Figure S3](https://ftp.ebi.ac.uk/pub/databases/biostudies/S-EPMC/958/S-EPMC12375958/Files/NIHMS2097372-supplement-Supplemental_Methods_and_Figures.pdf#page=8) describe a normalized 40 − ΔCt. Preserve the source scale. The 128 nonzero entries include 16 at baseline. The 168 literal zeros have no verified interpretation as measured values, undetectable, untested or missing. Do not infer infection status, convert to copies per volume or treat 296 entries as 296 uncensored measurements. Figure 3A cites 69 participants. Its analysis set cannot be derived from the 74 rows by dropping zeros. Exact specimen times are unknown.
+
+The paper cites [NCT01971255](https://clinicaltrials.gov/study/NCT01971255), which ran in 2013–2015. [NCT03845231](https://clinicaltrials.gov/study/NCT03845231) and its [protocol](https://cdn.clinicaltrials.gov/large-docs/31/NCT03845231/Prot_SAP_000.pdf#page=1) fit the 2019 timing and protocol 19-I-0058. Registry enrollment of 82 is a different denominator. The candidate registration remains provisional and neither registration supplied a participant key. The [J013 bias judgment](../catalog/risk-of-bias.html#J013) applies to the mixed-group serum protein outcome. It does not grade this linkage or a new RNA analysis.
+
+## FLU010
+
+**Assay metadata reconciled. No verified clinical join.** [Thistlethwaite et al.](https://pubmed.ncbi.nlm.nih.gov/40966076/) report a principal single-cell comparison among placebo recipients. Vaccinated comparators and the two-arm [parent trial](https://clinicaltrials.gov/study/NCT03883113) have separate denominators. PCR area under the curve measures cumulative burden over a period. No amount at either RNA visit follows from that summary.
+
+| Source | What the audit verified | Limit |
+| --- | --- | --- |
+| [GSE299820](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE299820) and [PRJNA1276569](https://www.ebi.ac.uk/ena/browser/view/PRJNA1276569) | The 755 count columns each match a GEO record, BioSample, experiment and run. There are 299 placebo and 456 vaccine submissions. | One bulk release. No subject and visit translation. The [supplement](https://ars.els-cdn.com/content/image/1-s2.0-S2211124725010836-mmc1.pdf#page=10) totals 699 after quality checks. |
+| [Single-cell RNA](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1273890) | 44 records, 25 placebo and 19 vaccine. Among 22 distinct `isolate` labels, ten placebo and seven vaccine labels have exactly one record on each of days −1 and 28. Three labels occur at one visit and two have a repeated day. | Archive labels provide candidate pairs. The ten placebo labels agree numerically with Figure 1. This does not establish which records entered it. Tables S1 and S2 list 21 placebo and 11 vaccine samples. |
+| [Accessibility](https://www.ebi.ac.uk/ena/browser/view/PRJNA1276501) | 37 of 39 sample aliases also occur in single-cell RNA, agreeing on arm, day and isolate field. | This overlap is between assays. No bulk column exactly equals a single-cell sample alias. Different labels cannot rule out shared participants. |
+
+The [metadata check](../scripts/flu010_keys.py) reconciles NCBI SRA and [ENA](https://www.ebi.ac.uk/ena/browser/view/PRJNA1273890) on all 838 runs across these three projects. Among the 44 single-cell RNA records, the library field has 41 unique names. Every name occurs as a different record’s sample alias. Substituting library for sample would preserve the submitted arm and day on just ten records. Twelve disagree on arm only, twelve on day only and ten on both. These are different fields. The discrepancy is insufficient evidence of a sample swap.
+
+### What the author archive establishes
+
+The [Zenodo v1.0.0 code](https://doi.org/10.5281/zenodo.16618571) was inspected as text. Under `Vaccitech_Paper/`, lines 462–467 of `old/comparison_of_influenza_MAGICAL_results.R` contain six historical high or low comments matching six archive isolate codes. All six have one placebo sample at each time. The 12 aliquots match the list in `home/Bulk_RNA-Seq/11.compare_correlations_between_scRNA_and_naive.R`, line 116. That secondary list supports the sample correspondence only. The comments lack a verified final group assignment, measured amount or date. They are quarantined from the clinical tables. No category was inferred for any other record.
+
+The analysis requires inputs absent from the archive. `home/00.setup.R` refers to `Vaccitech_Original_Metadata_Sheet.csv` and `all_metadata_sheet.tsv`. `home/Overall_Metadata/01.generate_metadata_sheet.R` uses aliquot and subject fields, then a clinical subject and value. `home/extra_functions/bulk_RNA_analysis_helper.R` reads `bulk_RNA_viral_load.tsv` and selects `QPCRAUC`. Neither the [parent appendix](https://ars.els-cdn.com/content/image/1-s2.0-S2666524724000247-mmc1.pdf) nor the feature tables [S3](https://ars.els-cdn.com/content/image/1-s2.0-S2211124725010836-mmc2.xlsx) and [S4](https://ars.els-cdn.com/content/image/1-s2.0-S2211124725010836-mmc3.xlsx) supplied the missing translation. The related [cell annotations](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE306525) did not establish one either.
+
+[Dryad version 9](https://doi.org/10.5061/dryad.rr4xgxdgt) lists `admb.xlsx` as a microbiology workbook. The [directory](https://datadryad.org/api/v2/versions/333988/files) supplies the [expected length and hash](../data/review/history/2026-12-27.5/visits/clinical_listing.json). Its contents were unavailable under the repository’s [sign-in requirement](https://blog.datadryad.org/2026/12/18/bots-force-dryad-to-require-log-in-to-download-open-data/). Even a verified download would still require an explicit assay-to-clinical key.
+
+**What would resolve this** is an approved coded map from public sample or count-column to subject, period, day, arm and QC inclusion, with actual pairs and clarification of the library field. It must connect to a clinical table with the corresponding subject and visit, scale, units, and missing or censored result flags. Reproducing the course-level analysis additionally needs the final cumulative values and definitions. The private package includes an unsent request for those fields. The [C174 judgment](../catalog/risk-of-bias.html#C174) remains indeterminate.
 
 ## Duke DEE2
 
@@ -67,8 +125,8 @@ The [resource ledger](../catalog/linkage-series.csv) records the evidence, scope
 
 | Source | What was available | What would resolve the link |
 | --- | --- | --- |
-| [FLU010](https://pubmed.ncbi.nlm.nih.gov/40966076/) · P0013 | The main single-cell result is placebo only. The parent trial has both arms. Cumulative PCR burden and strata cannot substitute for an individual visit. The [clinical deposit](https://doi.org/10.5061/dryad.rr4xgxdgt) lists a microbiology workbook. Its contents could not be verified. | Permitted clinical table, subject translation, sampling times and actual assay pairs. Keep the [bulk and single-cell samples](../catalog/flu010-annotations.csv) separate. |
-| [NIH 2019 cohorts](https://pmc.ncbi.nlm.nih.gov/articles/PMC12375958/#F3) · P0016 | Peak nasal viral RNA is reported. Data file S16 was unavailable for verification. The two tissues share participants. | Inspect the original individual file and establish whether it supplies serial values or a peak, identifiers, units and times. Count a clinical observation once across tissues. |
+| [FLU010](#flu010) · P0013 | Record-level RNA and companion assay metadata, a historical subset and a clinical file listing | Approved clinical table, coded participant and visit translation, final QC list and documented pairs. |
+| [Walters 2025](#walters-2025) · P0016 | Participant and day links verified | Clarify scale and zero coding, actual collection times and the Figure 3A subset. |
 | [Oxford](https://pmc.ncbi.nlm.nih.gov/articles/PMC3369564/#CIS327TB1) · P0005 | Daily quantities use volunteer numbers. The expression study uses letters and an any-shedding flag. | A documented number-to-letter map, visit definitions and an explanation of blank titer cells. |
 | [Muller](https://pmc.ncbi.nlm.nih.gov/articles/PMC5465537/#Fig1) · P0006 | Clinical heatmap rows have no participant codes. Sample and symptom workbooks carry no corresponding quantitative column. | A keyed daily virology file. Do not match by symptom profile. |
 | [Imperial](https://zenodo.org/records/19682965) · P0008 and P0012 | The integrated file requires authorization. Exposure, detection and plotted trajectories do not resolve the blood sample map. | An approved clinical file with parent trial, person, compartment, units and time. |
@@ -97,6 +155,7 @@ The [freeze](../data/review/history/2026-12-27.4/linkage/freeze.json) pins the u
 ```sh
 python3 scripts/build.py --check
 python3 -m unittest discover -s tests -p 'test_linkage.py'
+python3 -m unittest discover -s tests -p 'test_visits.py'
 python3 scripts/verify_manifest.py
 ```
 
@@ -114,9 +173,35 @@ python scripts/linkage_data.py --inputs .work/linkage-inputs --verify \
 
 Omit `--fetch` for a provisioned cache. The verifier re-extracts the tables, joins them, checks the [aggregate report](../data/review/history/2026-12-27.4/linkage/results.json) and compares every private file byte for byte. It never edits the host file. The optional `python scripts/linkage_screen.py --evidence .work/screen-evidence` separately checks archived source material supplied by the custodian under its SHA-256 filenames. Public aggregate replay cannot independently verify the private clinical cells, PDF interpretation or access terms.
 
+### Replaying the visit review
+
+The [visit freeze](../data/review/history/2026-12-27.5/visits/freeze.json) adds [16 pinned input files or metadata projections](../data/review/history/2026-12-27.5/visits/files.csv), [14 supporting source receipts](../data/review/history/2026-12-27.5/visits/support.csv) and a [new aggregate result](../data/review/history/2026-12-27.5/visits/results.json). It updates only the [two study findings](../data/review/history/2026-12-27.5/visits/studies.csv) and [six resource findings](../data/review/history/2026-12-27.5/visits/findings.csv). The archived first pass stays unchanged.
+
+After the prior linkage build, use separate owner-only paths. The second command compares a fresh reconstruction against every output byte. Omit `--fetch` for a previously populated input folder. The code requires the original, checked `SHA256SUMS` for the prior private package.
+
+```sh
+umask 077
+python scripts/visit_data.py --inputs .work/visit-inputs --fetch \
+  --collection .work/collection --first .work/build-first \
+  --previous .work/links --out .work/visit-links
+python scripts/visit_data.py --inputs .work/visit-inputs --verify \
+  --collection .work/collection --first .work/build-first \
+  --previous .work/links --out .work/visit-links
+```
+
+The [source reader](../scripts/visit_sources.py) sorts ENA reports by run. It uses the direct BioProject links to BioSample and filters SRA experiment packages to each exact project. The input hashes for those responses cover field projections sorted by accession. Original GEO files, supplements and the author archive use the downloaded bytes. Two independent downloads reproduced all 16 hashes. The clinical workbook on Dryad is outside this fetch. The public [consistency checks](../scripts/visit_report.py) use aggregate data only.
+
+### Using the combined private output
+
 | Private output | Safe use |
 | --- | --- |
 | `collection_links.csv` | One row per `POLIS.h5ad` observation, same order. Join on unique `sample_key`. Empty episode or clinical keys indicate no verified link at that level. |
+| `walters_series.csv` | One clinical row per person and day. Preserve the raw string, zero flag and tissue-specific strict sample keys. A pair of tissue keys still represents one observation. The `complete_both_strict` flag marks all 216 visits for the 54 people with both tissues on all four days. |
+| `walters_samples.csv` | All 617 RNA records, including flagged repeats and day 5 without a clinical result. |
+| `walters_strict_pairs.csv` | 541 RNA rows with matched visits. Count by `clinical_key` for unique clinical observations. |
+| `flu010_assays.csv` | 799 submitted RNA records with verified archive fields. No clinical values or inferred subjects. |
+| `flu010_excluded_comments.csv` | Quarantined historical notes. Exclude every row from analysis. |
+| `flu010_request.md` and `walters_request.md` | Unsent drafts for clinical key and measurement clarification. |
 | `duke_series.csv` | Each `episode_key` and `clinical_day` occurs once. Includes every unmatched day, the source string, a qualifier and separate numeric and bound fields. |
 | `duke_schedule.csv` | Each `sample_key` and `clinical_key` occurs at most once. Use `relation` to distinguish follow-up and reference draws. Joining two repeated tables on participant alone multiplies rows. |
 | `duke_releases.csv` | Within each accession, `source_sample` identifies the original record. Keep original visit labels even if nominal hours differ. |

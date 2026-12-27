@@ -1,0 +1,292 @@
+{
+  "collection": {
+    "rows": 5541,
+    "series": {
+      "E-MTAB-13038": {
+        "rows": 119,
+        "no_verified_series": 119
+      },
+      "GSE102012": {
+        "rows": 384,
+        "no_verified_series": 384
+      },
+      "GSE107990": {
+        "rows": 671,
+        "no_verified_series": 671
+      },
+      "GSE117580": {
+        "rows": 96,
+        "no_verified_series": 96
+      },
+      "GSE118223": {
+        "rows": 414,
+        "no_verified_series": 414
+      },
+      "GSE120717": {
+        "rows": 105,
+        "no_verified_series": 105
+      },
+      "GSE120718": {
+        "rows": 54,
+        "no_verified_series": 54
+      },
+      "GSE175551": {
+        "rows": 135,
+        "no_verified_series": 135
+      },
+      "GSE211368": {
+        "rows": 100,
+        "no_verified_series": 100
+      },
+      "GSE217770": {
+        "rows": 301,
+        "no_verified_series": 301
+      },
+      "GSE223316": {
+        "rows": 240,
+        "no_verified_series": 240
+      },
+      "GSE230494": {
+        "rows": 42,
+        "no_verified_series": 42
+      },
+      "GSE253685": {
+        "rows": 333,
+        "episode_only": 67,
+        "study_day": 266
+      },
+      "GSE253686": {
+        "rows": 284,
+        "study_day": 284
+      },
+      "GSE52005": {
+        "rows": 140,
+        "no_verified_series": 140
+      },
+      "GSE61754": {
+        "rows": 86,
+        "no_verified_series": 86
+      },
+      "GSE73072": {
+        "rows": 1700,
+        "episode_only": 203,
+        "followup_schedule": 118,
+        "no_verified_series": 1345,
+        "reference_day": 34
+      },
+      "GSE74975": {
+        "rows": 229,
+        "no_verified_series": 229
+      },
+      "GSE90732": {
+        "rows": 108,
+        "no_verified_series": 108
+      }
+    },
+    "relation": {
+      "episode_only": 270,
+      "followup_schedule": 118,
+      "no_verified_series": 4569,
+      "reference_day": 34,
+      "study_day": 550
+    },
+    "exposure": {
+      "controlled infection group": 3179,
+      "vaccination group": 2362
+    }
+  },
+  "duke": {
+    "aliases": {
+      "GSE17156": {
+        "identical_array": 34
+      },
+      "GSE30550": {
+        "episode_only": 1,
+        "identical_array": 267
+      },
+      "GSE52428": {
+        "identical_array": 267
+      },
+      "HR-VILAGE-3K3M": {
+        "mirror_geo_key": 355
+      }
+    },
+    "clinical_rows": 170,
+    "complete_followup": 16,
+    "early_baseline_visits": {
+      "hour -23": 16,
+      "hour 0": 1
+    },
+    "followup": {
+      "below_limit": 85,
+      "reported": 33
+    },
+    "followup_episodes": 17,
+    "followup_reported_episodes": 13,
+    "labels": 17,
+    "observed": {
+      "below_limit": 85,
+      "not_detected": 51,
+      "reported": 34
+    },
+    "offsets": {
+      "-2": 118
+    },
+    "paired": 152,
+    "reference": {
+      "not_detected": 34
+    },
+    "unpaired": {
+      "not_detected": 17,
+      "reported": 1
+    },
+    "with_reported": 13
+  },
+  "vaccine": {
+    "followup": 492,
+    "rna_samples": 82,
+    "status": {
+      "above_floor": 284,
+      "below_floor_review": 1,
+      "floor_code": 207
+    },
+    "visits": 164
+  },
+  "walters": {
+    "series": {
+      "GSE253685": {
+        "submitted": 339,
+        "retained": 333,
+        "people": 69,
+        "day_pairs": 266,
+        "distinct_days": 264,
+        "replicate_rows": 4,
+        "strict_pairs": 257,
+        "strict_people": 67
+      },
+      "GSE253686": {
+        "submitted": 297,
+        "retained": 284,
+        "people": 71,
+        "day_pairs": 284,
+        "distinct_days": 284,
+        "replicate_rows": 0,
+        "strict_pairs": 284,
+        "strict_people": 71
+      }
+    },
+    "people": 74,
+    "clinical_visits": 296,
+    "arms": {
+      "Unvaccinated": 37,
+      "Vaccinated": 37
+    },
+    "retained": 617,
+    "day_pairs": 550,
+    "strict_pairs": 541,
+    "shared_people": 66,
+    "complete_both_strict": 54,
+    "observed": {
+      "reported_nonzero": 128,
+      "zero_unresolved": 168
+    },
+    "s16_checks": 60,
+    "s16_people": 15,
+    "days": [
+      {
+        "study_day": -1,
+        "clinical_visits": 74,
+        "reported_nonzero": 16,
+        "zero_unresolved": 58,
+        "retained_rna": 140,
+        "study_day_matches": 140,
+        "strict_pairs": 138,
+        "both_strict": 64,
+        "pbmc_only_strict": 3,
+        "nasal_only_strict": 7
+      },
+      {
+        "study_day": 1,
+        "clinical_visits": 74,
+        "reported_nonzero": 60,
+        "zero_unresolved": 14,
+        "retained_rna": 135,
+        "study_day_matches": 135,
+        "strict_pairs": 133,
+        "both_strict": 59,
+        "pbmc_only_strict": 3,
+        "nasal_only_strict": 12
+      },
+      {
+        "study_day": 3,
+        "clinical_visits": 74,
+        "reported_nonzero": 38,
+        "zero_unresolved": 36,
+        "retained_rna": 137,
+        "study_day_matches": 137,
+        "strict_pairs": 134,
+        "both_strict": 60,
+        "pbmc_only_strict": 3,
+        "nasal_only_strict": 11
+      },
+      {
+        "study_day": 5,
+        "clinical_visits": 0,
+        "reported_nonzero": 0,
+        "zero_unresolved": 0,
+        "retained_rna": 67,
+        "study_day_matches": 0,
+        "strict_pairs": 0,
+        "both_strict": 0,
+        "pbmc_only_strict": 0,
+        "nasal_only_strict": 0
+      },
+      {
+        "study_day": 7,
+        "clinical_visits": 74,
+        "reported_nonzero": 14,
+        "zero_unresolved": 60,
+        "retained_rna": 138,
+        "study_day_matches": 138,
+        "strict_pairs": 136,
+        "both_strict": 62,
+        "pbmc_only_strict": 3,
+        "nasal_only_strict": 9
+      }
+    ]
+  },
+  "flu010": {
+    "bulk_columns": 755,
+    "single_records": 44,
+    "atac_records": 39,
+    "confirmed_run_records": 838,
+    "bulk_arms": {
+      "PLACEBO": 299,
+      "MVA-NP+M1": 456
+    },
+    "single_arms": {
+      "PLACEBO": 25,
+      "MVA-NP+M1": 19
+    },
+    "single_labels": {
+      "total": 22,
+      "one_each_placebo": 10,
+      "one_visit": 3,
+      "one_each_vaccine": 7,
+      "with_repeated_day": 2
+    },
+    "single_atac_shared_aliases": 37,
+    "bulk_single_shared_aliases": 0,
+    "distinct_libraries": 41,
+    "own_library_matches": 0,
+    "library_as_alias": {
+      "same_arm_day": 10,
+      "different_both": 10,
+      "different_arm": 12,
+      "different_day": 12
+    },
+    "historical_comments": 6,
+    "listed_samples": 12,
+    "confirmed_clinical_links": 0
+  }
+}

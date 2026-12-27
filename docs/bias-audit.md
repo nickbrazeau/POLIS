@@ -64,7 +64,7 @@ Join item and line number to the [evidence index](../catalog/bias-evidence.csv).
 
 ### Omics metadata checks
 
-The later [clinical linkage review](linkage.md) extends the original annotation screen to all registered records. It verified serial titers for the 17 DEE2 participants, with approximate schedules only. A separate vaccine study has baseline RNA and later shedding. The original exact-visit flag stays negative. No bias grade changed.
+The [clinical linkage review](linkage.md) verified serial titers for 17 DEE2 participants on approximate schedules. It later established same-day linkage for the two Walters releases. A separate vaccine study has baseline RNA and later shedding. The original annotation-only archive stays unchanged. The current same-visit flag is positive for Walters only. No common timestamp or new bias grade follows from the links. FLU010’s older comment labels are excluded.
 
 For [the four FLU010 BioProjects](../catalog/flu010-annotations.csv) we queried NCBI ELink from BioProject to BioSample, took the direct `bioproject_biosample` relation and retrieved BioSample XML in groups of up to 150. We checked IDs for completeness and duplicates within each project. Each attribute was counted at most once per record. The inspection included every title value, even when the attribute appeared twice. We tabulated treatment and time labels where available. The [aggregate metadata record](../data/review/history/2026-12-27.3/bias/supplement/metadata.json) gives fields, counts, acquisition times and hashes of the XML responses and linked-record lists. It also identifies the supplementary PDF and code version.
 

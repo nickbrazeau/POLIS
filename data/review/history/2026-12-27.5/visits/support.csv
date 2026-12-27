@@ -1,0 +1,15 @@
+study_ids,scope,url,retrieved_utc,bytes,sha256
+P0016,Author manuscript and supplementary file inventory,https://pmc-oa-opendata.s3.amazonaws.com/PMC12375958.1/PMC12375958.1.xml,2026-12-27T15:22:33+00:00,154191,6c049018d9b356baafe3a18de87e765e5f33a1c85dbe4682389bd71aa0f13798
+P0016,BioStudies supplement file listing,https://www.ebi.ac.uk/biostudies/api/v1/studies/S-EPMC12375958,2026-12-27T17:14:45+00:00,13908,07131403634c91949904fd01a576bf303f7e272f144547d03db637797f98a2c5
+P0016,Supplementary Figure S3 and measurement scale,https://ftp.ebi.ac.uk/pub/databases/biostudies/S-EPMC/958/S-EPMC12375958/Files/NIHMS2097372-supplement-Supplemental_Methods_and_Figures.pdf,2026-12-27T17:17:28+00:00,1853187,148cbe25cb184669cb8ca7c8d0666f08268c3d2b594b91d04974fa05b5215bc7
+P0016,Cited registration and dates,https://clinicaltrials.gov/api/v2/studies/NCT01971255,2026-12-27T17:14:46+00:00,33935,ef0eb0ca085529e6f9d3238db1ce205ee837b419bbf0ea7cf106fb6f94713c29
+P0016,Candidate registration with matching protocol and dates,https://clinicaltrials.gov/api/v2/studies/NCT03845231,2026-12-27T17:44:19+00:00,17193,4540b4f1cceb7331a6881906ee43dcdf7e3e5e569f3d212040f249b2dda2bbe7
+P0013,Supplementary Tables S1 and S2 with analysis totals,https://ars.els-cdn.com/content/image/1-s2.0-S2211124725010836-mmc1.pdf,2026-12-27T14:42:56+00:00,4944023,052d2444538537c3a9fa039e5dd53537e4f60555a141dcf07a90776679c4b4ad
+P0013,"Table S3, feature results",https://ars.els-cdn.com/content/image/1-s2.0-S2211124725010836-mmc2.xlsx,2026-12-27T17:25:48+00:00,2065214,e543a7de229166c4da183906063eee16c93f13727356dcf873854dcd95187e26
+P0013,"Table S4, feature results",https://ars.els-cdn.com/content/image/1-s2.0-S2211124725010836-mmc3.xlsx,2026-12-27T17:25:48+00:00,67472,a909a6d1aa1eaaf260b331d51231b89a0e7f7a2454434cb5163f38639fed81df
+P0013,FLU010 trial registration and outcomes,https://clinicaltrials.gov/api/v2/studies/NCT03883113,2026-12-27T17:14:46+00:00,83330,ede5e58ae81631275801a5664576c02ea31eef6f16721eb94ed607fe3bdf7ec8
+P0013,"Parent trial appendix, protocol and statistical plan",https://ars.els-cdn.com/content/image/1-s2.0-S2666524724000247-mmc1.pdf,2026-12-27T17:24:09+00:00,5023041,700cb450db6f331f7c576300ccd941280b3d0d45bde7350214342bdcb1e2e6ef
+P0013,"Related cell annotations, assessed separately",https://ftp.ncbi.nlm.nih.gov/geo/series/GSE306nnn/GSE306525/suppl/GSE306525_cell_annotations.tsv.gz,2026-12-27T17:29:51+00:00,30432415,caf2e2cfaeac5be463caf2ed4f12eec07512568f46b1971d6a5e417ca1b1558d
+P0013,Dryad v9 file list and checksums only,https://datadryad.org/api/v2/versions/333988/files,2026-12-27T17:14:48+00:00,9564,0c4a56ad98a8fd651bc70bf277a3a113b9ddeb777a61728d096e3d1182720e0f
+P0013,Dryad study and associated article metadata,https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.rr4xgxdgt,2026-12-27T17:14:47+00:00,3884,8456754d7e73df199dbb6e6dd58b8e7e0e4e1f02671b880086dc26d3a747e7f7
+P0013,Public author code record and release,https://zenodo.org/api/records/16618571/versions/latest,2026-12-27T17:14:47+00:00,4196,54b45751e3310a4f7e073895da0a51e9b3ba1c40e3a446e9d20fa1b2b0ac7e01

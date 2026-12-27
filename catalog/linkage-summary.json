@@ -5,10 +5,11 @@
       "vaccination group": 2362
     },
     "relation": {
-      "episode_only": 203,
+      "episode_only": 270,
       "followup_schedule": 118,
-      "no_verified_series": 5186,
-      "reference_day": 34
+      "no_verified_series": 4569,
+      "reference_day": 34,
+      "study_day": 550
     },
     "rows": 5541,
     "series": {
@@ -61,12 +62,13 @@
         "rows": 42
       },
       "GSE253685": {
-        "no_verified_series": 333,
-        "rows": 333
+        "episode_only": 67,
+        "rows": 333,
+        "study_day": 266
       },
       "GSE253686": {
-        "no_verified_series": 284,
-        "rows": 284
+        "rows": 284,
+        "study_day": 284
       },
       "GSE52005": {
         "no_verified_series": 140,
@@ -140,10 +142,44 @@
     },
     "with_reported": 13
   },
-  "edition": "2026-12-27.4",
+  "edition": "2026-12-27.5",
   "exact_same_time_pairs": 0,
-  "interpretation": "Only nominal pairings for DEE2. Baseline vaccine RNA is separate. Unresolved links are not negative tests.",
-  "linked_collection_rows": 355,
+  "flu010": {
+    "atac_records": 39,
+    "bulk_arms": {
+      "MVA-NP+M1": 456,
+      "PLACEBO": 299
+    },
+    "bulk_columns": 755,
+    "bulk_single_shared_aliases": 0,
+    "confirmed_clinical_links": 0,
+    "confirmed_run_records": 838,
+    "distinct_libraries": 41,
+    "historical_comments": 6,
+    "library_as_alias": {
+      "different_arm": 12,
+      "different_both": 10,
+      "different_day": 12,
+      "same_arm_day": 10
+    },
+    "listed_samples": 12,
+    "own_library_matches": 0,
+    "single_arms": {
+      "MVA-NP+M1": 19,
+      "PLACEBO": 25
+    },
+    "single_atac_shared_aliases": 37,
+    "single_labels": {
+      "one_each_placebo": 10,
+      "one_each_vaccine": 7,
+      "one_visit": 3,
+      "total": 22,
+      "with_repeated_day": 2
+    },
+    "single_records": 44
+  },
+  "interpretation": "Walters links by study day. DEE2 uses nominal schedules. No common timestamp was verified. Baseline vaccine RNA is separate. Unresolved links are not negative tests.",
+  "linked_collection_rows": 972,
   "private_values_in_public_files": false,
   "scope": {
     "additional_citation_tokens": 73,
@@ -212,7 +248,8 @@
       "main": 30,
       "registry": 3,
       "supplement": 0
-    }
+    },
+    "visit_support_files": 14
   },
   "vaccine": {
     "followup": 492,
@@ -223,5 +260,108 @@
       "floor_code": 207
     },
     "visits": 164
+  },
+  "walters": {
+    "arms": {
+      "Unvaccinated": 37,
+      "Vaccinated": 37
+    },
+    "clinical_visits": 296,
+    "complete_both_strict": 54,
+    "day_pairs": 550,
+    "days": [
+      {
+        "both_strict": 64,
+        "clinical_visits": 74,
+        "nasal_only_strict": 7,
+        "pbmc_only_strict": 3,
+        "reported_nonzero": 16,
+        "retained_rna": 140,
+        "strict_pairs": 138,
+        "study_day": -1,
+        "study_day_matches": 140,
+        "zero_unresolved": 58
+      },
+      {
+        "both_strict": 59,
+        "clinical_visits": 74,
+        "nasal_only_strict": 12,
+        "pbmc_only_strict": 3,
+        "reported_nonzero": 60,
+        "retained_rna": 135,
+        "strict_pairs": 133,
+        "study_day": 1,
+        "study_day_matches": 135,
+        "zero_unresolved": 14
+      },
+      {
+        "both_strict": 60,
+        "clinical_visits": 74,
+        "nasal_only_strict": 11,
+        "pbmc_only_strict": 3,
+        "reported_nonzero": 38,
+        "retained_rna": 137,
+        "strict_pairs": 134,
+        "study_day": 3,
+        "study_day_matches": 137,
+        "zero_unresolved": 36
+      },
+      {
+        "both_strict": 0,
+        "clinical_visits": 0,
+        "nasal_only_strict": 0,
+        "pbmc_only_strict": 0,
+        "reported_nonzero": 0,
+        "retained_rna": 67,
+        "strict_pairs": 0,
+        "study_day": 5,
+        "study_day_matches": 0,
+        "zero_unresolved": 0
+      },
+      {
+        "both_strict": 62,
+        "clinical_visits": 74,
+        "nasal_only_strict": 9,
+        "pbmc_only_strict": 3,
+        "reported_nonzero": 14,
+        "retained_rna": 138,
+        "strict_pairs": 136,
+        "study_day": 7,
+        "study_day_matches": 138,
+        "zero_unresolved": 60
+      }
+    ],
+    "observed": {
+      "reported_nonzero": 128,
+      "zero_unresolved": 168
+    },
+    "people": 74,
+    "retained": 617,
+    "s16_checks": 60,
+    "s16_people": 15,
+    "series": {
+      "GSE253685": {
+        "day_pairs": 266,
+        "distinct_days": 264,
+        "people": 69,
+        "replicate_rows": 4,
+        "retained": 333,
+        "strict_pairs": 257,
+        "strict_people": 67,
+        "submitted": 339
+      },
+      "GSE253686": {
+        "day_pairs": 284,
+        "distinct_days": 284,
+        "people": 71,
+        "replicate_rows": 0,
+        "retained": 284,
+        "strict_pairs": 284,
+        "strict_people": 71,
+        "submitted": 297
+      }
+    },
+    "shared_people": 66,
+    "strict_pairs": 541
   }
 }

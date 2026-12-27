@@ -414,7 +414,9 @@ def evidence_summary(d):
            f"{d['bias_review']['other']['reports']} separate checks. None met the low-risk criteria. "
            "The [group review](catalog/result-groups.csv) separates the selected result from the trial design. "
            "The [FLU010 primary single-cell analysis](catalog/risk-of-bias.html#C174) uses placebo recipients.",
-           "**[Viral load and host RNA](catalog/linkage.html)** · The 17 Duke DEE2 participants have 355 RNA samples and 170 daily titer results. "
+           "**[Viral load and host RNA](catalog/linkage.html)** · Walters has 74 participants and [296 clinical visits](catalog/walters-days.csv) linked by study day to 541 RNA samples passing the strict filter. "
+           "Zero coding and measurement scale need clarification. FLU010 lacks a verified clinical key. "
+           "Duke DEE2 has 17 participants, 355 RNA samples and 170 daily titer results. "
            "Of 118 scheduled follow-up pairs, 33 have numeric titers and 85 have upper limits. No common specimen time was verified. "
            "A separate vaccine study links baseline nasal RNA to later shedding in 82 people. "
            "[Study ledger](catalog/linkage-records.csv) · [Resources](catalog/linkage-series.csv) · [Methods and restrictions](docs/linkage.md)"]

@@ -1,5 +1,11 @@
 # Release history
 
+## 2026-12-27.5 · Resolve Walters study days and reconcile FLU010 assay records
+
+- Verify [296 clinical visits in Walters](docs/linkage.md#walters-2025) across 74 participants. Link 550 RNA samples by study day and retain 541 under the original strict filter. [Count each visit once](catalog/walters-days.csv) across tissues. Preserve ambiguous zeros and leave day 5 unassigned.
+- Reconcile the [FLU010 records](docs/linkage.md#flu010) across GEO, BioSample, SRA and ENA. Keep the 755 bulk columns, 44 single-cell RNA samples and 39 accessibility records separate. Exclude older comment labels and document the missing clinical and final sample keys.
+- Update the [linkage explorer](catalog/linkage.html) and [controlled inventory](catalog/viral-load.md). Leave the original expression file, Duke and vaccine data, eligibility, bias judgments and benchmarks unchanged. Public evidence remains aggregate only.
+
 ## 2026-12-27.4 · Link reported viral measurements to host RNA
 
 - Add an [offline search](catalog/linkage.html) with dispositions for [1,215 record IDs](catalog/linkage-records.csv) and [215 resources](catalog/linkage-series.csv). Distinguish direct checks from metadata screens and record the missing evidence.

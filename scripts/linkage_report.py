@@ -15,6 +15,7 @@ import re
 from catalog import DATA, ROOT, public_url, plain_cell, require
 from linkage_sources import ARRAYS, BASE, csv_rows, manifest, unique
 import linkage_screen as screen
+import visit_report as visits
 from screening import as_csv
 
 EDITION = BASE.parent.name
@@ -33,8 +34,8 @@ ANCILLARY = {
     '10.5281/zenodo.14719593': 'P0632',
     '10.5281/zenodo.15224712': 'P0632',
 }
-CLINICAL = {'GSE73072': 'P0001', 'GSE159884': 'P0552'}
-POSITIVE = {'Linked series', 'Linked subset', 'Vaccine follow-up'}
+CLINICAL = {'GSE73072': 'P0001', 'GSE159884': 'P0552', 'GSE253685': 'P0016', 'GSE253686': 'P0016'}
+POSITIVE = {'Linked series', 'Linked subset', 'Vaccine follow-up', 'Linked by study day'}
 INPUTS = {
     'lock.json',
     'results.json',
@@ -221,8 +222,14 @@ def reconcile(tables, result):
         and sum(totals.values()) == col['rows'] == 5541
         and controlled == col['exposure']['controlled infection group'] == 3179
         and sum(col['exposure'].values()) == col['rows']
-        and all(int(r['host_rows']) == assert_series.get(k, {}).get('rows', 0) for k, r in control.items())
-        and all(r['verified_numeric_visit_link'] == 'no' for r in control.values()),
+        and all(
+            int(r['host_rows']) == assert_series.get(k, {}).get('rows', 0) for k, r in control.items()
+        )
+        and all(
+            r['verified_numeric_visit_link'] == ('yes' if k in {visits.PBMC, visits.NASAL} else 'no')
+            for k, r in control.items()
+        )
+        and {visits.PBMC, visits.NASAL} <= control.keys(),
         'Expression inventory or exact visit status changed',
     )
     require(
@@ -271,7 +278,8 @@ def conclusions(name, key, universe, needed):
     fields = (key, 'disposition', 'finding', 'source') + (
         ('locator', 'next_check') if key == 'accession' else ()
     )
-    for r in rows:
+    revised = register(visits.BASE / (name + '.csv'))
+    for r in rows + revised:
         require(
             tuple(r) == fields
             and r['disposition']
@@ -280,7 +288,7 @@ def conclusions(name, key, universe, needed):
             and r.get('locator', True),
             'Malformed clinical evidence finding',
         )
-    return items
+    return visits.overlay(name, key, items, revised)
 
 
 def check_sources(tables, by):
@@ -383,6 +391,8 @@ def resources(tables, by, result, addresses):
                 linked_rows=n.get('rows', 0) - n.get('no_verified_series', 0),
                 followup_pairs=n.get('followup_schedule', 0),
                 reference_pairs=n.get('reference_day', 0),
+                study_day_pairs=n.get('study_day', 0),
+                strict_day_pairs=result['walters']['series'].get(a, {}).get('strict_pairs', 0),
                 exact_pairs=0,
                 ancillary_baselines=result['vaccine']['rna_samples'] if a == 'GSE159884' else 0,
                 finding=proof['finding'],
@@ -457,16 +467,16 @@ def records(tables, by, addresses, series):
             elif clinical:
                 message = 'A virology or assay term was present. A corresponding coded human RNA series was not established.'
             else:
-                message = (
-                    'No verified pairing in the screened material. The available record may be incomplete.'
-                )
+                message = 'No verified pairing in the screened material. The available record may be incomplete.'
             proof = dict(disposition='Record screen', finding=message, source=r['url'])
             evidence = 'Record screen'
-        linked = next((a for a, p in CLINICAL.items() if p == k), '')
-        require(not linked or linked in refs, 'Clinical accession and study ID disagree')
+        linked = '|'.join(sorted(a for a, p in CLINICAL.items() if p == k))
+        require(split(linked) <= set(refs), 'Clinical accession and study ID disagree')
         pmids = {x['record'].split()[-1] for x in items if x['record'].startswith('PubMed ')}
         pmids.update(
-            tables['additional-inclusions'][x['record']]['pmid'] for x in items if x['kind'] == 'supplement'
+            tables['additional-inclusions'][x['record']]['pmid']
+            for x in items
+            if x['kind'] == 'supplement'
         )
         output.append(
             dict(
@@ -494,6 +504,7 @@ def assemble(tables, lock):
     by, report = coverage(tables, register(BASE / 'screen.csv'))
     result = read_json('results.json')
     reconcile(tables, result)
+    result = visits.updated(result, json.loads((visits.BASE / 'results.json').read_text()))
     require(
         lock['series_sha256'] == tables['viral-load']['GSE73072']['annotation_sha256'],
         'The prior audit and current source file differ',
@@ -516,22 +527,24 @@ def assemble(tables, lock):
     )
     require(
         sum(r['collection_rows'] for r in series) == result['collection']['rows']
-        and linked == 355
+        and linked == 972
+        and sum(r['study_day_pairs'] for r in series) == 550
+        and sum(r['strict_day_pairs'] for r in series) == 541
         and sum(r['followup_pairs'] for r in series) == 118
         and sum(r['reference_pairs'] for r in series) == 34
         and sum(r['ancillary_baselines'] for r in series) == 82
         and {r['accession']: r['linked_study'] for r in series if r['linked_study']} == CLINICAL
-        and {r['linked_accession']: r['polis_id'] for r in studies if r['linked_accession']} == CLINICAL,
+        and {a: r['polis_id'] for r in studies for a in split(r['linked_accession'])} == CLINICAL,
         'Inconsistent public clinical linkage totals',
     )
     summary = dict(
-        edition=EDITION,
+        edition=visits.EDITION,
         scope=report,
         **result,
         linked_collection_rows=linked,
         exact_same_time_pairs=0,
         private_values_in_public_files=False,
-        interpretation='Only nominal pairings for DEE2. Baseline vaccine RNA is separate. Unresolved links are not negative tests.',
+        interpretation='Walters links by study day. DEE2 uses nominal schedules. No common timestamp was verified. Baseline vaccine RNA is separate. Unresolved links are not negative tests.',
     )
     return studies, series, summary
 
@@ -539,7 +552,22 @@ def assemble(tables, lock):
 def html(studies, series, summary):
     text = (ROOT / 'templates/linkage.html').read_text(encoding='utf-8')
     payload = json.dumps(dict(studies=studies, series=series), ensure_ascii=False, separators=(',', ':'))
+    day_rows = []
+    for row in summary['walters']['days']:
+        if not row['clinical_visits']:
+            continue
+        day = str(row['study_day']).replace('-', '−')
+        both = row['both_strict']
+        nasal = row['nasal_only_strict']
+        blood = row['pbmc_only_strict']
+        day_rows.append(
+            f'<div class="day"><b>Day {day}</b>'
+            f'<div class="strip" aria-hidden="true"><span class="a" style="flex:{both}"></span>'
+            f'<span class="c" style="flex:{nasal}"></span><span class="d" style="flex:{blood}"></span></div>'
+            f'<span><strong>{both}</strong> / {nasal} / {blood}</span></div>'
+        )
     values = {
+        'DAYS': ''.join(day_rows),
         'LICENSE': (ROOT / 'LICENSES/MIT.txt').read_text(encoding='utf-8'),
         'EDITION': escape(summary['edition']),
         'DATA': payload.replace('<', r'\u003c').replace('>', r'\u003e').replace('&', r'\u0026'),
@@ -555,10 +583,13 @@ def html(studies, series, summary):
 
 def products(snapshot, out):
     lock = frozen(snapshot)
+    supported = visits.evidence(snapshot)
     studies, series, summary = assemble(inputs(out), lock)
+    summary['scope']['visit_support_files'] = supported
     return {
         'catalog/linkage-records.csv': csv_text(studies),
         'catalog/linkage-series.csv': csv_text(series),
+        'catalog/walters-days.csv': csv_text(summary['walters']['days']),
         'catalog/linkage-summary.json': json.dumps(summary, sort_keys=True, ensure_ascii=False, indent=2)
         + '\n',
         'catalog/linkage.html': html(studies, series, summary),

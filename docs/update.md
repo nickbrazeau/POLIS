@@ -25,7 +25,7 @@ python3 -m venv .venv
 
 ### Clinical linkage
 
-The public build verifies [screen coverage and aggregate linkage](linkage.md) offline. Keep `linkage_version` separate from the original outcome appraisal. The private linkage verifier takes the corresponding host collection and first source map, checks their hashes, and requires a new output directory for a fresh build. Do not add private files to a public refresh. Any new clinical key, release, meaning of a laboratory field or day alignment requires a new version and a fresh reconciliation.
+The public build verifies [screen coverage and aggregate linkage](linkage.md) offline. The snapshot preserves the first `linkage_version` and a separate `visit_version` for the Walters and FLU010 follow-up. Neither replaces the outcome appraisal. The private replays require the corresponding host collection and first source map, then the previously verified linkage folder. Check each stage into a new owner-only destination. Keep private files out of the public refresh. A new clinical key, release, interpretation or day alignment requires a new version and reconciliation.
 
 ### Focused editions
 

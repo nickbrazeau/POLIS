@@ -38,7 +38,14 @@ header a:hover{text-decoration:underline}
 .hero{display:grid;grid-template-columns:1.1fr 1fr;gap:5%;align-items:center;padding:36px 0 34px}
 .lede{font-size:1.06rem;max-width:54ch}
 .sub,.key{margin-top:12px;max-width:86ch}
-figure{background:#eff5ef;border:1px solid #cfddd4;border-radius:5px;padding:21px 23px 18px}
+.visual{min-width:0;background:#eff5ef;border:1px solid #cfddd4;border-radius:5px;padding:21px 23px 18px}
+.visual .switch{margin-bottom:16px}
+.visual .switch button{font-size:.87rem;padding:6px 14px;min-height:36px}
+.day{display:grid;grid-template-columns:3.7rem 1fr 5.2rem;align-items:center;gap:6px;font-size:.85rem;font-variant-numeric:tabular-nums}
+.day>span{text-align:right}
+.day .strip{height:15px;gap:1px}
+.legend{display:flex;flex-wrap:wrap;gap:4px 11px;margin:10px 0 8px;font-size:.8rem}
+.legend i{display:inline-block;width:10px;height:10px;margin-right:4px;border-radius:2px}
 .stat{margin-top:15px;gap:0 10px;font-size:.9rem}
 .stat b{font-variant-numeric:tabular-nums}
 .strip{display:flex;gap:3px;height:27px;margin:6px 0;overflow:hidden}
@@ -46,7 +53,7 @@ figure{background:#eff5ef;border:1px solid #cfddd4;border-radius:5px;padding:21p
 .a{background:#0b6157}.b{background:#b5c8c3}.c{background:#4b757a}.d{background:#efd09c}
 .strip .b,.strip .d{color:#182f31}
 figcaption{margin-top:15px}
-.bridge{padding:21px 0;border-block:1px solid var(--rule);display:grid;grid-template-columns:1fr 1fr;gap:5%;font-size:.94rem}
+.bridge{padding:21px 0;border-block:1px solid var(--rule);display:grid;grid-template-columns:1fr 1fr;gap:20px 5%;font-size:.94rem}
 .bridge h3{margin:0 0 8px}
 .bridge p+p{margin-top:6px}
 #search{padding:29px 0 24px;scroll-margin-top:10px}
@@ -81,7 +88,7 @@ details p{margin-top:10px;max-width:94ch}
 footer{border-top:1px solid var(--rule);padding-top:19px}
 [hidden]{display:none!important}
 @media(max-width:900px){.hero{grid-template-columns:1fr;gap:23px}.lede{max-width:72ch}.tools{grid-template-columns:1fr 1fr}.tools button{justify-self:start}.entry{gap:4%}}
-@media(max-width:640px){.hero{padding:24px 0}figure{padding:16px}.bridge,.entry{grid-template-columns:1fr;gap:14px}.bridge{gap:20px}.tools{grid-template-columns:1fr;gap:10px}.tools button{justify-self:stretch}.switch{width:100%}.switch button{flex:1;padding-inline:5px}nav{gap:8px 14px}.entry h3{font-size:1rem}.pager{justify-content:space-between;gap:6px}.pager button{padding-inline:9px}.stat{font-size:.84rem}}
+@media(max-width:640px){.hero{padding:24px 0}.visual{padding:16px}.bridge,.entry{grid-template-columns:1fr;gap:14px}.bridge{gap:20px}.tools{grid-template-columns:1fr;gap:10px}.tools button{justify-self:stretch}.switch{width:100%}.switch button{flex:1;padding-inline:5px}nav{gap:8px 14px}.entry h3{font-size:1rem}.pager{justify-content:space-between;gap:6px}.pager button{padding-inline:9px}.stat{font-size:.84rem}}
 @media print{.tools,.pager,.switch,#examples,.skip,header nav{display:none}figure,.entry{break-inside:avoid}.strip span{color:var(--ink);border:1px solid}body{padding:0}}
 </style>
 </head>
@@ -93,10 +100,18 @@ footer{border-top:1px solid var(--rule);padding-top:19px}
 <div>
 <p class="kicker">Human host response &nbsp; / &nbsp; Clinical linkage</p>
 <h1>Viral load and host RNA</h1>
-<p class="lede">In the combined collection, <b>17 people in Duke DEE2</b> have both a blood RNA series and daily nasal titers. All 355 of their RNA samples come from one subset of GSE73072.</p>
-<p class="key">The 19 series contain 5,541 RNA rows, including 3,179 in the controlled group. No pair has a verified common collection time. A separate vaccination study links baseline RNA to later shedding.</p>
+<p class="lede">Two cohorts account for <b>972 RNA samples</b> linked to people with clinical measurements. Walters links by study day. Duke DEE2 uses the reported schedules.</p>
+<p class="key">The 19 series contain 5,541 RNA rows, including 3,179 in the controlled group. Some draws link only to a participant. No pair has a verified common collection time.</p>
 </div>
-<figure aria-labelledby="chart-title">
+<div class="visual">
+<div class="switch" role="group" aria-label="Cohort chart"><button id="dayView" aria-controls="walters" aria-pressed="true" type="button">Walters</button><button id="dukeView" aria-controls="duke" aria-pressed="false" type="button">Duke DEE2</button></div>
+<figure id="walters" aria-labelledby="day-title">
+<h3 id="day-title">Which tissues cover each visit?</h3>
+<div class="legend"><span><i class="a"></i>Both tissues</span><span><i class="c"></i>Nasal only</span><span><i class="d"></i>PBMC only</span></div>
+@@DAYS@@
+<figcaption>Each row covers 74 people under the strict RNA filter. <b>245 of 296 visits</b> have both tissues. Day 5 has no quantitative entry in S1. <a href="walters-days.csv">Visit totals CSV</a></figcaption>
+</figure>
+<figure id="duke" aria-labelledby="chart-title" hidden>
 <h3 id="chart-title">What can be paired in DEE2?</h3>
 <div class="stat"><b>355 blood RNA samples</b><span>Same 17 people</span></div>
 <div class="strip" aria-hidden="true"><span class="a" style="flex:118">118</span><span class="c" style="flex:34">34</span><span class="b" style="flex:203">203</span></div>
@@ -107,7 +122,14 @@ footer{border-top:1px solid var(--rule);padding-top:19px}
 <figcaption>RNA draws were scheduled about two hours before the daily titer time. One further numeric result has no matching scheduled RNA draw.</figcaption>
 </figure>
 </div>
+</div>
 <div class="bridge">
+<div><h3><a href="#P0016">Walters · Same study day</a></h3>
+<p>The <a href="https://www.ebi.ac.uk/biostudies/literature/studies/S-EPMC12375958">clinical supplement</a> links 74 participants to 550 of 617 RNA samples by day. Of these, 541 pass the strict filter. Count each clinical visit once. The scale and 168 zero entries need clarification.</p>
+<p><a href="#GSE253685">PBMC</a> · <a href="#GSE253686">Nasal epithelium</a> · <a href="risk-of-bias.html#J013">Serum outcome review</a></p></div>
+<div><h3><a href="#P0013">FLU010 · Clinical key missing</a></h3>
+<p>All 755 bulk RNA columns map to submitted samples. The 44 single-cell RNA records are separate. Six earlier comments match a 12-sample list but cannot verify individual clinical amounts or final groups.</p>
+<p><a href="#GSE299820">Bulk RNA</a> · <a href="#PRJNA1273890">Single-cell RNA</a> · <a href="risk-of-bias.html#C174">Placebo analysis</a></p></div>
 <div><h3><a href="#GSE73072">Duke · Controlled infection</a></h3>
 <p><a href="https://doi.org/10.1371/journal.pgen.1002234.s020">Table S2A</a> gives 170 results, including 51 reference results recorded as none detected. The titer unit is unclear. The earlier RNA releases overlap and count only once.</p>
 <p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4722633/#Fig2">Inspect the schedules</a> · <a href="#P0001">Study P0001</a></p></div>
@@ -125,7 +147,7 @@ footer{border-top:1px solid var(--rule);padding-top:19px}
 <label>Finding<select id="decision"></select></label>
 <button id="reset" type="button">Reset filters</button>
 </div>
-<div class="row"><span role="status" id="total"></span><nav id="examples" aria-label="Selected records"><a href="#GSE73072">Duke</a><a href="#GSE61754">Oxford</a><a href="#P0013">FLU010</a><a href="#P0016">NIH</a><a href="#GSE159884">LAIV</a></nav></div>
+<div class="row"><span role="status" id="total"></span><nav id="examples" aria-label="Selected records"><a href="#GSE73072">Duke</a><a href="#GSE61754">Oxford</a><a href="#P0013">FLU010</a><a href="#P0016">Walters</a><a href="#GSE159884">LAIV</a></nav></div>
 <noscript>Search requires JavaScript. The CSV files below contain the full public results.</noscript>
 <div id="list"></div><p id="empty" hidden>No matching records. Change views or reset the filters.</p>
 <div class="pager"><button id="back">Previous</button><span id="page"></span><button id="next">Next</button></div>
@@ -209,6 +231,7 @@ function item(r){
   if(r.accession){
     if(r.linked_study)left.append(text('p','Linked study · '+r.linked_study));
     if(hasRows(r))left.append(text('p',fmt(r.collection_rows)+' RNA rows · '+fmt(r.linked_rows)+' linked'));
+    if(r.study_day_pairs)left.append(text('p',fmt(r.study_day_pairs)+' same-day matches · '+fmt(r.strict_day_pairs)+' strict'));
     if(r.ancillary_baselines)left.append(text('p',r.ancillary_baselines+' baseline samples outside the collection'));
     if(r.annotation_rows)left.append(text('small',fmt(Number(r.annotation_rows))+' submitted sample records screened'));
   }else{
@@ -264,6 +287,12 @@ for(const k of ['query','scope','decision'])get(k).addEventListener(k==='query'?
   clearRoute();page=0;render();
 });
 for(const k of ['back','next'])get(k).onclick=()=>{page+=k==='next'?1:-1;render();get('search').focus();get('search').scrollIntoView()};
+for(const [button,chart] of [['dayView','walters'],['dukeView','duke']]){
+  get(button).onclick=()=>{
+    for(const panel of ['walters','duke'])get(panel).hidden=panel!==chart;
+    for(const id of ['dayView','dukeView'])get(id).setAttribute('aria-pressed',String(id===button));
+  };
+}
 addEventListener('hashchange',route);
 route();
 </script>

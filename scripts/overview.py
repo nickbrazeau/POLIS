@@ -101,8 +101,9 @@ def report(d, recovery_csv):
                 'One of the 19 original infection reports, [Walters 2025](risk-of-bias.html#J013), includes both vaccination groups. '
                 'The [viral-load audit](viral-load.md) gives the evidence for each controlled resource.',
                 '## Which RNA samples have linked viral measurements?',
-                'Only the Duke DEE2 subset of GSE73072 has a verified quantitative series in the collection. '
-                'The 17 participants contributed 355 blood RNA samples. Of 118 scheduled follow-up pairs, 33 have a numeric titer and 85 have an upper limit. '
+                'Walters has 296 participant-days for 74 people. All are represented by at least one of [541 strict RNA matches](walters-days.csv). '
+                'The 168 zero entries and measurement scale remain unresolved. In Duke DEE2, '
+                '17 people contributed 355 blood RNA samples. Of 118 scheduled follow-up pairs, 33 have a numeric titer and 85 have an upper limit. '
                 'The RNA and nasal wash schedules differ. No simultaneous pair was verified. '
                 'Outside the collection, GSE159884 links one baseline nasal sample per person to later vaccine shedding in 82 people. '
                 '[Search the linkage ledger](linkage.html) · [All records](linkage-records.csv) · [Methods](../docs/linkage.md)',

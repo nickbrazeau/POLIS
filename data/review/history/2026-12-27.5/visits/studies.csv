@@ -1,0 +1,3 @@
+polis_id,disposition,finding,source
+P0016,Linked by study day,"Walters S1 links 74 participants and 296 clinical visits to 550 RNA samples, including 541 strict matches. Count each visit once across tissues. Scale and zero coding need clarification.",https://www.ebi.ac.uk/biostudies/literature/studies/S-EPMC12375958
+P0013,Key missing,FLU010 has 755 bulk RNA columns and 44 single-cell records. Six older comment labels are excluded. No clinical key or final paired list was verified. The main single-cell comparison is placebo only.,https://pubmed.ncbi.nlm.nih.gov/40966076/

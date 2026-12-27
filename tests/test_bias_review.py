@@ -2,6 +2,7 @@
 
 from collections import Counter
 from copy import deepcopy
+import csv
 from hashlib import sha256
 from html.parser import HTMLParser
 import json
@@ -347,6 +348,8 @@ class ResultAssessment(unittest.TestCase):
         self.assertTrue(set(self.results) <= set(parser.ids))
         self.assertEqual(len(re.findall('<article data-panel=', html)), 31)
         self.assertNotIn('@@', html)
+        with (ROOT / 'catalog/linkage-records.csv').open(encoding='utf-8', newline='') as f:
+            linkage_records = {r['polis_id'] for r in csv.DictReader(f) if r['linked_accession']}
         for url in parser.urls:
             dest = urlsplit(url)
             if dest.scheme:
@@ -354,7 +357,9 @@ class ResultAssessment(unittest.TestCase):
             elif dest.path:
                 existing = (ROOT / 'catalog' / dest.path).resolve()
                 self.assertTrue(existing.is_file() and ROOT in existing.parents, url)
-                if dest.fragment:
+                if dest.fragment and dest.path == 'linkage.html':
+                    self.assertIn(dest.fragment, linkage_records)
+                elif dest.fragment:
                     self.assertEqual(dest.path, 'index.html')
             else:
                 self.assertIn(dest.fragment, parser.ids)

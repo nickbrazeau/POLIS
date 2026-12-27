@@ -1,0 +1,14 @@
+{
+  "edition": "2026-12-27.5",
+  "linkage_version": "2026-12-27.4",
+  "prior": "2873c998902f0de28325b7d188ac90b68b642b8a",
+  "previous_manifest_sha256": "74edd140e5658452e9bffd6847ac4eaa07b153b48dcafac712710a72041f7948",
+  "files": {
+    "clinical_listing.json": "073e92b638833aeaf3042d2c5a4112f9ed7741f8c6dc0dae9413b7fa891b915f",
+    "files.csv": "b7065572fd43165c43c2a39821964f6fd512127994b941bee1dc65212af96e88",
+    "findings.csv": "d54fc0c91082842883bbae12a136c0ec7aaa605ff55ec95dfe5ed71dbb9fb062",
+    "results.json": "fccd452ddf0c599981258c14738179309bb61af60d2bc780eaeb46ef22122de3",
+    "studies.csv": "428624d0e496547c181c7b4f893bb1e9fd69fb427e448ff7d78264c713684fd3",
+    "support.csv": "b7b0c87cb1c61cc74a52069c3071fd7920d86e827f447200a04e4e4af24c47b1"
+  }
+}

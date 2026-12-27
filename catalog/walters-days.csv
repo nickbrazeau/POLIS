@@ -1,0 +1,6 @@
+study_day,clinical_visits,reported_nonzero,zero_unresolved,retained_rna,study_day_matches,strict_pairs,both_strict,pbmc_only_strict,nasal_only_strict
+-1,74,16,58,140,140,138,64,3,7
+1,74,60,14,135,135,133,59,3,12
+3,74,38,36,137,137,134,60,3,11
+5,0,0,0,67,0,0,0,0,0
+7,74,14,60,138,138,136,62,3,9

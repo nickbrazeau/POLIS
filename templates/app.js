@@ -132,7 +132,7 @@ const loadNote = a => {
   if(!v)return '';
   return '<div class="result-note"><b>Virology reported · '+e(v.measure)+'</b>'+sub('Annotation · '+v.annotation)+
     sub(a==='GSE73072'?'DEE2 only · 17 people with serial titers · 118 scheduled follow-up pairs · no verified simultaneous draws':
-      v.verified_numeric_visit_link==='yes'?'Verified numeric viral-load link':'No verified numeric link to a POLIS visit')+
+      v.verified_numeric_visit_link==='yes'?'Same participant and study day · '+v.caution:'No verified numeric link to a POLIS visit')+
     external('linkage.html#'+encodeURIComponent(a),'Linkage evidence')+'</div>';
 };
 function paperLink(key) {

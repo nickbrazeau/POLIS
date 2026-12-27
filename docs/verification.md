@@ -1,10 +1,14 @@
 # Verification and maintenance record
 
-**Edition 2026-12-27.4 · 27 December 2026 UTC** · [Changes](../CHANGELOG.md) · [Reporting gaps](reporting.md) · [Running the checks](update.md)
+**Edition 2026-12-27.5 · 27 December 2026 UTC** · [Changes](../CHANGELOG.md) · [Reporting gaps](reporting.md) · [Running the checks](update.md)
 
 The edition is a proposed amendment to a public evidence map. A clean rebuild establishes that the files agree. It does not verify every factual judgment in them. Only AI agents have voted. There is no prospective registration, human sign-off, release DOI or blanket permission for reuse.
 
 ## Clinical linkage
+
+- Reproduced all [16 visit inputs or projections](../data/review/history/2026-12-27.5/visits/files.csv) in two downloads. The [visit checks](../tests/test_visits.py) include wrong groups, tissues, dates and source columns, unresolved zeros, repeated visits, absent visits, metadata collisions and privacy. The earlier Duke and vaccine files stayed byte-identical.
+- Re-read the Walters workbooks independently with openpyxl. Matched 60 Figure 3 entries, checked 296 clinical visits against 617 RNA rows and reconstructed the 541 strict matches. Verified the order and metadata of the 5,541 original observations against the H5AD index. No RNA values changed.
+- Verified 838 FLU010 run records across RNA and the companion accessibility project. Reviewed the secondary list and six historical comments separately. The [clinical release listing](../data/review/history/2026-12-27.5/visits/clinical_listing.json) does not verify contents. No final pairs, clinical results or burden classes were assigned.
 
 - [Reconcile all 1,215 records and 215 resources](linkage.md) with their source ledgers. Recompute every public catalog entry screen. Require explicit dispositions for the named release and host inventories, the additional vaccine sources and the 30 main records with both text signals. Keep metadata checks distinct from verification of a clinical key.
 - Replayed 2,699 screening receipts, 73 additional accession references and 44 supporting file hashes locally. The 19-series H5AD was verified against the matching source edition. The current metadata replay reproduced the full sample table, source table and coverage. An additional read of the matrix observation keys agreed with all 5,541 linkage rows in order.
