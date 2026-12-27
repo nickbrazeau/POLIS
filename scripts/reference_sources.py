@@ -101,7 +101,7 @@ def sampling_keys(
     return dict(ranks), {code for code, positions in ranks.items() if min(positions.values()) <= limit}
 
 
-def families(reports, occurrences, prior, prior_trials):
+def families(reports, occurrences, prior, prior_trials, *, grouped_prior=False):
     """Conservative components for exclusion and a descriptive family count.
 
     Connect exact identifiers, named trial references and explicit source blocks,
@@ -126,7 +126,7 @@ def families(reports, occurrences, prior, prior_trials):
         require(ids, 'Publication lacks identifiers')
         for field, value in sorted(ids):
             link(node, (field, value))
-        if r['registries']:
+        if r.get('registries'):
             reg = r['registries'].split('|')
             require(
                 reg == sorted(set(reg)) and all(REGISTRY.fullmatch(x) for x in reg), 'Invalid registry key'
@@ -143,7 +143,17 @@ def families(reports, occurrences, prior, prior_trials):
             group = ('trial', block) if REGISTRY.fullmatch(block) else ('block', occ['source_id'], block)
             link(('report', code), group)
     for i, row in enumerate(prior):
-        identity(('earlier', str(i)), row)
+        node = ('earlier', str(i))
+        if grouped_prior:
+            # Link the full previous components, even when a prior trial has no paper yet.
+            require(row['family_id'], 'Missing prior study family')
+            link(node, ('prior', row['family_id']))
+            if not identifiers(row):
+                trial = row['exposure'].removeprefix('Prior linked registration ')
+                require(trial != row['exposure'] and REGISTRY.fullmatch(trial), 'Invalid prior registration')
+                link(node, ('trial', trial))
+                continue
+        identity(node, row)
     linked = {root(('trial', t)) for t in prior_trials}
     components = {root(('report', x)) for x in reports}
     components.update(root(('earlier', str(i))) for i in range(len(prior)))

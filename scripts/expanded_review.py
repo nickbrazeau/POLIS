@@ -331,7 +331,7 @@ def next_development():
     return [dict(row, family_id='prior-' + row['family_id']) for row in rows]
 
 
-def validate_development(exposed):
+def validate_development(exposed, *, required=None):
     """Allow additional or merged families, while preserving each known group and trial."""
 
     def tokens(r):
@@ -342,7 +342,7 @@ def validate_development(exposed):
         for token in tokens(row):
             families[token].add(row['family_id'])
     prior = defaultdict(set)
-    for row in next_development():
+    for row in next_development() if required is None else required:
         prior[row['family_id']].update(tokens(row))
     for group in prior.values():
         require(

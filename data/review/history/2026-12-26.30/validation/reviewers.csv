@@ -1,0 +1,8 @@
+code,provider,model,role,instructions
+AI-SI3,OpenAI,gpt-6.3-astra,source selection,docs/citation-test.md
+AI-SB3,OpenAI,gpt-6.3-astra,source selection,docs/citation-test.md
+AI-SV3,OpenAI,gpt-6.3-astra,source selection,docs/citation-test.md
+AI-SH3,OpenAI,gpt-6.3-astra,source selection,docs/citation-test.md
+AI-T1,OpenAI,gpt-6.3-astra,reader,docs/reference-reading.md
+AI-T2,OpenAI,gpt-6.3-astra,reader,docs/reference-reading.md
+AI-T3,OpenAI,gpt-6.3-astra,adjudicator,docs/reference-reading.md

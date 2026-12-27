@@ -49,9 +49,10 @@ expanded_ban = re.compile(
 )
 
 
-def excerpt(data, extra=None, *, expanded=False):
+def excerpt(data, extra=None, *, expanded=False, current=False):
     # Reconstruct the historical masking rule even when future linkage rules change.
-    from reference_sources import FIRST_REGISTRY as REGISTRY
+    from reference_sources import FIRST_REGISTRY, REGISTRY
+    mask = re.compile(REGISTRY.pattern,re.I) if current else FIRST_REGISTRY
 
     parts = []
 
@@ -67,7 +68,10 @@ def excerpt(data, extra=None, *, expanded=False):
             )
         ):
             return
-        text = REGISTRY.sub('[registry reference]', text)
+        text = mask.sub('[registry reference]', text)
+        if current:
+            text = re.sub(r'(?i)\b(?:PMID\s*:?\s*\d+|PMC\d+|(?:doi:\s*)?10\.\d{4,9}/\S+)',
+                          '[publication reference]',text)
         text = re.sub(
             r'(?i)(?:clinicaltrials\.gov|trial registration|registered at|registrations? no\.).*', '', text
         ).strip()

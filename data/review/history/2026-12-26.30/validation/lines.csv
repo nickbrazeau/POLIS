@@ -1,0 +1,5545 @@
+report_id,line,locator
+T0002,1,Title
+T0002,2,Publication type
+T0003,1,Title
+T0003,2,Publication type
+T0003,3,Additional abstract sentence 4
+T0003,4,Additional abstract sentence 6
+T0003,5,Additional abstract sentence 7
+T0004,1,Publication type
+T0004,2,Abstract sentence 1
+T0005,1,Title
+T0005,2,Publication type
+T0005,3,Abstract sentence 3
+T0006,1,Publication type
+T0006,2,Availability
+T0007,1,Publication type
+T0007,2,Abstract sentence 6
+T0007,3,Abstract sentence 7
+T0007,4,Abstract sentence 8
+T0007,5,Abstract sentence 9
+T0010,1,Publication type
+T0010,2,Availability
+T0011,1,Publication type
+T0011,2,Availability
+T0012,1,Title
+T0012,2,Publication type
+T0012,3,Abstract sentence 2
+T0012,4,Abstract sentence 3
+T0012,5,Abstract sentence 4
+T0012,6,Abstract sentence 5
+T0012,7,Abstract sentence 6
+T0012,8,Abstract sentence 7
+T0012,9,Abstract sentence 8
+T0012,10,Abstract sentence 9
+T0012,11,Abstract sentence 10
+T0012,12,Abstract sentence 11
+T0012,13,Abstract sentence 12
+T0013,1,Title
+T0013,2,Publication type
+T0016,1,Title
+T0016,2,Publication type
+T0016,3,Abstract sentence 4
+T0016,4,Abstract sentence 5
+T0016,5,Abstract sentence 6
+T0016,6,Abstract sentence 10
+T0016,7,Abstract sentence 11
+T0016,8,Abstract sentence 12
+T0016,9,Abstract sentence 13
+T0017,1,Title
+T0017,2,Publication type
+T0017,3,Abstract sentence 1
+T0017,4,Abstract sentence 2
+T0017,5,Abstract sentence 4
+T0017,6,Abstract sentence 5
+T0017,7,Abstract sentence 6
+T0018,1,Title
+T0018,2,Publication type
+T0018,3,Abstract sentence 1
+T0018,4,Abstract sentence 2
+T0018,5,Abstract sentence 3
+T0018,6,Abstract sentence 5
+T0018,7,Abstract sentence 6
+T0019,1,Publication type
+T0019,2,Availability
+T0021,1,Title
+T0021,2,Publication type
+T0024,1,Publication type
+T0024,2,Abstract sentence 1
+T0024,3,Abstract sentence 2
+T0024,4,Abstract sentence 3
+T0025,1,Publication type
+T0025,2,Abstract sentence 3
+T0026,1,Title
+T0026,2,Publication type
+T0026,3,Abstract sentence 1
+T0026,4,Abstract sentence 4
+T0026,5,Abstract sentence 5
+T0026,6,Abstract sentence 7
+T0028,1,Title
+T0028,2,Publication type
+T0028,3,Abstract sentence 1
+T0028,4,Abstract sentence 4
+T0028,5,Abstract sentence 5
+T0028,6,Abstract sentence 6
+T0028,7,Abstract sentence 7
+T0029,1,Publication type
+T0029,2,Abstract sentence 3
+T0031,1,Publication type
+T0031,2,Abstract sentence 2
+T0031,3,Abstract sentence 4
+T0031,4,Abstract sentence 8
+T0033,1,Title
+T0033,2,Publication type
+T0034,1,Title
+T0034,2,Publication type
+T0034,3,Abstract sentence 1
+T0034,4,Abstract sentence 2
+T0034,5,Abstract sentence 3
+T0034,6,Abstract sentence 5
+T0034,7,Abstract sentence 7
+T0034,8,Abstract sentence 8
+T0034,9,Abstract sentence 9
+T0034,10,Abstract sentence 12
+T0034,11,Abstract sentence 15
+T0036,1,Publication type
+T0036,2,Abstract sentence 1
+T0036,3,Abstract sentence 2
+T0037,1,Publication type
+T0037,2,Abstract sentence 2
+T0038,1,Publication type
+T0038,2,Abstract sentence 3
+T0038,3,Abstract sentence 4
+T0038,4,Abstract sentence 6
+T0040,1,Title
+T0040,2,Publication type
+T0041,1,Title
+T0041,2,Publication type
+T0042,1,Publication type
+T0042,2,Abstract sentence 1
+T0042,3,Abstract sentence 3
+T0042,4,Abstract sentence 4
+T0042,5,Abstract sentence 5
+T0042,6,Abstract sentence 7
+T0042,7,Abstract sentence 8
+T0042,8,Abstract sentence 9
+T0044,1,Title
+T0044,2,Publication type
+T0044,3,Abstract sentence 2
+T0044,4,Abstract sentence 4
+T0044,5,Abstract sentence 5
+T0044,6,Abstract sentence 6
+T0044,7,Abstract sentence 8
+T0044,8,Abstract sentence 9
+T0044,9,Abstract sentence 10
+T0044,10,Abstract sentence 11
+T0044,11,Abstract sentence 12
+T0046,1,Publication type
+T0046,2,Abstract sentence 2
+T0046,3,Abstract sentence 3
+T0046,4,Abstract sentence 5
+T0047,1,Title
+T0047,2,Publication type
+T0047,3,Additional abstract sentence 1
+T0047,4,Additional abstract sentence 3
+T0047,5,Additional abstract sentence 4
+T0047,6,Additional abstract sentence 5
+T0050,1,Title
+T0050,2,Publication type
+T0050,3,Abstract sentence 1
+T0050,4,Abstract sentence 2
+T0050,5,Abstract sentence 4
+T0050,6,Abstract sentence 5
+T0050,7,Abstract sentence 6
+T0050,8,Abstract sentence 7
+T0050,9,Abstract sentence 8
+T0050,10,Abstract sentence 9
+T0050,11,Abstract sentence 10
+T0050,12,Abstract sentence 11
+T0050,13,Abstract sentence 12
+T0051,1,Title
+T0051,2,Publication type
+T0053,1,Title
+T0053,2,Publication type
+T0056,1,Publication type
+T0056,2,Availability
+T0057,1,Title
+T0057,2,Publication type
+T0057,3,Abstract sentence 3
+T0057,4,Abstract sentence 4
+T0057,5,Abstract sentence 5
+T0058,1,Title
+T0058,2,Publication type
+T0058,3,Abstract sentence 1
+T0058,4,Abstract sentence 2
+T0059,1,Title
+T0059,2,Publication type
+T0065,1,Publication type
+T0065,2,Abstract sentence 4
+T0065,3,Abstract sentence 11
+T0065,4,Abstract sentence 14
+T0066,1,Publication type
+T0066,2,Additional abstract sentence 1
+T0066,3,Additional abstract sentence 2
+T0066,4,Additional abstract sentence 3
+T0066,5,Additional abstract sentence 6
+T0068,1,Title
+T0068,2,Publication type
+T0068,3,Abstract sentence 1
+T0068,4,Abstract sentence 7
+T0068,5,Abstract sentence 10
+T0068,6,Abstract sentence 12
+T0068,7,Abstract sentence 13
+T0070,1,Publication type
+T0070,2,Availability
+T0074,1,Title
+T0074,2,Publication type
+T0074,3,Abstract sentence 1
+T0074,4,Abstract sentence 4
+T0074,5,Abstract sentence 6
+T0074,6,Abstract sentence 9
+T0075,1,Title
+T0075,2,Publication type
+T0075,3,Abstract sentence 1
+T0075,4,Abstract sentence 8
+T0075,5,Abstract sentence 10
+T0076,1,Title
+T0076,2,Publication type
+T0076,3,Abstract sentence 1
+T0076,4,Abstract sentence 2
+T0076,5,Abstract sentence 3
+T0076,6,Abstract sentence 4
+T0076,7,Abstract sentence 5
+T0076,8,Abstract sentence 6
+T0076,9,Abstract sentence 8
+T0076,10,Abstract sentence 9
+T0077,1,Title
+T0077,2,Publication type
+T0077,3,Additional abstract sentence 2
+T0077,4,Additional abstract sentence 3
+T0077,5,Additional abstract sentence 4
+T0077,6,Additional abstract sentence 5
+T0077,7,Additional abstract sentence 6
+T0079,1,Publication type
+T0079,2,Availability
+T0080,1,Title
+T0080,2,Publication type
+T0080,3,Abstract sentence 1
+T0080,4,Abstract sentence 2
+T0080,5,Abstract sentence 3
+T0081,1,Title
+T0081,2,Publication type
+T0081,3,Abstract sentence 1
+T0081,4,Abstract sentence 2
+T0081,5,Abstract sentence 5
+T0081,6,Abstract sentence 6
+T0081,7,Abstract sentence 7
+T0082,1,Title
+T0082,2,Publication type
+T0082,3,Abstract sentence 2
+T0082,4,Abstract sentence 3
+T0082,5,Abstract sentence 4
+T0082,6,Abstract sentence 5
+T0082,7,Abstract sentence 6
+T0082,8,Abstract sentence 7
+T0082,9,Abstract sentence 8
+T0082,10,Abstract sentence 9
+T0082,11,Abstract sentence 11
+T0082,12,Abstract sentence 13
+T0083,1,Title
+T0083,2,Publication type
+T0083,3,Abstract sentence 1
+T0084,1,Title
+T0084,2,Publication type
+T0084,3,Abstract sentence 1
+T0084,4,Abstract sentence 8
+T0086,1,Title
+T0086,2,Publication type
+T0087,1,Title
+T0087,2,Publication type
+T0087,3,Abstract sentence 1
+T0087,4,Abstract sentence 2
+T0087,5,Abstract sentence 4
+T0087,6,Abstract sentence 5
+T0087,7,Abstract sentence 7
+T0087,8,Abstract sentence 8
+T0087,9,Abstract sentence 9
+T0087,10,Abstract sentence 10
+T0087,11,Abstract sentence 11
+T0087,12,Abstract sentence 12
+T0087,13,Abstract sentence 13
+T0090,1,Title
+T0090,2,Publication type
+T0090,3,Abstract sentence 1
+T0090,4,Abstract sentence 2
+T0090,5,Abstract sentence 3
+T0090,6,Abstract sentence 5
+T0090,7,Abstract sentence 6
+T0090,8,Abstract sentence 7
+T0091,1,Publication type
+T0091,2,Availability
+T0092,1,Publication type
+T0092,2,Availability
+T0093,1,Publication type
+T0093,2,Availability
+T0094,1,Title
+T0094,2,Publication type
+T0094,3,Abstract sentence 1
+T0094,4,Abstract sentence 2
+T0094,5,Abstract sentence 5
+T0094,6,Abstract sentence 8
+T0094,7,Abstract sentence 10
+T0094,8,Abstract sentence 11
+T0094,9,Abstract sentence 13
+T0094,10,Abstract sentence 14
+T0097,1,Publication type
+T0097,2,Availability
+T0099,1,Title
+T0099,2,Publication type
+T0099,3,Abstract sentence 1
+T0099,4,Abstract sentence 5
+T0099,5,Abstract sentence 6
+T0099,6,Abstract sentence 8
+T0099,7,Abstract sentence 9
+T0099,8,Abstract sentence 10
+T0099,9,Abstract sentence 14
+T0100,1,Title
+T0100,2,Publication type
+T0100,3,Abstract sentence 1
+T0100,4,Abstract sentence 2
+T0100,5,Abstract sentence 4
+T0100,6,Abstract sentence 5
+T0100,7,Abstract sentence 8
+T0100,8,Abstract sentence 10
+T0100,9,Abstract sentence 11
+T0101,1,Title
+T0101,2,Publication type
+T0101,3,Abstract sentence 1
+T0101,4,Abstract sentence 2
+T0101,5,Abstract sentence 4
+T0101,6,Abstract sentence 6
+T0101,7,Abstract sentence 7
+T0101,8,Abstract sentence 9
+T0101,9,Abstract sentence 10
+T0101,10,Abstract sentence 13
+T0102,1,Title
+T0102,2,Publication type
+T0102,3,Abstract sentence 1
+T0102,4,Abstract sentence 2
+T0102,5,Abstract sentence 4
+T0102,6,Abstract sentence 5
+T0102,7,Abstract sentence 6
+T0102,8,Abstract sentence 7
+T0102,9,Abstract sentence 8
+T0102,10,Abstract sentence 9
+T0102,11,Abstract sentence 10
+T0102,12,Abstract sentence 12
+T0102,13,Abstract sentence 13
+T0102,14,Abstract sentence 14
+T0103,1,Publication type
+T0103,2,Abstract sentence 1
+T0104,1,Title
+T0104,2,Publication type
+T0104,3,Abstract sentence 1
+T0104,4,Abstract sentence 2
+T0104,5,Abstract sentence 3
+T0104,6,Abstract sentence 4
+T0104,7,Abstract sentence 5
+T0104,8,Abstract sentence 6
+T0104,9,Abstract sentence 8
+T0104,10,Abstract sentence 9
+T0104,11,Abstract sentence 10
+T0104,12,Abstract sentence 11
+T0104,13,Abstract sentence 12
+T0104,14,Abstract sentence 13
+T0104,15,Abstract sentence 14
+T0105,1,Title
+T0105,2,Publication type
+T0105,3,Abstract sentence 1
+T0105,4,Abstract sentence 2
+T0105,5,Abstract sentence 5
+T0105,6,Abstract sentence 6
+T0105,7,Abstract sentence 7
+T0107,1,Title
+T0107,2,Publication type
+T0107,3,Abstract sentence 1
+T0107,4,Abstract sentence 2
+T0107,5,Abstract sentence 3
+T0107,6,Abstract sentence 5
+T0107,7,Abstract sentence 6
+T0107,8,Abstract sentence 7
+T0107,9,Abstract sentence 9
+T0107,10,Abstract sentence 10
+T0107,11,Abstract sentence 11
+T0107,12,Abstract sentence 14
+T0110,1,Title
+T0110,2,Publication type
+T0113,1,Title
+T0113,2,Publication type
+T0113,3,Abstract sentence 1
+T0113,4,Abstract sentence 3
+T0113,5,Abstract sentence 6
+T0113,6,Abstract sentence 8
+T0115,1,Title
+T0115,2,Publication type
+T0115,3,Abstract sentence 1
+T0115,4,Abstract sentence 3
+T0116,1,Title
+T0116,2,Publication type
+T0116,3,Abstract sentence 2
+T0116,4,Abstract sentence 3
+T0116,5,Abstract sentence 4
+T0116,6,Abstract sentence 5
+T0116,7,Abstract sentence 7
+T0118,1,Title
+T0118,2,Publication type
+T0119,1,Publication type
+T0119,2,Abstract sentence 4
+T0121,1,Title
+T0121,2,Publication type
+T0121,3,Abstract sentence 2
+T0121,4,Abstract sentence 3
+T0121,5,Abstract sentence 4
+T0121,6,Abstract sentence 5
+T0121,7,Abstract sentence 6
+T0121,8,Abstract sentence 7
+T0122,1,Title
+T0122,2,Publication type
+T0122,3,Abstract sentence 4
+T0123,1,Title
+T0123,2,Publication type
+T0123,3,Abstract sentence 3
+T0123,4,Abstract sentence 4
+T0123,5,Abstract sentence 8
+T0123,6,Abstract sentence 13
+T0126,1,Publication type
+T0126,2,Abstract sentence 1
+T0126,3,Abstract sentence 9
+T0126,4,Abstract sentence 10
+T0127,1,Title
+T0127,2,Publication type
+T0127,3,Abstract sentence 1
+T0127,4,Abstract sentence 4
+T0127,5,Abstract sentence 6
+T0127,6,Abstract sentence 7
+T0128,1,Publication type
+T0128,2,Availability
+T0129,1,Publication type
+T0129,2,Availability
+T0131,1,Title
+T0131,2,Publication type
+T0131,3,Abstract sentence 2
+T0131,4,Abstract sentence 3
+T0131,5,Abstract sentence 4
+T0131,6,Abstract sentence 5
+T0131,7,Abstract sentence 6
+T0131,8,Abstract sentence 7
+T0131,9,Abstract sentence 8
+T0131,10,Abstract sentence 9
+T0132,1,Title
+T0132,2,Publication type
+T0134,1,Title
+T0134,2,Publication type
+T0134,3,Abstract sentence 1
+T0134,4,Abstract sentence 4
+T0134,5,Abstract sentence 5
+T0134,6,Abstract sentence 8
+T0136,1,Title
+T0136,2,Publication type
+T0136,3,Abstract sentence 1
+T0136,4,Abstract sentence 2
+T0136,5,Abstract sentence 3
+T0136,6,Abstract sentence 5
+T0136,7,Abstract sentence 6
+T0136,8,Abstract sentence 7
+T0136,9,Abstract sentence 9
+T0139,1,Title
+T0139,2,Publication type
+T0139,3,Additional abstract sentence 1
+T0141,1,Title
+T0141,2,Publication type
+T0141,3,Abstract sentence 1
+T0141,4,Abstract sentence 2
+T0141,5,Abstract sentence 5
+T0141,6,Abstract sentence 6
+T0141,7,Abstract sentence 7
+T0141,8,Abstract sentence 8
+T0141,9,Abstract sentence 10
+T0141,10,Abstract sentence 11
+T0141,11,Abstract sentence 12
+T0141,12,Abstract sentence 13
+T0141,13,Abstract sentence 14
+T0141,14,Abstract sentence 15
+T0141,15,Abstract sentence 16
+T0141,16,Abstract sentence 20
+T0141,17,Abstract sentence 21
+T0141,18,Abstract sentence 22
+T0142,1,Title
+T0142,2,Publication type
+T0142,3,Additional abstract sentence 1
+T0143,1,Publication type
+T0143,2,Abstract sentence 1
+T0143,3,Abstract sentence 2
+T0145,1,Title
+T0145,2,Publication type
+T0145,3,Abstract sentence 1
+T0146,1,Title
+T0146,2,Publication type
+T0146,3,Abstract sentence 1
+T0146,4,Abstract sentence 2
+T0146,5,Abstract sentence 3
+T0146,6,Abstract sentence 4
+T0146,7,Abstract sentence 5
+T0146,8,Abstract sentence 6
+T0151,1,Title
+T0151,2,Publication type
+T0151,3,Abstract sentence 1
+T0151,4,Abstract sentence 2
+T0151,5,Abstract sentence 3
+T0151,6,Abstract sentence 4
+T0151,7,Abstract sentence 5
+T0151,8,Abstract sentence 6
+T0151,9,Abstract sentence 7
+T0151,10,Abstract sentence 8
+T0151,11,Abstract sentence 9
+T0151,12,Abstract sentence 10
+T0151,13,Abstract sentence 11
+T0152,1,Title
+T0152,2,Publication type
+T0152,3,Abstract sentence 1
+T0152,4,Abstract sentence 3
+T0152,5,Abstract sentence 5
+T0152,6,Abstract sentence 9
+T0152,7,Abstract sentence 10
+T0152,8,Abstract sentence 16
+T0154,1,Title
+T0154,2,Publication type
+T0154,3,Abstract sentence 1
+T0154,4,Abstract sentence 2
+T0154,5,Abstract sentence 3
+T0154,6,Abstract sentence 4
+T0154,7,Abstract sentence 5
+T0154,8,Abstract sentence 8
+T0155,1,Publication type
+T0155,2,Additional abstract sentence 7
+T0156,1,Title
+T0156,2,Publication type
+T0156,3,Abstract sentence 2
+T0156,4,Abstract sentence 3
+T0158,1,Title
+T0158,2,Publication type
+T0158,3,Abstract sentence 1
+T0158,4,Abstract sentence 8
+T0158,5,Abstract sentence 9
+T0159,1,Title
+T0159,2,Publication type
+T0161,1,Title
+T0161,2,Publication type
+T0162,1,Title
+T0162,2,Publication type
+T0164,1,Title
+T0164,2,Publication type
+T0164,3,Abstract sentence 1
+T0164,4,Abstract sentence 2
+T0164,5,Abstract sentence 4
+T0164,6,Abstract sentence 5
+T0165,1,Title
+T0165,2,Publication type
+T0165,3,Abstract sentence 3
+T0165,4,Abstract sentence 4
+T0165,5,Abstract sentence 5
+T0166,1,Title
+T0166,2,Publication type
+T0167,1,Title
+T0167,2,Publication type
+T0167,3,Abstract sentence 1
+T0167,4,Abstract sentence 2
+T0167,5,Abstract sentence 4
+T0169,1,Title
+T0169,2,Publication type
+T0169,3,Abstract sentence 2
+T0169,4,Abstract sentence 3
+T0169,5,Abstract sentence 4
+T0169,6,Abstract sentence 5
+T0169,7,Abstract sentence 6
+T0169,8,Abstract sentence 7
+T0169,9,Abstract sentence 8
+T0169,10,Abstract sentence 9
+T0169,11,Abstract sentence 11
+T0171,1,Title
+T0171,2,Publication type
+T0171,3,Abstract sentence 1
+T0171,4,Abstract sentence 2
+T0171,5,Abstract sentence 3
+T0171,6,Abstract sentence 5
+T0173,1,Publication type
+T0173,2,Abstract sentence 2
+T0173,3,Abstract sentence 3
+T0174,1,Title
+T0174,2,Publication type
+T0174,3,Abstract sentence 2
+T0174,4,Abstract sentence 4
+T0174,5,Abstract sentence 5
+T0174,6,Abstract sentence 6
+T0174,7,Abstract sentence 7
+T0175,1,Title
+T0175,2,Publication type
+T0175,3,Abstract sentence 2
+T0175,4,Abstract sentence 3
+T0175,5,Abstract sentence 7
+T0175,6,Abstract sentence 10
+T0176,1,Title
+T0176,2,Publication type
+T0177,1,Publication type
+T0177,2,Availability
+T0178,1,Title
+T0178,2,Publication type
+T0179,1,Title
+T0179,2,Publication type
+T0179,3,Abstract sentence 1
+T0179,4,Abstract sentence 2
+T0179,5,Abstract sentence 3
+T0179,6,Abstract sentence 6
+T0179,7,Abstract sentence 7
+T0180,1,Title
+T0180,2,Publication type
+T0180,3,Abstract sentence 1
+T0180,4,Abstract sentence 2
+T0180,5,Abstract sentence 3
+T0180,6,Abstract sentence 4
+T0180,7,Abstract sentence 5
+T0180,8,Abstract sentence 6
+T0180,9,Abstract sentence 7
+T0180,10,Abstract sentence 8
+T0180,11,Abstract sentence 9
+T0180,12,Abstract sentence 14
+T0180,13,Abstract sentence 16
+T0180,14,Abstract sentence 17
+T0181,1,Title
+T0181,2,Publication type
+T0181,3,Abstract sentence 4
+T0181,4,Abstract sentence 7
+T0181,5,Abstract sentence 8
+T0181,6,Abstract sentence 9
+T0183,1,Title
+T0183,2,Publication type
+T0183,3,Abstract sentence 1
+T0183,4,Abstract sentence 2
+T0183,5,Abstract sentence 3
+T0183,6,Abstract sentence 4
+T0183,7,Abstract sentence 5
+T0183,8,Abstract sentence 7
+T0183,9,Abstract sentence 8
+T0183,10,Abstract sentence 9
+T0183,11,Abstract sentence 10
+T0183,12,Abstract sentence 11
+T0186,1,Title
+T0186,2,Publication type
+T0187,1,Title
+T0187,2,Publication type
+T0187,3,Abstract sentence 1
+T0187,4,Abstract sentence 2
+T0187,5,Abstract sentence 3
+T0187,6,Abstract sentence 4
+T0187,7,Abstract sentence 5
+T0187,8,Abstract sentence 6
+T0188,1,Title
+T0188,2,Publication type
+T0188,3,Abstract sentence 1
+T0188,4,Abstract sentence 2
+T0188,5,Abstract sentence 3
+T0188,6,Abstract sentence 4
+T0192,1,Title
+T0192,2,Publication type
+T0195,1,Title
+T0195,2,Publication type
+T0196,1,Title
+T0196,2,Publication type
+T0196,3,Abstract sentence 1
+T0196,4,Abstract sentence 2
+T0196,5,Abstract sentence 3
+T0196,6,Abstract sentence 5
+T0196,7,Abstract sentence 7
+T0196,8,Abstract sentence 12
+T0196,9,Abstract sentence 13
+T0198,1,Title
+T0198,2,Publication type
+T0198,3,Abstract sentence 1
+T0198,4,Abstract sentence 4
+T0199,1,Title
+T0199,2,Publication type
+T0199,3,Additional abstract sentence 1
+T0199,4,Additional abstract sentence 2
+T0199,5,Additional abstract sentence 3
+T0199,6,Additional abstract sentence 4
+T0199,7,Additional abstract sentence 5
+T0202,1,Title
+T0202,2,Publication type
+T0205,1,Title
+T0205,2,Publication type
+T0205,3,Abstract sentence 1
+T0205,4,Abstract sentence 2
+T0205,5,Abstract sentence 3
+T0205,6,Abstract sentence 5
+T0205,7,Abstract sentence 6
+T0205,8,Abstract sentence 7
+T0205,9,Abstract sentence 8
+T0206,1,Title
+T0206,2,Publication type
+T0206,3,Abstract sentence 3
+T0207,1,Title
+T0207,2,Publication type
+T0208,1,Title
+T0208,2,Publication type
+T0208,3,Abstract sentence 1
+T0208,4,Abstract sentence 2
+T0208,5,Abstract sentence 3
+T0208,6,Abstract sentence 4
+T0208,7,Abstract sentence 6
+T0208,8,Abstract sentence 7
+T0208,9,Abstract sentence 8
+T0208,10,Abstract sentence 9
+T0209,1,Title
+T0209,2,Publication type
+T0210,1,Title
+T0210,2,Publication type
+T0210,3,Abstract sentence 1
+T0210,4,Abstract sentence 2
+T0210,5,Abstract sentence 3
+T0210,6,Abstract sentence 4
+T0210,7,Abstract sentence 6
+T0210,8,Abstract sentence 7
+T0210,9,Abstract sentence 8
+T0210,10,Abstract sentence 9
+T0210,11,Abstract sentence 11
+T0217,1,Title
+T0217,2,Publication type
+T0217,3,Abstract sentence 1
+T0217,4,Abstract sentence 2
+T0217,5,Abstract sentence 3
+T0217,6,Abstract sentence 4
+T0217,7,Abstract sentence 5
+T0217,8,Abstract sentence 6
+T0217,9,Abstract sentence 9
+T0217,10,Abstract sentence 10
+T0217,11,Abstract sentence 13
+T0217,12,Abstract sentence 14
+T0217,13,Abstract sentence 15
+T0218,1,Publication type
+T0218,2,Abstract sentence 7
+T0218,3,Abstract sentence 10
+T0221,1,Title
+T0221,2,Publication type
+T0221,3,Abstract sentence 1
+T0221,4,Abstract sentence 2
+T0221,5,Abstract sentence 3
+T0221,6,Abstract sentence 4
+T0221,7,Abstract sentence 7
+T0222,1,Publication type
+T0222,2,Abstract sentence 1
+T0222,3,Abstract sentence 3
+T0222,4,Abstract sentence 4
+T0222,5,Abstract sentence 5
+T0222,6,Abstract sentence 6
+T0222,7,Abstract sentence 8
+T0223,1,Title
+T0223,2,Publication type
+T0223,3,Abstract sentence 3
+T0223,4,Abstract sentence 5
+T0227,1,Publication type
+T0227,2,Availability
+T0228,1,Title
+T0228,2,Publication type
+T0228,3,Abstract sentence 1
+T0228,4,Abstract sentence 3
+T0228,5,Abstract sentence 4
+T0228,6,Abstract sentence 6
+T0230,1,Title
+T0230,2,Publication type
+T0230,3,Abstract sentence 1
+T0230,4,Abstract sentence 4
+T0231,1,Title
+T0231,2,Publication type
+T0231,3,Abstract sentence 1
+T0231,4,Abstract sentence 4
+T0231,5,Abstract sentence 6
+T0233,1,Title
+T0233,2,Publication type
+T0233,3,Abstract sentence 6
+T0239,1,Title
+T0239,2,Publication type
+T0240,1,Title
+T0240,2,Publication type
+T0240,3,Abstract sentence 1
+T0240,4,Abstract sentence 2
+T0240,5,Abstract sentence 3
+T0240,6,Abstract sentence 4
+T0240,7,Abstract sentence 5
+T0240,8,Abstract sentence 6
+T0241,1,Title
+T0241,2,Publication type
+T0242,1,Publication type
+T0242,2,Abstract sentence 2
+T0243,1,Title
+T0243,2,Publication type
+T0243,3,Abstract sentence 1
+T0243,4,Abstract sentence 3
+T0243,5,Abstract sentence 5
+T0243,6,Abstract sentence 6
+T0243,7,Abstract sentence 7
+T0243,8,Abstract sentence 8
+T0244,1,Publication type
+T0244,2,Availability
+T0246,1,Title
+T0246,2,Publication type
+T0246,3,Abstract sentence 1
+T0246,4,Abstract sentence 4
+T0246,5,Abstract sentence 5
+T0246,6,Abstract sentence 8
+T0246,7,Abstract sentence 9
+T0246,8,Abstract sentence 10
+T0249,1,Title
+T0249,2,Publication type
+T0249,3,Abstract sentence 3
+T0249,4,Abstract sentence 4
+T0249,5,Abstract sentence 5
+T0249,6,Abstract sentence 7
+T0249,7,Abstract sentence 8
+T0250,1,Title
+T0250,2,Publication type
+T0250,3,Abstract sentence 2
+T0250,4,Abstract sentence 3
+T0250,5,Abstract sentence 5
+T0250,6,Abstract sentence 10
+T0250,7,Abstract sentence 11
+T0250,8,Abstract sentence 12
+T0251,1,Publication type
+T0251,2,Abstract sentence 3
+T0251,3,Abstract sentence 4
+T0251,4,Abstract sentence 5
+T0251,5,Abstract sentence 6
+T0251,6,Abstract sentence 11
+T0252,1,Publication type
+T0252,2,Availability
+T0256,1,Title
+T0256,2,Publication type
+T0256,3,Abstract sentence 1
+T0256,4,Abstract sentence 2
+T0256,5,Abstract sentence 3
+T0256,6,Abstract sentence 6
+T0256,7,Abstract sentence 7
+T0258,1,Publication type
+T0258,2,Abstract sentence 3
+T0258,3,Abstract sentence 4
+T0258,4,Abstract sentence 10
+T0258,5,Abstract sentence 14
+T0258,6,Abstract sentence 15
+T0259,1,Title
+T0259,2,Publication type
+T0259,3,Abstract sentence 1
+T0259,4,Abstract sentence 3
+T0260,1,Title
+T0260,2,Publication type
+T0260,3,Abstract sentence 1
+T0260,4,Abstract sentence 3
+T0260,5,Abstract sentence 4
+T0260,6,Abstract sentence 5
+T0260,7,Abstract sentence 7
+T0260,8,Abstract sentence 8
+T0260,9,Abstract sentence 9
+T0260,10,Abstract sentence 13
+T0260,11,Abstract sentence 15
+T0261,1,Title
+T0261,2,Publication type
+T0263,1,Title
+T0263,2,Publication type
+T0263,3,Additional abstract sentence 1
+T0263,4,Additional abstract sentence 2
+T0263,5,Additional abstract sentence 3
+T0263,6,Additional abstract sentence 4
+T0265,1,Title
+T0265,2,Publication type
+T0266,1,Publication type
+T0266,2,Abstract sentence 2
+T0266,3,Abstract sentence 4
+T0266,4,Abstract sentence 5
+T0266,5,Abstract sentence 6
+T0266,6,Abstract sentence 7
+T0266,7,Abstract sentence 8
+T0266,8,Abstract sentence 9
+T0266,9,Abstract sentence 10
+T0266,10,Abstract sentence 11
+T0266,11,Abstract sentence 12
+T0266,12,Abstract sentence 16
+T0267,1,Title
+T0267,2,Publication type
+T0268,1,Title
+T0268,2,Publication type
+T0268,3,Abstract sentence 1
+T0268,4,Abstract sentence 5
+T0269,1,Title
+T0269,2,Publication type
+T0269,3,Abstract sentence 1
+T0269,4,Abstract sentence 2
+T0269,5,Abstract sentence 3
+T0269,6,Abstract sentence 4
+T0269,7,Abstract sentence 5
+T0269,8,Abstract sentence 6
+T0271,1,Publication type
+T0271,2,Abstract sentence 3
+T0272,1,Title
+T0272,2,Publication type
+T0272,3,Abstract sentence 1
+T0272,4,Abstract sentence 3
+T0272,5,Abstract sentence 4
+T0273,1,Title
+T0273,2,Publication type
+T0273,3,Abstract sentence 1
+T0273,4,Abstract sentence 2
+T0273,5,Abstract sentence 3
+T0273,6,Abstract sentence 4
+T0273,7,Abstract sentence 5
+T0273,8,Abstract sentence 6
+T0273,9,Abstract sentence 7
+T0275,1,Publication type
+T0275,2,Abstract sentence 3
+T0276,1,Title
+T0276,2,Publication type
+T0276,3,Additional abstract sentence 7
+T0276,4,Additional abstract sentence 8
+T0277,1,Publication type
+T0277,2,Abstract sentence 1
+T0278,1,Publication type
+T0278,2,Availability
+T0279,1,Title
+T0279,2,Publication type
+T0279,3,Abstract sentence 1
+T0279,4,Abstract sentence 2
+T0279,5,Abstract sentence 4
+T0279,6,Abstract sentence 6
+T0279,7,Abstract sentence 7
+T0279,8,Abstract sentence 8
+T0279,9,Abstract sentence 9
+T0279,10,Abstract sentence 13
+T0279,11,Abstract sentence 14
+T0279,12,Abstract sentence 16
+T0279,13,Abstract sentence 18
+T0279,14,Abstract sentence 19
+T0279,15,Abstract sentence 20
+T0279,16,Abstract sentence 24
+T0279,17,Abstract sentence 26
+T0279,18,Abstract sentence 27
+T0282,1,Title
+T0282,2,Publication type
+T0282,3,Abstract sentence 1
+T0282,4,Abstract sentence 2
+T0282,5,Abstract sentence 4
+T0282,6,Abstract sentence 6
+T0282,7,Abstract sentence 8
+T0283,1,Publication type
+T0283,2,Abstract sentence 1
+T0283,3,Abstract sentence 2
+T0283,4,Abstract sentence 3
+T0283,5,Abstract sentence 4
+T0283,6,Abstract sentence 5
+T0283,7,Abstract sentence 6
+T0283,8,Abstract sentence 10
+T0284,1,Publication type
+T0284,2,Abstract sentence 1
+T0284,3,Abstract sentence 6
+T0284,4,Abstract sentence 7
+T0284,5,Abstract sentence 9
+T0284,6,Abstract sentence 10
+T0284,7,Abstract sentence 11
+T0284,8,Abstract sentence 12
+T0284,9,Abstract sentence 13
+T0284,10,Abstract sentence 14
+T0284,11,Abstract sentence 16
+T0285,1,Publication type
+T0285,2,Abstract sentence 3
+T0285,3,Abstract sentence 6
+T0285,4,Abstract sentence 7
+T0285,5,Abstract sentence 8
+T0285,6,Abstract sentence 9
+T0285,7,Abstract sentence 10
+T0287,1,Title
+T0287,2,Publication type
+T0287,3,Additional abstract sentence 1
+T0287,4,Additional abstract sentence 2
+T0287,5,Additional abstract sentence 3
+T0287,6,Additional abstract sentence 4
+T0287,7,Additional abstract sentence 5
+T0287,8,Additional abstract sentence 6
+T0289,1,Title
+T0289,2,Publication type
+T0289,3,Abstract sentence 1
+T0289,4,Abstract sentence 2
+T0289,5,Abstract sentence 3
+T0289,6,Abstract sentence 4
+T0289,7,Abstract sentence 5
+T0289,8,Abstract sentence 6
+T0289,9,Abstract sentence 7
+T0289,10,Abstract sentence 8
+T0289,11,Abstract sentence 9
+T0289,12,Abstract sentence 10
+T0289,13,Abstract sentence 11
+T0289,14,Abstract sentence 12
+T0291,1,Title
+T0291,2,Publication type
+T0292,1,Title
+T0292,2,Publication type
+T0292,3,Abstract sentence 2
+T0292,4,Abstract sentence 6
+T0292,5,Abstract sentence 7
+T0293,1,Title
+T0293,2,Publication type
+T0293,3,Additional abstract sentence 1
+T0294,1,Publication type
+T0294,2,Abstract sentence 3
+T0294,3,Abstract sentence 7
+T0298,1,Publication type
+T0298,2,Abstract sentence 2
+T0298,3,Abstract sentence 3
+T0298,4,Abstract sentence 4
+T0298,5,Abstract sentence 7
+T0300,1,Title
+T0300,2,Publication type
+T0300,3,Abstract sentence 1
+T0300,4,Abstract sentence 6
+T0302,1,Title
+T0302,2,Publication type
+T0302,3,Abstract sentence 1
+T0302,4,Abstract sentence 3
+T0302,5,Abstract sentence 4
+T0302,6,Abstract sentence 5
+T0302,7,Abstract sentence 6
+T0302,8,Abstract sentence 7
+T0302,9,Abstract sentence 9
+T0302,10,Abstract sentence 10
+T0302,11,Abstract sentence 11
+T0302,12,Abstract sentence 12
+T0302,13,Abstract sentence 13
+T0302,14,Abstract sentence 14
+T0302,15,Abstract sentence 15
+T0304,1,Title
+T0304,2,Publication type
+T0305,1,Title
+T0305,2,Publication type
+T0309,1,Title
+T0309,2,Publication type
+T0309,3,Abstract sentence 2
+T0309,4,Abstract sentence 3
+T0309,5,Abstract sentence 4
+T0309,6,Abstract sentence 5
+T0309,7,Abstract sentence 7
+T0309,8,Abstract sentence 8
+T0310,1,Title
+T0310,2,Publication type
+T0310,3,Additional abstract sentence 1
+T0310,4,Additional abstract sentence 3
+T0310,5,Additional abstract sentence 4
+T0310,6,Additional abstract sentence 5
+T0310,7,Additional abstract sentence 6
+T0311,1,Publication type
+T0311,2,Additional abstract sentence 2
+T0312,1,Title
+T0312,2,Publication type
+T0312,3,Abstract sentence 1
+T0312,4,Abstract sentence 2
+T0312,5,Abstract sentence 3
+T0312,6,Abstract sentence 6
+T0312,7,Abstract sentence 7
+T0312,8,Abstract sentence 8
+T0315,1,Title
+T0315,2,Publication type
+T0315,3,Abstract sentence 1
+T0315,4,Abstract sentence 2
+T0315,5,Abstract sentence 3
+T0315,6,Abstract sentence 4
+T0315,7,Abstract sentence 5
+T0315,8,Abstract sentence 7
+T0316,1,Title
+T0316,2,Publication type
+T0318,1,Title
+T0318,2,Publication type
+T0318,3,Abstract sentence 1
+T0318,4,Abstract sentence 2
+T0318,5,Abstract sentence 3
+T0318,6,Abstract sentence 4
+T0320,1,Publication type
+T0320,2,Abstract sentence 2
+T0320,3,Abstract sentence 5
+T0321,1,Publication type
+T0321,2,Availability
+T0323,1,Title
+T0323,2,Publication type
+T0324,1,Title
+T0324,2,Publication type
+T0324,3,Abstract sentence 1
+T0324,4,Abstract sentence 4
+T0326,1,Publication type
+T0326,2,Abstract sentence 2
+T0326,3,Abstract sentence 7
+T0328,1,Title
+T0328,2,Publication type
+T0328,3,Additional abstract sentence 2
+T0328,4,Additional abstract sentence 5
+T0328,5,Additional abstract sentence 6
+T0329,1,Title
+T0329,2,Publication type
+T0329,3,Additional abstract sentence 1
+T0330,1,Title
+T0330,2,Publication type
+T0330,3,Abstract sentence 3
+T0331,1,Publication type
+T0331,2,Availability
+T0333,1,Title
+T0333,2,Publication type
+T0333,3,Abstract sentence 1
+T0333,4,Abstract sentence 5
+T0333,5,Abstract sentence 7
+T0336,1,Publication type
+T0336,2,Availability
+T0338,1,Title
+T0338,2,Publication type
+T0340,1,Title
+T0340,2,Publication type
+T0340,3,Abstract sentence 3
+T0340,4,Abstract sentence 4
+T0340,5,Abstract sentence 5
+T0340,6,Abstract sentence 6
+T0340,7,Abstract sentence 7
+T0340,8,Abstract sentence 8
+T0342,1,Title
+T0342,2,Publication type
+T0342,3,Abstract sentence 1
+T0342,4,Abstract sentence 2
+T0342,5,Abstract sentence 4
+T0342,6,Abstract sentence 6
+T0342,7,Abstract sentence 7
+T0342,8,Abstract sentence 8
+T0342,9,Abstract sentence 9
+T0342,10,Abstract sentence 10
+T0343,1,Publication type
+T0343,2,Availability
+T0344,1,Publication type
+T0344,2,Availability
+T0345,1,Publication type
+T0345,2,Availability
+T0346,1,Title
+T0346,2,Publication type
+T0346,3,Abstract sentence 1
+T0346,4,Abstract sentence 2
+T0346,5,Abstract sentence 3
+T0346,6,Abstract sentence 4
+T0346,7,Abstract sentence 5
+T0346,8,Abstract sentence 6
+T0346,9,Abstract sentence 7
+T0346,10,Abstract sentence 8
+T0346,11,Abstract sentence 9
+T0346,12,Abstract sentence 10
+T0346,13,Abstract sentence 12
+T0346,14,Abstract sentence 13
+T0346,15,Abstract sentence 16
+T0346,16,Abstract sentence 17
+T0346,17,Abstract sentence 18
+T0346,18,Abstract sentence 19
+T0346,19,Abstract sentence 20
+T0346,20,Abstract sentence 21
+T0346,21,Abstract sentence 23
+T0346,22,Abstract sentence 24
+T0346,23,Abstract sentence 25
+T0346,24,Abstract sentence 26
+T0346,25,Abstract sentence 27
+T0346,26,Abstract sentence 28
+T0346,27,Abstract sentence 31
+T0346,28,Abstract sentence 33
+T0346,29,Abstract sentence 34
+T0346,30,Abstract sentence 36
+T0346,31,Abstract sentence 39
+T0351,1,Title
+T0351,2,Publication type
+T0351,3,Abstract sentence 1
+T0351,4,Abstract sentence 5
+T0351,5,Abstract sentence 6
+T0352,1,Title
+T0352,2,Publication type
+T0352,3,Abstract sentence 1
+T0352,4,Abstract sentence 2
+T0352,5,Abstract sentence 3
+T0354,1,Publication type
+T0354,2,Abstract sentence 4
+T0355,1,Publication type
+T0355,2,Abstract sentence 2
+T0355,3,Abstract sentence 4
+T0355,4,Abstract sentence 5
+T0355,5,Abstract sentence 7
+T0356,1,Title
+T0356,2,Publication type
+T0356,3,Abstract sentence 1
+T0356,4,Abstract sentence 2
+T0356,5,Abstract sentence 3
+T0356,6,Abstract sentence 4
+T0356,7,Abstract sentence 5
+T0357,1,Title
+T0357,2,Publication type
+T0357,3,Abstract sentence 1
+T0357,4,Abstract sentence 2
+T0358,1,Title
+T0358,2,Publication type
+T0358,3,Abstract sentence 1
+T0358,4,Abstract sentence 10
+T0360,1,Title
+T0360,2,Publication type
+T0361,1,Title
+T0361,2,Publication type
+T0361,3,Abstract sentence 1
+T0361,4,Abstract sentence 2
+T0361,5,Abstract sentence 3
+T0361,6,Abstract sentence 4
+T0361,7,Abstract sentence 5
+T0361,8,Abstract sentence 6
+T0361,9,Abstract sentence 7
+T0361,10,Abstract sentence 10
+T0361,11,Abstract sentence 11
+T0361,12,Abstract sentence 12
+T0363,1,Title
+T0363,2,Publication type
+T0363,3,Abstract sentence 1
+T0363,4,Abstract sentence 2
+T0363,5,Abstract sentence 4
+T0363,6,Abstract sentence 5
+T0364,1,Publication type
+T0364,2,Availability
+T0365,1,Title
+T0365,2,Publication type
+T0367,1,Title
+T0367,2,Publication type
+T0368,1,Publication type
+T0368,2,Abstract sentence 3
+T0368,3,Abstract sentence 4
+T0368,4,Abstract sentence 5
+T0368,5,Abstract sentence 6
+T0369,1,Publication type
+T0369,2,Abstract sentence 1
+T0369,3,Abstract sentence 2
+T0369,4,Abstract sentence 3
+T0369,5,Abstract sentence 4
+T0370,1,Title
+T0370,2,Publication type
+T0370,3,Abstract sentence 2
+T0371,1,Publication type
+T0371,2,Abstract sentence 2
+T0371,3,Abstract sentence 4
+T0371,4,Abstract sentence 5
+T0371,5,Abstract sentence 6
+T0371,6,Abstract sentence 7
+T0371,7,Abstract sentence 8
+T0371,8,Abstract sentence 9
+T0371,9,Abstract sentence 10
+T0371,10,Abstract sentence 12
+T0371,11,Abstract sentence 13
+T0371,12,Abstract sentence 14
+T0371,13,Abstract sentence 15
+T0373,1,Title
+T0373,2,Publication type
+T0373,3,Abstract sentence 1
+T0373,4,Abstract sentence 2
+T0373,5,Abstract sentence 4
+T0373,6,Abstract sentence 5
+T0373,7,Abstract sentence 7
+T0373,8,Abstract sentence 8
+T0374,1,Title
+T0374,2,Publication type
+T0374,3,Abstract sentence 3
+T0374,4,Abstract sentence 4
+T0378,1,Title
+T0378,2,Publication type
+T0378,3,Abstract sentence 1
+T0378,4,Abstract sentence 2
+T0378,5,Abstract sentence 3
+T0378,6,Abstract sentence 4
+T0378,7,Abstract sentence 5
+T0378,8,Abstract sentence 6
+T0378,9,Abstract sentence 7
+T0378,10,Abstract sentence 8
+T0378,11,Abstract sentence 9
+T0378,12,Abstract sentence 10
+T0378,13,Abstract sentence 11
+T0380,1,Title
+T0380,2,Publication type
+T0380,3,Abstract sentence 2
+T0380,4,Abstract sentence 4
+T0382,1,Title
+T0382,2,Publication type
+T0382,3,Abstract sentence 1
+T0382,4,Abstract sentence 3
+T0382,5,Abstract sentence 4
+T0382,6,Abstract sentence 5
+T0382,7,Abstract sentence 6
+T0383,1,Publication type
+T0383,2,Availability
+T0385,1,Title
+T0385,2,Publication type
+T0385,3,Abstract sentence 1
+T0385,4,Abstract sentence 2
+T0385,5,Abstract sentence 3
+T0385,6,Abstract sentence 4
+T0385,7,Abstract sentence 5
+T0385,8,Abstract sentence 7
+T0385,9,Abstract sentence 8
+T0385,10,Abstract sentence 9
+T0387,1,Publication type
+T0387,2,Availability
+T0388,1,Title
+T0388,2,Publication type
+T0388,3,Abstract sentence 1
+T0389,1,Publication type
+T0389,2,Abstract sentence 1
+T0389,3,Abstract sentence 6
+T0389,4,Abstract sentence 7
+T0389,5,Abstract sentence 8
+T0389,6,Abstract sentence 9
+T0389,7,Abstract sentence 11
+T0389,8,Abstract sentence 12
+T0389,9,Abstract sentence 14
+T0390,1,Title
+T0390,2,Publication type
+T0390,3,Abstract sentence 1
+T0390,4,Abstract sentence 4
+T0392,1,Title
+T0392,2,Publication type
+T0392,3,Abstract sentence 1
+T0392,4,Abstract sentence 2
+T0392,5,Abstract sentence 5
+T0392,6,Abstract sentence 7
+T0394,1,Title
+T0394,2,Publication type
+T0394,3,Abstract sentence 1
+T0394,4,Abstract sentence 2
+T0394,5,Abstract sentence 3
+T0394,6,Abstract sentence 4
+T0394,7,Abstract sentence 5
+T0394,8,Abstract sentence 6
+T0396,1,Publication type
+T0396,2,Abstract sentence 2
+T0396,3,Abstract sentence 3
+T0397,1,Publication type
+T0397,2,Abstract sentence 2
+T0397,3,Abstract sentence 3
+T0397,4,Abstract sentence 4
+T0400,1,Title
+T0400,2,Publication type
+T0401,1,Publication type
+T0401,2,Availability
+T0405,1,Title
+T0405,2,Publication type
+T0405,3,Abstract sentence 1
+T0405,4,Abstract sentence 2
+T0405,5,Abstract sentence 4
+T0405,6,Abstract sentence 5
+T0405,7,Abstract sentence 6
+T0405,8,Abstract sentence 7
+T0405,9,Abstract sentence 8
+T0405,10,Abstract sentence 9
+T0405,11,Abstract sentence 10
+T0407,1,Title
+T0407,2,Publication type
+T0408,1,Title
+T0408,2,Publication type
+T0408,3,Abstract sentence 1
+T0411,1,Publication type
+T0411,2,Abstract sentence 4
+T0411,3,Abstract sentence 5
+T0411,4,Abstract sentence 7
+T0412,1,Title
+T0412,2,Publication type
+T0412,3,Abstract sentence 1
+T0412,4,Abstract sentence 2
+T0412,5,Abstract sentence 3
+T0412,6,Abstract sentence 5
+T0413,1,Title
+T0413,2,Publication type
+T0413,3,Abstract sentence 2
+T0413,4,Abstract sentence 3
+T0413,5,Abstract sentence 4
+T0413,6,Abstract sentence 6
+T0413,7,Abstract sentence 7
+T0413,8,Abstract sentence 8
+T0413,9,Abstract sentence 9
+T0413,10,Abstract sentence 10
+T0413,11,Abstract sentence 12
+T0413,12,Abstract sentence 13
+T0413,13,Abstract sentence 14
+T0413,14,Abstract sentence 16
+T0414,1,Title
+T0414,2,Publication type
+T0414,3,Abstract sentence 1
+T0414,4,Abstract sentence 3
+T0414,5,Abstract sentence 4
+T0414,6,Abstract sentence 5
+T0414,7,Abstract sentence 7
+T0414,8,Abstract sentence 9
+T0414,9,Abstract sentence 10
+T0414,10,Abstract sentence 11
+T0415,1,Publication type
+T0415,2,Abstract sentence 2
+T0417,1,Title
+T0417,2,Publication type
+T0417,3,Abstract sentence 3
+T0417,4,Abstract sentence 7
+T0417,5,Abstract sentence 8
+T0417,6,Abstract sentence 9
+T0418,1,Title
+T0418,2,Publication type
+T0418,3,Abstract sentence 3
+T0418,4,Abstract sentence 4
+T0418,5,Abstract sentence 12
+T0419,1,Publication type
+T0419,2,Abstract sentence 2
+T0419,3,Abstract sentence 3
+T0419,4,Abstract sentence 6
+T0419,5,Abstract sentence 7
+T0421,1,Title
+T0421,2,Publication type
+T0421,3,Abstract sentence 1
+T0421,4,Abstract sentence 2
+T0421,5,Abstract sentence 4
+T0421,6,Abstract sentence 5
+T0421,7,Abstract sentence 9
+T0421,8,Abstract sentence 10
+T0421,9,Abstract sentence 13
+T0422,1,Title
+T0422,2,Publication type
+T0422,3,Abstract sentence 1
+T0422,4,Abstract sentence 2
+T0422,5,Abstract sentence 3
+T0422,6,Abstract sentence 4
+T0422,7,Abstract sentence 5
+T0426,1,Title
+T0426,2,Publication type
+T0427,1,Title
+T0427,2,Publication type
+T0427,3,Abstract sentence 1
+T0427,4,Abstract sentence 2
+T0427,5,Abstract sentence 3
+T0427,6,Abstract sentence 4
+T0427,7,Abstract sentence 5
+T0427,8,Abstract sentence 8
+T0427,9,Abstract sentence 9
+T0427,10,Abstract sentence 10
+T0427,11,Abstract sentence 11
+T0427,12,Abstract sentence 12
+T0427,13,Abstract sentence 13
+T0427,14,Abstract sentence 14
+T0427,15,Abstract sentence 17
+T0427,16,Abstract sentence 18
+T0429,1,Title
+T0429,2,Publication type
+T0429,3,Abstract sentence 1
+T0429,4,Abstract sentence 3
+T0429,5,Abstract sentence 4
+T0429,6,Abstract sentence 6
+T0429,7,Abstract sentence 7
+T0430,1,Title
+T0430,2,Publication type
+T0430,3,Abstract sentence 1
+T0430,4,Abstract sentence 2
+T0430,5,Abstract sentence 4
+T0430,6,Abstract sentence 5
+T0430,7,Abstract sentence 6
+T0430,8,Abstract sentence 9
+T0430,9,Abstract sentence 12
+T0430,10,Abstract sentence 13
+T0430,11,Abstract sentence 14
+T0430,12,Abstract sentence 16
+T0432,1,Title
+T0432,2,Publication type
+T0432,3,Abstract sentence 1
+T0432,4,Abstract sentence 2
+T0432,5,Abstract sentence 3
+T0435,1,Title
+T0435,2,Publication type
+T0435,3,Additional abstract sentence 5
+T0435,4,Additional abstract sentence 6
+T0435,5,Additional abstract sentence 7
+T0437,1,Publication type
+T0437,2,Availability
+T0438,1,Title
+T0438,2,Publication type
+T0438,3,Abstract sentence 1
+T0438,4,Abstract sentence 2
+T0438,5,Abstract sentence 3
+T0438,6,Abstract sentence 4
+T0438,7,Abstract sentence 5
+T0438,8,Abstract sentence 7
+T0438,9,Abstract sentence 8
+T0440,1,Title
+T0440,2,Publication type
+T0440,3,Abstract sentence 1
+T0440,4,Abstract sentence 2
+T0440,5,Abstract sentence 3
+T0440,6,Abstract sentence 4
+T0440,7,Abstract sentence 5
+T0440,8,Abstract sentence 6
+T0440,9,Abstract sentence 7
+T0440,10,Abstract sentence 8
+T0440,11,Abstract sentence 9
+T0440,12,Abstract sentence 12
+T0440,13,Abstract sentence 13
+T0440,14,Abstract sentence 14
+T0441,1,Publication type
+T0441,2,Availability
+T0442,1,Title
+T0442,2,Publication type
+T0442,3,Abstract sentence 3
+T0442,4,Abstract sentence 4
+T0442,5,Abstract sentence 5
+T0442,6,Abstract sentence 6
+T0442,7,Abstract sentence 7
+T0442,8,Abstract sentence 8
+T0442,9,Abstract sentence 9
+T0442,10,Abstract sentence 10
+T0443,1,Title
+T0443,2,Publication type
+T0443,3,Abstract sentence 1
+T0443,4,Abstract sentence 5
+T0443,5,Abstract sentence 6
+T0443,6,Abstract sentence 10
+T0444,1,Title
+T0444,2,Publication type
+T0444,3,Abstract sentence 2
+T0444,4,Abstract sentence 3
+T0444,5,Abstract sentence 4
+T0444,6,Abstract sentence 5
+T0446,1,Title
+T0446,2,Publication type
+T0446,3,Abstract sentence 1
+T0446,4,Abstract sentence 2
+T0446,5,Abstract sentence 3
+T0446,6,Abstract sentence 5
+T0446,7,Abstract sentence 7
+T0451,1,Publication type
+T0451,2,Availability
+T0452,1,Publication type
+T0452,2,Abstract sentence 7
+T0454,1,Publication type
+T0454,2,Abstract sentence 1
+T0454,3,Abstract sentence 2
+T0454,4,Abstract sentence 4
+T0454,5,Abstract sentence 6
+T0455,1,Title
+T0455,2,Publication type
+T0455,3,Abstract sentence 1
+T0455,4,Abstract sentence 2
+T0455,5,Abstract sentence 3
+T0455,6,Abstract sentence 4
+T0455,7,Abstract sentence 6
+T0455,8,Abstract sentence 7
+T0455,9,Abstract sentence 8
+T0455,10,Abstract sentence 9
+T0456,1,Title
+T0456,2,Publication type
+T0456,3,Abstract sentence 1
+T0456,4,Abstract sentence 2
+T0456,5,Abstract sentence 3
+T0456,6,Abstract sentence 4
+T0456,7,Abstract sentence 5
+T0456,8,Abstract sentence 7
+T0456,9,Abstract sentence 9
+T0456,10,Abstract sentence 10
+T0458,1,Publication type
+T0458,2,Availability
+T0459,1,Title
+T0459,2,Publication type
+T0459,3,Abstract sentence 1
+T0459,4,Abstract sentence 2
+T0459,5,Abstract sentence 5
+T0459,6,Abstract sentence 6
+T0459,7,Abstract sentence 7
+T0459,8,Abstract sentence 10
+T0459,9,Abstract sentence 11
+T0459,10,Abstract sentence 12
+T0459,11,Abstract sentence 16
+T0459,12,Abstract sentence 17
+T0459,13,Abstract sentence 18
+T0459,14,Abstract sentence 20
+T0460,1,Title
+T0460,2,Publication type
+T0460,3,Abstract sentence 2
+T0460,4,Abstract sentence 3
+T0460,5,Abstract sentence 4
+T0461,1,Publication type
+T0461,2,Availability
+T0462,1,Title
+T0462,2,Publication type
+T0462,3,Abstract sentence 4
+T0462,4,Abstract sentence 6
+T0462,5,Abstract sentence 7
+T0462,6,Abstract sentence 8
+T0462,7,Abstract sentence 9
+T0462,8,Abstract sentence 10
+T0463,1,Publication type
+T0463,2,Availability
+T0464,1,Publication type
+T0464,2,Availability
+T0465,1,Title
+T0465,2,Publication type
+T0465,3,Abstract sentence 2
+T0465,4,Abstract sentence 3
+T0465,5,Abstract sentence 5
+T0465,6,Abstract sentence 6
+T0465,7,Abstract sentence 7
+T0465,8,Abstract sentence 8
+T0465,9,Abstract sentence 9
+T0467,1,Title
+T0467,2,Publication type
+T0467,3,Abstract sentence 1
+T0467,4,Abstract sentence 3
+T0467,5,Abstract sentence 5
+T0467,6,Abstract sentence 6
+T0467,7,Abstract sentence 8
+T0467,8,Abstract sentence 9
+T0467,9,Abstract sentence 10
+T0467,10,Abstract sentence 11
+T0468,1,Title
+T0468,2,Publication type
+T0468,3,Abstract sentence 2
+T0469,1,Title
+T0469,2,Publication type
+T0469,3,Abstract sentence 1
+T0469,4,Abstract sentence 3
+T0469,5,Abstract sentence 4
+T0469,6,Abstract sentence 6
+T0471,1,Title
+T0471,2,Publication type
+T0471,3,Abstract sentence 2
+T0471,4,Abstract sentence 3
+T0471,5,Abstract sentence 4
+T0472,1,Publication type
+T0472,2,Availability
+T0474,1,Title
+T0474,2,Publication type
+T0474,3,Abstract sentence 2
+T0474,4,Abstract sentence 3
+T0474,5,Abstract sentence 7
+T0474,6,Abstract sentence 8
+T0475,1,Title
+T0475,2,Publication type
+T0475,3,Abstract sentence 1
+T0475,4,Abstract sentence 3
+T0475,5,Abstract sentence 4
+T0475,6,Abstract sentence 5
+T0475,7,Abstract sentence 6
+T0475,8,Abstract sentence 10
+T0476,1,Publication type
+T0476,2,Abstract sentence 3
+T0476,3,Abstract sentence 6
+T0476,4,Abstract sentence 9
+T0476,5,Abstract sentence 10
+T0478,1,Title
+T0478,2,Publication type
+T0478,3,Abstract sentence 1
+T0478,4,Abstract sentence 3
+T0478,5,Abstract sentence 4
+T0478,6,Abstract sentence 6
+T0478,7,Abstract sentence 7
+T0478,8,Abstract sentence 8
+T0480,1,Title
+T0480,2,Publication type
+T0482,1,Publication type
+T0482,2,Abstract sentence 4
+T0483,1,Title
+T0483,2,Publication type
+T0485,1,Title
+T0485,2,Publication type
+T0486,1,Title
+T0486,2,Publication type
+T0486,3,Abstract sentence 1
+T0486,4,Abstract sentence 2
+T0486,5,Abstract sentence 4
+T0486,6,Abstract sentence 10
+T0486,7,Abstract sentence 11
+T0487,1,Title
+T0487,2,Publication type
+T0487,3,Abstract sentence 1
+T0487,4,Abstract sentence 2
+T0487,5,Abstract sentence 3
+T0487,6,Abstract sentence 4
+T0487,7,Abstract sentence 5
+T0487,8,Abstract sentence 6
+T0487,9,Abstract sentence 8
+T0487,10,Abstract sentence 9
+T0487,11,Abstract sentence 10
+T0490,1,Publication type
+T0490,2,Availability
+T0491,1,Title
+T0491,2,Publication type
+T0491,3,Abstract sentence 1
+T0491,4,Abstract sentence 5
+T0491,5,Abstract sentence 6
+T0491,6,Abstract sentence 10
+T0491,7,Abstract sentence 11
+T0491,8,Abstract sentence 13
+T0491,9,Abstract sentence 14
+T0493,1,Title
+T0493,2,Publication type
+T0493,3,Abstract sentence 1
+T0493,4,Abstract sentence 2
+T0494,1,Publication type
+T0494,2,Additional abstract sentence 14
+T0494,3,Additional abstract sentence 20
+T0494,4,Additional abstract sentence 22
+T0494,5,Additional abstract sentence 23
+T0495,1,Title
+T0495,2,Publication type
+T0495,3,Abstract sentence 2
+T0495,4,Abstract sentence 3
+T0495,5,Abstract sentence 4
+T0495,6,Abstract sentence 6
+T0495,7,Abstract sentence 7
+T0496,1,Title
+T0496,2,Publication type
+T0498,1,Title
+T0498,2,Publication type
+T0498,3,Abstract sentence 1
+T0498,4,Abstract sentence 2
+T0498,5,Abstract sentence 4
+T0498,6,Abstract sentence 5
+T0498,7,Abstract sentence 7
+T0499,1,Title
+T0499,2,Publication type
+T0501,1,Title
+T0501,2,Publication type
+T0501,3,Abstract sentence 1
+T0501,4,Abstract sentence 3
+T0501,5,Abstract sentence 4
+T0501,6,Abstract sentence 6
+T0502,1,Title
+T0502,2,Publication type
+T0502,3,Abstract sentence 1
+T0502,4,Abstract sentence 2
+T0502,5,Abstract sentence 3
+T0502,6,Abstract sentence 5
+T0502,7,Abstract sentence 6
+T0502,8,Abstract sentence 8
+T0503,1,Publication type
+T0503,2,Abstract sentence 1
+T0503,3,Abstract sentence 3
+T0503,4,Abstract sentence 6
+T0504,1,Publication type
+T0504,2,Availability
+T0505,1,Title
+T0505,2,Publication type
+T0505,3,Abstract sentence 1
+T0505,4,Abstract sentence 2
+T0505,5,Abstract sentence 3
+T0505,6,Abstract sentence 4
+T0505,7,Abstract sentence 5
+T0505,8,Abstract sentence 6
+T0506,1,Title
+T0506,2,Publication type
+T0506,3,Abstract sentence 1
+T0506,4,Abstract sentence 2
+T0506,5,Abstract sentence 3
+T0506,6,Abstract sentence 5
+T0506,7,Abstract sentence 6
+T0506,8,Abstract sentence 7
+T0506,9,Abstract sentence 8
+T0506,10,Abstract sentence 9
+T0506,11,Abstract sentence 10
+T0506,12,Abstract sentence 11
+T0506,13,Abstract sentence 14
+T0506,14,Abstract sentence 15
+T0507,1,Title
+T0507,2,Publication type
+T0507,3,Abstract sentence 1
+T0508,1,Title
+T0508,2,Publication type
+T0508,3,Abstract sentence 1
+T0508,4,Abstract sentence 2
+T0508,5,Abstract sentence 3
+T0508,6,Abstract sentence 4
+T0508,7,Abstract sentence 5
+T0508,8,Abstract sentence 6
+T0508,9,Abstract sentence 7
+T0509,1,Title
+T0509,2,Publication type
+T0509,3,Additional abstract sentence 1
+T0514,1,Title
+T0514,2,Publication type
+T0514,3,Abstract sentence 1
+T0514,4,Abstract sentence 3
+T0514,5,Abstract sentence 4
+T0514,6,Abstract sentence 5
+T0514,7,Abstract sentence 7
+T0514,8,Abstract sentence 8
+T0514,9,Abstract sentence 9
+T0514,10,Abstract sentence 11
+T0514,11,Abstract sentence 12
+T0515,1,Title
+T0515,2,Publication type
+T0517,1,Title
+T0517,2,Publication type
+T0517,3,Abstract sentence 1
+T0517,4,Abstract sentence 2
+T0517,5,Abstract sentence 3
+T0517,6,Abstract sentence 4
+T0517,7,Abstract sentence 5
+T0517,8,Abstract sentence 6
+T0517,9,Abstract sentence 7
+T0517,10,Abstract sentence 8
+T0517,11,Abstract sentence 9
+T0517,12,Abstract sentence 10
+T0518,1,Title
+T0518,2,Publication type
+T0518,3,Abstract sentence 1
+T0518,4,Abstract sentence 2
+T0518,5,Abstract sentence 3
+T0518,6,Abstract sentence 4
+T0518,7,Abstract sentence 5
+T0518,8,Abstract sentence 6
+T0518,9,Abstract sentence 7
+T0519,1,Title
+T0519,2,Publication type
+T0519,3,Abstract sentence 1
+T0519,4,Abstract sentence 2
+T0519,5,Abstract sentence 3
+T0519,6,Abstract sentence 4
+T0519,7,Abstract sentence 6
+T0519,8,Abstract sentence 7
+T0519,9,Abstract sentence 8
+T0519,10,Abstract sentence 9
+T0519,11,Abstract sentence 10
+T0522,1,Title
+T0522,2,Publication type
+T0523,1,Title
+T0523,2,Publication type
+T0523,3,Abstract sentence 1
+T0523,4,Abstract sentence 2
+T0523,5,Abstract sentence 3
+T0523,6,Abstract sentence 6
+T0523,7,Abstract sentence 7
+T0523,8,Abstract sentence 8
+T0526,1,Title
+T0526,2,Publication type
+T0527,1,Title
+T0527,2,Publication type
+T0528,1,Publication type
+T0528,2,Availability
+T0529,1,Title
+T0529,2,Publication type
+T0529,3,Abstract sentence 1
+T0529,4,Abstract sentence 3
+T0529,5,Abstract sentence 8
+T0529,6,Abstract sentence 9
+T0529,7,Abstract sentence 10
+T0529,8,Abstract sentence 12
+T0530,1,Title
+T0530,2,Publication type
+T0531,1,Title
+T0531,2,Publication type
+T0531,3,Abstract sentence 1
+T0531,4,Abstract sentence 2
+T0531,5,Abstract sentence 3
+T0531,6,Abstract sentence 4
+T0532,1,Title
+T0532,2,Publication type
+T0532,3,Abstract sentence 1
+T0532,4,Abstract sentence 3
+T0532,5,Abstract sentence 4
+T0532,6,Abstract sentence 6
+T0532,7,Abstract sentence 9
+T0532,8,Abstract sentence 10
+T0532,9,Abstract sentence 11
+T0533,1,Publication type
+T0533,2,Availability
+T0535,1,Title
+T0535,2,Publication type
+T0536,1,Title
+T0536,2,Publication type
+T0538,1,Publication type
+T0538,2,Availability
+T0539,1,Title
+T0539,2,Publication type
+T0539,3,Abstract sentence 1
+T0539,4,Abstract sentence 4
+T0539,5,Abstract sentence 5
+T0542,1,Title
+T0542,2,Publication type
+T0542,3,Abstract sentence 1
+T0542,4,Abstract sentence 2
+T0542,5,Abstract sentence 5
+T0542,6,Abstract sentence 7
+T0542,7,Abstract sentence 9
+T0542,8,Abstract sentence 10
+T0542,9,Abstract sentence 11
+T0542,10,Abstract sentence 12
+T0543,1,Title
+T0543,2,Publication type
+T0543,3,Abstract sentence 1
+T0543,4,Abstract sentence 4
+T0543,5,Abstract sentence 6
+T0545,1,Title
+T0545,2,Publication type
+T0546,1,Title
+T0546,2,Publication type
+T0546,3,Abstract sentence 1
+T0546,4,Abstract sentence 2
+T0546,5,Abstract sentence 3
+T0546,6,Abstract sentence 8
+T0546,7,Abstract sentence 10
+T0547,1,Publication type
+T0547,2,Availability
+T0548,1,Title
+T0548,2,Publication type
+T0548,3,Abstract sentence 1
+T0548,4,Abstract sentence 5
+T0548,5,Abstract sentence 8
+T0548,6,Abstract sentence 9
+T0549,1,Title
+T0549,2,Publication type
+T0549,3,Abstract sentence 1
+T0549,4,Abstract sentence 3
+T0549,5,Abstract sentence 4
+T0549,6,Abstract sentence 5
+T0549,7,Abstract sentence 6
+T0550,1,Title
+T0550,2,Publication type
+T0550,3,Abstract sentence 3
+T0551,1,Title
+T0551,2,Publication type
+T0551,3,Abstract sentence 1
+T0551,4,Abstract sentence 3
+T0551,5,Abstract sentence 5
+T0551,6,Abstract sentence 6
+T0551,7,Abstract sentence 8
+T0551,8,Abstract sentence 9
+T0551,9,Abstract sentence 10
+T0552,1,Title
+T0552,2,Publication type
+T0554,1,Title
+T0554,2,Publication type
+T0557,1,Title
+T0557,2,Publication type
+T0557,3,Abstract sentence 1
+T0557,4,Abstract sentence 2
+T0557,5,Abstract sentence 3
+T0557,6,Abstract sentence 4
+T0557,7,Abstract sentence 5
+T0559,1,Publication type
+T0559,2,Abstract sentence 3
+T0559,3,Abstract sentence 4
+T0560,1,Title
+T0560,2,Publication type
+T0561,1,Title
+T0561,2,Publication type
+T0561,3,Abstract sentence 2
+T0561,4,Abstract sentence 7
+T0561,5,Abstract sentence 8
+T0562,1,Title
+T0562,2,Publication type
+T0562,3,Abstract sentence 1
+T0562,4,Abstract sentence 2
+T0562,5,Abstract sentence 3
+T0562,6,Abstract sentence 4
+T0563,1,Title
+T0563,2,Publication type
+T0563,3,Additional abstract sentence 1
+T0563,4,Additional abstract sentence 2
+T0563,5,Additional abstract sentence 3
+T0563,6,Additional abstract sentence 5
+T0563,7,Additional abstract sentence 6
+T0564,1,Title
+T0564,2,Publication type
+T0564,3,Additional abstract sentence 2
+T0567,1,Publication type
+T0567,2,Abstract sentence 1
+T0567,3,Abstract sentence 2
+T0567,4,Abstract sentence 6
+T0567,5,Abstract sentence 8
+T0567,6,Abstract sentence 12
+T0567,7,Abstract sentence 13
+T0568,1,Title
+T0568,2,Publication type
+T0568,3,Abstract sentence 1
+T0568,4,Abstract sentence 2
+T0568,5,Abstract sentence 3
+T0568,6,Abstract sentence 4
+T0568,7,Abstract sentence 5
+T0568,8,Abstract sentence 6
+T0568,9,Abstract sentence 7
+T0568,10,Abstract sentence 9
+T0568,11,Abstract sentence 10
+T0570,1,Publication type
+T0570,2,Availability
+T0571,1,Title
+T0571,2,Publication type
+T0571,3,Additional abstract sentence 1
+T0571,4,Additional abstract sentence 2
+T0572,1,Title
+T0572,2,Publication type
+T0572,3,Additional abstract sentence 1
+T0572,4,Additional abstract sentence 3
+T0572,5,Additional abstract sentence 6
+T0572,6,Additional abstract sentence 7
+T0572,7,Additional abstract sentence 8
+T0575,1,Publication type
+T0575,2,Abstract sentence 3
+T0576,1,Publication type
+T0576,2,Abstract sentence 2
+T0576,3,Abstract sentence 3
+T0578,1,Title
+T0578,2,Publication type
+T0578,3,Abstract sentence 1
+T0578,4,Abstract sentence 2
+T0578,5,Abstract sentence 3
+T0578,6,Abstract sentence 7
+T0578,7,Abstract sentence 8
+T0578,8,Abstract sentence 10
+T0580,1,Publication type
+T0580,2,Abstract sentence 1
+T0580,3,Abstract sentence 3
+T0580,4,Abstract sentence 5
+T0582,1,Title
+T0582,2,Publication type
+T0582,3,Abstract sentence 1
+T0582,4,Abstract sentence 6
+T0582,5,Abstract sentence 8
+T0582,6,Abstract sentence 9
+T0582,7,Abstract sentence 10
+T0582,8,Abstract sentence 12
+T0582,9,Abstract sentence 13
+T0582,10,Abstract sentence 14
+T0583,1,Publication type
+T0583,2,Availability
+T0584,1,Title
+T0584,2,Publication type
+T0585,1,Title
+T0585,2,Publication type
+T0587,1,Title
+T0587,2,Publication type
+T0587,3,Abstract sentence 1
+T0587,4,Abstract sentence 2
+T0587,5,Abstract sentence 3
+T0587,6,Abstract sentence 4
+T0587,7,Abstract sentence 5
+T0587,8,Abstract sentence 6
+T0587,9,Abstract sentence 7
+T0587,10,Abstract sentence 9
+T0587,11,Abstract sentence 10
+T0588,1,Title
+T0588,2,Publication type
+T0590,1,Title
+T0590,2,Publication type
+T0590,3,Abstract sentence 1
+T0590,4,Abstract sentence 2
+T0590,5,Abstract sentence 3
+T0590,6,Abstract sentence 4
+T0590,7,Abstract sentence 5
+T0590,8,Abstract sentence 7
+T0590,9,Abstract sentence 8
+T0590,10,Abstract sentence 11
+T0590,11,Abstract sentence 12
+T0590,12,Abstract sentence 13
+T0592,1,Title
+T0592,2,Publication type
+T0592,3,Abstract sentence 1
+T0592,4,Abstract sentence 2
+T0592,5,Abstract sentence 3
+T0592,6,Abstract sentence 4
+T0592,7,Abstract sentence 7
+T0592,8,Abstract sentence 10
+T0593,1,Title
+T0593,2,Publication type
+T0593,3,Abstract sentence 2
+T0593,4,Abstract sentence 3
+T0593,5,Abstract sentence 5
+T0593,6,Abstract sentence 7
+T0594,1,Title
+T0594,2,Publication type
+T0594,3,Abstract sentence 5
+T0594,4,Abstract sentence 8
+T0594,5,Abstract sentence 12
+T0594,6,Abstract sentence 13
+T0594,7,Abstract sentence 14
+T0594,8,Abstract sentence 17
+T0595,1,Title
+T0595,2,Publication type
+T0595,3,Abstract sentence 1
+T0595,4,Abstract sentence 3
+T0595,5,Abstract sentence 4
+T0595,6,Abstract sentence 5
+T0596,1,Title
+T0596,2,Publication type
+T0596,3,Abstract sentence 1
+T0596,4,Abstract sentence 2
+T0597,1,Title
+T0597,2,Publication type
+T0598,1,Title
+T0598,2,Publication type
+T0598,3,Abstract sentence 4
+T0598,4,Abstract sentence 5
+T0599,1,Title
+T0599,2,Publication type
+T0601,1,Title
+T0601,2,Publication type
+T0601,3,Additional abstract sentence 1
+T0601,4,Additional abstract sentence 2
+T0601,5,Additional abstract sentence 3
+T0601,6,Additional abstract sentence 5
+T0601,7,Additional abstract sentence 8
+T0601,8,Additional abstract sentence 9
+T0601,9,Additional abstract sentence 10
+T0601,10,Additional abstract sentence 11
+T0601,11,Additional abstract sentence 15
+T0601,12,Additional abstract sentence 18
+T0601,13,Additional abstract sentence 19
+T0601,14,Additional abstract sentence 20
+T0603,1,Title
+T0603,2,Publication type
+T0604,1,Publication type
+T0604,2,Abstract sentence 4
+T0605,1,Title
+T0605,2,Publication type
+T0605,3,Abstract sentence 3
+T0605,4,Abstract sentence 7
+T0605,5,Abstract sentence 8
+T0605,6,Abstract sentence 9
+T0609,1,Publication type
+T0609,2,Availability
+T0610,1,Publication type
+T0610,2,Availability
+T0611,1,Title
+T0611,2,Publication type
+T0611,3,Abstract sentence 1
+T0611,4,Abstract sentence 2
+T0611,5,Abstract sentence 3
+T0611,6,Abstract sentence 5
+T0611,7,Abstract sentence 6
+T0611,8,Abstract sentence 7
+T0611,9,Abstract sentence 8
+T0612,1,Title
+T0612,2,Publication type
+T0612,3,Abstract sentence 3
+T0612,4,Abstract sentence 5
+T0613,1,Title
+T0613,2,Publication type
+T0613,3,Abstract sentence 2
+T0613,4,Abstract sentence 3
+T0613,5,Abstract sentence 4
+T0613,6,Abstract sentence 5
+T0613,7,Abstract sentence 7
+T0613,8,Abstract sentence 8
+T0613,9,Abstract sentence 9
+T0613,10,Abstract sentence 10
+T0613,11,Abstract sentence 11
+T0614,1,Title
+T0614,2,Publication type
+T0614,3,Abstract sentence 1
+T0614,4,Abstract sentence 3
+T0614,5,Abstract sentence 4
+T0614,6,Abstract sentence 5
+T0614,7,Abstract sentence 7
+T0614,8,Abstract sentence 9
+T0614,9,Abstract sentence 10
+T0614,10,Abstract sentence 11
+T0615,1,Publication type
+T0615,2,Abstract sentence 1
+T0615,3,Abstract sentence 2
+T0617,1,Title
+T0617,2,Publication type
+T0618,1,Publication type
+T0618,2,Abstract sentence 3
+T0618,3,Abstract sentence 4
+T0618,4,Abstract sentence 6
+T0618,5,Abstract sentence 7
+T0618,6,Abstract sentence 10
+T0618,7,Abstract sentence 15
+T0619,1,Title
+T0619,2,Publication type
+T0619,3,Abstract sentence 1
+T0619,4,Abstract sentence 2
+T0619,5,Abstract sentence 3
+T0619,6,Abstract sentence 4
+T0619,7,Abstract sentence 6
+T0619,8,Abstract sentence 8
+T0619,9,Abstract sentence 9
+T0619,10,Abstract sentence 11
+T0619,11,Abstract sentence 14
+T0621,1,Publication type
+T0621,2,Availability
+T0622,1,Title
+T0622,2,Publication type
+T0622,3,Abstract sentence 1
+T0622,4,Abstract sentence 2
+T0622,5,Abstract sentence 5
+T0623,1,Title
+T0623,2,Publication type
+T0623,3,Abstract sentence 1
+T0623,4,Abstract sentence 2
+T0623,5,Abstract sentence 4
+T0623,6,Abstract sentence 5
+T0623,7,Abstract sentence 6
+T0623,8,Abstract sentence 7
+T0623,9,Abstract sentence 9
+T0623,10,Abstract sentence 11
+T0623,11,Abstract sentence 12
+T0624,1,Title
+T0624,2,Publication type
+T0624,3,Abstract sentence 3
+T0624,4,Abstract sentence 4
+T0625,1,Title
+T0625,2,Publication type
+T0625,3,Abstract sentence 1
+T0626,1,Publication type
+T0626,2,Abstract sentence 1
+T0626,3,Abstract sentence 2
+T0626,4,Abstract sentence 3
+T0626,5,Abstract sentence 4
+T0626,6,Abstract sentence 5
+T0626,7,Abstract sentence 7
+T0626,8,Abstract sentence 9
+T0627,1,Title
+T0627,2,Publication type
+T0627,3,Additional abstract sentence 1
+T0628,1,Title
+T0628,2,Publication type
+T0628,3,Abstract sentence 1
+T0628,4,Abstract sentence 2
+T0628,5,Abstract sentence 6
+T0628,6,Abstract sentence 7
+T0628,7,Abstract sentence 10
+T0630,1,Title
+T0630,2,Publication type
+T0632,1,Title
+T0632,2,Publication type
+T0632,3,Abstract sentence 4
+T0632,4,Abstract sentence 5
+T0632,5,Abstract sentence 6
+T0632,6,Abstract sentence 9
+T0636,1,Title
+T0636,2,Publication type
+T0636,3,Abstract sentence 1
+T0636,4,Abstract sentence 3
+T0637,1,Publication type
+T0637,2,Availability
+T0638,1,Title
+T0638,2,Publication type
+T0640,1,Title
+T0640,2,Publication type
+T0640,3,Additional abstract sentence 1
+T0640,4,Additional abstract sentence 3
+T0640,5,Additional abstract sentence 4
+T0641,1,Title
+T0641,2,Publication type
+T0642,1,Title
+T0642,2,Publication type
+T0642,3,Abstract sentence 1
+T0642,4,Abstract sentence 2
+T0642,5,Abstract sentence 4
+T0642,6,Abstract sentence 5
+T0642,7,Abstract sentence 8
+T0642,8,Abstract sentence 9
+T0642,9,Abstract sentence 10
+T0644,1,Title
+T0644,2,Publication type
+T0646,1,Publication type
+T0646,2,Availability
+T0647,1,Title
+T0647,2,Publication type
+T0647,3,Abstract sentence 1
+T0647,4,Abstract sentence 2
+T0647,5,Abstract sentence 3
+T0647,6,Abstract sentence 4
+T0647,7,Abstract sentence 5
+T0648,1,Title
+T0648,2,Publication type
+T0648,3,Abstract sentence 4
+T0648,4,Abstract sentence 5
+T0648,5,Abstract sentence 6
+T0648,6,Abstract sentence 7
+T0649,1,Title
+T0649,2,Publication type
+T0649,3,Abstract sentence 1
+T0649,4,Abstract sentence 2
+T0649,5,Abstract sentence 3
+T0649,6,Abstract sentence 4
+T0649,7,Abstract sentence 5
+T0650,1,Title
+T0650,2,Publication type
+T0650,3,Abstract sentence 1
+T0650,4,Abstract sentence 2
+T0650,5,Abstract sentence 3
+T0650,6,Abstract sentence 4
+T0650,7,Abstract sentence 5
+T0650,8,Abstract sentence 6
+T0654,1,Title
+T0654,2,Publication type
+T0654,3,Abstract sentence 1
+T0654,4,Abstract sentence 2
+T0654,5,Abstract sentence 4
+T0654,6,Abstract sentence 5
+T0654,7,Abstract sentence 6
+T0654,8,Abstract sentence 7
+T0654,9,Abstract sentence 8
+T0657,1,Title
+T0657,2,Publication type
+T0657,3,Abstract sentence 3
+T0657,4,Abstract sentence 4
+T0657,5,Abstract sentence 5
+T0657,6,Abstract sentence 6
+T0657,7,Abstract sentence 7
+T0658,1,Publication type
+T0658,2,Abstract sentence 3
+T0658,3,Abstract sentence 4
+T0658,4,Abstract sentence 5
+T0658,5,Abstract sentence 9
+T0658,6,Abstract sentence 10
+T0660,1,Publication type
+T0660,2,Availability
+T0661,1,Title
+T0661,2,Publication type
+T0661,3,Abstract sentence 1
+T0661,4,Abstract sentence 3
+T0661,5,Abstract sentence 6
+T0661,6,Abstract sentence 7
+T0661,7,Abstract sentence 8
+T0661,8,Abstract sentence 10
+T0663,1,Title
+T0663,2,Publication type
+T0663,3,Abstract sentence 1
+T0663,4,Abstract sentence 4
+T0665,1,Title
+T0665,2,Publication type
+T0668,1,Title
+T0668,2,Publication type
+T0668,3,Abstract sentence 1
+T0669,1,Title
+T0669,2,Publication type
+T0669,3,Abstract sentence 2
+T0671,1,Title
+T0671,2,Publication type
+T0671,3,Abstract sentence 2
+T0671,4,Abstract sentence 3
+T0671,5,Abstract sentence 7
+T0671,6,Abstract sentence 8
+T0673,1,Title
+T0673,2,Publication type
+T0673,3,Abstract sentence 3
+T0673,4,Abstract sentence 8
+T0674,1,Title
+T0674,2,Publication type
+T0674,3,Abstract sentence 1
+T0674,4,Abstract sentence 3
+T0674,5,Abstract sentence 5
+T0674,6,Abstract sentence 8
+T0674,7,Abstract sentence 12
+T0676,1,Title
+T0676,2,Publication type
+T0677,1,Title
+T0677,2,Publication type
+T0677,3,Abstract sentence 2
+T0677,4,Abstract sentence 4
+T0678,1,Title
+T0678,2,Publication type
+T0678,3,Abstract sentence 1
+T0678,4,Abstract sentence 2
+T0678,5,Abstract sentence 3
+T0678,6,Abstract sentence 5
+T0678,7,Abstract sentence 6
+T0680,1,Publication type
+T0680,2,Availability
+T0687,1,Publication type
+T0687,2,Availability
+T0689,1,Title
+T0689,2,Publication type
+T0689,3,Abstract sentence 1
+T0689,4,Abstract sentence 3
+T0689,5,Abstract sentence 4
+T0690,1,Title
+T0690,2,Publication type
+T0690,3,Additional abstract sentence 1
+T0690,4,Additional abstract sentence 2
+T0691,1,Title
+T0691,2,Publication type
+T0691,3,Abstract sentence 1
+T0691,4,Abstract sentence 2
+T0692,1,Publication type
+T0692,2,Abstract sentence 1
+T0692,3,Abstract sentence 2
+T0692,4,Abstract sentence 3
+T0693,1,Publication type
+T0693,2,Abstract sentence 1
+T0693,3,Abstract sentence 10
+T0694,1,Title
+T0694,2,Publication type
+T0694,3,Abstract sentence 3
+T0694,4,Abstract sentence 5
+T0694,5,Abstract sentence 6
+T0695,1,Title
+T0695,2,Publication type
+T0695,3,Abstract sentence 1
+T0695,4,Abstract sentence 2
+T0695,5,Abstract sentence 3
+T0695,6,Abstract sentence 4
+T0695,7,Abstract sentence 5
+T0695,8,Abstract sentence 6
+T0695,9,Abstract sentence 7
+T0695,10,Abstract sentence 8
+T0695,11,Abstract sentence 9
+T0695,12,Abstract sentence 10
+T0695,13,Abstract sentence 11
+T0696,1,Title
+T0696,2,Publication type
+T0696,3,Abstract sentence 2
+T0696,4,Abstract sentence 5
+T0696,5,Abstract sentence 9
+T0696,6,Abstract sentence 10
+T0696,7,Abstract sentence 12
+T0697,1,Publication type
+T0697,2,Abstract sentence 2
+T0697,3,Abstract sentence 3
+T0697,4,Abstract sentence 4
+T0697,5,Abstract sentence 5
+T0697,6,Abstract sentence 6
+T0697,7,Abstract sentence 8
+T0699,1,Title
+T0699,2,Publication type
+T0699,3,Abstract sentence 1
+T0699,4,Abstract sentence 2
+T0699,5,Abstract sentence 5
+T0701,1,Title
+T0701,2,Publication type
+T0701,3,Abstract sentence 1
+T0701,4,Abstract sentence 2
+T0701,5,Abstract sentence 3
+T0701,6,Abstract sentence 4
+T0701,7,Abstract sentence 5
+T0702,1,Publication type
+T0702,2,Availability
+T0703,1,Title
+T0703,2,Publication type
+T0704,1,Publication type
+T0704,2,Abstract sentence 5
+T0704,3,Abstract sentence 6
+T0704,4,Abstract sentence 8
+T0704,5,Abstract sentence 9
+T0706,1,Publication type
+T0706,2,Availability
+T0707,1,Publication type
+T0707,2,Abstract sentence 3
+T0709,1,Title
+T0709,2,Publication type
+T0710,1,Title
+T0710,2,Publication type
+T0711,1,Publication type
+T0711,2,Availability
+T0712,1,Publication type
+T0712,2,Abstract sentence 1
+T0712,3,Abstract sentence 2
+T0712,4,Abstract sentence 5
+T0712,5,Abstract sentence 6
+T0713,1,Title
+T0713,2,Publication type
+T0713,3,Abstract sentence 1
+T0713,4,Abstract sentence 2
+T0713,5,Abstract sentence 3
+T0713,6,Abstract sentence 4
+T0714,1,Publication type
+T0714,2,Abstract sentence 3
+T0714,3,Abstract sentence 4
+T0714,4,Abstract sentence 6
+T0714,5,Abstract sentence 7
+T0714,6,Abstract sentence 8
+T0714,7,Abstract sentence 9
+T0714,8,Abstract sentence 10
+T0714,9,Abstract sentence 11
+T0714,10,Abstract sentence 12
+T0714,11,Abstract sentence 13
+T0720,1,Title
+T0720,2,Publication type
+T0721,1,Title
+T0721,2,Publication type
+T0721,3,Abstract sentence 1
+T0721,4,Abstract sentence 2
+T0721,5,Abstract sentence 5
+T0722,1,Publication type
+T0722,2,Abstract sentence 1
+T0722,3,Abstract sentence 2
+T0722,4,Abstract sentence 3
+T0722,5,Abstract sentence 4
+T0722,6,Abstract sentence 5
+T0722,7,Abstract sentence 6
+T0722,8,Abstract sentence 7
+T0722,9,Abstract sentence 10
+T0722,10,Abstract sentence 12
+T0723,1,Title
+T0723,2,Publication type
+T0723,3,Abstract sentence 4
+T0723,4,Abstract sentence 5
+T0723,5,Abstract sentence 11
+T0724,1,Title
+T0724,2,Publication type
+T0724,3,Abstract sentence 1
+T0724,4,Abstract sentence 2
+T0724,5,Abstract sentence 3
+T0724,6,Abstract sentence 4
+T0724,7,Abstract sentence 5
+T0726,1,Publication type
+T0726,2,Abstract sentence 4
+T0727,1,Title
+T0727,2,Publication type
+T0728,1,Title
+T0728,2,Publication type
+T0728,3,Additional abstract sentence 1
+T0728,4,Additional abstract sentence 2
+T0728,5,Additional abstract sentence 3
+T0728,6,Additional abstract sentence 6
+T0730,1,Title
+T0730,2,Publication type
+T0731,1,Publication type
+T0731,2,Abstract sentence 1
+T0731,3,Abstract sentence 2
+T0731,4,Abstract sentence 5
+T0731,5,Abstract sentence 6
+T0731,6,Abstract sentence 7
+T0734,1,Title
+T0734,2,Publication type
+T0734,3,Additional abstract sentence 23
+T0734,4,Additional abstract sentence 26
+T0734,5,Additional abstract sentence 27
+T0734,6,Additional abstract sentence 28
+T0734,7,Additional abstract sentence 29
+T0734,8,Additional abstract sentence 30
+T0734,9,Additional abstract sentence 33
+T0734,10,Additional abstract sentence 41
+T0734,11,Additional abstract sentence 61
+T0735,1,Publication type
+T0735,2,Abstract sentence 6
+T0736,1,Title
+T0736,2,Publication type
+T0736,3,Abstract sentence 1
+T0738,1,Title
+T0738,2,Publication type
+T0738,3,Abstract sentence 2
+T0738,4,Abstract sentence 3
+T0738,5,Abstract sentence 4
+T0738,6,Abstract sentence 7
+T0738,7,Abstract sentence 8
+T0738,8,Abstract sentence 10
+T0738,9,Abstract sentence 11
+T0738,10,Abstract sentence 12
+T0738,11,Abstract sentence 14
+T0738,12,Abstract sentence 17
+T0738,13,Abstract sentence 18
+T0738,14,Abstract sentence 19
+T0738,15,Abstract sentence 20
+T0738,16,Abstract sentence 21
+T0738,17,Abstract sentence 24
+T0738,18,Abstract sentence 25
+T0739,1,Title
+T0739,2,Publication type
+T0741,1,Title
+T0741,2,Publication type
+T0741,3,Abstract sentence 1
+T0741,4,Abstract sentence 2
+T0741,5,Abstract sentence 4
+T0741,6,Abstract sentence 5
+T0741,7,Abstract sentence 6
+T0741,8,Abstract sentence 7
+T0741,9,Abstract sentence 9
+T0743,1,Title
+T0743,2,Publication type
+T0744,1,Title
+T0744,2,Publication type
+T0745,1,Title
+T0745,2,Publication type
+T0746,1,Title
+T0746,2,Publication type
+T0746,3,Abstract sentence 2
+T0746,4,Abstract sentence 3
+T0746,5,Abstract sentence 4
+T0746,6,Abstract sentence 5
+T0746,7,Abstract sentence 6
+T0746,8,Abstract sentence 7
+T0746,9,Abstract sentence 8
+T0749,1,Title
+T0749,2,Publication type
+T0749,3,Abstract sentence 1
+T0749,4,Abstract sentence 3
+T0749,5,Abstract sentence 12
+T0749,6,Abstract sentence 13
+T0749,7,Abstract sentence 15
+T0749,8,Abstract sentence 16
+T0749,9,Abstract sentence 17
+T0749,10,Abstract sentence 20
+T0751,1,Title
+T0751,2,Publication type
+T0751,3,Abstract sentence 1
+T0751,4,Abstract sentence 2
+T0751,5,Abstract sentence 3
+T0751,6,Abstract sentence 4
+T0751,7,Abstract sentence 5
+T0751,8,Abstract sentence 6
+T0751,9,Abstract sentence 7
+T0751,10,Abstract sentence 8
+T0751,11,Abstract sentence 9
+T0751,12,Abstract sentence 12
+T0752,1,Title
+T0752,2,Publication type
+T0752,3,Abstract sentence 1
+T0752,4,Abstract sentence 2
+T0753,1,Title
+T0753,2,Publication type
+T0753,3,Abstract sentence 1
+T0754,1,Title
+T0754,2,Publication type
+T0754,3,Abstract sentence 1
+T0754,4,Abstract sentence 4
+T0755,1,Publication type
+T0755,2,Availability
+T0757,1,Title
+T0757,2,Publication type
+T0757,3,Additional abstract sentence 1
+T0759,1,Publication type
+T0759,2,Abstract sentence 1
+T0759,3,Abstract sentence 6
+T0759,4,Abstract sentence 7
+T0759,5,Abstract sentence 10
+T0760,1,Title
+T0760,2,Publication type
+T0760,3,Abstract sentence 1
+T0760,4,Abstract sentence 3
+T0761,1,Title
+T0761,2,Publication type
+T0762,1,Title
+T0762,2,Publication type
+T0762,3,Abstract sentence 3
+T0765,1,Title
+T0765,2,Publication type
+T0765,3,Abstract sentence 2
+T0765,4,Abstract sentence 3
+T0765,5,Abstract sentence 4
+T0765,6,Abstract sentence 5
+T0765,7,Abstract sentence 6
+T0765,8,Abstract sentence 7
+T0765,9,Abstract sentence 9
+T0765,10,Abstract sentence 10
+T0765,11,Abstract sentence 12
+T0767,1,Title
+T0767,2,Publication type
+T0768,1,Publication type
+T0768,2,Availability
+T0771,1,Title
+T0771,2,Publication type
+T0771,3,Abstract sentence 1
+T0771,4,Abstract sentence 2
+T0771,5,Abstract sentence 3
+T0771,6,Abstract sentence 4
+T0771,7,Abstract sentence 9
+T0771,8,Abstract sentence 10
+T0771,9,Abstract sentence 11
+T0771,10,Abstract sentence 12
+T0772,1,Title
+T0772,2,Publication type
+T0773,1,Title
+T0773,2,Publication type
+T0773,3,Abstract sentence 1
+T0773,4,Abstract sentence 4
+T0773,5,Abstract sentence 5
+T0773,6,Abstract sentence 6
+T0773,7,Abstract sentence 7
+T0773,8,Abstract sentence 8
+T0773,9,Abstract sentence 10
+T0773,10,Abstract sentence 11
+T0774,1,Title
+T0774,2,Publication type
+T0774,3,Abstract sentence 2
+T0774,4,Abstract sentence 3
+T0774,5,Abstract sentence 4
+T0774,6,Abstract sentence 5
+T0774,7,Abstract sentence 6
+T0775,1,Publication type
+T0775,2,Abstract sentence 2
+T0775,3,Abstract sentence 3
+T0775,4,Abstract sentence 5
+T0778,1,Publication type
+T0778,2,Availability
+T0779,1,Publication type
+T0779,2,Abstract sentence 1
+T0779,3,Abstract sentence 3
+T0779,4,Abstract sentence 4
+T0780,1,Title
+T0780,2,Publication type
+T0780,3,Abstract sentence 1
+T0780,4,Abstract sentence 4
+T0780,5,Abstract sentence 6
+T0780,6,Abstract sentence 7
+T0781,1,Title
+T0781,2,Publication type
+T0781,3,Abstract sentence 1
+T0781,4,Abstract sentence 2
+T0781,5,Abstract sentence 3
+T0781,6,Abstract sentence 4
+T0781,7,Abstract sentence 5
+T0782,1,Title
+T0782,2,Publication type
+T0782,3,Additional abstract sentence 1
+T0782,4,Additional abstract sentence 2
+T0782,5,Additional abstract sentence 4
+T0782,6,Additional abstract sentence 5
+T0782,7,Additional abstract sentence 6
+T0783,1,Title
+T0783,2,Publication type
+T0784,1,Title
+T0784,2,Publication type
+T0785,1,Title
+T0785,2,Publication type
+T0785,3,Abstract sentence 3
+T0785,4,Abstract sentence 5
+T0785,5,Abstract sentence 6
+T0786,1,Title
+T0786,2,Publication type
+T0786,3,Abstract sentence 1
+T0786,4,Abstract sentence 2
+T0786,5,Abstract sentence 4
+T0787,1,Title
+T0787,2,Publication type
+T0787,3,Abstract sentence 1
+T0787,4,Abstract sentence 2
+T0787,5,Abstract sentence 3
+T0787,6,Abstract sentence 4
+T0787,7,Abstract sentence 5
+T0787,8,Abstract sentence 6
+T0787,9,Abstract sentence 7
+T0787,10,Abstract sentence 8
+T0789,1,Title
+T0789,2,Publication type
+T0789,3,Additional abstract sentence 6
+T0795,1,Title
+T0795,2,Publication type
+T0795,3,Abstract sentence 1
+T0795,4,Abstract sentence 3
+T0795,5,Abstract sentence 6
+T0795,6,Abstract sentence 8
+T0798,1,Title
+T0798,2,Publication type
+T0798,3,Abstract sentence 1
+T0798,4,Abstract sentence 3
+T0798,5,Abstract sentence 4
+T0798,6,Abstract sentence 5
+T0798,7,Abstract sentence 6
+T0798,8,Abstract sentence 10
+T0798,9,Abstract sentence 11
+T0798,10,Abstract sentence 12
+T0800,1,Publication type
+T0800,2,Availability
+T0801,1,Title
+T0801,2,Publication type
+T0801,3,Abstract sentence 3
+T0801,4,Abstract sentence 5
+T0801,5,Abstract sentence 7
+T0801,6,Abstract sentence 8
+T0801,7,Abstract sentence 10
+T0801,8,Abstract sentence 11
+T0801,9,Abstract sentence 12
+T0802,1,Publication type
+T0802,2,Availability
+T0803,1,Publication type
+T0803,2,Availability
+T0806,1,Title
+T0806,2,Publication type
+T0806,3,Abstract sentence 1
+T0806,4,Abstract sentence 3
+T0806,5,Abstract sentence 4
+T0806,6,Abstract sentence 7
+T0807,1,Publication type
+T0807,2,Abstract sentence 3
+T0812,1,Title
+T0812,2,Publication type
+T0812,3,Abstract sentence 1
+T0812,4,Abstract sentence 2
+T0812,5,Abstract sentence 3
+T0812,6,Abstract sentence 4
+T0814,1,Publication type
+T0814,2,Availability
+T0816,1,Publication type
+T0816,2,Abstract sentence 2
+T0817,1,Title
+T0817,2,Publication type
+T0817,3,Abstract sentence 1
+T0817,4,Abstract sentence 2
+T0817,5,Abstract sentence 3
+T0817,6,Abstract sentence 4
+T0817,7,Abstract sentence 7
+T0817,8,Abstract sentence 8
+T0818,1,Publication type
+T0818,2,Availability
+T0819,1,Title
+T0819,2,Publication type
+T0822,1,Title
+T0822,2,Publication type
+T0822,3,Abstract sentence 1
+T0822,4,Abstract sentence 2
+T0822,5,Abstract sentence 3
+T0822,6,Abstract sentence 5
+T0822,7,Abstract sentence 6
+T0822,8,Abstract sentence 8
+T0826,1,Title
+T0826,2,Publication type
+T0826,3,Abstract sentence 1
+T0826,4,Abstract sentence 2
+T0826,5,Abstract sentence 6
+T0826,6,Abstract sentence 7
+T0826,7,Abstract sentence 8
+T0826,8,Abstract sentence 10
+T0826,9,Abstract sentence 12
+T0826,10,Abstract sentence 13
+T0827,1,Publication type
+T0827,2,Abstract sentence 3
+T0828,1,Title
+T0828,2,Publication type
+T0829,1,Publication type
+T0829,2,Abstract sentence 1
+T0829,3,Abstract sentence 2
+T0829,4,Abstract sentence 3
+T0829,5,Abstract sentence 5
+T0829,6,Abstract sentence 8
+T0829,7,Abstract sentence 9
+T0830,1,Publication type
+T0830,2,Abstract sentence 5
+T0830,3,Abstract sentence 9
+T0832,1,Title
+T0832,2,Publication type
+T0832,3,Abstract sentence 1
+T0832,4,Abstract sentence 3
+T0832,5,Abstract sentence 5
+T0833,1,Publication type
+T0833,2,Availability
+T0834,1,Title
+T0834,2,Publication type
+T0834,3,Abstract sentence 1
+T0834,4,Abstract sentence 2
+T0834,5,Abstract sentence 3
+T0834,6,Abstract sentence 7
+T0834,7,Abstract sentence 9
+T0835,1,Title
+T0835,2,Publication type
+T0835,3,Abstract sentence 1
+T0835,4,Abstract sentence 3
+T0835,5,Abstract sentence 4
+T0835,6,Abstract sentence 5
+T0836,1,Title
+T0836,2,Publication type
+T0837,1,Title
+T0837,2,Publication type
+T0837,3,Abstract sentence 1
+T0837,4,Abstract sentence 2
+T0837,5,Abstract sentence 4
+T0837,6,Abstract sentence 5
+T0837,7,Abstract sentence 7
+T0837,8,Abstract sentence 8
+T0837,9,Abstract sentence 9
+T0840,1,Title
+T0840,2,Publication type
+T0840,3,Abstract sentence 4
+T0841,1,Title
+T0841,2,Publication type
+T0843,1,Title
+T0843,2,Publication type
+T0843,3,Abstract sentence 1
+T0843,4,Abstract sentence 2
+T0843,5,Abstract sentence 6
+T0843,6,Abstract sentence 8
+T0844,1,Title
+T0844,2,Publication type
+T0844,3,Abstract sentence 1
+T0844,4,Abstract sentence 2
+T0844,5,Abstract sentence 3
+T0844,6,Abstract sentence 4
+T0845,1,Publication type
+T0845,2,Abstract sentence 2
+T0848,1,Title
+T0848,2,Publication type
+T0848,3,Abstract sentence 2
+T0848,4,Abstract sentence 4
+T0848,5,Abstract sentence 6
+T0848,6,Abstract sentence 7
+T0848,7,Abstract sentence 8
+T0849,1,Publication type
+T0849,2,Abstract sentence 2
+T0849,3,Abstract sentence 3
+T0850,1,Title
+T0850,2,Publication type
+T0850,3,Abstract sentence 3
+T0850,4,Abstract sentence 5
+T0850,5,Abstract sentence 7
+T0850,6,Abstract sentence 8
+T0851,1,Publication type
+T0851,2,Abstract sentence 1
+T0855,1,Publication type
+T0855,2,Abstract sentence 4
+T0855,3,Abstract sentence 7
+T0855,4,Abstract sentence 10
+T0856,1,Title
+T0856,2,Publication type
+T0856,3,Abstract sentence 1
+T0856,4,Abstract sentence 2
+T0856,5,Abstract sentence 3
+T0856,6,Abstract sentence 4
+T0856,7,Abstract sentence 6
+T0857,1,Title
+T0857,2,Publication type
+T0859,1,Title
+T0859,2,Publication type
+T0860,1,Title
+T0860,2,Publication type
+T0860,3,Abstract sentence 1
+T0860,4,Abstract sentence 3
+T0860,5,Abstract sentence 4
+T0862,1,Publication type
+T0862,2,Availability
+T0863,1,Title
+T0863,2,Publication type
+T0863,3,Abstract sentence 6
+T0864,1,Publication type
+T0864,2,Abstract sentence 4
+T0864,3,Abstract sentence 8
+T0864,4,Abstract sentence 10
+T0864,5,Abstract sentence 11
+T0864,6,Abstract sentence 13
+T0865,1,Title
+T0865,2,Publication type
+T0865,3,Abstract sentence 2
+T0865,4,Abstract sentence 3
+T0866,1,Publication type
+T0866,2,Additional abstract sentence 1
+T0866,3,Additional abstract sentence 4
+T0866,4,Additional abstract sentence 6
+T0867,1,Title
+T0867,2,Publication type
+T0868,1,Title
+T0868,2,Publication type
+T0869,1,Title
+T0869,2,Publication type
+T0869,3,Abstract sentence 1
+T0869,4,Abstract sentence 2
+T0869,5,Abstract sentence 4
+T0870,1,Title
+T0870,2,Publication type
+T0871,1,Title
+T0871,2,Publication type
+T0871,3,Abstract sentence 1
+T0871,4,Abstract sentence 2
+T0871,5,Abstract sentence 7
+T0872,1,Title
+T0872,2,Publication type
+T0873,1,Title
+T0873,2,Publication type
+T0873,3,Abstract sentence 1
+T0873,4,Abstract sentence 2
+T0873,5,Abstract sentence 3
+T0873,6,Abstract sentence 4
+T0873,7,Abstract sentence 5
+T0873,8,Abstract sentence 6
+T0873,9,Abstract sentence 7
+T0873,10,Abstract sentence 10
+T0873,11,Abstract sentence 11
+T0873,12,Abstract sentence 13
+T0873,13,Abstract sentence 16
+T0873,14,Abstract sentence 19
+T0873,15,Abstract sentence 20
+T0874,1,Title
+T0874,2,Publication type
+T0874,3,Abstract sentence 1
+T0874,4,Abstract sentence 2
+T0874,5,Abstract sentence 3
+T0874,6,Abstract sentence 4
+T0874,7,Abstract sentence 5
+T0874,8,Abstract sentence 6
+T0874,9,Abstract sentence 8
+T0874,10,Abstract sentence 10
+T0874,11,Abstract sentence 12
+T0874,12,Abstract sentence 15
+T0875,1,Publication type
+T0875,2,Availability
+T0876,1,Title
+T0876,2,Publication type
+T0879,1,Publication type
+T0879,2,Abstract sentence 5
+T0880,1,Title
+T0880,2,Publication type
+T0880,3,Additional abstract sentence 1
+T0880,4,Additional abstract sentence 8
+T0880,5,Additional abstract sentence 10
+T0880,6,Additional abstract sentence 11
+T0882,1,Title
+T0882,2,Publication type
+T0882,3,Abstract sentence 1
+T0882,4,Abstract sentence 2
+T0882,5,Abstract sentence 4
+T0882,6,Abstract sentence 6
+T0882,7,Abstract sentence 7
+T0883,1,Publication type
+T0883,2,Availability
+T0888,1,Title
+T0888,2,Publication type
+T0889,1,Publication type
+T0889,2,Availability
+T0890,1,Title
+T0890,2,Publication type
+T0890,3,Abstract sentence 2
+T0890,4,Abstract sentence 3
+T0890,5,Abstract sentence 4
+T0890,6,Abstract sentence 6
+T0891,1,Title
+T0891,2,Publication type
+T0891,3,Abstract sentence 1
+T0891,4,Abstract sentence 2
+T0891,5,Abstract sentence 4
+T0891,6,Abstract sentence 6
+T0891,7,Abstract sentence 7
+T0891,8,Abstract sentence 8
+T0891,9,Abstract sentence 9
+T0891,10,Abstract sentence 10
+T0892,1,Publication type
+T0892,2,Abstract sentence 6
+T0892,3,Abstract sentence 7
+T0892,4,Abstract sentence 14
+T0892,5,Abstract sentence 15
+T0893,1,Title
+T0893,2,Publication type
+T0893,3,Abstract sentence 1
+T0893,4,Abstract sentence 2
+T0893,5,Abstract sentence 3
+T0893,6,Abstract sentence 4
+T0893,7,Abstract sentence 5
+T0896,1,Publication type
+T0896,2,Abstract sentence 4
+T0896,3,Abstract sentence 6
+T0898,1,Title
+T0898,2,Publication type
+T0898,3,Abstract sentence 2
+T0898,4,Abstract sentence 3
+T0898,5,Abstract sentence 4
+T0898,6,Abstract sentence 5
+T0898,7,Abstract sentence 6
+T0899,1,Title
+T0899,2,Publication type
+T0899,3,Abstract sentence 1
+T0899,4,Abstract sentence 3
+T0899,5,Abstract sentence 5
+T0899,6,Abstract sentence 7
+T0900,1,Title
+T0900,2,Publication type
+T0900,3,Abstract sentence 1
+T0900,4,Abstract sentence 2
+T0900,5,Abstract sentence 3
+T0900,6,Abstract sentence 4
+T0903,1,Title
+T0903,2,Publication type
+T0903,3,Abstract sentence 1
+T0903,4,Abstract sentence 2
+T0903,5,Abstract sentence 3
+T0903,6,Abstract sentence 4
+T0903,7,Abstract sentence 5
+T0904,1,Publication type
+T0904,2,Availability
+T0905,1,Publication type
+T0905,2,Availability
+T0906,1,Publication type
+T0906,2,Abstract sentence 4
+T0906,3,Abstract sentence 8
+T0908,1,Title
+T0908,2,Publication type
+T0908,3,Abstract sentence 2
+T0908,4,Abstract sentence 3
+T0908,5,Abstract sentence 5
+T0915,1,Title
+T0915,2,Publication type
+T0916,1,Title
+T0916,2,Publication type
+T0921,1,Title
+T0921,2,Publication type
+T0921,3,Abstract sentence 1
+T0921,4,Abstract sentence 4
+T0923,1,Title
+T0923,2,Publication type
+T0923,3,Abstract sentence 11
+T0923,4,Abstract sentence 12
+T0923,5,Abstract sentence 13
+T0923,6,Abstract sentence 16
+T0923,7,Abstract sentence 20
+T0923,8,Abstract sentence 21
+T0923,9,Abstract sentence 22
+T0923,10,Abstract sentence 23
+T0923,11,Abstract sentence 24
+T0923,12,Abstract sentence 25
+T0923,13,Abstract sentence 27
+T0923,14,Abstract sentence 29
+T0925,1,Publication type
+T0925,2,Availability
+T0928,1,Title
+T0928,2,Publication type
+T0928,3,Abstract sentence 1
+T0928,4,Abstract sentence 2
+T0928,5,Abstract sentence 3
+T0928,6,Abstract sentence 4
+T0928,7,Abstract sentence 5
+T0928,8,Abstract sentence 6
+T0929,1,Title
+T0929,2,Publication type
+T0930,1,Title
+T0930,2,Publication type
+T0930,3,Abstract sentence 1
+T0930,4,Abstract sentence 2
+T0930,5,Abstract sentence 3
+T0930,6,Abstract sentence 4
+T0930,7,Abstract sentence 5
+T0930,8,Abstract sentence 6
+T0932,1,Title
+T0932,2,Publication type
+T0932,3,Abstract sentence 2
+T0932,4,Abstract sentence 3
+T0932,5,Abstract sentence 4
+T0932,6,Abstract sentence 5
+T0932,7,Abstract sentence 7
+T0932,8,Abstract sentence 8
+T0932,9,Abstract sentence 9
+T0932,10,Abstract sentence 10
+T0932,11,Abstract sentence 11
+T0932,12,Abstract sentence 12
+T0932,13,Abstract sentence 13
+T0932,14,Abstract sentence 14
+T0933,1,Title
+T0933,2,Publication type
+T0933,3,Abstract sentence 1
+T0933,4,Abstract sentence 4
+T0933,5,Abstract sentence 8
+T0934,1,Publication type
+T0934,2,Availability
+T0935,1,Title
+T0935,2,Publication type
+T0939,1,Publication type
+T0939,2,Abstract sentence 3
+T0939,3,Abstract sentence 8
+T0939,4,Abstract sentence 11
+T0942,1,Title
+T0942,2,Publication type
+T0942,3,Abstract sentence 4
+T0942,4,Abstract sentence 6
+T0943,1,Title
+T0943,2,Publication type
+T0944,1,Title
+T0944,2,Publication type
+T0944,3,Abstract sentence 2
+T0944,4,Abstract sentence 5
+T0946,1,Publication type
+T0946,2,Availability
+T0948,1,Title
+T0948,2,Publication type
+T0948,3,Abstract sentence 1
+T0950,1,Publication type
+T0950,2,Abstract sentence 1
+T0950,3,Abstract sentence 3
+T0950,4,Abstract sentence 9
+T0951,1,Publication type
+T0951,2,Abstract sentence 2
+T0951,3,Abstract sentence 3
+T0951,4,Abstract sentence 9
+T0951,5,Abstract sentence 10
+T0951,6,Abstract sentence 12
+T0954,1,Title
+T0954,2,Publication type
+T0954,3,Abstract sentence 3
+T0956,1,Publication type
+T0956,2,Abstract sentence 2
+T0956,3,Abstract sentence 3
+T0956,4,Abstract sentence 4
+T0956,5,Abstract sentence 6
+T0956,6,Abstract sentence 8
+T0956,7,Abstract sentence 9
+T0956,8,Abstract sentence 11
+T0956,9,Abstract sentence 12
+T0958,1,Title
+T0958,2,Publication type
+T0958,3,Abstract sentence 7
+T0960,1,Title
+T0960,2,Publication type
+T0960,3,Abstract sentence 1
+T0960,4,Abstract sentence 3
+T0960,5,Abstract sentence 4
+T0964,1,Title
+T0964,2,Publication type
+T0966,1,Title
+T0966,2,Publication type
+T0968,1,Title
+T0968,2,Publication type
+T0968,3,Abstract sentence 1
+T0968,4,Abstract sentence 2
+T0968,5,Abstract sentence 3
+T0968,6,Abstract sentence 5
+T0968,7,Abstract sentence 6
+T0968,8,Abstract sentence 7
+T0968,9,Abstract sentence 8
+T0968,10,Abstract sentence 9
+T0968,11,Abstract sentence 10
+T0969,1,Publication type
+T0969,2,Abstract sentence 2
+T0969,3,Abstract sentence 6
+T0969,4,Abstract sentence 7
+T0969,5,Abstract sentence 8
+T0971,1,Title
+T0971,2,Publication type
+T0973,1,Publication type
+T0973,2,Abstract sentence 1
+T0973,3,Abstract sentence 2
+T0973,4,Abstract sentence 4
+T0973,5,Abstract sentence 5
+T0973,6,Abstract sentence 6
+T0973,7,Abstract sentence 9
+T0975,1,Title
+T0975,2,Publication type
+T0976,1,Title
+T0976,2,Publication type
+T0976,3,Abstract sentence 1
+T0976,4,Abstract sentence 2
+T0976,5,Abstract sentence 3
+T0976,6,Abstract sentence 5
+T0976,7,Abstract sentence 6
+T0976,8,Abstract sentence 8
+T0976,9,Abstract sentence 9
+T0976,10,Abstract sentence 10
+T0976,11,Abstract sentence 11
+T0976,12,Abstract sentence 12
+T0976,13,Abstract sentence 13
+T0977,1,Publication type
+T0977,2,Abstract sentence 1
+T0977,3,Abstract sentence 8
+T0980,1,Title
+T0980,2,Publication type
+T0980,3,Abstract sentence 1
+T0980,4,Abstract sentence 2
+T0980,5,Abstract sentence 3
+T0980,6,Abstract sentence 4
+T0980,7,Abstract sentence 5
+T0980,8,Abstract sentence 6
+T0980,9,Abstract sentence 7
+T0980,10,Abstract sentence 8
+T0980,11,Abstract sentence 9
+T0980,12,Abstract sentence 10
+T0980,13,Abstract sentence 11
+T0980,14,Abstract sentence 12
+T0980,15,Abstract sentence 13
+T0981,1,Publication type
+T0981,2,Abstract sentence 7
+T0982,1,Title
+T0982,2,Publication type
+T0982,3,Abstract sentence 1
+T0982,4,Abstract sentence 2
+T0982,5,Abstract sentence 4
+T0982,6,Abstract sentence 5
+T0982,7,Abstract sentence 6
+T0982,8,Abstract sentence 8
+T0982,9,Abstract sentence 9
+T0982,10,Abstract sentence 10
+T0982,11,Abstract sentence 11
+T0983,1,Publication type
+T0983,2,Availability
+T0984,1,Title
+T0984,2,Publication type
+T0984,3,Abstract sentence 1
+T0984,4,Abstract sentence 3
+T0984,5,Abstract sentence 4
+T0984,6,Abstract sentence 5
+T0985,1,Title
+T0985,2,Publication type
+T0986,1,Title
+T0986,2,Publication type
+T0986,3,Abstract sentence 1
+T0986,4,Abstract sentence 2
+T0986,5,Abstract sentence 4
+T0986,6,Abstract sentence 5
+T0986,7,Abstract sentence 6
+T0986,8,Abstract sentence 7
+T0986,9,Abstract sentence 8
+T0986,10,Abstract sentence 9
+T0988,1,Title
+T0988,2,Publication type
+T0988,3,Abstract sentence 3
+T0988,4,Abstract sentence 4
+T0988,5,Abstract sentence 9
+T0988,6,Abstract sentence 10
+T0988,7,Abstract sentence 12
+T0989,1,Title
+T0989,2,Publication type
+T0989,3,Additional abstract sentence 1
+T0989,4,Additional abstract sentence 3
+T0989,5,Additional abstract sentence 4
+T0989,6,Additional abstract sentence 5
+T0990,1,Title
+T0990,2,Publication type
+T0990,3,Abstract sentence 2
+T0990,4,Abstract sentence 3
+T0990,5,Abstract sentence 4
+T0990,6,Abstract sentence 5
+T0990,7,Abstract sentence 6
+T0990,8,Abstract sentence 7
+T0990,9,Abstract sentence 8
+T0992,1,Publication type
+T0992,2,Abstract sentence 1
+T0992,3,Abstract sentence 5
+T0992,4,Abstract sentence 6
+T0992,5,Abstract sentence 10
+T0992,6,Abstract sentence 11
+T0994,1,Publication type
+T0994,2,Abstract sentence 4
+T0994,3,Abstract sentence 5
+T0994,4,Abstract sentence 6
+T0994,5,Abstract sentence 8
+T0994,6,Abstract sentence 9
+T0994,7,Abstract sentence 11
+T0996,1,Title
+T0996,2,Publication type
+T0996,3,Additional abstract sentence 3
+T0996,4,Additional abstract sentence 4
+T0997,1,Title
+T0997,2,Publication type
+T0997,3,Abstract sentence 2
+T1000,1,Publication type
+T1000,2,Abstract sentence 4
+T1000,3,Abstract sentence 5
+T1001,1,Title
+T1001,2,Publication type
+T1003,1,Publication type
+T1003,2,Abstract sentence 2
+T1007,1,Publication type
+T1007,2,Availability
+T1009,1,Publication type
+T1009,2,Availability
+T1011,1,Title
+T1011,2,Publication type
+T1011,3,Abstract sentence 1
+T1012,1,Title
+T1012,2,Publication type
+T1012,3,Abstract sentence 3
+T1014,1,Title
+T1014,2,Publication type
+T1014,3,Abstract sentence 2
+T1014,4,Abstract sentence 3
+T1014,5,Abstract sentence 4
+T1014,6,Abstract sentence 5
+T1015,1,Title
+T1015,2,Publication type
+T1017,1,Publication type
+T1017,2,Abstract sentence 6
+T1017,3,Abstract sentence 7
+T1018,1,Publication type
+T1018,2,Availability
+T1019,1,Publication type
+T1019,2,Availability
+T1021,1,Publication type
+T1021,2,Abstract sentence 2
+T1021,3,Abstract sentence 4
+T1021,4,Abstract sentence 5
+T1021,5,Abstract sentence 6
+T1021,6,Abstract sentence 7
+T1021,7,Abstract sentence 10
+T1021,8,Abstract sentence 11
+T1021,9,Abstract sentence 12
+T1021,10,Abstract sentence 13
+T1021,11,Abstract sentence 14
+T1022,1,Title
+T1022,2,Publication type
+T1022,3,Abstract sentence 1
+T1022,4,Abstract sentence 2
+T1022,5,Abstract sentence 3
+T1022,6,Abstract sentence 4
+T1022,7,Abstract sentence 5
+T1022,8,Abstract sentence 6
+T1022,9,Abstract sentence 7
+T1022,10,Abstract sentence 8
+T1022,11,Abstract sentence 10
+T1022,12,Abstract sentence 13
+T1022,13,Abstract sentence 14
+T1022,14,Abstract sentence 15
+T1022,15,Abstract sentence 16
+T1022,16,Abstract sentence 17
+T1022,17,Abstract sentence 18
+T1022,18,Abstract sentence 19
+T1023,1,Publication type
+T1023,2,Availability
+T1024,1,Title
+T1024,2,Publication type
+T1027,1,Title
+T1027,2,Publication type
+T1027,3,Abstract sentence 1
+T1027,4,Abstract sentence 3
+T1027,5,Abstract sentence 5
+T1027,6,Abstract sentence 6
+T1027,7,Abstract sentence 8
+T1027,8,Abstract sentence 9
+T1027,9,Abstract sentence 10
+T1028,1,Title
+T1028,2,Publication type
+T1028,3,Abstract sentence 1
+T1028,4,Abstract sentence 2
+T1028,5,Abstract sentence 6
+T1028,6,Abstract sentence 7
+T1028,7,Abstract sentence 8
+T1028,8,Abstract sentence 9
+T1028,9,Abstract sentence 10
+T1028,10,Abstract sentence 11
+T1028,11,Abstract sentence 12
+T1028,12,Abstract sentence 15
+T1029,1,Title
+T1029,2,Publication type
+T1029,3,Abstract sentence 1
+T1029,4,Abstract sentence 3
+T1029,5,Abstract sentence 4
+T1029,6,Abstract sentence 6
+T1029,7,Abstract sentence 7
+T1029,8,Abstract sentence 8
+T1029,9,Abstract sentence 9
+T1029,10,Abstract sentence 10
+T1029,11,Abstract sentence 12
+T1029,12,Abstract sentence 13
+T1029,13,Abstract sentence 14
+T1029,14,Abstract sentence 15
+T1029,15,Abstract sentence 16
+T1029,16,Abstract sentence 19
+T1030,1,Publication type
+T1030,2,Availability
+T1032,1,Title
+T1032,2,Publication type
+T1032,3,Abstract sentence 3
+T1032,4,Abstract sentence 4
+T1032,5,Abstract sentence 5
+T1032,6,Abstract sentence 6
+T1032,7,Abstract sentence 7
+T1032,8,Abstract sentence 9
+T1032,9,Abstract sentence 10
+T1033,1,Title
+T1033,2,Publication type
+T1033,3,Abstract sentence 1
+T1033,4,Abstract sentence 2
+T1033,5,Abstract sentence 3
+T1033,6,Abstract sentence 4
+T1033,7,Abstract sentence 5
+T1034,1,Title
+T1034,2,Publication type
+T1036,1,Title
+T1036,2,Publication type
+T1036,3,Abstract sentence 2
+T1036,4,Abstract sentence 4
+T1036,5,Abstract sentence 5
+T1036,6,Abstract sentence 6
+T1036,7,Abstract sentence 7
+T1036,8,Abstract sentence 8
+T1037,1,Title
+T1037,2,Publication type
+T1037,3,Abstract sentence 1
+T1037,4,Abstract sentence 3
+T1037,5,Abstract sentence 4
+T1037,6,Abstract sentence 5
+T1037,7,Abstract sentence 6
+T1040,1,Title
+T1040,2,Publication type
+T1041,1,Title
+T1041,2,Publication type
+T1041,3,Abstract sentence 1
+T1041,4,Abstract sentence 2
+T1041,5,Abstract sentence 3
+T1041,6,Abstract sentence 6
+T1041,7,Abstract sentence 9
+T1041,8,Abstract sentence 10
+T1041,9,Abstract sentence 12
+T1041,10,Abstract sentence 13
+T1042,1,Title
+T1042,2,Publication type
+T1044,1,Publication type
+T1044,2,Abstract sentence 3
+T1044,3,Abstract sentence 5
+T1044,4,Abstract sentence 6
+T1044,5,Abstract sentence 7
+T1044,6,Abstract sentence 8
+T1044,7,Abstract sentence 9
+T1044,8,Abstract sentence 10
+T1044,9,Abstract sentence 11
+T1044,10,Abstract sentence 12
+T1044,11,Abstract sentence 13
+T1049,1,Publication type
+T1049,2,Abstract sentence 6
+T1049,3,Abstract sentence 7
+T1050,1,Title
+T1050,2,Publication type
+T1050,3,Abstract sentence 1
+T1050,4,Abstract sentence 2
+T1050,5,Abstract sentence 3
+T1050,6,Abstract sentence 4
+T1050,7,Abstract sentence 7
+T1050,8,Abstract sentence 8
+T1052,1,Title
+T1052,2,Publication type
+T1052,3,Abstract sentence 1
+T1052,4,Abstract sentence 3
+T1052,5,Abstract sentence 5
+T1052,6,Abstract sentence 7
+T1052,7,Abstract sentence 10
+T1052,8,Abstract sentence 11
+T1052,9,Abstract sentence 12
+T1052,10,Abstract sentence 13
+T1052,11,Abstract sentence 14
+T1052,12,Abstract sentence 16
+T1053,1,Publication type
+T1053,2,Abstract sentence 6
+T1054,1,Title
+T1054,2,Publication type
+T1054,3,Abstract sentence 2
+T1054,4,Abstract sentence 3
+T1056,1,Title
+T1056,2,Publication type
+T1056,3,Abstract sentence 1
+T1056,4,Abstract sentence 2
+T1056,5,Abstract sentence 3
+T1056,6,Abstract sentence 4
+T1056,7,Abstract sentence 5
+T1056,8,Abstract sentence 6
+T1056,9,Abstract sentence 7
+T1056,10,Abstract sentence 10
+T1056,11,Abstract sentence 11
+T1061,1,Title
+T1061,2,Publication type
+T1063,1,Title
+T1063,2,Publication type
+T1063,3,Abstract sentence 2
+T1063,4,Abstract sentence 4
+T1065,1,Title
+T1065,2,Publication type
+T1068,1,Title
+T1068,2,Publication type
+T1068,3,Abstract sentence 1
+T1068,4,Abstract sentence 2
+T1068,5,Abstract sentence 3
+T1068,6,Abstract sentence 4
+T1068,7,Abstract sentence 5
+T1068,8,Abstract sentence 6
+T1068,9,Abstract sentence 7
+T1070,1,Title
+T1070,2,Publication type
+T1070,3,Abstract sentence 2
+T1070,4,Abstract sentence 5
+T1070,5,Abstract sentence 8
+T1070,6,Abstract sentence 9
+T1070,7,Abstract sentence 10
+T1071,1,Title
+T1071,2,Publication type
+T1071,3,Abstract sentence 1
+T1071,4,Abstract sentence 2
+T1071,5,Abstract sentence 3
+T1071,6,Abstract sentence 4
+T1071,7,Abstract sentence 5
+T1072,1,Title
+T1072,2,Publication type
+T1072,3,Abstract sentence 3
+T1072,4,Abstract sentence 4
+T1073,1,Title
+T1073,2,Publication type
+T1073,3,Abstract sentence 1
+T1073,4,Abstract sentence 2
+T1073,5,Abstract sentence 3
+T1073,6,Abstract sentence 4
+T1073,7,Abstract sentence 5
+T1073,8,Abstract sentence 6
+T1073,9,Abstract sentence 7
+T1073,10,Abstract sentence 8
+T1074,1,Title
+T1074,2,Publication type
+T1074,3,Additional abstract sentence 6
+T1076,1,Publication type
+T1076,2,Abstract sentence 2
+T1076,3,Abstract sentence 7
+T1078,1,Publication type
+T1078,2,Abstract sentence 5
+T1079,1,Title
+T1079,2,Publication type
+T1079,3,Abstract sentence 2
+T1079,4,Abstract sentence 5
+T1082,1,Title
+T1082,2,Publication type
+T1082,3,Abstract sentence 1
+T1082,4,Abstract sentence 4
+T1082,5,Abstract sentence 5
+T1082,6,Abstract sentence 7
+T1082,7,Abstract sentence 8
+T1082,8,Abstract sentence 12
+T1082,9,Abstract sentence 16
+T1083,1,Publication type
+T1083,2,Availability
+T1084,1,Title
+T1084,2,Publication type
+T1086,1,Publication type
+T1086,2,Availability
+T1087,1,Publication type
+T1087,2,Abstract sentence 1
+T1087,3,Abstract sentence 3
+T1087,4,Abstract sentence 4
+T1087,5,Abstract sentence 11
+T1089,1,Publication type
+T1089,2,Abstract sentence 2
+T1089,3,Abstract sentence 6
+T1091,1,Title
+T1091,2,Publication type
+T1091,3,Abstract sentence 1
+T1091,4,Abstract sentence 2
+T1091,5,Abstract sentence 3
+T1091,6,Abstract sentence 5
+T1091,7,Abstract sentence 6
+T1091,8,Abstract sentence 8
+T1091,9,Abstract sentence 11
+T1091,10,Abstract sentence 12
+T1091,11,Abstract sentence 13
+T1095,1,Publication type
+T1095,2,Availability
+T1096,1,Title
+T1096,2,Publication type
+T1096,3,Abstract sentence 1
+T1096,4,Abstract sentence 2
+T1096,5,Abstract sentence 3
+T1096,6,Abstract sentence 4
+T1097,1,Publication type
+T1097,2,Abstract sentence 1
+T1097,3,Abstract sentence 4
+T1097,4,Abstract sentence 5
+T1097,5,Abstract sentence 6
+T1097,6,Abstract sentence 7
+T1097,7,Abstract sentence 9
+T1097,8,Abstract sentence 10
+T1100,1,Title
+T1100,2,Publication type
+T1103,1,Publication type
+T1103,2,Abstract sentence 1
+T1104,1,Title
+T1104,2,Publication type
+T1104,3,Abstract sentence 2
+T1104,4,Abstract sentence 3
+T1104,5,Abstract sentence 4
+T1104,6,Abstract sentence 6
+T1104,7,Abstract sentence 8
+T1104,8,Abstract sentence 9
+T1104,9,Abstract sentence 10
+T1104,10,Abstract sentence 11
+T1104,11,Abstract sentence 12
+T1104,12,Abstract sentence 16
+T1105,1,Title
+T1105,2,Publication type
+T1105,3,Abstract sentence 1
+T1105,4,Abstract sentence 2
+T1105,5,Abstract sentence 3
+T1105,6,Abstract sentence 5
+T1106,1,Publication type
+T1106,2,Availability
+T1109,1,Title
+T1109,2,Publication type
+T1110,1,Publication type
+T1110,2,Abstract sentence 6
+T1111,1,Title
+T1111,2,Publication type
+T1111,3,Abstract sentence 1
+T1111,4,Abstract sentence 2
+T1111,5,Abstract sentence 3
+T1111,6,Abstract sentence 4
+T1111,7,Abstract sentence 5
+T1111,8,Abstract sentence 6
+T1111,9,Abstract sentence 10
+T1111,10,Abstract sentence 11
+T1112,1,Title
+T1112,2,Publication type
+T1116,1,Publication type
+T1116,2,Abstract sentence 1
+T1117,1,Title
+T1117,2,Publication type
+T1118,1,Publication type
+T1118,2,Abstract sentence 7
+T1120,1,Title
+T1120,2,Publication type
+T1121,1,Publication type
+T1121,2,Abstract sentence 3
+T1122,1,Title
+T1122,2,Publication type
+T1122,3,Abstract sentence 1
+T1122,4,Abstract sentence 2
+T1122,5,Abstract sentence 4
+T1122,6,Abstract sentence 5
+T1122,7,Abstract sentence 7
+T1122,8,Abstract sentence 9
+T1122,9,Abstract sentence 10
+T1122,10,Abstract sentence 12
+T1123,1,Title
+T1123,2,Publication type
+T1123,3,Abstract sentence 1
+T1123,4,Abstract sentence 5
+T1125,1,Title
+T1125,2,Publication type
+T1125,3,Abstract sentence 4
+T1127,1,Title
+T1127,2,Publication type
+T1127,3,Abstract sentence 1
+T1130,1,Title
+T1130,2,Publication type
+T1130,3,Abstract sentence 1
+T1130,4,Abstract sentence 2
+T1130,5,Abstract sentence 4
+T1130,6,Abstract sentence 5
+T1130,7,Abstract sentence 7
+T1130,8,Abstract sentence 10
+T1130,9,Abstract sentence 11
+T1132,1,Title
+T1132,2,Publication type
+T1132,3,Abstract sentence 5
+T1132,4,Abstract sentence 9
+T1132,5,Abstract sentence 10
+T1132,6,Abstract sentence 17
+T1132,7,Abstract sentence 18
+T1132,8,Abstract sentence 19
+T1133,1,Title
+T1133,2,Publication type
+T1133,3,Abstract sentence 6
+T1133,4,Abstract sentence 7
+T1133,5,Abstract sentence 8
+T1133,6,Abstract sentence 10
+T1134,1,Title
+T1134,2,Publication type
+T1134,3,Abstract sentence 1
+T1134,4,Abstract sentence 2
+T1134,5,Abstract sentence 3
+T1134,6,Abstract sentence 6
+T1134,7,Abstract sentence 7
+T1134,8,Abstract sentence 8
+T1134,9,Abstract sentence 9
+T1134,10,Abstract sentence 10
+T1135,1,Publication type
+T1135,2,Additional abstract sentence 2
+T1135,3,Additional abstract sentence 4
+T1136,1,Publication type
+T1136,2,Additional abstract sentence 4
+T1136,3,Additional abstract sentence 5
+T1136,4,Additional abstract sentence 6
+T1136,5,Additional abstract sentence 7
+T1136,6,Additional abstract sentence 9
+T1137,1,Title
+T1137,2,Publication type
+T1137,3,Abstract sentence 2
+T1137,4,Abstract sentence 3
+T1137,5,Abstract sentence 6
+T1137,6,Abstract sentence 7
+T1140,1,Publication type
+T1140,2,Availability
+T1141,1,Title
+T1141,2,Publication type
+T1143,1,Publication type
+T1143,2,Abstract sentence 3
+T1148,1,Title
+T1148,2,Publication type
+T1148,3,Abstract sentence 1
+T1148,4,Abstract sentence 2
+T1148,5,Abstract sentence 3
+T1148,6,Abstract sentence 5
+T1150,1,Title
+T1150,2,Publication type
+T1152,1,Title
+T1152,2,Publication type
+T1152,3,Abstract sentence 1
+T1152,4,Abstract sentence 2
+T1152,5,Abstract sentence 3
+T1152,6,Abstract sentence 5
+T1152,7,Abstract sentence 7
+T1152,8,Abstract sentence 10
+T1152,9,Abstract sentence 12
+T1152,10,Abstract sentence 14
+T1153,1,Title
+T1153,2,Publication type
+T1153,3,Abstract sentence 1
+T1153,4,Abstract sentence 2
+T1153,5,Abstract sentence 3
+T1153,6,Abstract sentence 4
+T1153,7,Abstract sentence 5
+T1153,8,Abstract sentence 6
+T1153,9,Abstract sentence 7
+T1153,10,Abstract sentence 8
+T1153,11,Abstract sentence 9
+T1153,12,Abstract sentence 10
+T1153,13,Abstract sentence 11
+T1153,14,Abstract sentence 13
+T1153,15,Abstract sentence 14
+T1153,16,Abstract sentence 15
+T1153,17,Abstract sentence 16
+T1153,18,Abstract sentence 18
+T1153,19,Abstract sentence 19
+T1153,20,Abstract sentence 20
+T1153,21,Abstract sentence 21
+T1153,22,Abstract sentence 22
+T1153,23,Abstract sentence 23
+T1153,24,Abstract sentence 27
+T1153,25,Abstract sentence 28
+T1153,26,Abstract sentence 29
+T1153,27,Abstract sentence 30
+T1153,28,Abstract sentence 32
+T1153,29,Abstract sentence 33
+T1154,1,Title
+T1154,2,Publication type
+T1154,3,Abstract sentence 1
+T1154,4,Abstract sentence 2
+T1154,5,Abstract sentence 3
+T1154,6,Abstract sentence 4
+T1154,7,Abstract sentence 5
+T1154,8,Abstract sentence 6
+T1154,9,Abstract sentence 7
+T1154,10,Abstract sentence 8
+T1154,11,Abstract sentence 10
+T1154,12,Abstract sentence 12
+T1154,13,Abstract sentence 13
+T1154,14,Abstract sentence 14
+T1154,15,Abstract sentence 16
+T1155,1,Title
+T1155,2,Publication type
+T1155,3,Abstract sentence 1
+T1155,4,Abstract sentence 7
+T1155,5,Abstract sentence 10
+T1155,6,Abstract sentence 13
+T1159,1,Title
+T1159,2,Publication type
+T1159,3,Abstract sentence 6
+T1159,4,Abstract sentence 7
+T1160,1,Title
+T1160,2,Publication type
+T1160,3,Abstract sentence 1
+T1160,4,Abstract sentence 2
+T1160,5,Abstract sentence 3
+T1160,6,Abstract sentence 4
+T1160,7,Abstract sentence 7
+T1160,8,Abstract sentence 8
+T1160,9,Abstract sentence 10
+T1163,1,Title
+T1163,2,Publication type
+T1163,3,Abstract sentence 1
+T1163,4,Abstract sentence 3
+T1163,5,Abstract sentence 4
+T1163,6,Abstract sentence 6
+T1163,7,Abstract sentence 7
+T1164,1,Title
+T1164,2,Publication type
+T1164,3,Abstract sentence 1
+T1164,4,Abstract sentence 2
+T1164,5,Abstract sentence 3
+T1164,6,Abstract sentence 4
+T1164,7,Abstract sentence 5
+T1164,8,Abstract sentence 6
+T1164,9,Abstract sentence 8
+T1164,10,Abstract sentence 9
+T1165,1,Title
+T1165,2,Publication type
+T1165,3,Abstract sentence 1
+T1165,4,Abstract sentence 2
+T1165,5,Abstract sentence 3
+T1165,6,Abstract sentence 4
+T1165,7,Abstract sentence 5
+T1165,8,Abstract sentence 6
+T1166,1,Title
+T1166,2,Publication type
+T1166,3,Abstract sentence 2
+T1166,4,Abstract sentence 3
+T1166,5,Abstract sentence 4
+T1166,6,Abstract sentence 8
+T1166,7,Abstract sentence 9
+T1166,8,Abstract sentence 11
+T1166,9,Abstract sentence 12
+T1166,10,Abstract sentence 13
+T1168,1,Title
+T1168,2,Publication type
+T1172,1,Title
+T1172,2,Publication type
+T1173,1,Title
+T1173,2,Publication type
+T1173,3,Abstract sentence 1
+T1173,4,Abstract sentence 3
+T1173,5,Abstract sentence 4
+T1173,6,Abstract sentence 5
+T1173,7,Abstract sentence 6
+T1173,8,Abstract sentence 7
+T1173,9,Abstract sentence 8
+T1173,10,Abstract sentence 9
+T1173,11,Abstract sentence 11
+T1173,12,Abstract sentence 12
+T1175,1,Title
+T1175,2,Publication type
+T1175,3,Additional abstract sentence 1
+T1175,4,Additional abstract sentence 10
+T1176,1,Title
+T1176,2,Publication type
+T1176,3,Abstract sentence 1
+T1176,4,Abstract sentence 2
+T1176,5,Abstract sentence 4
+T1176,6,Abstract sentence 5
+T1176,7,Abstract sentence 6
+T1176,8,Abstract sentence 10
+T1177,1,Title
+T1177,2,Publication type
+T1177,3,Abstract sentence 1
+T1177,4,Abstract sentence 2
+T1177,5,Abstract sentence 4
+T1177,6,Abstract sentence 5
+T1178,1,Title
+T1178,2,Publication type
+T1179,1,Publication type
+T1179,2,Abstract sentence 2
+T1179,3,Abstract sentence 5
+T1179,4,Abstract sentence 6
+T1179,5,Abstract sentence 8
+T1179,6,Abstract sentence 9
+T1179,7,Abstract sentence 11
+T1179,8,Abstract sentence 12
+T1179,9,Abstract sentence 13
+T1179,10,Abstract sentence 14
+T1179,11,Abstract sentence 15
+T1179,12,Abstract sentence 16
+T1179,13,Abstract sentence 17
+T1185,1,Title
+T1185,2,Publication type
+T1185,3,Abstract sentence 1
+T1185,4,Abstract sentence 2
+T1185,5,Abstract sentence 4
+T1186,1,Title
+T1186,2,Publication type
+T1186,3,Abstract sentence 1
+T1186,4,Abstract sentence 5
+T1186,5,Abstract sentence 6
+T1186,6,Abstract sentence 7
+T1188,1,Title
+T1188,2,Publication type
+T1188,3,Additional abstract sentence 1
+T1189,1,Title
+T1189,2,Publication type
+T1189,3,Abstract sentence 1
+T1189,4,Abstract sentence 2
+T1189,5,Abstract sentence 3
+T1189,6,Abstract sentence 5
+T1189,7,Abstract sentence 7
+T1189,8,Abstract sentence 8
+T1189,9,Abstract sentence 9
+T1189,10,Abstract sentence 10
+T1189,11,Abstract sentence 11
+T1189,12,Abstract sentence 12
+T1190,1,Title
+T1190,2,Publication type
+T1190,3,Abstract sentence 1
+T1190,4,Abstract sentence 2
+T1190,5,Abstract sentence 3
+T1190,6,Abstract sentence 5
+T1190,7,Abstract sentence 6
+T1190,8,Abstract sentence 8
+T1190,9,Abstract sentence 9
+T1190,10,Abstract sentence 10
+T1190,11,Abstract sentence 12
+T1190,12,Abstract sentence 13
+T1190,13,Abstract sentence 16
+T1190,14,Abstract sentence 17
+T1191,1,Publication type
+T1191,2,Abstract sentence 3
+T1191,3,Abstract sentence 4
+T1191,4,Abstract sentence 6
+T1192,1,Title
+T1192,2,Publication type
+T1192,3,Abstract sentence 1
+T1192,4,Abstract sentence 2
+T1192,5,Abstract sentence 5
+T1192,6,Abstract sentence 6
+T1192,7,Abstract sentence 7
+T1192,8,Abstract sentence 8
+T1192,9,Abstract sentence 9
+T1192,10,Abstract sentence 10
+T1192,11,Abstract sentence 11
+T1192,12,Abstract sentence 12
+T1192,13,Abstract sentence 13
+T1192,14,Abstract sentence 14
+T1192,15,Abstract sentence 15
+T1192,16,Abstract sentence 16
+T1193,1,Publication type
+T1193,2,Availability
+T1194,1,Title
+T1194,2,Publication type
+T1194,3,Abstract sentence 1
+T1194,4,Abstract sentence 3
+T1194,5,Abstract sentence 4
+T1194,6,Abstract sentence 5
+T1194,7,Abstract sentence 6
+T1194,8,Abstract sentence 7
+T1195,1,Title
+T1195,2,Publication type
+T1195,3,Abstract sentence 1
+T1195,4,Abstract sentence 2
+T1195,5,Abstract sentence 3
+T1195,6,Abstract sentence 4
+T1195,7,Abstract sentence 5
+T1195,8,Abstract sentence 7
+T1197,1,Title
+T1197,2,Publication type
+T1197,3,Abstract sentence 1
+T1197,4,Abstract sentence 3
+T1197,5,Abstract sentence 4
+T1197,6,Abstract sentence 6
+T1197,7,Abstract sentence 7
+T1197,8,Abstract sentence 8
+T1197,9,Abstract sentence 9
+T1197,10,Abstract sentence 10
+T1197,11,Abstract sentence 11
+T1197,12,Abstract sentence 13
+T1198,1,Title
+T1198,2,Publication type
+T1198,3,Abstract sentence 1
+T1198,4,Abstract sentence 2
+T1198,5,Abstract sentence 4
+T1198,6,Abstract sentence 5
+T1198,7,Abstract sentence 6
+T1198,8,Abstract sentence 7
+T1198,9,Abstract sentence 8
+T1198,10,Abstract sentence 9
+T1199,1,Title
+T1199,2,Publication type
+T1201,1,Title
+T1201,2,Publication type
+T1201,3,Abstract sentence 1
+T1201,4,Abstract sentence 2
+T1201,5,Abstract sentence 3
+T1201,6,Abstract sentence 5
+T1201,7,Abstract sentence 6
+T1201,8,Abstract sentence 7
+T1201,9,Abstract sentence 9
+T1201,10,Abstract sentence 10
+T1201,11,Abstract sentence 11
+T1201,12,Abstract sentence 12
+T1203,1,Title
+T1203,2,Publication type
+T1203,3,Abstract sentence 1
+T1203,4,Abstract sentence 2
+T1203,5,Abstract sentence 3
+T1203,6,Abstract sentence 4
+T1203,7,Abstract sentence 5
+T1203,8,Abstract sentence 6
+T1203,9,Abstract sentence 7
+T1203,10,Abstract sentence 8
+T1203,11,Abstract sentence 9
+T1205,1,Publication type
+T1205,2,Abstract sentence 1
+T1205,3,Abstract sentence 3
+T1205,4,Abstract sentence 5
+T1205,5,Abstract sentence 6
+T1205,6,Abstract sentence 14
+T1205,7,Abstract sentence 15
+T1206,1,Title
+T1206,2,Publication type
+T1206,3,Abstract sentence 1
+T1206,4,Abstract sentence 2
+T1206,5,Abstract sentence 3
+T1206,6,Abstract sentence 8
+T1208,1,Title
+T1208,2,Publication type
+T1208,3,Additional abstract sentence 2
+T1208,4,Additional abstract sentence 6
+T1209,1,Title
+T1209,2,Publication type
+T1210,1,Title
+T1210,2,Publication type
+T1210,3,Abstract sentence 1
+T1210,4,Abstract sentence 3
+T1210,5,Abstract sentence 4
+T1210,6,Abstract sentence 6
+T1210,7,Abstract sentence 7
+T1210,8,Abstract sentence 8
+T1211,1,Title
+T1211,2,Publication type
+T1211,3,Abstract sentence 2
+T1212,1,Title
+T1212,2,Publication type
+T1212,3,Abstract sentence 1
+T1212,4,Abstract sentence 2
+T1212,5,Abstract sentence 3
+T1212,6,Abstract sentence 4
+T1212,7,Abstract sentence 6
+T1212,8,Abstract sentence 8
+T1212,9,Abstract sentence 9
+T1212,10,Abstract sentence 11
+T1212,11,Abstract sentence 12
+T1212,12,Abstract sentence 13
+T1212,13,Abstract sentence 14
+T1212,14,Abstract sentence 15
+T1212,15,Abstract sentence 16
+T1214,1,Title
+T1214,2,Publication type
+T1214,3,Abstract sentence 1
+T1214,4,Abstract sentence 2
+T1214,5,Abstract sentence 5
+T1216,1,Title
+T1216,2,Publication type
+T1217,1,Title
+T1217,2,Publication type
+T1218,1,Publication type
+T1218,2,Availability
+T1219,1,Title
+T1219,2,Publication type
+T1219,3,Additional abstract sentence 1
+T1219,4,Additional abstract sentence 2
+T1219,5,Additional abstract sentence 3
+T1220,1,Title
+T1220,2,Publication type
+T1222,1,Title
+T1222,2,Publication type
+T1223,1,Title
+T1223,2,Publication type
+T1223,3,Abstract sentence 1
+T1223,4,Abstract sentence 2
+T1223,5,Abstract sentence 4
+T1223,6,Abstract sentence 5
+T1223,7,Abstract sentence 6
+T1223,8,Abstract sentence 7
+T1224,1,Title
+T1224,2,Publication type
+T1225,1,Publication type
+T1225,2,Abstract sentence 9
+T1225,3,Abstract sentence 10
+T1225,4,Abstract sentence 13
+T1227,1,Title
+T1227,2,Publication type
+T1227,3,Abstract sentence 1
+T1227,4,Abstract sentence 2
+T1227,5,Abstract sentence 3
+T1227,6,Abstract sentence 4
+T1227,7,Abstract sentence 5
+T1229,1,Publication type
+T1229,2,Abstract sentence 4
+T1229,3,Abstract sentence 8
+T1229,4,Abstract sentence 11
+T1230,1,Title
+T1230,2,Publication type
+T1230,3,Abstract sentence 1
+T1230,4,Abstract sentence 2
+T1230,5,Abstract sentence 3
+T1232,1,Title
+T1232,2,Publication type
+T1232,3,Abstract sentence 1
+T1232,4,Abstract sentence 2
+T1232,5,Abstract sentence 4
+T1232,6,Abstract sentence 6
+T1232,7,Abstract sentence 9
+T1232,8,Abstract sentence 10
+T1232,9,Abstract sentence 11
+T1232,10,Abstract sentence 12
+T1232,11,Abstract sentence 13
+T1232,12,Abstract sentence 14
+T1234,1,Publication type
+T1234,2,Abstract sentence 3
+T1234,3,Abstract sentence 4
+T1234,4,Abstract sentence 5
+T1234,5,Abstract sentence 8
+T1234,6,Abstract sentence 9
+T1234,7,Abstract sentence 10
+T1234,8,Abstract sentence 11
+T1234,9,Abstract sentence 12
+T1234,10,Abstract sentence 14
+T1234,11,Abstract sentence 15
+T1234,12,Abstract sentence 17
+T1234,13,Abstract sentence 18
+T1234,14,Abstract sentence 19
+T1234,15,Abstract sentence 20
+T1234,16,Abstract sentence 21
+T1235,1,Publication type
+T1235,2,Abstract sentence 1
+T1235,3,Abstract sentence 2
+T1235,4,Abstract sentence 3
+T1235,5,Abstract sentence 4
+T1235,6,Abstract sentence 5
+T1237,1,Title
+T1237,2,Publication type
+T1237,3,Abstract sentence 1
+T1237,4,Abstract sentence 2
+T1237,5,Abstract sentence 5
+T1243,1,Title
+T1243,2,Publication type
+T1246,1,Title
+T1246,2,Publication type
+T1246,3,Abstract sentence 2
+T1246,4,Abstract sentence 4
+T1248,1,Title
+T1248,2,Publication type
+T1248,3,Abstract sentence 1
+T1248,4,Abstract sentence 2
+T1248,5,Abstract sentence 4
+T1250,1,Title
+T1250,2,Publication type
+T1250,3,Abstract sentence 1
+T1250,4,Abstract sentence 2
+T1250,5,Abstract sentence 3
+T1250,6,Abstract sentence 4
+T1250,7,Abstract sentence 5
+T1250,8,Abstract sentence 6
+T1250,9,Abstract sentence 9
+T1250,10,Abstract sentence 10
+T1250,11,Abstract sentence 12
+T1250,12,Abstract sentence 15
+T1250,13,Abstract sentence 16
+T1250,14,Abstract sentence 18
+T1250,15,Abstract sentence 20
+T1250,16,Abstract sentence 21
+T1250,17,Abstract sentence 22
+T1250,18,Abstract sentence 23
+T1251,1,Title
+T1251,2,Publication type
+T1253,1,Title
+T1253,2,Publication type
+T1253,3,Abstract sentence 1
+T1253,4,Abstract sentence 2
+T1253,5,Abstract sentence 3
+T1253,6,Abstract sentence 4
+T1254,1,Title
+T1254,2,Publication type
+T1254,3,Additional abstract sentence 1
+T1254,4,Additional abstract sentence 2
+T1254,5,Additional abstract sentence 4
+T1255,1,Title
+T1255,2,Publication type
+T1256,1,Publication type
+T1256,2,Additional abstract sentence 2
+T1256,3,Additional abstract sentence 3
+T1258,1,Title
+T1258,2,Publication type
+T1258,3,Abstract sentence 1
+T1258,4,Abstract sentence 2
+T1258,5,Abstract sentence 3
+T1258,6,Abstract sentence 6
+T1258,7,Abstract sentence 7
+T1261,1,Title
+T1261,2,Publication type
+T1262,1,Title
+T1262,2,Publication type
+T1263,1,Title
+T1263,2,Publication type
+T1264,1,Publication type
+T1264,2,Abstract sentence 2
+T1264,3,Abstract sentence 3
+T1268,1,Title
+T1268,2,Publication type
+T1268,3,Abstract sentence 1
+T1268,4,Abstract sentence 3
+T1268,5,Abstract sentence 4
+T1268,6,Abstract sentence 5
+T1268,7,Abstract sentence 6
+T1268,8,Abstract sentence 7
+T1268,9,Abstract sentence 8
+T1268,10,Abstract sentence 11
+T1269,1,Publication type
+T1269,2,Abstract sentence 1
+T1269,3,Abstract sentence 2
+T1269,4,Abstract sentence 3
+T1269,5,Abstract sentence 4
+T1269,6,Abstract sentence 5
+T1269,7,Abstract sentence 6
+T1269,8,Abstract sentence 8
+T1269,9,Abstract sentence 9
+T1269,10,Abstract sentence 10
+T1269,11,Abstract sentence 11
+T1269,12,Abstract sentence 13
+T1269,13,Abstract sentence 14
+T1270,1,Title
+T1270,2,Publication type
+T1272,1,Publication type
+T1272,2,Abstract sentence 1
+T1272,3,Abstract sentence 4
+T1272,4,Abstract sentence 5
+T1272,5,Abstract sentence 6
+T1274,1,Title
+T1274,2,Publication type
+T1275,1,Title
+T1275,2,Publication type
+T1275,3,Abstract sentence 4
+T1275,4,Abstract sentence 5
+T1275,5,Abstract sentence 8
+T1276,1,Publication type
+T1276,2,Abstract sentence 2
+T1276,3,Abstract sentence 5
+T1276,4,Abstract sentence 6
+T1276,5,Abstract sentence 7
+T1276,6,Abstract sentence 9
+T1276,7,Abstract sentence 11
+T1276,8,Abstract sentence 13
+T1278,1,Publication type
+T1278,2,Availability
+T1280,1,Publication type
+T1280,2,Abstract sentence 3
+T1280,3,Abstract sentence 4
+T1280,4,Abstract sentence 7
+T1281,1,Title
+T1281,2,Publication type
+T1281,3,Additional abstract sentence 1
+T1282,1,Publication type
+T1282,2,Abstract sentence 2
+T1283,1,Title
+T1283,2,Publication type
+T1283,3,Abstract sentence 2
+T1283,4,Abstract sentence 3
+T1283,5,Abstract sentence 4
+T1283,6,Abstract sentence 5
+T1283,7,Abstract sentence 6
+T1283,8,Abstract sentence 7
+T1283,9,Abstract sentence 8
+T1286,1,Title
+T1286,2,Publication type
+T1286,3,Abstract sentence 1
+T1286,4,Abstract sentence 2
+T1286,5,Abstract sentence 3
+T1289,1,Title
+T1289,2,Publication type
+T1289,3,Abstract sentence 2
+T1289,4,Abstract sentence 4
+T1289,5,Abstract sentence 5
+T1289,6,Abstract sentence 7
+T1289,7,Abstract sentence 8
+T1289,8,Abstract sentence 9
+T1290,1,Title
+T1290,2,Publication type
+T1290,3,Abstract sentence 6
+T1290,4,Abstract sentence 7
+T1293,1,Title
+T1293,2,Publication type
+T1293,3,Abstract sentence 1
+T1293,4,Abstract sentence 3
+T1293,5,Abstract sentence 4
+T1293,6,Abstract sentence 8
+T1293,7,Abstract sentence 9
+T1295,1,Publication type
+T1295,2,Availability
+T1297,1,Title
+T1297,2,Publication type
+T1298,1,Title
+T1298,2,Publication type
+T1298,3,Abstract sentence 1
+T1298,4,Abstract sentence 3
+T1298,5,Abstract sentence 5
+T1299,1,Title
+T1299,2,Publication type
+T1299,3,Abstract sentence 1
+T1299,4,Abstract sentence 2
+T1299,5,Abstract sentence 3
+T1299,6,Abstract sentence 4
+T1299,7,Abstract sentence 5
+T1299,8,Abstract sentence 6
+T1299,9,Abstract sentence 7
+T1299,10,Abstract sentence 8
+T1299,11,Abstract sentence 9
+T1299,12,Abstract sentence 10
+T1301,1,Title
+T1301,2,Publication type
+T1301,3,Abstract sentence 1
+T1301,4,Abstract sentence 3
+T1301,5,Abstract sentence 5
+T1301,6,Abstract sentence 7
+T1301,7,Abstract sentence 8
+T1304,1,Title
+T1304,2,Publication type
+T1304,3,Abstract sentence 2
+T1304,4,Abstract sentence 6
+T1306,1,Title
+T1306,2,Publication type
+T1306,3,Abstract sentence 3
+T1306,4,Abstract sentence 5
+T1306,5,Abstract sentence 6
+T1306,6,Abstract sentence 9
+T1306,7,Abstract sentence 11
+T1306,8,Abstract sentence 12
+T1306,9,Abstract sentence 13
+T1306,10,Abstract sentence 15
+T1306,11,Abstract sentence 16
+T1309,1,Title
+T1309,2,Publication type
+T1309,3,Additional abstract sentence 1
+T1309,4,Additional abstract sentence 6
+T1309,5,Additional abstract sentence 7
+T1309,6,Additional abstract sentence 9
+T1309,7,Additional abstract sentence 10
+T1309,8,Additional abstract sentence 11
+T1309,9,Additional abstract sentence 14
+T1311,1,Title
+T1311,2,Publication type
+T1313,1,Title
+T1313,2,Publication type
+T1313,3,Abstract sentence 3
+T1313,4,Abstract sentence 4
+T1313,5,Abstract sentence 5
+T1313,6,Abstract sentence 6
+T1313,7,Abstract sentence 7
+T1313,8,Abstract sentence 8
+T1314,1,Title
+T1314,2,Publication type
+T1314,3,Abstract sentence 1
+T1314,4,Abstract sentence 2
+T1314,5,Abstract sentence 3
+T1314,6,Abstract sentence 5
+T1314,7,Abstract sentence 6
+T1314,8,Abstract sentence 10
+T1315,1,Title
+T1315,2,Publication type
+T1315,3,Abstract sentence 1
+T1315,4,Abstract sentence 2
+T1315,5,Abstract sentence 3
+T1315,6,Abstract sentence 4
+T1315,7,Abstract sentence 5
+T1315,8,Abstract sentence 8
+T1316,1,Title
+T1316,2,Publication type
+T1316,3,Abstract sentence 1
+T1316,4,Abstract sentence 2
+T1316,5,Abstract sentence 3
+T1316,6,Abstract sentence 4
+T1316,7,Abstract sentence 5
+T1316,8,Abstract sentence 6
+T1316,9,Abstract sentence 7
+T1317,1,Title
+T1317,2,Publication type
+T1323,1,Title
+T1323,2,Publication type
+T1323,3,Abstract sentence 11
+T1323,4,Abstract sentence 13
+T1323,5,Abstract sentence 15
+T1323,6,Abstract sentence 16
+T1323,7,Abstract sentence 18
+T1325,1,Publication type
+T1325,2,Additional abstract sentence 2
+T1325,3,Additional abstract sentence 3
+T1325,4,Additional abstract sentence 4
+T1325,5,Additional abstract sentence 9
+T1325,6,Additional abstract sentence 12
+T1325,7,Additional abstract sentence 13
+T1325,8,Additional abstract sentence 15
+T1325,9,Additional abstract sentence 16
+T1325,10,Additional abstract sentence 17
+T1325,11,Additional abstract sentence 18
+T1325,12,Additional abstract sentence 19
+T1325,13,Additional abstract sentence 20
+T1325,14,Additional abstract sentence 21
+T1325,15,Additional abstract sentence 22
+T1325,16,Additional abstract sentence 26
+T1325,17,Additional abstract sentence 27
+T1325,18,Additional abstract sentence 29
+T1325,19,Additional abstract sentence 35
+T1325,20,Additional abstract sentence 40
+T1325,21,Additional abstract sentence 42
+T1325,22,Additional abstract sentence 47
+T1325,23,Additional abstract sentence 51
+T1325,24,Additional abstract sentence 53
+T1325,25,Additional abstract sentence 54
+T1325,26,Additional abstract sentence 55
+T1325,27,Additional abstract sentence 57
+T1325,28,Additional abstract sentence 59
+T1325,29,Additional abstract sentence 65
+T1325,30,Additional abstract sentence 67
+T1325,31,Additional abstract sentence 71
+T1325,32,Additional abstract sentence 74
+T1325,33,Additional abstract sentence 75
+T1325,34,Additional abstract sentence 78
+T1325,35,Additional abstract sentence 84
+T1325,36,Additional abstract sentence 86
+T1325,37,Additional abstract sentence 87
+T1325,38,Additional abstract sentence 88
+T1325,39,Additional abstract sentence 89
+T1325,40,Additional abstract sentence 90
+T1325,41,Additional abstract sentence 91
+T1325,42,Additional abstract sentence 92
+T1325,43,Additional abstract sentence 93
+T1325,44,Additional abstract sentence 94
+T1325,45,Additional abstract sentence 95
+T1325,46,Additional abstract sentence 96
+T1325,47,Additional abstract sentence 104
+T1325,48,Additional abstract sentence 105
+T1325,49,Additional abstract sentence 106
+T1325,50,Additional abstract sentence 107
+T1325,51,Additional abstract sentence 108
+T1325,52,Additional abstract sentence 109
+T1325,53,Additional abstract sentence 110
+T1325,54,Additional abstract sentence 114
+T1325,55,Additional abstract sentence 115
+T1325,56,Additional abstract sentence 118
+T1325,57,Additional abstract sentence 125
+T1325,58,Additional abstract sentence 127
+T1325,59,Additional abstract sentence 128
+T1325,60,Additional abstract sentence 129
+T1325,61,Additional abstract sentence 133
+T1325,62,Additional abstract sentence 134
+T1325,63,Additional abstract sentence 136
+T1327,1,Title
+T1327,2,Publication type
+T1327,3,Abstract sentence 1
+T1327,4,Abstract sentence 2
+T1327,5,Abstract sentence 5
+T1329,1,Publication type
+T1329,2,Abstract sentence 2
+T1329,3,Abstract sentence 3
+T1330,1,Title
+T1330,2,Publication type
+T1331,1,Title
+T1331,2,Publication type
+T1332,1,Title
+T1332,2,Publication type
+T1332,3,Abstract sentence 3
+T1332,4,Abstract sentence 7
+T1332,5,Abstract sentence 8
+T1332,6,Abstract sentence 9
+T1332,7,Abstract sentence 10
+T1332,8,Abstract sentence 13
+T1332,9,Abstract sentence 14
+T1332,10,Abstract sentence 15
+T1332,11,Abstract sentence 16
+T1332,12,Abstract sentence 17
+T1332,13,Abstract sentence 19
+T1333,1,Title
+T1333,2,Publication type
+T1333,3,Abstract sentence 1
+T1333,4,Abstract sentence 2
+T1333,5,Abstract sentence 3
+T1333,6,Abstract sentence 4
+T1333,7,Abstract sentence 6
+T1333,8,Abstract sentence 7
+T1334,1,Title
+T1334,2,Publication type
+T1334,3,Abstract sentence 1
+T1334,4,Abstract sentence 4
+T1334,5,Abstract sentence 6
+T1334,6,Abstract sentence 7
+T1334,7,Abstract sentence 8
+T1334,8,Abstract sentence 9
+T1334,9,Abstract sentence 10
+T1334,10,Abstract sentence 11
+T1335,1,Publication type
+T1335,2,Abstract sentence 1
+T1335,3,Abstract sentence 2
+T1335,4,Abstract sentence 4
+T1335,5,Abstract sentence 5
+T1335,6,Abstract sentence 6
+T1336,1,Title
+T1336,2,Publication type
+T1336,3,Abstract sentence 1
+T1337,1,Title
+T1337,2,Publication type
+T1340,1,Publication type
+T1340,2,Availability
+T1342,1,Title
+T1342,2,Publication type
+T1347,1,Title
+T1347,2,Publication type
+T1347,3,Additional abstract sentence 2
+T1347,4,Additional abstract sentence 4
+T1347,5,Additional abstract sentence 6
+T1347,6,Additional abstract sentence 7
+T1347,7,Additional abstract sentence 9
+T1348,1,Publication type
+T1348,2,Abstract sentence 1
+T1348,3,Abstract sentence 2
+T1348,4,Abstract sentence 3
+T1348,5,Abstract sentence 4
+T1348,6,Abstract sentence 5
+T1348,7,Abstract sentence 6
+T1348,8,Abstract sentence 7
+T1348,9,Abstract sentence 8
+T1349,1,Title
+T1349,2,Publication type
+T1349,3,Abstract sentence 1
+T1349,4,Abstract sentence 2
+T1349,5,Abstract sentence 3
+T1349,6,Abstract sentence 4
+T1349,7,Abstract sentence 5
+T1349,8,Abstract sentence 6
+T1349,9,Abstract sentence 7
+T1349,10,Abstract sentence 8
+T1349,11,Abstract sentence 9
+T1350,1,Publication type
+T1350,2,Abstract sentence 4
+T1352,1,Publication type
+T1352,2,Abstract sentence 3
+T1354,1,Publication type
+T1354,2,Abstract sentence 1
+T1354,3,Abstract sentence 4
+T1354,4,Abstract sentence 5
+T1354,5,Abstract sentence 6
+T1356,1,Title
+T1356,2,Publication type
+T1356,3,Abstract sentence 1
+T1356,4,Abstract sentence 13
+T1358,1,Title
+T1358,2,Publication type
+T1358,3,Abstract sentence 1
+T1358,4,Abstract sentence 2
+T1358,5,Abstract sentence 3
+T1358,6,Abstract sentence 4
+T1358,7,Abstract sentence 5
+T1358,8,Abstract sentence 6
+T1358,9,Abstract sentence 8
+T1358,10,Abstract sentence 10
+T1359,1,Title
+T1359,2,Publication type
+T1359,3,Abstract sentence 1
+T1359,4,Abstract sentence 2
+T1359,5,Abstract sentence 3
+T1359,6,Abstract sentence 4
+T1359,7,Abstract sentence 5
+T1359,8,Abstract sentence 6
+T1359,9,Abstract sentence 7
+T1359,10,Abstract sentence 8
+T1359,11,Abstract sentence 9
+T1360,1,Title
+T1360,2,Publication type
+T1360,3,Abstract sentence 1
+T1360,4,Abstract sentence 2
+T1360,5,Abstract sentence 3
+T1360,6,Abstract sentence 4
+T1360,7,Abstract sentence 5
+T1360,8,Abstract sentence 6
+T1360,9,Abstract sentence 7
+T1361,1,Title
+T1361,2,Publication type
+T1361,3,Abstract sentence 6
+T1361,4,Abstract sentence 10
+T1362,1,Publication type
+T1362,2,Availability
+T1364,1,Title
+T1364,2,Publication type
+T1364,3,Abstract sentence 1
+T1364,4,Abstract sentence 4
+T1364,5,Abstract sentence 5
+T1364,6,Abstract sentence 7
+T1365,1,Title
+T1365,2,Publication type
+T1365,3,Abstract sentence 3
+T1366,1,Title
+T1366,2,Publication type
+T1366,3,Abstract sentence 1
+T1366,4,Abstract sentence 2
+T1366,5,Abstract sentence 4
+T1369,1,Title
+T1369,2,Publication type
+T1369,3,Abstract sentence 2
+T1369,4,Abstract sentence 3
+T1369,5,Abstract sentence 4
+T1369,6,Abstract sentence 5
+T1369,7,Abstract sentence 6
+T1369,8,Abstract sentence 7
+T1370,1,Title
+T1370,2,Publication type
+T1370,3,Abstract sentence 1
+T1370,4,Abstract sentence 2
+T1370,5,Abstract sentence 3
+T1370,6,Abstract sentence 5
+T1370,7,Abstract sentence 6
+T1370,8,Abstract sentence 8
+T1370,9,Abstract sentence 9
+T1371,1,Title
+T1371,2,Publication type
+T1371,3,Abstract sentence 1
+T1371,4,Abstract sentence 2
+T1371,5,Abstract sentence 3
+T1371,6,Abstract sentence 4
+T1371,7,Abstract sentence 5
+T1371,8,Abstract sentence 6
+T1371,9,Abstract sentence 7
+T1371,10,Abstract sentence 8
+T1371,11,Abstract sentence 10
+T1371,12,Abstract sentence 11
+T1371,13,Abstract sentence 12
+T1371,14,Abstract sentence 13
+T1371,15,Abstract sentence 15
+T1371,16,Abstract sentence 16
+T1372,1,Publication type
+T1372,2,Availability
+T1375,1,Publication type
+T1375,2,Availability
+T1378,1,Title
+T1378,2,Publication type
+T1378,3,Abstract sentence 2
+T1378,4,Abstract sentence 4
+T1378,5,Abstract sentence 5
+T1378,6,Abstract sentence 6
+T1378,7,Abstract sentence 7
+T1378,8,Abstract sentence 8
+T1379,1,Title
+T1379,2,Publication type
+T1380,1,Title
+T1380,2,Publication type
+T1380,3,Abstract sentence 1
+T1380,4,Abstract sentence 4
+T1380,5,Abstract sentence 5
+T1380,6,Abstract sentence 7
+T1380,7,Abstract sentence 10
+T1380,8,Abstract sentence 13
+T1380,9,Abstract sentence 15
+T1380,10,Abstract sentence 16
+T1381,1,Title
+T1381,2,Publication type
+T1381,3,Abstract sentence 1
+T1381,4,Abstract sentence 2
+T1381,5,Abstract sentence 3
+T1381,6,Abstract sentence 6
+T1384,1,Title
+T1384,2,Publication type
+T1384,3,Abstract sentence 2
+T1384,4,Abstract sentence 3
+T1384,5,Abstract sentence 4
+T1384,6,Abstract sentence 7
+T1384,7,Abstract sentence 8
+T1385,1,Publication type
+T1385,2,Abstract sentence 3
+T1385,3,Abstract sentence 5
+T1385,4,Abstract sentence 6
+T1385,5,Abstract sentence 8
+T1385,6,Abstract sentence 11
+T1386,1,Title
+T1386,2,Publication type
+T1386,3,Abstract sentence 1
+T1386,4,Abstract sentence 2
+T1386,5,Abstract sentence 3
+T1386,6,Abstract sentence 4
+T1386,7,Abstract sentence 6
+T1386,8,Abstract sentence 7
+T1386,9,Abstract sentence 8
+T1386,10,Abstract sentence 9
+T1386,11,Abstract sentence 10
+T1387,1,Title
+T1387,2,Publication type
+T1387,3,Abstract sentence 1
+T1387,4,Abstract sentence 5
+T1387,5,Abstract sentence 6
+T1388,1,Title
+T1388,2,Publication type
+T1388,3,Abstract sentence 2
+T1388,4,Abstract sentence 3
+T1388,5,Abstract sentence 5
+T1388,6,Abstract sentence 7
+T1389,1,Title
+T1389,2,Publication type
+T1389,3,Abstract sentence 1
+T1389,4,Abstract sentence 2
+T1389,5,Abstract sentence 3
+T1389,6,Abstract sentence 5
+T1389,7,Abstract sentence 6
+T1389,8,Abstract sentence 7
+T1389,9,Abstract sentence 8
+T1389,10,Abstract sentence 9
+T1389,11,Abstract sentence 10
+T1389,12,Abstract sentence 11
+T1389,13,Abstract sentence 12
+T1389,14,Abstract sentence 13
+T1389,15,Abstract sentence 14
+T1391,1,Title
+T1391,2,Publication type
+T1391,3,Abstract sentence 1
+T1391,4,Abstract sentence 2
+T1391,5,Abstract sentence 3
+T1391,6,Abstract sentence 4
+T1391,7,Abstract sentence 5
+T1391,8,Abstract sentence 7
+T1391,9,Abstract sentence 9
+T1393,1,Title
+T1393,2,Publication type
+T1393,3,Abstract sentence 1
+T1393,4,Abstract sentence 2
+T1393,5,Abstract sentence 3
+T1394,1,Publication type
+T1394,2,Abstract sentence 6
+T1394,3,Abstract sentence 10
+T1395,1,Title
+T1395,2,Publication type
+T1397,1,Publication type
+T1397,2,Abstract sentence 3
+T1397,3,Abstract sentence 4
+T1397,4,Abstract sentence 5
+T1397,5,Abstract sentence 8
+T1397,6,Abstract sentence 12
+T1399,1,Title
+T1399,2,Publication type
+T1399,3,Abstract sentence 1
+T1400,1,Title
+T1400,2,Publication type
+T1400,3,Abstract sentence 6
+T1401,1,Title
+T1401,2,Publication type
+T1403,1,Title
+T1403,2,Publication type
+T1403,3,Abstract sentence 1
+T1403,4,Abstract sentence 2
+T1403,5,Abstract sentence 3
+T1403,6,Abstract sentence 4
+T1403,7,Abstract sentence 5
+T1403,8,Abstract sentence 6
+T1404,1,Publication type
+T1404,2,Abstract sentence 4
+T1404,3,Abstract sentence 5
+T1404,4,Abstract sentence 9
+T1404,5,Abstract sentence 10
+T1404,6,Abstract sentence 11
+T1404,7,Abstract sentence 12
+T1404,8,Abstract sentence 13
+T1404,9,Abstract sentence 15
+T1404,10,Abstract sentence 19
+T1404,11,Abstract sentence 21
+T1405,1,Title
+T1405,2,Publication type
+T1407,1,Title
+T1407,2,Publication type
+T1407,3,Abstract sentence 1
+T1407,4,Abstract sentence 2
+T1407,5,Abstract sentence 3
+T1407,6,Abstract sentence 4
+T1407,7,Abstract sentence 5
+T1407,8,Abstract sentence 6
+T1408,1,Publication type
+T1408,2,Availability
+T1411,1,Publication type
+T1411,2,Additional abstract sentence 2
+T1411,3,Additional abstract sentence 3
+T1411,4,Additional abstract sentence 4
+T1411,5,Additional abstract sentence 6
+T1411,6,Additional abstract sentence 7
+T1411,7,Additional abstract sentence 8
+T1413,1,Title
+T1413,2,Publication type
+T1413,3,Abstract sentence 5
+T1413,4,Abstract sentence 7
+T1413,5,Abstract sentence 9
+T1414,1,Title
+T1414,2,Publication type
+T1417,1,Title
+T1417,2,Publication type
+T1417,3,Abstract sentence 1
+T1417,4,Abstract sentence 3
+T1417,5,Abstract sentence 4
+T1417,6,Abstract sentence 5
+T1417,7,Abstract sentence 6
+T1417,8,Abstract sentence 7
+T1417,9,Abstract sentence 9
+T1417,10,Abstract sentence 10
+T1417,11,Abstract sentence 11
+T1417,12,Abstract sentence 13
+T1417,13,Abstract sentence 15
+T1417,14,Abstract sentence 16
+T1418,1,Publication type
+T1418,2,Availability
+T1419,1,Title
+T1419,2,Publication type
+T1419,3,Abstract sentence 1
+T1421,1,Title
+T1421,2,Publication type
+T1422,1,Publication type
+T1422,2,Availability
+T1425,1,Title
+T1425,2,Publication type
+T1425,3,Abstract sentence 2
+T1425,4,Abstract sentence 3
+T1425,5,Abstract sentence 4
+T1425,6,Abstract sentence 5
+T1425,7,Abstract sentence 6
+T1425,8,Abstract sentence 7
+T1425,9,Abstract sentence 8
+T1425,10,Abstract sentence 10
+T1425,11,Abstract sentence 11
+T1425,12,Abstract sentence 12
+T1426,1,Title
+T1426,2,Publication type
+T1428,1,Title
+T1428,2,Publication type
+T1428,3,Abstract sentence 1
+T1428,4,Abstract sentence 3
+T1428,5,Abstract sentence 4
+T1429,1,Title
+T1429,2,Publication type
+T1430,1,Title
+T1430,2,Publication type
+T1431,1,Title
+T1431,2,Publication type
+T1431,3,Abstract sentence 1
+T1431,4,Abstract sentence 2
+T1431,5,Abstract sentence 3
+T1431,6,Abstract sentence 4
+T1431,7,Abstract sentence 5
+T1431,8,Abstract sentence 6
+T1431,9,Abstract sentence 7
+T1431,10,Abstract sentence 8
+T1431,11,Abstract sentence 9
+T1431,12,Abstract sentence 10
+T1431,13,Abstract sentence 11
+T1432,1,Title
+T1432,2,Publication type
+T1432,3,Abstract sentence 1
+T1432,4,Abstract sentence 2
+T1432,5,Abstract sentence 5
+T1432,6,Abstract sentence 6
+T1433,1,Title
+T1433,2,Publication type
+T1433,3,Abstract sentence 1
+T1433,4,Abstract sentence 3
+T1435,1,Title
+T1435,2,Publication type
+T1435,3,Abstract sentence 1
+T1435,4,Abstract sentence 5
+T1436,1,Title
+T1436,2,Publication type
+T1436,3,Abstract sentence 2
+T1436,4,Abstract sentence 3
+T1436,5,Abstract sentence 4
+T1436,6,Abstract sentence 8
+T1436,7,Abstract sentence 10
+T1436,8,Abstract sentence 12
+T1436,9,Abstract sentence 14
+T1436,10,Abstract sentence 15
+T1436,11,Abstract sentence 18
+T1437,1,Publication type
+T1437,2,Abstract sentence 3
+T1438,1,Title
+T1438,2,Publication type
+T1438,3,Abstract sentence 1
+T1438,4,Abstract sentence 6
+T1439,1,Title
+T1439,2,Publication type
+T1439,3,Abstract sentence 1
+T1439,4,Abstract sentence 2
+T1439,5,Abstract sentence 4
+T1439,6,Abstract sentence 6
+T1439,7,Abstract sentence 7
+T1440,1,Publication type
+T1440,2,Availability
+T1441,1,Title
+T1441,2,Publication type
+T1441,3,Abstract sentence 1
+T1441,4,Abstract sentence 2
+T1441,5,Abstract sentence 4
+T1441,6,Abstract sentence 5
+T1441,7,Abstract sentence 6
+T1442,1,Title
+T1442,2,Publication type
+T1443,1,Title
+T1443,2,Publication type
+T1443,3,Abstract sentence 3
+T1445,1,Title
+T1445,2,Publication type
+T1445,3,Abstract sentence 4
+T1445,4,Abstract sentence 6
+T1446,1,Publication type
+T1446,2,Abstract sentence 1
+T1447,1,Publication type
+T1447,2,Availability
+T1449,1,Title
+T1449,2,Publication type
+T1449,3,Abstract sentence 2
+T1449,4,Abstract sentence 3
+T1449,5,Abstract sentence 4
+T1449,6,Abstract sentence 6
+T1449,7,Abstract sentence 7
+T1449,8,Abstract sentence 8
+T1450,1,Title
+T1450,2,Publication type
+T1450,3,Abstract sentence 4
+T1450,4,Abstract sentence 7
+T1452,1,Title
+T1452,2,Publication type
+T1452,3,Abstract sentence 1
+T1452,4,Abstract sentence 2
+T1452,5,Abstract sentence 3
+T1452,6,Abstract sentence 4
+T1452,7,Abstract sentence 5
+T1452,8,Abstract sentence 9
+T1452,9,Abstract sentence 10
+T1452,10,Abstract sentence 11
+T1452,11,Abstract sentence 12
+T1453,1,Title
+T1453,2,Publication type
+T1453,3,Abstract sentence 1
+T1453,4,Abstract sentence 2
+T1453,5,Abstract sentence 3
+T1453,6,Abstract sentence 4
+T1453,7,Abstract sentence 5
+T1453,8,Abstract sentence 6
+T1453,9,Abstract sentence 7
+T1455,1,Title
+T1455,2,Publication type
+T1455,3,Abstract sentence 1
+T1456,1,Title
+T1456,2,Publication type
+T1458,1,Title
+T1458,2,Publication type
+T1458,3,Abstract sentence 1
+T1458,4,Abstract sentence 3
+T1458,5,Abstract sentence 5
+T1458,6,Abstract sentence 6
+T1458,7,Abstract sentence 7
+T1459,1,Title
+T1459,2,Publication type
+T1460,1,Publication type
+T1460,2,Abstract sentence 1
+T1460,3,Abstract sentence 3
+T1460,4,Abstract sentence 4
+T1462,1,Title
+T1462,2,Publication type
+T1462,3,Abstract sentence 1
+T1462,4,Abstract sentence 4
+T1462,5,Abstract sentence 6
+T1462,6,Abstract sentence 11
+T1462,7,Abstract sentence 14
+T1462,8,Abstract sentence 16
+T1462,9,Abstract sentence 27
+T1463,1,Publication type
+T1463,2,Abstract sentence 2
+T1463,3,Abstract sentence 3
+T1463,4,Abstract sentence 4
+T1463,5,Abstract sentence 6
+T1464,1,Title
+T1464,2,Publication type
+T1466,1,Title
+T1466,2,Publication type
+T1466,3,Abstract sentence 2
+T1466,4,Abstract sentence 3
+T1466,5,Abstract sentence 4
+T1466,6,Abstract sentence 7
+T1466,7,Abstract sentence 8
+T1466,8,Abstract sentence 9
+T1466,9,Abstract sentence 11
+T1467,1,Publication type
+T1467,2,Availability
+T1469,1,Title
+T1469,2,Publication type
+T1469,3,Abstract sentence 1
+T1469,4,Abstract sentence 2
+T1469,5,Abstract sentence 3
+T1469,6,Abstract sentence 6
+T1469,7,Abstract sentence 7
+T1470,1,Title
+T1470,2,Publication type
+T1470,3,Abstract sentence 1
+T1470,4,Abstract sentence 3
+T1470,5,Abstract sentence 5
+T1470,6,Abstract sentence 7
+T1471,1,Title
+T1471,2,Publication type
+T1471,3,Abstract sentence 1
+T1471,4,Abstract sentence 2
+T1471,5,Abstract sentence 3
+T1471,6,Abstract sentence 5
+T1471,7,Abstract sentence 6
+T1471,8,Abstract sentence 8
+T1471,9,Abstract sentence 9
+T1471,10,Abstract sentence 10
+T1473,1,Title
+T1473,2,Publication type
+T1474,1,Publication type
+T1474,2,Availability
+T1476,1,Title
+T1476,2,Publication type
+T1476,3,Abstract sentence 1
+T1476,4,Abstract sentence 2
+T1477,1,Title
+T1477,2,Publication type
+T1477,3,Abstract sentence 1
+T1477,4,Abstract sentence 3
+T1477,5,Abstract sentence 5
+T1477,6,Abstract sentence 6
+T1477,7,Abstract sentence 8
+T1478,1,Title
+T1478,2,Publication type
+T1478,3,Abstract sentence 2
+T1478,4,Abstract sentence 3
+T1481,1,Publication type
+T1481,2,Abstract sentence 3
+T1481,3,Abstract sentence 4
+T1481,4,Abstract sentence 5
+T1481,5,Abstract sentence 6
+T1481,6,Abstract sentence 7
+T1481,7,Abstract sentence 10
+T1481,8,Abstract sentence 11
+T1481,9,Abstract sentence 12
+T1481,10,Abstract sentence 13
+T1481,11,Abstract sentence 14
+T1482,1,Title
+T1482,2,Publication type
+T1482,3,Abstract sentence 2
+T1482,4,Abstract sentence 4
+T1482,5,Abstract sentence 5
+T1482,6,Abstract sentence 6
+T1482,7,Abstract sentence 8
+T1482,8,Abstract sentence 9
+T1482,9,Abstract sentence 12
+T1483,1,Title
+T1483,2,Publication type
+T1484,1,Title
+T1484,2,Publication type
+T1485,1,Title
+T1485,2,Publication type
+T1488,1,Title
+T1488,2,Publication type
+T1489,1,Title
+T1489,2,Publication type
+T1489,3,Abstract sentence 2
+T1489,4,Abstract sentence 6
+T1489,5,Abstract sentence 7
+T1489,6,Abstract sentence 8
+T1490,1,Title
+T1490,2,Publication type
+T1490,3,Abstract sentence 1
+T1490,4,Abstract sentence 3
+T1490,5,Abstract sentence 8
+T1492,1,Title
+T1492,2,Publication type
+T1492,3,Abstract sentence 1
+T1492,4,Abstract sentence 4
+T1492,5,Abstract sentence 5
+T1492,6,Abstract sentence 6
+T1492,7,Abstract sentence 8
+T1492,8,Abstract sentence 9
+T1493,1,Title
+T1493,2,Publication type
+T1493,3,Abstract sentence 1
+T1493,4,Abstract sentence 2
+T1493,5,Abstract sentence 5
+T1494,1,Title
+T1494,2,Publication type
+T1494,3,Abstract sentence 2
+T1495,1,Publication type
+T1495,2,Availability
+T1496,1,Title
+T1496,2,Publication type
+T1497,1,Title
+T1497,2,Publication type
+T1497,3,Abstract sentence 1
+T1497,4,Abstract sentence 2
+T1497,5,Abstract sentence 3
+T1497,6,Abstract sentence 5
+T1498,1,Title
+T1498,2,Publication type
+T1498,3,Abstract sentence 2
+T1498,4,Abstract sentence 3
+T1498,5,Abstract sentence 4
+T1498,6,Abstract sentence 5
+T1498,7,Abstract sentence 6
+T1498,8,Abstract sentence 7
+T1498,9,Abstract sentence 8
+T1498,10,Abstract sentence 11
+T1498,11,Abstract sentence 12
+T1498,12,Abstract sentence 14
+T1498,13,Abstract sentence 15
+T1498,14,Abstract sentence 16
+T1498,15,Abstract sentence 17
+T1501,1,Title
+T1501,2,Publication type
+T1501,3,Abstract sentence 1
+T1501,4,Abstract sentence 2
+T1501,5,Abstract sentence 3
+T1501,6,Abstract sentence 4
+T1501,7,Abstract sentence 6
+T1502,1,Title
+T1502,2,Publication type
+T1502,3,Abstract sentence 5
+T1502,4,Abstract sentence 8
+T1502,5,Abstract sentence 9
+T1503,1,Publication type
+T1503,2,Abstract sentence 3
+T1505,1,Title
+T1505,2,Publication type
+T1506,1,Title
+T1506,2,Publication type
+T1506,3,Abstract sentence 1
+T1506,4,Abstract sentence 2
+T1506,5,Abstract sentence 3
+T1506,6,Abstract sentence 4
+T1506,7,Abstract sentence 5
+T1508,1,Publication type
+T1508,2,Availability
+T1509,1,Publication type
+T1509,2,Additional abstract sentence 2
+T1510,1,Title
+T1510,2,Publication type
+T1510,3,Abstract sentence 2
+T1510,4,Abstract sentence 3
+T1510,5,Abstract sentence 6
+T1510,6,Abstract sentence 8
+T1510,7,Abstract sentence 9
+T1512,1,Title
+T1512,2,Publication type
+T1512,3,Abstract sentence 4
+T1512,4,Abstract sentence 5
+T1516,1,Publication type
+T1516,2,Availability
+T1521,1,Publication type
+T1521,2,Abstract sentence 4
+T1523,1,Title
+T1523,2,Publication type
+T1523,3,Additional abstract sentence 2
+T1525,1,Title
+T1525,2,Publication type
+T1525,3,Abstract sentence 1
+T1525,4,Abstract sentence 2
+T1525,5,Abstract sentence 3
+T1525,6,Abstract sentence 6
+T1526,1,Title
+T1526,2,Publication type
+T1526,3,Abstract sentence 1
+T1527,1,Title
+T1527,2,Publication type
+T1527,3,Abstract sentence 1
+T1527,4,Abstract sentence 4
+T1527,5,Abstract sentence 5
+T1527,6,Abstract sentence 6
+T1527,7,Abstract sentence 7
+T1527,8,Abstract sentence 9
+T1527,9,Abstract sentence 10
+T1527,10,Abstract sentence 11
+T1528,1,Title
+T1528,2,Publication type
+T1528,3,Abstract sentence 1
+T1528,4,Abstract sentence 2
+T1528,5,Abstract sentence 3
+T1528,6,Abstract sentence 4
+T1528,7,Abstract sentence 9
+T1528,8,Abstract sentence 11
+T1528,9,Abstract sentence 12
+T1528,10,Abstract sentence 13
+T1528,11,Abstract sentence 14
+T1528,12,Abstract sentence 15
+T1530,1,Title
+T1530,2,Publication type
+T1530,3,Abstract sentence 1
+T1530,4,Abstract sentence 2
+T1531,1,Title
+T1531,2,Publication type
+T1531,3,Additional abstract sentence 1
+T1531,4,Additional abstract sentence 2
+T1531,5,Additional abstract sentence 5
+T1532,1,Title
+T1532,2,Publication type
+T1532,3,Additional abstract sentence 2
+T1532,4,Additional abstract sentence 3
+T1532,5,Additional abstract sentence 4
+T1532,6,Additional abstract sentence 5
+T1532,7,Additional abstract sentence 6
+T1532,8,Additional abstract sentence 7
+T1535,1,Title
+T1535,2,Publication type
+T1535,3,Abstract sentence 1
+T1535,4,Abstract sentence 2
+T1535,5,Abstract sentence 3
+T1535,6,Abstract sentence 5
+T1537,1,Publication type
+T1537,2,Availability
+T1538,1,Title
+T1538,2,Publication type
+T1539,1,Publication type
+T1539,2,Abstract sentence 1
+T1539,3,Abstract sentence 2
+T1539,4,Abstract sentence 3
+T1539,5,Abstract sentence 4
+T1539,6,Abstract sentence 7
+T1539,7,Abstract sentence 8
+T1540,1,Title
+T1540,2,Publication type
+T1540,3,Abstract sentence 1
+T1540,4,Abstract sentence 2
+T1541,1,Publication type
+T1541,2,Abstract sentence 3
+T1541,3,Abstract sentence 5
+T1541,4,Abstract sentence 6
+T1541,5,Abstract sentence 7
+T1541,6,Abstract sentence 9
+T1543,1,Title
+T1543,2,Publication type
+T1543,3,Abstract sentence 1
+T1543,4,Abstract sentence 4
+T1543,5,Abstract sentence 7
+T1544,1,Title
+T1544,2,Publication type
+T1544,3,Abstract sentence 1
+T1544,4,Abstract sentence 2
+T1544,5,Abstract sentence 3
+T1544,6,Abstract sentence 4
+T1544,7,Abstract sentence 5
+T1544,8,Abstract sentence 6
+T1544,9,Abstract sentence 7
+T1546,1,Title
+T1546,2,Publication type
+T1547,1,Title
+T1547,2,Publication type
+T1547,3,Abstract sentence 1
+T1547,4,Abstract sentence 3
+T1547,5,Abstract sentence 4
+T1547,6,Abstract sentence 5
+T1547,7,Abstract sentence 6
+T1547,8,Abstract sentence 7
+T1547,9,Abstract sentence 10
+T1547,10,Abstract sentence 11
+T1547,11,Abstract sentence 14
+T1547,12,Abstract sentence 15
+T1547,13,Abstract sentence 18
+T1547,14,Abstract sentence 19
+T1548,1,Publication type
+T1548,2,Abstract sentence 4
+T1551,1,Title
+T1551,2,Publication type
+T1551,3,Abstract sentence 2
+T1551,4,Abstract sentence 3
+T1551,5,Abstract sentence 4
+T1551,6,Abstract sentence 5
+T1551,7,Abstract sentence 6
+T1551,8,Abstract sentence 7
+T1551,9,Abstract sentence 8
+T1551,10,Abstract sentence 10
+T1551,11,Abstract sentence 11
+T1551,12,Abstract sentence 12
+T1554,1,Title
+T1554,2,Publication type
+T1554,3,Abstract sentence 5
+T1555,1,Title
+T1555,2,Publication type
+T1555,3,Abstract sentence 1
+T1555,4,Abstract sentence 2
+T1555,5,Abstract sentence 5
+T1555,6,Abstract sentence 8
+T1555,7,Abstract sentence 9
+T1558,1,Title
+T1558,2,Publication type
+T1558,3,Abstract sentence 3
+T1561,1,Publication type
+T1561,2,Availability
+T1562,1,Publication type
+T1562,2,Availability
+T1564,1,Title
+T1564,2,Publication type
+T1564,3,Abstract sentence 1
+T1564,4,Abstract sentence 3
+T1564,5,Abstract sentence 4
+T1564,6,Abstract sentence 5
+T1564,7,Abstract sentence 6
+T1564,8,Abstract sentence 7
+T1564,9,Abstract sentence 11
+T1565,1,Title
+T1565,2,Publication type
+T1567,1,Title
+T1567,2,Publication type
+T1567,3,Abstract sentence 2
+T1567,4,Abstract sentence 4
+T1567,5,Abstract sentence 7
+T1568,1,Title
+T1568,2,Publication type
+T1568,3,Abstract sentence 1
+T1568,4,Abstract sentence 2
+T1568,5,Abstract sentence 3
+T1568,6,Abstract sentence 4
+T1568,7,Abstract sentence 5
+T1568,8,Abstract sentence 6
+T1568,9,Abstract sentence 7
+T1568,10,Abstract sentence 8
+T1568,11,Abstract sentence 9
+T1568,12,Abstract sentence 10
+T1569,1,Publication type
+T1569,2,Abstract sentence 2
+T1569,3,Abstract sentence 3
+T1569,4,Abstract sentence 5
+T1570,1,Publication type
+T1570,2,Availability
+T1572,1,Publication type
+T1572,2,Abstract sentence 1
+T1572,3,Abstract sentence 6
+T1574,1,Title
+T1574,2,Publication type
+T1574,3,Abstract sentence 1
+T1574,4,Abstract sentence 2
+T1574,5,Abstract sentence 3
+T1574,6,Abstract sentence 4
+T1574,7,Abstract sentence 6
+T1574,8,Abstract sentence 7
+T1574,9,Abstract sentence 9
+T1574,10,Abstract sentence 10
+T1574,11,Abstract sentence 12
+T1574,12,Abstract sentence 13
+T1574,13,Abstract sentence 14
+T1574,14,Abstract sentence 15
+T1574,15,Abstract sentence 16
+T1575,1,Title
+T1575,2,Publication type
+T1575,3,Abstract sentence 1
+T1575,4,Abstract sentence 2
+T1575,5,Abstract sentence 3
+T1575,6,Abstract sentence 4
+T1575,7,Abstract sentence 5
+T1575,8,Abstract sentence 6
+T1575,9,Abstract sentence 7
+T1576,1,Title
+T1576,2,Publication type
+T1576,3,Abstract sentence 1
+T1576,4,Abstract sentence 4
+T1576,5,Abstract sentence 5
+T1576,6,Abstract sentence 6
+T1578,1,Title
+T1578,2,Publication type
+T1578,3,Abstract sentence 1
+T1578,4,Abstract sentence 2
+T1578,5,Abstract sentence 3
+T1578,6,Abstract sentence 4
+T1578,7,Abstract sentence 5
+T1578,8,Abstract sentence 6
+T1579,1,Title
+T1579,2,Publication type
+T1580,1,Publication type
+T1580,2,Availability
+T1582,1,Publication type
+T1582,2,Abstract sentence 4
+T1582,3,Abstract sentence 5
+T1582,4,Abstract sentence 6
+T1582,5,Abstract sentence 7
+T1582,6,Abstract sentence 8
+T1582,7,Abstract sentence 9
+T1582,8,Abstract sentence 11
+T1585,1,Title
+T1585,2,Publication type
+T1585,3,Abstract sentence 5
+T1585,4,Abstract sentence 6
+T1586,1,Title
+T1586,2,Publication type
+T1586,3,Abstract sentence 1
+T1586,4,Abstract sentence 4
+T1586,5,Abstract sentence 6
+T1586,6,Abstract sentence 8
+T1586,7,Abstract sentence 9
+T1586,8,Abstract sentence 10
+T1586,9,Abstract sentence 11
+T1586,10,Abstract sentence 12
+T1586,11,Abstract sentence 13
+T1589,1,Title
+T1589,2,Publication type
+T1589,3,Abstract sentence 2
+T1589,4,Abstract sentence 3
+T1589,5,Abstract sentence 4
+T1589,6,Abstract sentence 5
+T1590,1,Title
+T1590,2,Publication type
+T1590,3,Abstract sentence 2
+T1590,4,Abstract sentence 3
+T1590,5,Abstract sentence 4
+T1590,6,Abstract sentence 6
+T1590,7,Abstract sentence 8
+T1590,8,Abstract sentence 10
+T1590,9,Abstract sentence 12
+T1591,1,Publication type
+T1591,2,Abstract sentence 2
+T1591,3,Abstract sentence 3
+T1591,4,Abstract sentence 4
+T1591,5,Abstract sentence 5
+T1591,6,Abstract sentence 6
+T1592,1,Title
+T1592,2,Publication type
+T1592,3,Abstract sentence 1
+T1592,4,Abstract sentence 2
+T1593,1,Publication type
+T1593,2,Availability
+T1594,1,Publication type
+T1594,2,Abstract sentence 2
+T1594,3,Abstract sentence 3
+T1594,4,Abstract sentence 4
+T1594,5,Abstract sentence 5
+T1594,6,Abstract sentence 6
+T1594,7,Abstract sentence 7
+T1594,8,Abstract sentence 9
+T1595,1,Publication type
+T1595,2,Abstract sentence 1
+T1595,3,Abstract sentence 4
+T1595,4,Abstract sentence 5
+T1595,5,Abstract sentence 7
+T1595,6,Abstract sentence 10
+T1596,1,Title
+T1596,2,Publication type
+T1596,3,Abstract sentence 1
+T1596,4,Abstract sentence 2
+T1596,5,Abstract sentence 3
+T1596,6,Abstract sentence 8
+T1596,7,Abstract sentence 9
+T1596,8,Abstract sentence 16
+T1596,9,Abstract sentence 17
+T1599,1,Publication type
+T1599,2,Abstract sentence 6
+T1600,1,Title
+T1600,2,Publication type
+T1601,1,Title
+T1601,2,Publication type
+T1601,3,Abstract sentence 1
+T1601,4,Abstract sentence 2
+T1601,5,Abstract sentence 3
+T1601,6,Abstract sentence 8
+T1601,7,Abstract sentence 10
+T1601,8,Abstract sentence 11
+T1603,1,Title
+T1603,2,Publication type
+T1604,1,Publication type
+T1604,2,Abstract sentence 2
+T1604,3,Abstract sentence 3
+T1604,4,Abstract sentence 7
+T1604,5,Abstract sentence 8
+T1604,6,Abstract sentence 9
+T1604,7,Abstract sentence 13
+T1604,8,Abstract sentence 14
+T1604,9,Abstract sentence 19
+T1605,1,Title
+T1605,2,Publication type
+T1605,3,Additional abstract sentence 2
+T1609,1,Title
+T1609,2,Publication type
+T1609,3,Abstract sentence 2
+T1609,4,Abstract sentence 3
+T1610,1,Title
+T1610,2,Publication type
+T1610,3,Abstract sentence 1
+T1610,4,Abstract sentence 2
+T1610,5,Abstract sentence 4
+T1611,1,Title
+T1611,2,Publication type
+T1612,1,Title
+T1612,2,Publication type
+T1613,1,Title
+T1613,2,Publication type
+T1613,3,Abstract sentence 1
+T1613,4,Abstract sentence 3
+T1613,5,Abstract sentence 6
+T1613,6,Abstract sentence 7
+T1618,1,Publication type
+T1618,2,Abstract sentence 7
+T1619,1,Title
+T1619,2,Publication type
+T1619,3,Abstract sentence 1
+T1619,4,Abstract sentence 2
+T1619,5,Abstract sentence 3
+T1619,6,Abstract sentence 4
+T1619,7,Abstract sentence 5
+T1619,8,Abstract sentence 6
+T1619,9,Abstract sentence 7
+T1619,10,Abstract sentence 8
+T1619,11,Abstract sentence 9
+T1619,12,Abstract sentence 10
+T1619,13,Abstract sentence 11
+T1620,1,Title
+T1620,2,Publication type
+T1621,1,Title
+T1621,2,Publication type
+T1623,1,Title
+T1623,2,Publication type
+T1624,1,Publication type
+T1624,2,Availability
+T1628,1,Publication type
+T1628,2,Abstract sentence 2
+T1628,3,Abstract sentence 5
+T1629,1,Title
+T1629,2,Publication type
+T1629,3,Abstract sentence 2
+T1629,4,Abstract sentence 3
+T1629,5,Abstract sentence 4
+T1631,1,Publication type
+T1631,2,Availability

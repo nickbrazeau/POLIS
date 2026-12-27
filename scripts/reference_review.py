@@ -226,7 +226,7 @@ def sha(value):
     return bool(re.fullmatch('[0-9a-f]{64}', value))
 
 
-def validate_occurrences(reviews, entries, reports, *, source_pattern='[AB]0[1-6]'):
+def validate_occurrences(reviews, entries, reports, *, source_pattern='[AB]0[1-6]', unresolved=()):
     ids = indexed(reviews, 'source_id')
     require(all(re.fullmatch(source_pattern, k) for k in ids), 'Unexpected bibliography source')
     require({x['source_id'] for x in entries} == ids.keys(), 'Bibliography source coverage')
@@ -255,7 +255,8 @@ def validate_occurrences(reviews, entries, reports, *, source_pattern='[AB]0[1-6
             'Invalid occurrence or study block',
         )
         if not row['report_id']:
-            require(not tokens and row['identity'] == 'unresolved identifier', 'Unaccounted reference')
+            require((not tokens and row['identity'] == 'unresolved identifier')
+                    or (tokens and row['identity'] in unresolved), 'Unaccounted reference')
             continue
         article = reports.get(row['report_id'])
         require(

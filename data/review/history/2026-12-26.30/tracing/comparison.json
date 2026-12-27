@@ -1,0 +1,15 @@
+{
+  "seeds": 1009,
+  "first_requests": 2045,
+  "repeat_requests": 2045,
+  "first_occurrences": 144445,
+  "repeat_occurrences": 144445,
+  "different_raw_responses": 3,
+  "requests_only_first": 0,
+  "requests_only_repeat": 0,
+  "changes": [],
+  "files": {
+    "first.json": "0770c9c398b674f204485d63b009359cda7050935b1b8e6f550615682945a0b5",
+    "repeat.json": "ee8a4bc6408dffb025920f67014437060592f46e693a41ceaa151d446ef129f9"
+  }
+}

@@ -277,14 +277,15 @@ def screening_overlap(fresh, screens):
         )
 
 
-def trace(eligible, before, after, events, screens):
+def trace(eligible, before, after, events, screens, *, tracing=False):
     """Attribute each change to actual search routes while keeping screening downstream."""
     old = indexed(before['by_report'], 'report_id')
     new = indexed(after['by_report'], 'report_id')
     require(old.keys() == new.keys() == {r['report_id'] for r in eligible}, 'Panel denominator changed')
     routes = defaultdict(set)
+    required = {token for row in eligible for token in b.identifiers(row)}
     for event in events:
-        for token in b.identifiers(event):
+        for token in b.identifiers(event) & required:
             routes[token].add((event['method'], event['locator']))
     results = []
     for row in eligible:
@@ -294,11 +295,18 @@ def trace(eligible, before, after, events, screens):
         provenance = sorted(set().union(*(routes[token] for token in tokens)))
         aux = sorted({method for method, _ in provenance})
         query_ids = [name for name in z['routes'] if name not in b.METHODS]
+        if tracing:
+            # The two PubMed captures are identical. Only new citation events can add a route.
+            changed = set(z['routes']) - set(a['routes'])
+            valid = (set(a['routes']) <= set(z['routes']) and changed <= {'backward','forward'}
+                     and all(z[k] == a[k] for k in ('discovery','all_pubmed')))
+        else:
+            valid = set(a['routes']) == set(z['routes']) - {'vt1', 'vt2'}
         require(
             z['family'] == a['family'] == row['family_id']
             and z['indexed'] == a['indexed'] == row['pubmed_indexed']
             and aux == [name for name in z['routes'] if name in b.METHODS]
-            and set(a['routes']) == set(z['routes']) - {'vt1', 'vt2'}
+            and valid
             and z['combined'] == bool(query_ids or aux),
             'Unexplained difference in route, publication or family',
         )
