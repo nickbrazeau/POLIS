@@ -281,6 +281,18 @@ def sample_fields(data):
         )
 
 
+def clinical_summary(rows):
+    """Keep the earlier appraisal immutable and use the same update for CSV, HTML and JSON."""
+    out = [dict(r) for r in rows]
+    for row in out:
+        if row['accession'] == 'GSE73072':
+            row['caution'] = (
+                'DEE2 only. The later review linked all 17 people and 355 RNA samples. '
+                'The 118 follow-up pairs use different nominal times. Exact timing and assay units remain unresolved.'
+            )
+    return out
+
+
 def tables(data):
     cases = list(data['targets'])
     return {
@@ -291,7 +303,7 @@ def tables(data):
         'bias-updates': list(updates(data)),
         'bias-evidence': list(evidence_rows(data)),
         'result-groups': list(group_rows(data)),
-        'viral-load': data['availability'],
+        'viral-load': clinical_summary(data['availability']),
         'flu010-annotations': list(sample_fields(data)),
     }
 
@@ -423,14 +435,18 @@ def md_viral(data, rows):
             [
                 GENERATED + '# Viral load and the omics studies',
                 '**27 December 2026** · [Source checks](viral-load.csv) · [Expression coverage](host-collection.csv) · [Result-level review](risk-of-bias.html) · [Study evidence](evidence.md)',
-                f'**Several studies measured viral load. The combined host file has no quantitative viral-load field.** We found no verified numeric viral-load value linked to the same person and visit in the {count:,} expression rows from {n} controlled-infection or sequential series. A paper can report viral burden even when the expression sample sheet has no such column.',
-                '## Where to look first',
+                f'**Only Duke DEE2 has a verified quantitative series in the combined collection.** The {count:,} controlled-group RNA rows from {n} series include 355 blood samples from these 17 people. The separate clinical files preserve the complete titer series. No clinical and RNA samples had a verified common collection time. The original expression file is unchanged.',
+                '[Search all records and resources](linkage.html) · [Record ledger](linkage-records.csv) · [Release ledger](linkage-series.csv) · [Coverage](linkage-summary.json) · [How the links were checked](../docs/linkage.md)',
+                '## Verified links',
+                '**Duke DEE2.** [Huang Table S2A](https://doi.org/10.1371/journal.pgen.1002234.s020) has ten labeled day columns from −2 to 7. It gives 34 numeric titers, 85 upper limits and 51 nondetections. The table does not establish the units. [Liu Figure 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC4722633/#Fig2) shows the nominal collection schedules. Of 119 follow-up results, 118 have an RNA draw on the prespecified schedule, about two hours earlier. There are 33 numeric pairs across 13 people and 85 pairs with upper limits. The remaining numeric result has no matching scheduled draw. The 34 reference pairs are separate.',
+                'The [overlapping releases](../docs/linkage.md) share original array files. Count DEE2 once, including [Davenport’s validation series](risk-of-bias.html#J047). No other Duke cohort inherited the clinical table. The original Huang outcome received [some concerns](risk-of-bias.html#J069) in the separate result appraisal. That judgment does not validate this pairing rule.',
+                '**Live vaccine in The Gambia.** In [GSE159884](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE159884), 82 baseline nasal RNA samples have [later shedding measurements](https://pmc.ncbi.nlm.nih.gov/articles/PMC8714852/) for three components on days 2 and 7. The private table keeps 284 above-floor amounts, 207 floor codes and one below-floor result held for review. The [correction](https://pmc.ncbi.nlm.nih.gov/articles/PMC8861827/) concerns Figure 3B. The linkage uses the authors’ table. This single-time RNA resource is outside the longitudinal collection.',
+                '## Where a key or source is missing',
                 '**FLU010.** [Thistlethwaite et al.](https://www.sciencedirect.com/science/article/pii/S2211124725010836#fig1) summarize serial PCR measurements as area under the curve, a measure of cumulative burden. The paper distinguishes low, moderate and high viral load. A category summarizes the course over time. It gives no amount at the day-28 host visit.',
                 f'The [main single-cell comparison](risk-of-bias.html#C174) describes seven high and three low placebo recipients, and four vaccinated comparators separately. [Tables S1 and S2]({SUPPLEMENT}) give broader totals for single-cell RNA after quality checks. They count 12 placebo contributors with 21 samples and six vaccinated contributors with 11 samples. The paired count is unresolved. The tables give group totals only.',
                 'The [clinical release](https://doi.org/10.5061/dryad.rr4xgxdgt) describes `admb.xlsx`, a microbiology workbook with results and original units. We verified the [version 9 listing](https://datadryad.org/api/v2/versions/333988/files) and the data dictionary. We could not retrieve the workbook to verify the test names or contents. The [code archive](https://doi.org/10.5281/zenodo.16618571) references a separate viral-load table. The subject-table script excludes missing or zero viral burden. A separate analysis uses a list of paired samples. Neither that list nor a clinical lookup was present in the code archive. We did not execute the code or establish that the publication used those filters. The data dictionary and script do not establish a validated visit key to [GSE299820](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE299820) or the single-cell panel. The bulk series is held outside the combined file.',
-                '**Duke.** [Liu Figure 2a](https://pmc.ncbi.nlm.nih.gov/articles/PMC4722633/#Fig2) distinguishes serial titers in DEE2 from symptoms and infection labels. [Huang Table S2A](https://doi.org/10.1371/journal.pgen.1002234.s020) reports titers for the 17-person cohort over nine days. The overlap with the expression cohorts needs verification before assigning any value to a row. Do not count [Davenport’s validation series](risk-of-bias.html#J047) again.',
                 '**NIH.** [Walters 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12375958/#F3) examines peak nasal viral RNA and shedding duration. We could not verify the fields in supplemental file S16. The blood and nasal expression releases refer to one cohort. The earlier [Walters 2019 study](https://pmc.ncbi.nlm.nih.gov/articles/PMC6520452/) reports detection and duration, which alone do not quantify load.',
-                f'**Oxford.** The GEO flag describes [any shedding](https://pmc.ncbi.nlm.nih.gov/articles/PMC4281383/#Fig1) over follow-up. There are {ox["positive"]} positive and {ox["negative"]} negative annotations across 88 submitted samples, of which 86 are retained. These counts describe sample labels. A positive flag carries neither an amount nor evidence of shedding at the expression visit.',
+                f'**Oxford.** The GEO flag describes [any shedding](https://pmc.ncbi.nlm.nih.gov/articles/PMC4281383/#Fig1) over follow-up. There are {ox["positive"]} positive and {ox["negative"]} negative annotations across 88 submitted samples, of which 86 are retained. These counts describe sample labels. The [daily clinical table](https://pmc.ncbi.nlm.nih.gov/articles/PMC3369564/#CIS327TB1) uses volunteer numbers. The expression labels are letters. No documented translation was verified. A positive flag gives no amount or date.',
                 '## FLU010 sample annotations',
                 'We checked four linked BioSample releases. The single-cell deposits have treatment and time labels. We found no explicit field for viral load or its three categories in any of the four. A dash means that an attribute was unavailable. Counts refer to submitted records and can exceed the numbers passing quality checks.',
                 table(
@@ -463,7 +479,7 @@ def md_viral(data, rows):
                 ),
                 f'The bulk project mirrors GSE299820. The methods report 289 samples. [Tables S1 and S2]({SUPPLEMENT}) give 289 placebo and 410 vaccine samples. The 699 in these tables and 755 deposited records cannot be reconciled without further documentation. These releases must not be added together. [Field audit](flu010-annotations.csv) · [Source fingerprints]({ARCHIVE}supplement/metadata.json) · [Audit method](../docs/bias-audit.md)',
                 '## Controlled sources in the host inventory',
-                f'These {len(rows)} accessions link to {len({r["inventory_pmid"] for r in rows})} named papers in the [source inventory](host-sources.csv). Some draw on the same participants. Rows in the local file include earlier observations and repeated visits. Zero means that the accession contributed no expression rows to that file. Vaccine-only series and reports outside this inventory were not surveyed for this question.',
+                f'These {len(rows)} accessions link to {len({r["inventory_pmid"] for r in rows})} named papers in the [source inventory](host-sources.csv). Some draw on the same participants. Rows in the local file include earlier observations and repeated visits. Zero means that the accession contributed no expression rows to that file. This table retains the earlier controlled inventory. The [full screen](linkage.html) also covers vaccination and additional reports.',
                 table(
                     [
                         'Source and host rows',
@@ -482,8 +498,8 @@ def md_viral(data, rows):
                     ],
                 ),
                 '## What was verified',
-                'The coordinator checked the local host observation fields, the structured sample characteristics or factor columns of nine source sheets, and selected publication supplements. The whole-blood FLU010 check uses the earlier GEO field audit. The current flow cytometry deposit was unconfirmed. A second AI reviewer compared the inventory, source claims and linkage limits. This was a targeted metadata check. No person has verified it.',
-                'A numerical time series, a peak, cumulative area, shedding duration, PCR positivity and infection category answer different questions. Preserve method, specimen, scale, time basis, missingness and detection limits. Do not infer absent shedding from a missing value or match by row order. Any use requires a documented clinical-to-assay key and appropriate permissions. No participant values were added to POLIS.',
+                'The coordinator checked the local host observation fields, the structured sample characteristics or factor columns of nine source sheets, and selected publication supplements. The whole-blood FLU010 check uses the earlier GEO field audit. The current flow cytometry deposit was unconfirmed. A second AI reviewer compared the inventory, source claims and linkage limits. That comparison applied to the earlier targeted metadata audit. The subsequent [linkage check](../docs/linkage.md) used separate programmatic verification. No person has checked either review.',
+                'A numerical time series, a peak, cumulative area, shedding duration, PCR positivity and infection category answer different questions. Preserve method, specimen, scale, time basis, missingness and detection limits. Do not infer absent shedding from a missing value or match by row order. Any use requires a documented clinical-to-assay key and appropriate permissions. No participant values appear in the public catalog.',
                 '[Field names and hashes]('
                 + ARCHIVE
                 + 'annotations.csv) · [Companion checks]('
@@ -699,7 +715,7 @@ def html(data, stats, reports):
             + '</b><p>'
             + escape(r['caution'])
             + '</p></div></li>'
-            for r in data['availability']
+            for r in clinical_summary(data['availability'])
         ),
         'CORE': str(stats['primary']['reports']),
         'TOTAL': str(stats['total']),

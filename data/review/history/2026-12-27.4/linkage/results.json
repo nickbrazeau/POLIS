@@ -1,0 +1,153 @@
+{
+  "collection": {
+    "rows": 5541,
+    "series": {
+      "E-MTAB-13038": {
+        "rows": 119,
+        "no_verified_series": 119
+      },
+      "GSE102012": {
+        "rows": 384,
+        "no_verified_series": 384
+      },
+      "GSE107990": {
+        "rows": 671,
+        "no_verified_series": 671
+      },
+      "GSE117580": {
+        "rows": 96,
+        "no_verified_series": 96
+      },
+      "GSE118223": {
+        "rows": 414,
+        "no_verified_series": 414
+      },
+      "GSE120717": {
+        "rows": 105,
+        "no_verified_series": 105
+      },
+      "GSE120718": {
+        "rows": 54,
+        "no_verified_series": 54
+      },
+      "GSE175551": {
+        "rows": 135,
+        "no_verified_series": 135
+      },
+      "GSE211368": {
+        "rows": 100,
+        "no_verified_series": 100
+      },
+      "GSE217770": {
+        "rows": 301,
+        "no_verified_series": 301
+      },
+      "GSE223316": {
+        "rows": 240,
+        "no_verified_series": 240
+      },
+      "GSE230494": {
+        "rows": 42,
+        "no_verified_series": 42
+      },
+      "GSE253685": {
+        "rows": 333,
+        "no_verified_series": 333
+      },
+      "GSE253686": {
+        "rows": 284,
+        "no_verified_series": 284
+      },
+      "GSE52005": {
+        "rows": 140,
+        "no_verified_series": 140
+      },
+      "GSE61754": {
+        "rows": 86,
+        "no_verified_series": 86
+      },
+      "GSE73072": {
+        "rows": 1700,
+        "episode_only": 203,
+        "followup_schedule": 118,
+        "no_verified_series": 1345,
+        "reference_day": 34
+      },
+      "GSE74975": {
+        "rows": 229,
+        "no_verified_series": 229
+      },
+      "GSE90732": {
+        "rows": 108,
+        "no_verified_series": 108
+      }
+    },
+    "relation": {
+      "episode_only": 203,
+      "followup_schedule": 118,
+      "no_verified_series": 5186,
+      "reference_day": 34
+    },
+    "exposure": {
+      "controlled infection group": 3179,
+      "vaccination group": 2362
+    }
+  },
+  "duke": {
+    "labels": 17,
+    "clinical_rows": 170,
+    "observed": {
+      "below_limit": 85,
+      "not_detected": 51,
+      "reported": 34
+    },
+    "with_reported": 13,
+    "unpaired": {
+      "not_detected": 17,
+      "reported": 1
+    },
+    "paired": 152,
+    "reference": {
+      "not_detected": 34
+    },
+    "followup": {
+      "below_limit": 85,
+      "reported": 33
+    },
+    "followup_episodes": 17,
+    "followup_reported_episodes": 13,
+    "complete_followup": 16,
+    "offsets": {
+      "-2": 118
+    },
+    "aliases": {
+      "GSE17156": {
+        "identical_array": 34
+      },
+      "GSE30550": {
+        "episode_only": 1,
+        "identical_array": 267
+      },
+      "GSE52428": {
+        "identical_array": 267
+      },
+      "HR-VILAGE-3K3M": {
+        "mirror_geo_key": 355
+      }
+    },
+    "early_baseline_visits": {
+      "hour -23": 16,
+      "hour 0": 1
+    }
+  },
+  "vaccine": {
+    "rna_samples": 82,
+    "followup": 492,
+    "status": {
+      "above_floor": 284,
+      "below_floor_review": 1,
+      "floor_code": 207
+    },
+    "visits": 164
+  }
+}

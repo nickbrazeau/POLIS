@@ -1,0 +1,47 @@
+polis_id,disposition,finding,source
+P0001,Linked series,17 DEE2 participants have serial nasal titers. The 355 blood RNA rows include 118 scheduled follow-up pairs. No exact specimen times were verified.,https://doi.org/10.1371/journal.pgen.1002234.s020
+P0002,No quantitative key,The public combined expression series and the DREAM clinical description do not establish a quantitative series for this cohort. The DEE2 table cannot be reused.,https://www.synapse.org/Synapse:syn5647810/wiki/399110
+P0003,No quantitative key,The public combined expression series and the DREAM clinical description do not establish a quantitative series for this cohort. The DEE2 table cannot be reused.,https://www.synapse.org/Synapse:syn5647810/wiki/399110
+P0004,No quantitative key,The public combined expression series and the DREAM clinical description do not establish a quantitative series for this cohort. The DEE2 table cannot be reused.,https://www.synapse.org/Synapse:syn5647810/wiki/399110
+P0005,Key missing,Volunteer numbers in the daily clinical table are not mapped to RNA letters. GEO repeats an any-shedding flag.,https://pmc.ncbi.nlm.nih.gov/articles/PMC3369564/#CIS327TB1
+P0006,Key missing,The virology heatmap is unlabelled by person. Clinical supplements link symptoms to RNA only.,https://pmc.ncbi.nlm.nih.gov/articles/PMC5465537/#Fig1
+P0007,No paired release,The cited cellular expression experiment cannot be assigned to the participants in the challenge analysis.,https://pmc.ncbi.nlm.nih.gov/articles/PMC9718543/
+P0008,Key missing,The shared Imperial publications do not resolve the parent and sample map for the blood series. The report plots a metabolite and nasal viral load without a quantitative key to RNA visits.,https://pmc.ncbi.nlm.nih.gov/articles/PMC12181374/
+P0011,No quantitative key,"A clinical load outcome was reported. The deposit distinguishes infection groups and compartments, without an adjudicated clinical-to-RNA map.",https://pmc.ncbi.nlm.nih.gov/articles/PMC8528532/
+P0196,No quantitative key,"A clinical load outcome was reported. The deposit distinguishes infection groups and compartments, without an adjudicated clinical-to-RNA map.",https://pmc.ncbi.nlm.nih.gov/articles/PMC8528532/
+P0012,Access required,The 119 nasal RNA observations have no linked amount. Individual trajectories are plotted. Integrated data access is restricted and the blood column map is unresolved.,https://zenodo.org/records/19682965
+P0013,Key missing,FLU010 reports cumulative burden. The principal single-cell analysis is placebo only. No clinical key to either RNA release or verified paired sample list was available.,https://pubmed.ncbi.nlm.nih.gov/40966076/
+P0014,Status or duration,Two NIH trials share the earlier blood expression deposit. Shedding detection and duration alone do not supply a viral concentration.,https://pmc.ncbi.nlm.nih.gov/articles/PMC6520452/
+P0015,Status or duration,Two NIH trials share the earlier blood expression deposit. Shedding detection and duration alone do not supply a viral concentration.,https://pmc.ncbi.nlm.nih.gov/articles/PMC6520452/
+P0016,File unavailable,The NIH study reports peak nasal RNA. Data file S16 could not be verified. Blood and nasal series share subjects.,https://pmc.ncbi.nlm.nih.gov/articles/PMC12375958/#F3
+P0020,No paired release,The second validation cohort supplied targeted measurements. A separate participant-indexed RNA and clinical table was not established.,https://pmc.ncbi.nlm.nih.gov/articles/PMC5465537/
+P0039,No paired release,INNA-051 reports nasal expression and clinical outcomes. No public coded expression matrix and corresponding load file were established.,https://pmc.ncbi.nlm.nih.gov/articles/PMC11626610/
+P0053,No paired release,PRESAGE lists viral load and differential expression. Its sharing description concerns partner institutions. No public participant table was identified.,https://clinicaltrials.gov/study/NCT03207152
+P0058,No paired release,The trial record mentions RNA expression and shedding. It provides no individual data map.,https://clinicaltrials.gov/study/NCT06476275
+P0073,Registration only,ECLIPSE lists molecular assessments. No paired public results were established from this registration.,https://www.isrctn.com/ISRCTN13284643
+P0078,Outside scope,A comparison cohort outside influenza cannot supply the relevant outcomes.,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE73072
+P0079,Outside scope,A comparison cohort outside influenza cannot supply the relevant outcomes.,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE73072
+P0080,Outside scope,A comparison cohort outside influenza cannot supply the relevant outcomes.,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE73072
+P0081,Outside scope,A comparison cohort outside influenza cannot supply the relevant outcomes.,https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/blob/c68349578b97af04d1102eac5ad9f30f85362c53/study_meta.csv
+P0099,Key missing,The published live-vaccine workbook gives 40 trajectories per component without the column labels required to select the RNA subset.,https://pmc.ncbi.nlm.nih.gov/articles/PMC10697962/
+P0165,No paired field,A trial outcome concerns host gene expression. No participant-level influenza shedding key was identified.,https://clinicaltrials.gov/study/NCT02559505
+P0208,Key missing,All 26 blood RNA codes were absent from the 82-person nasal vaccine archive. Geographic overlap alone does not establish a match.,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE128224
+P0212,Key missing,The nasal study includes an assay for vaccine shedding. The reported detection table and figures do not establish a labeled participant-level quantitative link.,https://pmc.ncbi.nlm.nih.gov/articles/PMC7934923/
+P0526,Key missing,The nasal study includes an assay for vaccine shedding. The reported detection table and figures do not establish a labeled participant-level quantitative link.,https://pmc.ncbi.nlm.nih.gov/articles/PMC7934923/
+P0306,Different outcome,The viral-load discussion concerns a different infection. It is not a quantitative influenza outcome.,https://pubmed.ncbi.nlm.nih.gov/15478388/
+P0446,Other modality,The paper reports viral shedding and an immune cell response. A corresponding human transcriptomic dataset was not established.,https://pmc.ncbi.nlm.nih.gov/articles/PMC4919476/
+P0453,Other modality,The sequenced material is viral. The record does not establish a paired human transcriptome series.,https://pmc.ncbi.nlm.nih.gov/articles/PMC5126380/
+P0497,Different outcome,The quantitative assay in this report concerns host microRNA. Its readout cannot serve as an influenza amount.,https://pmc.ncbi.nlm.nih.gov/articles/PMC6701777/
+P0552,Vaccine follow-up,82 baseline RNA samples link to later shedding data for three vaccine components at two visits. One RNA time excludes this dataset from the longitudinal collection. The Figure 3B correction was checked. Values came from the author table.,https://pmc.ncbi.nlm.nih.gov/articles/PMC8714852/
+P0623,Other modality,The LAIV analysis concerns microbial communities. No quantitative series linked to host RNA was established.,https://pmc.ncbi.nlm.nih.gov/articles/PMC7619390/
+P0651,No paired field,The vaccine study profiles B cells. No linked clinical shedding series was established.,https://pmc.ncbi.nlm.nih.gov/articles/PMC13635500/
+P0025,Different cohort,The FluPRINT expression data are from children after vaccination. Viral clearance concerns an independent adult challenge group. The published validation deposit is cytometry.,https://atomic-lab.org/fluprint-preprint-influenza-t-cell-memory/
+P0210,Different outcome,The quantitative PCR measurement is validation of host microRNA. It does not give a viral quantity.,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE134227
+P0010,Outside scope,The household cohort concerns community exposure. The listing does not establish an eligible controlled influenza group.,https://medicine.duke.edu/divisions/infectious-diseases/research/institutes-and-labs/center-infectious-disease-diagnostics-1
+P0417,Different cohort,The challenge reference concerns animals. Human vaccination data cannot be assigned the challenge outcome.,https://pubmed.ncbi.nlm.nih.gov/25834109/
+P0424,No paired field,The tonsil study describes gene expression after vaccination. No matching quantitative shedding file was established.,https://pubmed.ncbi.nlm.nih.gov/26148331/
+P0482,Different outcome,Quantitative carriage in this report concerns pneumococcus. A linked influenza shedding amount was not established for the host measurements.,https://pmc.ncbi.nlm.nih.gov/articles/PMC6241853/
+P0501,No paired field,FluPRINT integrates multiple studies and vaccine types. A visit-level clinical shedding key to human RNA was not established.,https://pubmed.ncbi.nlm.nih.gov/31636302/
+P0561,No paired field,The maternal vaccine paper reports milk and blood responses. No matching quantitative shedding table was established.,https://pubmed.ncbi.nlm.nih.gov/35739193/
+P0632,Status or duration,The 244-row clinical release codes the six follow-up shedding fields as binary. Its codes do not match the 82 in the separate quantitative vaccine table. Do not combine them.,https://pmc.ncbi.nlm.nih.gov/articles/PMC12490229/
+P0357,No paired field,The systems vaccination paper includes live vaccine recipients. A keyed quantitative shedding series was not established.,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE29619

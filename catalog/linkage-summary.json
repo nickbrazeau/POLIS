@@ -1,0 +1,227 @@
+{
+  "collection": {
+    "exposure": {
+      "controlled infection group": 3179,
+      "vaccination group": 2362
+    },
+    "relation": {
+      "episode_only": 203,
+      "followup_schedule": 118,
+      "no_verified_series": 5186,
+      "reference_day": 34
+    },
+    "rows": 5541,
+    "series": {
+      "E-MTAB-13038": {
+        "no_verified_series": 119,
+        "rows": 119
+      },
+      "GSE102012": {
+        "no_verified_series": 384,
+        "rows": 384
+      },
+      "GSE107990": {
+        "no_verified_series": 671,
+        "rows": 671
+      },
+      "GSE117580": {
+        "no_verified_series": 96,
+        "rows": 96
+      },
+      "GSE118223": {
+        "no_verified_series": 414,
+        "rows": 414
+      },
+      "GSE120717": {
+        "no_verified_series": 105,
+        "rows": 105
+      },
+      "GSE120718": {
+        "no_verified_series": 54,
+        "rows": 54
+      },
+      "GSE175551": {
+        "no_verified_series": 135,
+        "rows": 135
+      },
+      "GSE211368": {
+        "no_verified_series": 100,
+        "rows": 100
+      },
+      "GSE217770": {
+        "no_verified_series": 301,
+        "rows": 301
+      },
+      "GSE223316": {
+        "no_verified_series": 240,
+        "rows": 240
+      },
+      "GSE230494": {
+        "no_verified_series": 42,
+        "rows": 42
+      },
+      "GSE253685": {
+        "no_verified_series": 333,
+        "rows": 333
+      },
+      "GSE253686": {
+        "no_verified_series": 284,
+        "rows": 284
+      },
+      "GSE52005": {
+        "no_verified_series": 140,
+        "rows": 140
+      },
+      "GSE61754": {
+        "no_verified_series": 86,
+        "rows": 86
+      },
+      "GSE73072": {
+        "episode_only": 203,
+        "followup_schedule": 118,
+        "no_verified_series": 1345,
+        "reference_day": 34,
+        "rows": 1700
+      },
+      "GSE74975": {
+        "no_verified_series": 229,
+        "rows": 229
+      },
+      "GSE90732": {
+        "no_verified_series": 108,
+        "rows": 108
+      }
+    }
+  },
+  "duke": {
+    "aliases": {
+      "GSE17156": {
+        "identical_array": 34
+      },
+      "GSE30550": {
+        "episode_only": 1,
+        "identical_array": 267
+      },
+      "GSE52428": {
+        "identical_array": 267
+      },
+      "HR-VILAGE-3K3M": {
+        "mirror_geo_key": 355
+      }
+    },
+    "clinical_rows": 170,
+    "complete_followup": 16,
+    "early_baseline_visits": {
+      "hour -23": 16,
+      "hour 0": 1
+    },
+    "followup": {
+      "below_limit": 85,
+      "reported": 33
+    },
+    "followup_episodes": 17,
+    "followup_reported_episodes": 13,
+    "labels": 17,
+    "observed": {
+      "below_limit": 85,
+      "not_detected": 51,
+      "reported": 34
+    },
+    "offsets": {
+      "-2": 118
+    },
+    "paired": 152,
+    "reference": {
+      "not_detected": 34
+    },
+    "unpaired": {
+      "not_detected": 17,
+      "reported": 1
+    },
+    "with_reported": 13
+  },
+  "edition": "2026-12-27.4",
+  "exact_same_time_pairs": 0,
+  "interpretation": "Only nominal pairings for DEE2. Baseline vaccine RNA is separate. Unresolved links are not negative tests.",
+  "linked_collection_rows": 355,
+  "private_values_in_public_files": false,
+  "scope": {
+    "additional_citation_tokens": 73,
+    "checked_arrays": 924,
+    "citation_checks": {
+      "No eligible paired release established": 67,
+      "Series describes a different organism": 2,
+      "Unresolved reference": 4
+    },
+    "controlled_material": {
+      "abstract and excerpts": 541,
+      "article and excerpts": 306,
+      "available excerpts": 3,
+      "citation and available excerpts": 179
+    },
+    "counts": {
+      "GEO": 129,
+      "GEO extension": 40,
+      "catalog": 99,
+      "controlled": 1029,
+      "main": 771,
+      "registry": 158,
+      "supplement": 473
+    },
+    "geo_signal": [
+      "GSE61754"
+    ],
+    "host_series": 19,
+    "main_material": {
+      "abstract": 308,
+      "article excerpts": 246,
+      "article text": 11,
+      "registry record": 110,
+      "repository record": 93,
+      "web page": 3
+    },
+    "named_resources": 70,
+    "records": 1215,
+    "resources": 215,
+    "resources_by_evidence": {
+      "Metadata screen": 128,
+      "Targeted check": 87
+    },
+    "sample_rows": {
+      "GEO": 34308,
+      "GEO extension": 7424
+    },
+    "sharing": {
+      "NO": 31,
+      "UNDECIDED": 2,
+      "YES": 76,
+      "unspecified": 49
+    },
+    "studies_by_evidence": {
+      "Record screen": 1144,
+      "Resource check": 25,
+      "Study check": 46
+    },
+    "support_files": 44,
+    "total": 2699,
+    "two_terms": {
+      "GEO": 0,
+      "GEO extension": 0,
+      "catalog": 0,
+      "controlled": 117,
+      "main": 30,
+      "registry": 3,
+      "supplement": 0
+    }
+  },
+  "vaccine": {
+    "followup": 492,
+    "rna_samples": 82,
+    "status": {
+      "above_floor": 284,
+      "below_floor_review": 1,
+      "floor_code": 207
+    },
+    "visits": 164
+  }
+}

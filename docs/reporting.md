@@ -1,6 +1,6 @@
 # What POLIS can report
 
-**Edition 2026-12-27.3 · 27 December 2026** · [Protocol in force](protocol.md) · [Record flow](../catalog/selection-flow.svg) · [Contributors and review status](ai-and-governance.md)
+**Edition 2026-12-27.4 · 27 December 2026** · [Protocol in force](protocol.md) · [Record flow](../catalog/selection-flow.svg) · [Contributors and review status](ai-and-governance.md)
 
 POLIS is a public evidence map. AI agents act as its reviewers, and no person has checked their decisions. Its current outputs describe records and public metadata. The right-hand column below lists the gaps a future review must address. A filled row does not establish compliance. The checklist numbers refer to the cited guidance. The descriptions and judgments are POLIS's own.
 
@@ -25,6 +25,8 @@ The [local expression collection](host-collection.md) organizes 5,541 observatio
 The [third test](../catalog/citation-benchmark.md) held the 48 searches and prior auxiliary routes fixed. Citation tracing recovered all three remaining misses on that panel, moving from 62/65 to 65/65. The two-sided 95% reference interval after tracing is 94.5–100%. No eligible reports concerned controlled infection without prior vaccination. The [queue](../catalog/citation-queue.html) and [follow-up](../catalog/citation-follow-up.csv) retain the original search and decisions.
 
 The [controlled infection review](controlled-audit.md) prioritized evidence that the same people supplied a measure more than once. The [three retained reports](../catalog/controlled-quality.md) document specific groups. These judgments do not establish low risk of bias. Of 33,709 keys, 692 reached detailed paired review. All 27 third-panel follow-ups were reassessed. The [controlled benchmark](../catalog/controlled-benchmark.md) recovered all 16 infection-only reports coded as original contributions and all three secondary analyses in discovery. Every one belonged to an earlier development group. No independent sensitivity estimate is available.
+
+The [clinical linkage check](linkage.md) covers all registered POLIS IDs and expression rows. It distinguishes measured values, quantitative limits, participant-only links and approximate schedules. Host and clinical specimens were never verified as simultaneous. The additional live vaccine record remains ancillary. Original eligibility decisions and outcome appraisals stand.
 
 The [later outcome review](../catalog/risk-of-bias.md) applied a local adaptation of two NHLBI forms and six bias domains to 31 selected measurements. All 25 distinct reports across the requested selections have an assessment. The selection is retrospective, readers share material and none of the results reached low risk. See [actual groups](../catalog/result-groups.csv), [clinical measurement availability](../catalog/viral-load.md) and [audit limitations](bias-audit.md).
 

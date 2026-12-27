@@ -99,7 +99,13 @@ def report(d, recovery_csv):
                 'Each still has some concerns. [Filter all results](risk-of-bias.html) · [Audit guide](../docs/bias-audit.md)',
                 'The [FLU010 single-cell result](risk-of-bias.html#C174) describes placebo recipients. Vaccinated comparators are separate. The figure and supplement leave the exact paired count unresolved. '
                 'One of the 19 original infection reports, [Walters 2025](risk-of-bias.html#J013), includes both vaccination groups. '
-                'The [viral-load audit](viral-load.md) found studies that measured burden, with no verified numeric values linked to visits in the combined expression file.',
+                'The [viral-load audit](viral-load.md) gives the evidence for each controlled resource.',
+                '## Which RNA samples have linked viral measurements?',
+                'Only the Duke DEE2 subset of GSE73072 has a verified quantitative series in the collection. '
+                'The 17 participants contributed 355 blood RNA samples. Of 118 scheduled follow-up pairs, 33 have a numeric titer and 85 have an upper limit. '
+                'The RNA and nasal wash schedules differ. No simultaneous pair was verified. '
+                'Outside the collection, GSE159884 links one baseline nasal sample per person to later vaccine shedding in 82 people. '
+                '[Search the linkage ledger](linkage.html) · [All records](linkage-records.csv) · [Methods](../docs/linkage.md)',
                 '## Which reports have the clearest participant accounting?',
                 "**[Three higher-confidence reports](controlled-quality.md)** link repeated observations to a specific study group. "
                 "Muller and Shetty have separate public workbooks covering 21 and eight source labels respectively. Park reports 65 contributors for a different measure. "

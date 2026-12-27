@@ -1,0 +1,20 @@
+{
+  "edition": "2026-12-27.4",
+  "bias_version": "2026-12-27.3",
+  "collection_version": "2026-12-26.23",
+  "controlled_version": "2026-12-27.2",
+  "prior": "56bd50016efcca03022bc2f79c8ff71e5ee3b866",
+  "host_verified_at": "b6dbf5e857c8983415d51a316a4d216c48cc8819",
+  "host_edition": "2026-12-26.28",
+  "series_sha256": "449f9cfe513bf0174e9dd479f83f0cb9fec198350ff6c7ade26b6195985479ca",
+  "files": {
+    "files.csv": "853de8066034163d3421a93a6325128f55378e0340ee9c9d23ef8e92061323fa",
+    "findings.csv": "5cc72ec4d3917d70aa9327e7125d049b5d7b7e643d3be32aca3cc77714232a52",
+    "lock.json": "fd2e18535d6f9e353ed5a617f6b54b10eaf1e48d453e7ad793c80d76721a85d3",
+    "mentions.csv": "3ce01e873201e4680ba2de5d3281d50a6984a88c99390ed9b3fb6d5437cafd17",
+    "results.json": "9398a423a5a52cce689c1f7af1fec48f95c5e22d55c59505ae5e30a702dfcc87",
+    "screen.csv": "5d395ae7be08f2c33cecae8d44f3d452f38a1be33e8a02903fde28296b51b7f9",
+    "studies.csv": "acb1016cdc5930f3d76df1ecbf719aa6c3ab9f4cd5c3604ec73ce2308bd92371",
+    "support.csv": "051c7ed0ae936b9f3e331f4e1cc5bddc9e3ca1bbc72ac9c1fa18b80bbbfc8556"
+  }
+}

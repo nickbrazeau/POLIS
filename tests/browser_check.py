@@ -274,6 +274,65 @@ def verify_outcomes(page, width):
     assert '20% threshold' in clarified.text_content()
 
 
+def verify_linkage(page, width):
+    """The clinical ledger works from a local file and resolves a mixed release to one cohort."""
+    path = (ROOT / 'catalog/linkage.html').as_uri()
+    page.goto(path)
+
+    def count(display):
+        assert page.locator('#total').inner_text() == display, page.locator('#total').inner_text()
+        assert page.evaluate('document.documentElement.scrollWidth <= window.innerWidth + 1'), width
+        assert not page.locator('a[href=""]').count()
+
+    count('215 of 215 resources')
+    page.locator('#scope').select_option('collection')
+    count('19 of 215 resources')
+    assert page.locator('.entry').count() == 15
+    page.locator('#next').click()
+    assert page.locator('.entry').count() == 4
+    page.locator('#back').click()
+    page.locator('#scope').select_option('positive')
+    count('2 of 215 resources')
+    assert '355 linked' in page.locator('#list').inner_text()
+    assert '82 baseline samples' in page.locator('#list').inner_text()
+    page.locator('#decision').select_option('Linked subset')
+    count('1 of 215 resources')
+    assert page.locator('.entry').get_attribute('data-key') == 'GSE73072'
+    page.locator('.entry a[href="#P0002"]').click()
+    page.locator('[data-key="P0002"]').wait_for()
+    count('1 of 1,215 records')
+    assert not page.locator('#list .linked').count()
+    assert 'cannot be reused' in page.locator('#list').inner_text()
+    page.locator('#reset').click()
+    count('1,215 of 1,215 records')
+    page.locator('#query').fill('FLU010 40966076')
+    count('1 of 1,215 records')
+    assert page.locator('.entry').get_attribute('data-key') == 'P0013'
+    assert 'placebo only' in page.locator('#list').inner_text()
+    page.locator('#query').fill('unknown-identifier')
+    count('0 of 1,215 records')
+    assert page.locator('#empty').is_visible()
+    page.locator('#reset').click()
+    page.locator('#scope').select_option('positive')
+    count('2 of 1,215 records')
+    page.locator('#series').click()
+    count('215 of 215 resources')
+    page.locator('#query').fill('GSE61754')
+    count('1 of 215 resources')
+    assert 'any-shedding' in page.locator('#list').inner_text()
+    page.goto(path + '#GSE159884')
+    page.locator('[data-key="GSE159884"]').wait_for()
+    count('1 of 215 resources')
+    assert page.locator('.entry a[href="#P0552"]').count() == 1
+    page.goto(path + '#10.5281%2Fzenodo.14719593')
+    page.locator('[data-key="10.5281/zenodo.14719593"]').wait_for()
+    assert 'binary' in page.locator('#list').inner_text()
+    page.goto(CATALOG + '#files')
+    page.locator('#search').fill('GSE73072')
+    assert '118 scheduled follow-up pairs' in page.locator('#results').inner_text()
+    assert page.locator('#results a[href="linkage.html#GSE73072"]').count() == 1
+
+
 def verify_citation_queue(page, width):
     """The self-contained queue must work with no network or earlier tab."""
     page.goto((ROOT / 'catalog/citation-queue.html').as_uri())
@@ -1072,6 +1131,7 @@ def main():
                 verify_citation_queue(page, w)
                 verify_controlled_review(page, w)
                 verify_outcomes(page, w)
+                verify_linkage(page, w)
             assert not issues, issues
             print(f'Passed offline browser checks at {w} × {h}.', flush=True)
             context.close()

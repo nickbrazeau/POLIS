@@ -413,8 +413,11 @@ def evidence_summary(d):
            f"{d['bias_review']['primary']['reports']} distinct reports in the three original selections and "
            f"{d['bias_review']['other']['reports']} separate checks. None met the low-risk criteria. "
            "The [group review](catalog/result-groups.csv) separates the selected result from the trial design. "
-           "The [FLU010 primary single-cell analysis](catalog/risk-of-bias.html#C174) uses placebo recipients. "
-           "Several studies measured [viral load](catalog/viral-load.md). No numeric viral-load field is linked to visits in the combined expression file."]
+           "The [FLU010 primary single-cell analysis](catalog/risk-of-bias.html#C174) uses placebo recipients.",
+           "**[Viral load and host RNA](catalog/linkage.html)** · The 17 Duke DEE2 participants have 355 RNA samples and 170 daily titer results. "
+           "Of 118 scheduled follow-up pairs, 33 have numeric titers and 85 have upper limits. No common specimen time was verified. "
+           "A separate vaccine study links baseline nasal RNA to later shedding in 82 people. "
+           "[Study ledger](catalog/linkage-records.csv) · [Resources](catalog/linkage-series.csv) · [Methods and restrictions](docs/linkage.md)"]
           if 'bias_review' in d else []),
         *([f"**[Controlled infection reporting](catalog/controlled-quality.md)** · "
            f"{d['controlled_review']['higher_confidence']} reports met the stricter participant accounting criteria. "
@@ -658,7 +661,7 @@ def detailed_records(d):
                 ' · ' + r['target_group'], r['repeat_people'] or 'Unresolved', r['overall']] for r in results
             ]))
         if any(k in row['study_ids'] for row in d.get('bias_review',{}).get('viral_load', [])):
-            out.append('[Viral-load measurements and limits on clinical linkage](viral-load.md)')
+            out.append('[Viral-load measurements](viral-load.md) · [Check participant and visit links](linkage.html)')
         checked = [r for r in d.get('field_checks', ()) if r['polis_id'] == k and r['kind'] == 'record']
         if checked:
             observations = {r['field']:r['conclusion'] for r in checked}
@@ -837,7 +840,7 @@ def main_catalog(d):
         '[Relationship table](relationships.csv) · [Scope worklist](scope-triage.csv) · '
         '[Interactive catalog for download](index.html) · [JSON](polis.json)',
         '## Where to start',
-        '[Risk of bias by result](risk-of-bias.html) · [Written findings](risk-of-bias.md) · [Exposure groups](result-groups.csv) · [Viral-load audit](viral-load.md)',
+        '[Risk of bias by result](risk-of-bias.html) · [Written findings](risk-of-bias.md) · [Exposure groups](result-groups.csv) · [Viral-load audit](viral-load.md) · [Clinical linkage](linkage.html)',
         '[Controlled infection guide](controlled-quality.html) · [Shortlist](controlled-shortlist.csv) · [Controlled benchmark](controlled-benchmark.md) · [Conflicts](controlled-conflicts.csv)',
         '[Executive summary](overview.md) · [Controlled infection selection](controlled-records.csv) · [Phase review and limitations](phase-review.md) · [Local collection](../docs/host-collection.md) · [Source inventory](host-inventory.csv)',
         '[13 reports and their latest checks](shortlist.md) · [CSV with sources and decisions](shortlist.csv) · '

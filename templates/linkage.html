@@ -1,0 +1,271 @@
+<!doctype html>
+<!--
+POLIS contributors. Original review and curated metadata licensed under CC BY 4.0.
+https://creativecommons.org/licenses/by/4.0/
+Third-party material retains its own terms.
+@@LICENSE@@
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>POLIS · Viral load and host RNA</title>
+<style>
+:root{--ink:#132f32;--teal:#0d5b54;--body:#375356;--rule:#c7d6d0;--paper:#fbfcf8;--mint:#e4f1eb;--gold:#ae681a;--book:Georgia,"Times New Roman",serif;font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--body);background:var(--paper)}
+*{box-sizing:border-box}
+body{margin:auto;max-width:1290px;padding:0 clamp(16px,5vw,70px) 32px;overflow-wrap:anywhere}
+a{color:var(--teal);text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid #b1661a;outline-offset:3px}
+.skip{position:absolute;top:-8rem;background:white;padding:12px}
+.skip:focus{top:5px}
+h1,h2,h3,p,figure{margin:0}
+h1,h2,h3{color:var(--ink);font:400 2.3rem/1.1 var(--book);letter-spacing:-.03em;text-wrap:balance}
+h1{font-size:clamp(2.5rem,5vw,4.25rem);letter-spacing:-.045em;margin:11px 0 18px}
+h2{font-size:clamp(1.75rem,3vw,2.3rem)}
+h3{font-size:1.45rem}
+b,strong{font-weight:660;color:var(--ink)}
+header,nav,footer,.row,.inline,.pager,.stat{display:flex;align-items:center;gap:12px 20px;flex-wrap:wrap}
+header,.row,footer,.stat{justify-content:space-between}
+header,footer,nav,.inline,.key,figcaption,small{font-size:.87rem}
+header{border-bottom:1px solid var(--rule);padding:18px 0}
+header a{text-decoration:none;font-weight:550}
+header a:hover{text-decoration:underline}
+.logo{font-size:1.3rem;letter-spacing:.16em;font-weight:800}
+.kicker,label{font-weight:700;letter-spacing:.105em;font-size:.72rem;text-transform:uppercase;color:var(--teal)}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:5%;align-items:center;padding:36px 0 34px}
+.lede{font-size:1.06rem;max-width:54ch}
+.sub,.key{margin-top:12px;max-width:86ch}
+figure{background:#eff5ef;border:1px solid #cfddd4;border-radius:5px;padding:21px 23px 18px}
+.stat{margin-top:15px;gap:0 10px;font-size:.9rem}
+.stat b{font-variant-numeric:tabular-nums}
+.strip{display:flex;gap:3px;height:27px;margin:6px 0;overflow:hidden}
+.strip span{display:grid;align-content:center;border-radius:3px;text-align:center;font-weight:650;color:white;font-size:.88rem}
+.a{background:#0b6157}.b{background:#b5c8c3}.c{background:#4b757a}.d{background:#efd09c}
+.strip .b,.strip .d{color:#182f31}
+figcaption{margin-top:15px}
+.bridge{padding:21px 0;border-block:1px solid var(--rule);display:grid;grid-template-columns:1fr 1fr;gap:5%;font-size:.94rem}
+.bridge h3{margin:0 0 8px}
+.bridge p+p{margin-top:6px}
+#search{padding:29px 0 24px;scroll-margin-top:10px}
+button,input,select{border:1px solid #99afa8;border-radius:4px;background:white;color:var(--ink);font:inherit;font-size:.91rem;min-height:43px;min-width:0;padding:9px 12px}
+input,select{width:100%;display:block;margin-top:6px}
+label{min-width:0}
+button,select{cursor:pointer}
+button:hover:not(:disabled){border-color:var(--teal);background:#f0f6f2}
+button:disabled{opacity:.48;cursor:default}
+.switch{display:flex;gap:0}
+.switch button{font-weight:600;padding:9px 14px}
+.switch button:first-child{border-radius:5px 0 0 5px}
+.switch button:last-child{border-radius:0 5px 5px 0}
+.switch button[aria-pressed=true],.switch button[aria-pressed=true]:hover{background:var(--teal);border-color:var(--teal);color:#fff}
+.tools{display:grid;grid-template-columns:1.45fr 1fr 1fr auto;align-items:end;gap:12px;margin:19px 0 12px}
+#total{font-weight:650;color:var(--ink);font-size:.93rem}
+#examples{gap:4px 14px}
+#list{border-top:2px solid var(--ink);margin-top:14px}
+.entry{border-bottom:1px solid var(--rule);padding:17px 0;display:grid;grid-template-columns:minmax(0,3fr) minmax(0,5fr);gap:5%;font-size:.92rem}
+.entry h3{font-family:inherit;font-size:1.02rem;font-weight:670;letter-spacing:0;line-height:1.35}
+.entry p{margin-top:5px;max-width:72ch}
+.entry small{display:block;margin-top:6px;color:#476563;font-size:.8rem}
+.finding{display:inline-block;font-size:.81rem;border-radius:3px;font-weight:690;padding:2px 8px;background:#e7edeb;color:var(--body);margin-right:8px}
+.linked{background:#d2eae0;color:#104f45}
+.hold{background:#f6e8cc;color:#75440a}
+.entry .inline{gap:5px 15px;margin-top:8px}
+#empty{padding:28px 0}
+.pager{margin-top:17px;justify-content:flex-end;gap:12px;font-size:.88rem}
+details{margin:14px 0 22px;padding:15px 18px;background:#eff5ef;border-radius:4px;font-size:.92rem}
+summary{font-weight:660;cursor:pointer;color:var(--teal)}
+details p{margin-top:10px;max-width:94ch}
+footer{border-top:1px solid var(--rule);padding-top:19px}
+[hidden]{display:none!important}
+@media(max-width:900px){.hero{grid-template-columns:1fr;gap:23px}.lede{max-width:72ch}.tools{grid-template-columns:1fr 1fr}.tools button{justify-self:start}.entry{gap:4%}}
+@media(max-width:640px){.hero{padding:24px 0}figure{padding:16px}.bridge,.entry{grid-template-columns:1fr;gap:14px}.bridge{gap:20px}.tools{grid-template-columns:1fr;gap:10px}.tools button{justify-self:stretch}.switch{width:100%}.switch button{flex:1;padding-inline:5px}nav{gap:8px 14px}.entry h3{font-size:1rem}.pager{justify-content:space-between;gap:6px}.pager button{padding-inline:9px}.stat{font-size:.84rem}}
+@media print{.tools,.pager,.switch,#examples,.skip,header nav{display:none}figure,.entry{break-inside:avoid}.strip span{color:var(--ink);border:1px solid}body{padding:0}}
+</style>
+</head>
+<body>
+<a class="skip" href="#search">Skip to records</a>
+<header><a class="logo" href="index.html">POLIS</a><nav aria-label="Review sections"><a href="#search">Search</a><a href="viral-load.md">Source notes</a><a href="risk-of-bias.html">Risk of bias</a><a href="../docs/linkage.md">Methods</a></nav></header>
+<main>
+<div class="hero">
+<div>
+<p class="kicker">Human host response &nbsp; / &nbsp; Clinical linkage</p>
+<h1>Viral load and host RNA</h1>
+<p class="lede">In the combined collection, <b>17 people in Duke DEE2</b> have both a blood RNA series and daily nasal titers. All 355 of their RNA samples come from one subset of GSE73072.</p>
+<p class="key">The 19 series contain 5,541 RNA rows, including 3,179 in the controlled group. No pair has a verified common collection time. A separate vaccination study links baseline RNA to later shedding.</p>
+</div>
+<figure aria-labelledby="chart-title">
+<h3 id="chart-title">What can be paired in DEE2?</h3>
+<div class="stat"><b>355 blood RNA samples</b><span>Same 17 people</span></div>
+<div class="strip" aria-hidden="true"><span class="a" style="flex:118">118</span><span class="c" style="flex:34">34</span><span class="b" style="flex:203">203</span></div>
+<p class="key">118 scheduled follow-ups · 34 reference draws · 203 linked to the person only</p>
+<div class="stat"><b>118 follow-up pairs</b><span>Days 1–7</span></div>
+<div class="strip" aria-hidden="true"><span class="a" style="flex:33">33</span><span class="d" style="flex:85">85</span></div>
+<p class="key">33 numeric titers · 85 below a reported limit</p>
+<figcaption>RNA draws were scheduled about two hours before the daily titer time. One further numeric result has no matching scheduled RNA draw.</figcaption>
+</figure>
+</div>
+<div class="bridge">
+<div><h3><a href="#GSE73072">Duke · Controlled infection</a></h3>
+<p><a href="https://doi.org/10.1371/journal.pgen.1002234.s020">Table S2A</a> gives 170 results, including 51 reference results recorded as none detected. The titer unit is unclear. The earlier RNA releases overlap and count only once.</p>
+<p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4722633/#Fig2">Inspect the schedules</a> · <a href="#P0001">Study P0001</a></p></div>
+<div><h3><a href="#GSE159884">The Gambia · Live vaccine</a></h3>
+<p>82 nasal RNA samples at baseline link to vaccine shedding on days 2 and 7. Of 492 component measurements, 284 exceed a coding floor, 207 match it and one needs review. This cohort is outside the longitudinal collection.</p>
+<p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8714852/">Original report</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8861827/">Figure correction</a> · <a href="#P0552">Record P0552</a></p></div>
+</div>
+<section id="search" aria-labelledby="heading" tabindex="-1">
+<div class="row"><h2 id="heading">Find the evidence</h2>
+<div class="switch" role="group" aria-label="View"><button id="series" type="button" aria-pressed="true">Resources · @@RESOURCES@@</button><button id="studies" type="button" aria-pressed="false">Records · @@STUDIES@@</button></div></div>
+<p class="key" id="context"></p>
+<div class="tools">
+<label>Search<input id="query" type="search" placeholder="Study, ID, accession or PMID" autocomplete="off"></label>
+<label>Coverage<select id="scope"></select></label>
+<label>Finding<select id="decision"></select></label>
+<button id="reset" type="button">Reset filters</button>
+</div>
+<div class="row"><span role="status" id="total"></span><nav id="examples" aria-label="Selected records"><a href="#GSE73072">Duke</a><a href="#GSE61754">Oxford</a><a href="#P0013">FLU010</a><a href="#P0016">NIH</a><a href="#GSE159884">LAIV</a></nav></div>
+<noscript>Search requires JavaScript. The CSV files below contain the full public results.</noscript>
+<div id="list"></div><p id="empty" hidden>No matching records. Change views or reset the filters.</p>
+<div class="pager"><button id="back">Previous</button><span id="page"></span><button id="next">Next</button></div>
+</section>
+<details><summary>How much was checked?</summary>
+<p>Every POLIS ID has a screening record. Of 1,215 IDs, 46 have a specific study assessment and 25 more point to a directly checked resource. The other 1,144 have a record screen, sometimes limited to a citation or abstract. One cohort can appear under several IDs. A resource can include several groups.</p>
+<p>For 87 resources we checked a particular study, release or source. Another 128 received a GEO annotation screen only. A match requires a verified coded link. A blank field, binary flag or unsuccessful search cannot establish a negative clinical result.</p>
+<p>AI review only. No human sign-off. Check the <a href="../docs/linkage.md">linkage rules</a> and original terms before reuse. The public files contain aggregate findings only.</p>
+</details>
+</main>
+<footer><span>POLIS · @@EDITION@@</span><nav aria-label="Complete exports"><a href="linkage-records.csv">All records CSV</a><a href="linkage-series.csv">All resources CSV</a><a href="linkage-summary.json">Totals JSON</a><a href="viral-load.csv">Controlled audit CSV</a></nav></footer>
+<script type="application/json" id="evidence">@@DATA@@</script>
+<script>
+
+'use strict';
+const get=id=>document.getElementById(id);
+const records=JSON.parse(get('evidence').textContent);
+const id=r=>r.accession||r.polis_id;
+const key=r=>r.linked_study||r.linked_accession;
+const tagged=r=>key(r)||r.disposition==='Overlap'||r.disposition==='Mirror';
+const hasRows=r=>Number(r.collection_rows)>0;
+const group=r=>key(r)?0:hasRows(r)?1:tagged(r)?2:r.evidence.endsWith('screen')?4:3;
+const rank=(a,b)=>group(a)-group(b)||Number(hasRows(b))-Number(hasRows(a))||id(a).localeCompare(id(b),'en');
+const link=(to,text)=>{
+  const a=document.createElement('a');
+  a.href=to;
+  a.textContent=text;
+  return a;
+};
+const text=(tag,content,cls='')=>{
+  const x=document.createElement(tag);
+  x.className=cls;
+  x.textContent=content;
+  return x;
+};
+const fmt=n=>n.toLocaleString('en-US');
+const norm=v=>String(v).normalize('NFKD').toLowerCase().replace(/[\u0300-\u036f]/g,'');
+const entries=new Map();
+for(const rows of Object.values(records)){
+  rows.sort(rank);
+  for(const r of rows)entries.set(id(r),r);
+}
+const split=v=>(v||'').split('|').filter(Boolean);
+const words=new Map();
+for(const r of entries.values()){
+  const refs=split(r.study_ids).map(k=>entries.get(k));
+  const extra=refs.flatMap(q=>q?[q.name,q.pmids]:[]);
+  words.set(id(r),norm([...Object.values(r),...extra].join(' ')));
+}
+const filters={
+  all:['All entries',()=>true],
+  collection:['Combined collection',hasRows],
+  positive:['Verified links',r=>!!key(r)],
+  overlap:['Overlapping releases',r=>['Mirror','Overlap'].includes(r.disposition)],
+  targeted:['Specific checks',r=>!r.evidence.endsWith('screen')],
+  screens:['Screen only',r=>r.evidence.endsWith('screen')],
+  missing:['Missing key, file or access',r=>['File unavailable','Access required','Key missing'].includes(r.disposition)]
+};
+let view='series',page=0,selected='';
+const limit=15;
+function initialize(mode){
+  view=mode;page=0;selected='';
+  for(const tab of ['series','studies'])get(tab).setAttribute('aria-pressed',String(tab===view));
+  get('query').value='';
+  const release=view==='series';
+  get('context').textContent=release?
+    'Each row describes a release or related file. The linked study identifies the verified subset of a mixed deposit. Earlier releases may repeat samples.':
+    'Each row describes a POLIS ID. One study may have several records. A term in a report can refer to another cohort or a different assay.';
+  const controls=release?Object.keys(filters):['all','positive','targeted','screens','missing'];
+  get('scope').replaceChildren(...controls.map(k=>new Option(filters[k][0],k)));
+  const decisions=Array.from(new Set(records[view].map(r=>r.disposition))).sort();
+  get('decision').replaceChildren(new Option('All findings',''),...decisions.map(d=>new Option(d,d)));
+}
+function item(r){
+  const row=text('article','','entry');
+  row.dataset.key=id(r);
+  const left=text('div',''),right=text('div','');
+  const h=text('h3','');
+  h.append(link('#'+encodeURIComponent(id(r)),id(r)));
+  left.append(h);
+  if(r.accession){
+    if(r.linked_study)left.append(text('p','Linked study · '+r.linked_study));
+    if(hasRows(r))left.append(text('p',fmt(r.collection_rows)+' RNA rows · '+fmt(r.linked_rows)+' linked'));
+    if(r.ancillary_baselines)left.append(text('p',r.ancillary_baselines+' baseline samples outside the collection'));
+    if(r.annotation_rows)left.append(text('small',fmt(Number(r.annotation_rows))+' submitted sample records screened'));
+  }else{
+    left.append(text('p',r.name));
+    if(r.publication_status.includes('check')||r.publication_status.includes('suspended'))left.append(text('small','Publication review · '+r.publication_status.replaceAll('|',' · ')));
+  }
+  const tone=key(r)?' linked':filters.missing[1](r)?' hold':'';
+  right.append(text('span',r.disposition,'finding'+tone),text('span',r.evidence,'key'),text('p',r.finding));
+  if(r.next_check)right.append(text('small','Next check · '+r.next_check));
+  if(r.locator)right.append(text('small',r.locator));
+  const nav=text('div','','inline');
+  nav.append(link(r.source,'Evidence ↗'));
+  const url=r.url||r.record_url;
+  if(url!==r.source)nav.append(link(url,r.accession?'Release ↗':'Record ↗'));
+  for(const k of split(r.study_ids||r.resource_ids))nav.append(link('#'+encodeURIComponent(k),k));
+  if(r.polis_id==='P0013')nav.append(link('risk-of-bias.html#C174','Placebo analysis'));
+  if(r.polis_id==='P0552'||r.accession==='GSE159884')nav.append(link('https://pmc.ncbi.nlm.nih.gov/articles/PMC8861827/','Figure correction ↗'));
+  right.append(nav);
+  row.append(left,right);
+  return row;
+}
+function render(){
+  const terms=norm(get('query').value.trim()).split(/\s+/);
+  const keep=filters[get('scope').value][1], d=get('decision').value;
+  const matched=records[view].filter(r=>(!selected||selected===id(r))&&keep(r)&&(!d||d===r.disposition)&&terms.every(s=>words.get(id(r)).includes(s)));
+  const n=matched.length, pages=Math.max(1,Math.ceil(n/limit));
+  page=Math.max(0,Math.min(pages-1,page));
+  const start=page*limit;
+  get('total').textContent=fmt(n)+' of '+fmt(records[view].length)+(view==='series'?' resources':' records');
+  get('list').replaceChildren(...matched.slice(start,start+limit).map(item));
+  get('empty').hidden=n>0;
+  get('page').textContent='Page '+(page+1)+' of '+pages;
+  get('back').disabled=page===0;
+  get('next').disabled=page+1>=pages;
+  document.querySelector('.pager').hidden=pages===1;
+}
+function clearRoute(){
+  selected='';
+  if(location.hash&&location.hash!=='#search')history.replaceState(null,'',location.href.split('#')[0]+'#search');
+}
+function route(){
+  let hash='';
+  try{hash=decodeURIComponent(location.hash.slice(1))}catch{}
+  const row=entries.get(hash);
+  initialize(row?(row.accession?'series':'studies'):view);
+  if(row){selected=id(row);get('query').value=selected}
+  render();
+  if(row||hash==='search')get('search').scrollIntoView();
+}
+for(const tab of ['series','studies'])get(tab).onclick=()=>{clearRoute();initialize(tab);render()};
+get('reset').onclick=()=>{clearRoute();initialize(view);render();get('query').focus()};
+for(const k of ['query','scope','decision'])get(k).addEventListener(k==='query'?'input':'change',()=>{
+  clearRoute();page=0;render();
+});
+for(const k of ['back','next'])get(k).onclick=()=>{page+=k==='next'?1:-1;render();get('search').focus();get('search').scrollIntoView()};
+addEventListener('hashchange',route);
+route();
+</script>
+</body>
+</html>

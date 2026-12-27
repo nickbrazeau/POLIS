@@ -1,5 +1,11 @@
 # Release history
 
+## 2026-12-27.4 · Link reported viral measurements to host RNA
+
+- Add an [offline search](catalog/linkage.html) with dispositions for [1,215 record IDs](catalog/linkage-records.csv) and [215 resources](catalog/linkage-series.csv). Distinguish direct checks from metadata screens and record the missing evidence.
+- Verify the 17 Duke DEE2 participants against four overlapping expression releases. Of 355 RNA rows, 118 have nominal follow-up pairs and 34 have reference-day pairs. Keep upper limits separate and leave the exact visit field negative. Document the [source and timing checks](docs/linkage.md).
+- Keep 82 single-time vaccine RNA samples and their later shedding outcomes outside the longitudinal collection. Retain prior eligibility, publication and bias decisions. Distribute only aggregate findings and verification tools. The expression file is unchanged.
+
 ## 2026-12-27.3 · Assess bias for specific results and separate the contributing groups
 
 - Record [independent AI appraisals](catalog/risk-of-bias.md) for all 25 distinct papers across the original 19 infection reports, four sequential reports and three-report shortlist. Keep six additional checks separate. None met the low-risk standard.

@@ -55,7 +55,7 @@
     }
   },
   "snapshot": {
-    "version": "2026-12-27.3",
+    "version": "2026-12-27.4",
     "reviewed_utc": "2026-12-27",
     "title": "POLIS influenza challenge and vaccination catalog",
     "scope": "Longitudinal human host response to controlled influenza infection or trial-assigned influenza vaccination",
@@ -69,6 +69,7 @@
     "citation_search_version": "2026-12-26.30",
     "controlled_version": "2026-12-27.2",
     "bias_version": "2026-12-27.3",
+    "linkage_version": "2026-12-27.4",
     "focus_version": "2026-12-25.1",
     "assessment_version": "2026-12-26.6",
     "recheck_version": "2026-12-26.9",
@@ -303523,7 +303524,7 @@
         "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4722633/#Fig2",
         "locator": "Liu Figure 2a and Huang Table S2A",
         "support": "https://doi.org/10.1371/journal.pgen.1002234.s020",
-        "caution": "The detailed check concerns DEE2. One earlier table does not verify linkage to the combined deposit or the other three influenza cohorts.",
+        "caution": "DEE2 only. The later review linked all 17 people and 355 RNA samples. The 118 follow-up pairs use different nominal times. Exact timing and assay units remain unresolved.",
         "study_ids": [
           "P0001",
           "P0002",

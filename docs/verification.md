@@ -1,8 +1,15 @@
 # Verification and maintenance record
 
-**Edition 2026-12-27.3 · 27 December 2026 UTC** · [Changes](../CHANGELOG.md) · [Reporting gaps](reporting.md) · [Running the checks](update.md)
+**Edition 2026-12-27.4 · 27 December 2026 UTC** · [Changes](../CHANGELOG.md) · [Reporting gaps](reporting.md) · [Running the checks](update.md)
 
 The edition is a proposed amendment to a public evidence map. A clean rebuild establishes that the files agree. It does not verify every factual judgment in them. Only AI agents have voted. There is no prospective registration, human sign-off, release DOI or blanket permission for reuse.
+
+## Clinical linkage
+
+- [Reconcile all 1,215 records and 215 resources](linkage.md) with their source ledgers. Recompute every public catalog entry screen. Require explicit dispositions for the named release and host inventories, the additional vaccine sources and the 30 main records with both text signals. Keep metadata checks distinct from verification of a clinical key.
+- Replayed 2,699 screening receipts, 73 additional accession references and 44 supporting file hashes locally. The 19-series H5AD was verified against the matching source edition. The current metadata replay reproduced the full sample table, source table and coverage. An additional read of the matrix observation keys agreed with all 5,541 linkage rows in order.
+- Compared 924 human microarray files by decompressed size and SHA-256. The 568 identical earlier arrays and the derivative sample labels add no new people. Two extraction methods and a separate PDFium coordinate check agreed on all 170 clinical cells. Rechecked all 152 nominal assignments and 18 unmatched days. No common specimen timestamp was verified.
+- Confirmed 82 unique baseline RNA names, the count matrix in two archives and all 492 vaccine follow-up fields. Checked the Figure 3B correction. Keep the one below-floor entry on hold and all floor codes separate. These are programmatic checks by the same coordinator. No person adjudicated the linkage or cleared reuse.
 
 ## Outcome appraisal and host annotations
 

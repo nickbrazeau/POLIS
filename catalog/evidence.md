@@ -29,7 +29,7 @@ The published DEE2 series contributes 17 profiled people. Earlier GEO series may
 | [Davenport EE 2015](risk-of-bias.html#J047) | Serial blood expression classification | Infection only · Validation series only | 17 | Some concerns |
 | [Huang Y 2011](risk-of-bias.html#J069) | Serial blood transcript profiles | Infection only · No assigned vaccine identified | Unresolved | Some concerns |
 
-[Viral-load measurements and limits on clinical linkage](viral-load.md)
+[Viral-load measurements](viral-load.md) · [Check participant and visit links](linkage.html)
 
 **[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — observed repeats · Visit accounting — visits without loss account · Participant overlap — reported overlap or reuse. [All fields and source pointers](field-checks.csv)
 
@@ -115,7 +115,7 @@ The public expression subset has 24 participants. The H1N1 group in Woods has a 
 | --- | --- | --- | --- | --- |
 | [Woods CW 2013](risk-of-bias.html#J043) | Individual blood transcript factor scores over time | Infection only · No assigned vaccine identified | Unresolved | Some concerns |
 
-[Viral-load measurements and limits on clinical linkage](viral-load.md)
+[Viral-load measurements](viral-load.md) · [Check participant and visit links](linkage.html)
 
 **[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — observed repeats · Visit accounting — visits without loss account · Participant overlap — reported overlap or reuse. [All fields and source pointers](field-checks.csv)
 
@@ -178,7 +178,7 @@ Liu lists 19 profiled participants in DEE4. Do not assign the older combined H1N
 
 **Verify wild type** · [Liu et al. • Table 1, years and IRB protocols](https://pmc.ncbi.nlm.nih.gov/articles/PMC4722633/#Tab1) · [Liu TY (2016)](https://pubmed.ncbi.nlm.nih.gov/26801061/) · [HR-VILAGE-3K3M • study metadata](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/blob/c68349578b97af04d1102eac5ad9f30f85362c53/study_meta.csv)
 
-[Viral-load measurements and limits on clinical linkage](viral-load.md)
+[Viral-load measurements](viral-load.md) · [Check participant and visit links](linkage.html)
 
 **[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — observed repeats · Visit accounting — visits without loss account · Participant overlap — reported overlap or reuse. [All fields and source pointers](field-checks.csv)
 
@@ -232,7 +232,7 @@ The DEE5 profile count agrees with the treatment report. The separate nasal prot
 | --- | --- | --- | --- | --- |
 | [Burke TW 2017](risk-of-bias.html#J019) | Change in upper airway protein expression | Infection only · No assigned vaccine identified | Unresolved | Some concerns |
 
-[Viral-load measurements and limits on clinical linkage](viral-load.md)
+[Viral-load measurements](viral-load.md) · [Check participant and visit links](linkage.html)
 
 **[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — observed repeats · Visit accounting — visits without loss account · Participant overlap — reported overlap or reuse. [All fields and source pointers](field-checks.csv)
 
@@ -298,7 +298,7 @@ Retain vaccination status. The HR extract has 22 participants. Distinguish the m
 | [Lillie PJ 2012](risk-of-bias.html#J032) | Change in antigen-specific T-cell response | Vaccination then infection · Vaccine recipients only | 11 | Some concerns |
 | [Powell TJ 2013](risk-of-bias.html#J064) | Change in antigen-specific CD8 T-cell frequency | Vaccination then infection · Selected vaccinated subgroup | Unresolved | Some concerns |
 
-[Viral-load measurements and limits on clinical linkage](viral-load.md)
+[Viral-load measurements](viral-load.md) · [Check participant and visit links](linkage.html)
 
 **[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — observed repeats · Visit accounting — visits without loss account · Participant overlap — possible overlap. [All fields and source pointers](field-checks.csv)
 
@@ -355,7 +355,7 @@ The 19-gene model was developed in this programme. Its 108 GEO samples occupy 10
 | [Gould VMW 2017](risk-of-bias.html#J048) | Change in serum IgA | Infection only · No assigned vaccine identified | Unresolved | Indeterminate |
 | [Muller J 2017](risk-of-bias.html#C094) | Daily symptom sum across 16 items | Infection only · No assigned vaccine identified | 21 | Some concerns |
 
-[Viral-load measurements and limits on clinical linkage](viral-load.md)
+[Viral-load measurements](viral-load.md) · [Check participant and visit links](linkage.html)
 
 **[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — observed repeats · Visit accounting — visits without loss account · Participant overlap — reported overlap or reuse. [All fields and source pointers](field-checks.csv)
 
@@ -440,7 +440,7 @@ The trial registry names Sigma Plus. Temple and Mehta describe wearable and meta
 
 **Verify wild type** · [NCT04204993](https://clinicaltrials.gov/study/NCT04204993) · [Temple DS (2023)](https://pubmed.ncbi.nlm.nih.gov/35759279/)
 
-[Viral-load measurements and limits on clinical linkage](viral-load.md)
+[Viral-load measurements](viral-load.md) · [Check participant and visit links](linkage.html)
 
 **[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — observed repeats · Visit accounting — visits without loss account · Participant overlap — reported overlap or reuse. [All fields and source pointers](field-checks.csv)
 
@@ -507,7 +507,7 @@ The report distinguishes 42 enrolled and 12 in the paired CD8 analysis. In GEO t
 
 **Verify wild type** · [NCT02755948](https://clinicaltrials.gov/study/NCT02755948)
 
-[Viral-load measurements and limits on clinical linkage](viral-load.md)
+[Viral-load measurements](viral-load.md) · [Check participant and visit links](linkage.html)
 
 **[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — observed repeats · Visit accounting — visits and quantified losses · Participant overlap — possible overlap. [All fields and source pointers](field-checks.csv)
 
@@ -555,7 +555,7 @@ Papargyris combines two sequential studies. This record holds shared releases un
 | --- | --- | --- | --- | --- |
 | [Papargyris L 2026](risk-of-bias.html#J029) | Repeated blood immune-cell profiles | Infection only · No assigned vaccine identified | 18 | Some concerns |
 
-[Viral-load measurements and limits on clinical linkage](viral-load.md)
+[Viral-load measurements](viral-load.md) · [Check participant and visit links](linkage.html)
 
 **[AI source checks](appraisals.md)** · Report identity — ambiguous parent or multiple studies · Repeated host measurements — observed repeats · Visit accounting — visits and quantified losses · Participant overlap — reported overlap or reuse. [All fields and source pointers](field-checks.csv)
 
@@ -624,7 +624,7 @@ The 145 randomized, 118 entering challenge and 114 bulk contributors differ. Wan
 | [Goldstein N 2021](risk-of-bias.html#J050) | Change in wrist-recorded physiology | Both arms, reported separately · Monitoring subset across both groups | 116 | Some concerns |
 | [Thistlethwaite W 2025](risk-of-bias.html#C174) | Change in single-cell blood gene expression in Figure 1C | Infection only · Placebo only | Unresolved | Indeterminate |
 
-[Viral-load measurements and limits on clinical linkage](viral-load.md)
+[Viral-load measurements](viral-load.md) · [Check participant and visit links](linkage.html)
 
 **[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — observed repeats · Visit accounting — visits without loss account · Participant overlap — reported overlap or reuse. [All fields and source pointers](field-checks.csv)
 
@@ -706,7 +706,7 @@ One of two protocols contributing leukocyte expression. Seven people later took 
 | --- | --- | --- | --- | --- |
 | [Walters KA 2019](risk-of-bias.html#J020) | Change in blood gene expression | Infection only · No assigned vaccine identified | 83 | Some concerns |
 
-[Viral-load measurements and limits on clinical linkage](viral-load.md)
+[Viral-load measurements](viral-load.md) · [Check participant and visit links](linkage.html)
 
 **[AI source checks](appraisals.md)** · Report identity — direct identification · Repeated host measurements — observed repeats · Visit accounting — visits without loss account · Participant overlap — reported overlap or reuse. [All fields and source pointers](field-checks.csv)
 
@@ -767,7 +767,7 @@ The primary report distinguishes 74 enrolled, 71 challenged and 65 in the main a
 | [Park JK 2018](risk-of-bias.html#J036) | Change in anti-stalk antibody titre | Infection only · No assigned vaccine identified | 65 | Some concerns |
 | [Han A 2018](risk-of-bias.html#J037) | Daily FLU-PRO symptom severity | Infection only · No assigned vaccine identified | Unresolved | Some concerns |
 
-[Viral-load measurements and limits on clinical linkage](viral-load.md)
+[Viral-load measurements](viral-load.md) · [Check participant and visit links](linkage.html)
 
 **[AI source checks](appraisals.md)** · Report identity — conflicting identity · Repeated host measurements — observed repeats · Visit accounting — visits and quantified losses · Participant overlap — reported overlap or reuse. [All fields and source pointers](field-checks.csv)
 
@@ -833,7 +833,7 @@ The study dates and protocol 19-I-0058 favor NCT03845231. Both papers cite NCT01
 | [Walters KA 2025](risk-of-bias.html#J013) | Change in the serum protein profile | Mixed or pooled arms · Both groups in the serum analysis | Unresolved | Some concerns |
 | [Bean R 2024](risk-of-bias.html#C200) | Change in serum neuraminidase-inhibition titre | Vaccination then infection · Vaccinated cohort only | Unresolved | Indeterminate |
 
-[Viral-load measurements and limits on clinical linkage](viral-load.md)
+[Viral-load measurements](viral-load.md) · [Check participant and visit links](linkage.html)
 
 **[AI source checks](appraisals.md)** · Report identity — conflicting identity · Repeated host measurements — observed repeats · Visit accounting — visits and quantified losses · Participant overlap — possible overlap. [All fields and source pointers](field-checks.csv)
 
@@ -918,7 +918,7 @@ Rahil reports 35 volunteers and 381 profiles. Study A in the later two-study ana
 | --- | --- | --- | --- | --- |
 | [Rahil Z 2020](risk-of-bias.html#J060) | Serial peripheral immune-cell profiles | Infection only · No assigned vaccine identified | 35 | Some concerns |
 
-[Viral-load measurements and limits on clinical linkage](viral-load.md)
+[Viral-load measurements](viral-load.md) · [Check participant and visit links](linkage.html)
 
 **[AI source checks](appraisals.md)** · Report identity — ambiguous parent or multiple studies · Repeated host measurements — observed repeats · Visit accounting — visits without loss account · Participant overlap — reported overlap or reuse. [All fields and source pointers](field-checks.csv)
 

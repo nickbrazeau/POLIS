@@ -1,0 +1,9 @@
+{
+  "samples_sha256": "703d72c5966092969c6084bd502dddf1fdfbdb011355d1c04f288c08f4acd0ef",
+  "map_sha256": "d9be21ae7de8575e6a1a54e127e43e2fd19edb1babc43848ecb68832303c70c7",
+  "index_sha256": "6dd2767ce2d6c6c8447b34802a5bc52a93cca402a3cdf1be532a8b6417e08e8a",
+  "array_receipt": {
+    "bytes": 85664,
+    "sha256": "898c5d9884a692847caebad24e98ef631f84d871b0f53a2a5e7b71323893de6e"
+  }
+}

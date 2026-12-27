@@ -3,9 +3,19 @@
 
 **27 December 2026** · [Source checks](viral-load.csv) · [Expression coverage](host-collection.csv) · [Result-level review](risk-of-bias.html) · [Study evidence](evidence.md)
 
-**Several studies measured viral load. The combined host file has no quantitative viral-load field.** We found no verified numeric viral-load value linked to the same person and visit in the 3,179 expression rows from 8 controlled-infection or sequential series. A paper can report viral burden even when the expression sample sheet has no such column.
+**Only Duke DEE2 has a verified quantitative series in the combined collection.** The 3,179 controlled-group RNA rows from 8 series include 355 blood samples from these 17 people. The separate clinical files preserve the complete titer series. No clinical and RNA samples had a verified common collection time. The original expression file is unchanged.
 
-## Where to look first
+[Search all records and resources](linkage.html) · [Record ledger](linkage-records.csv) · [Release ledger](linkage-series.csv) · [Coverage](linkage-summary.json) · [How the links were checked](../docs/linkage.md)
+
+## Verified links
+
+**Duke DEE2.** [Huang Table S2A](https://doi.org/10.1371/journal.pgen.1002234.s020) has ten labeled day columns from −2 to 7. It gives 34 numeric titers, 85 upper limits and 51 nondetections. The table does not establish the units. [Liu Figure 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC4722633/#Fig2) shows the nominal collection schedules. Of 119 follow-up results, 118 have an RNA draw on the prespecified schedule, about two hours earlier. There are 33 numeric pairs across 13 people and 85 pairs with upper limits. The remaining numeric result has no matching scheduled draw. The 34 reference pairs are separate.
+
+The [overlapping releases](../docs/linkage.md) share original array files. Count DEE2 once, including [Davenport’s validation series](risk-of-bias.html#J047). No other Duke cohort inherited the clinical table. The original Huang outcome received [some concerns](risk-of-bias.html#J069) in the separate result appraisal. That judgment does not validate this pairing rule.
+
+**Live vaccine in The Gambia.** In [GSE159884](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE159884), 82 baseline nasal RNA samples have [later shedding measurements](https://pmc.ncbi.nlm.nih.gov/articles/PMC8714852/) for three components on days 2 and 7. The private table keeps 284 above-floor amounts, 207 floor codes and one below-floor result held for review. The [correction](https://pmc.ncbi.nlm.nih.gov/articles/PMC8861827/) concerns Figure 3B. The linkage uses the authors’ table. This single-time RNA resource is outside the longitudinal collection.
+
+## Where a key or source is missing
 
 **FLU010.** [Thistlethwaite et al.](https://www.sciencedirect.com/science/article/pii/S2211124725010836#fig1) summarize serial PCR measurements as area under the curve, a measure of cumulative burden. The paper distinguishes low, moderate and high viral load. A category summarizes the course over time. It gives no amount at the day-28 host visit.
 
@@ -13,11 +23,9 @@ The [main single-cell comparison](risk-of-bias.html#C174) describes seven high a
 
 The [clinical release](https://doi.org/10.5061/dryad.rr4xgxdgt) describes `admb.xlsx`, a microbiology workbook with results and original units. We verified the [version 9 listing](https://datadryad.org/api/v2/versions/333988/files) and the data dictionary. We could not retrieve the workbook to verify the test names or contents. The [code archive](https://doi.org/10.5281/zenodo.16618571) references a separate viral-load table. The subject-table script excludes missing or zero viral burden. A separate analysis uses a list of paired samples. Neither that list nor a clinical lookup was present in the code archive. We did not execute the code or establish that the publication used those filters. The data dictionary and script do not establish a validated visit key to [GSE299820](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE299820) or the single-cell panel. The bulk series is held outside the combined file.
 
-**Duke.** [Liu Figure 2a](https://pmc.ncbi.nlm.nih.gov/articles/PMC4722633/#Fig2) distinguishes serial titers in DEE2 from symptoms and infection labels. [Huang Table S2A](https://doi.org/10.1371/journal.pgen.1002234.s020) reports titers for the 17-person cohort over nine days. The overlap with the expression cohorts needs verification before assigning any value to a row. Do not count [Davenport’s validation series](risk-of-bias.html#J047) again.
-
 **NIH.** [Walters 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12375958/#F3) examines peak nasal viral RNA and shedding duration. We could not verify the fields in supplemental file S16. The blood and nasal expression releases refer to one cohort. The earlier [Walters 2019 study](https://pmc.ncbi.nlm.nih.gov/articles/PMC6520452/) reports detection and duration, which alone do not quantify load.
 
-**Oxford.** The GEO flag describes [any shedding](https://pmc.ncbi.nlm.nih.gov/articles/PMC4281383/#Fig1) over follow-up. There are 32 positive and 56 negative annotations across 88 submitted samples, of which 86 are retained. These counts describe sample labels. A positive flag carries neither an amount nor evidence of shedding at the expression visit.
+**Oxford.** The GEO flag describes [any shedding](https://pmc.ncbi.nlm.nih.gov/articles/PMC4281383/#Fig1) over follow-up. There are 32 positive and 56 negative annotations across 88 submitted samples, of which 86 are retained. These counts describe sample labels. The [daily clinical table](https://pmc.ncbi.nlm.nih.gov/articles/PMC3369564/#CIS327TB1) uses volunteer numbers. The expression labels are letters. No documented translation was verified. A positive flag gives no amount or date.
 
 ## FLU010 sample annotations
 
@@ -34,11 +42,11 @@ The bulk project mirrors GSE299820. The methods report 289 samples. [Tables S1 a
 
 ## Controlled sources in the host inventory
 
-These 11 accessions link to 9 named papers in the [source inventory](host-sources.csv). Some draw on the same participants. Rows in the local file include earlier observations and repeated visits. Zero means that the accession contributed no expression rows to that file. Vaccine-only series and reports outside this inventory were not surveyed for this question.
+These 11 accessions link to 9 named papers in the [source inventory](host-sources.csv). Some draw on the same participants. Rows in the local file include earlier observations and repeated visits. Zero means that the accession contributed no expression rows to that file. This table retains the earlier controlled inventory. The [full screen](linkage.html) also covers vaccination and additional reports.
 
 | Source and host rows | Evidence in the literature | Sample annotation | Interpretation |
 | --- | --- | --- | --- |
-| [GSE73072](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE73072) · 1,700 | [Liu 2016 and Huang 2011](https://pmc.ncbi.nlm.nih.gov/articles/PMC4722633/#Fig2) · Liu shows repeated titers, symptoms and derived infection states separately for DEE2. Huang tabulates serial titers for 17 volunteers. Liu Figure 2a and Huang Table S2A · [Related source](https://doi.org/10.1371/journal.pgen.1002234.s020) | Virus identity only | The detailed check concerns DEE2. One earlier table does not verify linkage to the combined deposit or the other three influenza cohorts. |
+| [GSE73072](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE73072) · 1,700 | [Liu 2016 and Huang 2011](https://pmc.ncbi.nlm.nih.gov/articles/PMC4722633/#Fig2) · Liu shows repeated titers, symptoms and derived infection states separately for DEE2. Huang tabulates serial titers for 17 volunteers. Liu Figure 2a and Huang Table S2A · [Related source](https://doi.org/10.1371/journal.pgen.1002234.s020) | Virus identity only | DEE2 only. The later review linked all 17 people and 355 RNA samples. The 118 follow-up pairs use different nominal times. Exact timing and assay units remain unresolved. |
 | [GSE90732](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE90732) · 108 | [Muller 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5465537/) · The authors show person-by-day shedding and PCR panels, and analyze quantitative variation in shedding. Figure 1, additional files 2 and 4 · [Related source](https://doi.org/10.6084/m9.figshare.c.3799267_D4.v1) | No load field found | The separate 108-row sample supplement includes a symptom score but no viral-load column. The daily symptom workbook cannot fill this gap. |
 | [GSE61754](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE61754) · 86 | [Davenport 2015](https://pmc.ncbi.nlm.nih.gov/articles/PMC4281383/) · The paper classifies a participant by whether shedding was detected on any day. Figure 1 and GEO characteristics · [Related source](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE61754) | Binary shedding | The 88 submitted samples have positive or negative labels. These repeat across visits. The Oxford data differ from the external validation group assessed in J047. |
 | [GSE118223](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE118223) · 414 | [Walters 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6520452/) · The paper associates expression with active shedding and the number of days with shedding. Figures 1 to 4 · [Related source](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE118223) | Strain identity only | A shedding duration gives no amount at a given visit. The expression deposit combines two trials. |
@@ -52,8 +60,8 @@ These 11 accessions link to 9 named papers in the [source inventory](host-source
 
 ## What was verified
 
-The coordinator checked the local host observation fields, the structured sample characteristics or factor columns of nine source sheets, and selected publication supplements. The whole-blood FLU010 check uses the earlier GEO field audit. The current flow cytometry deposit was unconfirmed. A second AI reviewer compared the inventory, source claims and linkage limits. This was a targeted metadata check. No person has verified it.
+The coordinator checked the local host observation fields, the structured sample characteristics or factor columns of nine source sheets, and selected publication supplements. The whole-blood FLU010 check uses the earlier GEO field audit. The current flow cytometry deposit was unconfirmed. A second AI reviewer compared the inventory, source claims and linkage limits. That comparison applied to the earlier targeted metadata audit. The subsequent [linkage check](../docs/linkage.md) used separate programmatic verification. No person has checked either review.
 
-A numerical time series, a peak, cumulative area, shedding duration, PCR positivity and infection category answer different questions. Preserve method, specimen, scale, time basis, missingness and detection limits. Do not infer absent shedding from a missing value or match by row order. Any use requires a documented clinical-to-assay key and appropriate permissions. No participant values were added to POLIS.
+A numerical time series, a peak, cumulative area, shedding duration, PCR positivity and infection category answer different questions. Preserve method, specimen, scale, time basis, missingness and detection limits. Do not infer absent shedding from a missing value or match by row order. Any use requires a documented clinical-to-assay key and appropriate permissions. No participant values appear in the public catalog.
 
 [Field names and hashes](../data/review/history/2026-12-27.3/bias/annotations.csv) · [Companion checks](../data/review/history/2026-12-27.3/bias/annotation-check.json) · [Earlier GEO fields](../data/review/geo_fields.csv) · [Collection schema](../docs/host-collection.md) · [Scope and limits](../docs/bias-audit.md)

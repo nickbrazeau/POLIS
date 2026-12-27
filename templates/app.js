@@ -131,7 +131,9 @@ const loadNote = a => {
   const v=viralSources[a];
   if(!v)return '';
   return '<div class="result-note"><b>Virology reported · '+e(v.measure)+'</b>'+sub('Annotation · '+v.annotation)+
-    sub(v.verified_numeric_visit_link==='yes'?'Verified numeric viral-load link':'No verified numeric link to a POLIS visit')+external('risk-of-bias.html#viral-load','Source audit')+'</div>';
+    sub(a==='GSE73072'?'DEE2 only · 17 people with serial titers · 118 scheduled follow-up pairs · no verified simultaneous draws':
+      v.verified_numeric_visit_link==='yes'?'Verified numeric viral-load link':'No verified numeric link to a POLIS visit')+
+    external('linkage.html#'+encodeURIComponent(a),'Linkage evidence')+'</div>';
 };
 function paperLink(key) {
   const p=publication(key);
@@ -354,6 +356,7 @@ function showReport(r) {
   el('detailBody').innerHTML=`<h2 id="detailHeading">${e(reportTitle(r))}</h2>
     <p>${external(r.url,'Open publication')} · ${e(r.year)} · ${e(r.year_basis)}</p>
     <p class="help">This provisional ID identifies one report. A positive reading establishes bibliographic support only. It cannot confirm a distinct study, population or data release.</p>
+    <p>${external('linkage.html#'+encodeURIComponent(r.polis_id),'Viral load and host RNA for this record')}</p>
     ${resultNote(byPMID[r.pmid])}${laterReport(r)}
     ${pairs({'DOI':e(r.doi||'—'),'Earlier report design':e(r.pathway),'Publication check':reportCheck(r),
       'Routes':join(reportRoute(r)),'Possible overlap':reportOverlap(r)})}
@@ -476,7 +479,7 @@ const views = {
   files: {
     label:'Host data', rows:hostSources, noun:'source listings',
     help:`${hostIntro} Rows include repeat visits. Paired support applies to the first file and requires a consistent link plus eligibility support in both the report and the deposit. These decisions share evidence. Reuse rights remain unresolved.
-      ${external('risk-of-bias.html#viral-load','Viral load and omics')} · ${external('viral-load.csv','Viral-load audit CSV')} · ${external(reviewURL('docs/host-collection.md'),'Collection guide')} · ${external('host-collection.csv','Coverage by series')} ·
+      ${external('linkage.html','Viral load and host RNA')} · ${external('viral-load.csv','Controlled audit CSV')} · ${external(reviewURL('docs/host-collection.md'),'Collection guide')} · ${external('host-collection.csv','Coverage by series')} ·
       ${external('host-sources.md','First file')} · ${external('host-extension.md','Vaccine supplement')} · ${external('host-inventory.csv','All listings')}
       <div id="file-totals"></div>`,
     placeholder:'Find a series, POLIS ID, report or reason for exclusion',
@@ -757,6 +760,7 @@ function showStudy(pid){
     el('drawerid').textContent=pid+'   /   '+entry.type;
     el('detailBody').innerHTML=`<h2 id="detailHeading">${e(entry.name)}</h2>
       <p class="help">AI readings of records. A shared identifier alone cannot establish a common arm or a unique person.</p>
+      <p>${external('linkage.html#'+encodeURIComponent(pid),'Viral load and host RNA for this record')}</p>
       ${studyNotes(pid)}${recordsFor(pid).map(reportCard).join('')}`;
     if(!inspector.open)inspector.showModal();
     inspector.scrollTop=0;
@@ -776,7 +780,7 @@ function showStudy(pid){
     'Specimens':join(r.specimens),'Measurements':join(r.modalities),'Scope check':e(r.scope_check)});
   content+=`<p class="help">${e(db.definitions.dispositions[r.disposition])} ${e(db.definitions.pathways[r.pathway])}</p>`;
   content+=studyNotes(pid);
-  if(files.some(f=>viralSources[f.accession]))content+='<p>'+external('risk-of-bias.html#viral-load','Viral load and host profiles')+'</p>';
+  content+='<p>'+external('linkage.html#'+encodeURIComponent(pid),'Viral load and host RNA for this record')+'</p>';
   const audit = fieldChecks.get(pid) || [];
   if(audit.length){
     const records=audit.filter(x=>x.kind==='record');

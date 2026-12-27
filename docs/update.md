@@ -23,6 +23,10 @@ python3 -m venv .venv
 .venv/bin/python tests/browser_check.py --channel chromium
 ```
 
+### Clinical linkage
+
+The public build verifies [screen coverage and aggregate linkage](linkage.md) offline. Keep `linkage_version` separate from the original outcome appraisal. The private linkage verifier takes the corresponding host collection and first source map, checks their hashes, and requires a new output directory for a fresh build. Do not add private files to a public refresh. Any new clinical key, release, meaning of a laboratory field or day alignment requires a new version and a fresh reconciliation.
+
 ### Focused editions
 
 The catalog version may advance without a new search. Preserve the archived [source snapshot](../data/review/history/2026-12-23.1/snapshot.json), the [run](../data/review/history/2026-12-23.1/run.json) and the original retrieval times. Use `scripts/materials.py --from-search` only on the unchanged source edition. A separate `focus_version` identifies the [prioritization record](../data/review/history/2026-12-25.1/focus.json). See the [recount procedure](ai-screening.md#reproducing-the-checks).

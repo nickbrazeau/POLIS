@@ -4,7 +4,7 @@
 
 ## Viral-load reporting
 
-Some of the source papers report quantitative viral burden, while some deposited annotations record only whether shedding or infection was detected. The observation table has no numeric viral-load field. The [controlled source audit](../catalog/viral-load.md) distinguishes the reported clinical measurement from linkage to expression visits. No clinical table is joined here.
+The observation table has no numeric viral-load field. The [separate clinical linkage](linkage.md) covers every sample key. For 17 people in Duke DEE2, 355 RNA observations link to daily titer series. Of 118 scheduled follow-up pairs, 33 have a reported amount and 85 have an upper limit. No common collection time was verified. The linked baseline vaccine resource is outside this collection. [Search the evidence](../catalog/linkage.html) · [Controlled source audit](../catalog/viral-load.md)
 
 ## What the collection contains
 
