@@ -104,6 +104,25 @@ class IndependentDraw(unittest.TestCase):
         with self.assertRaises(ValueError):
             review.source_groups(urls, identifiers, previous)
 
+    def test_source_parent_identifiers_in_receipts_and_methods(self):
+        blank = dict(pmid='', doi='')
+        prefix = 'https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?'
+        evidence = dict(url=prefix + 'db=pubmed&id=12')
+        self.assertEqual(review.recorded_source(evidence, blank)['pmid'], '12')
+        for query in ('db=pmc&id=12', 'db=pubmed&id=12,31', 'db=pubmed&id=12&id=31'):
+            self.assertEqual(review.recorded_source(dict(url=prefix + query), blank), blank)
+        with self.assertRaises(ValueError):
+            review.recorded_source(evidence, article('21'))
+        pdf = dict(
+            url='https://example.org/p.pdf',
+            method='Europe PMC citedOrder for PMID 12 and reference positions.',
+        )
+        self.assertEqual(review.recorded_source(pdf, blank)['pmid'], '12')
+        pdf['method'] = 'Table mapped to Europe PMC 12 and Crossref DOI 10.4444/A(1)-1 reference positions.'
+        self.assertEqual(review.recorded_source(pdf, blank), dict(pmid='12', doi='10.4444/a(1)-1'))
+        with self.assertRaises(ValueError):
+            review.recorded_source(pdf, article('12', doi='10.4444/wrong'))
+
     def test_explicit_source_id_and_overlapping_issues(self):
         with self.assertRaises(ValueError):
             review.source_tokens(

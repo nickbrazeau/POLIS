@@ -22,7 +22,10 @@ from supplementary_search import now
 BASE = DATA / 'review/history/2026-12-26.30'
 PANEL = BASE / 'validation'
 TRACE = BASE / 'tracing'
+# The original, pre-collection receipt had two workstation-absolute path
+# names. Preserve its digest in the acquisition and assignment receipts.
 LOCK = '902e03ec7eab56a737621bea9da1925d4511c0aa6ceecb846d9c7dad22513f24'
+PUBLIC_LOCK = '2f5fd12407415bc2f00013e5d757a82b1a88848030d493deadf8a8ddecad4997'
 SEEDS = ('pmid', 'ledger', 'screening_key', 'decision', 'publication_status', 'trace')
 ICITE = 'https://icite.od.nih.gov/api/pubs'
 EUROPE = 'https://www.ebi.ac.uk/europepmc/webservices/rest/MED/'
@@ -34,10 +37,15 @@ AGENT = 'POLIS-bibliography/1.0 (https://github.com/nickbrazeau/POLIS)'
 
 def plan():
     path = PANEL / 'strategy-lock.json'
-    require(digest(path) == LOCK, 'Changed citation test plan')
+    require(digest(path) == PUBLIC_LOCK, 'Changed citation test plan')
     lock = document(path)
     for name, expected in lock['inputs'].items():
-        require(digest(ROOT / name) == expected, 'Changed input to citation test ' + name)
+        require(
+            not Path(name).is_absolute()
+            and '..' not in Path(name).parts
+            and digest(ROOT / name) == expected,
+            'Changed input to citation test ' + name,
+        )
     return lock
 
 

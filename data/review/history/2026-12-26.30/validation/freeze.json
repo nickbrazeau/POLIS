@@ -1,0 +1,11 @@
+{
+  "edition": "2026-12-27.1",
+  "approved": "AI review only",
+  "locked_utc": "2026-12-27T01:52:01Z",
+  "reference_digest": "49df4ad0c14f802488f40db04fcde00a323c7162a6c55f9d44c4d5f5cc53a2d3",
+  "inputs": {
+    "assignment.json": "60ea3103912145590bdf70846680c9d0d516dee96dbc9e972740c172c3a7df5c",
+    "readings.csv": "9075b3f783711a0b348d6d12894fb3c45af17bb07b9bf223e78f109cd005dbf2",
+    "panel.csv": "f27a6f792ab29a72b9b6b7735f08550e6bebf7558b3c49e5997cac4b8234fab9"
+  }
+}

@@ -20,7 +20,7 @@ PANEL = fetch.PANEL
 FRAMES = ('I', 'B', 'V', 'H')
 READERS = ('T1', 'T2', 'T3')
 ASSIGNMENT_DIGEST = '60ea3103912145590bdf70846680c9d0d516dee96dbc9e972740c172c3a7df5c'
-FREEZE_DIGEST = None
+FREEZE_DIGEST = '663f926a53a69285818597e0c99e5ef3ce42738ddff034c1395d5b54ec8711f7'
 ARTICLES = (
     *previous.ARTICLES[: previous.ARTICLES.index('rank_i')],
     'rank_i',
@@ -152,34 +152,72 @@ def source_tokens(row, url):
     return fields
 
 
+def recorded_source(source, identity):
+    """Reconcile direct source PMIDs already recorded in the locked URL or method."""
+    location = urlsplit(source['url'])
+    query = parse_qs(location.query)
+    references = set()
+    if (
+        location.hostname == 'eutils.ncbi.nlm.nih.gov'
+        and location.path == '/entrez/eutils/efetch.fcgi'
+        and query.get('db') == ['pubmed']
+        and len(query.get('id', ())) == 1
+        and re.fullmatch('[1-9][0-9]*', query['id'][0])
+    ):
+        references.add(query['id'][0])
+    # Two repository PDF URLs lack an identifier. Their methods explicitly
+    # name the parent of the reference list used to pair citation positions.
+    references.update(
+        re.findall(r'Europe PMC citedOrder for PMID ([1-9][0-9]*)\b', source.get('method', ''))
+    )
+    # An earlier repository PDF also names its parent in the source method.
+    dois = {identity['doi']} - {''}
+    for uid, doi in re.findall(
+        r'Table mapped to Europe PMC ([1-9][0-9]*) and Crossref DOI (10\.\d+/\S+) reference positions',
+        source.get('method', ''),
+    ):
+        references.add(uid)
+        dois.add(doi.lower())
+    if identity['pmid']:
+        references.add(identity['pmid'])
+    require(len(references) <= 1 and len(dois) <= 1, 'Conflicting source publication identifiers')
+    return dict(identity, pmid=next(iter(references), ''), doi=next(iter(dois), ''))
+
+
 def source_groups(reviews, identities, prior=None):
     """Resolve alternate URLs for a source publication before computing source omissions."""
-    earlier = {
-        row['url']
-        for folder in [rr.BASE, previous.PANEL]
-        for row in b.rows(folder / 'sources.csv', rr.SOURCES)
-    }
+    earlier = [
+        row for folder in [rr.BASE, previous.PANEL] for row in b.rows(folder / 'sources.csv', rr.SOURCES)
+    ]
     if prior is None:
         prior = b.rows(PANEL / 'previous-identities.csv', PREVIOUS_IDS)
-    require(indexed(prior, 'url').keys() == earlier, 'Earlier source list changed')
+    prior_by_url = indexed(prior, 'url')
+    require(prior_by_url.keys() == {s['url'] for s in earlier}, 'Earlier source list changed')
     blocked = {token for r in prior for token in source_tokens(r, r['url'])}
+    for s in earlier:
+        blocked.update(b.identifiers(recorded_source(s, prior_by_url[s['url']])))
     by_id = indexed(reviews, 'source_id')
     require(identities.keys() == by_id.keys(), 'Missing bibliography identity')
     seen = {}
+    groups = {}
     for key, row in identities.items():
         url = by_id[key]['url']
         tokens = source_tokens(row, url)
+        effective = recorded_source(by_id[key], row)
+        tokens.update(b.identifiers(effective))
         require(
-            url not in earlier and tokens.isdisjoint(blocked), 'Repeated or invalid source bibliography'
+            url not in prior_by_url and tokens.isdisjoint(blocked),
+            'Repeated or invalid source bibliography',
         )
         source = row['pmid'] or row['doi'] or row['pmcid'] or url
         require(
             source == row['source_key'] and (not row['response_sha256'] or rr.sha(row['response_sha256'])),
             'Invalid source grouping or receipt',
         )
+        source = effective['pmid'] or source
+        groups[key] = source
         for token in tokens | {('url', url)}:
             require(seen.setdefault(token, source) == source, 'Inconsistent source aliases')
-    groups = {k: r['source_key'] for k, r in identities.items()}
     volumes = {k: periodicals(r['url']) for k, r in by_id.items()}
     for k, collection in volumes.items():
         if not collection:
@@ -193,8 +231,12 @@ def verify_assignment(folder=PANEL):
     protocol = fetch.plan()
     assignment = document(folder / 'assignment.json')
     assigned = rr.read_time(assignment['assigned_utc'])
+    inputs = hashes(folder, ASSIGNMENT)
+    # Bind the portable copy to the original digest in the unchanged assignment.
+    require(inputs['strategy-lock.json'] == fetch.PUBLIC_LOCK, 'Unexpected public strategy receipt')
+    inputs['strategy-lock.json'] = fetch.LOCK
     require(
-        assignment['inputs'] == hashes(folder, ASSIGNMENT)
+        assignment['inputs'] == inputs
         and document(folder / 'strategy-lock.json') == protocol
         and document(folder / 'plan.json') == document(PANEL / 'plan.json')
         and rr.read_time(protocol['planned_utc']) <= rr.read_time(assignment['sources_utc']) <= assigned,

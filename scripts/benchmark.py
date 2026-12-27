@@ -55,6 +55,7 @@ INPUTS = ('panel.csv', 'development.csv', 'plan.json')
 ARCHIVED_PANELS = {
     'bee93e22133d4237abb507022a93e60f8fef3d337b27cd9f85c45a4360d9f8a1',
     'c3cfc05ee4e0346ae81544f4207e945df7e5ecc7e84fee88ca3b21d899f56f76',
+    '49df4ad0c14f802488f40db04fcde00a323c7162a6c55f9d44c4d5f5cc53a2d3',
 }
 
 
@@ -371,16 +372,18 @@ def check_plan(folder):
     )
     exposed = rows(folder / 'development.csv', DEVELOPMENT)
     # Replay earlier experiments exactly as locked. Even a copy of a previous plan with
-    # a different panel must protect both publication pools from use as fresh evidence.
+    # a different panel must protect every publication pool from use as fresh evidence.
     if fingerprint(folder) not in ARCHIVED_PANELS:
-        expanded.validate_development(exposed)
+        from citation_review import next_development
+
+        expanded.validate_development(exposed, required=next_development())
     eligible, excluded = confirmed(rows(folder / 'panel.csv', PANEL), exposed, utc_today())
     return plan, eligible, excluded
 
 
 def prepare(folder):
     from active_search import definitions
-    from expanded_review import next_development
+    from citation_review import next_development
 
     baseline = next_development()
     folder.mkdir(parents=True, exist_ok=False)

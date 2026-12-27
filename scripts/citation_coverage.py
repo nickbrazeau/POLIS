@@ -270,7 +270,7 @@ def source_results(panel, rows, seeds):
                 source_id=code,
                 url=r['url'],
                 source_key=panel['source_groups'][code],
-                seed=match(panel['identities'][code], seeds),
+                seed=match(review.recorded_source(r, panel['identities'][code]), seeds),
                 eligible=sum(code in item['sources'].split('|') for item in contributing),
                 exclusive=summary['unique'],
                 omitted_with=summary['source_ids'],
