@@ -1,0 +1,10 @@
+{
+  "edition": "2026-12-27.6",
+  "prior": "5c97ca6b2d2122f030bd3068747b04f9bf9d0bf0",
+  "visit_version": "2026-12-27.5",
+  "visit_sha256": "bd48ea99a799d8fef2c291d6b2169fe5c93a3be7957071ccdf991d38c5489e5c",
+  "files": {
+    "audit.json": "4a9c6b02e0ea24bf95da8eaac9bbcef14c36955395a7c64c74e161fc21c1c47d",
+    "sources.csv": "d422a5d2fbdaa84a05cf8610b0252bd3257b184af1953a506e42b1ca291eb13b"
+  }
+}

@@ -1,5 +1,7 @@
 # How POLIS reviews the evidence
 
+The [Walters measurement review](history/2026-12-27.6/measurement/audit.json) separates the published qPCR scale, observed workbook entries, readings of the figures and unresolved zero codes. Its [source index](history/2026-12-27.6/measurement/sources.csv) corrects the older figure locator to Figure S6. The previous archive remains available for exact replay.
+
 The [Walters and FLU010 follow-up](history/2026-12-27.5/visits/freeze.json) checks participant-day linkage separately from exact specimen timing. It adds [study updates](history/2026-12-27.5/visits/studies.csv), [resource updates](history/2026-12-27.5/visits/findings.csv) and [counts by day](../../catalog/walters-days.csv). The earlier screen and outcome appraisals retain their original scope.
 
 The [clinical linkage archive](history/2026-12-27.4/linkage/freeze.json) records screening evidence, data file digests and aggregate counts. [Methods and limits](../../docs/linkage.md) explain why links to an episode, a scheduled visit and a simultaneous specimen are different. [Search each record](../../catalog/linkage.html) without retrieving participant data.

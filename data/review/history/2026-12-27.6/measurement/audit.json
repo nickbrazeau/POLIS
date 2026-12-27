@@ -1,0 +1,50 @@
+{
+  "published_scale": "40 - delta Ct normalized to GAPDH (published), S1 heading 40-Ct",
+  "raw_ct_recomputed": false,
+  "zero_reason": "unresolved",
+  "design_qrt_pcr_n": 148,
+  "tested_visit_count_verified": false,
+  "worksheet": {
+    "cells": 296,
+    "zero": 168,
+    "above_40": 2,
+    "positive_at_most_20": 0,
+    "day_1_nonzero": 60,
+    "day_3_one_day_group": {
+      "total": 19,
+      "zero": 14
+    },
+    "s6_label_checks": {
+      "all": {
+        "participants": 74,
+        "panel_a_matches": false,
+        "panel_b_matches": false
+      },
+      "omit_zero": {
+        "participants": 60,
+        "panel_a_matches": false,
+        "panel_b_matches": false
+      }
+    },
+    "zero_with_positive_rpp": 12,
+    "zero_with_negative_rpp": 156,
+    "s16": {
+      "cells": 60,
+      "zero": 31,
+      "above_40": 2
+    }
+  },
+  "figures": {
+    "3A": {
+      "participants": 69,
+      "axis": "log2",
+      "day_3_one_day_group_median_above_zero": true
+    },
+    "S6": {
+      "participants": 69,
+      "caption": "GAPDH-normalized 40 - delta Ct",
+      "zero_plotted_in_both_panels": true
+    },
+    "membership_verified": false
+  }
+}

@@ -55,7 +55,7 @@
     }
   },
   "snapshot": {
-    "version": "2026-12-27.5",
+    "version": "2026-12-27.6",
     "reviewed_utc": "2026-12-27",
     "title": "POLIS influenza challenge and vaccination catalog",
     "scope": "Longitudinal human host response to controlled influenza infection or trial-assigned influenza vaccination",
@@ -71,6 +71,7 @@
     "bias_version": "2026-12-27.3",
     "linkage_version": "2026-12-27.4",
     "visit_version": "2026-12-27.5",
+    "measurement_version": "2026-12-27.6",
     "focus_version": "2026-12-25.1",
     "assessment_version": "2026-12-26.6",
     "recheck_version": "2026-12-26.9",
@@ -303660,9 +303661,9 @@
         "record": "Walters 2025",
         "annotation": "Study group and visit",
         "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12375958/",
-        "locator": "S1 Sheet1 AD–AG and S16 Figure 3 sheets",
+        "locator": "S1 Sheet1 AD–AG, S16 Figure 3 sheets and Figure S6 caption on page 8",
         "support": "https://www.ebi.ac.uk/biostudies/literature/studies/S-EPMC12375958",
-        "caution": "266 same-day PBMC matches, 257 strict. Day 5 has no S1 value. Count shared visits once. Scale and the meaning of zero remain unresolved.",
+        "caution": "266 same-day PBMC matches, 257 strict. Day 5 has no S1 value. Count shared visits once. The reported scale is GAPDH-normalized 40 − ΔCt. Zero codes and the tested denominator remain unresolved.",
         "study_ids": [
           "P0016"
         ],
@@ -303682,9 +303683,9 @@
         "record": "Walters 2025",
         "annotation": "Study group and visit",
         "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12375958/",
-        "locator": "S1 Sheet1 AD–AG and S16 Figure 3 sheets",
+        "locator": "S1 Sheet1 AD–AG, S16 Figure 3 sheets and Figure S6 caption on page 8",
         "support": "https://www.ebi.ac.uk/biostudies/literature/studies/S-EPMC12375958",
-        "caution": "284 same-day nasal matches, all strict. Count shared visits once. Scale and the meaning of zero remain unresolved.",
+        "caution": "284 same-day nasal matches, all strict. Count shared visits once. The reported scale is GAPDH-normalized 40 − ΔCt. Zero codes and the tested denominator remain unresolved.",
         "study_ids": [
           "P0016"
         ],

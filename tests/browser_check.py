@@ -295,6 +295,13 @@ def verify_linkage(page, width):
     count('4 of 215 resources')
     assert page.locator('#walters .day').count() == 4
     assert '245 of 296 visits' in page.locator('#walters').inner_text()
+    note = page.locator('.bridge details').filter(has_text='Why keep the zeros separate?')
+    note.locator('summary').click()
+    assert '148 qRT-PCR samples' in note.inner_text()
+    assert '12 zero-coded visits' in note.inner_text()
+    assert note.locator('a').first.get_attribute('href').endswith('.pdf#page=8')
+    count('4 of 215 resources')
+    note.locator('summary').click()
     page.locator('#dukeView').click()
     assert page.locator('#duke').is_visible() and page.locator('#walters').is_hidden()
     page.locator('#dayView').click()

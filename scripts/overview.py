@@ -102,7 +102,7 @@ def report(d, recovery_csv):
                 'The [viral-load audit](viral-load.md) gives the evidence for each controlled resource.',
                 '## Which RNA samples have linked viral measurements?',
                 'Walters has 296 participant-days for 74 people. All are represented by at least one of [541 strict RNA matches](walters-days.csv). '
-                'The 168 zero entries and measurement scale remain unresolved. In Duke DEE2, '
+                'The [published scale](../docs/linkage.md#walters-qpcr-scale-and-zeros) is GAPDH-normalized 40 − ΔCt. The 168 zeros remain unexplained. In Duke DEE2, '
                 '17 people contributed 355 blood RNA samples. Of 118 scheduled follow-up pairs, 33 have a numeric titer and 85 have an upper limit. '
                 'The RNA and nasal wash schedules differ. No simultaneous pair was verified. '
                 'Outside the collection, GSE159884 links one baseline nasal sample per person to later vaccine shedding in 82 people. '

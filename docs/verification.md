@@ -1,10 +1,13 @@
 # Verification and maintenance record
 
-**Edition 2026-12-27.5 · 27 December 2026 UTC** · [Changes](../CHANGELOG.md) · [Reporting gaps](reporting.md) · [Running the checks](update.md)
+**Edition 2026-12-27.6 · 27 December 2026 UTC** · [Changes](../CHANGELOG.md) · [Reporting gaps](reporting.md) · [Running the checks](update.md)
 
 The edition is a proposed amendment to a public evidence map. A clean rebuild establishes that the files agree. It does not verify every factual judgment in them. Only AI agents have voted. There is no prospective registration, human sign-off, release DOI or blanket permission for reuse.
 
 ## Clinical linkage
+
+- Repeated the [Walters scale and zero checks](linkage.md#walters-qpcr-scale-and-zeros) on independently downloaded S1 and S16 workbooks with matching hashes. Read Figures 1 and 3 and supplementary Figures S1 and S6. The [replay](../scripts/walters_measurement.py) checks workbook counts and two simple readings of the printed Figure S6 statistics. It never selects participants by fitting a figure.
+- Verified the prior and annotated private packages separately. Across 296 clinical entries and 541 strict RNA pairs, only the scale field changed. The original numbers, all zero flags, participant-day links and other clinical tables stayed identical. The [measurement tests](../tests/test_walters_measurement.py) reject changes to the source checks, zero status and interpretation.
 
 - Reproduced all [16 visit inputs or projections](../data/review/history/2026-12-27.5/visits/files.csv) in two downloads. The [visit checks](../tests/test_visits.py) include wrong groups, tissues, dates and source columns, unresolved zeros, repeated visits, absent visits, metadata collisions and privacy. The earlier Duke and vaccine files stayed byte-identical.
 - Re-read the Walters workbooks independently with openpyxl. Matched 60 Figure 3 entries, checked 296 clinical visits against 617 RNA rows and reconstructed the 541 strict matches. Verified the order and metadata of the 5,541 original observations against the H5AD index. No RNA values changed.

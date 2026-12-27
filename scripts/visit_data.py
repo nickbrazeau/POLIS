@@ -17,6 +17,7 @@ from linkage_sources import csv_rows, unique
 from materials import private
 from screening import as_csv
 import visit_sources as sources
+import walters_measurement as measurement
 import walters_visits
 
 BASE = sources.BASE
@@ -75,6 +76,16 @@ def coverage(rows, old):
     )
 
 
+MEASUREMENT_GUIDE = """## Walters qPCR interpretation • 2026-12-27.6
+
+The scale field now gives the published GAPDH-normalized 40 − ΔCt scale and the S1 heading. Both entries above 40 also occur in S16. Neither raw Ct component is available here to reproduce the calculation. Keep the original numbers without an additional log, conversion to copies or replacement of zeros.
+
+The measurement audit in walters_measurement.json covers 296 unique visits. Of 168 numeric zeros, 12 coincide with a positive result on the separate FilmArray panel. The clinical panel cannot define the qPCR code. Zeros appear in supplementary Figure S6, but keeping every S1 value cannot reproduce the day 3 median for the one-day shedding group in Figure 3A. The authors' inclusion rules remain unclear. Keep status=zero_unresolved. A blank nonzero_value alone says nothing about detection or missingness.
+
+Study design lists 148 qRT-PCR samples. The 296 spreadsheet entries span four days and include 30 nonzero readings outside days 1 and 3. Do not infer which visits were tested or treat 296 as the number of successful tests.
+
+"""
+
 GUIDE = """## Walters and FLU010 • 2026-12-27.5
 
 Keep all files private. This update preserves Duke and vaccine data from the previous verified folder. No changes to the host collection, original eligibility, analysis permissions or risk assessments are implied. See docs/linkage.md.
@@ -124,7 +135,39 @@ A reference to the appropriate documentation would be sufficient. No personal id
 """
 
 
-def build(inputs, host, first, previous, expected):
+MEASUREMENT_REQUEST = """# Draft for the Walters study team
+
+Unsent. This is a request for documentation only.
+
+Subject — Reporting scale and zero codes in supplemental files S1 and S16
+
+We are reviewing the public records for PMID 40768601. Could you clarify the following points or direct us to a data dictionary?
+
+- S1 uses the heading 40-Ct. The methods and Figure S6 caption describe GAPDH-normalized 40 − ΔCt. Two S1 entries above 40 recur in S16. Does the published formula apply to every nonzero entry in both files? Is there any additional transformation behind the log2 label in Figure 3A?
+- The study design reports 148 qRT-PCR samples. S1 contains 296 numeric entries across four visits. Which specimens, visits and counting unit does 148 describe? How many tests were performed and reportable at each visit?
+- How were numeric zeros assigned on each of days −1, 1, 3 and 7? Do they distinguish no detectable signal, results below a reporting threshold, unavailable specimens, invalid tests and unperformed tests? Are separate reason flags or aggregate counts available?
+- Figure S6 shows points at zero. Figure 3A and Figure S6 each report 69 participants, while S1 contains 74. Which inclusion rules and day-specific denominators apply to each panel? How did the authors handle zeros in the plots and statistics?
+- Could you confirm the registration for this cohort and whether a common day label indicates a common collection time?
+
+We do not need participant identifiers, individual results, specimens or raw readings. A reference to the reporting rules would be sufficient. Thank you.
+"""
+
+
+def annotate_measurement(payload, audit):
+    """Only the scale label changes. Fail if either private table has lost a zero flag."""
+    for filename in ('walters_series.csv', 'walters_strict_pairs.csv'):
+        for row in payload[filename]:
+            raw = row['as_reported']
+            status = walters_visits.result(raw)
+            require(
+                row['status'] == status
+                and row['nonzero_value'] == (raw if status == 'reported_nonzero' else ''),
+                'Walters status or original entry changed',
+            )
+            row['scale'] = audit['published_scale']
+
+
+def build(inputs, host, first, previous, expected, measurement_review=False):
     verify_folder(previous, CARRIED | {'collection_links.csv', 'README.md', 'summary.json'})
     require(digest(previous / 'SHA256SUMS') == expected, 'Unverified earlier private package')
     old = json.loads((previous / 'summary.json').read_text())
@@ -139,13 +182,18 @@ def build(inputs, host, first, previous, expected):
     payload['collection_links.csv'] = rows
     summary = {**old, 'collection': coverage(rows, old['collection']), 'walters': walters, 'flu010': flu}
     out = {k: (previous / k).read_bytes() for k in CARRIED}
+    if measurement_review:
+        audit = measurement.verify(inputs)
+        annotate_measurement(payload, audit)
+        out['walters_measurement.json'] = (measurement.BASE / 'audit.json').read_bytes()
     out.update({k: as_csv(tuple(v[0]), v).encode() for k, v in payload.items()})
     out['summary.json'] = (json.dumps(summary, indent=2, sort_keys=True) + '\n').encode()
+    guide = (MEASUREMENT_GUIDE if measurement_review else '') + GUIDE
     out['README.md'] = prior.README.replace(
-        'Keep this directory private.', GUIDE + '## Earlier linkage\n\nKeep this directory private.'
+        'Keep this directory private.', guide + '## Earlier linkage\n\nKeep this directory private.'
     ).encode()
     out['flu010_request.md'] = REQUEST.encode()
-    out['walters_request.md'] = WALTERS_REQUEST.encode()
+    out['walters_request.md'] = (MEASUREMENT_REQUEST if measurement_review else WALTERS_REQUEST).encode()
     out['SHA256SUMS'] = ''.join(
         f'{sha256(blob).hexdigest()}  {k}\n' for k, blob in sorted(out.items())
     ).encode()
@@ -179,13 +227,20 @@ def main():
     parser.add_argument(
         '--verify', action='store_true', help='Recompute and compare an existing private build'
     )
+    parser.add_argument(
+        '--measurement-review',
+        action='store_true',
+        help='Verify the Walters measurement review and include updated scale labels and documentation',
+    )
     args = parser.parse_args()
     os.umask(0o077)
     inputs, host, first, previous, out = folders([getattr(args, k) for k in names])
     require(args.verify or not out.exists(), 'Use a new output directory or --verify')
     lock = sources.freeze()
     sources.verify_inputs(inputs, args.fetch)
-    files, summary = build(inputs, host, first, previous, lock['previous_manifest_sha256'])
+    files, summary = build(
+        inputs, host, first, previous, lock['previous_manifest_sha256'], args.measurement_review
+    )
     require(
         summary == json.loads((BASE / 'results.json').read_text()),
         'Changed visit results require review',

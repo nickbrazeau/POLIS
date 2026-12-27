@@ -25,7 +25,7 @@ python3 -m venv .venv
 
 ### Clinical linkage
 
-The public build verifies [screen coverage and aggregate linkage](linkage.md) offline. The snapshot preserves the first `linkage_version` and a separate `visit_version` for the Walters and FLU010 follow-up. Neither replaces the outcome appraisal. The private replays require the corresponding host collection and first source map, then the previously verified linkage folder. Check each stage into a new owner-only destination. Keep private files out of the public refresh. A new clinical key, release, interpretation or day alignment requires a new version and reconciliation.
+The public build verifies [screen coverage and aggregate linkage](linkage.md) offline. The snapshot preserves the first `linkage_version`, a separate `visit_version` for the Walters and FLU010 follow-up and a `measurement_version` for the [Walters reporting check](linkage.md#walters-qpcr-scale-and-zeros). None replaces the outcome appraisal. The private replays require the corresponding host collection and first source map, then the previously verified linkage folder. Check each stage into a new owner-only destination. Keep private files out of the public refresh. A new clinical key, release, interpretation or day alignment requires a new version and reconciliation.
 
 ### Focused editions
 

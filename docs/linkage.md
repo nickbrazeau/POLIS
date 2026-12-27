@@ -1,6 +1,6 @@
 # Linking viral measurements to host RNA
 
-**27 December 2026 · Edition 2026-12-27.5** · [Search the evidence](../catalog/linkage.html) · [All POLIS IDs](../catalog/linkage-records.csv) · [All resources](../catalog/linkage-series.csv) · [Counts](../catalog/linkage-summary.json) · [Controlled sources](../catalog/viral-load.md)
+**27 December 2026 · Edition 2026-12-27.6** · [Search the evidence](../catalog/linkage.html) · [All POLIS IDs](../catalog/linkage-records.csv) · [All resources](../catalog/linkage-series.csv) · [Counts](../catalog/linkage-summary.json) · [Controlled sources](../catalog/viral-load.md)
 
 In the [combined collection](host-collection.md), 972 RNA samples link to participants with a verified clinical series. [Walters](#walters-2025) links by study day and [Duke](#duke-dee2) by nominal schedules. A separate vaccination cohort has later shedding measurements linked to baseline RNA. **No RNA and clinical specimen pair has a verified common collection time.** Individual values and identifier maps stay private.
 
@@ -42,9 +42,26 @@ Sixty-six participants contributed both tissues. Two repeated PBMC person-days a
 
 **Count once per clinical key.** The [day table](../catalog/walters-days.csv) counts RNA draws separately. Fifty-four participants have strict draws in both tissues at every measured day. The complete-case subset may differ from the full cohort. Neither completeness nor day alignment establishes freedom from selection bias.
 
-### Interpretation limits
+### Walters qPCR scale and zeros
 
-S1 labels the readout `40-Ct`. The article and [supplement, Figure S3](https://ftp.ebi.ac.uk/pub/databases/biostudies/S-EPMC/958/S-EPMC12375958/Files/NIHMS2097372-supplement-Supplemental_Methods_and_Figures.pdf#page=8) describe a normalized 40 − ΔCt. Preserve the source scale. The 128 nonzero entries include 16 at baseline. The 168 literal zeros have no verified interpretation as measured values, undetectable, untested or missing. Do not infer infection status, convert to copies per volume or treat 296 entries as 296 uncensored measurements. Figure 3A cites 69 participants. Its analysis set cannot be derived from the 74 rows by dropping zeros. Exact specimen times are unknown.
+**Use the published GAPDH-normalized 40 − ΔCt scale. Preserve all 168 zeros with their reason marked unknown.** The [methods](https://pmc.ncbi.nlm.nih.gov/articles/PMC12375958/#S16) and [Figure S6 caption, page 8](https://ftp.ebi.ac.uk/pub/databases/biostudies/S-EPMC/958/S-EPMC12375958/Files/NIHMS2097372-supplement-Supplemental_Methods_and_Figures.pdf#page=8) agree on the formula. The earlier [source index](../data/review/history/2026-12-27.5/visits/support.csv) incorrectly called this Figure S3. The [corrected index](../data/review/history/2026-12-27.6/measurement/sources.csv) identifies the same PDF by checksum.
+
+- **Scale.** S1 abbreviates the heading to `40-Ct`. Two entries exceed 40 and both recur in S16. A literal 40 minus a nonnegative raw Ct cannot produce them. The normalized interpretation is consistent with the data. The paired raw Ct components are unavailable for independent recalculation. [Figure 3A](https://pmc.ncbi.nlm.nih.gov/articles/PMC12375958/figure/F3/) labels its axis log₂. Preserve the reported values without taking a further log or converting to copies per volume.
+- **Coding.** S1 stores 296 numeric constants, including 168 zeros displayed as dashes. The other 128 entries are all above 20. The gap suggests a special code but establishes no reporting threshold. S16 repeats 31 zeros among its 60 entries. The paper’s explicit zero rule applies to protein measurements only. Twelve qPCR zeros coincide with a positive [nasal wash respiratory panel](https://pmc.ncbi.nlm.nih.gov/articles/PMC12375958/figure/F1/). The two tests cannot substitute for each other.
+- **Denominator.** The [study design](https://pmc.ncbi.nlm.nih.gov/articles/PMC12375958/#S12) lists 148 qRT-PCR samples alongside nasal wash testing. [Figure S1, page 3](https://ftp.ebi.ac.uk/pub/databases/biostudies/S-EPMC/958/S-EPMC12375958/Files/NIHMS2097372-supplement-Supplemental_Methods_and_Figures.pdf#page=3) shows nasal RNA collection on four days. S1 includes 16 nonzero values on day −1 and 14 on day 7. Assigning all tests to days 1 and 3 solely because 74 × 2 = 148 would leave those 30 entries unexplained. The count of 296 scheduled entries does not establish how many tests were performed.
+
+**The figures do not supply a universal rule for zeros.**
+
+| Source | Evidence | Inference limit |
+| --- | --- | --- |
+| Figure S6 | Both panels show day 1 points at zero. The caption gives 69 participants. S1 has 60 nonzero day 1 entries. | If the figure uses 69 distinct S1 participants, at least nine contribute a zero. The figure does not explain why. |
+| Figure 3A | The day 3 median for the one-day shedding group is above zero. S1 contains 14 zeros among the 19 participants in this group. | Keeping every zero would give a median of zero, even after removing any five participants. A caption total of 69 alone cannot explain that median. The day-specific inclusion rules are unknown. |
+
+The [workbook check](../scripts/walters_measurement.py) also compares the two printed Figure S6 statistics at their displayed precision. It uses day 1 `AE` with baseline `BP` (mean nasal SIgA, squared Pearson correlation) and `AZ` (serum HAI, squared Spearman correlation with average ranks for ties). Neither all 74 entries nor the 60 nonzeros reproduce either label. These are checks of two simple interpretations. No participant subset was fitted to the figures.
+
+**Use in POLIS.** Count scheduled visits once, including those with unresolved zero codes. Keep the original decimal in `as_reported`. For zeros, `status` is `zero_unresolved` and `nonzero_value` stays blank. This flag conveys no distinction among nondetection, an unreported low value, an invalid test, an untested visit or an actual result of zero. Keep the [aggregate evidence](../data/review/history/2026-12-27.6/measurement/audit.json) separate from analysis eligibility. Neither substitution nor automatic complete-case exclusion is justified. Resolving these codes requires the authors’ data dictionary, test-status flags and figure inclusion rules.
+
+### Registration and scope
 
 The paper cites [NCT01971255](https://clinicaltrials.gov/study/NCT01971255), which ran in 2013–2015. [NCT03845231](https://clinicaltrials.gov/study/NCT03845231) and its [protocol](https://cdn.clinicaltrials.gov/large-docs/31/NCT03845231/Prot_SAP_000.pdf#page=1) fit the 2019 timing and protocol 19-I-0058. Registry enrollment of 82 is a different denominator. The candidate registration remains provisional and neither registration supplied a participant key. The [J013 bias judgment](../catalog/risk-of-bias.html#J013) applies to the mixed-group serum protein outcome. It does not grade this linkage or a new RNA analysis.
 
@@ -126,7 +143,7 @@ The [resource ledger](../catalog/linkage-series.csv) records the evidence, scope
 | Source | What was available | What would resolve the link |
 | --- | --- | --- |
 | [FLU010](#flu010) · P0013 | Record-level RNA and companion assay metadata, a historical subset and a clinical file listing | Approved clinical table, coded participant and visit translation, final QC list and documented pairs. |
-| [Walters 2025](#walters-2025) · P0016 | Participant and day links verified | Clarify scale and zero coding, actual collection times and the Figure 3A subset. |
+| [Walters 2025](#walters-2025) · P0016 | Participant and day links verified | Verify zero codes, the 148-test denominator, original transformation, specimen times and figure subsets. |
 | [Oxford](https://pmc.ncbi.nlm.nih.gov/articles/PMC3369564/#CIS327TB1) · P0005 | Daily quantities use volunteer numbers. The expression study uses letters and an any-shedding flag. | A documented number-to-letter map, visit definitions and an explanation of blank titer cells. |
 | [Muller](https://pmc.ncbi.nlm.nih.gov/articles/PMC5465537/#Fig1) · P0006 | Clinical heatmap rows have no participant codes. Sample and symptom workbooks carry no corresponding quantitative column. | A keyed daily virology file. Do not match by symptom profile. |
 | [Imperial](https://zenodo.org/records/19682965) · P0008 and P0012 | The integrated file requires authorization. Exposure, detection and plotted trajectories do not resolve the blood sample map. | An approved clinical file with parent trial, person, compartment, units and time. |
@@ -156,6 +173,7 @@ The [freeze](../data/review/history/2026-12-27.4/linkage/freeze.json) pins the u
 python3 scripts/build.py --check
 python3 -m unittest discover -s tests -p 'test_linkage.py'
 python3 -m unittest discover -s tests -p 'test_visits.py'
+python3 -m unittest discover -s tests -p 'test_walters_measurement.py'
 python3 scripts/verify_manifest.py
 ```
 
@@ -181,13 +199,15 @@ After the prior linkage build, use separate owner-only paths. The second command
 
 ```sh
 umask 077
-python scripts/visit_data.py --inputs .work/visit-inputs --fetch \
+python scripts/visit_data.py --measurement-review --inputs .work/visit-inputs --fetch \
   --collection .work/collection --first .work/build-first \
   --previous .work/links --out .work/visit-links
-python scripts/visit_data.py --inputs .work/visit-inputs --verify \
+python scripts/visit_data.py --measurement-review --inputs .work/visit-inputs --verify \
   --collection .work/collection --first .work/build-first \
   --previous .work/links --out .work/visit-links
 ```
+
+With `--measurement-review` the build also verifies the [measurement archive](../data/review/history/2026-12-27.6/measurement/freeze.json) and adds the scale annotation, aggregate audit and updated unsent request. Omit that option on both commands to replay the original 2026-12-27.5 package. To check only S1 and S16, place the [pinned files](../data/review/history/2026-12-27.5/visits/files.csv) named `w-S1.xlsx` and `w-S16.xlsx` in a private folder and run `python scripts/walters_measurement.py --inputs .work/visit-inputs`. This command rechecks the worksheets offline. The figure readings require separate visual inspection.
 
 The [source reader](../scripts/visit_sources.py) sorts ENA reports by run. It uses the direct BioProject links to BioSample and filters SRA experiment packages to each exact project. The input hashes for those responses cover field projections sorted by accession. Original GEO files, supplements and the author archive use the downloaded bytes. Two independent downloads reproduced all 16 hashes. The clinical workbook on Dryad is outside this fetch. The public [consistency checks](../scripts/visit_report.py) use aggregate data only.
 
@@ -196,6 +216,7 @@ The [source reader](../scripts/visit_sources.py) sorts ENA reports by run. It us
 | Private output | Safe use |
 | --- | --- |
 | `collection_links.csv` | One row per `POLIS.h5ad` observation, same order. Join on unique `sample_key`. Empty episode or clinical keys indicate no verified link at that level. |
+| `walters_measurement.json` | Aggregate workbook checks and figure observations. Distinguish the documented scale from unverified coding and test counts. |
 | `walters_series.csv` | One clinical row per person and day. Preserve the raw string, zero flag and tissue-specific strict sample keys. A pair of tissue keys still represents one observation. The `complete_both_strict` flag marks all 216 visits for the 54 people with both tissues on all four days. |
 | `walters_samples.csv` | All 617 RNA records, including flagged repeats and day 5 without a clinical result. |
 | `walters_strict_pairs.csv` | 541 RNA rows with matched visits. Count by `clinical_key` for unique clinical observations. |

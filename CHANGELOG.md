@@ -1,5 +1,11 @@
 # Release history
 
+## 2026-12-27.6 · Clarify the Walters qPCR scale and audit the zero codes
+
+- Record [GAPDH-normalized 40 − ΔCt](docs/linkage.md#walters-qpcr-scale-and-zeros) as the published scale. Correct the supplementary figure reference to S6. Both entries above 40 recur in the separate Figure 3 workbook.
+- Keep 168 numeric zeros unresolved. Distinguish the 296 workbook entries from the paper’s 148 qRT-PCR samples. Document the figure checks and [source receipts](data/review/history/2026-12-27.6/measurement/sources.csv).
+- Add an [offline measurement check](scripts/walters_measurement.py). Preserve the original readings, matched visits, expression collection, risk judgments and earlier archived editions.
+
 ## 2026-12-27.5 · Resolve Walters study days and reconcile FLU010 assay records
 
 - Verify [296 clinical visits in Walters](docs/linkage.md#walters-2025) across 74 participants. Link 550 RNA samples by study day and retain 541 under the original strict filter. [Count each visit once](catalog/walters-days.csv) across tissues. Preserve ambiguous zeros and leave day 5 unassigned.

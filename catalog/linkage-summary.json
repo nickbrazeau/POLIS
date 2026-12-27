@@ -142,7 +142,7 @@
     },
     "with_reported": 13
   },
-  "edition": "2026-12-27.5",
+  "edition": "2026-12-27.6",
   "exact_same_time_pairs": 0,
   "flu010": {
     "atac_records": 39,
@@ -261,6 +261,7 @@
     },
     "visits": 164
   },
+  "visit_version": "2026-12-27.5",
   "walters": {
     "arms": {
       "Unvaccinated": 37,
@@ -331,6 +332,56 @@
         "zero_unresolved": 60
       }
     ],
+    "measurement": {
+      "design_qrt_pcr_n": 148,
+      "figures": {
+        "3A": {
+          "axis": "log2",
+          "day_3_one_day_group_median_above_zero": true,
+          "participants": 69
+        },
+        "S6": {
+          "caption": "GAPDH-normalized 40 - delta Ct",
+          "participants": 69,
+          "zero_plotted_in_both_panels": true
+        },
+        "membership_verified": false
+      },
+      "published_scale": "40 - delta Ct normalized to GAPDH (published), S1 heading 40-Ct",
+      "raw_ct_recomputed": false,
+      "tested_visit_count_verified": false,
+      "worksheet": {
+        "above_40": 2,
+        "cells": 296,
+        "day_1_nonzero": 60,
+        "day_3_one_day_group": {
+          "total": 19,
+          "zero": 14
+        },
+        "positive_at_most_20": 0,
+        "s16": {
+          "above_40": 2,
+          "cells": 60,
+          "zero": 31
+        },
+        "s6_label_checks": {
+          "all": {
+            "panel_a_matches": false,
+            "panel_b_matches": false,
+            "participants": 74
+          },
+          "omit_zero": {
+            "panel_a_matches": false,
+            "panel_b_matches": false,
+            "participants": 60
+          }
+        },
+        "zero": 168,
+        "zero_with_negative_rpp": 156,
+        "zero_with_positive_rpp": 12
+      },
+      "zero_reason": "unresolved"
+    },
     "observed": {
       "reported_nonzero": 128,
       "zero_unresolved": 168

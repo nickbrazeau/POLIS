@@ -78,7 +78,8 @@ class VisitReview(unittest.TestCase):
         summary = json.loads((ROOT / 'catalog/linkage-summary.json').read_text())
         self.assertEqual(summary['linked_collection_rows'], 972)
         self.assertEqual(summary['exact_same_time_pairs'], 0)
-        self.assertEqual(summary['edition'], report.EDITION)
+        self.assertEqual(summary['visit_version'], report.EDITION)
+        self.assertEqual(summary['edition'], self.snapshot['measurement_version'])
         self.assertEqual(
             summary['collection']['relation'],
             {

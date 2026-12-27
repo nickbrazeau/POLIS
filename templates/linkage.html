@@ -125,7 +125,11 @@ footer{border-top:1px solid var(--rule);padding-top:19px}
 </div>
 <div class="bridge">
 <div><h3><a href="#P0016">Walters · Same study day</a></h3>
-<p>The <a href="https://www.ebi.ac.uk/biostudies/literature/studies/S-EPMC12375958">clinical supplement</a> links 74 participants to 550 of 617 RNA samples by day. Of these, 541 pass the strict filter. Count each clinical visit once. The scale and 168 zero entries need clarification.</p>
+<p>The <a href="https://www.ebi.ac.uk/biostudies/literature/studies/S-EPMC12375958">clinical supplement</a> links 74 participants to 550 of 617 RNA samples by day. Of these, 541 pass the strict filter. Count each clinical visit once. The authors report GAPDH-normalized 40 − ΔCt. The reason for each of the 168 zeros is unknown.</p>
+<details><summary>Why keep the zeros separate?</summary>
+<p>S1 displays numeric zeros as dashes. <a href="https://ftp.ebi.ac.uk/pub/databases/biostudies/S-EPMC/958/S-EPMC12375958/Files/NIHMS2097372-supplement-Supplemental_Methods_and_Figures.pdf#page=8">Figure S6</a> plots zeros, and 12 zero-coded visits have a positive result on a separate clinical test. Neither observation defines the code.</p>
+<p>The <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12375958/#S12">study design</a> lists 148 qRT-PCR samples. The 296 workbook entries count scheduled visits. The authors do not say which visits the 148 represent.</p>
+</details>
 <p><a href="#GSE253685">PBMC</a> · <a href="#GSE253686">Nasal epithelium</a> · <a href="risk-of-bias.html#J013">Serum outcome review</a></p></div>
 <div><h3><a href="#P0013">FLU010 · Clinical key missing</a></h3>
 <p>All 755 bulk RNA columns map to submitted samples. The 44 single-cell RNA records are separate. Six earlier comments match a 12-sample list but cannot verify individual clinical amounts or final groups.</p>

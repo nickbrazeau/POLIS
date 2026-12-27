@@ -16,6 +16,7 @@ from catalog import DATA, ROOT, public_url, plain_cell, require
 from linkage_sources import ARRAYS, BASE, csv_rows, manifest, unique
 import linkage_screen as screen
 import visit_report as visits
+import walters_measurement as measurement
 from screening import as_csv
 
 EDITION = BASE.parent.name
@@ -288,7 +289,17 @@ def conclusions(name, key, universe, needed):
             and r.get('locator', True),
             'Malformed clinical evidence finding',
         )
-    return visits.overlay(name, key, items, revised)
+    findings = visits.overlay(name, key, items, revised)
+    if name == 'studies':
+        findings['P0016']['finding'] = (
+            'Walters S1 links 74 participants and 296 clinical visits to 550 RNA samples, '
+            'including 541 strict matches. Count each visit once across tissues. '
+            'The published scale is GAPDH-normalized 40 − ΔCt. The 168 zero codes remain unexplained.'
+        )
+    else:
+        for a in (visits.PBMC, visits.NASAL):
+            findings[a]['next_check'] = measurement.FOLLOW_UP
+    return findings
 
 
 def check_sources(tables, by):
@@ -538,7 +549,8 @@ def assemble(tables, lock):
         'Inconsistent public clinical linkage totals',
     )
     summary = dict(
-        edition=visits.EDITION,
+        edition=measurement.EDITION,
+        visit_version=visits.EDITION,
         scope=report,
         **result,
         linked_collection_rows=linked,
@@ -586,6 +598,7 @@ def products(snapshot, out):
     supported = visits.evidence(snapshot)
     studies, series, summary = assemble(inputs(out), lock)
     summary['scope']['visit_support_files'] = supported
+    summary['walters']['measurement'] = measurement.evidence(snapshot, summary['walters'])
     return {
         'catalog/linkage-records.csv': csv_text(studies),
         'catalog/linkage-series.csv': csv_text(series),
