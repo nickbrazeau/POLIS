@@ -8,9 +8,9 @@ POLIS maps public evidence on longitudinal human responses to controlled influen
 
 ## Project dashboard
 
-**[POLIS summary dashboard](catalog/dashboards/summary.html)** · [Study quality](catalog/dashboards/study-quality.html) · [RNA quality](catalog/dashboards/rna-quality.html) · [Review decisions](catalog/dashboards/rna-decisions.html)
+**[Open the POLIS dashboard](https://nicholasbrazeau.com/POLIS/)** · [Study quality](https://nicholasbrazeau.com/POLIS/study-quality.html) · [RNA quality](https://nicholasbrazeau.com/POLIS/rna-quality.html) · [Review decisions](https://nicholasbrazeau.com/POLIS/rna-decisions.html)
 
-On GitHub, select a file above, choose **Download raw file**, then open the saved HTML in your browser. Each dashboard works offline. Links to the original reports and registries need an internet connection.
+For offline use, choose the [summary](catalog/dashboards/summary.html), [study quality](catalog/dashboards/study-quality.html), [RNA quality](catalog/dashboards/rna-quality.html) or [review decisions](catalog/dashboards/rna-decisions.html) file on GitHub. Select **Download raw file** and open the saved HTML in your browser. Links to original reports and registries need an internet connection.
 
 The summary covers the 28 December 2026 review through **2026-12-28.4**. Use **Sensitivity** to omit the four cohorts with unverified assignments. The RNA quality dashboard preserves the earlier screen of 3,168 profiles. The analysis copy includes seven additional verified profiles. [Check the release and its sources](docs/verification.md#dashboard-files).
 

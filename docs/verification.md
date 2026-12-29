@@ -12,6 +12,8 @@ The [reviewed source commit](https://github.com/nickbrazeau/POLIS/tree/f9a5c9060
 
 The offline build treats the four HTML exports as versioned inputs. It regenerates the catalog tables and compact reports. Before replacing an export, check that its embedded data match the reviewed edition, remove local session metadata through a clean export and test it with networking disabled. Run `make verify-edition` and `python3 scripts/verify_manifest.py --tracked` with the new files staged.
 
+GitHub Pages serves the [published dashboard](https://nicholasbrazeau.com/POLIS/) from the root of `gh-pages`. Updates to `main` do not change the live site. To publish a reviewed edition, copy only the four approved files from [catalog/dashboards](../catalog/dashboards/) to `gh-pages`. Rename `summary.html` to `index.html`, keep the other three filenames and retain the empty `.nojekyll` file. After deployment, compare the four public downloads with the approved HTML files and check the site in a signed-out browser.
+
 ## Independent RNA adjudication 2026-12-28.4
 
 The [targeted decision guide](rna-adjudication.md) documents the independent AI assessments. Two source reviewers agreed on 11 of 11 claim statuses before seeing the earlier dispositions. Two different screeners agreed on 91 of 94 citations. The [screen adjudicator](../data/review/history/2026-12-28.4/rna-adjudication/screen-adjudicator.csv) reviewed the three differences and 20 additional records. The final screen contains 10 revised dispositions. No new cohort was admitted.
