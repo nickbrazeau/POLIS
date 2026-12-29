@@ -70,6 +70,11 @@ def checksums(outputs):
         'data/review/report_checks.json',
     ]
     names += ['templates/' + name for name in ('app.js', 'style.css', 'index.html', 'reading.html','citation-queue.html','controlled-quality.html','risk-of-bias.html','linkage.html','quality-lock.html','rna-quality.html')]
+    # Portable HTML snapshots are reviewed inputs, separate from the generated catalog.
+    names += [
+        f'catalog/dashboards/{name}.html'
+        for name in ('summary', 'study-quality', 'rna-quality', 'rna-decisions')
+    ]
     names += ['LICENSE.md', 'LICENSES/MIT.txt', 'LICENSES/CC-BY-4.0.txt']
     names += [
         '.gitattributes',

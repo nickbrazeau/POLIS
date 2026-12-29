@@ -1,5 +1,10 @@
 # Release history
 
+## Dashboard publication · 28 December 2026
+
+- Add the [project summary](catalog/dashboards/summary.html), [study quality](catalog/dashboards/study-quality.html), [RNA quality](catalog/dashboards/rna-quality.html) and [decision register](catalog/dashboards/rna-decisions.html) as offline HTML files. The dashboards contain aggregate data only.
+- Include the exports in the public checksums and document how to verify the [reviewed source commit](docs/verification.md#dashboard-files). The evidence map, judgments and analysis selection are unchanged.
+
 ## 2026-12-28.4 · Independent RNA adjudication
 
 - Preserve both first-pass source and screening ballots. Record adjudication of all three initial citation differences and all 11 [assignment and enrollment questions](docs/rna-adjudication.md). Ten citation classifications changed.

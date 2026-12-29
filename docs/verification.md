@@ -2,7 +2,15 @@
 
 **Edition 2026-12-28.2 · 28 December 2026 UTC** · [Changes](../CHANGELOG.md) · [Reporting gaps](reporting.md) · [Running the checks](update.md)
 
-The edition is a proposed amendment to a public evidence map. A clean rebuild establishes that the files agree. It does not verify every factual judgment in them. Only AI agents have voted. There is no prospective registration, human sign-off, release DOI or blanket permission for reuse.
+This edition updates the public evidence map. A clean rebuild establishes that the files agree. It does not verify every factual judgment in them. Only AI agents have voted. There is no prospective registration, human sign-off, release DOI or blanket permission for reuse.
+
+## Dashboard files
+
+The [project summary](../catalog/dashboards/summary.html) and [decision register](../catalog/dashboards/rna-decisions.html) cover the targeted review through 2026-12-28.4. The [study quality](../catalog/dashboards/study-quality.html) and [RNA quality](../catalog/dashboards/rna-quality.html) dashboards retain the 2026-12-28.1 and 2026-12-28.2 assessments. These are standalone snapshots of aggregate results. The public catalog citation remains 2026-12-28.2.
+
+The [reviewed source commit](https://github.com/nickbrazeau/POLIS/tree/f9a5c9060522d7d1d965a970d0d4e618c8a6d7b9) preserves the 989-entry manifest used for the independent review. The subsequent dashboard commit adds the portable files and their checks to [the current manifest](../catalog/SHA256SUMS). Neither the search date nor any review judgment changed in this packaging step.
+
+The offline build treats the four HTML exports as versioned inputs. It regenerates the catalog tables and compact reports. Before replacing an export, check that its embedded data match the reviewed edition, remove local session metadata through a clean export and test it with networking disabled. Run `make verify-edition` and `python3 scripts/verify_manifest.py --tracked` with the new files staged.
 
 ## Independent RNA adjudication 2026-12-28.4
 

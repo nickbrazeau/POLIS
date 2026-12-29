@@ -2,3 +2,5 @@
 *.csv text eol=lf
 *.json text eol=lf
 *.svg text eol=lf
+# Preserve the exact bytes of bundled offline exports across platforms.
+catalog/dashboards/*.html binary linguist-generated=true

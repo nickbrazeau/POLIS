@@ -6,6 +6,16 @@ POLIS maps public evidence on longitudinal human responses to controlled influen
 
 **Public evidence map** · AI agents searched, screened and wrote this edition, and they also act as its reviewers. **No person has checked their decisions.** This repository contains aggregate metadata and review tools. Participant-level values remain outside the repository.
 
+## Project dashboard
+
+**[POLIS summary dashboard](catalog/dashboards/summary.html)** · [Study quality](catalog/dashboards/study-quality.html) · [RNA quality](catalog/dashboards/rna-quality.html) · [Review decisions](catalog/dashboards/rna-decisions.html)
+
+On GitHub, select a file above, choose **Download raw file**, then open the saved HTML in your browser. Each dashboard works offline. Links to the original reports and registries need an internet connection.
+
+The summary covers the 28 December 2026 review through **2026-12-28.4**. Use **Sensitivity** to omit the four cohorts with unverified assignments. The RNA quality dashboard preserves the earlier screen of 3,168 profiles. The analysis copy includes seven additional verified profiles. [Check the release and its sources](docs/verification.md#dashboard-files).
+
+## Evidence and data
+
 **[Transcriptomic quality](catalog/rna-quality.html)** · [RNA shortlist](catalog/rna-quality.md) · [Series](catalog/rna-series.csv) · [Cohort checks](catalog/rna-quality.csv) · [Criteria](docs/rna-quality.md)
 
 Of 19 locally retained series, **16 pass the matrix checks and eight also meet the longitudinal criteria**. The private selection contains 3,168 profiles across 406 cohort- and specimen-specific records. Counts may overlap across series. The selection uses processed expression and visit metadata alone.
@@ -119,12 +129,10 @@ Each catalog record uses a single POLIS ID such as `P0001`. The index distinguis
 The offline build and unit tests use Python 3.10 or newer with the standard library. The command below also requires Make. The [update guide](docs/update.md) gives the individual Python commands. No service credentials, server or data downloads are needed.
 
 ```sh
-git clone https://github.com/nickbrazeau/POLIS.git
+git clone --branch main https://github.com/nickbrazeau/POLIS.git
 cd POLIS
-# For the proposed edition in pull request 8, fetch the review branch.
-git fetch origin refs/pull/8/head
-git switch --detach FETCH_HEAD
 make verify-edition
+python3 scripts/verify_manifest.py --tracked
 ```
 
 Run `python3 scripts/build.py` after editing the source tables. The [update guide](docs/update.md) explains live search reruns, independent verification and publication of a new edition. Historical results stay available through version control. Each edition identifies the reviewed search and the work still outstanding.
