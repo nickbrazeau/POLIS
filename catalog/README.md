@@ -327,4 +327,4 @@ Each resource appears once here. A single study can have several releases. Count
 
 The historical bibliography contains 140 leads. Papers, protocols, repository listings and cohorts require separate counts.
 
-[Historical references](../data/historical.csv) · [Bibliography](../data/review/bibliography.csv) · [Source directory](../data/sources.csv) · [Dictionary](../docs/data-dictionary.md) · [Reuse terms](../LICENSE.md)
+[Historical references](../data/historical.csv) · [Authors and publications](study-references.csv) · [Bibliography](../data/review/bibliography.csv) · [Source directory](../data/sources.csv) · [Dictionary](../docs/data-dictionary.md) · [Reuse terms](../LICENSE.md)

@@ -66,8 +66,13 @@ const recordsFor = pid => assessed.filter(x=>x.study_ids.includes(pid));
 const aliases = new Map(db.legacy_ids.map(r => [r.previous_id, r.polis_id]));
 const canonical = value => aliases.get(value.toUpperCase()) ?? value;
 const refs = index(db.sources, 'source_id');
-const papers = index(db.bibliography, 'pmid');
-const publication = key => papers[refs[key]?.url.match(/^https:\/\/pubmed\.ncbi\.nlm\.nih\.gov\/(\d+)\//)?.[1]];
+const publications = [...db.bibliography, ...db.other_references];
+const papers = index(publications, 'record');
+const sourcePapers = new Map(publications.flatMap(p=>p.source_keys.map(id=>[id,p])));
+const publication = key => sourcePapers.get(key);
+const reportPaper = r => r.pmid ? papers['MED:'+r.pmid] :
+  r.database==='PubMed' ? papers['MED:'+r.identifier] :
+  papers['DOI:'+(r.doi || (r.database==='DOI' && r.identifier))];
 const geo = index(db.geo, 'accession');
 const releases = index(db.releases, 'accession');
 const hitQueries = new Map(db.hits.map(r => [r.database + ':' + r.identifier, r.query_ids]));
@@ -135,9 +140,14 @@ const loadNote = a => {
       v.verified_numeric_visit_link==='yes'?'Same participant and study day · '+v.caution:'No verified numeric link to a POLIS visit')+
     external('linkage.html#'+encodeURIComponent(a),'Linkage evidence')+'</div>';
 };
+function authorList(p) {
+  if (!p) return '';
+  return '<details><summary>'+e(p.citation)+'</summary>'+sub((p.authors||'').replaceAll('|',', '))+
+    (p.byline_note?sub(p.byline_note):'')+'</details>';
+}
 function paperLink(key) {
   const p=publication(key);
-  return cite(key)+(p?sub(p.short_title)+sub([p.journal,p.published,p.doi].filter(Boolean).join(' · ')):'');
+  return cite(key)+(p?sub(p.publication_title)+authorList(p)+sub([p.journal,p.published||p.year,p.doi].filter(Boolean).join(' · ')):'');
 }
 const cites = ids => `<span class="links">${ids.map(cite).join('')}</span>`;
 const links = ids => ids.map(k => `<button class="idlink" data-open="${e(k)}" title="${e(studies[k]?.name || recordsByID[k]?.name || (reportsByID[k]?reportTitle(reportsByID[k]):k))}">${e(k)}</button>`).join('');
@@ -158,6 +168,8 @@ const byText = (x, y) => String(x ?? '').localeCompare(String(y ?? ''), 'en', {n
 const clean = x => String(x ?? '').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'');
 const recordText = row => {
   const strings = Object.values(row).flat();
+  const paper = reportPaper(row);
+  if(paper)strings.push(paper.citation,paper.authors,paper.publication_title);
   const target = targetOf(row);
   if(target)strings.push(target.result_exposure,target.item,target.outcome,target.target_group);
   if(row.polis_id)for(const r of forStudy(row.polis_id))strings.push(r.pmid,r.item,r.citation);
@@ -222,7 +234,7 @@ const uncertainty = r => r.active!=='yes'?'Reopened or changed':
   ['unavailable','unclear'].includes(r.outcome)?'Unresolved eligibility':
   r.outcome==='include'?'With extracted fields':'Excluded';
 function citationLabel(r){
-  return external(r.url,r.database+' '+r.identifier)+sub([r.journal,r.published].filter(Boolean).join(' · '));
+  return external(r.url,r.database+' '+r.identifier)+authorList(reportPaper(r))+sub([r.journal,r.published].filter(Boolean).join(' · '));
 }
 function traceReview(r){
   const note = [r.seat_1+' · '+outcomes[r.decision_1],r.seat_2+' · '+outcomes[r.decision_2]];
@@ -355,6 +367,7 @@ function showReport(r) {
   el('drawerid').textContent=r.polis_id+'   /   individual publication';
   el('detailBody').innerHTML=`<h2 id="detailHeading">${e(reportTitle(r))}</h2>
     <p>${external(r.url,'Open publication')} · ${e(r.year)} · ${e(r.year_basis)}</p>
+    ${authorList(reportPaper(r))}
     <p class="help">This provisional ID identifies one report. A positive reading establishes bibliographic support only. It cannot confirm a distinct study, population or data release.</p>
     <p>${external('linkage.html#'+encodeURIComponent(r.polis_id),'Viral load and host RNA for this record')}</p>
     ${resultNote(byPMID[r.pmid])}${laterReport(r)}
@@ -521,7 +534,7 @@ const views = {
     preset:{0:'Additional reports'},
     help:`<strong>Separate bibliographic screen.</strong> Additional reports have support in limited excerpts. IDs are provisional. Earlier overlaps include ${comparedReports.length-noComparison} comparable decisions and ${noComparison} unavailable earlier records. Shared trial references are leads only. Retractions and other publication holds are excluded from the new IDs.
       ${external('additional-review.md','Methods and agreement')} · ${external('additional-screening.csv','All decisions')} · ${external('additional-alerts.csv','Notices and unchecked sources')} · ${external('all-records.csv','All POLIS IDs')}`,
-    placeholder:'Find a POLIS ID, PMID, DOI, trial or reading file',
+    placeholder:'Find an author, POLIS ID, PMID, DOI or trial',
     filters:[filter('Both groups',reportGroup),filter('All reported designs',r=>r.pathway||'No supported design'),
       filter('Reading source',reportSource),filter('All routes',reportRoute),filter('Publication check',r=>r.publication_status),
       filter('Compare decisions',r=>[r.comparison,needsReview(r)?'Recheck':'']),filter('Trial overlap',r=>r.possible_links.length?'Shared registration':'No identified overlap'),
@@ -529,7 +542,7 @@ const views = {
     heads:['Report ID or earlier decision','Publication','Bibliographic reading','Publication check','Possible overlap'],
     keys:[r=>r.polis_id||r.main_status,'year',r=>r.pathway||r.decision,'publication_status','registries'],
     cells:r=>[reportEarlier(r),
-      external(r.url,reportTitle(r))+sub([r.year,r.year_basis].filter(Boolean).join(' · '))+
+      external(r.url,reportTitle(r))+authorList(reportPaper(r))+sub([r.year,r.year_basis].filter(Boolean).join(' · '))+
         (r.doi && r.pmid?sub(r.doi):'')+sub('Routes · '+reportRoute(r).join(' · ')),
       resultNote(byPMID[r.pmid])+tag(r.decision)+' '+e((byPMID[r.pmid]?'Earlier label · ':'')+r.pathway)+sub(reportSource(r)+' · '+r.file_id)+sub(r.material==='abstract'?'Selected abstract text':r.material)+
         '<details><summary>Readings</summary>'+e(r.basis)+reportVotes(r)+
@@ -652,7 +665,7 @@ const views = {
   sources: {
     label:'Sources', rows:db.sources, noun:'sources',
     help:'<strong>Evidence behind individual records.</strong> Use the publication or registry ID when author names recur. Repository links are also available in Releases.',
-    placeholder:'Find a paper, trial ID, source name or URL',
+    placeholder:'Find an author, paper, trial ID or URL',
     filters:[filter('All source types',r=>r.type)],
     heads:['Source ID','Source','Type','Study links'],
     keys:['source_id','label','type',r=>linkedStudies(r.source_id).length],
@@ -853,7 +866,7 @@ function showStudy(pid){
     `${cite('PMID'+n.pmid)} · ${e(n.notice_type)} · ${/^\d+$/.test(n.related_pmid)?external('https://pubmed.ncbi.nlm.nih.gov/'+n.related_pmid+'/',n.related_pmid):e(n.related_pmid)}`);
   content+='<h3>Study sources</h3>'+cites(r.source_ids);
   const papersForStudy=r.source_ids.filter(k=>publication(k));
-  if(papersForStudy.length)content+=`<details><summary>Article titles and citations (${papersForStudy.length})</summary>${notes(papersForStudy,paperLink)}</details>`;
+  if(papersForStudy.length)content+=`<details><summary>Article titles and authors (${papersForStudy.length})</summary>${notes(papersForStudy,paperLink)}</details>`;
   if (prior>=0)content+=`<div class="detailnav">${prior>0?`<button class="linkbutton" data-open="${filtered[prior-1].polis_id}">← Previous record</button>`:'<span></span>'}
     ${prior<filtered.length-1?`<button class="linkbutton" data-open="${filtered[prior+1].polis_id}">Next record →</button>`:''}</div>`;
   el('detailBody').innerHTML=content;
@@ -1079,8 +1092,12 @@ function exportCSV(){
   const entries = view==='studies' ? filtered.map(r=>({...r,
     accessions:resources(r.polis_id).map(x=>x.accession),
     dataset_access:primaryStatus(r),
-    source_links:r.source_ids.map(k=>refs[k].url)
-  })) : filtered;
+    source_links:r.source_ids.map(k=>refs[k].url),
+    source_citations:r.source_ids.map(k=>publication(k)?.citation||'')
+  })) : ['sources','history'].includes(view) ? filtered.map(r=>{
+    const paper = r.source_id?publication(r.source_id):reportPaper(r);
+    return {...r,reference_citation:paper?.citation||'',authors:paper?.authors||''};
+  }) : filtered;
   writeCSV(entries,view);
 }
 function writeCSV(entries,name){

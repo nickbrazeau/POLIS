@@ -5,9 +5,13 @@ from hashlib import sha256
 import json
 from pathlib import Path
 import re
+import sys
 import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'scripts'))
+import dashboard_references
+
 CATALOG = ROOT / 'catalog'
 REVIEW = ROOT / 'data/review/history/2026-12-28.4/rna-adjudication'
 
@@ -37,7 +41,36 @@ class PublicDashboards(unittest.TestCase):
         )
         data = json.loads(payload)
         self.assertEqual((data['status'], data['buildStatus']), ('reviewed', 'complete'))
+        self.assertTrue(data == dashboard_references.enrich(data, name),
+                        f'Refresh the publication credits in {name}')
         return {key: q['rows'] for key, q in data['queries'].items()}
+
+    def test_reference_tab_and_author_search_inputs(self):
+        summary = self.snapshot('summary')
+        directory = {r['paperId']: r for r in summary['references']}
+        self.assertEqual(len(directory), len(table(CATALOG / 'study-references.csv')))
+        for r in table(CATALOG / 'study-references.csv'):
+            entry = directory[r['record']]
+            self.assertEqual(entry['authors'], r['authors'].replace('|', ', '))
+            self.assertEqual(entry['paperUrl'], r['url'])
+        for row in summary['cohorts']:
+            self.assertEqual(row['role'], 'Study report')
+            self.assertEqual(directory[row['paperId']]['authors'], row['authors'])
+        for row in self.snapshot('study-quality')['reviews']:
+            self.assertEqual(row['paperId'], 'MED:' + row['pmid'])
+            self.assertTrue(row['authors'])
+        for row in self.snapshot('rna-decisions')['screen']:
+            self.assertEqual(row['record'], row['paperId'])
+            self.assertEqual(row['authors'], directory[row['record']]['authors'])
+            self.assertTrue(row['authors'])
+
+    def test_author_credits_distinguish_articles_from_registrations(self):
+        rows = self.snapshot('rna-decisions')['rules']
+        evidence = {s['id']: s for r in rows for s in json.loads(r['sources'])}
+        self.assertEqual(evidence['V-THESIS']['authors'], 'Sabrina Rachel Williams')
+        self.assertIn('Florian Wimmers', evidence['V-WIM']['authors'])
+        for key in ('V-CT', 'D-GEO', 'C-CT'):
+            self.assertNotIn('authors', evidence[key])
 
     def test_study_decisions(self):
         outcomes = self.snapshot('study-quality')['reviews']

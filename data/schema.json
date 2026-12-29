@@ -178,7 +178,11 @@
       "journal",
       "published",
       "doi",
-      "pmcid"
+      "pmcid",
+      "first_author",
+      "authors",
+      "publication_title",
+      "source_keys"
     ],
     "review/related_reports.csv": [
       "source_id",
@@ -385,6 +389,19 @@
       "result",
       "reason",
       "group"
+    ],
+    "review/other_references.csv": [
+      "record",
+      "first_author",
+      "authors",
+      "publication_title",
+      "year",
+      "journal",
+      "doi",
+      "url",
+      "byline_source",
+      "byline_note",
+      "source_keys"
     ]
   }
 }

@@ -806,7 +806,7 @@ def verify(page, width, deep=False):
     page.locator('[data-preset="recheck"]').click()
     assert rows() == sum(r['decision']=='eligible' and r['main_status']!='include' for r in comparisons) == 4
     assert 'E0009' in page.locator('#results').inner_text()
-    page.locator('#results details summary').first.click()
+    page.locator('#results details summary').filter(has_text='Readings').first.click()
     assert 'First ·' in page.locator('#results').inner_text()
     layout()
     page.locator('[data-preset="compared"]').click()
@@ -965,6 +965,14 @@ def verify(page, width, deep=False):
     assert rows() == len(DATA['sources'])
     search('10.1038/s41591-026-04483-7')
     assert 'Papargyris' in page.locator('#results').text_content()
+    search('Alfred Hero 26801061')
+    source = page.locator('#results tr').filter(has_text='PMID26801061').first
+    source.locator('summary').filter(has_text='Liu et al. (2016)').click()
+    assert 'Tzu-Yu Liu, Thomas Burke' in source.inner_text() and 'Alfred O Hero' in source.inner_text()
+    if deep:
+        with save('#export').open(encoding='utf-8-sig', newline='') as handle:
+            papers = {r['source_id']: r for r in csv.DictReader(handle)}
+        assert papers['PMID26801061']['authors'].split('|')[-1] == 'Alfred O Hero'
     tab('counts')
     assert rows() == len(DATA['counts'])
     page.locator('#filter2').select_option('P0015')

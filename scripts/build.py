@@ -30,6 +30,7 @@ import linkage_report
 import quality_lock
 import rna_quality
 import rna_adjudication
+import reference_authors
 import supplementary_records
 import supplementary_review
 import phases
@@ -187,6 +188,7 @@ def products(d):
         out.update(quality_lock.products(d['snapshot'], out))
         out.update(rna_quality.products(d['snapshot'], out))
         rna_adjudication.verify_review()
+        out.update(reference_authors.products(d, out))
     out['catalog/SHA256SUMS'] = checksums(out)
     return out
 

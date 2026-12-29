@@ -36,6 +36,7 @@ REVIEW = [
     'geo_fields',
     'hr_mixed',
     'bibliography',
+    'other_references',
     'related_reports',
     'report_aliases',
     'resource_totals',
@@ -55,7 +56,7 @@ REVIEW = [
 MANY = set(
     'study_ids source_ids scope_sources modalities specimens query_ids subtype claim_ids '
     'review_sources hct_rows characteristic_names supplementary_files '
-    'geo_pmids result_pmids derived_pmids'.split()
+    'geo_pmids result_pmids derived_pmids source_keys'.split()
 )
 INTEGER = set(
     'records people year subjects observations report_year report_people hits enrollment '

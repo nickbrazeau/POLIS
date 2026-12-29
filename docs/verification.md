@@ -12,7 +12,17 @@ The [reviewed source commit](https://github.com/nickbrazeau/POLIS/tree/f9a5c9060
 
 The offline build treats the four HTML exports as versioned inputs. It regenerates the catalog tables and compact reports. Before replacing an export, check that its embedded data match the reviewed edition, remove local session metadata through a clean export and test it with networking disabled. Run `make verify-edition` and `python3 scripts/verify_manifest.py --tracked` with the new files staged.
 
-GitHub Pages serves the [published dashboard](https://nicholasbrazeau.com/POLIS/) from the root of `gh-pages`. Updates to `main` do not change the live site. To publish a reviewed edition, copy only the four approved files from [catalog/dashboards](../catalog/dashboards/) to `gh-pages`. Rename `summary.html` to `index.html`, keep the other three filenames and retain the empty `.nojekyll` file. After deployment, compare the four public downloads with the approved HTML files and check the site in a signed-out browser.
+GitHub Pages serves the [published dashboard](https://nicholasbrazeau.com/POLIS/) from the root of `gh-pages`. Updates to `main` do not change the live site. To publish a reviewed edition, copy only the four approved files from `catalog/dashboards` to `gh-pages`. Rename `summary.html` to `index.html`, keep the other three filenames and retain the empty `.nojekyll` file. After deployment, compare the four public downloads with the approved HTML files and check the site in a signed-out browser.
+
+## Publication authors
+
+The [reference table](../catalog/study-references.csv) contains one row per publication or version. The [dashboard](https://nicholasbrazeau.com/POLIS/?view=1&tab=references) searches names anywhere in the byline. Reference counts include background articles, corrections, preprints and citations screened out of the review. Several references can describe one cohort.
+
+On 29 December 2026 UTC we checked bibliographic metadata for the [original bibliography](../data/review/bibliography.csv) and [additional references](../data/review/other_references.csv). PubMed names come from the ordered article author list, checked against the summary record by PMID. Where needed, we used the indexed version in Europe PMC, the exact DOI deposit in Crossref, arXiv or the thesis title page. The table keeps initials, suffixes, group names and repeated names in source order. A vertical bar separates authors. The citation year belongs to the publication and can differ from the study year.
+
+The [version 1 preprint](https://pubmed.ncbi.nlm.nih.gov/34013244/) lists 34 authors in its article byline. Its [DOI deposit](https://doi.org/10.21203/rs.3.rs-438662/v1) lists two. The register follows the article. Two early reports carry collective credit, one from the [publisher](https://www.sciencedirect.com/science/article/abs/pii/0007097180900224) and one from the [group named in the title](https://pubmed.ncbi.nlm.nih.gov/6378239/). The [unsigned erratum](https://pubmed.ncbi.nlm.nih.gov/31120522/) has no indexed author. Its author field stays empty.
+
+For each update, match publication IDs and [reviewed report roles](quality/rna-evidence.csv) before rebuilding. The [series crosswalk](../catalog/host-extension-links.csv) distinguishes GEO citations from evidence of cohort identity. A registry or dataset keeps its own source label. Run `python3 scripts/build.py` to regenerate the table. Use [dashboard_references.py](../scripts/dashboard_references.py) on each editable dashboard snapshot before exporting it. The dashboard tests compare the embedded author lists, IDs and source links with the reference table.
 
 ## Independent RNA adjudication 2026-12-28.4
 
