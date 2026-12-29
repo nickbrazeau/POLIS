@@ -7,12 +7,14 @@
 
 ## Which results to verify first
 
-The priorities below have direct or paired observations, a supported number of contributors, article evidence and low concerns for group, period and missing data. All three have some concerns overall. A secondary analysis uses the same cohort as another paper.
+**[28 December verification shortlist](quality-lock.md).** Davenport Table 1 and the local RNA records show 101 of 102 results. The original assessment assumed complete visits. Its missing-data judgment needs review.
+
+The original priorities had direct or paired observations, a supported number of contributors, article evidence and low concerns for group, period and missing data. All three have some concerns overall. A secondary analysis uses the same cohort as another paper.
 
 | Report | Selected measurement | Repeat contributors | What still needs checking |
 | --- | --- | --- | --- |
 | [Gentile 1999](https://pubmed.ncbi.nlm.nih.gov/10359884/) · [J039](risk-of-bias.html#J039) | Change in IL-10 response by allergy history | 25 | Verify assay failures by visit, the original analysis choices and overlap with the earlier report before combining results. |
-| [Davenport 2015](https://pubmed.ncbi.nlm.nih.gov/25345603/) · [J047](risk-of-bias.html#J047) | Serial blood expression classification | 17 | Check the original series for missing profiles and the basis for selecting the six occasions. Count the validation group once across these reports. |
+| [Davenport 2015](https://pubmed.ncbi.nlm.nih.gov/25345603/) · [J047](risk-of-bias.html#J047) | Serial blood expression classification | 17 | Check why these six visits were selected and reassess the missing baseline. Count the reused group once. |
 | [Lillie 2012](https://pubmed.ncbi.nlm.nih.gov/22441650/) · [J032](risk-of-bias.html#J032) | Change in antigen-specific T-cell response | 11 | Verify the paired analysis at each post-challenge visit and distinguish main participants from the pilot group and J064. |
 
 For host gene expression, Davenport reuses the Huang cohort as external validation. Count that cohort once. Gentile relies on a publisher article reading recorded in notes without an archived article hash. Lillie describes a vaccinated group with a pre-challenge reference. Its specific T-cell result does not establish a vaccine effect.

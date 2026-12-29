@@ -79,7 +79,8 @@ class VisitReview(unittest.TestCase):
         self.assertEqual(summary['linked_collection_rows'], 972)
         self.assertEqual(summary['exact_same_time_pairs'], 0)
         self.assertEqual(summary['visit_version'], report.EDITION)
-        self.assertEqual(summary['edition'], self.snapshot['measurement_version'])
+        self.assertEqual(summary['measurement_version'], self.snapshot['measurement_version'])
+        self.assertEqual(summary['edition'], self.snapshot['duke_version'])
         self.assertEqual(
             summary['collection']['relation'],
             {

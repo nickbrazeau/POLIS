@@ -417,7 +417,8 @@ def evidence_summary(d):
            "**[Viral load and host RNA](catalog/linkage.html)** · Walters has 74 participants and [296 clinical visits](catalog/walters-days.csv) linked by study day to 541 RNA samples passing the strict filter. "
            "The [reported qPCR scale](docs/linkage.md#walters-qpcr-scale-and-zeros) is GAPDH-normalized 40 − ΔCt. The 168 zero codes remain unresolved. FLU010 lacks a verified clinical key. "
            "Duke DEE2 has 17 participants, 355 RNA samples and 170 daily titer results. "
-           "Of 118 scheduled follow-up pairs, 33 have numeric titers and 85 have upper limits. No common specimen time was verified. "
+           "Of 118 scheduled follow-up pairs, 33 have numeric titers and 85 have upper limits. "
+           "A [companion report](docs/linkage.md#duke-titer-units-and-collection-times) gives explicit units for 12 numeric titers. Nine pairs have matching reported hours. No common timestamp was verified. "
            "A separate vaccine study links baseline nasal RNA to later shedding in 82 people. "
            "[Study ledger](catalog/linkage-records.csv) · [Resources](catalog/linkage-series.csv) · [Methods and restrictions](docs/linkage.md)"]
           if 'bias_review' in d else []),
@@ -842,6 +843,8 @@ def main_catalog(d):
         '[Relationship table](relationships.csv) · [Scope worklist](scope-triage.csv) · '
         '[Interactive catalog for download](index.html) · [JSON](polis.json)',
         '## Where to start',
+        '**[Transcriptomic quality](rna-quality.html)** · [RNA priorities](rna-quality.md) · [Series](rna-series.csv) · [Cohort checks](rna-quality.csv) · [Methods](../docs/rna-quality.md)',
+        '[Outcome dashboard](quality-lock.html) · [Earlier result shortlist](quality-lock.md) · [All 31 decisions](quality-lock.csv) · [Aggregate checks](quality-summary.json)',
         '[Risk of bias by result](risk-of-bias.html) · [Written findings](risk-of-bias.md) · [Exposure groups](result-groups.csv) · [Viral-load audit](viral-load.md) · [Clinical linkage](linkage.html)',
         '[Controlled infection guide](controlled-quality.html) · [Shortlist](controlled-shortlist.csv) · [Controlled benchmark](controlled-benchmark.md) · [Conflicts](controlled-conflicts.csv)',
         '[Executive summary](overview.md) · [Controlled infection selection](controlled-records.csv) · [Phase review and limitations](phase-review.md) · [Local collection](../docs/host-collection.md) · [Source inventory](host-inventory.csv)',

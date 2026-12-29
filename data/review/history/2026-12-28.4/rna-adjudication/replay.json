@@ -1,0 +1,36 @@
+{
+  "largest_absolute_error": {
+    "assay_changes": 7.105427357601002e-15,
+    "blood_12h": 3.5403578522164025e-06,
+    "pbmc_day7": 3.695072607001748e-06,
+    "profiles": 3.8136408591071813e-06,
+    "universal_rank_changes": 3.8136408591071813e-06
+  },
+  "manifest": "f90026c705741b1d4704d375724a26e19a5e855377d3c6bd84e821defc9a9c98",
+  "original_measurements_verified": 54287185,
+  "prior_flow_audit_sha256": "9ded2b3095e22498de920be449651a9bdc0ecf2549e285c580eaa2d3b332fe47",
+  "prior_measurement_audit_sha256": "744b88fc6b43abe9bad766e9f2a85506c1f28841379b1b4070dfbac71d7b4259",
+  "qc_replay": {
+    "before_technical_screen": {
+      "empty array": 2,
+      "placebo outside scope": 63,
+      "screening only": 1
+    },
+    "candidates": 3427,
+    "outside_cohorts": 1186,
+    "replay_sha256": "1f472a37ba1204f034e6b5b439c78c9e57c9822da035f513191da25554009ef7",
+    "scope_sheet_columns": 3493,
+    "scope_sheet_histories": 429,
+    "status": "passed",
+    "units": 11
+  },
+  "recovery_independent": {
+    "candidate_columns": 371,
+    "column_matches_per_evaluation": 1,
+    "evaluations": 14,
+    "genes_per_evaluation": 11798,
+    "maximum_error": 9.592326932761353e-14
+  },
+  "replay_sha256": "7f7460173920474bc56ff37973344ba3caf5f0d472aa11f5289eceeb689ffb04",
+  "status": "passed"
+}

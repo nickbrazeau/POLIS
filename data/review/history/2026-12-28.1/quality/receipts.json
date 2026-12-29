@@ -1,0 +1,21 @@
+{
+  "manifests": {
+    "collection": "e90fc984c9dd46dc9b2cb383a5145277ef5f585f7121f537afce8a0963f9b766",
+    "first": "27e78871e3562034ecfdb3fc85860ff2659998f555f37744576b8690b1ffa0e8",
+    "linkage": "cd80ff8248c7bd3c01990708bd7dc03497f10b47ca3c5dc01a24957117460e71"
+  },
+  "printed": {
+    "J047": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4281383.1/PMC4281383.1.pdf",
+      "retrieved": "2026-12-28T13:49:16.754218+00:00",
+      "size": 764689,
+      "sha256": "a51801125a42a8a418eb013bdc7164a247cdc9f7e9a04f0adcd3816c731ac20c"
+    },
+    "J032": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3369564.1/PMC3369564.1.pdf",
+      "retrieved": "2026-12-28T13:49:17.427970+00:00",
+      "size": 159504,
+      "sha256": "7bd0d018fa80420977d2c49c4d57851f8775f958f1f5d4c852e35a6d722bd2c7"
+    }
+  }
+}

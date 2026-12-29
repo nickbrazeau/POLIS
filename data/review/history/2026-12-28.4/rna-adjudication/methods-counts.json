@@ -1,0 +1,588 @@
+{
+  "cohorts": {
+    "P0003": {
+      "frozen_selection": {
+        "arms": {
+          "intervention unknown": 19
+        },
+        "histories": 19,
+        "paired_rows": 330,
+        "rows": 349
+      },
+      "reasons": {
+        "additional reference": 19,
+        "flagged visit": 18,
+        "included": 349
+      },
+      "selected": {
+        "arms": {
+          "intervention unknown": 19
+        },
+        "histories": 19,
+        "paired_rows": 330,
+        "rows": 349
+      },
+      "selected_by_hour": {
+        "0": 19,
+        "101": 19,
+        "108": 18,
+        "118": 18,
+        "12": 17,
+        "125": 17,
+        "132": 18,
+        "142": 14,
+        "166": 16,
+        "22": 18,
+        "29": 14,
+        "36": 17,
+        "46": 18,
+        "5": 18,
+        "53": 18,
+        "60": 18,
+        "70": 17,
+        "77": 17,
+        "84": 19,
+        "94": 19
+      },
+      "selected_history_clean": {
+        "arms": {
+          "intervention unknown": 10
+        },
+        "histories": 10,
+        "paired_rows": 181,
+        "rows": 191
+      },
+      "source_histories": 19,
+      "source_rows": 386,
+      "technical": {
+        "geo_reuse_overlap": 386,
+        "id_hour_disagreements": 0,
+        "reuse_populated": {
+          "Medications": 0,
+          "study_group": 0,
+          "turbo_reatment": 0
+        },
+        "unique_cel_keys": 386
+      }
+    },
+    "P0004": {
+      "frozen_selection": {
+        "arms": {
+          "intervention unknown": 21
+        },
+        "histories": 21,
+        "paired_rows": 424,
+        "rows": 445
+      },
+      "reasons": {
+        "flagged visit": 37,
+        "included": 445
+      },
+      "selected": {
+        "arms": {
+          "intervention unknown": 21
+        },
+        "histories": 21,
+        "paired_rows": 424,
+        "rows": 445
+      },
+      "selected_by_hour": {
+        "-30": 21,
+        "10": 19,
+        "106": 21,
+        "114": 20,
+        "122": 19,
+        "130": 20,
+        "138": 20,
+        "146": 20,
+        "162": 21,
+        "170": 19,
+        "18": 20,
+        "2": 19,
+        "26": 19,
+        "34": 18,
+        "42": 15,
+        "50": 14,
+        "58": 21,
+        "66": 21,
+        "680": 21,
+        "74": 19,
+        "82": 19,
+        "90": 20,
+        "98": 19
+      },
+      "selected_history_clean": {
+        "arms": {
+          "intervention unknown": 4
+        },
+        "histories": 4,
+        "paired_rows": 88,
+        "rows": 92
+      },
+      "source_histories": 21,
+      "source_rows": 482,
+      "technical": {
+        "geo_reuse_overlap": 482,
+        "id_hour_disagreements": 0,
+        "reuse_populated": {
+          "Medications": 0,
+          "study_group": 0,
+          "turbo_reatment": 0
+        },
+        "unique_cel_keys": 482
+      }
+    },
+    "P0012": {
+      "frozen_selection": {
+        "arms": {
+          "combined release": 17
+        },
+        "histories": 17,
+        "paired_rows": 95,
+        "rows": 112
+      },
+      "reasons": {
+        "flagged visit": 4,
+        "included": 112,
+        "no reference": 3
+      },
+      "selected": {
+        "arms": {
+          "combined release": 17
+        },
+        "histories": 17,
+        "paired_rows": 95,
+        "rows": 112
+      },
+      "selected_by_hour": {
+        "0": 17,
+        "168": 14,
+        "24": 17,
+        "240": 15,
+        "336": 15,
+        "48": 17,
+        "72": 17
+      },
+      "selected_history_clean": {
+        "arms": {
+          "combined release": 13
+        },
+        "histories": 13,
+        "paired_rows": 75,
+        "rows": 88
+      },
+      "source_histories": 18,
+      "source_rows": 119,
+      "technical": {
+        "blocks": {
+          "A": {
+            "all_histories": 8,
+            "rows": 54,
+            "selected": {
+              "arms": {
+                "combined release": 8
+              },
+              "histories": 8,
+              "paired_rows": 45,
+              "rows": 53
+            }
+          },
+          "B": {
+            "all_histories": 10,
+            "rows": 65,
+            "selected": {
+              "arms": {
+                "combined release": 9
+              },
+              "histories": 9,
+              "paired_rows": 50,
+              "rows": 59
+            }
+          }
+        },
+        "paired_samples": 119,
+        "read_rows": 238,
+        "run_matches": 119
+      }
+    },
+    "P0101": {
+      "day0": 49,
+      "day0_and_day21": 47,
+      "day21": 48,
+      "day21_and_selected_late": 45,
+      "deposited_day21_equals_late": true,
+      "deposited_late": 48,
+      "dropped_late": 2,
+      "frozen_selection": {
+        "arms": {
+          "H5N1": 16,
+          "H5N1+AS03": 32
+        },
+        "histories": 48,
+        "paired_rows": 316,
+        "rows": 364
+      },
+      "geo_counts": {
+        "H5N1": 16,
+        "H5N1+AS03": 34
+      },
+      "immport_arrays": 384,
+      "immport_counts_AS03_plain": {
+        "Ethnicity": [
+          34,
+          16
+        ],
+        "Gender": [
+          34,
+          16
+        ],
+        "Race": [
+          34,
+          16
+        ]
+      },
+      "overlap": 46,
+      "reasons": {
+        "flagged reference": 8,
+        "flagged visit": 5,
+        "included": 364,
+        "no reference": 7
+      },
+      "selected": {
+        "arms": {
+          "H5N1": 16,
+          "H5N1+AS03": 32
+        },
+        "histories": 48,
+        "paired_rows": 316,
+        "rows": 364
+      },
+      "selected_boundary_reference_available": {
+        "boundary_day": 21,
+        "histories": 45,
+        "later_visits_with_boundary": {
+          "Day22": 42,
+          "Day24": 42,
+          "Day28": 42
+        }
+      },
+      "selected_by_hour": {
+        "0": 48,
+        "168": 47,
+        "24": 48,
+        "504": 45,
+        "528": 43,
+        "576": 43,
+        "672": 43,
+        "72": 47
+      },
+      "selected_equals_deposited_late": false,
+      "selected_history_clean": {
+        "arms": {
+          "H5N1": 15,
+          "H5N1+AS03": 28
+        },
+        "histories": 43,
+        "paired_rows": 286,
+        "rows": 329
+      },
+      "selected_late_equals_overlap": true,
+      "selected_late_visits": {
+        "arms": {
+          "H5N1": 16,
+          "H5N1+AS03": 30
+        },
+        "histories": 46,
+        "paired_rows": 129,
+        "rows": 129
+      },
+      "selected_without_late": 2,
+      "sensitivity_drop_histories": {
+        "arms": {
+          "H5N1+AS03": 2
+        },
+        "histories": 2,
+        "paired_rows": 6,
+        "rows": 8
+      },
+      "sensitivity_keep_histories": {
+        "arms": {
+          "H5N1": 16,
+          "H5N1+AS03": 30
+        },
+        "histories": 46,
+        "paired_rows": 310,
+        "rows": 356
+      },
+      "source_histories": 50,
+      "source_rows": 384,
+      "whole_blood_protocols": 384
+    },
+    "P0102": {
+      "deposit_counts": {
+        "Group 1 LAIV8-IIV5/AS03": 16,
+        "Group 2 LAIV8-IIV5": 13,
+        "Group 4 IIV8/AS03-IIV5/AS03": 15,
+        "Group 5 PBS-PBS": 9
+      },
+      "frozen_selection": {
+        "arms": {
+          "IIV8/AS03-IIV5/AS03": 14,
+          "LAIV8-IIV5": 13,
+          "LAIV8-IIV5/AS03": 15
+        },
+        "histories": 42,
+        "paired_rows": 246,
+        "rows": 288
+      },
+      "included_supplementary_name_matches": 308,
+      "internal_codes": {
+        "G01": "IIV8/AS03-IIV5/AS03",
+        "G02": "LAIV8-IIV5",
+        "G03": "LAIV8-IIV5/AS03"
+      },
+      "reasons": {
+        "flagged reference": 7,
+        "flagged visit": 6,
+        "included": 295
+      },
+      "selected": {
+        "arms": {
+          "IIV8/AS03-IIV5/AS03": 15,
+          "LAIV8-IIV5": 13,
+          "LAIV8-IIV5/AS03": 15
+        },
+        "histories": 43,
+        "paired_rows": 252,
+        "rows": 295
+      },
+      "selected_boundary_reference_available": {
+        "boundary_day": 85,
+        "histories": 43,
+        "later_visits_with_boundary": {
+          "Day 113": 41,
+          "Day 92": 42
+        }
+      },
+      "selected_by_hour": {
+        "0": 43,
+        "168": 41,
+        "2040": 43,
+        "2208": 42,
+        "2712": 41,
+        "696": 42,
+        "72": 43
+      },
+      "selected_history_clean": {
+        "arms": {
+          "IIV8/AS03-IIV5/AS03": 13,
+          "LAIV8-IIV5": 10,
+          "LAIV8-IIV5/AS03": 14
+        },
+        "histories": 37,
+        "paired_rows": 222,
+        "rows": 259
+      },
+      "source_all": 371,
+      "source_histories": 44,
+      "source_rows": 308,
+      "supplementary_name_alignment": {
+        "exact": 301,
+        "padding_only": 63,
+        "shift_by_one": 7
+      }
+    }
+  },
+  "edition_checked": "2026-12-28.3",
+  "inputs": {
+    "GSE102012": "4745e37c7903bb0d3f54ad1c47c4fe751df1c1ebe5b5ada3d6bc9c8af5e25808",
+    "GSE217770": "0102cda69b79e8df8fc153db8bb934d3c73b80acca0b2dc2da1816e0d7eb1698",
+    "GSE73072": "9d898ffe466660a781cf1d618c7afdcbaae5fd35a4750db6a4e84beeed228472",
+    "NCT01910519": "fc7129d26d92be5fc875af4f9cd22e2480e76fc911e3ebdacfb39a3ef81b8e0a",
+    "NCT02755948": "88279c9fc6d50b8e58d77f8c1a70e74351812975315a00d3229560454379ebce",
+    "NCT03300050": "042198d8b608b0b025c86e5ed08ede11f636ea5cb9733a78ccc0a98458475006",
+    "NCT04204993": "72080a7881dcbc6d4175f6ebc57485e2307d2900d07fb2c437cfee5bc6e65e5e",
+    "dee4-reuse": "56e4dea1a5fa22734e6dce58d2f3ef10b7a61bcc3e951ba29bdeb094f2f94b44",
+    "dee5-reuse": "479253263706aac45790e8214b8a6cf2a8f8bff58dcdfa7b2dfd7713459d7ff4",
+    "imperial-runs": "763f96c6f900cb5ccb29f22884e4a51b98b1c040f07eb6dd45a62c6c06aec1ec",
+    "imperial-sheet": "1dc65603f2e3c0c60631b354de2b455038c4145390c1bd7dd8b49afbe49015db",
+    "review-vax-s1.zip": "b4ab82c74ac444781a9d3b7e74b8d41a2bcbacf3a3165df442725ed1cd040366",
+    "vax-demographics": "d94aa8a9d446dc1ae9b179b4f7d1710fc8242ef658dd8ee379473c88efcf07dc",
+    "vax-design": "22b7223206039a4416277d4978ddf3722d9ea00b9a11451252398be91c2fd5cc",
+    "vax-mechanisticAssay": "71c14d92782cfb77faef6b4d7cbd93ab80bb32cebb4582fc00ac3c66190bfb71",
+    "vax-summary": "517cc62c6719524a6b118007cd508a0d36c548d72db30a41a3a5c009a5e61d5c"
+  },
+  "private_audit_sha256": "b8e457e1ff46ee396d02d84e5634c23ef097b208e24c1aeacbf1e4ff6bcf310e",
+  "registry": {
+    "NCT01910519": {
+      "baseline_including_any_total": [
+        35,
+        15,
+        50
+      ],
+      "enrollment": 50,
+      "flow": {
+        "COMPLETED": [
+          31,
+          15
+        ],
+        "NOT COMPLETED": [
+          4,
+          0
+        ],
+        "STARTED": [
+          35,
+          15
+        ]
+      },
+      "groups": [
+        "Influenza A (H5N1) Virus Monovalent Vaccine With AS03 Adjuvant",
+        "Influenza A (H5N1) Virus Monovalent Vaccine Without AS03 Adjuv"
+      ]
+    },
+    "NCT02755948": {
+      "baseline_including_any_total": [
+        41,
+        24,
+        10,
+        75
+      ],
+      "enrollment": 75,
+      "flow": {
+        "COMPLETED": [
+          41,
+          24,
+          10
+        ],
+        "NOT COMPLETED": [
+          0,
+          0,
+          0
+        ],
+        "STARTED": [
+          41,
+          24,
+          10
+        ]
+      },
+      "groups": [
+        "RSV A Memphis 37",
+        "Influenza A/California/04/2009-like (H1N1)",
+        "Influenza A/Belgium/4217/2015 (H3N2)"
+      ]
+    },
+    "NCT03300050": {
+      "baseline_including_any_total": [
+        20,
+        15,
+        5,
+        16,
+        10,
+        66
+      ],
+      "enrollment": 65,
+      "flow": {
+        "COMPLETED": [
+          17,
+          13,
+          2,
+          15,
+          9
+        ],
+        "NOT COMPLETED": [
+          3,
+          2,
+          3,
+          1,
+          1
+        ],
+        "Received All Scheduled Treatments": [
+          16,
+          13,
+          2,
+          15,
+          10
+        ],
+        "Received Treatment": [
+          19,
+          14,
+          3,
+          15,
+          10
+        ],
+        "STARTED": [
+          20,
+          15,
+          5,
+          16,
+          10
+        ]
+      },
+      "groups": [
+        "Group 1: cH8/1N1 LAIV and cH5/1N1 IIV + Adjuvant",
+        "Group 2: cH8/1N1 LAIV and cH5/1N1 IIV",
+        "Group 3: Placebo",
+        "Group 4: cH8/1N1 IIV + Adjuvant and cH5/1N1 IIV + Adjuvant",
+        "Group 5: Placebo"
+      ]
+    },
+    "NCT04204993": {
+      "baseline_including_any_total": [
+        20
+      ],
+      "enrollment": 20,
+      "flow": {
+        "COMPLETED": [
+          20
+        ],
+        "Group A": [
+          4
+        ],
+        "Group B": [
+          6
+        ],
+        "Group C": [
+          6
+        ],
+        "Group D": [
+          4
+        ],
+        "NOT COMPLETED": [
+          0
+        ],
+        "STARTED": [
+          20
+        ]
+      },
+      "groups": [
+        "Experimental: Influenza A"
+      ]
+    }
+  },
+  "total": {
+    "focused_rows": 1679,
+    "joined_rows": 3427,
+    "pairs": 2768,
+    "selected": {
+      "arms": {
+        "H5N1": 16,
+        "H5N1+AS03": 32,
+        "IIV8/AS03-IIV5/AS03": 15,
+        "LAIV8-IIV5": 13,
+        "LAIV8-IIV5/AS03": 15,
+        "antibiotic": 15,
+        "cohort only": 41,
+        "combined release": 17,
+        "comparison": 11,
+        "intervention unknown": 40,
+        "no antibiotic": 17,
+        "prior vaccine": 11,
+        "seasonal vaccine": 164
+      },
+      "histories": 407,
+      "paired_rows": 2768,
+      "rows": 3175
+    },
+    "technical_rows": 987
+  }
+}

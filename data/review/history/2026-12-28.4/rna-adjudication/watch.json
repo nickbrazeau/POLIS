@@ -1,0 +1,950 @@
+{
+  "edition": "2026-12-28.4",
+  "parent": "2b02dcb529374a1f49f5c88397c2e5fb9d607d2df6ee575ddea835fbf18ae1cf",
+  "review_date": "2026-12-28",
+  "sources": {
+    "CVIA-Prot_000": {
+      "digest": "08aa1bf26afea7647f157866d8606e9fa6e44679edf30a8c74c91c3879213848",
+      "facts": {
+        "bytes": 2338208
+      },
+      "kind": "document",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/50/NCT03300050/Prot_000.pdf"
+    },
+    "CVIA-SAP_001": {
+      "digest": "8470a1779e4f55345e6adde23e5a7385c51c0af7043885603da60cc3e3d38e26",
+      "facts": {
+        "bytes": 4237888
+      },
+      "kind": "document",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/50/NCT03300050/SAP_001.pdf"
+    },
+    "E-MTAB-13038": {
+      "digest": "2f27966e8931e83cc9df71a64683cfe7c42c94b7d8428339ab1c34096cea727e",
+      "facts": {
+        "registrations": [
+          "NCT02755948",
+          "NCT04204993"
+        ]
+      },
+      "kind": "biostudies",
+      "url": "https://www.ebi.ac.uk/biostudies/api/v1/studies/E-MTAB-13038"
+    },
+    "E-MTAB-13041": {
+      "digest": "b9fb0e1b449baab96f69d42bd935f8d82321da6c1d36d5eda5997115c2d25004",
+      "facts": {
+        "registrations": []
+      },
+      "kind": "biostudies",
+      "url": "https://www.ebi.ac.uk/biostudies/api/v1/studies/E-MTAB-13041"
+    },
+    "GSE102012": {
+      "digest": "4745e37c7903bb0d3f54ad1c47c4fe751df1c1ebe5b5ada3d6bc9c8af5e25808",
+      "facts": {
+        "histories": {
+          "H5N1": 16,
+          "H5N1+AS03": 34
+        },
+        "publications": [
+          "34174187"
+        ],
+        "reference": {
+          "H5N1": 16,
+          "H5N1+AS03": 33
+        },
+        "samples": 384,
+        "updated": [
+          "Sep 25 2021"
+        ],
+        "visits": {
+          "Day0": {
+            "H5N1": 16,
+            "H5N1+AS03": 33
+          },
+          "Day1": {
+            "H5N1": 16,
+            "H5N1+AS03": 34
+          },
+          "Day21": {
+            "H5N1": 16,
+            "H5N1+AS03": 32
+          },
+          "Day22": {
+            "H5N1": 16,
+            "H5N1+AS03": 31
+          },
+          "Day24": {
+            "H5N1": 14,
+            "H5N1+AS03": 32
+          },
+          "Day28": {
+            "H5N1": 16,
+            "H5N1+AS03": 29
+          },
+          "Day3": {
+            "H5N1": 15,
+            "H5N1+AS03": 34
+          },
+          "Day7": {
+            "H5N1": 16,
+            "H5N1+AS03": 34
+          }
+        }
+      },
+      "kind": "geo",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE102nnn/GSE102012/matrix/GSE102012_series_matrix.txt.gz"
+    },
+    "GSE107990": {
+      "digest": "9d80a1975bea49e916b8acb5d288a298366fb7f1d2f6865b8283f9bdc2c3f303",
+      "facts": {
+        "publications": [
+          "30405641"
+        ],
+        "samples": 671,
+        "updated": [
+          "Sep 08 2021"
+        ]
+      },
+      "kind": "geo",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE107nnn/GSE107990/matrix/GSE107990_series_matrix.txt.gz"
+    },
+    "GSE120717": {
+      "digest": "b3dd85cf5a74c627b5cda5bd93089082e154e3d63a76083b377f8ac43e0daec7",
+      "facts": {
+        "publications": [
+          "31491384"
+        ],
+        "samples": 106,
+        "updated": [
+          "Feb 25 2021"
+        ]
+      },
+      "kind": "geo",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE120nnn/GSE120717/matrix/GSE120717_series_matrix.txt.gz"
+    },
+    "GSE120718": {
+      "digest": "ea5ad3e7d6e95b9d723e1980b39099399c72a02228a43c99c06fda4556c4abb0",
+      "facts": {
+        "publications": [
+          "31491384"
+        ],
+        "samples": 54,
+        "updated": [
+          "Feb 25 2021"
+        ]
+      },
+      "kind": "geo",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE120nnn/GSE120718/matrix/GSE120718_series_matrix.txt.gz"
+    },
+    "GSE217770": {
+      "digest": "0102cda69b79e8df8fc153db8bb934d3c73b80acca0b2dc2da1816e0d7eb1698",
+      "facts": {
+        "histories": {
+          "1": 16,
+          "2": 13,
+          "4": 15,
+          "5": 9
+        },
+        "publications": [
+          "36496417"
+        ],
+        "samples": 371,
+        "updated": [
+          "Dec 14 2022"
+        ]
+      },
+      "kind": "geo",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE217nnn/GSE217770/matrix/GSE217770_series_matrix.txt.gz"
+    },
+    "GSE61754": {
+      "digest": "b321800b0496c812eb9073d654133f20316b5b7fa394cf7ec52410dc490f51e2",
+      "facts": {
+        "publications": [
+          "25345603"
+        ],
+        "samples": 88,
+        "updated": [
+          "Aug 13 2018"
+        ]
+      },
+      "kind": "geo",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE61nnn/GSE61754/matrix/GSE61754_series_matrix.txt.gz"
+    },
+    "GSE73072": {
+      "digest": "9d898ffe466660a781cf1d618c7afdcbaae5fd35a4750db6a4e84beeed228472",
+      "facts": {
+        "arm_fields": [],
+        "publications": [
+          "26801061"
+        ],
+        "records": {
+          "DEE4": 19,
+          "DEE5": 21
+        },
+        "samples": 2886,
+        "updated": [
+          "Feb 23 2023"
+        ]
+      },
+      "kind": "geo",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE73nnn/GSE73072/matrix/GSE73072_series_matrix.txt.gz"
+    },
+    "NCT00993083": {
+      "digest": "890461c12d4f3962f44fe0b917fd34c1f75106bdd878f831c67cc71f562af98e",
+      "facts": {
+        "enrolled": 27,
+        "type": "ACTUAL",
+        "updated": "2011-08-11"
+      },
+      "kind": "trial",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT00993083?fields=IdentificationModule,DesignModule,StatusModule,ReferencesModule,ArmsInterventionsModule,ParticipantFlowModule,BaselineCharacteristicsModule,DocumentSection"
+    },
+    "NCT01910519": {
+      "digest": "5d71f4a0fa7375eefaad46192fb83f8c1ab065c2e59b2b5cb0ac04bd0292b431",
+      "facts": {
+        "COMPLETED": [
+          31,
+          15
+        ],
+        "NOT COMPLETED": [
+          4,
+          0
+        ],
+        "STARTED": [
+          35,
+          15
+        ],
+        "at_risk": [
+          [
+            35,
+            15
+          ],
+          [
+            35,
+            15
+          ]
+        ],
+        "attrition": {
+          "Adverse Event": [
+            2,
+            0
+          ],
+          "Withdrawal by Subject": [
+            2,
+            0
+          ]
+        },
+        "baseline_by_group_and_total": [
+          35,
+          15,
+          50
+        ],
+        "enrolled": 50,
+        "outcome_denominators": [
+          [
+            35,
+            15
+          ],
+          [
+            35,
+            15
+          ],
+          [
+            35,
+            15
+          ],
+          [
+            35,
+            15
+          ],
+          [
+            35,
+            15
+          ],
+          [
+            35,
+            15
+          ],
+          [
+            35,
+            15
+          ],
+          [
+            35,
+            15
+          ],
+          [
+            35,
+            15
+          ],
+          [
+            35,
+            15
+          ]
+        ],
+        "type": "ACTUAL",
+        "updated": "2019-02-12"
+      },
+      "kind": "trial",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT01910519?fields=IdentificationModule,DesignModule,StatusModule,ReferencesModule,ArmsInterventionsModule,ParticipantFlowModule,BaselineCharacteristicsModule,DocumentSection,OutcomeMeasuresModule,AdverseEventsModule"
+    },
+    "NCT02154061": {
+      "digest": "6138107538bebded4cd06000dcd13f4bbfe6864674c72095a51cb2d57cc15b08",
+      "facts": {
+        "STARTED": [
+          16,
+          17
+        ],
+        "enrolled": 33,
+        "type": "ACTUAL",
+        "updated": "2018-08-15"
+      },
+      "kind": "trial",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT02154061?fields=IdentificationModule,DesignModule,StatusModule,ReferencesModule,ArmsInterventionsModule,ParticipantFlowModule,BaselineCharacteristicsModule,DocumentSection"
+    },
+    "NCT02755948": {
+      "digest": "2554b54248ef90036a285cfd0ca915b1a0eafdd15ad793940a6ba3fbea126e30",
+      "facts": {
+        "STARTED": [
+          41,
+          24,
+          10
+        ],
+        "enrolled": 75,
+        "type": "ACTUAL",
+        "updated": "2024-12-06"
+      },
+      "kind": "trial",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT02755948?fields=IdentificationModule,DesignModule,StatusModule,ReferencesModule,ArmsInterventionsModule,ParticipantFlowModule,BaselineCharacteristicsModule,DocumentSection"
+    },
+    "NCT02755948-protocol": {
+      "digest": "36aad7599a4025c9773b4bb98e2f000ad453518af58214352f740d6dfb8da8d6",
+      "facts": {
+        "bytes": 885935
+      },
+      "kind": "document",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/48/NCT02755948/Prot_SAP_000.pdf"
+    },
+    "NCT03266237": {
+      "digest": "a238a6fece8a161127e8dd1296398c59e7e6cbfbdc36a11aaef43ea6f5f29745",
+      "facts": {
+        "enrolled": 240,
+        "type": "ACTUAL",
+        "updated": "2017-08-30"
+      },
+      "kind": "trial",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT03266237?fields=IdentificationModule,DesignModule,StatusModule,ReferencesModule,ArmsInterventionsModule,ParticipantFlowModule,BaselineCharacteristicsModule,DocumentSection"
+    },
+    "NCT03300050": {
+      "digest": "d539cd9000d5933f3f4c0e9f34a141d193b7e8925bed9658c0f987381a88c346",
+      "facts": {
+        "Received Treatment": [
+          19,
+          14,
+          3,
+          15,
+          10
+        ],
+        "STARTED": [
+          20,
+          15,
+          5,
+          16,
+          10
+        ],
+        "baseline_by_group_and_total": [
+          20,
+          15,
+          5,
+          16,
+          10,
+          66
+        ],
+        "enrolled": 65,
+        "type": "ACTUAL",
+        "updated": "2021-02-21"
+      },
+      "kind": "trial",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT03300050?fields=IdentificationModule,DesignModule,StatusModule,ReferencesModule,ArmsInterventionsModule,ParticipantFlowModule,BaselineCharacteristicsModule,DocumentSection"
+    },
+    "NCT04204993": {
+      "digest": "9d3c663feed5c6ea6f12c1bec281925af7e492f4839c1fa5d8a97e99bc55de69",
+      "facts": {
+        "STARTED": [
+          20
+        ],
+        "enrolled": 20,
+        "type": "ACTUAL",
+        "updated": "2023-08-21"
+      },
+      "kind": "trial",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT04204993?fields=IdentificationModule,DesignModule,StatusModule,ReferencesModule,ArmsInterventionsModule,ParticipantFlowModule,BaselineCharacteristicsModule,DocumentSection"
+    },
+    "NCT04204993-protocol": {
+      "digest": "7eb94514a7e02df0ea43e3485b56c0c2d67b9f0b2a76dd0fef5fd840b2b17425",
+      "facts": {
+        "bytes": 863295
+      },
+      "kind": "document",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/93/NCT04204993/Prot_SAP_000.pdf"
+    },
+    "PMC10208202": {
+      "digest": "74da63072b4a82e019c5c90c02d95c89a2674ae2f5833f9dcae56ef75f15d45b",
+      "facts": {
+        "files": 7
+      },
+      "kind": "inventory",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC10208202."
+    },
+    "PMC10317018": {
+      "digest": "7be48ba3874738ab281852536e08ab44fd1f270f5fe7a70da17914a51d08d9f4",
+      "facts": {
+        "files": 18
+      },
+      "kind": "inventory",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC10317018."
+    },
+    "PMC11154122": {
+      "digest": "95738b96e62c62be255344a73d3f63b06cf9c84d6f6bec8a3f9651269d578ab6",
+      "facts": {
+        "files": 9
+      },
+      "kind": "inventory",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC11154122."
+    },
+    "PMC11608262": {
+      "digest": "4961c48f8d9e17abaac520c0ce826ba33aacb06e92d2d678e970877ff7a14876",
+      "facts": {
+        "files": 17
+      },
+      "kind": "inventory",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC11608262."
+    },
+    "PMC12158788": {
+      "digest": "af3311d65192901dcb0e75e9bf101c4478d6ac3f18207cb22825cc2c4cf4a8ab",
+      "facts": {
+        "files": 3
+      },
+      "kind": "inventory",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC12158788."
+    },
+    "PMC12644894": {
+      "digest": "86c12fd866c830d6ad733ea36058692012df621451c70c6516c368843ebe70f4",
+      "facts": {
+        "files": 16
+      },
+      "kind": "inventory",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC12644894."
+    },
+    "PMC13375583": {
+      "digest": "85bda6a0f5b652b1dd7ead99e6b99d1b730261f84f5754a1d092a3d5802d516e",
+      "facts": {
+        "files": 25
+      },
+      "kind": "inventory",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC13375583."
+    },
+    "PMC13611591": {
+      "digest": "0433a5197c5f5c61dba1b9a757feb5ca6e408bddc5ef7e4efa4f3a61070e833b",
+      "facts": {
+        "files": 11
+      },
+      "kind": "inventory",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC13611591."
+    },
+    "PMC4722633": {
+      "digest": "03d55972c0cd8f19e90522b5f8b1dcfdfdce18d0496687b91c3ccc253884ffcf",
+      "facts": {
+        "files": 14
+      },
+      "kind": "inventory",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC4722633."
+    },
+    "PMC4771939": {
+      "digest": "ad6986c995cdc06d26c88d7386ea016d6dcfd133a7071c7384c7fbad99a26f99",
+      "facts": {
+        "files": 7
+      },
+      "kind": "inventory",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC4771939."
+    },
+    "PMC6200745": {
+      "digest": "0c77d1c8d89d6c11dbd64f1521361b2a7b9caf91a000da54af0a863ada247451",
+      "facts": {
+        "files": 14
+      },
+      "kind": "inventory",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC6200745."
+    },
+    "PMC6298190": {
+      "digest": "e1d541796772ad8654aecbbbf17a3fed4f893d6700a231135ca78c2996a08090",
+      "facts": {
+        "files": 11
+      },
+      "kind": "inventory",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC6298190."
+    },
+    "PMC6928577": {
+      "digest": "66e3e14a6fc013dd3e3ab641ec1d6f024c7c44595dc161605c79b3d24a59d7dc",
+      "facts": {
+        "files": 17
+      },
+      "kind": "inventory",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC6928577."
+    },
+    "PMC7772752": {
+      "digest": "286965a7c180cd33a865f5c2daf383f8c0bdada026fe3a4c0e7c35c5bee4da22",
+      "facts": {
+        "files": 12
+      },
+      "kind": "inventory",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC7772752."
+    },
+    "PMC7888560": {
+      "digest": "e67ebc2263795bee050afdee1b00c5614ab911ce6994400e65589306acca1b78",
+      "facts": {
+        "files": 14
+      },
+      "kind": "inventory",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC7888560."
+    },
+    "PMC8316438": {
+      "digest": "b27ed7cb2199d53e3ed574e327e15c00bd3180cdcebb3a580a683bede37d46e1",
+      "facts": {
+        "files": 3
+      },
+      "kind": "inventory",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC8316438."
+    },
+    "PMC8761119": {
+      "digest": "efa4fa7eb1d547330316aae4a49544857e7716f43c2aeaa03226f4a0c3b6559c",
+      "facts": {
+        "files": 3
+      },
+      "kind": "inventory",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC8761119."
+    },
+    "PMC8828479": {
+      "digest": "36f6f0f0ce6c9e5cfa90a6f7278da08884fe5f0dadc6ed4f011c7107c19142f9",
+      "facts": {
+        "files": 31
+      },
+      "kind": "inventory",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC8828479."
+    },
+    "PMC9235355": {
+      "digest": "2312a72cd8830fb1eeae7f7484ff49361fc7c4507775d4c14e96f1a6ad1e3bbf",
+      "facts": {
+        "files": 5
+      },
+      "kind": "inventory",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC9235355."
+    },
+    "PMC9741632": {
+      "digest": "a0f13c9306433809cf714c17b7fc2516c241e476ca1d488f25531161fef938e8",
+      "facts": {
+        "files": 14
+      },
+      "kind": "inventory",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC9741632."
+    },
+    "SDY2354-demographics": {
+      "digest": "57716b523ec2b08b1887fb1a0c03edef863c199d5a12c22662d1d8c97c1b871d",
+      "facts": {},
+      "kind": "immport",
+      "url": "https://www.immport.org/data/query/ui/subject/demographics/SDY2354"
+    },
+    "SDY2354-design": {
+      "digest": "716ef11ff0f33e763a7725005c9dea024d8ca2ae4eac67d4d6f95cd151f44831",
+      "facts": {},
+      "kind": "immport",
+      "url": "https://www.immport.org/data/query/ui/study/design/SDY2354"
+    },
+    "SDY2354-summary": {
+      "digest": "ff4b38d41c19b9035d10e72c91ddae4fded2d0ac34c66e48ba33f634c1d83d37",
+      "facts": {
+        "archive_total": 181
+      },
+      "kind": "immport",
+      "url": "https://www.immport.org/data/query/ui/study/summary/SDY2354"
+    },
+    "SDY2509-demographics": {
+      "digest": "4e60f5d2cf3358047a56a95e652d4c348c59f0c802b6bf03e89c55f89f9b0d06",
+      "facts": {},
+      "kind": "immport",
+      "url": "https://www.immport.org/data/query/ui/subject/demographics/SDY2509"
+    },
+    "SDY2509-design": {
+      "digest": "c3672c7ff1ce2a737e0a1f6fafe563ae27d7422db7e18907a9106d6b01c9567c",
+      "facts": {},
+      "kind": "immport",
+      "url": "https://www.immport.org/data/query/ui/study/design/SDY2509"
+    },
+    "SDY2509-summary": {
+      "digest": "54a855b27e7e2ac6c78b6fa52c965439ace3d8cf5cd27874b65b7c5b9f1ded01",
+      "facts": {
+        "archive_total": 40
+      },
+      "kind": "immport",
+      "url": "https://www.immport.org/data/query/ui/study/summary/SDY2509"
+    },
+    "dee4-reuse": {
+      "digest": "56e4dea1a5fa22734e6dce58d2f3ef10b7a61bcc3e951ba29bdeb094f2f94b44",
+      "facts": {
+        "populated": {
+          "Medications": 0,
+          "study_group": 0,
+          "turbo_reatment": 0
+        },
+        "rows": 386
+      },
+      "kind": "reuse",
+      "url": "https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/resolve/main/meta/GSE73072_H1N1_DEE4_meta.csv"
+    },
+    "dee5-reuse": {
+      "digest": "479253263706aac45790e8214b8a6cf2a8f8bff58dcdfa7b2dfd7713459d7ff4",
+      "facts": {
+        "populated": {
+          "Medications": 0,
+          "study_group": 0,
+          "turbo_reatment": 0
+        },
+        "rows": 482
+      },
+      "kind": "reuse",
+      "url": "https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M/resolve/main/meta/GSE73072_H3N2_DEE5_meta.csv"
+    },
+    "dream-access": {
+      "digest": "213223cd1a8f126b7bebdfa00d7af19ab26d647c97b8a92b03aa639136adb9c3",
+      "facts": {
+        "canDownload": false,
+        "canPublicRead": false,
+        "canView": false,
+        "isEntityOpenData": false
+      },
+      "kind": "permission",
+      "url": "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn6043449/permissions"
+    },
+    "dream-data": {
+      "digest": "fe7aeb472a34eb18e67ad07105967eec710158f706968a2c375d044253382ff0",
+      "facts": {
+        "assignment_field": true,
+        "modified": "2016-07-20T17:44:25.965Z",
+        "split": {
+          "DEE4X H1N1": [
+            12,
+            7
+          ],
+          "DEE5 H3N2": [
+            13,
+            8
+          ]
+        },
+        "study_table": {
+          "DEE4X H1N1": [
+            19,
+            0.0
+          ],
+          "DEE5 H3N2": [
+            21,
+            66.7
+          ]
+        }
+      },
+      "kind": "wiki",
+      "url": "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn5647810/wiki/399110"
+    },
+    "dream-files": {
+      "digest": "ff95cf2ec71034c7c32f79487219dd56cac5f2177abb2e53c317968f4650cce9",
+      "facts": {
+        "clinical_file": true,
+        "holdout_folder": true,
+        "modified": "2016-07-19T04:06:49.351Z"
+      },
+      "kind": "wiki",
+      "url": "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn5647810/wiki/399117"
+    },
+    "dream-holdout": {
+      "digest": "213223cd1a8f126b7bebdfa00d7af19ab26d647c97b8a92b03aa639136adb9c3",
+      "facts": {
+        "canDownload": false,
+        "canPublicRead": false,
+        "canView": false,
+        "isEntityOpenData": false
+      },
+      "kind": "permission",
+      "url": "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn6613428/permissions"
+    },
+    "imperial-blood": {
+      "digest": "87d8f45ca6f3e3b842ba9f9377ab1e455345145e0055e2e9b4dd5f2990e8004c",
+      "facts": {
+        "histories": 19,
+        "rows": 146,
+        "samples": 146,
+        "specimen": "blood",
+        "trial_fields": []
+      },
+      "kind": "sdrf",
+      "url": "https://www.ebi.ac.uk/biostudies/files/E-MTAB-13041/E-MTAB-13041.sdrf.txt"
+    },
+    "imperial-project": {
+      "digest": "dea3aa25077c0c6a950a73f63b65abde48f857827284819505ae0ac7f63717f0",
+      "facts": {
+        "PRIMARY_ID": "PRJEB62868",
+        "SECONDARY_ID": "ERP148001",
+        "SUBMITTER_ID": "E-MTAB-13038"
+      },
+      "kind": "project",
+      "url": "https://www.ebi.ac.uk/ena/browser/api/xml/ERP148001"
+    },
+    "imperial-runs": {
+      "digest": "659bb4754b77dcba7cad101aee5af1ae5423d065085185cda7bca4dc065cfe16",
+      "facts": {
+        "dated": 0,
+        "rows": 119,
+        "samples": 119
+      },
+      "kind": "ena",
+      "url": "https://www.ebi.ac.uk/ena/portal/api/filereport?accession=ERP148001&result=read_run&fields=study_accession,sample_accession,secondary_sample_accession,experiment_accession,run_accession,sample_alias,experiment_alias,run_alias,library_name,collection_date,first_public,last_updated,center_name&format=tsv"
+    },
+    "imperial-sheet": {
+      "digest": "1dc65603f2e3c0c60631b354de2b455038c4145390c1bd7dd8b49afbe49015db",
+      "facts": {
+        "dated": 0,
+        "histories": 18,
+        "rows": 238,
+        "samples": 119,
+        "trial_fields": []
+      },
+      "kind": "sdrf",
+      "url": "https://www.ebi.ac.uk/biostudies/files/E-MTAB-13038/E-MTAB-13038.sdrf.txt"
+    },
+    "papers-anchor": {
+      "digest": "17580d7abca8dec2d473bfbb1cfbd54c445215597c6abe67608f603e06e18327",
+      "facts": {
+        "items": {
+          "MED:22441650": "778595596819bbc620583336c3376e07a28a94d6cc9eb4e17ae8dc2951c28dca",
+          "MED:25345603": "ee93004ba0e88cd3cc5589853a23c8c946657bdc3562786646e7079f836f0c2f",
+          "MED:26801061": "e5fe6e794161612e5685efad42a99f58a9cf06c4722d46995bb631a862fdae9e",
+          "MED:26933666": "7bed2a2c3d4db09dd0599efd90fc52b4da2d11441fb37a021335642c77c4f59e",
+          "MED:30356117": "75ab5ed84f3300a80961467fe022e6cdbda584f4b02eb69820d44aec6abb947f",
+          "MED:30405641": "b1c031adc666389749ff9bfee3d8e65121aa04da80ada51311283c26c98baa57",
+          "MED:31491384": "2422e6337b6abd7cfc7a3929b4b1a139f88fbb6388d256f2105f7331f96943cf",
+          "MED:31630990": "87e5715c434e8c4f1e08766881e627d88da703c939faf2023ac28257e59d8aac",
+          "MED:32661157": "6156bf07e81835f07044f9e52f92f40ec3cd9d5b018d6b26498be51a490f854c",
+          "MED:33288923": "8f33b78c2d4b6b870ee28f9326f5a50d09fbfc70322f377efcee6376d863e44f",
+          "MED:33503432": "7806493a4206b082cd1705c593f232483285b124187b9d179c68a93742a810f8",
+          "MED:34174187": "ce7c40caeef9a3335eb8de80c7863aefd6dcb81f2136ea01553fb8fb9dda801d",
+          "MED:34471863": "cbcd8da224126d10774daa04c45dd7d294a4b3fd099ccd53410445e22e15503d",
+          "MED:35759279": "76546defad8a1d01277ae92461ae0a67fb1fde1ace3c45e1d2522b52a7f52638",
+          "MED:36496417": "984f555fae74aea84a85665398cf15988cb0006eebe82bf0609982893ec1a9ab",
+          "MED:39747435": "f786c6fb393617014f5563ac32d95782ea249523abb496191e966eb97897a7a9",
+          "MED:42277039": "f376924645c45192d5459845fa97f3a18f0de98626b9519b8ea33cd207db40b7",
+          "MED:42387215": "91717e315211a70ca9d63fa14c21cf04fc293084811828677dc7ff1f4357e343",
+          "MED:42797613": "311ee892b8f9c2fc6a6c29a5456fec428d49b9d3e54551aa8fb31a85f6b4de16"
+        }
+      },
+      "kind": "literature",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+%28EXT_ID%3A26801061+OR+EXT_ID%3A30356117+OR+EXT_ID%3A26933666+OR+EXT_ID%3A25345603+OR+EXT_ID%3A22441650+OR+EXT_ID%3A42387215+OR+EXT_ID%3A30405641+OR+EXT_ID%3A34471863+OR+EXT_ID%3A34174187+OR+EXT_ID%3A36496417+OR+EXT_ID%3A31491384+OR+EXT_ID%3A31630990+OR+EXT_ID%3A39747435+OR+EXT_ID%3A42797613+OR+EXT_ID%3A32661157+OR+EXT_ID%3A33503432+OR+EXT_ID%3A42277039+OR+EXT_ID%3A35759279+OR+EXT_ID%3A33288923%29&format=json&resultType=core&pageSize=250&cursorMark=%2A"
+    },
+    "papers-bridge": {
+      "digest": "14114195998f39c89f2238dce04809039f5ff92824985f9a53cade47068da6c3",
+      "facts": {
+        "items": {
+          "MED:36778336": "349fa65800f4813cece0938b356d7772831bb7642da732fa197351b3331f013e"
+        }
+      },
+      "kind": "literature",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+EXT_ID%3A36778336&format=json&resultType=core&pageSize=250&cursorMark=%2A"
+    },
+    "papers-cvia": {
+      "digest": "6ee9fa54b5a30bc26db1e582ab35631dc25b82084e1cc228bd9a6b860e50963f",
+      "facts": {
+        "items": {
+          "MED:29449842": "ccf84fe96136c7a7d191a88fa72e157b6e29b09a073eb3d86f08c72240a265ec",
+          "MED:30715353": "42e5021a07d2630044fd617ef9ab87893a59cd75d16702fcc9ce986ffe5c4a62",
+          "MED:30715361": "03739520da6780a70796e8e77f0057f50c5a3a2901554b01b883116cf7e4659b",
+          "MED:31105689": "3b10e1173b873affb7872d6d43659860c02d281118b589880f4a7820bee3f3b7",
+          "MED:31497029": "35c75a07885aafbb3d5ca3baedf017bcbd3c68c71fabd5e228ad4ed4421359dd",
+          "MED:31630990": "87e5715c434e8c4f1e08766881e627d88da703c939faf2023ac28257e59d8aac",
+          "MED:31839997": "12b23ec74f6cfbd5eac6ef7159961681520c7ab3f55ddf14e47d562d60f0206e",
+          "MED:32387642": "22501906eafb2328dbdeec294727a1e8409842e8702668c536a2bc834f750963",
+          "MED:32392457": "eeda674f752a7e1f660a5cd1491425ba23dc4068cb505a45175fa2ba2459e425",
+          "MED:32601336": "027dacbd358fc44333ee523d51f2f4fc9778874fe3da9889349945adb0ace678",
+          "MED:32640619": "23ad6537085cc7c4617c8d552d8a7c29027a24071f658fc836726f858b80ae3c",
+          "MED:32962304": "0fa639fe55d209bd812a66e9f23eebcaec65ee5ede5c7f6b638c680453ca77f9",
+          "MED:33030353": "bd3b7e41859566b7f8584fab48e54759004c390bc3e7e1e133f24d85e49a527a",
+          "MED:33092070": "7dcb60ed2785975705bca1b8d123059a31b58db9dd50dc6549ab58d0816e2146",
+          "MED:33096040": "edd159ed34cf0c4619eed05a63f4a29011cd53e822455ac4d6ecd13cb4525032",
+          "MED:33288923": "8f33b78c2d4b6b870ee28f9326f5a50d09fbfc70322f377efcee6376d863e44f",
+          "MED:33440898": "052f5780012ff431fd99064a2626a6e02501d05c9c03970f533a1e914f953c82",
+          "MED:33562627": "f52fd575ac8f78bbe25045b6527cd0ad79cf0d8fb611c9452349b3eac98e1eaa",
+          "MED:34073996": "a8c25b1afbcd1314fe00f9a9731e14d1284e629ce7979c1da8621dadef060b2b",
+          "MED:34416408": "e0711cb0d6420eec1c8d19f3aa43fb8045452b6355dcf702ad9be44dfb949c46",
+          "MED:34942633": "3411b46bdca9fe274e4e24ff39a4ea1641b5191f741651bdc35c345e5481fd79",
+          "MED:34999208": "3391599d1fc95d4aa3757bbefa0adfad2f232ab65c1a38c3e35789f5c5e868a7",
+          "MED:35594401": "44c133df706e36aa578b906b133c3fde87e4db3a6c7020e6a85125d2425694ee",
+          "MED:35663997": "10fd7c8dade7f900c6a63ad89473553100ce3c8496010ac4be68c9a19bf7e159",
+          "MED:36016306": "049f41ca328fe68ca2e69c0db831fc04fe33ab861d9c44a776c0aec38b8c6690",
+          "MED:36297419": "40b50f3900fb8b07b277c4866bb651f0c297455b99e429f24f6965f4a91a3609",
+          "MED:36325349": "4c526860f1dd68f79586aa7daa0a3759eda5c3ce9527d39aec11492f607b38cd",
+          "MED:36496417": "984f555fae74aea84a85665398cf15988cb0006eebe82bf0609982893ec1a9ab",
+          "MED:36533948": "ad230396002966061f7953e0957247ea4fa85689b87c3173a11038d0f5b62df4",
+          "MED:37871218": "1ee003fde780d48da71b3b594315e02a9a0feca9b38fb52a918d72f1b1068d8a",
+          "MED:37928529": "29ec67d25df85b19f1db380dbed7b008e0e29ed511f81d65c7c46a7be2efb2e4",
+          "MED:37967533": "97730febbca5440fdb30831f1cb0c168ef73326e37cc883ed294aeeb316bc172",
+          "MED:38513364": "c5515361f3be00edb5e80d9c9b68e018c561ef0b050f5e3002a2606a28652164",
+          "MED:38788629": "8bdf20083eb1ec8210e691388b39bdd96b7b78404367bff3f95d83d25a672d17",
+          "MED:38805853": "b0ed95dfd3f894b4ef27b3108bc0fe5938ab005328fefe13a4ded15fedead0ee",
+          "MED:39185745": "a096196ed79faa976fa328f6291827870ff1597343f971140288a57813c2c0b7",
+          "MED:39908344": "6666676626f70be16c60b50ac626f18f133bb2dad4d48b6876e0ce0b30c12e28",
+          "MED:39937865": "e6ab20543a894a87f914ff3804be3c8e467fa7641df03067bf9de8a33357156d",
+          "MED:40132593": "6fad580689bd33fafd888b79bc9d9ca3d78f4d1702fe6941bf1bedd20efe8b97",
+          "MED:41656902": "2135c97301b4207667361c130ee8d7d1cbd47630a0c3ef24b38c659fdf32cf6c",
+          "MED:42541079": "79bb52972fb915d775d445850deabeabe4f16b404acccbbdb8bbe8064025fa97",
+          "PMC:PMC13898827": "ba16e0774b42ea8355d331274a2e457046ce361a5507c644ae30fd87b898b5f7",
+          "PPR:PPR515801": "59a9d24c8cbb8c0c44b1272a605aaaa37bd37c6c0f73ad0f8a78c0b9d566ed5a",
+          "PPR:PPR610771": "084537e71d5c315a896224ce15bef8ed7209f721a25f37b711c962b90ebabdce"
+        }
+      },
+      "kind": "literature",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22NCT03300050%22+OR+%22CVIA+057%22+OR+%22GSE217770%22&format=json&resultType=core&pageSize=250&cursorMark=%2A"
+    },
+    "papers-duke": {
+      "digest": "3c978ee50e1e1cffc77f52f414d408a94dc02cc4807ce6e60efa6f916072a9ed",
+      "facts": {
+        "items": {
+          "MED:26801061": "e5fe6e794161612e5685efad42a99f58a9cf06c4722d46995bb631a862fdae9e",
+          "MED:26933666": "7bed2a2c3d4db09dd0599efd90fc52b4da2d11441fb37a021335642c77c4f59e",
+          "MED:29898768": "94533843ff533b0428fbe8fb6a8700a0e1c0a64a15ce57b351f4dfea93ed5bbd",
+          "MED:30356117": "75ab5ed84f3300a80961467fe022e6cdbda584f4b02eb69820d44aec6abb947f",
+          "MED:30619110": "81cab8d90609669294b6e72e42edda6ab916a625cb1f788d972688fc20ac1320",
+          "MED:31722210": "ee92ea2cb5dcff8b938adf00d859e0f0232e4ca6a31938f3ba2f11c5626986a0",
+          "MED:33377660": "649537c582995b144bc52f4feb5ade5e2ac1c8b4804d57bee70b6ea6e3c5ab1a",
+          "MED:33765435": "5eab69a54a268fd873d91f4304e5a8b56e1c80bff2687fb08b3d6b213da3c484",
+          "MED:34433834": "25a71f4cbdefc5ce0cac219d57c9df991d5929e9f028a2136d6145f58f64092e",
+          "MED:35474751": "0cc4fa6a72d803acbd49e978903fe1ba2ce74ce62a6fca05da65b531e75da337",
+          "MED:36274727": "b1964d569207b6bf572d266f428212fa3d04e0d2708ece01ba781bed55c4d7a3",
+          "MED:36528702": "db63e330c2041759ad4904ca2458854637bbe419bbfe88b1c5366127c0a6b1b4",
+          "MED:36543117": "4c9fe917a164dfc2236acfdaf8d86b43badf53d67a2d7d946d6fb3ec99edaf94",
+          "MED:36549274": "4890697d88f6f290268663a9d198772ded25aaccb3acd395dcd642a010b206b4",
+          "MED:36713410": "84159e6acf981de46b1c878ae67936bb79c5f315115e961e757ea0e708209cb0",
+          "MED:37005391": "1df2b55bc475672fa1707aaae47bcd1bff5f0377a7947b1d8abdeecf8699c6f5",
+          "MED:37404475": "b99d785220af68a57aaf11e2f3695a187eb09686830c57be67a01c74ab87749e",
+          "MED:37471455": "47d69152ca9a53513545c4e83a4847284aaea41b4a4ce57b85db6b0e354ff7af",
+          "MED:38294906": "ce0f8212157deaf2f131e8af9a630e9ce6e05cad12cccf17cd1491ad7011a203",
+          "MED:38326757": "1e61ecc8db6f5ef2b5b71d000a53d17df81be12b1a69cb849153788a73797f13",
+          "MED:38960408": "49337071b96bf6328ac13f4bbb6245e48f06efe7d4dbd771fec29998e4ef1249",
+          "MED:39541970": "fc305bb051fb64425f4ab84f9036533d9a6ee5aaa7300060904b05ba7c5f1209",
+          "MED:39616162": "775af65fc4c1a1d629c128f0ac0b48262a2e0875005d42b2bdedcaa8af68e47c",
+          "MED:39740357": "3376978bbd85faf839c196845d81fea7cb8a9552b65fb3288d0ebb2bca9b0384",
+          "MED:41285788": "378049b2793d828b01056855b3ffcebbdebf5ddff0235f074142181ab1106193",
+          "MED:41593342": "1e67c1b7129f36991b5e20431095fadfe501f67d8d78669da1e336f27ac183e3",
+          "MED:42080261": "859e73fe9e2291730ee1718e0a47dd68a84550b0f75ab006b07d22f6d660a371",
+          "MED:42263551": "01d714c451e9a377b903f1ca45a5836ba88e477cd33e77886cc74c5f1e6121ee",
+          "MED:43145476": "d8870e5054cec58d64b1cd8f9bb77904418a672486ebba68a5d4b446f7de3183",
+          "PPR:PPR222265": "5c91f2287057d2cafb5afd2f3791392371828a84fbed6d5dcbc8b2a08ef8555c",
+          "PPR:PPR305166": "89f7001be3782b3d580c22765af25eef7dc7ea3f2f9322fe80c0dc2b27a2efbe",
+          "PPR:PPR670464": "6522e204b090a3a91ba18c2bd0031c8fccf78305a38eb83d3bd6f447c8f90a3e"
+        }
+      },
+      "kind": "literature",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22GSE73072%22+OR+%22Pro00019238%22+OR+%22Pro00029521%22+OR+%22DEE4X%22+OR+%28%22DEE5%22+AND+%22influenza%22%29+OR+%28%22EARLYTX%22+AND+%22influenza%22%29+OR+%28SRC%3AMED+AND+EXT_ID%3A26933666%29&format=json&resultType=core&pageSize=250&cursorMark=%2A"
+    },
+    "papers-imp": {
+      "digest": "827c0d43a888e3a0258676d96193e0aa292c6d6b097d605753157808fbaec0b5",
+      "facts": {
+        "items": {
+          "MED:31815739": "3c6010b43def31d142b12d17545f3b63facc618c0a5117797533dc9fe6452ef0",
+          "MED:34256007": "6524e39f1882972ad79dae57340fce19f80457cd845ab046a09d575bc0fd43d2",
+          "MED:35759279": "76546defad8a1d01277ae92461ae0a67fb1fde1ace3c45e1d2522b52a7f52638",
+          "MED:37179163": "cc343bb8dbdeb2abe885da7b3a6b3921e4fba24c25f6ec6ed4ecdb646841d4a6",
+          "MED:42277039": "f376924645c45192d5459845fa97f3a18f0de98626b9519b8ea33cd207db40b7",
+          "MED:42387215": "91717e315211a70ca9d63fa14c21cf04fc293084811828677dc7ff1f4357e343",
+          "PPR:PPR670464": "6522e204b090a3a91ba18c2bd0031c8fccf78305a38eb83d3bd6f447c8f90a3e"
+        }
+      },
+      "kind": "literature",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22E-MTAB-13038%22+OR+%22NCT04204993%22+OR+%22NCT02755948%22&format=json&resultType=core&pageSize=250&cursorMark=%2A"
+    },
+    "papers-notices": {
+      "digest": "d6b0b5d3076508e371cfb5b84a0d3c509c84fad798ba1504345429dcef887549",
+      "facts": {
+        "items": {
+          "MED:31120522": "120e01d74d7ce696cb8113b43730554351e0f84c80c1d78973e6a0260634b8ef",
+          "MED:35769471": "e1b6ecea9f6ead0e1ecf32a13a0cd158ed087f0fef9c9ff9b4afc02604bdffdc",
+          "MED:37225997": "70233ee6b17559910fbddd8d43f46a3da5c6351bce469d2f4ab0933e6ee6dceb"
+        }
+      },
+      "kind": "literature",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+%28EXT_ID%3A37225997+OR+EXT_ID%3A35769471+OR+EXT_ID%3A31120522%29&format=json&resultType=core&pageSize=250&cursorMark=%2A"
+    },
+    "papers-vax": {
+      "digest": "e003c47d9a07e76ef748c7d417913caac8bf8da493a5297d12db246c9d534ea8",
+      "facts": {
+        "items": {
+          "MED:26049133": "714cdacbefc94dfa839530a6855ad5670abc3a870d7405650ab2319a219c1561",
+          "MED:32661157": "6156bf07e81835f07044f9e52f92f40ec3cd9d5b018d6b26498be51a490f854c",
+          "MED:33503432": "7806493a4206b082cd1705c593f232483285b124187b9d179c68a93742a810f8",
+          "MED:34174187": "ce7c40caeef9a3335eb8de80c7863aefd6dcb81f2136ea01553fb8fb9dda801d",
+          "MED:34252919": "5a6374898ce8f4c4d0d6a1ee45742d170611e79c11aec16aeb082f4a76ee4573",
+          "MED:37275517": "1c95096adff6acff1b4ff0160508ad9655d64215659cbf0a3486c07bcff1b2d0",
+          "MED:39569615": "93f8816137270bd1076d50d16612ed4d1af7b4fcb86cb3b0567eee1c82ba4abd",
+          "MED:39747435": "f786c6fb393617014f5563ac32d95782ea249523abb496191e966eb97897a7a9",
+          "MED:39852812": "cb6f3df271b41e72378fcff50ad36c6b75374e345b1c0e059b248dfb426c3fe9",
+          "MED:42797613": "311ee892b8f9c2fc6a6c29a5456fec428d49b9d3e54551aa8fb31a85f6b4de16",
+          "PPR:PPR315355": "f82076893c56a9ab1052d47c7c49c0d5c8e5ffb1a70abbef709b34ad7e4d4192",
+          "PPR:PPR564488": "e2b7f59a12f372cd002d8c7e881d47f1744f537829063c5065ddf3d083ed1700"
+        }
+      },
+      "kind": "literature",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22NCT01910519%22+OR+%22VAX-010%22+OR+%22SDY1058%22+OR+%22GSE102012%22+OR+%28SRC%3AMED+AND+EXT_ID%3A32661157%29&format=json&resultType=core&pageSize=250&cursorMark=%2A"
+    },
+    "vax-demographics": {
+      "digest": "b4b75287177f9ed168ea196fa04b588f4a5829ce1c5301fc1551f1e3a34eaf95",
+      "facts": {
+        "histories": {
+          "ARM3709": 16,
+          "ARM3710": 34
+        }
+      },
+      "kind": "immport",
+      "url": "https://www.immport.org/data/query/ui/subject/demographics/SDY1058"
+    },
+    "vax-design": {
+      "digest": "87fa3b728bc78b117fab0be49e8c34f3daf6978e1d903e06ec26abd9d8eccd0f",
+      "facts": {
+        "names": {
+          "ARM3709": "Vax010_H5N1",
+          "ARM3710": "Vax010_H5N1_AS03"
+        }
+      },
+      "kind": "immport",
+      "url": "https://www.immport.org/data/query/ui/study/design/SDY1058"
+    },
+    "vax-mechanisticAssay": {
+      "digest": "d901d920283022d6ac86da28bed7675f6cf23150b9b32171745cd7a2d52f0792",
+      "facts": {
+        "arrays": [
+          384
+        ]
+      },
+      "kind": "immport",
+      "url": "https://www.immport.org/data/query/ui/study/mechanisticAssay/SDY1058"
+    },
+    "vax-studyfile": {
+      "digest": "c494ffd146759b6b38d8e799440ef780aa2a44279ed8dd43a98f4ad88abacc02",
+      "facts": {},
+      "kind": "immport",
+      "url": "https://www.immport.org/data/query/ui/study/studyfile/SDY1058"
+    },
+    "vax-summary": {
+      "digest": "0d3ed65bfae62835a5cf33b8831b2ee669a0e577f6fa50ab87c4af7b7e367d48",
+      "facts": {
+        "histories": 50
+      },
+      "kind": "immport",
+      "url": "https://www.immport.org/data/query/ui/study/summary/SDY1058"
+    }
+  }
+}

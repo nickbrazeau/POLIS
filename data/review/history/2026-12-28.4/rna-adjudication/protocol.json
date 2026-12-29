@@ -1,0 +1,30 @@
+{
+  "edition": "2026-12-28.4",
+  "parent": "2026-12-28.3",
+  "opened_utc": "2026-12-28",
+  "objective": "Determine which cohort, trial and RNA history assignments are justified, which population each denominator describes and which restrictions still apply.",
+  "scope": "Targeted retrospective reappraisal of 11 questions in five cohorts. Existing discovery, effect and risk-of-bias decisions remain outside this supplement.",
+  "review_design": "Two AI reviewers used separate contexts with no prior decisions for their first source ballots. They had the same questions and source library. Each was instructed to lock its ballot before seeing the earlier decisions. A separate AI methods reviewer examined data and code. This is neither a preregistration nor independent human review.",
+  "source_ballot": {
+    "supported": "Supported by an identified source within the stated level",
+    "resolved": "An explicit reconciliation explains the apparent disagreement",
+    "conflict": "Materially incompatible reports remain",
+    "unavailable": "The required assignment is absent from the reviewed evidence",
+    "uncertain": "Other uncertainty requires adjudication"
+  },
+  "screen_design": "Two further AI reviewers independently screen the same 94 indexed records in different orders using bibliographic metadata. A positive vote retains a record for source checking. It does not add a cohort. This is a sensitivity check on the literature screen.",
+  "screen_ballot": {
+    "retrieve": "An original trial, linked cohort or secondary dataset report could materially inform allocation, specimen, timing, or a disputed denominator. Retain uncertain records if the target question cannot be ruled out.",
+    "exclude": "No apparent relevant cohort or assignment evidence in the metadata, including reviews and generic method or biological reuses.",
+    "version": "The index explicitly identifies a different version of a report also in the search. Keep the relationship and check the report once."
+  },
+  "screen_rule": "Use the union of retrievable candidates including any previously used evidence. Review all vote differences. Verify version links from indexed metadata. A missing abstract alone cannot exclude an otherwise plausible record. Distinguish indirect evidence and limited access from exclusion.",
+  "adjudication_rule": "Reassess all 11 claims including unanimous judgments. Decide using the closest evidence to each question. Repeated reports from one cohort are dependent. Equal totals alone are insufficient. Describe each incompatible denominator separately. Withhold unsupported assignments, keep access and certainty explicit, and require source review for any change.",
+  "evidence_priority": [
+    "Use exact sample and submitted-column links for RNA membership, the assay extraction field for specimen and label-specific visits for follow-up.",
+    "Use named protocols and attributed study descriptions for cohort aliases. Assess intervention and parent-trial assignments only from confirmed release-specific records.",
+    "Separate clinical enrollment, trial flow, baseline, dosing, completion, deposited histories and local selection. Compare randomized assignment and actual receipt explicitly.",
+    "Check supplements, corrections and custodial access. Avoid imputing unavailable links from study group sizes, order, metadata patterns, expression or outcomes."
+  ],
+  "human_sign_off": false
+}

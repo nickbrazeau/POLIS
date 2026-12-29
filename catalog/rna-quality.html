@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>POLIS · Transcriptomic quality · 2026-12-28.2</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font:14px/1.45 var(--font-sans,system-ui,sans-serif);color:var(--foreground,CanvasText)}
+main{max-width:830px;margin:0 auto;font-variant-numeric:tabular-nums;--dim:color-mix(in srgb,currentColor 72%,transparent);--line:var(--border,color-mix(in srgb,currentColor 18%,transparent));--soft:color-mix(in srgb,currentColor 5%,transparent);--r:var(--radius,8px)}
+h1,h2,h3,p,dl,dd,summary{margin:0}
+h1,h2,h3,b,strong{font-size:inherit;font-weight:620}
+h1{font-size:16px;letter-spacing:-.025em}
+h2{letter-spacing:-.012em}
+a{color:inherit;text-underline-offset:3px}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--ring,currentColor);outline-offset:1px}
+.top,.line,.row2,.listhead{display:flex;gap:4px 12px;justify-content:space-between;align-items:baseline;flex-wrap:wrap}
+.top{margin:0 0 14px}
+.top span,.sub,.meta,dt,footer,.row2,.note{font-size:12px;color:var(--dim)}
+dl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px 0}
+dl>div{padding-left:15px;border-left:1px solid var(--line);display:flex;flex-direction:column-reverse;justify-content:end}
+dl>div:first-child{padding:0;border:0}
+dt{margin-top:2px}
+dd{font-weight:600;letter-spacing:-.04em;font-size:clamp(23px,4vw,32px);line-height:1.05}
+p.sub{margin-top:14px}
+.block{--ink:var(--chart-1,light-dark(#137568,#61c4b4));margin-top:18px}
+.block.vax{--ink:var(--chart-2,light-dark(#455dae,#91a7f9))}
+.listhead{padding-bottom:6px}
+.listhead h2:before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--ink);margin-right:6px}
+details{border-top:1px solid var(--line)}
+summary{list-style:none;cursor:pointer}
+summary::-webkit-details-marker{display:none}
+summary:before{content:"";display:inline-block;width:6px;height:6px;border-right:1.4px solid currentColor;border-bottom:1.4px solid currentColor;transform:rotate(-45deg);justify-self:center;opacity:.69}
+details[open]>summary:before{transform:rotate(45deg) translateY(-2px)}
+summary:hover{background:var(--soft)}
+.series>summary{display:grid;grid-template-columns:12px minmax(0,1.2fr) minmax(0,1fr) minmax(72px,1.14fr) 79px;align-items:center;gap:10px;padding:8px 0}
+.series>summary .meta{font-size:12px;overflow-wrap:anywhere}
+.track{height:9px;border-radius:3px;background:color-mix(in srgb,currentColor 13%,transparent);overflow:hidden}
+.track span{height:9px;display:block;background:var(--ink);border-radius:3px}
+.number{text-align:right;font-size:13px;font-weight:560;white-space:nowrap}
+.fold{font-size:13px;line-height:1.55;background:var(--soft);border-radius:var(--r);padding:16px;margin:2px 0 12px;overflow-wrap:anywhere}
+.fold p+p,.fold .row2,.row2+.row2{margin-top:7px}
+.row2{border-top:1px solid var(--line);padding-top:7px}
+.more{margin-top:12px}
+.more>details>summary{padding:10px 0;display:grid;grid-template-columns:12px minmax(0,1fr) auto;align-items:center;gap:10px;font-size:13px;font-weight:550}
+.more .series>summary{grid-template-columns:12px minmax(0,1.2fr) minmax(0,1fr) minmax(0,1fr);font-size:13px}
+.more .series>summary b:last-child{text-align:right}
+footer{border-top:1px solid var(--line);padding-top:10px;line-height:1.55}
+@media(max-width:570px){
+ dl{grid-template-columns:repeat(2,minmax(0,1fr))}
+ dl>div:nth-child(3){padding:0;border:0}
+ .series>summary,.more .series>summary{grid-template-columns:10px minmax(0,1.6fr) minmax(35px,1fr) 69px;gap:0 7px;padding:8px 0;font-size:13px}
+ .series>summary:before,.track,.number{grid-row:1/3}
+ .series>summary:before{grid-column:1}
+ .series>summary .meta{grid-column:2;grid-row:2;font-size:11px}
+ .track{grid-column:3}
+ .number{grid-column:4}
+ .more .series>summary b:last-child{grid-column:3/5;grid-row:1/3}
+ .top span,.listhead span{font-size:11.5px}
+}
+@media print{.fold{break-inside:avoid}.track,span{print-color-adjust:exact}summary:before{opacity:0}}
+</style>
+</head>
+<body>
+<main>
+<div class="top"><h1>Transcriptomic quality</h1><span>POLIS · 2026-12-28.2</span></div>
+<dl><div><dt>Series reviewed</dt><dd>19</dd></div><div><dt>Pass matrix checks</dt><dd>16</dd></div><div><dt>Longitudinal priorities</dt><dd>8</dd></div><div><dt>Selected samples</dt><dd>3,168</dd></div></dl>
+<p class="sub"><strong>406 of 418 records</strong> in the priority series retain an unflagged reference and at least two unflagged later profiles. Bars show the share within each series. Select a row for details.</p>
+<section class="block control">
+<div class="listhead"><h2>Controlled or sequential exposure</h2><span class="meta">120/121 records · 1,745 samples</span></div>
+<details class="series" id="GSE73072">
+<summary><b>Duke</b><span class="meta">GSE73072</span><span class="track" aria-hidden="true"><span style="width:100.0000%"></span></span><span class="number">81/81</span></summary>
+<div class="fold">
+<p><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE73072" target="_blank" rel="noopener noreferrer">GSE73072</a> · RMA processed array · 11,886 genes · 95/1,700 sample warnings</p>
+<p>Keep DEE2–5 separate. Each retains a reference and two later profiles for every record. Flags cluster at some visits, especially DEE5. Check results with and without those flags.</p>
+<p><b>Source preparation.</b> RMA array with reported empirical Bayes batch adjustment. The deposited profiles are already batch adjusted. Original batch structure and adjustment effects were not reconstructed.</p>
+<div class="row2"><strong>DEE2</strong><span>17/17 records · 17/17 at 5 and 12 h</span></div><div class="row2"><strong>DEE3</strong><span>24/24 records · 23/24 at 5 and 12 h</span></div><div class="row2"><strong>DEE4</strong><span>19/19 records · 16/19 at 5 and 12 h</span></div><div class="row2"><strong>DEE5</strong><span>21/21 records · 17/21 at 2 and 10 h</span></div>
+</div></details><details class="series" id="GSE61754">
+<summary><b>Oxford</b><span class="meta">GSE61754</span><span class="track" aria-hidden="true"><span style="width:100.0000%"></span></span><span class="number">22/22</span></summary>
+<div class="fold">
+<p><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE61754" target="_blank" rel="noopener noreferrer">GSE61754</a> · variance-stabilized array · 16,694 genes · 2/86 sample warnings</p>
+<p>A named reference has no numeric hour. Keep the two groups separate. Two empty expression columns were already removed.</p>
+<p><b>Source preparation.</b> Variance-stabilized array after low-signal probe filtering. The source describes removal of two outlier samples. The retained 86 profiles follow removal of two empty columns.</p>
+<div class="row2"><strong>blood</strong><span>22/22 records · 20/22 at 12 and 48 h</span></div>
+</div></details><details class="series" id="E-MTAB-13038">
+<summary><b>Imperial</b><span class="meta">E-MTAB-13038</span><span class="track" aria-hidden="true"><span style="width:94.4444%"></span></span><span class="number">17/18</span></summary>
+<div class="fold">
+<p><a href="https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-13038" target="_blank" rel="noopener noreferrer">E-MTAB-13038</a> · normalized counts · 36,305 genes · 5/119 sample warnings</p>
+<p>Normalized counts. One record lacks a reference. The parent study remains uncertain. The series misses the stricter 95% repeat rule.</p>
+<p><b>Source preparation.</b> DESeq2 size-factor normalized counts. The deposit documents normalization. The local matrix does not support a direct audit of raw sequencing or a raw-count assumption.</p>
+<div class="row2"><strong>nasal</strong><span>17/18 records · 17/18 at 24 and 48 h</span></div>
+</div></details></section><section class="block vax">
+<div class="listhead"><h2>Vaccination</h2><span class="meta">286/297 records · 1,423 samples</span></div>
+<details class="series" id="GSE107990">
+<summary><b>Seasonal vaccine</b><span class="meta">GSE107990</span><span class="track" aria-hidden="true"><span style="width:95.3488%"></span></span><span class="number">164/172</span></summary>
+<div class="fold">
+<p><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE107990" target="_blank" rel="noopener noreferrer">GSE107990</a> · normalized log2 array · 20,674 genes · 8/671 sample warnings</p>
+<p>The treatment field changes at baseline and cannot establish a fixed arm. Confirm study assignment before comparing groups.</p>
+<p><b>Source preparation.</b> Log₂ quantile-normalized array. The source reports an RNA integrity check. Six of 172 records span several array batches. Setting all six aside still leaves 158/172 qualifying and 153/172 with shared visits.</p>
+<div class="row2"><strong>PBMC</strong><span>164/172 records · 159/172 at 168 and 672 h</span></div>
+</div></details><details class="series" id="GSE102012">
+<summary><b>Adult vaccine trial</b><span class="meta">GSE102012</span><span class="track" aria-hidden="true"><span style="width:96.0000%"></span></span><span class="number">48/50</span></summary>
+<div class="fold">
+<p><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE102012" target="_blank" rel="noopener noreferrer">GSE102012</a> · RMA log2 array · 20,368 genes · 6/384 sample warnings</p>
+<p>Keep the two source groups distinct. One record lacks a reference. Verify the contrasts against the report.</p>
+<p><b>Source preparation.</b> RMA with log₂ transformation and median polish. Processing is documented. The reviewed sample characteristics do not supply an array batch or RNA integrity number.</p>
+<div class="row2"><strong>blood</strong><span>48/50 records · 47/50 at 24 and 168 h</span></div>
+</div></details><details class="series" id="GSE217770">
+<summary><b>Chimeric vaccine</b><span class="meta">GSE217770</span><span class="track" aria-hidden="true"><span style="width:97.6744%"></span></span><span class="number">42/43</span></summary>
+<div class="fold">
+<p><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE217770" target="_blank" rel="noopener noreferrer">GSE217770</a> · submitted log FPKM · 11,016 genes · 10/301 sample warnings</p>
+<p>Use the submitted log FPKM scale. One inconsistent identifier led to all seven visits of that label being withheld before review.</p>
+<p><b>Source preparation.</b> Submitted log FPKM table with filtering and read QC described. Use the deposited transformed scale. Per-sample read-quality summaries were not independently checked.</p>
+<div class="row2"><strong>blood</strong><span>42/43 records · 40/43 at 72 and 168 h</span></div>
+</div></details><details class="series" id="GSE120717">
+<summary><b>Microbiome · phase I</b><span class="meta">GSE120717</span><span class="track" aria-hidden="true"><span style="width:100.0000%"></span></span><span class="number">21/21</span></summary>
+<div class="fold">
+<p><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE120717" target="_blank" rel="noopener noreferrer">GSE120717</a> · RMA log2 array · 20,368 genes · 1/105 sample warnings</p>
+<p>Earlier screening samples do not count as follow-up. Keep treatment groups and phases separate. This series shares a report with GSE120718.</p>
+<p><b>Source preparation.</b> RMA with log₂ transformation and median polish. The same preparation description appears in phase II. It cannot establish batch equivalence or participant independence.</p>
+<div class="row2"><strong>PBMC</strong><span>21/21 records · 20/21 at 24 and 72 h</span></div>
+</div></details><details class="series" id="GSE120718">
+<summary><b>Microbiome · phase II</b><span class="meta">GSE120718</span><span class="track" aria-hidden="true"><span style="width:100.0000%"></span></span><span class="number">11/11</span></summary>
+<div class="fold">
+<p><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE120718" target="_blank" rel="noopener noreferrer">GSE120718</a> · RMA log2 array · 20,368 genes · 0/54 sample warnings</p>
+<p>Only 11 local labels. Keep screening visits separate. GSE120717 shares the same report. Independence is unverified.</p>
+<p><b>Source preparation.</b> RMA with log₂ transformation and median polish. The same preparation description appears in phase I. It cannot establish batch equivalence or participant independence.</p>
+<div class="row2"><strong>PBMC</strong><span>11/11 records · 11/11 at 24 and 168 h</span></div>
+</div></details></section>
+<div class="more">
+<details><summary>Other series <span class="note">11 held or limited</span></summary><details class="series" id="GSE90732">
+<summary><b>ITS</b><span class="meta">GSE90732</span><b>Review</b></summary>
+<div class="fold">
+<p><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE90732" target="_blank" rel="noopener noreferrer">GSE90732</a> · neqc processed array · 20,675 genes · 6/108 sample warnings</p>
+<p>Three local labels have repeated visit times. Resolve those occurrences before choosing a sample. All 18 unambiguous histories qualify.</p>
+<p><b>Source preparation.</b> Background adjustment with negative control probes and neqc normalization. The control-based adjustment is reported. The source still needs a replicate explanation.</p>
+<div class="row2"><strong>blood</strong><span>18/21 records · 18/21 at 24 and 48 h · Below 90% repeat coverage</span></div>
+</div></details><details class="series" id="GSE175551">
+<summary><b>BioVacSafe</b><span class="meta">GSE175551</span><b>Review</b></summary>
+<div class="fold">
+<p><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE175551" target="_blank" rel="noopener noreferrer">GSE175551</a> · raw gene counts · 13,365 genes · 7/135 sample warnings</p>
+<p>The same labels recur in multiple fractions. Keep blood and lavage, CD4 and CD8 separate. Small groups have uneven follow-up.</p>
+<p><b>Source preparation.</b> Raw gene counts supplied separately from the described normalized analysis. Compare fractions separately. A zero-variance filter is reported for the original analysis.</p>
+<div class="row2"><strong>BAL CD4</strong><span>7/12 records · 7/12 at 168 and 672 h · Below 90% repeat coverage · Below 80% shared visits</span></div><div class="row2"><strong>BAL CD8</strong><span>9/12 records · 9/12 at 168 and 672 h · Below 90% repeat coverage · Below 80% shared visits</span></div><div class="row2"><strong>Blood CD4</strong><span>10/12 records · 10/12 at 168 and 672 h · Below 90% repeat coverage</span></div><div class="row2"><strong>Blood CD8</strong><span>10/12 records · 10/12 at 168 and 672 h · Below 90% repeat coverage</span></div>
+</div></details><details class="series" id="GSE118223">
+<summary><b>NIH · two protocols</b><span class="meta">GSE118223</span><b>Review</b></summary>
+<div class="fold">
+<p><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE118223" target="_blank" rel="noopener noreferrer">GSE118223</a> · submitted array signal · 19,239 genes · 414/414 sample warnings</p>
+<p>Every profile has more than 5% missing values among measured genes. Check probe filtering. Two possible parent studies remain unresolved.</p>
+<p><b>Source preparation.</b> Background-corrected array with feature-level exclusions. Reported feature exclusions could contribute to missing values. Their contribution to each missing cell is unknown.</p>
+<div class="row2"><strong>blood</strong><span>0/83 records · 0/83 at 24 and 144 h · More than 5% missing · More than 10% flagged · Below 90% repeat coverage · Below 80% shared visits</span></div>
+</div></details><details class="series" id="GSE253685">
+<summary><b>Walters · PBMC</b><span class="meta">GSE253685</span><b>Relative only</b></summary>
+<div class="fold">
+<p><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE253685" target="_blank" rel="noopener noreferrer">GSE253685</a> · submitted array signal · 19,261 genes · 258/333 sample warnings</p>
+<p>Every recorded reference value equals one by design. Only within-label change is available. Repeated times and missing signals also need review.</p>
+<p><b>Source preparation.</b> Array ratios to each label’s baseline, with feature-level exclusions reported. The original baseline probes confirm the ratio scale. Absolute baseline differences are unavailable.</p>
+<div class="row2"><strong>PBMC</strong><span>67/69 relative histories · Baseline fixed at 1 by normalization</span></div>
+</div></details><details class="series" id="GSE253686">
+<summary><b>Walters · nasal</b><span class="meta">GSE253686</span><b>Relative only</b></summary>
+<div class="fold">
+<p><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE253686" target="_blank" rel="noopener noreferrer">GSE253686</a> · submitted array signal · 19,255 genes · 179/284 sample warnings</p>
+<p>Every recorded reference value equals one by design. Only within-label change is available. Resolve label discrepancies before cross-tissue use.</p>
+<p><b>Source preparation.</b> Array ratios to each label’s baseline, with feature-level exclusions reported. The original baseline probes confirm the ratio scale. Absolute baseline differences are unavailable.</p>
+<div class="row2"><strong>nasal epithelium</strong><span>71/71 relative histories · Baseline fixed at 1 by normalization</span></div>
+</div></details><details class="series" id="GSE52005">
+<summary><b>Childhood comparison</b><span class="meta">GSE52005</span><b>Review</b></summary>
+<div class="fold">
+<p><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE52005" target="_blank" rel="noopener noreferrer">GSE52005</a> · normalized array signal · 20,675 genes · 1/140 sample warnings</p>
+<p>33 of 37 records qualify. This narrowly misses the repeat rule. Resolve 140 listed samples versus 136 described in the analysis.</p>
+<p><b>Source preparation.</b> GenomeStudio average normalization. The record reports instrument-based quality control. The counts described as analyzed still differ from the deposit.</p>
+<div class="row2"><strong>blood</strong><span>33/37 records · 32/37 at 168 and 720 h · Below 90% repeat coverage</span></div>
+</div></details><details class="series" id="GSE74975">
+<summary><b>Childhood seasonal</b><span class="meta">GSE74975</span><b>Review</b></summary>
+<div class="fold">
+<p><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE74975" target="_blank" rel="noopener noreferrer">GSE74975</a> · RMA log2 array · 20,368 genes · 2/229 sample warnings</p>
+<p>The schedule is staggered. Only 28 of 81 records share the selected pair after screening. Evaluate the planned visits separately.</p>
+<p><b>Source preparation.</b> RMA with log₂ transformation and median polish. The processing description does not resolve the staggered visit schedule.</p>
+<div class="row2"><strong>blood</strong><span>66/81 records · 28/81 at 696 and 1344 h · Below 90% repeat coverage · Below 80% shared visits</span></div>
+</div></details><details class="series" id="GSE117580">
+<summary><b>Nasal cell study</b><span class="meta">GSE117580</span><b>Review</b></summary>
+<div class="fold">
+<p><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE117580" target="_blank" rel="noopener noreferrer">GSE117580</a> · submitted gene counts · 35,165 genes · 4/96 sample warnings</p>
+<p>Use the submitted day axis. A day −4 reference does not establish equivalence with other studies. Nine records lack two later visits before screening.</p>
+<p><b>Source preparation.</b> Gene counts with a raw read quality check reported. The deposited record names FastQC. The raw reads and individual QC reports were outside this audit.</p>
+<div class="row2"><strong>nasal cells</strong><span>24/35 records · 24/35 at 48 and 216 h · Below 90% repeat coverage · Below 80% shared visits</span></div>
+</div></details><details class="series" id="GSE223316">
+<summary><b>Pediatric schedules</b><span class="meta">GSE223316</span><b>By schedule</b></summary>
+<div class="fold">
+<p><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE223316" target="_blank" rel="noopener noreferrer">GSE223316</a> · RMA array · 20,368 genes · 4/240 sample warnings</p>
+<p>Use cohort-specific references. Three schedules have only one follow-up. The remaining schedule falls below the repeat threshold.</p>
+<p><b>Source preparation.</b> RMA array processing. The abbreviated description gives little information about preanalytic handling or batch effects.</p>
+<div class="row2"><strong>Boost, day 1</strong><span>23/23 usable pairs · One follow-up per trajectory at most</span></div><div class="row2"><strong>Boost, day 3</strong><span>25/25 usable pairs · One follow-up per trajectory at most</span></div><div class="row2"><strong>Days 1 and 3</strong><span>26/30 records · 26/30 at 24 and 72 h · Below 90% repeat coverage</span></div><div class="row2"><strong>Prime, day 1</strong><span>26/28 usable pairs · One follow-up per trajectory at most</span></div>
+</div></details><details class="series" id="GSE230494">
+<summary><b>Mucosal vaccine</b><span class="meta">GSE230494</span><b>Two visits</b></summary>
+<div class="fold">
+<p><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE230494" target="_blank" rel="noopener noreferrer">GSE230494</a> · submitted gene counts · 35,642 genes · 3/42 sample warnings</p>
+<p>One follow-up by design. Retain for paired questions. The explicit reference has no numeric hour.</p>
+<p><b>Source preparation.</b> Integer count table. The original workflow also describes normalization. Keep the submitted counts distinct from the normalized analysis. Integer values alone cannot prove raw read depth.</p>
+<div class="row2"><strong>nasal</strong><span>18/21 usable pairs · One follow-up per trajectory at most</span></div>
+</div></details><details class="series" id="GSE211368">
+<summary><b>Older adults</b><span class="meta">GSE211368</span><b>Timing unclear</b></summary>
+<div class="fold">
+<p><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE211368" target="_blank" rel="noopener noreferrer">GSE211368</a> · submitted TMM log2 CPM · 16,621 genes · 6/100 sample warnings</p>
+<p>Five coded visits cannot establish an event time or reference. Obtain an explicit visit key. The workbook contributed only concordant gene identifiers.</p>
+<p><b>Source preparation.</b> Log₂ CPM with TMM normalization and low-expression filtering. The processing notes describe quality trimming. The gene-key reconciliation excludes 1,182 uncorroborated features.</p>
+<div class="row2"><strong>PBMC</strong><span>Unanchored visits · No documented reference or numeric schedule</span></div>
+</div></details></details>
+<details><summary>Criteria and sensitivity <span class="note">90% repeat rule</span></summary>
+<div class="fold">
+<p><strong>Matrix screen.</strong> At least 95% of measured cells present, no invalid or duplicate profiles and at least 90% of samples without warnings. Two releases contain change relative to a fixed reference and are classified separately.</p>
+<p><strong>Repeat screen.</strong> At least 90% of records qualify. At least 80% of all records must also retain the same pair of later visits within each group. An explicit reference can lack a numeric hour.</p>
+<p>Changing only the repeat cutoff gives 12 series at 80%, 8 at 90% and 7 at 95%. At 95%, Imperial falls just below the cutoff.</p>
+<p>Of 418 records in priority series, 411 qualify before flags, 406 qualify after flags and 387 retain the shared visits. Only 335 qualify with no warning anywhere in the retained history.</p>
+<p>Warnings can reflect real changes over time. No raw-read or experimental quality review was performed. Viral loads played no role. The <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12375958/#S15">Walters methods</a> explain the two baseline-relative releases.</p>
+</div></details>
+</div>
+<footer>One record follows a local label within a cohort, specimen and schedule. Counts can overlap across series. AI review of processed data only. Study bias and reuse permissions remain separate.</footer>
+</main>
+</body>
+</html>

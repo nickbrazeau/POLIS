@@ -1,0 +1,26 @@
+{
+  "scale": "log10(TCID50/mL)",
+  "source_rows": 170,
+  "numeric_followup": {
+    "pairs": 33,
+    "people": 13,
+    "people_with_repeats": 11
+  },
+  "reprinted": {
+    "pairs": 12,
+    "people": 7,
+    "people_with_repeats": 4
+  },
+  "same_reported_hour": {
+    "pairs": 9,
+    "people": 6,
+    "people_with_repeats": 3
+  },
+  "inferred_numeric_pairs": 21,
+  "fractional_rna_pairs": 67,
+  "long_code_unresolved": 2,
+  "conflicting_days": 1,
+  "confirmed_timestamps": 0,
+  "upper_bounds": 85,
+  "nondetections": 51
+}

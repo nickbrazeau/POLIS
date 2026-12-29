@@ -30,7 +30,8 @@ class MeasurementReview(unittest.TestCase):
                 with self.subTest(key=key), self.assertRaises(ValueError):
                     review.evidence({**self.snapshot, key: 'changed'}, self.visits)
         current = json.loads((ROOT / 'catalog/linkage-summary.json').read_text())
-        self.assertEqual(current['edition'], review.EDITION)
+        self.assertEqual(current['measurement_version'], review.EDITION)
+        self.assertEqual(current['edition'], self.snapshot['duke_version'])
         self.assertEqual(current['walters'], {**self.visits, 'measurement': self.audit})
         for p in review.BASE.iterdir():
             self.assertNotRegex(

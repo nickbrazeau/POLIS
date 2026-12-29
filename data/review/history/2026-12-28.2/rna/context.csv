@@ -1,0 +1,20 @@
+accession,name,description,caution
+GSE73072,Duke,Four blood cohorts,"Keep DEE2–5 separate. Each retains a reference and two later profiles for every record. Flags cluster at some visits, especially DEE5. Check results with and without those flags."
+GSE61754,Oxford,Prior vaccination and comparison groups,A named reference has no numeric hour. Keep the two groups separate. Two empty expression columns were already removed.
+E-MTAB-13038,Imperial,Nasal RNA,Normalized counts. One record lacks a reference. The parent study remains uncertain. The series misses the stricter 95% repeat rule.
+GSE107990,Seasonal vaccine,PBMC array,The treatment field changes at baseline and cannot establish a fixed arm. Confirm study assignment before comparing groups.
+GSE102012,Adult vaccine trial,Blood array,Keep the two source groups distinct. One record lacks a reference. Verify the contrasts against the report.
+GSE217770,Chimeric vaccine,Blood RNA,Use the submitted log FPKM scale. One inconsistent identifier led to all seven visits of that label being withheld before review.
+GSE120717,Microbiome · phase I,PBMC array,Earlier screening samples do not count as follow-up. Keep treatment groups and phases separate. This series shares a report with GSE120718.
+GSE120718,Microbiome · phase II,PBMC array,Only 11 local labels. Keep screening visits separate. GSE120717 shares the same report. Independence is unverified.
+GSE90732,ITS,Blood array,Three local labels have repeated visit times. Resolve those occurrences before choosing a sample. All 18 unambiguous histories qualify.
+GSE175551,BioVacSafe,Sorted T cells,"The same labels recur in multiple fractions. Keep blood and lavage, CD4 and CD8 separate. Small groups have uneven follow-up."
+GSE118223,NIH · two protocols,Blood array,Every profile has more than 5% missing values among measured genes. Check probe filtering. Two possible parent studies remain unresolved.
+GSE253685,Walters · PBMC,Relative values,Every recorded reference value equals one by design. Only within-label change is available. Repeated times and missing signals also need review.
+GSE253686,Walters · nasal,Relative values,Every recorded reference value equals one by design. Only within-label change is available. Resolve label discrepancies before cross-tissue use.
+GSE52005,Childhood comparison,Blood array,33 of 37 records qualify. This narrowly misses the repeat rule. Resolve 140 listed samples versus 136 described in the analysis.
+GSE74975,Childhood seasonal,Blood array,The schedule is staggered. Only 28 of 81 records share the selected pair after screening. Evaluate the planned visits separately.
+GSE117580,Nasal cell study,Nasal counts,Use the submitted day axis. A day −4 reference does not establish equivalence with other studies. Nine records lack two later visits before screening.
+GSE223316,Pediatric schedules,Blood array,Use cohort-specific references. Three schedules have only one follow-up. The remaining schedule falls below the repeat threshold.
+GSE230494,Mucosal vaccine,Nasal counts,One follow-up by design. Retain for paired questions. The explicit reference has no numeric hour.
+GSE211368,Older adults,PBMC expression,Five coded visits cannot establish an event time or reference. Obtain an explicit visit key. The workbook contributed only concordant gene identifiers.

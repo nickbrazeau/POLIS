@@ -1,10 +1,41 @@
 # Verification and maintenance record
 
-**Edition 2026-12-27.6 · 27 December 2026 UTC** · [Changes](../CHANGELOG.md) · [Reporting gaps](reporting.md) · [Running the checks](update.md)
+**Edition 2026-12-28.2 · 28 December 2026 UTC** · [Changes](../CHANGELOG.md) · [Reporting gaps](reporting.md) · [Running the checks](update.md)
 
 The edition is a proposed amendment to a public evidence map. A clean rebuild establishes that the files agree. It does not verify every factual judgment in them. Only AI agents have voted. There is no prospective registration, human sign-off, release DOI or blanket permission for reuse.
 
+## Independent RNA adjudication 2026-12-28.4
+
+The [targeted decision guide](rna-adjudication.md) documents the independent AI assessments. Two source reviewers agreed on 11 of 11 claim statuses before seeing the earlier dispositions. Two different screeners agreed on 91 of 94 citations. The [screen adjudicator](../data/review/history/2026-12-28.4/rna-adjudication/screen-adjudicator.csv) reviewed the three differences and 20 additional records. The final screen contains 10 revised dispositions. No new cohort was admitted.
+
+- The prior [source judgments](../data/review/history/2026-12-28.4/rna-adjudication/adjudication.csv) and [issue review](../data/review/history/2026-12-28.4/rna-adjudication/issues.csv) remain unchanged in the record. The [final actions](../data/review/history/2026-12-28.4/rna-adjudication/actions.csv) include seven additional findings. Further protocol inspection qualified the Imperial baseline convention. Day 0 identifies a reference, and the date remains unverified. The CVIA planned reference visit also varies by regimen. The reader keeps deposited visits separate from protocol notes.
+- [Independent reconstruction](../data/review/history/2026-12-28.4/rna-adjudication/methods-counts.json) checked the five priority cohorts. The [matrix audit](../data/review/history/2026-12-28.4/rna-adjudication/methods-matrix.json) independently reproduced all assay differences in the stored paired views. The separate [processed-matrix replay](../data/review/history/2026-12-28.4/rna-adjudication/replay.json) reproduced 54,287,185 measured values to numerical tolerance. No individual treatment labels or parent assignments were added.
+- The [current release check](update.md#refresh-rna-provenance) verifies the two screening panels, the adjudications, 59 population definitions, 79 source locators and the current baseline. The private build also verifies 118 archived source objects and the initial keyed joins. It checks every nominal visit in the companion Imperial workbook, trial milestones by group ID and the secondary VAX tables. A 68-source refresh is a targeted surveillance check. Earlier snapshots and the main discovery and outcome reviews retain their own editions.
+
+## RNA provenance supplement 2026-12-28.3
+
+- The [targeted review](rna-provenance.md) covers open provenance questions in five priority cohorts. The [screen](../data/review/history/2026-12-28.3/rna-provenance/screen.csv) accounts for 95 hits and 94 records. The 19 anchor records are a separate overlapping check. The thesis and technical source checks extend the indexed literature. This was an AI-assisted review without independent human adjudication.
+- The [public checks](update.md#refresh-rna-provenance) compare dated source signatures, all decision and population references and field-level totals. The live check inspects metadata only. Changed or unavailable sources require review. The offline check cannot establish that a registration or article is accurate.
+- The private replay verifies all 3,427 candidates against deposit metadata, confirms 119 Imperial profiles against paired source rows and ENA and checks unique CEL basenames for 868 Duke DEE4 and DEE5 records. The original analysis independently reproduced 54,287,185 measured values. Individual assignments and the VAX-010 allocation discrepancy remain unresolved. Keep the technical keys local.
+
+## Transcriptomic quality
+
+- Compare the [source-level totals](../catalog/rna-series.csv) to the retained series and original annotation manifests. The [cohort-level review](../catalog/rna-quality.csv) partitions 5,541 retained samples. Check membership at 80%, 90% and 95% repeat coverage against the [locked evidence](../data/review/history/2026-12-28.2/rna/freeze.json).
+- Rebuild with [the archived collection](rna-quality.md#reproduction) for profile diagnostics. Public checks require only the aggregate files. Verify separately that the original and later source tables reproduce the combined values, missing patterns and gene masks.
+- Verify [processing notes and batch sensitivity](rna-quality.md#source-reported-processing) separately from the locked eligibility rule. Reconcile all 671 deposited GSE107990 profiles to the source batch field without publishing sample keys.
+- Inspect both baseline-normalized deposits in the original probe tables. Verify the published reference convention. Keep every individual identifier and value private.
+
+## Locked study shortlist
+
+- Check the [summary dashboard](../catalog/quality-lock.html) against the 31 decision rows, all 18 chart values, and the separate totals for low risk and prioritization. A participant cannot contribute two qualifying days through multiple samples on one day.
+- Rechecked 31 outcomes against 186 domain judgments and 330 checklist answers. The [shortlist](../catalog/quality-lock.md) preserves the original priorities and names each reason for holding a result. No risk rating changed.
+- Reconciled the six Davenport labels in the printed table and XML with the two earlier releases and the 5,541-row host index. One planned baseline is missing. The [private check](../scripts/quality_replay.py) counts only exact array links, filters by the published visit labels and verifies the clinical keys against the original release.
+- Rechecked Lillie against its article and expanded assessment. Gentile relies on the archived notes and abstract. The publisher did not return a PDF for this check. [Methods and replay](quality-lock.md).
+
 ## Clinical linkage
+
+- Reconciled [Duke DEE2](linkage.md#duke-titer-units-and-collection-times) against Huang S2A, the clinical sample column of Sobel Leonard Table 1 in XML and two printed copies, the article’s 13 archived records, and previously verified blood arrays. The 12 clinical rows matched by subject and day. Nine also matched by fractional hour. Two longer codes and one conflicting day remain unresolved. The portals share a submission. Exact collection timestamps remain unavailable.
+- Repeated collection of the two companion documents and the selected three-field projection. All three digests agreed. The [new check](../scripts/duke_measurement.py) preserves the old clinical files and the expression collection. The [receipts](../data/review/history/2026-12-27.7/duke/sources.csv) include a projection hash in place of individual records.
 
 - Repeated the [Walters scale and zero checks](linkage.md#walters-qpcr-scale-and-zeros) on independently downloaded S1 and S16 workbooks with matching hashes. Read Figures 1 and 3 and supplementary Figures S1 and S6. The [replay](../scripts/walters_measurement.py) checks workbook counts and two simple readings of the printed Figure S6 statistics. It never selects participants by fitting a figure.
 - Verified the prior and annotated private packages separately. Across 296 clinical entries and 541 strict RNA pairs, only the scale field changed. The original numbers, all zero flags, participant-day links and other clinical tables stayed identical. The [measurement tests](../tests/test_walters_measurement.py) reject changes to the source checks, zero status and interpretation.

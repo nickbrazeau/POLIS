@@ -92,7 +92,11 @@ def report(d, recovery_csv):
                 GENERATED + '# POLIS evidence map at a glance',
                 f'**Edition {version}** · Last main search {date} UTC · [Offline catalog](index.html) · '
                 '[Evidence by POLIS ID](controlled-index.md) · [Verification](../docs/verification.md)',
+                '## Which expression series meet the technical criteria?',
+                '**[Eight series](rna-quality.html)** meet the longitudinal criteria. They include three from controlled or sequential exposure and five from vaccination. Of 418 retained records in these series, 406 retain an unflagged reference and two later profiles. The index holds 3,168 observations. Labels can overlap across series and tissues.',
+                'Sixteen of the 19 series pass the matrix screen alone. See the [series review](rna-quality.md), [group checks](rna-quality.csv) and [technical criteria](../docs/rna-quality.md). Viral-load availability has no effect on selection.',
                 '## Which results should we verify first?',
+                '**[Locked shortlist](quality-lock.md)** · [All 31 decisions](quality-lock.csv). Only the Davenport validation result has a matching local RNA series among the three priorities. It reuses Duke DEE2. The table and arrays agree on 101 of 102 observations. Reassess the one missing baseline.',
                 'The [outcome-level appraisal](risk-of-bias.md) covers 25 reports from the requested selections and six separate checks. '
                 'None met the low-risk criteria. Prioritize [Gentile](risk-of-bias.html#J039) for the IL-10 series, '
                 '[Davenport](risk-of-bias.html#J047) for the reused Huang expression series and [Lillie](risk-of-bias.html#J032) for the vaccinated T-cell group. '
@@ -100,11 +104,11 @@ def report(d, recovery_csv):
                 'The [FLU010 single-cell result](risk-of-bias.html#C174) describes placebo recipients. Vaccinated comparators are separate. The figure and supplement leave the exact paired count unresolved. '
                 'One of the 19 original infection reports, [Walters 2025](risk-of-bias.html#J013), includes both vaccination groups. '
                 'The [viral-load audit](viral-load.md) gives the evidence for each controlled resource.',
-                '## Which RNA samples have linked viral measurements?',
+                '## Ancillary viral measurements',
                 'Walters has 296 participant-days for 74 people. All are represented by at least one of [541 strict RNA matches](walters-days.csv). '
                 'The [published scale](../docs/linkage.md#walters-qpcr-scale-and-zeros) is GAPDH-normalized 40 − ΔCt. The 168 zeros remain unexplained. In Duke DEE2, '
                 '17 people contributed 355 blood RNA samples. Of 118 scheduled follow-up pairs, 33 have a numeric titer and 85 have an upper limit. '
-                'The RNA and nasal wash schedules differ. No simultaneous pair was verified. '
+                'A [companion report](../docs/linkage.md#duke-titer-units-and-collection-times) explicitly labels 12 of those numeric titers as log₁₀ TCID₅₀/mL. Nine pairs have matching reported hours. No simultaneous pair was verified. '
                 'Outside the collection, GSE159884 links one baseline nasal sample per person to later vaccine shedding in 82 people. '
                 '[Search the linkage ledger](linkage.html) · [All records](linkage-records.csv) · [Methods](../docs/linkage.md)',
                 '## Which reports have the clearest participant accounting?',

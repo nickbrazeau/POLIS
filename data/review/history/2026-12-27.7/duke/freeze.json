@@ -1,0 +1,13 @@
+{
+  "edition": "2026-12-27.7",
+  "prior": "a15d9ebc5c6ee91dba65f7677c236c0a31af0d63",
+  "measurement_version": "2026-12-27.6",
+  "measurement_sha256": "4138acc27f1bd6d08127256337c4432899350aa6b1eba8bcea24d86470186d43",
+  "linkage_version": "2026-12-27.4",
+  "linkage_sha256": "d7466b6e4e4441af648bc23b69ab008c9294aa4285e929883eca7b234abcc488",
+  "previous_manifest_sha256": "8a24675f222e4d6f9e9c5ffd3146dc65666261b088112b7c597634c122ea8cb1",
+  "files": {
+    "audit.json": "96951bc8ccdbec3a0e7f94d941c8727cc8f83b9e1a6611ea6ab205c8cd1ebd40",
+    "sources.csv": "615cf822d8112dcde691fef3050d95142b28c1676d738f7ea8184818c13dd20c"
+  }
+}

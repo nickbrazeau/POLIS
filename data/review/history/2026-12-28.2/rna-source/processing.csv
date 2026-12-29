@@ -1,0 +1,20 @@
+accession,preparation,reported_check,evidence_terms
+GSE73072,RMA array with reported empirical Bayes batch adjustment.,The deposited profiles are already batch adjusted. Original batch structure and adjustment effects were not reconstructed.,quantile normalization|empirical Bayes
+GSE61754,Variance-stabilized array after low-signal probe filtering.,The source describes removal of two outlier samples. The retained 86 profiles follow removal of two empty columns.,outliers|variance stabilization
+E-MTAB-13038,DESeq2 size-factor normalized counts.,The deposit documents normalization. The local matrix does not support a direct audit of raw sequencing or a raw-count assumption.,DESEq2|estimateSizeFactors
+GSE107990,Log₂ quantile-normalized array.,The source reports an RNA integrity check. Six of 172 records span several array batches. Setting all six aside still leaves 158/172 qualifying and 153/172 with shared visits.,RNA integrity|lumi|quantile normalization
+GSE102012,RMA with log₂ transformation and median polish.,Processing is documented. The reviewed sample characteristics do not supply an array batch or RNA integrity number.,RMA|median polish
+GSE217770,Submitted log FPKM table with filtering and read QC described.,Use the deposited transformed scale. Per-sample read-quality summaries were not independently checked.,FPKM|QC-passed
+GSE120717,RMA with log₂ transformation and median polish.,The same preparation description appears in phase II. It cannot establish batch equivalence or participant independence.,RMA|median polish
+GSE120718,RMA with log₂ transformation and median polish.,The same preparation description appears in phase I. It cannot establish batch equivalence or participant independence.,RMA|median polish
+GSE90732,Background adjustment with negative control probes and neqc normalization.,The control-based adjustment is reported. The source still needs a replicate explanation.,negative control probes|neqc
+GSE175551,Raw gene counts supplied separately from the described normalized analysis.,Compare fractions separately. A zero-variance filter is reported for the original analysis.,raw gene counts|zero variance
+GSE118223,Background-corrected array with feature-level exclusions.,Reported feature exclusions could contribute to missing values. Their contribution to each missing cell is unknown.,non-uniform outliers
+GSE253685,"Array ratios to each label’s baseline, with feature-level exclusions reported.",The original baseline probes confirm the ratio scale. Absolute baseline differences are unavailable.,non-uniform outliers
+GSE253686,"Array ratios to each label’s baseline, with feature-level exclusions reported.",The original baseline probes confirm the ratio scale. Absolute baseline differences are unavailable.,non-uniform outliers
+GSE52005,GenomeStudio average normalization.,The record reports instrument-based quality control. The counts described as analyzed still differ from the deposit.,quality control|average normalization
+GSE74975,RMA with log₂ transformation and median polish.,The processing description does not resolve the staggered visit schedule.,RMA|median polish
+GSE117580,Gene counts with a raw read quality check reported.,The deposited record names FastQC. The raw reads and individual QC reports were outside this audit.,fastqc|featureCounts
+GSE223316,RMA array processing.,The abbreviated description gives little information about preanalytic handling or batch effects.,RMA
+GSE230494,Integer count table. The original workflow also describes normalization.,Keep the submitted counts distinct from the normalized analysis. Integer values alone cannot prove raw read depth.,normalize the counts|counts values
+GSE211368,Log₂ CPM with TMM normalization and low-expression filtering.,"The processing notes describe quality trimming. The gene-key reconciliation excludes 1,182 uncorroborated features.",quality|TMM|log2

@@ -1,0 +1,7 @@
+day,period_reference,deposited_as03,deposited_plain,paired_before_qc_as03,paired_before_qc_plain,selected_as03,selected_plain,pairable_after_qc_as03,pairable_after_qc_plain,period_profiles,period_histories,s5_rows,s11_rows
+1,0,34,16,33,16,32,16,32,16,198,50,23,23
+3,0,34,15,33,15,32,15,32,15,198,50,23,23
+7,0,34,16,33,16,31,16,31,16,198,50,23,23
+22,21,31,16,31,16,27,16,26,16,186,48,23,23
+24,21,32,14,32,14,30,13,29,13,186,48,23,23
+28,21,29,16,29,16,27,16,26,16,186,48,23,23

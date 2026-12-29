@@ -1,0 +1,156 @@
+{
+  "assignments_added": 0,
+  "audit": "POLIS RNA administrative and analytical integrity",
+  "changes_to_release": false,
+  "cohorts": {
+    "P0003": {
+      "selected_histories": 19,
+      "selected_histories_without_warnings": 10,
+      "selected_pairs": 330,
+      "selected_rows": 349,
+      "source_histories": 19,
+      "source_rows": 386
+    },
+    "P0004": {
+      "selected_histories": 21,
+      "selected_histories_without_warnings": 4,
+      "selected_pairs": 424,
+      "selected_rows": 445,
+      "source_histories": 21,
+      "source_rows": 482
+    },
+    "P0012": {
+      "selected_histories": 17,
+      "selected_histories_without_warnings": 13,
+      "selected_pairs": 95,
+      "selected_rows": 112,
+      "source_histories": 18,
+      "source_rows": 119
+    },
+    "P0101": {
+      "selected_histories": 48,
+      "selected_histories_without_warnings": 43,
+      "selected_pairs": 316,
+      "selected_rows": 364,
+      "source_histories": 50,
+      "source_rows": 384
+    },
+    "P0102": {
+      "selected_histories": 43,
+      "selected_histories_without_warnings": 37,
+      "selected_pairs": 252,
+      "selected_rows": 295,
+      "source_histories": 44,
+      "source_rows": 308
+    }
+  },
+  "date": "2026-12-28",
+  "files": {
+    "aggregate.py": "fba0b2bbda32edc3cfc65ec57a12a61ba0c383dcd51e0bc433bbefca960ffdd7",
+    "controls.json": "b21d307dc2b73867c57e6e80621622857d7b775b65cdc6c8649c11890bdd4e9e",
+    "controls.py": "09cab6936393745effa5c4f4d0decfa36224edd3f829f0f8d567b287036ca55f",
+    "counts.json": "b8e457e1ff46ee396d02d84e5634c23ef097b208e24c1aeacbf1e4ff6bcf310e",
+    "matrix.json": "129988c531e25abea501ec42949955dc49c78c941597d2b8b5427e2214b9e58b",
+    "matrix.py": "0234db02662628c8d4da93a9b491142260a6258cd8caa3785dbf51d8a5feeb62",
+    "methods.md": "5a806d1e5c903bffb9c448ed2b673512ceb9ab85422f958171db6f60319a5697",
+    "reconstruct.py": "cbbc05f6f9d012e328bd0cfa19b153c4dd6a1046176bf1506404620aa2704441"
+  },
+  "findings": [
+    {
+      "accepted": true,
+      "location": "scripts/rna_resolution.py candidate_coverage",
+      "priority": "high for future adjudication",
+      "recommendation": "Validate H3N2-specific upper bounds conditional on distinct histories. Never infer a parent.",
+      "test": "119 synthetic rows, 18 histories, first parent receives 17 histories despite 10 relevant starts"
+    },
+    {
+      "location": "scripts/rna_watch.py paper_digest",
+      "outcomes": {
+        "author": "unchanged",
+        "date_of_revision": "unchanged",
+        "new_notice": "changed",
+        "notice_id": "changed",
+        "notice_note": "unchanged",
+        "notice_reference": "unchanged",
+        "source_unavailable": 1,
+        "title": "changed",
+        "version": "unchanged",
+        "wrong_cursor": "invalid"
+      },
+      "priority": "moderate",
+      "recommendation": "Track correction details and version metadata explicitly in a new dated projection.",
+      "test": "Isolated metadata changes on a local copy of archived search results"
+    },
+    {
+      "GEO_whole_blood_rows": 384,
+      "location": "PMID 42797613 supplement S5 and S11",
+      "priority": "moderate",
+      "recommendation": "Preserve whole blood. Do not use the review to adjudicate randomization.",
+      "specimen_S11": "whole blood",
+      "specimen_S5": "PBMC",
+      "test": "Compare study labels and record counts with GEO and the two nominal reference windows"
+    },
+    {
+      "contradictory_sham_sentence": true,
+      "location": "DREAM dictionary following partition table",
+      "priority": "moderate",
+      "recommendation": "Retain only the documented 21 DEE5 histories. Preserve the contradiction separately."
+    },
+    {
+      "location": "scripts/rna_review_start.py load",
+      "observed_paired": 1603,
+      "priority": "low",
+      "recommendation": "Require a boolean.",
+      "test": "omit_open supplied as the string False"
+    },
+    {
+      "location": "screen.csv",
+      "possible_report_family": {
+        "author_counts": [
+          35,
+          35
+        ],
+        "authors_exact_overlap": 32,
+        "doi": [
+          "10.1101/2023.06.01.23290819",
+          "10.1038/s41467-024-54764-3"
+        ],
+        "europe_pmc_explicit_version_link": false
+      },
+      "priority": "low",
+      "recommendation": "Check publisher linkage. Retain both records without independent weight."
+    }
+  ],
+  "frozen_values_changed": 0,
+  "human_signoff": false,
+  "implementation_matches_original_release": true,
+  "reviewer_type": "independent AI",
+  "scope_limits": [
+    "Local archived sources only",
+    "No raw expression remapping or retest of original warning thresholds",
+    "No phenotype linkage or treatment allocation",
+    "No human approval or full systematic search rerun"
+  ],
+  "sensitivity": {
+    "omitted_studies": [
+      "P0003",
+      "P0004",
+      "P0012",
+      "P0101"
+    ],
+    "retained_paired": {
+      "families": 5,
+      "histories": 302,
+      "observations": 1603,
+      "studies": 7
+    },
+    "retained_profiles": {
+      "families": 5,
+      "histories": 302,
+      "observations": 1905,
+      "studies": 7
+    },
+    "technical_panels_unchanged": true
+  },
+  "source_edition": "2026-12-28.3"
+}

@@ -1,0 +1,136 @@
+{
+  "edition": "2026-12-28.1",
+  "frozen_utc": "2026-12-28",
+  "bias_edition": "2026-12-27.3",
+  "linkage_edition": "2026-12-27.7",
+  "lock_sha256": "e8fd19113ca56447a103236d316043d922c580e467c825949f70af5a89b8a27d",
+  "assessment": "AI review. No human sign-off. The roster fixes verification priorities only.",
+  "outcomes": 31,
+  "domains": 186,
+  "answers": 330,
+  "decisions": {
+    "Shortlist": 3,
+    "Hold": 26,
+    "Set aside": 1,
+    "Outside scope": 1
+  },
+  "risk": {
+    "Low risk": 0,
+    "Some concerns": 23,
+    "High risk": 1,
+    "Indeterminate": 6,
+    "No eligible result": 1
+  },
+  "repeat_counts": 10,
+  "low_risk_items": [],
+  "members": [
+    "J047",
+    "J039",
+    "J032"
+  ],
+  "local_rna": [
+    "J047"
+  ],
+  "reopened_missing_data": [
+    "J047"
+  ],
+  "use": "Exploratory evidence only. No pooled estimate or verified common timestamp.",
+  "collection": {
+    "series": 19,
+    "samples": 5541,
+    "controlled": 3179,
+    "controlled_series": 8,
+    "linked": 972,
+    "person_only": 270,
+    "matched_rows": 702,
+    "distinct_visits": 448,
+    "no_series": 4569
+  },
+  "validation": {
+    "planned_slots": 102,
+    "observed_slots": 101,
+    "people": 17,
+    "complete": 16,
+    "missing_baselines": 1,
+    "matched_profiles": 267,
+    "original_deposit": 268,
+    "people_with_16_profiles": 13,
+    "people_with_15_profiles": 3,
+    "people_with_14_profiles": 1
+  },
+  "duke": {
+    "rna": 355,
+    "full": {
+      "scheduled": {
+        "pairs": 118,
+        "people": 17,
+        "repeated": 17
+      },
+      "numeric": {
+        "pairs": 33,
+        "people": 13,
+        "repeated": 11
+      },
+      "explicit": {
+        "pairs": 12,
+        "people": 7,
+        "repeated": 4
+      },
+      "hour": {
+        "pairs": 9,
+        "people": 6,
+        "repeated": 3
+      },
+      "bound": {
+        "pairs": 85,
+        "people": 17,
+        "repeated": 17
+      },
+      "reference": {
+        "pairs": 34,
+        "people": 17,
+        "repeated": 17
+      }
+    },
+    "window": {
+      "scheduled": {
+        "pairs": 34,
+        "people": 17,
+        "repeated": 17
+      },
+      "numeric": {
+        "pairs": 14,
+        "people": 8,
+        "repeated": 6
+      },
+      "explicit": {
+        "pairs": 8,
+        "people": 6,
+        "repeated": 2
+      },
+      "hour": {
+        "pairs": 6,
+        "people": 5,
+        "repeated": 1
+      },
+      "bound": {
+        "pairs": 20,
+        "people": 11,
+        "repeated": 9
+      },
+      "reference": {
+        "pairs": 33,
+        "people": 17,
+        "repeated": 16
+      }
+    }
+  },
+  "walters": {
+    "people": 74,
+    "rna": 617,
+    "same_day": 550,
+    "strict": 541,
+    "visits": 296,
+    "zero": 168
+  }
+}

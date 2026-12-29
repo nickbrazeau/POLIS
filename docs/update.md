@@ -2,6 +2,65 @@
 
 A frozen edition is reproducible offline. A live database query can return different records tomorrow. Keep both results, examine the changes and record a new edition only after review. All commands below run from the repository root. `.work/` is ignored by Git. No process schedules or publishes updates automatically.
 
+The [RNA-only review](rna-quality.md#reproduction) freezes the current technical shortlist. The public rebuild checks aggregates, membership and links to upstream measurement audits. Run the optional local replay to reproduce the sample-level checks. Preserve earlier editions when changing the collection, cohort rules or thresholds.
+
+## Refresh RNA provenance
+
+Start with the [independent review](rna-adjudication.md). Run `python3 -B scripts/rna_adjudication.py --check` for offline verification of the aggregate records. The public build checks the underlying [2026-12-28.3 review](rna-provenance.md) and the [current review receipt](../data/review/history/2026-12-28.4/rna-adjudication/review.json). No private inputs are needed for that check.
+
+### Check for changes
+
+Use Python 3.10 or newer, HTTPS and curl. Each refresh writes to a new owner-only directory. No automation or automatic promotion is enabled.
+
+```sh
+umask 077
+run=.work/rna-check-$(date -u +%Y%m%dT%H%M%SZ)
+python3 -B scripts/rna_watch.py --refresh "$run"
+python3 -B scripts/rna_watch.py --replay "$run"
+```
+
+Users with the installed research clients can append `--clients "$skills_root"` to the refresh command. Use the Python environment for those clients. The argument is the parent of `clinicaltrials-skill` and `biostudies-arrayexpress-skill`. Otherwise the same public records are fetched directly. Replay needs no network or external clients.
+
+- **Exit 0** means all monitored signatures match the named edition. The [current baseline](../data/review/history/2026-12-28.4/rna-adjudication/watch.json) covers **68 sources**. Historical 42-source captures can be replayed against their original signature. A historical replay cannot satisfy the current release check.
+- **Exit 2** requires inspection of `changes.csv`. A new, edited or missing article has its own row. An unreachable or malformed source is recorded as unavailable. A failed search does not generate spurious article deletions. Invalid receipts or changed captures fail verification.
+- Keep the manifest, summary, change queue and source objects together in private storage. The monitor examines seven GEO headers, seven trial records, four protocol or analysis documents, BioStudies and ENA, the DREAM dictionary and access status, secondary Duke metadata, three ImmPort studies, seven Europe PMC queries and 20 PMC inventories. The archive and metadata checks leave the expression matrices untouched.
+- The four focused searches cover series, registrations, aliases, protocol IDs and named papers. Resolve overlaps by source and identifier. The remaining queries check 19 anchor records, three notices and one publication bridge. Recheck authors, identifiers, versions, access, titles, abstracts and correction relationships including their notes. Citation-count changes alone are ignored.
+- Read new material and verify manual sources in the [evidence register](../data/review/history/2026-12-28.4/rna-adjudication/evidence.csv), including the thesis and final trial paper. A matching signature cannot detect every revision on an unmonitored website. The full discovery workflow below is needed for a comprehensive search update.
+
+### Adjudicate changes
+
+Preserve earlier directories and ballots. Apply the [protocol](../data/review/history/2026-12-28.4/rna-adjudication/protocol.json) to a new dated directory. Give new records to separate screeners before sharing dispositions. Recheck disagreements, previous evidence and version links. Search accessible article text for buried identifiers, then inspect the relevant passages, tables and source data. Reconcile study membership, allocation, receipt, follow-up, deposited histories, selected profiles and paired observations separately.
+
+Use the [reopening criteria](../data/review/history/2026-12-28.4/rna-adjudication/actions.csv) to record each ruling and what remains uncertain. Record reviewer roles, access limitations and the effect on analysis. For any material change, compare selections, reference labels, technical keys and all matrix views before issuing new source signatures and a receipt. Never let a successful key match, a publication update or an aggregate count silently change an assignment.
+
+### Reproduce a private companion
+
+The companion links to the existing analysis folder. Use the POLIS host environment. The evidence library holds exactly the unique objects listed by nonempty `object_sha256` in the current [screen](../data/review/history/2026-12-28.4/rna-adjudication/screen.csv) and evidence register. Its filenames are the 64-character SHA-256 digests. The 118 objects include a limited trial preview and captured source workbooks. Re-fetching a changed website cannot reconstruct the archived bytes. The initial screening capture is recorded in the public receipt. The private receipt identifies the final 68-source capture used to reproduce that specific build. Use the same saved capture for an exact replay.
+
+```sh
+analysis=.work/deliverables/POLIS-RNA-analysis-2026-12-28
+library=.work/rna-independent-2026-12-28/library
+out=.work/deliverables/POLIS-RNA-review-$(date -u +%Y%m%dT%H%M%SZ)
+python3 -B scripts/rna_adjudication.py --capture "$run" --bundle "$analysis" --evidence "$library" --out "$out"
+python3 -B scripts/rna_adjudication.py --capture "$run" --bundle "$analysis" --evidence "$library" --verify "$out"
+python3 -B "$out/review.py" --view paired --omit-open
+```
+
+Keep matrices, the evidence library, source keys and every sample-level table private. The reader checks the requested matrix, the review table, sample alignment and owner-only permissions on POSIX. The [analysis guide](rna-adjudication.md) describes the nullable fields and the visits whose elapsed times remain unverified. The earlier review's own verification command remains available for that historical release.
+
+### Assess future Duke and Imperial keys locally
+
+Use the original saved inspection to assess a newly authorized, deidentified key against that version. Separately refresh public evidence before adjudication. The candidate CSV must contain exactly `source_key,assignment` in that order, with owner-only permissions. It must have no names, dates, outcomes or unrelated fields. Use the source-provided key exactly. Do not derive an assignment from an identifier pattern.
+
+```sh
+python3 -B scripts/rna_resolution.py --bundle "$analysis" --capture "$run" --assess .work/authorized/imperial.csv --study P0012
+python3 -B scripts/rna_resolution.py --bundle "$analysis" --capture "$run" --assess .work/authorized/dee5.csv --study P0004
+```
+
+- **P0012** expects exact BioStudies Source Names and an explicit NCT02755948 or NCT04204993. All 119 source rows and all 18 histories must be covered. Both parents must be represented. For distinct histories, check the H3N2 limits of 10 and 20 respectively. Confirm that histories represent distinct participants before relying on the limits. A documented partition can be expanded only after its relationship to named samples has been verified.
+- **P0004** expects exact CEL basenames with the extension and the published DREAM `EARLYTX` codes 0 or 1. At least one exact technical key is needed per history because the variable is participant-level. Coverage of 21 histories and agreement with 14 early and seven standard are checks on a supplied key. Neither establishes that the key is genuine. Reassess timing separately.
+- The command prints only aggregate coverage and does not write assignments. A partial or inconsistent distribution exits 2. Duplicates, unknowns, conflicting codes within a history and extraneous columns fail. A successful check means eligible for source review. Preserve the original evidence, data-use terms, authority, version and field definitions. No status changes automatically. VAX-010 needs a documented trial reconciliation and DEE4 needs an applicable individual field before any change.
+
 ## 1. Verify an existing edition
 
 Use Python 3.10 or newer. The build and unit tests use only the standard library. To cite or rerun an older edition, first check out the corresponding Git commit in a clean clone and record its full hash.
@@ -25,7 +84,7 @@ python3 -m venv .venv
 
 ### Clinical linkage
 
-The public build verifies [screen coverage and aggregate linkage](linkage.md) offline. The snapshot preserves the first `linkage_version`, a separate `visit_version` for the Walters and FLU010 follow-up and a `measurement_version` for the [Walters reporting check](linkage.md#walters-qpcr-scale-and-zeros). None replaces the outcome appraisal. The private replays require the corresponding host collection and first source map, then the previously verified linkage folder. Check each stage into a new owner-only destination. Keep private files out of the public refresh. A new clinical key, release, interpretation or day alignment requires a new version and reconciliation.
+The public build verifies [screen coverage and aggregate linkage](linkage.md) offline. The snapshot preserves the first `linkage_version`, a separate `visit_version` for the Walters and FLU010 follow-up and a `measurement_version` for the [Walters reporting check](linkage.md#walters-qpcr-scale-and-zeros). The `duke_version` pins the [Duke scale and timing evidence](linkage.md#replaying-the-duke-measurement-review). None replaces the outcome appraisal. The private replays require the corresponding host collection and first source map, then the previously verified linkage folder. Check each stage into a new owner-only destination. Keep private files out of the public refresh. A new clinical key, release, interpretation or day alignment requires a new version and reconciliation.
 
 ### Focused editions
 

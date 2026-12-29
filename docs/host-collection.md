@@ -2,7 +2,11 @@
 
 **26 December 2026** · [Source register](../catalog/host-inventory.csv) · [First collation](host-data-protocol.md) · [Vaccine supplement](host-extension.md) · [Phase review](../catalog/phase-review.md) · [Coverage by series](../catalog/host-collection.csv) · [Totals](../catalog/host-coverage.json)
 
-## Viral-load reporting
+## Transcriptomic quality
+
+The [RNA dashboard](../catalog/rna-quality.html) reviews all 19 series. Sixteen pass the matrix checks and eight also meet the longitudinal rule. The private sample indexes preserve the original matrix and its older coverage fields. Read the [methods](rna-quality.md) and [cohort decisions](../catalog/rna-quality.csv) before selecting profiles.
+
+## Ancillary viral-load reporting
 
 The observation table has no numeric viral-load field. The [separate clinical linkage](linkage.md) covers every sample key. For Walters, 550 of 617 RNA observations match 296 clinical participant-days. The 541 [strict RNA matches](../catalog/walters-days.csv) cover those same visits. For 17 people in Duke DEE2, 355 RNA observations link to daily titer series. Of 118 scheduled follow-up pairs, 33 have a reported amount and 85 an upper limit. No common collection time was verified. FLU010 has no verified clinical key. The linked baseline vaccine resource is outside this collection. [Search the evidence](../catalog/linkage.html) · [Controlled source audit](../catalog/viral-load.md)
 

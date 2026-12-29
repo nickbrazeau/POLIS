@@ -1,0 +1,93 @@
+{
+  "blood_12h": {
+    "columns": 9956,
+    "default": {
+      "families": 2,
+      "histories": 28,
+      "observations": 28,
+      "studies": 2
+    },
+    "loader_verified_both_modes": true,
+    "max_percentile_difference_error": 3.5403578522164025e-06,
+    "omit_open": {
+      "families": 2,
+      "histories": 28,
+      "observations": 28,
+      "studies": 2
+    }
+  },
+  "loader_with_string_False": {
+    "families": 5,
+    "histories": 302,
+    "observations": 1603,
+    "studies": 7
+  },
+  "native": {
+    "columns": 38047,
+    "default": {
+      "families": 7,
+      "histories": 419,
+      "observations": 3427,
+      "studies": 11
+    },
+    "loader_verified_both_modes": true,
+    "omit_open": {
+      "families": 5,
+      "histories": 311,
+      "observations": 2056,
+      "studies": 7
+    }
+  },
+  "paired": {
+    "columns": 7222,
+    "default": {
+      "families": 7,
+      "histories": 407,
+      "observations": 2768,
+      "studies": 11
+    },
+    "loader_verified_both_modes": true,
+    "max_assay_difference_error": 0.0,
+    "max_percentile_difference_error": 3.8136408591071813e-06,
+    "omit_open": {
+      "families": 5,
+      "histories": 302,
+      "observations": 1603,
+      "studies": 7
+    }
+  },
+  "pbmc_day7": {
+    "columns": 17794,
+    "default": {
+      "families": 2,
+      "histories": 172,
+      "observations": 172,
+      "studies": 3
+    },
+    "loader_verified_both_modes": true,
+    "max_percentile_difference_error": 3.695072607001748e-06,
+    "omit_open": {
+      "families": 2,
+      "histories": 172,
+      "observations": 172,
+      "studies": 3
+    }
+  },
+  "profiles": {
+    "columns": 7222,
+    "default": {
+      "families": 7,
+      "histories": 407,
+      "observations": 3175,
+      "studies": 11
+    },
+    "loader_verified_both_modes": true,
+    "max_percentile_error": 3.8136408591071813e-06,
+    "omit_open": {
+      "families": 5,
+      "histories": 302,
+      "observations": 1905,
+      "studies": 7
+    }
+  }
+}

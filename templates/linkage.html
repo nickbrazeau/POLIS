@@ -100,7 +100,7 @@ footer{border-top:1px solid var(--rule);padding-top:19px}
 <div>
 <p class="kicker">Human host response &nbsp; / &nbsp; Clinical linkage</p>
 <h1>Viral load and host RNA</h1>
-<p class="lede">Two cohorts account for <b>972 RNA samples</b> linked to people with clinical measurements. Walters links by study day. Duke DEE2 uses the reported schedules.</p>
+<p class="lede">Two cohorts account for <b>972 RNA samples</b> linked to people with clinical measurements. Walters links by study day. Duke DEE2 has 118 scheduled pairs, including nine with matching reported hours.</p>
 <p class="key">The 19 series contain 5,541 RNA rows, including 3,179 in the controlled group. Some draws link only to a participant. No pair has a verified common collection time.</p>
 </div>
 <div class="visual">
@@ -119,7 +119,7 @@ footer{border-top:1px solid var(--rule);padding-top:19px}
 <div class="stat"><b>118 follow-up pairs</b><span>Days 1–7</span></div>
 <div class="strip" aria-hidden="true"><span class="a" style="flex:33">33</span><span class="d" style="flex:85">85</span></div>
 <p class="key">33 numeric titers · 85 below a reported limit</p>
-<figcaption>RNA draws were scheduled about two hours before the daily titer time. One further numeric result has no matching scheduled RNA draw.</figcaption>
+<figcaption>A companion paper gives the units for <b>12 of 33 numeric titers</b>. Nine pairs from six people have matching reported hours. Three people have repeated matches. Actual timestamps remain unknown.</figcaption>
 </figure>
 </div>
 </div>
@@ -135,8 +135,8 @@ footer{border-top:1px solid var(--rule);padding-top:19px}
 <p>All 755 bulk RNA columns map to submitted samples. The 44 single-cell RNA records are separate. Six earlier comments match a 12-sample list but cannot verify individual clinical amounts or final groups.</p>
 <p><a href="#GSE299820">Bulk RNA</a> · <a href="#PRJNA1273890">Single-cell RNA</a> · <a href="risk-of-bias.html#C174">Placebo analysis</a></p></div>
 <div><h3><a href="#GSE73072">Duke · Controlled infection</a></h3>
-<p><a href="https://doi.org/10.1371/journal.pgen.1002234.s020">Table S2A</a> gives 170 results, including 51 reference results recorded as none detected. The titer unit is unclear. The earlier RNA releases overlap and count only once.</p>
-<p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4722633/#Fig2">Inspect the schedules</a> · <a href="#P0001">Study P0001</a></p></div>
+<p><a href="https://doi.org/10.1371/journal.pgen.1002234.s020">Table S2A</a> gives 170 results, including 51 reference results recorded as none detected. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5126380/#T1">A second paper</a> reports 12 exact matches in log₁₀ TCID₅₀/mL. This scale is inferred for the other 21 numeric pairs.</p>
+<p><a href="../docs/linkage.md#duke-titer-units-and-collection-times">Units and timing</a> · <a href="#P0001">Study P0001</a></p></div>
 <div><h3><a href="#GSE159884">The Gambia · Live vaccine</a></h3>
 <p>82 nasal RNA samples at baseline link to vaccine shedding on days 2 and 7. Of 492 component measurements, 284 exceed a coding floor, 207 match it and one needs review. This cohort is outside the longitudinal collection.</p>
 <p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8714852/">Original report</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8861827/">Figure correction</a> · <a href="#P0552">Record P0552</a></p></div>
@@ -236,6 +236,7 @@ function item(r){
     if(r.linked_study)left.append(text('p','Linked study · '+r.linked_study));
     if(hasRows(r))left.append(text('p',fmt(r.collection_rows)+' RNA rows · '+fmt(r.linked_rows)+' linked'));
     if(r.study_day_pairs)left.append(text('p',fmt(r.study_day_pairs)+' same-day matches · '+fmt(r.strict_day_pairs)+' strict'));
+    if(r.reported_hour_pairs)left.append(text('p',fmt(r.reported_hour_pairs)+' matching reported hours within '+fmt(r.followup_pairs)+' scheduled pairs'));
     if(r.ancillary_baselines)left.append(text('p',r.ancillary_baselines+' baseline samples outside the collection'));
     if(r.annotation_rows)left.append(text('small',fmt(Number(r.annotation_rows))+' submitted sample records screened'));
   }else{

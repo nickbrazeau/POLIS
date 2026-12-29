@@ -151,7 +151,7 @@ class PublicLinkage(unittest.TestCase):
                 for k, r in self.tables['viral-load'].items()
                 if r['verified_numeric_visit_link'] == 'yes'
             },
-            {'GSE253685', 'GSE253686'},
+            {'GSE253685', 'GSE253686', 'GSE73072'},
         )
 
     def test_reassigned_missing_and_stale_sources_fail(self):

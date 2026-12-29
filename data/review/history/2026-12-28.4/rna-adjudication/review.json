@@ -1,0 +1,100 @@
+{
+  "actions": {
+    "restrict": 7,
+    "use": 23,
+    "withhold": 9
+  },
+  "agreement": {
+    "adjudicated_disagreements": [
+      "MED:32601336",
+      "MED:38788629",
+      "MED:41593342"
+    ],
+    "changed_screen_dispositions": 10,
+    "claims": 11,
+    "matched": 11,
+    "retained_for_review": 38,
+    "screen_matched": 91,
+    "screen_outcomes": {
+      "context": 12,
+      "direct evidence": 11,
+      "limited access": 1,
+      "linked version": 6,
+      "out of scope": 37,
+      "secondary": 27
+    },
+    "screened": 94
+  },
+  "analysis_impact": {
+    "added_interpretation": [
+      "Imperial baseline code preserved, elapsed interval withheld",
+      "CVIA regimen number distinct from local code, planned baseline visit distinct from collection time",
+      "VAX selected day 21 distinct from later coverage"
+    ],
+    "changed_expressions": 0,
+    "changed_membership": 0,
+    "new_individual_assignments": 0
+  },
+  "analysis_manifest": "f90026c705741b1d4704d375724a26e19a5e855377d3c6bd84e821defc9a9c98",
+  "edition": "2026-12-28.4",
+  "limitations": [
+    "AI reviewers share a model and source library. No claim of independent human replication.",
+    "Focused re-review of metadata and selected text. No wholesale discovery, risk of bias or raw-read reprocessing.",
+    "The Williams thesis was checked through indexed excerpts. The final CVIA trial report was inspected in a public preview. MED:42263551 lacks accessible article text.",
+    "The monitor covers named sources at a point in time. Study records may change outside the monitored fields."
+  ],
+  "parent": "2026-12-28.3",
+  "parent_annotations": "e16f2d238758b683a1df662fac3502fad9833602f32493b23f1f6c3080566272",
+  "parent_tables": {
+    "decisions.csv": "69e4464ace0887262b356b04fd6e453fb3588ab833596eb1395860764e347985",
+    "denominators.csv": "14cae62c45126a5f18099ed5de60e42198b597758869bd5f7c3764519f0b68f4",
+    "evidence.csv": "db2c1fb08b08ade9274b68897192bbe8776ecf230bda19e0f851a7788541fa55",
+    "screen.csv": "ee0e74a3a8cb9cbf7e828538d8697fff3192a5e6a994be8ce6858785bc8b2c52"
+  },
+  "parent_watch": "2b02dcb529374a1f49f5c88397c2e5fb9d607d2df6ee575ddea835fbf18ae1cf",
+  "release_checks": {
+    "authority": "Final actions take precedence over earlier interpretation. No change to the 11 claim statuses.",
+    "implementation_recheck": 1,
+    "reviewers": "AI agents, separate contexts",
+    "source_recheck": 1
+  },
+  "review_date_local": "2026-12-28",
+  "roles": {
+    "bibliographic_screeners": 2,
+    "human_signoff": false,
+    "methods_reviewers": 1,
+    "screen_adjudicators": 1,
+    "source_adjudicators": 1,
+    "source_reviewers": 2
+  },
+  "schema": 1,
+  "source_inputs": {
+    "a": "9fbfc6c8b806d6005224611889d1307aed6d6800b26ee24669ac61a83ac3dcab",
+    "b": "f7198583c3b66475d90ba1bb47551b172daed66c8180686c0b5e91291f17418f",
+    "capture": "b617cd64805a66a7f1a3e142c228c6b3408b1ebfe686fd45ff777addf59e94e0",
+    "common": "Same 94 bibliographic records in different orders. No competing decisions supplied."
+  },
+  "tables": {
+    "actions.csv": "9fb30f63cb3cc31fb2d4e70392cce1d19b2916108e768ef9cd7609a630f01baf",
+    "adjudication.csv": "1e5a86db903e4962ff73c6f382f7fd933fbf958ae4f7b2217ff90ff73bd14b2d",
+    "denominators.csv": "e71794077fae7bc9cd36b5266c05db5cafa28331452d80494a259d22f12d1c72",
+    "evidence.csv": "272af2ad639d77a7da31ca14a0d03f6817d7f1792bd464c44ae3daa6426592ab",
+    "index-links.csv": "38965bd4ee0b096daa544c7249f56f03059554670d93f6eb9768c2aa96ce7222",
+    "issues.csv": "cfca181996bcc47a099f69c03158ae9c75362abedb3e0eefe70fbe5ffe247eb8",
+    "methods-aggregate.json": "88d42eff0313a793a14922662d31c7c3c98c54552c72945f86e549092c74aa8f",
+    "methods-counts.json": "09f2cb3311493c430347975fd508b5ac145a1b71d05ff390fb1becf4bd97629f",
+    "methods-matrix.json": "129988c531e25abea501ec42949955dc49c78c941597d2b8b5427e2214b9e58b",
+    "protocol.json": "d572c809098cd862a5849525c9bc3a04f19266459e80ace38f48b975c053ded5",
+    "replay.json": "5131dbba07fc2c455aa641e32626ded6ee555c398c0aa0980345a68a4b5a7834",
+    "screen-a.csv": "4655a02efcc93dee638570f1b4e5ecb46e4780e7db207257b021fe6412945c95",
+    "screen-adjudicator.csv": "a03f617e87ae3f4511f167b6610a642f2d0d93c0661b82c7dd547aef950ea1ea",
+    "screen-b.csv": "3cdd7ec68f28096c9a489cc885e60b6e5f91a63ac310c83a6a6dea3a31967e43",
+    "screen.csv": "0b5043a30704f04dc878e8c4ac64b1a01e0cfcfc881a559da99c623e5a775ae2",
+    "sources-a.csv": "00471e69b79506320a1e90830a9c8d423d046f4e864b5f81705f3b84f2e9e988",
+    "sources-b.csv": "f94fcde949e4f8408f6e1437250850a08c6ac67511fc2c4262fc2ee185843bf6",
+    "vax-visits.csv": "ca17f76376984e824dc888bb3e6011344ed2deddfcb49b3eb5fafc1424a6a890",
+    "watch.json": "9ff580036a53cf4ce015dff81d9e2946771bd5abebe99c281a2f2380be705931"
+  },
+  "technical_links": "c1cb51a3decb056d3f193658bebcb12b8f63dc96e01ac5061e2781b374233869",
+  "time_zone": "America/New_York"
+}

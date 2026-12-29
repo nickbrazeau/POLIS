@@ -1,0 +1,24 @@
+{
+  "edition": "2026-12-28.2",
+  "series_checked": 19,
+  "batch_fields": [
+    "GSE107990"
+  ],
+  "integrity_fields": [],
+  "nasal_annotation": "664eb3c9a8c9a629a1d55c798e2379ac15425a0983a16dd0fc00787fde1306c9",
+  "batch_sensitivity": {
+    "series": "GSE107990",
+    "batch_values": 11,
+    "samples": 671,
+    "retained": 172,
+    "one_batch": 166,
+    "two_batches": 2,
+    "three_batches": 4,
+    "original_qualify": 164,
+    "original_shared": 159,
+    "qualify_one_batch": 158,
+    "shared_one_batch": 153,
+    "index_rows_one_batch": 621
+  },
+  "scope": "GEO sample characteristics and the SDRF header for named batch and RNA integrity fields. Processing notes are source-reported. The batch check preserves all original decisions."
+}

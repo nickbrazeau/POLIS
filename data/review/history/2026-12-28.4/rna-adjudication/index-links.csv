@@ -1,0 +1,5 @@
+record,related,kind,decision,evidence
+MED:37225997,MED:34252919,Addendum,The correction concerns the original study’s sample assignments. No change to the external GSE102012 comparator in Extended Data Table 3 was identified.,V-ADDENDUM|V-COMPARATOR
+MED:35769471,MED:35663997,Corrigendum,Replacement of a review schematic. No relevant participant assignment or denominator.,S-CORRECTION
+MED:31120522,MED:22441650,Erratum,The Oxford erratum changes clinical inference. Maintain the existing limitation on that comparison. No change to the four targeted source groups.,S-OXFORD
+MED:36778336,MED:39908344,Version bridge,The preprint DOI matches PPR:PPR610771. Its Update in field identifies the journal publication. Both records are retained and reviewed once.,S-BRIDGE

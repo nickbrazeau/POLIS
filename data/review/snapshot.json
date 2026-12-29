@@ -1,6 +1,7 @@
 {
-  "version": "2026-12-27.6",
-  "reviewed_utc": "2026-12-27",
+  "version": "2026-12-28.2",
+  "rna_version": "2026-12-28.2",
+  "reviewed_utc": "2026-12-28",
   "title": "POLIS influenza challenge and vaccination catalog",
   "scope": "Longitudinal human host response to controlled influenza infection or trial-assigned influenza vaccination",
   "coverage": "Public evidence map. AI agents are the reviewers. No person has checked their decisions.",
@@ -16,6 +17,8 @@
   "linkage_version": "2026-12-27.4",
   "visit_version": "2026-12-27.5",
   "measurement_version": "2026-12-27.6",
+  "duke_version": "2026-12-27.7",
+  "quality_version": "2026-12-28.1",
   "focus_version": "2026-12-25.1",
   "assessment_version": "2026-12-26.6",
   "recheck_version": "2026-12-26.9",

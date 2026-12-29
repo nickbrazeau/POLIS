@@ -27,6 +27,24 @@ GRADES = [*review.RISK]
 TOOLS = 'https://www.nhlbi.nih.gov/health-topics/study-quality-assessment-tools'
 
 
+# Keep the archived grades, ballots and contributor denominator. The later file check
+# supersedes a factual claim about complete visits, not the adjudicators' historical votes.
+BASELINE_NOTE = (
+    '28 December data check. Davenport Table 1 and the matching blood arrays show 101 of 102 '
+    'classifications, with one missing baseline. All 17 people have repeats and 16 have six results.'
+)
+WINDOW_NOTES = {
+    'period': 'The window includes two planned references and four later visits. One baseline is missing in Table 1.',
+    'missing': BASELINE_NOTE + ' Reassess the archived low missing-data concern before use.',
+}
+
+
+def decision_note(key, original):
+    if key == 'J047':
+        return BASELINE_NOTE + ' The earlier conclusion about complete coverage is superseded. Archived reasoning follows. ' + original
+    return original
+
+
 def publication(pmid):
     return f'https://pubmed.ncbi.nlm.nih.gov/{pmid}/'
 
@@ -61,7 +79,7 @@ def report(data, key):
         repeat=z['repeat'],
         repeat_evidence=review.REPEAT[z['repeat']],
         repeat_people=z['people'],
-        repeat_reason=z['repeat_reason'],
+        repeat_reason=BASELINE_NOTE if key == 'J047' else z['repeat_reason'],
         repeat_lines=z['repeat_lines'],
         **{k: z[k] for k in review.DOMAINS},
         form=review.FORM[t['tool']],
@@ -70,7 +88,10 @@ def report(data, key):
         clarified_item=data['clarifications'].get(key, {}).get('resolution', {}).get('question', ''),
         registries=t['registries'],
         overlap=context['overlap'],
-        verification=context['verification'],
+        verification=(
+            'Check why these six visits were selected and reassess the missing baseline. Count the reused group once.'
+            if key == 'J047' else context['verification']
+        ),
         source_level=s['level'],
         notice_or_interests=data['interests'][key]['disclosure'],
         earlier_accounting_repeat=context['accounting_repeat'],
@@ -103,7 +124,7 @@ def domain_rows(data, key):
             resolved=z[k],
             judgment=review.RISK[z[k]],
             retained=choice,
-            reason=z[k + '_reason'],
+            reason=WINDOW_NOTES.get(k, z[k + '_reason']) if key == 'J047' else z[k + '_reason'],
             lines=z[k + '_lines'],
             locators=locators(data, key, z[k + '_lines']),
             source_url=data['sources'][key]['url'],
@@ -156,7 +177,7 @@ def adjudications(data):
                 agreement_revised='|'.join(changed),
                 changed_from_preliminary='|'.join(review.compare(third, raw)),
                 selection_codes=raw['sources'],
-                reason=raw['decision'],
+                reason=decision_note(key, raw['decision']),
                 decision_lines=raw['decision_lines'],
                 decision_locators=locators(data, key, raw['decision_lines']),
                 later_item_check=data['clarifications'][key]['resolution']['reason']
@@ -286,9 +307,20 @@ def clinical_summary(rows):
     out = [dict(r) for r in rows]
     for row in out:
         if row['accession'] == 'GSE73072':
+            row.update(
+                verified_numeric_visit_link='yes',
+                report_evidence=(
+                    'Nine DEE2 numeric titers in two clinical tables have a matching person, day and '
+                    'reported hour in the nasal archive and the identical GSE52428 blood arrays.'
+                ),
+                record='Huang 2011, Woods 2013, Liu 2016 and Sobel Leonard 2016',
+                locator='Huang S2A, Sobel Leonard Table 1 and specimen descriptions, GSE52428 time point',
+                support='https://pmc.ncbi.nlm.nih.gov/articles/PMC5126380/#T1',
+            )
             row['caution'] = (
                 'DEE2 only. The later review linked all 17 people and 355 RNA samples. '
-                'The 118 follow-up pairs use different nominal times. Exact timing and assay units remain unresolved.'
+                'Of 118 scheduled follow-up pairs, 33 have numeric titers. A companion table gives '
+                'log10(TCID50/mL) for 12. Nine have matching reported hours. No common timestamp was verified.'
             )
         elif row['accession'] in {'GSE253685', 'GSE253686'}:
             pbmc = row['accession'] == 'GSE253685'
@@ -345,7 +377,8 @@ def md_report(data, stats, rows):
         f'**Edition {stats["edition"]}** · [Interactive report](risk-of-bias.html) · [All outcomes](risk-of-bias.csv) · [Group decisions](result-groups.csv) · [Viral load](viral-load.md) · [Protocol](../docs/bias-protocol.md)',
         '**No assessed result met the low-risk criteria.** Two AI readers and a separate AI adjudicator assessed one specific result per report. No person has verified these judgments. The question concerns the reliability of a descriptive series or change within a group. A rating applies only to that outcome, population and window.',
         '## Which results to verify first',
-        'The priorities below have direct or paired observations, a supported number of contributors, article evidence and low concerns for group, period and missing data. All three have some concerns overall. A secondary analysis uses the same cohort as another paper.',
+        '**[28 December verification shortlist](quality-lock.md).** Davenport Table 1 and the local RNA records show 101 of 102 results. The original assessment assumed complete visits. Its missing-data judgment needs review.',
+        'The original priorities had direct or paired observations, a supported number of contributors, article evidence and low concerns for group, period and missing data. All three have some concerns overall. A secondary analysis uses the same cohort as another paper.',
         table(
             ['Report', 'Selected measurement', 'Repeat contributors', 'What still needs checking'],
             [
@@ -459,7 +492,8 @@ def md_viral(data, rows):
                 '## Verified links',
                 '**Walters 2025.** [Supplement S1](https://www.ebi.ac.uk/biostudies/literature/studies/S-EPMC12375958) provides 296 participant-days across 74 people. It links to 550 RNA samples by participant and study day. The [strict set](walters-days.csv) covers all 296 days with 257 PBMC and 284 nasal samples. Count each visit once. The 67 day-5 PBMC samples are linked to the participant only.',
                 'The [article](https://pmc.ncbi.nlm.nih.gov/articles/PMC12375958/#F3) reports GAPDH-normalized 40 − ΔCt. Two entries exceed 40 in both S1 and S16. Retain the original scale. The [measurement review](../docs/linkage.md#walters-qpcr-scale-and-zeros) found 168 numeric zeros with no documented reason. The [J013 appraisal](risk-of-bias.html#J013) concerns serum proteins in a mixed cohort, a different outcome.',
-                '**Duke DEE2.** [Huang Table S2A](https://doi.org/10.1371/journal.pgen.1002234.s020) has ten labeled day columns from −2 to 7. It gives 34 numeric titers, 85 upper limits and 51 nondetections. The table does not establish the units. [Liu Figure 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC4722633/#Fig2) shows the nominal collection schedules. Of 119 follow-up results, 118 have an RNA draw on the prespecified schedule, about two hours earlier. There are 33 numeric pairs across 13 people and 85 pairs with upper limits. The remaining numeric result has no matching scheduled draw. The 34 reference pairs are separate.',
+                '**Duke DEE2.** [Huang Table S2A](https://doi.org/10.1371/journal.pgen.1002234.s020) has ten labeled day columns from −2 to 7. It gives 34 numeric titers, 85 upper limits and 51 nondetections. Of 119 follow-up results, 118 have a scheduled RNA draw. There are 33 numeric pairs across 13 people and 85 upper limits. A further numeric result lacks a matching draw. The 34 reference pairs are separate.',
+                '[Sobel Leonard Table 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC5126380/#T1) explicitly reports log₁₀ TCID₅₀/mL for 12 of the 33 numeric pairs, involving seven people. This scale is inferred for the other 21. [Nine pairs across six people](../docs/linkage.md#duke-titer-units-and-collection-times) share a reported hour. [Liu Figure 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC4722633/#Fig2) supplies nominal schedules only. No elapsed interval is verified.',
                 'The [overlapping releases](../docs/linkage.md) share original array files. Count DEE2 once, including [Davenport’s validation series](risk-of-bias.html#J047). No other Duke cohort inherited the clinical table. The original Huang outcome received [some concerns](risk-of-bias.html#J069) in the separate result appraisal. That judgment does not validate this pairing rule.',
                 '**Live vaccine in The Gambia.** In [GSE159884](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE159884), 82 baseline nasal RNA samples have [later shedding measurements](https://pmc.ncbi.nlm.nih.gov/articles/PMC8714852/) for three components on days 2 and 7. The private table keeps 284 above-floor amounts, 207 floor codes and one below-floor result held for review. The [correction](https://pmc.ncbi.nlm.nih.gov/articles/PMC8861827/) concerns Figure 3B. The linkage uses the authors’ table. This single-time RNA resource is outside the longitudinal collection.',
                 '## Where a key or source is missing',
@@ -660,7 +694,7 @@ def details(data, r):
     elif k == 'J013':
         main_note = '<p class="correction"><b>Group correction.</b> This paper remains in the frozen 19-report benchmark. The selected serum analysis includes both vaccination groups.</p>'
     elif k == 'J047':
-        main_note = '<p class="correction">This judgment concerns external validation in the Huang cohort. The Oxford derivation data have different groups. Count the reused series only once.</p>'
+        main_note = '<p class="correction"><b>28 December correction.</b> <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4281383/#Tab1">Table 1</a> has one missing baseline. The archived grade predates this check. Count the Huang cohort once and keep the Oxford derivation data separate.</p>'
     status = ' '.join(
         f'<span title="{review.LABEL[domain]} · {review.RISK[z[domain]]}" class="grade-{z[domain]}">{z[domain]}</span>'
         for domain in review.DOMAINS
@@ -693,7 +727,7 @@ def details(data, r):
         <details class="inner"><summary>Adjudication and original readings</summary>
           <p>Full set {case['batch']} · First two ratings in order · {e(diagnosis)}.</p>
           <p>Initial disagreements · {e(diff)}.</p>
-          <p>{e(z['decision'])}</p><p class="key">Evidence {e(z['decision_lines'])}</p>{correction}
+          <p>{e(decision_note(k, z['decision']))}</p><p class="key">Evidence {e(z['decision_lines'])}</p>{correction}
           <p>{anchor(full_path + 'votes.csv', 'Locked readings')} · {anchor(full_path + 'resolutions.csv', 'Full decision')}
           {' · ' + anchor('bias-updates.csv', 'Earlier assessment') if case['batch'] > 3 else ''}
           {' · ' + anchor(ARCHIVE + 'clarification/resolutions.csv', 'Later form check') if recheck else ''}</p></details>

@@ -1,0 +1,53 @@
+{
+  "edition": "2026-12-28.1",
+  "as_of_utc": "2026-12-28",
+  "bias_version": "2026-12-27.3",
+  "duke_version": "2026-12-27.7",
+  "description": "Fixed verification shortlist. Outcome grades are historical. No human sign-off or authorization for analysis.",
+  "members": [
+    "J047",
+    "J039",
+    "J032"
+  ],
+  "priorities": [
+    "P0001",
+    "P0090",
+    "P0005"
+  ],
+  "local_rna": [
+    "J047"
+  ],
+  "clinical_use": "Exploratory evidence only. No pooled estimate or verified common timestamp.",
+  "previous_release_sha256": "285331c4a6883e3f05b6d10d7189597c7862948f22d57b68dcaea646945ae8ab",
+  "files": {
+    "decisions.csv": "50b7af2a03c00e7fcf8c572f1db25b8111ec1be57553d26f4e36d6094a7cae2a",
+    "audit.json": "a448188e2add17160d44d217c4ac8c5b428dde9073b04b40ab4d469c2236cb7d",
+    "receipts.json": "c185c74508ae03bf956f963b7df1965fd61e0f8a089449650aa23d329712dbb5"
+  },
+  "upstream": {
+    "data/review/history/2026-12-27.3/bias/freeze.json": "1c7de5ae9b870bae4f42eee4f618d7bb85a77aa13f17b9231848683df759b006",
+    "data/review/history/2026-12-27.3/bias/sources.csv": "3e1013c1f286906164114f53668c1f3a68bef37fe3cd32c118455533937c6714",
+    "data/review/history/2026-12-27.3/bias/interpretation.csv": "8f657176e6ee4edb7fea5d54432e4247275cf716bf96c0b4e208a34c48fb49ef",
+    "data/review/history/2026-12-27.7/duke/freeze.json": "a2d9699de52e3ae8d8a6e745bd0278dd6c36b6eec6755ca0af935eaceffe50fb"
+  },
+  "tables": {
+    "risk-of-bias.csv": "edac8fca25da488833ce5594e7b9a2c6881cba40acc292654d0dc574dc14af7f",
+    "bias-domains.csv": "88bb96f0dad6846316a870993bcf79861787ba7e4a9724bd0bc3585b4e632a98",
+    "bias-items.csv": "7cd08c0c4170f6911dd2f87384f42fb8b51b3831c1e36f861804afadbc9ad749",
+    "result-groups.csv": "30cb954215642bbc021ac7c8abd637f29ea139de00d5637418d411c1877be129",
+    "controlled-shortlist.csv": "2cb155b7977b6650075d2c026e724e13ba4086d104e07f26b47ef408b4eb3803",
+    "host-collection.csv": "89708397d7946e47f81a3e255b83b38c30bc9610f73f7ffe84b46ce86f2c1c6b",
+    "linkage-series.csv": "1e8d383efc57173e6a4d6fad482e5720e282200ad6095b781e9a08d717e4a2b9",
+    "linkage-summary.json": "c961846740caf54015e0dc5f378ff6896d10e4a011e1468ab51baee299c0f5bf",
+    "viral-load.csv": "89375770b2a91aae1e1700eec8b9e393ee1b96fed1de7817255da4d85c589a30"
+  },
+  "host_hash_scope": {
+    "order": "accession",
+    "excluded_live_fields": [
+      "deposit_phase_check",
+      "paired_support",
+      "report_phase_check",
+      "six_domains"
+    ]
+  }
+}

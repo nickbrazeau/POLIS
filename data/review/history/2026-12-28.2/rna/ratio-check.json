@@ -1,0 +1,18 @@
+{
+  "source_sha256": "6c049018d9b356baafe3a18de87e765e5f33a1c85dbe4682389bd71aa0f13798",
+  "section": "S15",
+  "native_checks": {
+    "GSE253685": {
+      "anchors": 69,
+      "native_features": 41000,
+      "recorded": 2492434,
+      "not_unity": 0
+    },
+    "GSE253686": {
+      "anchors": 71,
+      "native_features": 41000,
+      "recorded": 2661163,
+      "not_unity": 0
+    }
+  }
+}

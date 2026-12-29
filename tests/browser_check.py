@@ -304,6 +304,7 @@ def verify_linkage(page, width):
     note.locator('summary').click()
     page.locator('#dukeView').click()
     assert page.locator('#duke').is_visible() and page.locator('#walters').is_hidden()
+    assert '12 of 33 numeric titers' in page.locator('#duke').inner_text()
     page.locator('#dayView').click()
     assert page.locator('#duke').is_hidden() and page.locator('#walters').is_visible()
     assert '266 same-day matches · 257 strict' in page.locator('#list').inner_text()
@@ -350,6 +351,7 @@ def verify_linkage(page, width):
     page.goto(CATALOG + '#files')
     page.locator('#search').fill('GSE73072')
     assert '118 scheduled follow-up pairs' in page.locator('#results').inner_text()
+    assert '9 numeric pairs with matching reported hours' in page.locator('#results').inner_text()
     assert page.locator('#results a[href="linkage.html#GSE73072"]').count() == 1
     page.locator('#search').fill('GSE253685')
     assert '266 same-day PBMC matches' in page.locator('#results').inner_text()
@@ -1116,6 +1118,36 @@ def verify_figure_spacing(page, filename):
     assert not collisions, collisions
 
 
+def verify_rna_quality(page, width):
+    """Exercise the script-free release summary at every supported width."""
+    page.goto((ROOT / 'catalog/rna-quality.html').as_uri())
+    with (ROOT / 'catalog/rna-series.csv').open(encoding='utf-8', newline='') as handle:
+        series = list(csv.DictReader(handle))
+    assert page.locator('dl dd').all_inner_texts() == ['19', '16', '8', '3,168']
+    assert page.locator('details.series').count() == len(series) == 19
+    assert page.locator('.block .track').count() == 8
+    page.locator('.more > details').first.locator(':scope > summary').click()
+    for r in series:
+        box = page.locator('#' + r['accession'])
+        summary = box.locator('summary')
+        assert summary.is_visible()
+        if int(r['priority_units']):
+            assert summary.locator('.number').inner_text() == r['screened'] + '/' + r['trajectories']
+            ratio = box.locator('.track').evaluate('(el) => el.firstElementChild.getBoundingClientRect().width / el.getBoundingClientRect().width')
+            assert abs(ratio - int(r['screened']) / int(r['trajectories'])) < .003
+        summary.focus()
+        summary.press('Enter')
+        assert box.locator('a').get_attribute('href') == r['url']
+        assert r['caution'] in box.inner_text()
+        assert box.locator('.row2').count() == int(r['units'])
+        assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 1'), (r['accession'], width)
+        summary.press('Enter')
+    criteria = page.locator('.more > details').last
+    criteria.locator('summary').click()
+    assert 'seven series' in criteria.inner_text() or '7 at 95%' in criteria.inner_text()
+    assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 1')
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
@@ -1154,6 +1186,7 @@ def main():
                 verify_controlled_review(page, w)
                 verify_outcomes(page, w)
                 verify_linkage(page, w)
+                verify_rna_quality(page, w)
             assert not issues, issues
             print(f'Passed offline browser checks at {w} × {h}.', flush=True)
             context.close()

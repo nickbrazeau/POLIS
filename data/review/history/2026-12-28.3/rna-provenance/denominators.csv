@@ -1,0 +1,31 @@
+study,population,unit,total,ordering,counts,profiles,interpretation,evidence,check
+P0003,DREAM cohort,trial participants,19,training|held out,12|7,,DEE4X. No early treatment reported at cohort level.,D-WIKI|D-SHEET,
+P0004,DREAM cohort,trial participants,21,training|held out,13|8,,The training file alone cannot cover the cohort.,D-WIKI,
+P0004,DREAM treatment,trial participants,21,early|remaining,14|7,,Other participants are the remainder by subtraction.,D-PAPER|D-WIKI,
+P0012,NCT02755948 enrollment,trial participants,75,,,,Whole registration. The relevant trial group has 10 starts.,I-02755948,
+P0012,NCT04204993 enrollment,trial participants,20,,,,Whole registration. No mapping by group size.,I-04204993,
+P0003,RNA candidates,RNA histories,19,,,386,One deposit-specific history may contribute multiple visits.,D-GEO,candidate
+P0003,RNA selected,RNA histories,19,,,349,Reference and selected follow-ups in the frozen analysis.,D-GEO,selected
+P0004,RNA candidates,RNA histories,21,,,482,One deposit-specific history may contribute multiple visits.,D-GEO,candidate
+P0004,RNA selected,RNA histories,21,,,445,Reference and selected follow-ups in the frozen analysis.,D-GEO,selected
+P0012,RNA candidates,RNA histories,18,,,119,One deposit-specific history may contribute multiple visits.,I-SHEET|I-RUNS,candidate
+P0012,RNA selected,RNA histories,17,,,112,Reference and selected follow-ups in the frozen analysis.,I-SHEET|I-RUNS,selected
+P0101,Registry starts,trial participants,50,with AS03|without AS03,35|15,,"Also the baseline, ten outcome denominators and two risk populations within a single registry record.",V-CT,
+P0101,Thesis randomized,trial participants,50,with AS03|without AS03,35|15,,Trial-linked grey literature. Corroborating report.,V-THESIS,
+P0101,Thesis second dose,trial participants,48,with AS03|without AS03,33|15,,Two participants from the adjuvanted group did not receive dose two.,V-THESIS,
+P0101,Registry completion,trial participants,46,with AS03|without AS03,31|15,,"Four noncompletions, including two withdrawals and two adverse events.",V-CT,
+P0101,Investigator reports,trial participants,50,with AS03|without AS03,34|16,,Both reports describe these groups at randomization.,V-WIM|V-TRIAL,
+P0101,Related immunology report,trial participants,50,with AS03|without AS03,33|17,,Figure 1A. Trial link via a follow-up report.,V-ELLE|V-LINK,
+P0101,ImmPort study arms,trial participants,50,with AS03|without AS03,34|16,,Three count views in the same source.,V-DESIGN|V-ARMS|V-SUM,
+P0101,RNA candidates,RNA histories,50,with AS03|without AS03,34|16,384,Counts from all deposited visits and stable labels.,V-GEO|V-ASSAY,candidate
+P0101,RNA secondary report,RNA histories,49,,,384,The publication lists 384 arrays and 49 participants. Reason for 49 unverified.,V-REUSE,
+P0101,RNA day zero,RNA histories,49,with AS03|without AS03,33|16,49,One history has seven later samples only.,V-GEO,baseline
+P0101,RNA at day 21,RNA histories,48,with AS03|without AS03,32|16,48,Count at the nominal boundary. Visit presence cannot verify dosing.,V-GEO,boundary
+P0101,RNA selected,RNA histories,48,with AS03|without AS03,32|16,364,Absent baseline and one other flagged baseline. The membership differs from the day 21 group.,V-GEO,selected
+P0101,RNA selected with later coverage,RNA histories,46,with AS03|without AS03,30|16,,Selected histories with a selected visit strictly after day 21.,V-GEO,later
+P0102,Registry starts,trial participants,66,group 1|group 2|group 3|group 4|group 5,20|15|5|16|10,,The baseline table also counts 66.,C-CT,
+P0102,Reported enrollment,trial participants,65,group 1|group 2|group 3|group 4|group 5,20|15|5|15|10,,After one post-randomization exclusion. Vector from the interim report in registry group order.,C-CT|C-FLOW|C-PDF,
+P0102,Registry received treatment,trial participants,61,group 1|group 2|group 3|group 4|group 5,19|14|3|15|10,,Separate registry milestone.,C-CT,
+P0102,RNA deposit,RNA histories,53,group 1|group 2|group 3|group 4|group 5,16|13|0|15|9,371,All seven visits including the group 5 placebo histories.,C-RNA|C-GEO,
+P0102,RNA candidates,RNA histories,44,group 1|group 2|group 3|group 4|group 5,16|13|0|15|0,308,Active regimens only. Includes the recovered verified history.,C-GEO,candidate
+P0102,RNA selected,RNA histories,43,group 1|group 2|group 3|group 4|group 5,15|13|0|15|0,295,The loss of one active history is a separate reference quality decision.,C-GEO,selected

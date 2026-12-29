@@ -1,0 +1,18 @@
+[
+  {
+    "series": 13,
+    "rows": 4275,
+    "genes": 38227,
+    "sources": 23,
+    "matrix": "c81f649decaa8b4bc1c6694b1090bebd6eed7f8e7ef196278071354cf8ffa454",
+    "source_manifest": "1aaf9490d22d6202fb2c5d3a1c2bc1873a3f9fc53b1c8e9a8e795cb72d4ae5bc"
+  },
+  {
+    "series": 6,
+    "rows": 1266,
+    "genes": 37055,
+    "sources": 14,
+    "matrix": "0ac419bae744ca4309062dd5a511507b10e997227a4d7c9cbc1742a0a5db979c",
+    "source_manifest": "bc05b0eb97b880cf6ae0d068d2b9698768601c180ea7cace4caa00c58c7e0a00"
+  }
+]

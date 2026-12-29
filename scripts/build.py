@@ -27,6 +27,9 @@ import controlled_coverage
 import controlled_report
 import bias_report
 import linkage_report
+import quality_lock
+import rna_quality
+import rna_adjudication
 import supplementary_records
 import supplementary_review
 import phases
@@ -66,7 +69,7 @@ def checksums(outputs):
         'data/review/metadata_audit.json',
         'data/review/report_checks.json',
     ]
-    names += ['templates/' + name for name in ('app.js', 'style.css', 'index.html', 'reading.html','citation-queue.html','controlled-quality.html','risk-of-bias.html','linkage.html')]
+    names += ['templates/' + name for name in ('app.js', 'style.css', 'index.html', 'reading.html','citation-queue.html','controlled-quality.html','risk-of-bias.html','linkage.html','quality-lock.html','rna-quality.html')]
     names += ['LICENSE.md', 'LICENSES/MIT.txt', 'LICENSES/CC-BY-4.0.txt']
     names += [
         '.gitattributes',
@@ -176,6 +179,9 @@ def products(d):
         out.update(supplement)
         out['catalog/overview.md'] = overview.report(d, out['catalog/reference-recovery.csv'])
         out.update(linkage_report.products(d['snapshot'], out))
+        out.update(quality_lock.products(d['snapshot'], out))
+        out.update(rna_quality.products(d['snapshot'], out))
+        rna_adjudication.verify_review()
     out['catalog/SHA256SUMS'] = checksums(out)
     return out
 

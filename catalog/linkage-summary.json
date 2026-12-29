@@ -124,6 +124,32 @@
     "followup_episodes": 17,
     "followup_reported_episodes": 13,
     "labels": 17,
+    "measurement": {
+      "confirmed_timestamps": 0,
+      "conflicting_days": 1,
+      "fractional_rna_pairs": 67,
+      "inferred_numeric_pairs": 21,
+      "long_code_unresolved": 2,
+      "nondetections": 51,
+      "numeric_followup": {
+        "pairs": 33,
+        "people": 13,
+        "people_with_repeats": 11
+      },
+      "reprinted": {
+        "pairs": 12,
+        "people": 7,
+        "people_with_repeats": 4
+      },
+      "same_reported_hour": {
+        "pairs": 9,
+        "people": 6,
+        "people_with_repeats": 3
+      },
+      "scale": "log10(TCID50/mL)",
+      "source_rows": 170,
+      "upper_bounds": 85
+    },
     "observed": {
       "below_limit": 85,
       "not_detected": 51,
@@ -142,7 +168,7 @@
     },
     "with_reported": 13
   },
-  "edition": "2026-12-27.6",
+  "edition": "2026-12-27.7",
   "exact_same_time_pairs": 0,
   "flu010": {
     "atac_records": 39,
@@ -178,8 +204,9 @@
     },
     "single_records": 44
   },
-  "interpretation": "Walters links by study day. DEE2 uses nominal schedules. No common timestamp was verified. Baseline vaccine RNA is separate. Unresolved links are not negative tests.",
+  "interpretation": "Walters links by study day. DEE2 has nine matches by reported hour within 118 scheduled pairs. No common timestamp was verified. Baseline vaccine RNA is separate. Unresolved links are not negative tests.",
   "linked_collection_rows": 972,
+  "measurement_version": "2026-12-27.6",
   "private_values_in_public_files": false,
   "scope": {
     "additional_citation_tokens": 73,

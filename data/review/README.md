@@ -1,5 +1,11 @@
 # How POLIS reviews the evidence
 
+The [transcriptomic lock](history/2026-12-28.2/rna/freeze.json) covers processed expression, source-relative missingness, peer diagnostics and visit coverage. The [working plan](history/2026-12-28.2/rna/design.json) records the two clarifications made after inspecting the profiles. Only aggregates are included.
+
+The [28 December shortlist](history/2026-12-28.1/quality/freeze.json) fixes the decisions, input digests and aggregate checks for every appraised outcome. The [study guide](../../catalog/quality-lock.md) separates verification priorities from support for analysis.
+
+The [Duke review](history/2026-12-27.7/duke/audit.json) distinguishes explicit and inferred titer units, matching reported hours and unverified timestamps. Its [archive](history/2026-12-27.7/duke/freeze.json) pins earlier evidence and the new clinical sources. Participant rows stay private.
+
 The [Walters measurement review](history/2026-12-27.6/measurement/audit.json) separates the published qPCR scale, observed workbook entries, readings of the figures and unresolved zero codes. Its [source index](history/2026-12-27.6/measurement/sources.csv) corrects the older figure locator to Figure S6. The previous archive remains available for exact replay.
 
 The [Walters and FLU010 follow-up](history/2026-12-27.5/visits/freeze.json) checks participant-day linkage separately from exact specimen timing. It adds [study updates](history/2026-12-27.5/visits/studies.csv), [resource updates](history/2026-12-27.5/visits/findings.csv) and [counts by day](../../catalog/walters-days.csv). The earlier screen and outcome appraisals retain their original scope.

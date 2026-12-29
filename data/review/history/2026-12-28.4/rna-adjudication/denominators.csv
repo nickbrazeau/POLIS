@@ -1,0 +1,60 @@
+study,population,unit,total,ordering,counts,profiles,interpretation,evidence,check
+P0003,DREAM cohort,trial participants,19,training|held out,12|7,,DEE4X. No early treatment reported at cohort level.,D-WIKI|D-SHEET,
+P0003,RNA candidates,RNA histories,19,,,386,One deposit-specific history may contribute multiple visits. Source of local counts is the verified RNA analysis.,D-GEO,candidate
+P0003,RNA selected,RNA histories,19,,,349,Reference and selected follow-ups in the frozen analysis. Source of local counts is the verified RNA analysis.,D-GEO,selected
+P0004,DREAM cohort,trial participants,21,training|held out,13|8,,The training file alone cannot cover the cohort.,D-WIKI,
+P0004,DREAM treatment,trial participants,21,early|standard,14|7,,Both sizes are stated in the clinical report. The 13/8 development split has a separate purpose.,D-WIKI|D-PAPER|D-EARLY|D-LINK,
+P0004,RNA candidates,RNA histories,21,,,482,One deposit-specific history may contribute multiple visits. Source of local counts is the verified RNA analysis.,D-GEO,candidate
+P0004,RNA selected,RNA histories,21,,,445,Reference and selected follow-ups in the frozen analysis. Source of local counts is the verified RNA analysis.,D-GEO,selected
+P0012,NCT02755948 enrollment,trial participants,75,,,,Whole registration. The relevant trial group has 10 starts.,I-02755948,
+P0012,NCT04204993 enrollment,trial participants,20,,,,Whole registration. No mapping by group size.,I-04204993,
+P0012,RNA candidates,RNA histories,18,,,119,The figure workbook and SDRF agree on all 119 nasal visits including 17 baseline records. Source of local counts is the verified RNA analysis.,I-SHEET|I-RUNS|I-FIG,candidate
+P0012,RNA selected,RNA histories,17,,,112,Reference and selected follow-ups in the frozen analysis. Source of local counts is the verified RNA analysis.,I-SHEET|I-RUNS,selected
+P0012,Relevant trial starts,trial participants,30,NCT02755948|NCT04204993,10|20,,Only FG002 of the first trial and FG000 of the second enter these bounds. No partition implied.,I-02755948|I-04204993|I-PAPER,
+P0012,Main report analyzed,trial participants,27,,,,Pooled analysis population across compartments.,I-PAPER,
+P0012,Nasal sent for sequencing,trial participants,21,,,,Reported before analytic exclusions. Keep three individual exclusions and three nasal QC exclusions distinct.,I-PAPER,
+P0012,Blood sent for sequencing,trial participants,19,,,,The main paper reports one blood sample excluded in technical QC. No participant identities transferred.,I-PAPER,
+P0012,Companion report nasal,trial participants,17,,,,Unclear how this relates to 18 in the linked workbook.,I-COMPANION|I-FIG,
+P0012,Nasal baseline,RNA histories,17,,,17,Label 0 denotes baseline. The reports describe day −14 but protocol schedules differ. Do not assign an elapsed interval.,I-PAPER|I-COMPANION|I-SHEET|I-FIG|I-PROT-48|I-PROT-93,nasal baseline
+P0012,Companion blood,RNA histories,19,,,146,Separate blood release with different identifiers. Never transfer trial membership to nasal records.,I-13041|I-13041-SHEET|I-FIG,
+P0101,Registry starts,trial participants,50,with AS03|without AS03,35|15,,"Also the baseline, ten outcome denominators and the registry safety denominators within a single registration.",V-CT,
+P0101,Thesis randomized,trial participants,50,with AS03|without AS03,35|15,,Trial-linked grey literature. Corroborating report.,V-THESIS,
+P0101,Thesis second dose,trial participants,48,with AS03|without AS03,33|15,,Attributed to Williams only. Another report describes 34 adjuvanted recipients of both doses.,V-THESIS,
+P0101,Registry completion,trial participants,46,with AS03|without AS03,31|15,,"Four noncompletions, including two withdrawals and two adverse events.",V-CT,
+P0101,Investigator reports,trial participants,50,with AS03|without AS03,34|16,,Both reports describe these groups at randomization.,V-WIM|V-TRIAL,
+P0101,Related immunology report,trial participants,50,with AS03|without AS03,33|17,,Fig 1A describes 33/17 receiving two immunizations. The companion article confirms study identity.,V-ELLE|V-LINK,
+P0101,ImmPort study arms,trial participants,50,with AS03|without AS03,34|16,,Three count views in the same source.,V-DESIGN|V-ARMS|V-SUM,
+P0101,RNA candidates,RNA histories,50,with AS03|without AS03,34|16,384,Counts from all deposited visits and stable labels. Source of local counts is the verified RNA analysis.,V-GEO|V-ASSAY,candidate
+P0101,RNA secondary report,RNA histories,49,,,384,Table 1 associates 49 participants with 384 arrays. The supplement corroborates 50 across the first period. The meaning of 49 is unclear.,V-REUSE|S-TABLES|V-GEO,
+P0101,RNA day zero,RNA histories,49,with AS03|without AS03,33|16,49,One history has seven later samples only. Source of local counts is the verified RNA analysis.,V-GEO,baseline
+P0101,RNA at day 21,RNA histories,48,with AS03|without AS03,32|16,48,Count at the nominal boundary. Visit presence cannot verify dosing. Source of local counts is the verified RNA analysis.,V-GEO,boundary
+P0101,RNA selected,RNA histories,48,with AS03|without AS03,32|16,364,Absent baseline and one other flagged baseline. The membership differs from the day 21 group. Source of local counts is the verified RNA analysis.,V-GEO,selected
+P0101,RNA selected with later coverage,RNA histories,46,with AS03|without AS03,30|16,,These histories contribute a later selected visit. Only 45 retain the day-21 sample itself. Source of local counts is the verified RNA analysis.,V-GEO,later
+P0101,Screened,trial participants,99,,,,Trial flow before assignment.,V-CT,
+P0101,Registry noncompletion,trial participants,4,withdrawal|adverse event,2|2,,Separate reasons reported in participant flow. All from the AS03 arm.,V-CT,
+P0101,Adjuvanted both doses reported,trial participants,34,,,,Fig 1A in the companion report. Inconsistent with 33 reported by Williams. No comparator count inferred.,V-LINK|V-THESIS,
+P0101,Adjuvanted comparator elsewhere,comparison participants,33,,,,External comparison using selected time points in another study. Its addendum addresses the primary study.,V-COMPARATOR|V-ADDENDUM,
+P0101,Deposited day 0 and day 21,RNA histories,47,with AS03|without AS03,31|16,,Histories with both samples before technical review.,V-GEO,vax both
+P0101,Selected day 21,RNA histories,45,with AS03|without AS03,29|16,45,Retained reference at the second visit boundary. An observed sample does not verify dosing.,V-GEO,vax boundary
+P0101,First period records,RNA histories,50,with AS03|without AS03,34|16,198,"Days 0, 1, 3 and 7 before filtering. Table S11 includes everyone seen at any of these visits.",S-TABLES|V-GEO,period one
+P0101,Second period records,RNA histories,48,with AS03|without AS03,32|16,186,"Days 21, 22, 24 and 28 before filtering. These are sampled histories only.",S-TABLES|V-GEO,period two
+P0101,Prediction comparison at day 28,comparison participants,25,,,,"Extended Data Table 3, Emory GSE102012 adjuvanted subset. Distinct from the 33 external comparators.",V-TRIAL,
+P0102,Registry starts,trial participants,66,group 1|group 2|group 3|group 4|group 5,20|15|5|16|10,,The baseline table also counts 66.,C-CT|C-FINAL,
+P0102,Reported enrollment,trial participants,65,group 1|group 2|group 3|group 4|group 5,20|15|5|15|10,,After one post-randomization exclusion. Vector from the interim report in registry group order.,C-CT|C-FLOW|C-PDF|C-FINAL,
+P0102,Registry received treatment,trial participants,61,group 1|group 2|group 3|group 4|group 5,19|14|3|15|10,,Separate registry milestone.,C-CT,
+P0102,RNA deposit,RNA histories,53,group 1|group 2|group 3|group 4|group 5,16|13|0|15|9,371,Deposited histories. Published omission of group 3 alone does not account for the difference from 56.,C-GEO|C-RNA|S-TABLES,
+P0102,RNA candidates,RNA histories,44,group 1|group 2|group 3|group 4|group 5,16|13|0|15|0,308,Active regimens only. Includes the recovered verified history. Source of local counts is the verified RNA analysis.,C-GEO,candidate
+P0102,RNA selected,RNA histories,43,group 1|group 2|group 3|group 4|group 5,15|13|0|15|0,295,The loss of one active history is a separate reference quality decision. Source of local counts is the verified RNA analysis.,C-GEO,selected
+P0102,Interim assessed,trial participants,74,,,,Interim Fig 2. Nine excluded and 65 retained on this accounting.,C-FLOW|C-PDF,
+P0102,Final assessed,trial participants,131,,,,Final Fig 2. Sixty-five excluded before 66 initial allocations. The assessment counts lack a bridge.,C-FINAL|C-SCREEN-PROT|C-SCREEN-SAP,
+P0102,Registry full course,trial participants,56,group 1|group 2|group 3|group 4|group 5,16|13|2|15|10,,Received all scheduled treatments. Group composition differs from study completion.,C-CT|C-CELL,
+P0102,Registry study completion,trial participants,56,group 1|group 2|group 3|group 4|group 5,17|13|2|15|9,,Completed the study. The same total does not imply the same individuals.,C-CT,
+P0102,Registry noncompletion,trial participants,10,group 1|group 2|group 3|group 4|group 5,3|2|3|1|1,,Two separate ineligibility entries do not license a second adjustment to enrollment.,C-CT|C-FLOW|C-FINAL,
+P0102,Full course outside group 3,trial participants,54,group 1|group 2|group 3|group 4|group 5,16|13|0|15|10,,Calculated after omitting group 3 as in the RNA article. The one-count G5 difference lacks an individual disposition.,C-CT|C-RNA|C-GEO,
+P0102,Completion outside group 3,trial participants,54,group 1|group 2|group 3|group 4|group 5,17|13|0|15|9,,Calculated comparison. Group 1 exceeds the corresponding RNA count by one. Do not attribute a particular omission.,C-CT|C-RNA|C-GEO,
+P0102,Serum pools,serum participants,44,group A|group B|pooled placebo C,19|15|10,,"Pooled serum groups A, B and C include ten placebo recipients. Different population from the 44 active RNA candidates.",C-POOLED,
+P0102,Serum study,serum participants,61,group 1|group 2|group 4|pooled placebo,19|14|15|13,,An assay population. Pooled controls prevent assignment to either placebo group.,C-SERUM,
+P0102,Adjuvant at either visit,reported donors,17,,,,Use the workbook category descriptively. The narrower caption conflicts with the trial.,C-17|C-17-DATA|C-CT,
+P0102,SDY2354 archive,archive subjects,181,human|mouse,63|118,,Mixed species. Use archive counts only.,SDY2354-summary|SDY2354-design|SDY2354-demographics,
+P0102,SDY2354 human arms,archive subjects,63,group 1|group 2|group 3|group 4|group 5,19|14|5|15|10,,Human arms in archive demographics. No demonstrated equivalence to an enrollment milestone.,SDY2354-summary|SDY2354-design|SDY2354-demographics,
+P0102,SDY2509 human arms,archive subjects,40,group 1|group 2|group 3|group 4|group 5,10|10|2|10|8,,Independent archive check of the nested cellular assay population.,C-CELL|SDY2509-summary|SDY2509-design|SDY2509-demographics,

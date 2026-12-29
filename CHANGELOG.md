@@ -1,5 +1,37 @@
 # Release history
 
+## 2026-12-28.4 · Independent RNA adjudication
+
+- Preserve both first-pass source and screening ballots. Record adjudication of all three initial citation differences and all 11 [assignment and enrollment questions](docs/rna-adjudication.md). Ten citation classifications changed.
+- Separate incompatible clinical populations, technical coverage and visit definitions. Retain the Imperial baseline code without assigning an elapsed interval, add the CVIA planned reference visit and distinguish VAX-010 day-21 availability from subsequent follow-up. Expression values and inclusion remain unchanged.
+- Expand [on-demand monitoring](docs/update.md#refresh-rna-provenance) to 68 sources. Detect version, structured authorship, availability and notice edits. Keep historical captures replayable, enforce the Imperial trial bounds on proposed keys and reject ambiguous filter types.
+
+## 2026-12-28.3 · RNA provenance supplement
+
+- Document the [Duke, Imperial and vaccine decisions](docs/rna-provenance.md) without changing the main discovery edition, outcome appraisals or RNA selection. Explain the extra CVIA 057 randomization and confirm the DEE4 alias. Retain the open questions as separate claims.
+- Distinguish the [30 populations](data/review/history/2026-12-28.3/rna-provenance/denominators.csv) used in the trial and RNA reports. Preserve the conflicting VAX-010 allocations and the distinction between RNA selection and clinical follow-up.
+- Add [on-demand source checks](docs/update.md#refresh-rna-provenance), offline replay and an optional local companion to the analysis copy. Verify private technical keys and assess new evidence without assigning individuals or transferring data.
+
+## 2026-12-28.2 · Review the expression matrices independently
+
+- Add the [transcriptomic dashboard](catalog/rna-quality.html), [19 source summaries](catalog/rna-series.csv) and [28 cohort and specimen reviews](catalog/rna-quality.csv). Report matrix quality separately from the availability of repeated visits.
+- Freeze [eight technical priorities](catalog/rna-quality.md) under the [RNA criteria](docs/rna-quality.md). Keep clinical outcomes outside selection. Preserve the earlier 31 result decisions.
+- Check the [processing descriptions](docs/rna-quality.md#source-reported-processing) and evaluate the one explicit sample batch field separately from the decision rule.
+- Verify the original source tables, masks, sample order, 5,541 profiles and 140 baseline-normalized references. Preserve all inputs. Keep the derived sample indexes private.
+
+## 2026-12-28.1 · Lock the study shortlist against the available records
+
+- Add an [offline dashboard](catalog/quality-lock.html) with report-level reasons and distinct views of linked pairs, participants and repeats.
+- Freeze [31 outcome decisions](catalog/quality-lock.csv), including [three verification priorities](catalog/quality-lock.md). No selected result reached low risk. The original reporting shortlist stays separate.
+- Correct Davenport’s validation coverage to 101 of 102 slots. All 17 people have repeated observations. Sixteen have all six. Preserve the historical grades and ballots and flag the missing-data judgment for reassessment.
+- Verify [the validation window and the full Duke cohort](docs/quality-lock.md) separately. Preserve all original RNA, clinical and study files. No authorization, pooling or clinical interpretation follows from this data check.
+
+## 2026-12-27.7 · Trace Duke DEE2 titers and specimen times
+
+- [Verify the reported scale](docs/linkage.md#duke-titer-units-and-collection-times) for 12 of 33 numeric follow-up pairs using a companion clinical table. Flag the remaining 21 as inferred. Retain every original value, bound and nondetection.
+- Confirm matching reported hours for nine pairs across six people. Leave two longer codes and one discordant day unresolved. Keep all schedule labels and the zero count of verified simultaneous pairs.
+- Add an [aggregate audit](data/review/history/2026-12-27.7/duke/audit.json) and optional private replay. Count DEE2 once. No change to the search, RNA collection, other cohorts or outcome appraisals.
+
 ## 2026-12-27.6 · Clarify the Walters qPCR scale and audit the zero codes
 
 - Record [GAPDH-normalized 40 − ΔCt](docs/linkage.md#walters-qpcr-scale-and-zeros) as the published scale. Correct the supplementary figure reference to S6. Both entries above 40 recur in the separate Figure 3 workbook.

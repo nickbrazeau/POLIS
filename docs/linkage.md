@@ -1,8 +1,8 @@
 # Linking viral measurements to host RNA
 
-**27 December 2026 · Edition 2026-12-27.6** · [Search the evidence](../catalog/linkage.html) · [All POLIS IDs](../catalog/linkage-records.csv) · [All resources](../catalog/linkage-series.csv) · [Counts](../catalog/linkage-summary.json) · [Controlled sources](../catalog/viral-load.md)
+**27 December 2026 · Edition 2026-12-27.7** · [Search the evidence](../catalog/linkage.html) · [All POLIS IDs](../catalog/linkage-records.csv) · [All resources](../catalog/linkage-series.csv) · [Counts](../catalog/linkage-summary.json) · [Controlled sources](../catalog/viral-load.md)
 
-In the [combined collection](host-collection.md), 972 RNA samples link to participants with a verified clinical series. [Walters](#walters-2025) links by study day and [Duke](#duke-dee2) by nominal schedules. A separate vaccination cohort has later shedding measurements linked to baseline RNA. **No RNA and clinical specimen pair has a verified common collection time.** Individual values and identifier maps stay private.
+In the [combined collection](host-collection.md), 972 RNA samples link to participants with a verified clinical series. [Walters](#walters-2025) links by study day and [Duke](#duke-dee2) by schedule, with matching reported hours for nine pairs. A separate vaccination cohort has later shedding measurements linked to baseline RNA. **No RNA and clinical specimen pair has a verified common collection time.** Individual values and identifier maps stay private.
 
 | Source | What is linked | What the timing allows |
 | --- | --- | --- |
@@ -108,7 +108,7 @@ The [HR-VILAGE derivative](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K
 
 ### What can be paired
 
-The table identifies the measurement as a nasal wash titer under virus isolation. The publication also discusses PCR. The exact units for the table are unresolved. Preserve the original scale. Do not convert a titer into RNA copies, interpret an upper bound as an exact value, or silently replace a nondetection by zero.
+The table identifies a nasal wash titer under virus isolation. It omits units. The [companion report](#duke-titer-units-and-collection-times) supplies the scale for a subset.
 
 | Table result | All 170 | Scheduled follow-up | Reference pairs | No scheduled RNA draw |
 | --- | ---: | ---: | ---: | ---: |
@@ -125,6 +125,28 @@ The pairing is a **retrospective, nominal schedule choice**. [Liu Figure 2a and 
 - The full participant series is the primary link. The optional schedule table is unsuitable for claims that the two specimens were obtained together. Neither series implies that every challenged person became infected.
 
 [Huang](../catalog/risk-of-bias.html#J069) and [Davenport](../catalog/risk-of-bias.html#J047) received “Some concerns” for the selected outcomes. These ratings concern the published results. They do not grade this new linkage. No prior quality, assignment or permission decision has been promoted.
+
+### Duke titer units and collection times
+
+**The best-supported scale is log₁₀ TCID₅₀/mL.** [Sobel Leonard et al., Table 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC5126380/#T1) report the amount in each nasal wash on that scale. We used the last column, distinct from the column for the challenge dose. All 12 quantities from seven people agree exactly with [Huang Table S2A](https://doi.org/10.1371/journal.pgen.1002234.s020) after matching the published study codes and days. The companion article cites Huang in its description of the study. We used POLIS record P0453 in the [linkage ledger](../catalog/linkage-records.csv) as supporting evidence for DEE2. It adds no new cohort.
+
+| Evidence within the same 17 people | Numeric follow-up pairs | People | People with at least two pairs |
+| --- | ---: | ---: | ---: |
+| Original schedule | 33 | 13 | 11 |
+| Also printed with explicit units | 12 | 7 | 4 |
+| Also matched by the reported specimen hour | 9 | 6 | 3 |
+
+The rows are nested. The 12 nasal specimens were selected for a separate analysis. Their agreement supports interpreting the other 21 paired amounts, the single unpaired amount and the upper limits on the same scale by inference. It cannot establish representativeness or independently verify every measurement. The 85 upper limits retain their original bounds, including one that differs from the others. The 51 nondetections have no numeric value. Do not log the values again, convert an infectious titer to RNA copies or substitute zeros.
+
+**What the times mean.** [Zaas et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC2852511/) describe quantitative culture and daily washes. [Huang’s methods](https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1002234) also discuss PCR. The match to the explicit quantity column resolves the scale for the reprinted subset. Neither paper gives paired collection timestamps.
+
+- The [original expression release](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE30550), [Woods release](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE52428) and [combined release](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE73072) use different labels for identical blood arrays. For example, the first follow-up is labeled 21, 21.5 and 22 hours respectively. We recovered fractional labels from identical GSE52428 arrays for 67 of the 118 scheduled pairs. No fractional label was imputed for the others.
+- The [companion paper’s archive interval](https://pmc.ncbi.nlm.nih.gov/articles/PMC5126380/#sec2-8) identifies 13 metadata records. Excluding the reference leaves 12 nasal washes. NCBI BioSample and ENA agree on the relevant fields. Both present the same submission. The collection date gives only the year. The specimen description supplies an elapsed hour and study day.
+- For nine numeric pairs the short subject code, study day, specimen labels and fractional blood and nasal hours agree. These are matches by **reported hour**. Neither source establishes that these were actual clock times or that the two specimens were taken simultaneously. The two-hour offset in the original schedule is calculated from whole-hour labels and nominal day boundaries. It is not an observed lag.
+- Two records use a longer subject code. Removing a leading digit would fit the other aliases, but we have no verified translation. Neither receives a nasal hour. A third record has day 6 in the paper, alias and isolate, while the description says day 1. The titer stays on its published day and the nasal hour is withheld.
+- The companion paper and specimen archive report 2008. [Liu Table 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC4722633/#Tab1) lists 2009. Both labels remain as reported. The date discrepancy needs clarification. We used explicit publication references, study codes, days and identical human array files to establish the links. No linkage was selected by looking for similar titers.
+
+The [aggregate check](../data/review/history/2026-12-27.7/duke/audit.json) and [source receipts](../data/review/history/2026-12-27.7/duke/sources.csv) are public. The source table and sample descriptions were compared programmatically. No person has verified this interpretation. The nine matches support cautious exploratory work. They do not establish an exact temporal relationship, low risk of bias or comparability with the Walters qPCR scale.
 
 ## Separate vaccine follow-up
 
@@ -174,6 +196,7 @@ python3 scripts/build.py --check
 python3 -m unittest discover -s tests -p 'test_linkage.py'
 python3 -m unittest discover -s tests -p 'test_visits.py'
 python3 -m unittest discover -s tests -p 'test_walters_measurement.py'
+python3 -m unittest discover -s tests -p 'test_duke_measurement.py'
 python3 scripts/verify_manifest.py
 ```
 
@@ -211,6 +234,20 @@ With `--measurement-review` the build also verifies the [measurement archive](..
 
 The [source reader](../scripts/visit_sources.py) sorts ENA reports by run. It uses the direct BioProject links to BioSample and filters SRA experiment packages to each exact project. The input hashes for those responses cover field projections sorted by accession. Original GEO files, supplements and the author archive use the downloaded bytes. Two independent downloads reproduced all 16 hashes. The clinical workbook on Dryad is outside this fetch. The public [consistency checks](../scripts/visit_report.py) use aggregate data only.
 
+### Replaying the Duke measurement review
+
+Use the verified linkage inputs and the Walters measurement release above. The [source reader](../scripts/duke_sources.py) checks the article XML against the printed clinical table, restricts archive metadata to the article’s interval, checks the fields at both portals and retains three fields for the 12 clinical descriptions. No sequence files are needed. The [review](../scripts/duke_measurement.py) re-reads Huang, checks the earlier array hashes, compares the source labels and appends evidence without changing the original clinical files. Only the two companion documents and a private metadata projection are cached by this step.
+
+```sh
+umask 077
+python scripts/duke_measurement.py --inputs .work/duke-inputs --fetch \
+  --original .work/linkage-inputs --previous .work/visit-links --out .work/duke-links
+python scripts/duke_measurement.py --inputs .work/duke-inputs --verify \
+  --original .work/linkage-inputs --previous .work/visit-links --out .work/duke-links
+```
+
+The second command is offline. If the projection changes, keep the prior version and review the difference. A match by reported hour is a subset of scheduled pairs and never increments the verified simultaneous count.
+
 ### Using the combined private output
 
 | Private output | Safe use |
@@ -223,6 +260,8 @@ The [source reader](../scripts/visit_sources.py) sorts ENA reports by run. It us
 | `flu010_assays.csv` | 799 submitted RNA records with verified archive fields. No clinical values or inferred subjects. |
 | `flu010_excluded_comments.csv` | Quarantined historical notes. Exclude every row from analysis. |
 | `flu010_request.md` and `walters_request.md` | Unsent drafts for clinical key and measurement clarification. |
+| `duke_evidence.csv` | Join once on `clinical_key`. Read `scale_evidence` before using `supported_scale`. Only `same_reported_hour` supplies a nasal hour. All original schedule labels and qualifiers remain separate. |
+| `duke_measurement.json` and `duke_request.md` | Aggregate unit and hour checks plus an unsent request for the unresolved coding and timestamp evidence. |
 | `duke_series.csv` | Each `episode_key` and `clinical_day` occurs once. Includes every unmatched day, the source string, a qualifier and separate numeric and bound fields. |
 | `duke_schedule.csv` | Each `sample_key` and `clinical_key` occurs at most once. Use `relation` to distinguish follow-up and reference draws. Joining two repeated tables on participant alone multiplies rows. |
 | `duke_releases.csv` | Within each accession, `source_sample` identifies the original record. Keep original visit labels even if nominal hours differ. |

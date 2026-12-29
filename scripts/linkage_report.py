@@ -15,6 +15,7 @@ import re
 from catalog import DATA, ROOT, public_url, plain_cell, require
 from linkage_sources import ARRAYS, BASE, csv_rows, manifest, unique
 import linkage_screen as screen
+import duke_measurement as duke_check
 import visit_report as visits
 import walters_measurement as measurement
 from screening import as_csv
@@ -227,11 +228,11 @@ def reconcile(tables, result):
             int(r['host_rows']) == assert_series.get(k, {}).get('rows', 0) for k, r in control.items()
         )
         and all(
-            r['verified_numeric_visit_link'] == ('yes' if k in {visits.PBMC, visits.NASAL} else 'no')
+            r['verified_numeric_visit_link'] == ('yes' if k in {visits.PBMC, visits.NASAL, 'GSE73072'} else 'no')
             for k, r in control.items()
         )
-        and {visits.PBMC, visits.NASAL} <= control.keys(),
-        'Expression inventory or exact visit status changed',
+        and {visits.PBMC, visits.NASAL, 'GSE73072'} <= control.keys(),
+        'Expression inventory or verified visit status changed',
     )
     require(
         duke['labels'] == duke['followup_episodes'] == 17
@@ -291,12 +292,34 @@ def conclusions(name, key, universe, needed):
         )
     findings = visits.overlay(name, key, items, revised)
     if name == 'studies':
+        findings['P0001']['finding'] = (
+            '17 people and 355 blood RNA samples. Among 118 scheduled follow-up pairs, 33 have numeric titers. '
+            'A companion table gives units of log10(TCID50/mL) for 12. Nine have matching reported hours. '
+            'No simultaneous collection is verified.'
+        )
+        findings['P0453']['finding'] = (
+            'Table 1 gives log10(TCID50/mL) for 12 nasal wash titers also printed in Huang Table S2A. '
+            'This supports P0001 and adds no host RNA series or participants.'
+        )
+        findings['P0453']['source'] = duke_check.TABLE
         findings['P0016']['finding'] = (
             'Walters S1 links 74 participants and 296 clinical visits to 550 RNA samples, '
             'including 541 strict matches. Count each visit once across tissues. '
             'The published scale is GAPDH-normalized 40 − ΔCt. The 168 zero codes remain unexplained.'
         )
     else:
+        findings['GSE73072'].update(
+            finding=(
+                'DEE2 only. Twelve of 33 numeric pairs have explicit units in the companion report. '
+                'Nine have matching reported hours. No quantitative key was established for DEE3, DEE4 or DEE5.'
+            ),
+            locator='Huang S2A, Sobel Leonard Table 1, specimen metadata and overlapping blood arrays',
+            next_check=duke_check.NOTE,
+        )
+        findings['GSE52428']['finding'] = (
+            '267 H3N2 arrays overlap DEE2. They supply fractional hours for 67 scheduled follow-up pairs. '
+            'Nine match reported nasal hours. The H1N1 subset is separate.'
+        )
         for a in (visits.PBMC, visits.NASAL):
             findings[a]['next_check'] = measurement.FOLLOW_UP
     return findings
@@ -549,14 +572,15 @@ def assemble(tables, lock):
         'Inconsistent public clinical linkage totals',
     )
     summary = dict(
-        edition=measurement.EDITION,
+        edition=duke_check.EDITION,
+        measurement_version=measurement.EDITION,
         visit_version=visits.EDITION,
         scope=report,
         **result,
         linked_collection_rows=linked,
         exact_same_time_pairs=0,
         private_values_in_public_files=False,
-        interpretation='Walters links by study day. DEE2 uses nominal schedules. No common timestamp was verified. Baseline vaccine RNA is separate. Unresolved links are not negative tests.',
+        interpretation='Walters links by study day. DEE2 has nine matches by reported hour within 118 scheduled pairs. No common timestamp was verified. Baseline vaccine RNA is separate. Unresolved links are not negative tests.',
     )
     return studies, series, summary
 
@@ -599,6 +623,13 @@ def products(snapshot, out):
     studies, series, summary = assemble(inputs(out), lock)
     summary['scope']['visit_support_files'] = supported
     summary['walters']['measurement'] = measurement.evidence(snapshot, summary['walters'])
+    audit = duke_check.evidence(snapshot, summary['duke'])
+    summary['duke']['measurement'] = audit
+    for row in series:
+        # Count a nested subset of existing follow-up pairs, never extra samples.
+        is_duke = row['linked_study'] == 'P0001'
+        row['reported_hour_pairs'] = audit['same_reported_hour']['pairs'] if is_duke else 0
+        require(row['reported_hour_pairs'] <= row['followup_pairs'], 'Hour match outside Duke follow-up')
     return {
         'catalog/linkage-records.csv': csv_text(studies),
         'catalog/linkage-series.csv': csv_text(series),
